@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "throughput_and_resource_forecast_passed_full_baseline_pending",
+  "status": "full_P_baseline_running",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -65,20 +65,23 @@
     "gpu": "L4",
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
-    "full_training_launched": false,
-    "launch_status": "bootstrap_and_sustained_profile_passed_workers_stopped",
+    "full_training_launched": true,
+    "launch_status": "detached_baseline_running",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
     "smoke_evaluation_episodes": 2,
-    "full_baseline_status": "authorized_prepared",
+    "full_baseline_status": "training_running_startup_verified",
     "completed_profile_run_id": "profile-20261018-v3",
     "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
     "gpu_profile_timeout_seconds": 900,
     "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation",
     "baseline_run_id": "seed42-20261019-v1",
     "baseline_timeout_seconds": 72000,
-    "baseline_detached": true
+    "baseline_detached": true,
+    "baseline_app_id": "ap-0bOVJNlpE6tY08VbomeoBx",
+    "baseline_call_id": "fc-01M58ANC0V5TMNXVGP4N89N71P",
+    "baseline_startup_verified_at": "2026-10-18T20:20:53.682916+00:00"
   },
   "budget": {
     "paid_inference": false,

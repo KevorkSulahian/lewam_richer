@@ -1,13 +1,13 @@
 # Implementation status
 
-**Current part:** Part 2 bootstrap, sustained throughput profile, and resource forecast completed; full P baseline pending.
+**Current part:** Full P baseline training is running on Modal; detached startup verified.
 **G0 technical readiness:** passed on Modal using real benchmark data.
-**G1 baseline reproduction:** not completed.
+**G1 baseline reproduction:** running; no completed baseline result yet.
 **Teacher inference and rich-supervision training:** not run.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
 2026-10-18; its app has no running containers. No local GPU is required.
-See the [bootstrap report](BOOTSTRAP_REPORT.md) and [visual throughput report](THROUGHPUT_REPORT.md) for evidence and limitations.
+See the [bootstrap report](BOOTSTRAP_REPORT.md) and [visual throughput report](THROUGHPUT_REPORT.md) for evidence and limitations. The [active baseline run](BASELINE_RUN.md) records the detached job and storage paths.
 Earlier terminal DNS/approval failures and the first image-build failure are
 historical records, not current blockers.
 
@@ -35,7 +35,7 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local integrity/audit/helper/profile tests | 53 passed |
+| Local integrity/audit/helper/profile/baseline tests | 59 passed |
 | Upstream data tests on Modal | 9 passed |
 | Tool Hang acquisition | 5,030,456,346 bytes; pinned revision and LFS SHA-256 verified |
 | Dataset inspection | 200 episodes, 95,962 frames; all action rows finite |
@@ -47,7 +47,7 @@ historical records, not current blockers.
 | Sustained TC profile | 256 train + 256 validation batches; 224 steady measurements per phase |
 | HDF5/decompressed frame equivalence | All episode boundaries + 64 fixed random rows byte-identical |
 | RAM and VRAM | CUDA peaks recorded; procfs RAM proxy inconsistent, actual host peak unavailable |
-| Shutdown | App container lists empty after completion |
+| Bootstrap/profile shutdown | Earlier app container lists empty after completion; active baseline is separate |
 
 The two rollouts validate execution only. Sixteen updates do not train a
 benchmark policy. Full baseline training and a meaningful success-rate estimate
@@ -77,12 +77,12 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Run full P seed-42 training (120 epochs, 160,320 updates) with the measured
+1. Await the active full P seed-42 training (120 epochs, 160,320 updates) with the measured
    L4/mmap/four-worker settings, then the initial 50-episode TC evaluation.
    The central planning scenario is 15.7 worker-hours / approximately
    $19.54 requested compute, including contingency; see the report
    for exclusions and uncertainty. `baseline_P_manifest.json` records the exact
-   intended upstream argument vectors. It is explicitly planned, not executed.
+   intended upstream argument vectors. The user authorized this run on 2026-10-19; the [run record](BASELINE_RUN.md) tracks its execution.
 2. Record trained checkpoints, task outcomes, logs, and the reproduction note;
    complete additional evaluation seeds where feasible. G1 remains open.
 3. Implement Q episode splits, training-only statistics, exact frame/crop joins,

@@ -1,0 +1,60 @@
+seed: 42
+dataset_path: /vol/lewam/datasets/toolhang.h5
+run_name: p_tc_seed42-20261019-v1
+run_dir: /tmp/lewam_p/p_tc_seed42-20261019-v1
+ckpt_sync_dir: /vol/lewam/checkpoints/p_tc_seed42-20261019-v1
+save_every: 0
+resume: false
+data:
+  source: decomp
+  decomp_dir: /vol/lewam/decomp
+  load_in_ram: false
+  terminal_state: last
+  frameskip: 5
+  img_size: 224
+  views:
+  - pixels
+  goal_views: []
+  train_split: 0.9
+  num_workers: 4
+  prefetch_factor: 2
+model:
+  encoder_backbone: resnet18dp
+  encoder_size: tiny
+  z_dim: 192
+  proj_hidden: 384
+  d_model: 192
+  n_heads: 4
+  depth: 4
+  dropout: 0.1
+  n_flow_steps: 8
+  num_actions_pred: 10
+  num_states_pred: 1
+  action_head: flow
+  state_head: mse
+  history_len: 2
+  history_stride: 1
+  goal_type: none
+  H_max: 10
+  flow_alpha_act: 1.0
+  flow_alpha_state: 1.0
+  sigreg_grouped: true
+  sigreg_proj_dim: 0
+train:
+  epochs: 120
+  warmup_epochs: 10
+  batch_size: 64
+  lr: 0.0001
+  encoder_lr: null
+  policy_lr: null
+  dynamics_lr: null
+  weight_decay: 0.0001
+  steps_per_epoch: 0
+  precision: fp32
+  encoder_checkpoint_chunks: 0
+  p_drop_goal: 0.0
+  w_act: 1.0
+  w_dyn: 1.0
+  w_reg: 0.04
+  w_idm: 0.0
+  zstd_floor: 0.005

@@ -1,7 +1,7 @@
 # LeWAM rich supervision: implementation and experiment plan
 
 **Prepared:** 2026-10-18
-**Status:** Audit, real-data Modal bootstrap, and sustained resource profiling completed. Full baseline and rich-supervision experiments remain pending. See [implementation status](IMPLEMENTATION_STATUS.md).
+**Status:** Audit, real-data Modal bootstrap, and sustained resource profiling completed. The full P baseline is running on Modal; rich-supervision experiments remain pending. See [implementation status](IMPLEMENTATION_STATUS.md).
 **Primary task:** Tool Hang, task completion (TC), scene camera only.
 **Decision:** Implement a staged grounding pilot, then a controlled four-arm study if feasibility and label-quality gates pass.
 **Source proposal:** `/mnt/c/Users/kevor/Documents/LEWAM_RICH_SUPERVISION_AGENT_PLAN.md` (Windows: `C:\Users\kevor\Documents\LEWAM_RICH_SUPERVISION_AGENT_PLAN.md`). This document revises that proposal; the original remains unchanged.

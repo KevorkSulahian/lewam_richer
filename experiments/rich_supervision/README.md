@@ -2,12 +2,13 @@
 
 The Modal runtime/data bootstrap is complete. Tool Hang was downloaded and
 verified; CUDA, simulator rendering, 16 original TC training updates, checkpoint
-reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are also complete; full baseline reproduction is the next stage.
+reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are also complete; the authorized full baseline is now running on Modal.
 
 - [Current implementation status](IMPLEMENTATION_STATUS.md)
 - [Bootstrap results and limitations](BOOTSTRAP_REPORT.md)
 - [Visual throughput report and measured baseline budget](THROUGHPUT_REPORT.md)
-- [Planned full baseline manifest](baseline_P_manifest.json)
+- [Active full baseline run](BASELINE_RUN.md)
+- [Full baseline manifest](baseline_P_manifest.json)
 - [Modal commands and resource limits](MODAL_RUNTIME.md)
 - [Full implementation plan](IMPLEMENTATION_PLAN.md)
 

@@ -1,0 +1,27 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-0bOVJNlpE6tY08VbomeoBx
+✓ Created objects.
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/modal_lewam.py
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/scripts/rich
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/lewam/rich_supervision
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/experiments/rich_supervision
+├── 🔨 Created function prepare.
+├── 🔨 Created function smoke.
+├── 🔨 Created function profile.
+└── 🔨 Created function baseline.
+{
+  "submitted_at": "2026-10-18T20:18:45.864062+00:00",
+  "stage": "baseline",
+  "run_id": "seed42-20261019-v1",
+  "run_name": "p_tc_seed42-20261019-v1",
+  "call_id": "fc-01M58ANC0V5TMNXVGP4N89N71P",
+  "app_id": "ap-0bOVJNlpE6tY08VbomeoBx",
+  "volume": "lewam-rich-supervision-storage",
+  "status": "submitted",
+  "launch_mode": "submit_only; invoke modal run --detach so work survives local exit",
+  "remote_evidence_path": "/vol/lewam/results/rich_supervision/modal/seed42-20261019-v1/baseline"
+}
+[modal-client] 2026-10-19T00:18:56+0400 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-0bOVJNlpE6tY08VbomeoBx
