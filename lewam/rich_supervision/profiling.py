@@ -38,9 +38,17 @@ def process_tree_memory(*, proc_root: Path = Path("/proc"), pid: int | None = No
     rss, pss, accounted = 0, 0, 0
     for child in descendants:
         try:
-            fields = dict(line.split(":", 1) for line in (proc_root / str(child) / "smaps_rollup").read_text().splitlines() if ":" in line)
-            pss += int(fields["Pss"].split()[0]) * 1024
-            rss += int(fields["Rss"].split()[0]) * 1024
+            directory = proc_root / str(child)
+            path = directory / "smaps_rollup"
+            if not path.exists():
+                path = directory / "smaps"
+            lines = path.read_text().splitlines()
+            pss_values = [int(line.split()[1]) for line in lines if line.startswith("Pss:")]
+            rss_values = [int(line.split()[1]) for line in lines if line.startswith("Rss:")]
+            if not pss_values or not rss_values:
+                continue
+            pss += sum(pss_values) * 1024
+            rss += sum(rss_values) * 1024
             accounted += 1
         except (OSError, ValueError, KeyError):
             continue

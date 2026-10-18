@@ -88,3 +88,13 @@ def test_memory_includes_descendants_and_preserves_missing_accounting(tmp_path):
     result = process_tree_memory(proc_root=tmp_path, pid=1000)
     assert result["process_tree_memory_status"] == "unavailable"
     assert "process_tree_pss_bytes" not in result
+
+
+def test_memory_falls_back_to_summing_all_smaps_regions(tmp_path):
+    directory = tmp_path / "10"
+    directory.mkdir()
+    (directory / "status").write_text("PPid: 1\n")
+    (directory / "smaps").write_text("Pss: 32 kB\nRss: 64 kB\nPss: 16 kB\nRss: 32 kB\n")
+    result = process_tree_memory(proc_root=tmp_path, pid=10)
+    assert result["process_tree_pss_bytes"] == 48 * 1024
+    assert result["process_tree_rss_bytes"] == 96 * 1024

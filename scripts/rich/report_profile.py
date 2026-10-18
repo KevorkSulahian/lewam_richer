@@ -218,6 +218,11 @@ Preserve the existing dependency/version warnings documented in
 is still required before marking G1 complete.
 '''
     (output / "THROUGHPUT_REPORT.md").write_text(report)
+    atomic_json(run / "report_build.json", {"created_at": utc_now(), "python": sys.version,
+        "matplotlib": matplotlib.__version__, "renderer_sha256": file_sha256(Path(__file__)),
+        "profile_summary_sha256": file_sha256(profile_dir / "profile.json"),
+        "outputs": {str(path.relative_to(output)): file_sha256(path) for path in
+                    [output / "THROUGHPUT_REPORT.md", *sorted(figures.glob("tc_*.png")), *sorted(figures.glob("tc_*.svg"))]}})
     print(json.dumps({"report": str(output / "THROUGHPUT_REPORT.md"), "forecast": forecast["scenarios"]}, indent=2))
 
 
