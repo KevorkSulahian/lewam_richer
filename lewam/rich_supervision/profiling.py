@@ -14,10 +14,10 @@ import time
 
 
 def process_tree_memory(*, proc_root: Path = Path("/proc"), pid: int | None = None) -> dict:
-    """Sample process-tree PSS; shared frame pages are apportioned, not repeated.
+    """Read process-tree PSS/RSS fields; assess their interpretation separately.
 
-    This is a sampled workload measure, not container peak RAM. Vanished children
-    and unavailable procfs accounting are reported explicitly.
+    Field availability is not a physical-RAM validity guarantee in a virtualized
+    procfs. Vanished children and missing fields remain explicit.
     """
     pid = os.getpid() if pid is None else pid
     parents = {}
@@ -66,6 +66,20 @@ def quantile(values: list[float], q: float) -> float:
     position = (len(ordered) - 1) * q
     lo, hi = math.floor(position), math.ceil(position)
     return ordered[lo] + (ordered[hi] - ordered[lo]) * (position - lo)
+
+
+def assess_host_memory(samples: list[dict], allocation_bytes: int) -> dict:
+    values = [s["process_tree_pss_bytes"] for s in samples
+              if s.get("process_tree_memory_status") == "available"]
+    if not values:
+        return {"status": "unavailable", "usable_as_container_peak": False}
+    maximum = max(values)
+    # Field availability alone does not make virtualized procfs physical-RAM
+    # accounting trustworthy. Keep the raw observation and reject the proxy.
+    return {"status": "inconsistent_with_container_allocation" if maximum > allocation_bytes else "sampled_workload_only",
+            "usable_as_container_peak": False, "raw_max_process_tree_pss_bytes": maximum,
+            "configured_container_bytes": allocation_bytes,
+            "scope": "Process-tree counters are not cgroup physical RAM; an out-of-envelope sum must not be presented as actual container usage"}
 
 
 def distribution(values: list[float]) -> dict:

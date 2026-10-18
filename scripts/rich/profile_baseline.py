@@ -109,7 +109,7 @@ def main():
         monitor_thread.join(timeout=4)
         atomic_json(args.output / "batch_timings.json", {"records": profiler.records, "blocks": profiler.blocks})
         atomic_json(args.output / "telemetry.json", {"samples": telemetry,
-                    "host_memory_scope": "Sampled profiler process tree PSS; shared pages apportioned by Linux. Excludes Modal service processes and unresident file cache; not a container peak or hard bound.",
+                    "host_memory_scope": "Raw process-tree PSS/RSS fields. Virtualized procfs semantics require a separate consistency assessment; these are not container physical-RAM peaks.",
                     "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated(),
                     "cuda_peak_reserved_bytes": torch.cuda.max_memory_reserved()})
         atomic_json(args.output / "checkpoint_timings.json", {"saves": profiler.saves})

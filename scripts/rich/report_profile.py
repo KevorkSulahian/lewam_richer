@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from lewam.rich_supervision.profiling import distribution, resource_forecast
+from lewam.rich_supervision.profiling import assess_host_memory, distribution, resource_forecast
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
 
 
@@ -54,6 +54,10 @@ def main():
         startup_assumption="Command residual plus positive excess of excluded warmup latencies over steady means; excludes Modal image build and function initialization.",
         evidence_sha256={name: file_sha256(profile_dir / name) for name in (
             "profile.json", "batch_timings.json", "checkpoint_timings.json", "telemetry.json", "tc_profile_command.json")})
+    memory_assessment = assess_host_memory(telemetry["samples"], 32 * 1024**3)
+    forecast["host_memory_assessment"] = memory_assessment
+    if memory_assessment["status"] != "sampled_workload_only":
+        forecast["limitations"].append("Actual container RAM peak unavailable; procfs PSS proxy failed consistency checks. Keep tested 32 GiB allocation; do not infer host-memory headroom.")
     atomic_json(run / "resource_forecast.json", forecast)
 
     import matplotlib
@@ -132,9 +136,8 @@ def main():
 
     training, validation = profile["batches"]["train"], profile["batches"]["validation"]
     gpu_samples = [r["gpu_util_percent"] for r in telemetry["samples"] if "gpu_util_percent" in r]
-    host_values = [r["process_tree_pss_bytes"] for r in telemetry["samples"]
-                   if r.get("process_tree_memory_status") == "available"]
-    host_peak = f"{max(host_values)/1024**3:.2f} GiB" if host_values else "Unavailable"
+    raw_host = memory_assessment.get("raw_max_process_tree_pss_bytes")
+    host_peak = f"{raw_host/1024**3:.2f} GiB (sampled workload only)" if memory_assessment["status"] == "sampled_workload_only" else "Unavailable: procfs proxy failed consistency check"
     report = f'''# TC throughput and resource forecast
 
 Run `{profile["run_id"]}` completed {training["observed_total_batches"]} training updates
@@ -152,7 +155,7 @@ This is a throughput diagnostic; full baseline reproduction remains pending.
 | Training mean loader wait | {training["data_wait_seconds"]["mean"]*1000:.2f} ms |
 | Training steady throughput | {64/training["total_seconds"]["mean"]:.1f} samples/s |
 | CUDA peak allocated / reserved | {telemetry["cuda_peak_allocated_bytes"]/1024**3:.2f} / {telemetry["cuda_peak_reserved_bytes"]/1024**3:.2f} GiB |
-| Highest sampled process-tree PSS | {host_peak} |
+| Host RAM | {host_peak} |
 | Mean sampled GPU utilization | {sum(gpu_samples)/len(gpu_samples) if gpu_samples else float('nan'):.1f}% |
 | Checkpoint file writes per epoch allowance | {file_save_seconds:.2f} s |
 | Measured final Volume commit | {commit:.2f} s |
@@ -164,12 +167,14 @@ train and validation at 128 batches per epoch, uses two epochs, and leaves the
 upstream ten-epoch warmup setting intact. Four workers, prefetch two, and mmap
 replace upstream storage/loader defaults. No rich supervision is enabled.
 
-Host RAM is sampled process-tree proportional set size (PSS): Linux apportions
-shared pages among processes. It covers the profiler and its data-loader workers,
-excludes Modal service processes and unresident file cache, and is not a
-container peak or hard memory bound. Container cgroup RAM counters were not
-exposed in this runtime. GPU utilization is sampled every five seconds across
-both training and validation, including startup.
+Container cgroup RAM counters were not exposed. The fallback reads process-tree
+PSS fields from `/proc/PID/smaps`. In this runtime the reported PSS sum reached
+{raw_host/1024**3 if raw_host else 0:.2f} GiB, above the configured 32 GiB worker allocation,
+with PSS equal to RSS. That proxy fails a consistency check and is not used as
+physical host RAM or a headroom estimate. Raw counters remain in telemetry;
+`resource_forecast.json` records their assessment. The 32 GiB allocation passed
+the bounded workload but is not a measured full-run peak guarantee. GPU
+utilization is sampled every five seconds across training, validation, and startup.
 
 ## Full baseline planning
 

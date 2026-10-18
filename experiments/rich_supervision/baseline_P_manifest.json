@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-18T19:50:12.067897+00:00",
+  "status": "planned_not_launched",
+  "protocol": "P upstream TC baseline",
+  "run_name": "p_tc_seed42_20261018_v1",
+  "training_seed": 42,
+  "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+  "dataset": {
+    "id": "LeWAM/lewam-toolhang",
+    "revision": "465df45efe1b87aead4f423d3f8670833c5ddaf4",
+    "sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b"
+  },
+  "training_argv_in_canonical_runtime": [
+    "python",
+    "scripts/train_lewam.py",
+    "--config-name",
+    "tc",
+    "dataset_path=/vol/lewam/datasets/toolhang.h5",
+    "run_name=p_tc_seed42_20261018_v1",
+    "seed=42",
+    "data.source=decomp",
+    "data.load_in_ram=false",
+    "data.num_workers=4",
+    "data.prefetch_factor=2",
+    "train.epochs=120",
+    "train.warmup_epochs=10",
+    "train.batch_size=64",
+    "train.precision=fp32",
+    "train.steps_per_epoch=0",
+    "resume=false"
+  ],
+  "initial_evaluation_argv_in_canonical_runtime": [
+    "python",
+    "scripts/eval_lewam.py",
+    "--config-name",
+    "toolhang",
+    "policy=p_tc_seed42_20261018_v1",
+    "seed=42",
+    "eval.num_eval=50",
+    "eval.mode=lewam_policy",
+    "eval.full_traj=true",
+    "eval.task_only=true"
+  ],
+  "model_or_loss_changes": false,
+  "training_instrumentation": false,
+  "resource_adaptations": {
+    "data_source": "decompressed mmap instead of preloading",
+    "workers": 4,
+    "prefetch_factor": 2
+  },
+  "hardware": {
+    "gpu": "L4",
+    "cpu_physical_cores": 4,
+    "host_memory_GiB": 32
+  },
+  "expected_training_updates": 160320,
+  "checkpoint_rule": "upstream minimum validation action loss; preserve latest/full/best",
+  "resume_policy": "fresh run; upstream resume is not RNG-complete and cannot be called bitwise equivalent",
+  "evaluation": {
+    "initial_seed": 42,
+    "initial_episodes": 50,
+    "later_seeds_if_feasible": [
+      0,
+      1
+    ]
+  },
+  "forecast_evidence": "evidence/modal/profile-20261018-v3/resource_forecast.json",
+  "central_estimated_worker_hours": 15.71031809507241,
+  "central_estimated_requested_compute_usd": 19.537100217942527,
+  "large_study_launched": false,
+  "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "bootstrap_passed_full_baseline_pending",
+  "status": "throughput_and_resource_forecast_passed_full_baseline_pending",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -66,19 +66,26 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": false,
-    "launch_status": "prepare_and_gpu_smoke_passed_workers_stopped",
+    "launch_status": "bootstrap_and_sustained_profile_passed_workers_stopped",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
     "smoke_evaluation_episodes": 2,
-    "full_baseline_status": "pending_steady_state_profile_and_budget_forecast"
+    "full_baseline_status": "ready_for_full_training_after_measured_resource_forecast",
+    "completed_profile_run_id": "profile-20261018-v3",
+    "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
+    "gpu_profile_timeout_seconds": 900,
+    "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation"
   },
   "budget": {
     "paid_inference": false,
     "cloud_jobs": true,
-    "cloud_scope": "Modal benchmark/simulator setup and bounded GPU smoke completed; full study not launched",
+    "cloud_scope": "Completed setup/smoke and three bounded profiles; full baseline/four-arm study not launched",
     "pilot_max_fits": 6,
     "pilot_max_epochs": 10,
-    "pilot_max_rollouts": 120
+    "pilot_max_rollouts": 120,
+    "baseline_resource_forecast": "evidence/modal/profile-20261018-v3/resource_forecast.json",
+    "baseline_central_worker_hours": 15.71031809507241,
+    "baseline_central_requested_compute_usd": 19.537100217942527
   }
 }

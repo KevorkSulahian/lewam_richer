@@ -1,0 +1,83 @@
+{
+  "batch_size": 64,
+  "checkpoint_assumption": "Mean time for each checkpoint filename plus one measured final Volume commit per epoch; assumes best improves every epoch. Final commit followed periodic commits, so flush overhead remains approximate.",
+  "created_at": "2026-10-18T19:38:44.439704+00:00",
+  "epochs": 120,
+  "evaluation_episodes": 50,
+  "evidence_sha256": {
+    "batch_timings.json": "b9f055dc5ec4a41945be9eb8db0b912666f77d0fcf861c0580305492717eff72",
+    "checkpoint_timings.json": "a302a96dc68f3c0616bf83e7e41d0c52e226a46fb2131c92760d24230c0fe278",
+    "profile.json": "270fc0a5daec1ebcd5eb8ce99e2aed891e729cf298ff81de039a72b531d39992",
+    "tc_profile_command.json": "a05d75c61902eca02672ed5faa41cf628b9a69e38981d0a614df8d840224b23a",
+    "telemetry.json": "94393ee05c732f2c966fdf3f4dba487bb56fc6d766f653316e056ff03cf096bb"
+  },
+  "exclusions": [
+    "image build",
+    "persistent storage",
+    "egress",
+    "provider/account pricing differences"
+  ],
+  "interval_meaning": "Planning scenarios from empirical batch spread plus explicit contingency; not confidence intervals",
+  "limitations": [
+    "Short-run cache and contention may differ from a multi-hour fit",
+    "Evaluation extrapolates only two engineering-smoke episodes; trained policy length may differ"
+  ],
+  "rates": {
+    "L4_per_second": 0.000222,
+    "cpu_per_core_second": 1.31e-05,
+    "ram_per_GiB_second": 2.22e-06
+  },
+  "rates_checked_date": "2026-10-18",
+  "rates_source": "https://modal.com/pricing",
+  "requested_resources": {
+    "cpu_physical_cores": 4,
+    "gpu": "L4",
+    "host_memory_GiB": 32
+  },
+  "requested_resources_per_hour_usd": 1.243584,
+  "run_id": "profile-20261018-v1",
+  "scenarios": [
+    {
+      "batch_statistic": "p10",
+      "checkpoint_seconds": 189.3846776399971,
+      "contingency_multiplier": 1.0,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 16.876283137286237,
+      "scenario": "low",
+      "startup_seconds": 41.61462377382594,
+      "total_hours_with_contingency": 13.570682106947528,
+      "training_seconds": 44015.69470204838,
+      "validation_seconds": 1627.7683764238943
+    },
+    {
+      "batch_statistic": "mean",
+      "checkpoint_seconds": 189.3846776399971,
+      "contingency_multiplier": 1.15,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 19.69901343837793,
+      "scenario": "central",
+      "startup_seconds": 41.61462377382594,
+      "total_hours_with_contingency": 15.840516956134792,
+      "training_seconds": 44688.224574471395,
+      "validation_seconds": 1688.4881729769602
+    },
+    {
+      "batch_statistic": "p90",
+      "checkpoint_seconds": 189.3846776399971,
+      "contingency_multiplier": 1.3,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 22.473803395532766,
+      "scenario": "high",
+      "startup_seconds": 41.61462377382594,
+      "total_hours_with_contingency": 18.07180165998659,
+      "training_seconds": 45091.29593068781,
+      "validation_seconds": 1742.7007750439257
+    }
+  ],
+  "startup_assumption": "Command residual plus positive excess of excluded warmup latencies over steady means; excludes Modal image build and function initialization.",
+  "total_training_updates": 160320,
+  "train_batches_per_epoch": 1336,
+  "train_samples": 85466,
+  "validation_batches_per_epoch": 149,
+  "validation_samples": 9496
+}

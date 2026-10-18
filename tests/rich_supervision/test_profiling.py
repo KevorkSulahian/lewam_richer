@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from lewam.rich_supervision.profiling import TrainerProfiler, process_tree_memory, resource_forecast, summarize_batches
+from lewam.rich_supervision.profiling import TrainerProfiler, assess_host_memory, process_tree_memory, resource_forecast, summarize_batches
 
 
 def records():
@@ -98,3 +98,11 @@ def test_memory_falls_back_to_summing_all_smaps_regions(tmp_path):
     result = process_tree_memory(proc_root=tmp_path, pid=10)
     assert result["process_tree_pss_bytes"] == 48 * 1024
     assert result["process_tree_rss_bytes"] == 96 * 1024
+
+
+def test_virtual_proc_counters_do_not_become_false_container_ram_claims():
+    gib = 1024**3
+    result = assess_host_memory([{"process_tree_memory_status": "available", "process_tree_pss_bytes": 143 * gib}], 32 * gib)
+    assert result["status"] == "inconsistent_with_container_allocation"
+    assert result["usable_as_container_peak"] is False
+    assert assess_host_memory([], 32 * gib)["status"] == "unavailable"

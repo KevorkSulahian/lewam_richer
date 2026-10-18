@@ -1,0 +1,91 @@
+{
+  "batch_size": 64,
+  "checkpoint_assumption": "Mean time for each checkpoint filename plus one measured final Volume commit per epoch; assumes best improves every epoch. Final commit followed periodic commits, so flush overhead remains approximate.",
+  "created_at": "2026-10-18T19:49:58.014977+00:00",
+  "epochs": 120,
+  "evaluation_episodes": 50,
+  "evidence_sha256": {
+    "batch_timings.json": "3efc8b6c946f272b0788be80836db8d84c8ac4ec5ba230165cd9963d5196fa78",
+    "checkpoint_timings.json": "3d16e2dfd3ddd72286d943e0188c1c5a7a87204b6592733c99fcb39bdaf66f37",
+    "profile.json": "397b3f1eed0aa9dccd6413453854b8a89411949d5f490d7321f06328078dd8dd",
+    "tc_profile_command.json": "e470bd728bab35040d5621401a8db7ddc24be09d1428986ba6ad56536817b1e8",
+    "telemetry.json": "f4f7f23489b2ad3413ffd4b2e6a129908675a9cffbd6cc023b69ece2d4657a42"
+  },
+  "exclusions": [
+    "image build",
+    "persistent storage",
+    "egress",
+    "provider/account pricing differences"
+  ],
+  "host_memory_assessment": {
+    "configured_container_bytes": 34359738368,
+    "raw_max_process_tree_pss_bytes": 154037850112,
+    "scope": "Process-tree counters are not cgroup physical RAM; an out-of-envelope sum must not be presented as actual container usage",
+    "status": "inconsistent_with_container_allocation",
+    "usable_as_container_peak": false
+  },
+  "interval_meaning": "Planning scenarios from empirical batch spread plus explicit contingency; not confidence intervals",
+  "limitations": [
+    "Short-run cache and contention may differ from a multi-hour fit",
+    "Evaluation extrapolates only two engineering-smoke episodes; trained policy length may differ",
+    "Actual container RAM peak unavailable; procfs PSS proxy failed consistency checks. Keep tested 32 GiB allocation; do not infer host-memory headroom."
+  ],
+  "rates": {
+    "L4_per_second": 0.000222,
+    "cpu_per_core_second": 1.31e-05,
+    "ram_per_GiB_second": 2.22e-06
+  },
+  "rates_checked_date": "2026-10-18",
+  "rates_source": "https://modal.com/pricing",
+  "requested_resources": {
+    "cpu_physical_cores": 4,
+    "gpu": "L4",
+    "host_memory_GiB": 32
+  },
+  "requested_resources_per_hour_usd": 1.243584,
+  "run_id": "profile-20261018-v3",
+  "scenarios": [
+    {
+      "batch_statistic": "p10",
+      "checkpoint_seconds": 264.66555449999987,
+      "contingency_multiplier": 1.0,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 16.68600589531601,
+      "scenario": "low",
+      "startup_seconds": 31.8864024349999,
+      "total_hours_with_contingency": 13.417674958278662,
+      "training_seconds": 43404.866459999175,
+      "validation_seconds": 1622.2182277440045
+    },
+    {
+      "batch_statistic": "mean",
+      "checkpoint_seconds": 264.66555449999987,
+      "contingency_multiplier": 1.15,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 19.537100217942527,
+      "scenario": "central",
+      "startup_seconds": 31.8864024349999,
+      "total_hours_with_contingency": 15.71031809507241,
+      "training_seconds": 44217.40114858288,
+      "validation_seconds": 1686.1799000185792
+    },
+    {
+      "batch_statistic": "p90",
+      "checkpoint_seconds": 264.66555449999987,
+      "contingency_multiplier": 1.3,
+      "evaluation_seconds": 2979.993205125,
+      "requested_resource_cost_usd": 22.211289513392146,
+      "scenario": "high",
+      "startup_seconds": 31.8864024349999,
+      "total_hours_with_contingency": 17.860707047848916,
+      "training_seconds": 44470.675086528,
+      "validation_seconds": 1713.1992685320797
+    }
+  ],
+  "startup_assumption": "Command residual plus positive excess of excluded warmup latencies over steady means; excludes Modal image build and function initialization.",
+  "total_training_updates": 160320,
+  "train_batches_per_epoch": 1336,
+  "train_samples": 85466,
+  "validation_batches_per_epoch": 149,
+  "validation_samples": 9496
+}

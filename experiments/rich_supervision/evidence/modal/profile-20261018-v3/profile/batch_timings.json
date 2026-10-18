@@ -1,0 +1,5150 @@
+{
+  "blocks": [
+    {
+      "batches": 128,
+      "elapsed_seconds": 40.210262805,
+      "epoch": 1,
+      "mode": "train"
+    },
+    {
+      "batches": 128,
+      "elapsed_seconds": 13.169783319000004,
+      "epoch": 1,
+      "mode": "validation"
+    },
+    {
+      "batches": 128,
+      "elapsed_seconds": 35.74787132200001,
+      "epoch": 2,
+      "mode": "train"
+    },
+    {
+      "batches": 128,
+      "elapsed_seconds": 12.260170822999996,
+      "epoch": 2,
+      "mode": "validation"
+    }
+  ],
+  "records": [
+    {
+      "batch_index": 0,
+      "batch_size": 64,
+      "compute_seconds": 4.281226220000001,
+      "data_wait_seconds": 0.6132534720000002,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 4.894479692000001
+    },
+    {
+      "batch_index": 1,
+      "batch_size": 64,
+      "compute_seconds": 0.2806469230000026,
+      "data_wait_seconds": 0.00022774700000027792,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2808746700000029
+    },
+    {
+      "batch_index": 2,
+      "batch_size": 64,
+      "compute_seconds": 0.2712542280000001,
+      "data_wait_seconds": 0.00019610100000022612,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2714503290000003
+    },
+    {
+      "batch_index": 3,
+      "batch_size": 64,
+      "compute_seconds": 0.26926512500000044,
+      "data_wait_seconds": 0.001930512000001272,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2711956370000017
+    },
+    {
+      "batch_index": 4,
+      "batch_size": 64,
+      "compute_seconds": 0.2683114549999992,
+      "data_wait_seconds": 0.00021326399999921364,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2685247189999984
+    },
+    {
+      "batch_index": 5,
+      "batch_size": 64,
+      "compute_seconds": 0.2687239549999987,
+      "data_wait_seconds": 0.00041594900000063717,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2691399039999993
+    },
+    {
+      "batch_index": 6,
+      "batch_size": 64,
+      "compute_seconds": 0.26692581799999715,
+      "data_wait_seconds": 0.0001631660000001034,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26708898399999725
+    },
+    {
+      "batch_index": 7,
+      "batch_size": 64,
+      "compute_seconds": 0.27053207800000223,
+      "data_wait_seconds": 0.0002364449999987528,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.270768523000001
+    },
+    {
+      "batch_index": 8,
+      "batch_size": 64,
+      "compute_seconds": 0.2671955739999987,
+      "data_wait_seconds": 0.00016880799999796636,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2673643819999967
+    },
+    {
+      "batch_index": 9,
+      "batch_size": 64,
+      "compute_seconds": 0.26652792199999453,
+      "data_wait_seconds": 0.00017574399999631396,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26670366599999085
+    },
+    {
+      "batch_index": 10,
+      "batch_size": 64,
+      "compute_seconds": 0.27150785500000296,
+      "data_wait_seconds": 0.00036979699999761806,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2718776520000006
+    },
+    {
+      "batch_index": 11,
+      "batch_size": 64,
+      "compute_seconds": 0.2676285390000004,
+      "data_wait_seconds": 0.00016219199999767397,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26779073099999806
+    },
+    {
+      "batch_index": 12,
+      "batch_size": 64,
+      "compute_seconds": 0.2739233039999931,
+      "data_wait_seconds": 0.00040997899999695164,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27433328299999005
+    },
+    {
+      "batch_index": 13,
+      "batch_size": 64,
+      "compute_seconds": 0.268253676999997,
+      "data_wait_seconds": 0.00018317300000347814,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2684368500000005
+    },
+    {
+      "batch_index": 14,
+      "batch_size": 64,
+      "compute_seconds": 0.2666326370000007,
+      "data_wait_seconds": 0.000751903999997694,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2673845409999984
+    },
+    {
+      "batch_index": 15,
+      "batch_size": 64,
+      "compute_seconds": 0.269141335999997,
+      "data_wait_seconds": 0.0010656529999977238,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27020698899999473
+    },
+    {
+      "batch_index": 16,
+      "batch_size": 64,
+      "compute_seconds": 0.26880156499999686,
+      "data_wait_seconds": 0.00019333099999840897,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26899489599999526
+    },
+    {
+      "batch_index": 17,
+      "batch_size": 64,
+      "compute_seconds": 0.3277036929999966,
+      "data_wait_seconds": 0.00020379899999767304,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.32790749199999425
+    },
+    {
+      "batch_index": 18,
+      "batch_size": 64,
+      "compute_seconds": 0.272828533000002,
+      "data_wait_seconds": 0.00016905999999750065,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2729975929999995
+    },
+    {
+      "batch_index": 19,
+      "batch_size": 64,
+      "compute_seconds": 0.2701215360000049,
+      "data_wait_seconds": 0.0001843009999973333,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2703058370000022
+    },
+    {
+      "batch_index": 20,
+      "batch_size": 64,
+      "compute_seconds": 0.2685388660000001,
+      "data_wait_seconds": 0.00018187499999555712,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26872074099999566
+    },
+    {
+      "batch_index": 21,
+      "batch_size": 64,
+      "compute_seconds": 0.27089149499999365,
+      "data_wait_seconds": 0.00018119599999977254,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2710726909999934
+    },
+    {
+      "batch_index": 22,
+      "batch_size": 64,
+      "compute_seconds": 0.2709520310000002,
+      "data_wait_seconds": 0.0001970470000003388,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27114907800000054
+    },
+    {
+      "batch_index": 23,
+      "batch_size": 64,
+      "compute_seconds": 0.2729721959999978,
+      "data_wait_seconds": 0.00020801199999453956,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2731802079999923
+    },
+    {
+      "batch_index": 24,
+      "batch_size": 64,
+      "compute_seconds": 0.26967680500000313,
+      "data_wait_seconds": 0.00020062599999448594,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2698774309999976
+    },
+    {
+      "batch_index": 25,
+      "batch_size": 64,
+      "compute_seconds": 0.2731155099999967,
+      "data_wait_seconds": 0.00042892100000102573,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2735444309999977
+    },
+    {
+      "batch_index": 26,
+      "batch_size": 64,
+      "compute_seconds": 0.2711614549999979,
+      "data_wait_seconds": 0.00019535700000261613,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2713568120000005
+    },
+    {
+      "batch_index": 27,
+      "batch_size": 64,
+      "compute_seconds": 0.27122023199999745,
+      "data_wait_seconds": 0.00017048000000130514,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27139071199999876
+    },
+    {
+      "batch_index": 28,
+      "batch_size": 64,
+      "compute_seconds": 0.273863433999999,
+      "data_wait_seconds": 0.00018473199999391454,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27404816599999293
+    },
+    {
+      "batch_index": 29,
+      "batch_size": 64,
+      "compute_seconds": 0.271119388999999,
+      "data_wait_seconds": 0.000504782999996678,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27162417199999567
+    },
+    {
+      "batch_index": 30,
+      "batch_size": 64,
+      "compute_seconds": 0.2679608139999985,
+      "data_wait_seconds": 0.00020593400000024076,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26816674799999873
+    },
+    {
+      "batch_index": 31,
+      "batch_size": 64,
+      "compute_seconds": 0.2709890659999985,
+      "data_wait_seconds": 0.00020954200000034007,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27119860799999884
+    },
+    {
+      "batch_index": 32,
+      "batch_size": 64,
+      "compute_seconds": 0.2681030170000014,
+      "data_wait_seconds": 0.000327270000006763,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26843028700000815
+    },
+    {
+      "batch_index": 33,
+      "batch_size": 64,
+      "compute_seconds": 0.27310467899999935,
+      "data_wait_seconds": 0.0003706390000033366,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2734753180000027
+    },
+    {
+      "batch_index": 34,
+      "batch_size": 64,
+      "compute_seconds": 0.2739941049999999,
+      "data_wait_seconds": 0.00018252400000307034,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27417662900000295
+    },
+    {
+      "batch_index": 35,
+      "batch_size": 64,
+      "compute_seconds": 0.2740479599999972,
+      "data_wait_seconds": 0.00021549400000253627,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27426345399999974
+    },
+    {
+      "batch_index": 36,
+      "batch_size": 64,
+      "compute_seconds": 0.3302757060000019,
+      "data_wait_seconds": 0.00026754399999617817,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.33054324999999807
+    },
+    {
+      "batch_index": 37,
+      "batch_size": 64,
+      "compute_seconds": 0.26862209400000125,
+      "data_wait_seconds": 0.00017710699999895496,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2687992010000002
+    },
+    {
+      "batch_index": 38,
+      "batch_size": 64,
+      "compute_seconds": 0.27049907999999334,
+      "data_wait_seconds": 0.00019464900000087937,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2706937289999942
+    },
+    {
+      "batch_index": 39,
+      "batch_size": 64,
+      "compute_seconds": 0.2711974659999967,
+      "data_wait_seconds": 0.00039212499999763395,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27158959099999436
+    },
+    {
+      "batch_index": 40,
+      "batch_size": 64,
+      "compute_seconds": 0.27451517799999436,
+      "data_wait_seconds": 0.0001822389999972529,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2746974169999916
+    },
+    {
+      "batch_index": 41,
+      "batch_size": 64,
+      "compute_seconds": 0.2742452629999974,
+      "data_wait_seconds": 0.00037621799999953964,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27462148099999695
+    },
+    {
+      "batch_index": 42,
+      "batch_size": 64,
+      "compute_seconds": 0.2721680750000033,
+      "data_wait_seconds": 0.0001882900000040877,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27235636500000737
+    },
+    {
+      "batch_index": 43,
+      "batch_size": 64,
+      "compute_seconds": 0.2704027879999984,
+      "data_wait_seconds": 0.00016452999999927442,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27056731799999767
+    },
+    {
+      "batch_index": 44,
+      "batch_size": 64,
+      "compute_seconds": 0.2756410379999963,
+      "data_wait_seconds": 0.0001641149999969116,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2758051529999932
+    },
+    {
+      "batch_index": 45,
+      "batch_size": 64,
+      "compute_seconds": 0.27041505500000085,
+      "data_wait_seconds": 0.00021413300000006075,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2706291880000009
+    },
+    {
+      "batch_index": 46,
+      "batch_size": 64,
+      "compute_seconds": 0.2711057499999967,
+      "data_wait_seconds": 0.0001989289999997368,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27130467899999644
+    },
+    {
+      "batch_index": 47,
+      "batch_size": 64,
+      "compute_seconds": 0.27729460100000125,
+      "data_wait_seconds": 0.0001735700000011775,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27746817100000243
+    },
+    {
+      "batch_index": 48,
+      "batch_size": 64,
+      "compute_seconds": 0.27488886600000484,
+      "data_wait_seconds": 0.00018489400000021305,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27507376000000505
+    },
+    {
+      "batch_index": 49,
+      "batch_size": 64,
+      "compute_seconds": 0.2758271749999963,
+      "data_wait_seconds": 0.0003921480000030897,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2762193229999994
+    },
+    {
+      "batch_index": 50,
+      "batch_size": 64,
+      "compute_seconds": 0.27251860000000505,
+      "data_wait_seconds": 0.00017830299999843646,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2726969030000035
+    },
+    {
+      "batch_index": 51,
+      "batch_size": 64,
+      "compute_seconds": 0.27551592199999675,
+      "data_wait_seconds": 0.00016548600000021452,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27568140799999696
+    },
+    {
+      "batch_index": 52,
+      "batch_size": 64,
+      "compute_seconds": 0.26985494800000254,
+      "data_wait_seconds": 0.0001621129999946902,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2700170609999972
+    },
+    {
+      "batch_index": 53,
+      "batch_size": 64,
+      "compute_seconds": 0.2702219990000003,
+      "data_wait_seconds": 0.00018222300000303449,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27040422200000336
+    },
+    {
+      "batch_index": 54,
+      "batch_size": 64,
+      "compute_seconds": 0.2758726190000047,
+      "data_wait_seconds": 0.0003228839999991351,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27619550300000384
+    },
+    {
+      "batch_index": 55,
+      "batch_size": 64,
+      "compute_seconds": 0.30810859600000384,
+      "data_wait_seconds": 0.00017543099999528522,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.30828402699999913
+    },
+    {
+      "batch_index": 56,
+      "batch_size": 64,
+      "compute_seconds": 0.272154454999999,
+      "data_wait_seconds": 0.00016284299999824725,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27231729799999727
+    },
+    {
+      "batch_index": 57,
+      "batch_size": 64,
+      "compute_seconds": 0.27500527499999805,
+      "data_wait_seconds": 0.0001893190000004097,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27519459399999846
+    },
+    {
+      "batch_index": 58,
+      "batch_size": 64,
+      "compute_seconds": 0.2699729529999999,
+      "data_wait_seconds": 0.0002027449999957298,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27017569799999563
+    },
+    {
+      "batch_index": 59,
+      "batch_size": 64,
+      "compute_seconds": 0.27627262400000063,
+      "data_wait_seconds": 0.00020771900000227106,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2764803430000029
+    },
+    {
+      "batch_index": 60,
+      "batch_size": 64,
+      "compute_seconds": 0.2750618199999977,
+      "data_wait_seconds": 0.00018147000000112712,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2752432899999988
+    },
+    {
+      "batch_index": 61,
+      "batch_size": 64,
+      "compute_seconds": 0.2721137900000059,
+      "data_wait_seconds": 0.00039991199999889204,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2725137020000048
+    },
+    {
+      "batch_index": 62,
+      "batch_size": 64,
+      "compute_seconds": 0.2689952770000019,
+      "data_wait_seconds": 0.00018043699999736873,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2691757139999993
+    },
+    {
+      "batch_index": 63,
+      "batch_size": 64,
+      "compute_seconds": 0.2741969989999973,
+      "data_wait_seconds": 0.00017795800000186546,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27437495699999914
+    },
+    {
+      "batch_index": 64,
+      "batch_size": 64,
+      "compute_seconds": 0.27416646600000405,
+      "data_wait_seconds": 0.0001920450000056917,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27435851100000974
+    },
+    {
+      "batch_index": 65,
+      "batch_size": 64,
+      "compute_seconds": 0.2761211810000006,
+      "data_wait_seconds": 0.0001601129999997397,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27628129400000034
+    },
+    {
+      "batch_index": 66,
+      "batch_size": 64,
+      "compute_seconds": 0.2755054610000016,
+      "data_wait_seconds": 0.00018894400000135647,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.275694405000003
+    },
+    {
+      "batch_index": 67,
+      "batch_size": 64,
+      "compute_seconds": 0.2769114760000022,
+      "data_wait_seconds": 0.0001820160000036708,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2770934920000059
+    },
+    {
+      "batch_index": 68,
+      "batch_size": 64,
+      "compute_seconds": 0.27595506099999767,
+      "data_wait_seconds": 0.00017159300000457733,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27612665400000225
+    },
+    {
+      "batch_index": 69,
+      "batch_size": 64,
+      "compute_seconds": 0.27533765100000096,
+      "data_wait_seconds": 0.00019049400000170635,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27552814500000267
+    },
+    {
+      "batch_index": 70,
+      "batch_size": 64,
+      "compute_seconds": 0.27302646799999764,
+      "data_wait_seconds": 0.0001778019999960634,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2732042699999937
+    },
+    {
+      "batch_index": 71,
+      "batch_size": 64,
+      "compute_seconds": 0.2763037670000017,
+      "data_wait_seconds": 0.0001812870000037492,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27648505400000545
+    },
+    {
+      "batch_index": 72,
+      "batch_size": 64,
+      "compute_seconds": 0.2767870499999958,
+      "data_wait_seconds": 0.0001874910000054797,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2769745410000013
+    },
+    {
+      "batch_index": 73,
+      "batch_size": 64,
+      "compute_seconds": 0.273314108000001,
+      "data_wait_seconds": 0.00018247499999546335,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27349658299999646
+    },
+    {
+      "batch_index": 74,
+      "batch_size": 64,
+      "compute_seconds": 0.3051407429999955,
+      "data_wait_seconds": 0.00017762299999901643,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.3053183659999945
+    },
+    {
+      "batch_index": 75,
+      "batch_size": 64,
+      "compute_seconds": 0.276859647000002,
+      "data_wait_seconds": 0.0001918880000033596,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27705153500000534
+    },
+    {
+      "batch_index": 76,
+      "batch_size": 64,
+      "compute_seconds": 0.27066473400000035,
+      "data_wait_seconds": 0.0001906020000035369,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2708553360000039
+    },
+    {
+      "batch_index": 77,
+      "batch_size": 64,
+      "compute_seconds": 0.27294311600000043,
+      "data_wait_seconds": 0.0003663749999986976,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2733094909999991
+    },
+    {
+      "batch_index": 78,
+      "batch_size": 64,
+      "compute_seconds": 0.27669646499999345,
+      "data_wait_seconds": 0.0003702620000041179,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27706672699999757
+    },
+    {
+      "batch_index": 79,
+      "batch_size": 64,
+      "compute_seconds": 0.27552795799999785,
+      "data_wait_seconds": 0.0004166019999942705,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2759445599999921
+    },
+    {
+      "batch_index": 80,
+      "batch_size": 64,
+      "compute_seconds": 0.2707345310000022,
+      "data_wait_seconds": 0.00017974400000042579,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27091427500000265
+    },
+    {
+      "batch_index": 81,
+      "batch_size": 64,
+      "compute_seconds": 0.2738367119999978,
+      "data_wait_seconds": 0.0001993360000014377,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27403604799999925
+    },
+    {
+      "batch_index": 82,
+      "batch_size": 64,
+      "compute_seconds": 0.276378317999999,
+      "data_wait_seconds": 0.00019774999999810916,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2765760679999971
+    },
+    {
+      "batch_index": 83,
+      "batch_size": 64,
+      "compute_seconds": 0.2750474650000001,
+      "data_wait_seconds": 0.0001906399999995756,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2752381049999997
+    },
+    {
+      "batch_index": 84,
+      "batch_size": 64,
+      "compute_seconds": 0.27366081699999967,
+      "data_wait_seconds": 0.00017834999999877255,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27383916699999844
+    },
+    {
+      "batch_index": 85,
+      "batch_size": 64,
+      "compute_seconds": 0.2707882650000002,
+      "data_wait_seconds": 0.00019560900000215042,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27098387400000234
+    },
+    {
+      "batch_index": 86,
+      "batch_size": 64,
+      "compute_seconds": 0.27304069499999883,
+      "data_wait_seconds": 0.00017800299999493063,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27321869799999376
+    },
+    {
+      "batch_index": 87,
+      "batch_size": 64,
+      "compute_seconds": 0.27378685000000047,
+      "data_wait_seconds": 0.00017341199999520995,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2739602619999957
+    },
+    {
+      "batch_index": 88,
+      "batch_size": 64,
+      "compute_seconds": 0.2723552680000054,
+      "data_wait_seconds": 0.00043553799999784815,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27279080600000327
+    },
+    {
+      "batch_index": 89,
+      "batch_size": 64,
+      "compute_seconds": 0.2735340560000026,
+      "data_wait_seconds": 0.0003377150000005713,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27387177100000315
+    },
+    {
+      "batch_index": 90,
+      "batch_size": 64,
+      "compute_seconds": 0.2737944920000004,
+      "data_wait_seconds": 0.0001844459999986725,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27397893799999906
+    },
+    {
+      "batch_index": 91,
+      "batch_size": 64,
+      "compute_seconds": 0.27122559300000404,
+      "data_wait_seconds": 0.000416368999999861,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2716419620000039
+    },
+    {
+      "batch_index": 92,
+      "batch_size": 64,
+      "compute_seconds": 0.2721127559999985,
+      "data_wait_seconds": 0.00018069400000086944,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2722934499999994
+    },
+    {
+      "batch_index": 93,
+      "batch_size": 64,
+      "compute_seconds": 0.2743995780000006,
+      "data_wait_seconds": 0.00016764600000129803,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2745672240000019
+    },
+    {
+      "batch_index": 94,
+      "batch_size": 64,
+      "compute_seconds": 0.2687120550000017,
+      "data_wait_seconds": 0.00025511699999469784,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2689671719999964
+    },
+    {
+      "batch_index": 95,
+      "batch_size": 64,
+      "compute_seconds": 0.27630156200000044,
+      "data_wait_seconds": 0.0001798149999956422,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2764813769999961
+    },
+    {
+      "batch_index": 96,
+      "batch_size": 64,
+      "compute_seconds": 0.2757289619999952,
+      "data_wait_seconds": 0.00018388299999827495,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27591284499999347
+    },
+    {
+      "batch_index": 97,
+      "batch_size": 64,
+      "compute_seconds": 0.2706479559999977,
+      "data_wait_seconds": 0.00019646799999861742,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2708444239999963
+    },
+    {
+      "batch_index": 98,
+      "batch_size": 64,
+      "compute_seconds": 0.27466079900000295,
+      "data_wait_seconds": 0.00017095199999772603,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2748317510000007
+    },
+    {
+      "batch_index": 99,
+      "batch_size": 64,
+      "compute_seconds": 0.277841942000002,
+      "data_wait_seconds": 0.00018565700000294783,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27802759900000495
+    },
+    {
+      "batch_index": 100,
+      "batch_size": 64,
+      "compute_seconds": 0.27860264600000306,
+      "data_wait_seconds": 0.00022883199999768067,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27883147800000074
+    },
+    {
+      "batch_index": 101,
+      "batch_size": 64,
+      "compute_seconds": 0.2765273690000001,
+      "data_wait_seconds": 0.00015360200000458235,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27668097100000466
+    },
+    {
+      "batch_index": 102,
+      "batch_size": 64,
+      "compute_seconds": 0.2822860349999985,
+      "data_wait_seconds": 0.00017602999999866142,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.28246206499999715
+    },
+    {
+      "batch_index": 103,
+      "batch_size": 64,
+      "compute_seconds": 0.2764434520000023,
+      "data_wait_seconds": 0.00019460800000103973,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27663806000000335
+    },
+    {
+      "batch_index": 104,
+      "batch_size": 64,
+      "compute_seconds": 0.27647715900000236,
+      "data_wait_seconds": 0.0003723399999984167,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2768494990000008
+    },
+    {
+      "batch_index": 105,
+      "batch_size": 64,
+      "compute_seconds": 0.2718687130000035,
+      "data_wait_seconds": 0.00015100099999898475,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27201971400000247
+    },
+    {
+      "batch_index": 106,
+      "batch_size": 64,
+      "compute_seconds": 0.2721750139999983,
+      "data_wait_seconds": 0.00015020499999707226,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2723252189999954
+    },
+    {
+      "batch_index": 107,
+      "batch_size": 64,
+      "compute_seconds": 0.277156877000003,
+      "data_wait_seconds": 0.0001915669999945635,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2773484439999976
+    },
+    {
+      "batch_index": 108,
+      "batch_size": 64,
+      "compute_seconds": 0.27525148400000177,
+      "data_wait_seconds": 0.00020150600000334862,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2754529900000051
+    },
+    {
+      "batch_index": 109,
+      "batch_size": 64,
+      "compute_seconds": 0.2729346260000014,
+      "data_wait_seconds": 0.0001778390000026775,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2731124650000041
+    },
+    {
+      "batch_index": 110,
+      "batch_size": 64,
+      "compute_seconds": 0.26973176499999596,
+      "data_wait_seconds": 0.00018226699999956963,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26991403199999553
+    },
+    {
+      "batch_index": 111,
+      "batch_size": 64,
+      "compute_seconds": 0.2746879210000017,
+      "data_wait_seconds": 0.00017031200000161562,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27485823300000334
+    },
+    {
+      "batch_index": 112,
+      "batch_size": 64,
+      "compute_seconds": 0.2728060350000021,
+      "data_wait_seconds": 0.00015605100000470884,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2729620860000068
+    },
+    {
+      "batch_index": 113,
+      "batch_size": 64,
+      "compute_seconds": 0.27574360399999875,
+      "data_wait_seconds": 0.00016135399999939182,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27590495799999815
+    },
+    {
+      "batch_index": 114,
+      "batch_size": 64,
+      "compute_seconds": 0.27446819099999686,
+      "data_wait_seconds": 0.0001839589999974578,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2746521499999943
+    },
+    {
+      "batch_index": 115,
+      "batch_size": 64,
+      "compute_seconds": 0.27719785500000427,
+      "data_wait_seconds": 0.0002055909999967298,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.277403446000001
+    },
+    {
+      "batch_index": 116,
+      "batch_size": 64,
+      "compute_seconds": 0.27296644199999776,
+      "data_wait_seconds": 0.00017957699999726628,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.273146018999995
+    },
+    {
+      "batch_index": 117,
+      "batch_size": 64,
+      "compute_seconds": 0.2729581010000004,
+      "data_wait_seconds": 0.0001700219999989372,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27312812299999933
+    },
+    {
+      "batch_index": 118,
+      "batch_size": 64,
+      "compute_seconds": 0.27521955899999995,
+      "data_wait_seconds": 0.00017813099999841597,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27539768999999836
+    },
+    {
+      "batch_index": 119,
+      "batch_size": 64,
+      "compute_seconds": 0.2746712140000014,
+      "data_wait_seconds": 0.00017741399999948726,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27484862800000087
+    },
+    {
+      "batch_index": 120,
+      "batch_size": 64,
+      "compute_seconds": 0.2686115410000056,
+      "data_wait_seconds": 0.0002587729999987687,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2688703140000044
+    },
+    {
+      "batch_index": 121,
+      "batch_size": 64,
+      "compute_seconds": 0.26855992899999137,
+      "data_wait_seconds": 0.000112727999990625,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.268672656999982
+    },
+    {
+      "batch_index": 122,
+      "batch_size": 64,
+      "compute_seconds": 0.26818797100000324,
+      "data_wait_seconds": 0.00010805499999833046,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2682960260000016
+    },
+    {
+      "batch_index": 123,
+      "batch_size": 64,
+      "compute_seconds": 0.27139625399999545,
+      "data_wait_seconds": 0.00011832700000979912,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27151458100000525
+    },
+    {
+      "batch_index": 124,
+      "batch_size": 64,
+      "compute_seconds": 0.26769250299999214,
+      "data_wait_seconds": 0.00011985999999808428,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26781236299999023
+    },
+    {
+      "batch_index": 125,
+      "batch_size": 64,
+      "compute_seconds": 0.2722288389999932,
+      "data_wait_seconds": 0.00011718900000801113,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2723460280000012
+    },
+    {
+      "batch_index": 126,
+      "batch_size": 64,
+      "compute_seconds": 0.2715905499999991,
+      "data_wait_seconds": 0.00011268599999425533,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27170323599999335
+    },
+    {
+      "batch_index": 127,
+      "batch_size": 64,
+      "compute_seconds": 0.26793196100000216,
+      "data_wait_seconds": 0.00011249199999951998,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2680444530000017
+    },
+    {
+      "batch_index": 0,
+      "batch_size": 64,
+      "compute_seconds": 0.28749191599999335,
+      "data_wait_seconds": 0.4892260740000012,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.7767179899999945
+    },
+    {
+      "batch_index": 1,
+      "batch_size": 64,
+      "compute_seconds": 0.0940292960000022,
+      "data_wait_seconds": 0.0010191359999964789,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09504843199999868
+    },
+    {
+      "batch_index": 2,
+      "batch_size": 64,
+      "compute_seconds": 0.09427603500000714,
+      "data_wait_seconds": 0.0009138799999988123,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09518991500000595
+    },
+    {
+      "batch_index": 3,
+      "batch_size": 64,
+      "compute_seconds": 0.0892617869999981,
+      "data_wait_seconds": 0.0002801509999983409,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08954193799999643
+    },
+    {
+      "batch_index": 4,
+      "batch_size": 64,
+      "compute_seconds": 0.08953620900000203,
+      "data_wait_seconds": 0.00024514999999780684,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08978135899999984
+    },
+    {
+      "batch_index": 5,
+      "batch_size": 64,
+      "compute_seconds": 0.09552066099999479,
+      "data_wait_seconds": 0.000192702999996186,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09571336399999097
+    },
+    {
+      "batch_index": 6,
+      "batch_size": 64,
+      "compute_seconds": 0.09280921900000294,
+      "data_wait_seconds": 0.0002294989999995778,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09303871800000252
+    },
+    {
+      "batch_index": 7,
+      "batch_size": 64,
+      "compute_seconds": 0.08925893400000007,
+      "data_wait_seconds": 0.0019125700000017787,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09117150400000185
+    },
+    {
+      "batch_index": 8,
+      "batch_size": 64,
+      "compute_seconds": 0.08945016900000269,
+      "data_wait_seconds": 0.00024901499999430143,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08969918399999699
+    },
+    {
+      "batch_index": 9,
+      "batch_size": 64,
+      "compute_seconds": 0.0954175649999911,
+      "data_wait_seconds": 0.00023505800000123145,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09565262299999233
+    },
+    {
+      "batch_index": 10,
+      "batch_size": 64,
+      "compute_seconds": 0.0903563370000029,
+      "data_wait_seconds": 0.00023525699999993321,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09059159400000283
+    },
+    {
+      "batch_index": 11,
+      "batch_size": 64,
+      "compute_seconds": 0.08915973599999916,
+      "data_wait_seconds": 0.00022837499999184274,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.089388110999991
+    },
+    {
+      "batch_index": 12,
+      "batch_size": 64,
+      "compute_seconds": 0.09006364200000405,
+      "data_wait_seconds": 0.00023017500001287772,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09029381700001693
+    },
+    {
+      "batch_index": 13,
+      "batch_size": 64,
+      "compute_seconds": 0.09445963100000654,
+      "data_wait_seconds": 0.00021721999999613217,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09467685100000267
+    },
+    {
+      "batch_index": 14,
+      "batch_size": 64,
+      "compute_seconds": 0.090134515999992,
+      "data_wait_seconds": 0.0005389729999905057,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09067348899998251
+    },
+    {
+      "batch_index": 15,
+      "batch_size": 64,
+      "compute_seconds": 0.08928481300000612,
+      "data_wait_seconds": 0.00025351899999748184,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0895383320000036
+    },
+    {
+      "batch_index": 16,
+      "batch_size": 64,
+      "compute_seconds": 0.09101644400000453,
+      "data_wait_seconds": 0.0002062020000010989,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09122264600000562
+    },
+    {
+      "batch_index": 17,
+      "batch_size": 64,
+      "compute_seconds": 0.09025985200000264,
+      "data_wait_seconds": 0.0002712249999916594,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0905310769999943
+    },
+    {
+      "batch_index": 18,
+      "batch_size": 64,
+      "compute_seconds": 0.08886845899999685,
+      "data_wait_seconds": 0.00024731400000632675,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08911577300000317
+    },
+    {
+      "batch_index": 19,
+      "batch_size": 64,
+      "compute_seconds": 0.09603017799999236,
+      "data_wait_seconds": 0.00022085599999854821,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09625103399999091
+    },
+    {
+      "batch_index": 20,
+      "batch_size": 64,
+      "compute_seconds": 0.08975218599999835,
+      "data_wait_seconds": 0.0016011059999954114,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09135329199999376
+    },
+    {
+      "batch_index": 21,
+      "batch_size": 64,
+      "compute_seconds": 0.09103724599999907,
+      "data_wait_seconds": 0.00023442100000181654,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09127166700000089
+    },
+    {
+      "batch_index": 22,
+      "batch_size": 64,
+      "compute_seconds": 0.09032400499999937,
+      "data_wait_seconds": 0.0010152389999973366,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09133924399999671
+    },
+    {
+      "batch_index": 23,
+      "batch_size": 64,
+      "compute_seconds": 0.09019316100000196,
+      "data_wait_seconds": 0.00025802000000396674,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09045118100000593
+    },
+    {
+      "batch_index": 24,
+      "batch_size": 64,
+      "compute_seconds": 0.09049510900000257,
+      "data_wait_seconds": 0.0002557079999974121,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09075081699999998
+    },
+    {
+      "batch_index": 25,
+      "batch_size": 64,
+      "compute_seconds": 0.08956929900000432,
+      "data_wait_seconds": 0.00033987200001206475,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08990917100001639
+    },
+    {
+      "batch_index": 26,
+      "batch_size": 64,
+      "compute_seconds": 0.09452743200000668,
+      "data_wait_seconds": 0.00023964300000045569,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09476707500000714
+    },
+    {
+      "batch_index": 27,
+      "batch_size": 64,
+      "compute_seconds": 0.08957065900000316,
+      "data_wait_seconds": 0.00024657599999500235,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08981723499999816
+    },
+    {
+      "batch_index": 28,
+      "batch_size": 64,
+      "compute_seconds": 0.08900712800000576,
+      "data_wait_seconds": 0.0003597589999912998,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08936688699999706
+    },
+    {
+      "batch_index": 29,
+      "batch_size": 64,
+      "compute_seconds": 0.0904627970000007,
+      "data_wait_seconds": 0.00018777100000022529,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09065056800000093
+    },
+    {
+      "batch_index": 30,
+      "batch_size": 64,
+      "compute_seconds": 0.09139640099999724,
+      "data_wait_seconds": 0.00025589000000536544,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0916522910000026
+    },
+    {
+      "batch_index": 31,
+      "batch_size": 64,
+      "compute_seconds": 0.09241137799999422,
+      "data_wait_seconds": 0.0002396510000011176,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09265102899999533
+    },
+    {
+      "batch_index": 32,
+      "batch_size": 64,
+      "compute_seconds": 0.08905672400000242,
+      "data_wait_seconds": 0.0003760199999902625,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08943274399999268
+    },
+    {
+      "batch_index": 33,
+      "batch_size": 64,
+      "compute_seconds": 0.09504076999999711,
+      "data_wait_seconds": 0.00022490299998878527,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0952656729999859
+    },
+    {
+      "batch_index": 34,
+      "batch_size": 64,
+      "compute_seconds": 0.09119913700000382,
+      "data_wait_seconds": 0.0003123520000087865,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0915114890000126
+    },
+    {
+      "batch_index": 35,
+      "batch_size": 64,
+      "compute_seconds": 0.0907541469999984,
+      "data_wait_seconds": 0.0002897220000050993,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0910438690000035
+    },
+    {
+      "batch_index": 36,
+      "batch_size": 64,
+      "compute_seconds": 0.09295812899999589,
+      "data_wait_seconds": 0.000560435000011239,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09351856400000713
+    },
+    {
+      "batch_index": 37,
+      "batch_size": 64,
+      "compute_seconds": 0.08977181699999903,
+      "data_wait_seconds": 0.0004143860000027644,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0901862030000018
+    },
+    {
+      "batch_index": 38,
+      "batch_size": 64,
+      "compute_seconds": 0.09169742299999939,
+      "data_wait_seconds": 0.0002550829999989901,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09195250599999838
+    },
+    {
+      "batch_index": 39,
+      "batch_size": 64,
+      "compute_seconds": 0.09114877099999319,
+      "data_wait_seconds": 0.00027659900000287507,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09142536999999606
+    },
+    {
+      "batch_index": 40,
+      "batch_size": 64,
+      "compute_seconds": 0.09058567000001005,
+      "data_wait_seconds": 0.00029320600000914965,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0908788760000192
+    },
+    {
+      "batch_index": 41,
+      "batch_size": 64,
+      "compute_seconds": 0.0916648989999942,
+      "data_wait_seconds": 0.00024766100000306324,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09191255999999726
+    },
+    {
+      "batch_index": 42,
+      "batch_size": 64,
+      "compute_seconds": 0.09130606399999408,
+      "data_wait_seconds": 0.0003511749999915992,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09165723899998568
+    },
+    {
+      "batch_index": 43,
+      "batch_size": 64,
+      "compute_seconds": 0.09145898599999214,
+      "data_wait_seconds": 0.00027309099999683895,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09173207699998898
+    },
+    {
+      "batch_index": 44,
+      "batch_size": 64,
+      "compute_seconds": 0.0923688249999941,
+      "data_wait_seconds": 0.0002741850000091972,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0926430100000033
+    },
+    {
+      "batch_index": 45,
+      "batch_size": 64,
+      "compute_seconds": 0.0965401189999966,
+      "data_wait_seconds": 0.0002518249999923228,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09679194399998892
+    },
+    {
+      "batch_index": 46,
+      "batch_size": 64,
+      "compute_seconds": 0.09268885200000909,
+      "data_wait_seconds": 0.00023208100000715604,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09292093300001625
+    },
+    {
+      "batch_index": 47,
+      "batch_size": 64,
+      "compute_seconds": 0.09069956800000512,
+      "data_wait_seconds": 0.00033442800000216266,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09103399600000728
+    },
+    {
+      "batch_index": 48,
+      "batch_size": 64,
+      "compute_seconds": 0.090875656999998,
+      "data_wait_seconds": 0.0005572729999983039,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0914329299999963
+    },
+    {
+      "batch_index": 49,
+      "batch_size": 64,
+      "compute_seconds": 0.0909804120000075,
+      "data_wait_seconds": 0.0004280139999934818,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09140842600000099
+    },
+    {
+      "batch_index": 50,
+      "batch_size": 64,
+      "compute_seconds": 0.09146425699999838,
+      "data_wait_seconds": 0.00027460399999768015,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09173886099999606
+    },
+    {
+      "batch_index": 51,
+      "batch_size": 64,
+      "compute_seconds": 0.0910380579999952,
+      "data_wait_seconds": 0.00022583599999848047,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09126389399999368
+    },
+    {
+      "batch_index": 52,
+      "batch_size": 64,
+      "compute_seconds": 0.09079872100001296,
+      "data_wait_seconds": 0.00026562600000090697,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09106434700001387
+    },
+    {
+      "batch_index": 53,
+      "batch_size": 64,
+      "compute_seconds": 0.09073190600000203,
+      "data_wait_seconds": 0.0002622739999935675,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0909941799999956
+    },
+    {
+      "batch_index": 54,
+      "batch_size": 64,
+      "compute_seconds": 0.13634201200000007,
+      "data_wait_seconds": 0.0006397570000018504,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.13698176900000192
+    },
+    {
+      "batch_index": 55,
+      "batch_size": 64,
+      "compute_seconds": 0.1460199099999926,
+      "data_wait_seconds": 0.00024280700000645083,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.14626271699999904
+    },
+    {
+      "batch_index": 56,
+      "batch_size": 64,
+      "compute_seconds": 0.11638474200000815,
+      "data_wait_seconds": 0.00024732600000731964,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.11663206800001547
+    },
+    {
+      "batch_index": 57,
+      "batch_size": 64,
+      "compute_seconds": 0.09054161400000282,
+      "data_wait_seconds": 0.00025335200000142777,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09079496600000425
+    },
+    {
+      "batch_index": 58,
+      "batch_size": 64,
+      "compute_seconds": 0.09191703899999482,
+      "data_wait_seconds": 0.00027001400000870035,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09218705300000352
+    },
+    {
+      "batch_index": 59,
+      "batch_size": 64,
+      "compute_seconds": 0.09163496000000748,
+      "data_wait_seconds": 0.00025720600000056493,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09189216600000805
+    },
+    {
+      "batch_index": 60,
+      "batch_size": 64,
+      "compute_seconds": 0.0931926449999878,
+      "data_wait_seconds": 0.0002574399999986099,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09345008499998642
+    },
+    {
+      "batch_index": 61,
+      "batch_size": 64,
+      "compute_seconds": 0.09075203300000112,
+      "data_wait_seconds": 0.00032995799999469,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09108199099999581
+    },
+    {
+      "batch_index": 62,
+      "batch_size": 64,
+      "compute_seconds": 0.09303878000000054,
+      "data_wait_seconds": 0.00035270600000103514,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09339148600000158
+    },
+    {
+      "batch_index": 63,
+      "batch_size": 64,
+      "compute_seconds": 0.0903521479999938,
+      "data_wait_seconds": 0.00025873600000636543,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09061088400000017
+    },
+    {
+      "batch_index": 64,
+      "batch_size": 64,
+      "compute_seconds": 0.09175879299999679,
+      "data_wait_seconds": 0.0004858880000000454,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09224468099999683
+    },
+    {
+      "batch_index": 65,
+      "batch_size": 64,
+      "compute_seconds": 0.0909668430000039,
+      "data_wait_seconds": 0.00041101499999740554,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09137785800000131
+    },
+    {
+      "batch_index": 66,
+      "batch_size": 64,
+      "compute_seconds": 0.09258548400001132,
+      "data_wait_seconds": 0.0004491709999996374,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09303465500001096
+    },
+    {
+      "batch_index": 67,
+      "batch_size": 64,
+      "compute_seconds": 0.09130286900000328,
+      "data_wait_seconds": 0.0003727819999994608,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09167565100000274
+    },
+    {
+      "batch_index": 68,
+      "batch_size": 64,
+      "compute_seconds": 0.09156070199999533,
+      "data_wait_seconds": 0.00024858099999391925,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09180928299998925
+    },
+    {
+      "batch_index": 69,
+      "batch_size": 64,
+      "compute_seconds": 0.09106278699999848,
+      "data_wait_seconds": 0.00024592900000186546,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09130871600000035
+    },
+    {
+      "batch_index": 70,
+      "batch_size": 64,
+      "compute_seconds": 0.09392264500000636,
+      "data_wait_seconds": 0.00025859900000568814,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09418124400001204
+    },
+    {
+      "batch_index": 71,
+      "batch_size": 64,
+      "compute_seconds": 0.09181087599999671,
+      "data_wait_seconds": 0.00024288200000910365,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09205375800000581
+    },
+    {
+      "batch_index": 72,
+      "batch_size": 64,
+      "compute_seconds": 0.09072342000000333,
+      "data_wait_seconds": 0.0002390719999993962,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09096249200000273
+    },
+    {
+      "batch_index": 73,
+      "batch_size": 64,
+      "compute_seconds": 0.09178628700000502,
+      "data_wait_seconds": 0.001806939000005059,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09359322600001008
+    },
+    {
+      "batch_index": 74,
+      "batch_size": 64,
+      "compute_seconds": 0.09076134000000025,
+      "data_wait_seconds": 0.00026429900000835005,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0910256390000086
+    },
+    {
+      "batch_index": 75,
+      "batch_size": 64,
+      "compute_seconds": 0.09083679700000857,
+      "data_wait_seconds": 0.0002914330000010068,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09112823000000958
+    },
+    {
+      "batch_index": 76,
+      "batch_size": 64,
+      "compute_seconds": 0.09097606899999278,
+      "data_wait_seconds": 0.0003294050000022253,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.091305473999995
+    },
+    {
+      "batch_index": 77,
+      "batch_size": 64,
+      "compute_seconds": 0.09218145500000219,
+      "data_wait_seconds": 0.00022778800000367028,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09240924300000586
+    },
+    {
+      "batch_index": 78,
+      "batch_size": 64,
+      "compute_seconds": 0.09140015399999868,
+      "data_wait_seconds": 0.00024120300000163297,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09164135700000031
+    },
+    {
+      "batch_index": 79,
+      "batch_size": 64,
+      "compute_seconds": 0.09363577200001316,
+      "data_wait_seconds": 0.00025545399999771234,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09389122600001087
+    },
+    {
+      "batch_index": 80,
+      "batch_size": 64,
+      "compute_seconds": 0.09376261699999588,
+      "data_wait_seconds": 0.00024256000000377753,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09400517699999966
+    },
+    {
+      "batch_index": 81,
+      "batch_size": 64,
+      "compute_seconds": 0.09179217600001266,
+      "data_wait_seconds": 0.0002473910000020396,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0920395670000147
+    },
+    {
+      "batch_index": 82,
+      "batch_size": 64,
+      "compute_seconds": 0.09172721099999137,
+      "data_wait_seconds": 0.0007320060000068906,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09245921699999826
+    },
+    {
+      "batch_index": 83,
+      "batch_size": 64,
+      "compute_seconds": 0.09126107800000227,
+      "data_wait_seconds": 0.00024479200000371293,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09150587000000598
+    },
+    {
+      "batch_index": 84,
+      "batch_size": 64,
+      "compute_seconds": 0.09157204300001354,
+      "data_wait_seconds": 0.00026366899999175075,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09183571200000529
+    },
+    {
+      "batch_index": 85,
+      "batch_size": 64,
+      "compute_seconds": 0.09088844000000051,
+      "data_wait_seconds": 0.00022401100000024599,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09111245100000076
+    },
+    {
+      "batch_index": 86,
+      "batch_size": 64,
+      "compute_seconds": 0.09166912700000296,
+      "data_wait_seconds": 0.0002662309999976742,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09193535800000063
+    },
+    {
+      "batch_index": 87,
+      "batch_size": 64,
+      "compute_seconds": 0.09189534600000115,
+      "data_wait_seconds": 0.0003643090000053917,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09225965500000655
+    },
+    {
+      "batch_index": 88,
+      "batch_size": 64,
+      "compute_seconds": 0.09977487300000121,
+      "data_wait_seconds": 0.0003447530000073584,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.10011962600000857
+    },
+    {
+      "batch_index": 89,
+      "batch_size": 64,
+      "compute_seconds": 0.09551454300000728,
+      "data_wait_seconds": 0.00034481499999117204,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09585935799999845
+    },
+    {
+      "batch_index": 90,
+      "batch_size": 64,
+      "compute_seconds": 0.09241025800000102,
+      "data_wait_seconds": 0.0015729389999989962,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09398319700000002
+    },
+    {
+      "batch_index": 91,
+      "batch_size": 64,
+      "compute_seconds": 0.09555538000000752,
+      "data_wait_seconds": 0.0002443010000092727,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09579968100001679
+    },
+    {
+      "batch_index": 92,
+      "batch_size": 64,
+      "compute_seconds": 0.0940813260000084,
+      "data_wait_seconds": 0.0008321920000042837,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09491351800001269
+    },
+    {
+      "batch_index": 93,
+      "batch_size": 64,
+      "compute_seconds": 0.09223039699999447,
+      "data_wait_seconds": 0.0002540400000015097,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09248443699999598
+    },
+    {
+      "batch_index": 94,
+      "batch_size": 64,
+      "compute_seconds": 0.09745597100000225,
+      "data_wait_seconds": 0.0003611610000007204,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09781713200000297
+    },
+    {
+      "batch_index": 95,
+      "batch_size": 64,
+      "compute_seconds": 0.0934791290000021,
+      "data_wait_seconds": 0.00023617400000830457,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09371530300001041
+    },
+    {
+      "batch_index": 96,
+      "batch_size": 64,
+      "compute_seconds": 0.09104975899998635,
+      "data_wait_seconds": 0.0002505140000010897,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09130027299998744
+    },
+    {
+      "batch_index": 97,
+      "batch_size": 64,
+      "compute_seconds": 0.09187508200000138,
+      "data_wait_seconds": 0.0005479280000031395,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09242301000000452
+    },
+    {
+      "batch_index": 98,
+      "batch_size": 64,
+      "compute_seconds": 0.0933976529999967,
+      "data_wait_seconds": 0.00025511600000527324,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09365276900000197
+    },
+    {
+      "batch_index": 99,
+      "batch_size": 64,
+      "compute_seconds": 0.09142190499999003,
+      "data_wait_seconds": 0.00032965699999465414,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09175156199998469
+    },
+    {
+      "batch_index": 100,
+      "batch_size": 64,
+      "compute_seconds": 0.09097174900000482,
+      "data_wait_seconds": 0.00031089899999869886,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09128264800000352
+    },
+    {
+      "batch_index": 101,
+      "batch_size": 64,
+      "compute_seconds": 0.10170637299999896,
+      "data_wait_seconds": 0.0002564410000047701,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.10196281400000373
+    },
+    {
+      "batch_index": 102,
+      "batch_size": 64,
+      "compute_seconds": 0.0904950580000019,
+      "data_wait_seconds": 0.0002372769999965385,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09073233499999844
+    },
+    {
+      "batch_index": 103,
+      "batch_size": 64,
+      "compute_seconds": 0.09083744500000535,
+      "data_wait_seconds": 0.00022843999998656273,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09106588499999191
+    },
+    {
+      "batch_index": 104,
+      "batch_size": 64,
+      "compute_seconds": 0.09207707599999537,
+      "data_wait_seconds": 0.00035239199999637094,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09242946799999174
+    },
+    {
+      "batch_index": 105,
+      "batch_size": 64,
+      "compute_seconds": 0.09375149699999952,
+      "data_wait_seconds": 0.001346495000007053,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09509799200000657
+    },
+    {
+      "batch_index": 106,
+      "batch_size": 64,
+      "compute_seconds": 0.09033947700000056,
+      "data_wait_seconds": 0.0006608289999974204,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09100030599999798
+    },
+    {
+      "batch_index": 107,
+      "batch_size": 64,
+      "compute_seconds": 0.09094471199999532,
+      "data_wait_seconds": 0.00026804200000185574,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09121275399999718
+    },
+    {
+      "batch_index": 108,
+      "batch_size": 64,
+      "compute_seconds": 0.09166811800000119,
+      "data_wait_seconds": 0.00025496499999633215,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09192308299999752
+    },
+    {
+      "batch_index": 109,
+      "batch_size": 64,
+      "compute_seconds": 0.09386379999999406,
+      "data_wait_seconds": 0.00024393900000063695,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0941077389999947
+    },
+    {
+      "batch_index": 110,
+      "batch_size": 64,
+      "compute_seconds": 0.09121497000001,
+      "data_wait_seconds": 0.00026117699999872457,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09147614700000872
+    },
+    {
+      "batch_index": 111,
+      "batch_size": 64,
+      "compute_seconds": 0.15338356399999498,
+      "data_wait_seconds": 0.0006568689999966182,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.1540404329999916
+    },
+    {
+      "batch_index": 112,
+      "batch_size": 64,
+      "compute_seconds": 0.09932593000000622,
+      "data_wait_seconds": 0.00022610300000280859,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09955203300000903
+    },
+    {
+      "batch_index": 113,
+      "batch_size": 64,
+      "compute_seconds": 0.10672333099999776,
+      "data_wait_seconds": 0.0003344389999995201,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.10705776999999728
+    },
+    {
+      "batch_index": 114,
+      "batch_size": 64,
+      "compute_seconds": 0.09236552800000197,
+      "data_wait_seconds": 0.0002549250000072334,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0926204530000092
+    },
+    {
+      "batch_index": 115,
+      "batch_size": 64,
+      "compute_seconds": 0.0913129620000035,
+      "data_wait_seconds": 0.0006643600000018068,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0919773220000053
+    },
+    {
+      "batch_index": 116,
+      "batch_size": 64,
+      "compute_seconds": 0.09039196999999888,
+      "data_wait_seconds": 0.00025978000000748125,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09065175000000636
+    },
+    {
+      "batch_index": 117,
+      "batch_size": 64,
+      "compute_seconds": 0.09021052999999313,
+      "data_wait_seconds": 0.0002259890000004816,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09043651899999361
+    },
+    {
+      "batch_index": 118,
+      "batch_size": 64,
+      "compute_seconds": 0.09169364899999266,
+      "data_wait_seconds": 0.0003883880000046247,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09208203699999729
+    },
+    {
+      "batch_index": 119,
+      "batch_size": 64,
+      "compute_seconds": 0.09092246599999498,
+      "data_wait_seconds": 0.00022509800000136693,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09114756399999635
+    },
+    {
+      "batch_index": 120,
+      "batch_size": 64,
+      "compute_seconds": 0.09087791399998935,
+      "data_wait_seconds": 0.0003042609999965862,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09118217499998593
+    },
+    {
+      "batch_index": 121,
+      "batch_size": 64,
+      "compute_seconds": 0.09057428100000209,
+      "data_wait_seconds": 0.00015198799999893708,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09072626900000103
+    },
+    {
+      "batch_index": 122,
+      "batch_size": 64,
+      "compute_seconds": 0.09172571900001003,
+      "data_wait_seconds": 0.0001669010000000526,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09189262000001008
+    },
+    {
+      "batch_index": 123,
+      "batch_size": 64,
+      "compute_seconds": 0.09061151599999562,
+      "data_wait_seconds": 0.0001522770000121909,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09076379300000781
+    },
+    {
+      "batch_index": 124,
+      "batch_size": 64,
+      "compute_seconds": 0.09072167099999717,
+      "data_wait_seconds": 0.00019553699999619312,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09091720799999337
+    },
+    {
+      "batch_index": 125,
+      "batch_size": 64,
+      "compute_seconds": 0.09128652900000134,
+      "data_wait_seconds": 0.00020846500000004653,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09149499400000138
+    },
+    {
+      "batch_index": 126,
+      "batch_size": 64,
+      "compute_seconds": 0.09088823999999818,
+      "data_wait_seconds": 0.0001760490000037862,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09106428900000196
+    },
+    {
+      "batch_index": 127,
+      "batch_size": 64,
+      "compute_seconds": 0.09081120199999759,
+      "data_wait_seconds": 0.00019647400000621928,
+      "epoch": 1,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09100767600000381
+    },
+    {
+      "batch_index": 0,
+      "batch_size": 64,
+      "compute_seconds": 0.32011427400000514,
+      "data_wait_seconds": 0.19460691800000518,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.5147211920000103
+    },
+    {
+      "batch_index": 1,
+      "batch_size": 64,
+      "compute_seconds": 0.27378808299999946,
+      "data_wait_seconds": 0.00016042499999002757,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2739485079999895
+    },
+    {
+      "batch_index": 2,
+      "batch_size": 64,
+      "compute_seconds": 0.27733169399999724,
+      "data_wait_seconds": 0.0003427939999909313,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2776744879999882
+    },
+    {
+      "batch_index": 3,
+      "batch_size": 64,
+      "compute_seconds": 0.2846835320000025,
+      "data_wait_seconds": 0.0001977430000010827,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2848812750000036
+    },
+    {
+      "batch_index": 4,
+      "batch_size": 64,
+      "compute_seconds": 0.2749651910000068,
+      "data_wait_seconds": 0.0002947830000010754,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2752599740000079
+    },
+    {
+      "batch_index": 5,
+      "batch_size": 64,
+      "compute_seconds": 0.27564458700000216,
+      "data_wait_seconds": 0.0003958310000058418,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.276040418000008
+    },
+    {
+      "batch_index": 6,
+      "batch_size": 64,
+      "compute_seconds": 0.27487812799999745,
+      "data_wait_seconds": 0.00017985499999895183,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2750579829999964
+    },
+    {
+      "batch_index": 7,
+      "batch_size": 64,
+      "compute_seconds": 0.2791602070000039,
+      "data_wait_seconds": 0.00019891899999890938,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2793591260000028
+    },
+    {
+      "batch_index": 8,
+      "batch_size": 64,
+      "compute_seconds": 0.3094470280000081,
+      "data_wait_seconds": 0.00018249600000785904,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.309629524000016
+    },
+    {
+      "batch_index": 9,
+      "batch_size": 64,
+      "compute_seconds": 0.2745534679999935,
+      "data_wait_seconds": 0.00015646900000376718,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27470993699999724
+    },
+    {
+      "batch_index": 10,
+      "batch_size": 64,
+      "compute_seconds": 0.275193711,
+      "data_wait_seconds": 0.00018050300000993502,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27537421400000994
+    },
+    {
+      "batch_index": 11,
+      "batch_size": 64,
+      "compute_seconds": 0.2731844970000026,
+      "data_wait_seconds": 0.00032402200000092307,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2735085190000035
+    },
+    {
+      "batch_index": 12,
+      "batch_size": 64,
+      "compute_seconds": 0.27377422600000045,
+      "data_wait_seconds": 0.00020571199999608325,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27397993799999654
+    },
+    {
+      "batch_index": 13,
+      "batch_size": 64,
+      "compute_seconds": 0.27571358900000575,
+      "data_wait_seconds": 0.00017482900000231894,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2758884180000081
+    },
+    {
+      "batch_index": 14,
+      "batch_size": 64,
+      "compute_seconds": 0.2745496860000003,
+      "data_wait_seconds": 0.000203003999999396,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2747526899999997
+    },
+    {
+      "batch_index": 15,
+      "batch_size": 64,
+      "compute_seconds": 0.27317632500000855,
+      "data_wait_seconds": 0.00017138100000124723,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2733477060000098
+    },
+    {
+      "batch_index": 16,
+      "batch_size": 64,
+      "compute_seconds": 0.27267007599999715,
+      "data_wait_seconds": 0.00016867099999728907,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27283874699999444
+    },
+    {
+      "batch_index": 17,
+      "batch_size": 64,
+      "compute_seconds": 0.27125493799999845,
+      "data_wait_seconds": 0.00018172599999388694,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27143666399999233
+    },
+    {
+      "batch_index": 18,
+      "batch_size": 64,
+      "compute_seconds": 0.2730736399999927,
+      "data_wait_seconds": 0.0004359139999934314,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2735095539999861
+    },
+    {
+      "batch_index": 19,
+      "batch_size": 64,
+      "compute_seconds": 0.2747413979999891,
+      "data_wait_seconds": 0.0001841880000057472,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27492558599999484
+    },
+    {
+      "batch_index": 20,
+      "batch_size": 64,
+      "compute_seconds": 0.2786279620000016,
+      "data_wait_seconds": 0.0002168069999868294,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27884476899998845
+    },
+    {
+      "batch_index": 21,
+      "batch_size": 64,
+      "compute_seconds": 0.2759134430000074,
+      "data_wait_seconds": 0.0002912059999999883,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2762046490000074
+    },
+    {
+      "batch_index": 22,
+      "batch_size": 64,
+      "compute_seconds": 0.27474981200001025,
+      "data_wait_seconds": 0.00019229000000109409,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27494210200001135
+    },
+    {
+      "batch_index": 23,
+      "batch_size": 64,
+      "compute_seconds": 0.27377199200000746,
+      "data_wait_seconds": 0.00021984500000371554,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2739918370000112
+    },
+    {
+      "batch_index": 24,
+      "batch_size": 64,
+      "compute_seconds": 0.27204634100000646,
+      "data_wait_seconds": 0.00019102800000325715,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2722373690000097
+    },
+    {
+      "batch_index": 25,
+      "batch_size": 64,
+      "compute_seconds": 0.27536415199999453,
+      "data_wait_seconds": 0.0002582390000043233,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27562239099999886
+    },
+    {
+      "batch_index": 26,
+      "batch_size": 64,
+      "compute_seconds": 0.2737730330000119,
+      "data_wait_seconds": 0.0001908190000108334,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2739638520000227
+    },
+    {
+      "batch_index": 27,
+      "batch_size": 64,
+      "compute_seconds": 0.3354684689999914,
+      "data_wait_seconds": 0.0001564450000017814,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.33562491399999317
+    },
+    {
+      "batch_index": 28,
+      "batch_size": 64,
+      "compute_seconds": 0.2734923670000029,
+      "data_wait_seconds": 0.000354705000006561,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27384707200000946
+    },
+    {
+      "batch_index": 29,
+      "batch_size": 64,
+      "compute_seconds": 0.2786073269999889,
+      "data_wait_seconds": 0.000204991000003929,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27881231799999284
+    },
+    {
+      "batch_index": 30,
+      "batch_size": 64,
+      "compute_seconds": 0.2755902290000023,
+      "data_wait_seconds": 0.0001882829999999558,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27577851200000225
+    },
+    {
+      "batch_index": 31,
+      "batch_size": 64,
+      "compute_seconds": 0.27532582899999625,
+      "data_wait_seconds": 0.00019326700000021901,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27551909599999647
+    },
+    {
+      "batch_index": 32,
+      "batch_size": 64,
+      "compute_seconds": 0.2737447579999923,
+      "data_wait_seconds": 0.0002921079999964604,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2740368659999888
+    },
+    {
+      "batch_index": 33,
+      "batch_size": 64,
+      "compute_seconds": 0.2729325630000119,
+      "data_wait_seconds": 0.00020000100001027477,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27313256400002217
+    },
+    {
+      "batch_index": 34,
+      "batch_size": 64,
+      "compute_seconds": 0.2768051840000112,
+      "data_wait_seconds": 0.0002102669999999307,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2770154510000111
+    },
+    {
+      "batch_index": 35,
+      "batch_size": 64,
+      "compute_seconds": 0.2754475939999992,
+      "data_wait_seconds": 0.00017426300000522588,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2756218570000044
+    },
+    {
+      "batch_index": 36,
+      "batch_size": 64,
+      "compute_seconds": 0.27299981699999876,
+      "data_wait_seconds": 0.00018940399999678448,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27318922099999554
+    },
+    {
+      "batch_index": 37,
+      "batch_size": 64,
+      "compute_seconds": 0.2729478990000018,
+      "data_wait_seconds": 0.00019682400001386213,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2731447230000157
+    },
+    {
+      "batch_index": 38,
+      "batch_size": 64,
+      "compute_seconds": 0.2763232369999997,
+      "data_wait_seconds": 0.00036403900000436806,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2766872760000041
+    },
+    {
+      "batch_index": 39,
+      "batch_size": 64,
+      "compute_seconds": 0.27497563599999353,
+      "data_wait_seconds": 0.00037950399999431284,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27535513999998784
+    },
+    {
+      "batch_index": 40,
+      "batch_size": 64,
+      "compute_seconds": 0.27398085599999433,
+      "data_wait_seconds": 0.0003603659999953379,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27434122199998967
+    },
+    {
+      "batch_index": 41,
+      "batch_size": 64,
+      "compute_seconds": 0.2715136089999959,
+      "data_wait_seconds": 0.0001669359999993958,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2716805449999953
+    },
+    {
+      "batch_index": 42,
+      "batch_size": 64,
+      "compute_seconds": 0.2787211119999995,
+      "data_wait_seconds": 0.0002006320000020878,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2789217440000016
+    },
+    {
+      "batch_index": 43,
+      "batch_size": 64,
+      "compute_seconds": 0.27840064299999767,
+      "data_wait_seconds": 0.00037011599999914324,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2787707589999968
+    },
+    {
+      "batch_index": 44,
+      "batch_size": 64,
+      "compute_seconds": 0.27881575499999656,
+      "data_wait_seconds": 0.00025030000000469954,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27906605500000126
+    },
+    {
+      "batch_index": 45,
+      "batch_size": 64,
+      "compute_seconds": 0.2732858159999978,
+      "data_wait_seconds": 0.00035907000000179323,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2736448859999996
+    },
+    {
+      "batch_index": 46,
+      "batch_size": 64,
+      "compute_seconds": 0.32140917499999944,
+      "data_wait_seconds": 0.0003471490000066524,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.3217563240000061
+    },
+    {
+      "batch_index": 47,
+      "batch_size": 64,
+      "compute_seconds": 0.27561318299999016,
+      "data_wait_seconds": 0.00014896100000783008,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.275762143999998
+    },
+    {
+      "batch_index": 48,
+      "batch_size": 64,
+      "compute_seconds": 0.27368638500000486,
+      "data_wait_seconds": 0.00016808699999160126,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27385447199999646
+    },
+    {
+      "batch_index": 49,
+      "batch_size": 64,
+      "compute_seconds": 0.2728474549999902,
+      "data_wait_seconds": 0.00016253599999060953,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2730099909999808
+    },
+    {
+      "batch_index": 50,
+      "batch_size": 64,
+      "compute_seconds": 0.2761135709999962,
+      "data_wait_seconds": 0.0001787200000080702,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2762922910000043
+    },
+    {
+      "batch_index": 51,
+      "batch_size": 64,
+      "compute_seconds": 0.2747682090000012,
+      "data_wait_seconds": 0.00017145900000059555,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2749396680000018
+    },
+    {
+      "batch_index": 52,
+      "batch_size": 64,
+      "compute_seconds": 0.27362749099999917,
+      "data_wait_seconds": 0.00016150900000866386,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27378900000000783
+    },
+    {
+      "batch_index": 53,
+      "batch_size": 64,
+      "compute_seconds": 0.2693368630000066,
+      "data_wait_seconds": 0.00016626199999336677,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.26950312499999995
+    },
+    {
+      "batch_index": 54,
+      "batch_size": 64,
+      "compute_seconds": 0.2744887199999937,
+      "data_wait_seconds": 0.00017895499999553977,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27466767499998923
+    },
+    {
+      "batch_index": 55,
+      "batch_size": 64,
+      "compute_seconds": 0.27404497500000957,
+      "data_wait_seconds": 0.0003625470000088171,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2744075220000184
+    },
+    {
+      "batch_index": 56,
+      "batch_size": 64,
+      "compute_seconds": 0.27269785100000377,
+      "data_wait_seconds": 0.00016389099999969403,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27286174200000346
+    },
+    {
+      "batch_index": 57,
+      "batch_size": 64,
+      "compute_seconds": 0.2754090509999969,
+      "data_wait_seconds": 0.00016530799999259216,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2755743589999895
+    },
+    {
+      "batch_index": 58,
+      "batch_size": 64,
+      "compute_seconds": 0.27579185700000153,
+      "data_wait_seconds": 0.00016320699999994304,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27595506400000147
+    },
+    {
+      "batch_index": 59,
+      "batch_size": 64,
+      "compute_seconds": 0.2736968769999919,
+      "data_wait_seconds": 0.000171579999999949,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27386845699999185
+    },
+    {
+      "batch_index": 60,
+      "batch_size": 64,
+      "compute_seconds": 0.27421495000000107,
+      "data_wait_seconds": 0.00035583700000074714,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2745707870000018
+    },
+    {
+      "batch_index": 61,
+      "batch_size": 64,
+      "compute_seconds": 0.27475436000000286,
+      "data_wait_seconds": 0.00017826899998851786,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2749326289999914
+    },
+    {
+      "batch_index": 62,
+      "batch_size": 64,
+      "compute_seconds": 0.2746811140000034,
+      "data_wait_seconds": 0.00017892699999322303,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2748600409999966
+    },
+    {
+      "batch_index": 63,
+      "batch_size": 64,
+      "compute_seconds": 0.2745539340000107,
+      "data_wait_seconds": 0.0002993309999936855,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2748532650000044
+    },
+    {
+      "batch_index": 64,
+      "batch_size": 64,
+      "compute_seconds": 0.2728370530000035,
+      "data_wait_seconds": 0.00016141499999378084,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2729984679999973
+    },
+    {
+      "batch_index": 65,
+      "batch_size": 64,
+      "compute_seconds": 0.30835228399999437,
+      "data_wait_seconds": 0.000376915000003919,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.3087291989999983
+    },
+    {
+      "batch_index": 66,
+      "batch_size": 64,
+      "compute_seconds": 0.272424663999999,
+      "data_wait_seconds": 0.00014159199999141947,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2725662559999904
+    },
+    {
+      "batch_index": 67,
+      "batch_size": 64,
+      "compute_seconds": 0.2749792700000029,
+      "data_wait_seconds": 0.00017775599999936276,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27515702600000225
+    },
+    {
+      "batch_index": 68,
+      "batch_size": 64,
+      "compute_seconds": 0.27529872400000954,
+      "data_wait_seconds": 0.00034650799999269566,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27564523200000224
+    },
+    {
+      "batch_index": 69,
+      "batch_size": 64,
+      "compute_seconds": 0.27262505400000236,
+      "data_wait_seconds": 0.00019153099999869028,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27281658500000106
+    },
+    {
+      "batch_index": 70,
+      "batch_size": 64,
+      "compute_seconds": 0.2725779489999951,
+      "data_wait_seconds": 0.00016214699999750337,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2727400959999926
+    },
+    {
+      "batch_index": 71,
+      "batch_size": 64,
+      "compute_seconds": 0.27512011400000347,
+      "data_wait_seconds": 0.00020246399999734876,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2753225780000008
+    },
+    {
+      "batch_index": 72,
+      "batch_size": 64,
+      "compute_seconds": 0.27491109000000336,
+      "data_wait_seconds": 0.0001941020000089111,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27510519200001227
+    },
+    {
+      "batch_index": 73,
+      "batch_size": 64,
+      "compute_seconds": 0.2742716909999956,
+      "data_wait_seconds": 0.0001710359999975708,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27444272699999317
+    },
+    {
+      "batch_index": 74,
+      "batch_size": 64,
+      "compute_seconds": 0.2728894749999995,
+      "data_wait_seconds": 0.0001817810000090958,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2730712560000086
+    },
+    {
+      "batch_index": 75,
+      "batch_size": 64,
+      "compute_seconds": 0.2751436479999967,
+      "data_wait_seconds": 0.0002673699999888868,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2754110179999856
+    },
+    {
+      "batch_index": 76,
+      "batch_size": 64,
+      "compute_seconds": 0.2754320030000059,
+      "data_wait_seconds": 0.00014234699999349232,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2755743499999994
+    },
+    {
+      "batch_index": 77,
+      "batch_size": 64,
+      "compute_seconds": 0.273592684999997,
+      "data_wait_seconds": 0.0001741490000028989,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2737668339999999
+    },
+    {
+      "batch_index": 78,
+      "batch_size": 64,
+      "compute_seconds": 0.2724913870000023,
+      "data_wait_seconds": 0.00032636800000318544,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2728177550000055
+    },
+    {
+      "batch_index": 79,
+      "batch_size": 64,
+      "compute_seconds": 0.27419569100000274,
+      "data_wait_seconds": 0.00015949600000908504,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2743551870000118
+    },
+    {
+      "batch_index": 80,
+      "batch_size": 64,
+      "compute_seconds": 0.2753623490000052,
+      "data_wait_seconds": 0.0001666889999967225,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27552903800000195
+    },
+    {
+      "batch_index": 81,
+      "batch_size": 64,
+      "compute_seconds": 0.2747240620000042,
+      "data_wait_seconds": 0.00019231999999647087,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2749163820000007
+    },
+    {
+      "batch_index": 82,
+      "batch_size": 64,
+      "compute_seconds": 0.27218317600001285,
+      "data_wait_seconds": 0.00016253199999027856,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27234570800000313
+    },
+    {
+      "batch_index": 83,
+      "batch_size": 64,
+      "compute_seconds": 0.2754693580000094,
+      "data_wait_seconds": 0.00016556600000683375,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2756349240000162
+    },
+    {
+      "batch_index": 84,
+      "batch_size": 64,
+      "compute_seconds": 0.2984530559999996,
+      "data_wait_seconds": 0.00030361000000311833,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2987566660000027
+    },
+    {
+      "batch_index": 85,
+      "batch_size": 64,
+      "compute_seconds": 0.2734274780000021,
+      "data_wait_seconds": 0.00015999900000451817,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27358747700000663
+    },
+    {
+      "batch_index": 86,
+      "batch_size": 64,
+      "compute_seconds": 0.273542642999999,
+      "data_wait_seconds": 0.0003039439999952265,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2738465869999942
+    },
+    {
+      "batch_index": 87,
+      "batch_size": 64,
+      "compute_seconds": 0.2734830850000094,
+      "data_wait_seconds": 0.00016180300001167325,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27364488800002107
+    },
+    {
+      "batch_index": 88,
+      "batch_size": 64,
+      "compute_seconds": 0.2776509029999943,
+      "data_wait_seconds": 0.00019030400000019654,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2778412069999945
+    },
+    {
+      "batch_index": 89,
+      "batch_size": 64,
+      "compute_seconds": 0.2761385200000035,
+      "data_wait_seconds": 0.00019077700000025288,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27632929700000375
+    },
+    {
+      "batch_index": 90,
+      "batch_size": 64,
+      "compute_seconds": 0.2754759289999953,
+      "data_wait_seconds": 0.0001604149999963056,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2756363439999916
+    },
+    {
+      "batch_index": 91,
+      "batch_size": 64,
+      "compute_seconds": 0.2738612090000032,
+      "data_wait_seconds": 0.00014633499999661126,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2740075439999998
+    },
+    {
+      "batch_index": 92,
+      "batch_size": 64,
+      "compute_seconds": 0.2734218129999988,
+      "data_wait_seconds": 0.0001746239999960153,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2735964369999948
+    },
+    {
+      "batch_index": 93,
+      "batch_size": 64,
+      "compute_seconds": 0.2755864490000022,
+      "data_wait_seconds": 0.00018398399998886816,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27577043299999104
+    },
+    {
+      "batch_index": 94,
+      "batch_size": 64,
+      "compute_seconds": 0.27545140899999865,
+      "data_wait_seconds": 0.00016693100000964023,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2756183400000083
+    },
+    {
+      "batch_index": 95,
+      "batch_size": 64,
+      "compute_seconds": 0.27380299799999364,
+      "data_wait_seconds": 0.0002778780000056713,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2740808759999993
+    },
+    {
+      "batch_index": 96,
+      "batch_size": 64,
+      "compute_seconds": 0.27216768200000274,
+      "data_wait_seconds": 0.0003451020000113658,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2725127840000141
+    },
+    {
+      "batch_index": 97,
+      "batch_size": 64,
+      "compute_seconds": 0.27546293100000696,
+      "data_wait_seconds": 0.00015891399999645728,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2756218450000034
+    },
+    {
+      "batch_index": 98,
+      "batch_size": 64,
+      "compute_seconds": 0.27510532899999873,
+      "data_wait_seconds": 0.00015045899999677204,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2752557879999955
+    },
+    {
+      "batch_index": 99,
+      "batch_size": 64,
+      "compute_seconds": 0.27392184600000746,
+      "data_wait_seconds": 0.00018655099999875802,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2741083970000062
+    },
+    {
+      "batch_index": 100,
+      "batch_size": 64,
+      "compute_seconds": 0.273395880999999,
+      "data_wait_seconds": 0.0001692780000013272,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27356515900000034
+    },
+    {
+      "batch_index": 101,
+      "batch_size": 64,
+      "compute_seconds": 0.27855895500000827,
+      "data_wait_seconds": 0.0001740260000104854,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27873298100001875
+    },
+    {
+      "batch_index": 102,
+      "batch_size": 64,
+      "compute_seconds": 0.27649198599999636,
+      "data_wait_seconds": 0.0001646919999984675,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2766566779999948
+    },
+    {
+      "batch_index": 103,
+      "batch_size": 64,
+      "compute_seconds": 0.2769356690000109,
+      "data_wait_seconds": 0.00019326599999658356,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27712893500000746
+    },
+    {
+      "batch_index": 104,
+      "batch_size": 64,
+      "compute_seconds": 0.30995032600000627,
+      "data_wait_seconds": 0.00037444700001287856,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.31032477300001915
+    },
+    {
+      "batch_index": 105,
+      "batch_size": 64,
+      "compute_seconds": 0.2739312029999894,
+      "data_wait_seconds": 0.00016271199999096098,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27409391499998037
+    },
+    {
+      "batch_index": 106,
+      "batch_size": 64,
+      "compute_seconds": 0.2767230359999928,
+      "data_wait_seconds": 0.00018934500000966636,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2769123810000025
+    },
+    {
+      "batch_index": 107,
+      "batch_size": 64,
+      "compute_seconds": 0.27715308599999844,
+      "data_wait_seconds": 0.0003592489999988402,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2775123349999973
+    },
+    {
+      "batch_index": 108,
+      "batch_size": 64,
+      "compute_seconds": 0.27615968899999643,
+      "data_wait_seconds": 0.00018824499998970623,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27634793399998614
+    },
+    {
+      "batch_index": 109,
+      "batch_size": 64,
+      "compute_seconds": 0.27401844199999914,
+      "data_wait_seconds": 0.00016853099999991628,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27418697299999906
+    },
+    {
+      "batch_index": 110,
+      "batch_size": 64,
+      "compute_seconds": 0.2732881640000073,
+      "data_wait_seconds": 0.0003801040000013245,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27366826800000865
+    },
+    {
+      "batch_index": 111,
+      "batch_size": 64,
+      "compute_seconds": 0.2741113000000013,
+      "data_wait_seconds": 0.00023718299999586634,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27434848299999715
+    },
+    {
+      "batch_index": 112,
+      "batch_size": 64,
+      "compute_seconds": 0.2766033489999984,
+      "data_wait_seconds": 0.00016482799999550934,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2767681769999939
+    },
+    {
+      "batch_index": 113,
+      "batch_size": 64,
+      "compute_seconds": 0.275035735000003,
+      "data_wait_seconds": 0.0003855310000062673,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27542126600000927
+    },
+    {
+      "batch_index": 114,
+      "batch_size": 64,
+      "compute_seconds": 0.27344548900001087,
+      "data_wait_seconds": 0.00016475200000343193,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2736102410000143
+    },
+    {
+      "batch_index": 115,
+      "batch_size": 64,
+      "compute_seconds": 0.2749031930000001,
+      "data_wait_seconds": 0.000150468999990494,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2750536619999906
+    },
+    {
+      "batch_index": 116,
+      "batch_size": 64,
+      "compute_seconds": 0.2762544420000097,
+      "data_wait_seconds": 0.0001837110000053599,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27643815300001506
+    },
+    {
+      "batch_index": 117,
+      "batch_size": 64,
+      "compute_seconds": 0.27588521299999513,
+      "data_wait_seconds": 0.00019159900000431662,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27607681199999945
+    },
+    {
+      "batch_index": 118,
+      "batch_size": 64,
+      "compute_seconds": 0.2732833550000038,
+      "data_wait_seconds": 0.0003317620000018451,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2736151170000056
+    },
+    {
+      "batch_index": 119,
+      "batch_size": 64,
+      "compute_seconds": 0.2744846709999962,
+      "data_wait_seconds": 0.00015024900000071284,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2746349199999969
+    },
+    {
+      "batch_index": 120,
+      "batch_size": 64,
+      "compute_seconds": 0.27157022199999403,
+      "data_wait_seconds": 0.0002772069999963378,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27184742899999037
+    },
+    {
+      "batch_index": 121,
+      "batch_size": 64,
+      "compute_seconds": 0.27078576699999246,
+      "data_wait_seconds": 0.00010405099999388767,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.27088981799998635
+    },
+    {
+      "batch_index": 122,
+      "batch_size": 64,
+      "compute_seconds": 0.2753481029999989,
+      "data_wait_seconds": 9.0451000005487e-05,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2754385540000044
+    },
+    {
+      "batch_index": 123,
+      "batch_size": 64,
+      "compute_seconds": 0.30049046199999907,
+      "data_wait_seconds": 0.0001483930000034661,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.30063885500000254
+    },
+    {
+      "batch_index": 124,
+      "batch_size": 64,
+      "compute_seconds": 0.27100702200000626,
+      "data_wait_seconds": 0.00012696500000686228,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2711339870000131
+    },
+    {
+      "batch_index": 125,
+      "batch_size": 64,
+      "compute_seconds": 0.2712225709999956,
+      "data_wait_seconds": 0.00010973399999159028,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2713323049999872
+    },
+    {
+      "batch_index": 126,
+      "batch_size": 64,
+      "compute_seconds": 0.27043002900001056,
+      "data_wait_seconds": 0.00012493500000232416,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2705549640000129
+    },
+    {
+      "batch_index": 127,
+      "batch_size": 64,
+      "compute_seconds": 0.27246248800000217,
+      "data_wait_seconds": 0.00011206900001070608,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "train",
+      "total_seconds": 0.2725745570000129
+    },
+    {
+      "batch_index": 0,
+      "batch_size": 64,
+      "compute_seconds": 0.09231958899999881,
+      "data_wait_seconds": 0.13728960000000257,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.22960918900000138
+    },
+    {
+      "batch_index": 1,
+      "batch_size": 64,
+      "compute_seconds": 0.08988820400000463,
+      "data_wait_seconds": 0.00022659399999724883,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09011479800000188
+    },
+    {
+      "batch_index": 2,
+      "batch_size": 64,
+      "compute_seconds": 0.09446740399999953,
+      "data_wait_seconds": 0.0002078400000016245,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09467524400000116
+    },
+    {
+      "batch_index": 3,
+      "batch_size": 64,
+      "compute_seconds": 0.09402032299999519,
+      "data_wait_seconds": 0.00020051200000636982,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09422083500000156
+    },
+    {
+      "batch_index": 4,
+      "batch_size": 64,
+      "compute_seconds": 0.09320438700000011,
+      "data_wait_seconds": 0.00020581699999411285,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09341020399999422
+    },
+    {
+      "batch_index": 5,
+      "batch_size": 64,
+      "compute_seconds": 0.08961690299999248,
+      "data_wait_seconds": 0.0001864750000066806,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08980337799999916
+    },
+    {
+      "batch_index": 6,
+      "batch_size": 64,
+      "compute_seconds": 0.09017285199999492,
+      "data_wait_seconds": 0.00018653899999776513,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09035939099999268
+    },
+    {
+      "batch_index": 7,
+      "batch_size": 64,
+      "compute_seconds": 0.09452265500000578,
+      "data_wait_seconds": 0.0002265509999972437,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09474920600000303
+    },
+    {
+      "batch_index": 8,
+      "batch_size": 64,
+      "compute_seconds": 0.0938892229999908,
+      "data_wait_seconds": 0.00022177300000691957,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09411099599999773
+    },
+    {
+      "batch_index": 9,
+      "batch_size": 64,
+      "compute_seconds": 0.09421701000000837,
+      "data_wait_seconds": 0.0002105099999880622,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09442751999999643
+    },
+    {
+      "batch_index": 10,
+      "batch_size": 64,
+      "compute_seconds": 0.09545205299998827,
+      "data_wait_seconds": 0.00019597200000021076,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09564802499998848
+    },
+    {
+      "batch_index": 11,
+      "batch_size": 64,
+      "compute_seconds": 0.09483616100000347,
+      "data_wait_seconds": 0.0002241939999976239,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0950603550000011
+    },
+    {
+      "batch_index": 12,
+      "batch_size": 64,
+      "compute_seconds": 0.09309843999999146,
+      "data_wait_seconds": 0.00020425399999624005,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0933026939999877
+    },
+    {
+      "batch_index": 13,
+      "batch_size": 64,
+      "compute_seconds": 0.09443941899999686,
+      "data_wait_seconds": 0.00019520099999681406,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09463461999999367
+    },
+    {
+      "batch_index": 14,
+      "batch_size": 64,
+      "compute_seconds": 0.0940525320000063,
+      "data_wait_seconds": 0.00021950800000070103,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.094272040000007
+    },
+    {
+      "batch_index": 15,
+      "batch_size": 64,
+      "compute_seconds": 0.09360370499999249,
+      "data_wait_seconds": 0.0002001370000073166,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0938038419999998
+    },
+    {
+      "batch_index": 16,
+      "batch_size": 64,
+      "compute_seconds": 0.09092142400000114,
+      "data_wait_seconds": 0.00020230799999865212,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09112373199999979
+    },
+    {
+      "batch_index": 17,
+      "batch_size": 64,
+      "compute_seconds": 0.094448756999995,
+      "data_wait_seconds": 0.00020150200001012308,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09465025900000512
+    },
+    {
+      "batch_index": 18,
+      "batch_size": 64,
+      "compute_seconds": 0.09434406399999773,
+      "data_wait_seconds": 0.00020488299999499304,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09454894699999272
+    },
+    {
+      "batch_index": 19,
+      "batch_size": 64,
+      "compute_seconds": 0.09437309999999854,
+      "data_wait_seconds": 0.00020360999999979867,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09457670999999834
+    },
+    {
+      "batch_index": 20,
+      "batch_size": 64,
+      "compute_seconds": 0.09124924600000384,
+      "data_wait_seconds": 0.000191958000002046,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09144120400000588
+    },
+    {
+      "batch_index": 21,
+      "batch_size": 64,
+      "compute_seconds": 0.0956516029999932,
+      "data_wait_seconds": 0.00019043999999723837,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09584204299999044
+    },
+    {
+      "batch_index": 22,
+      "batch_size": 64,
+      "compute_seconds": 0.09306438799998773,
+      "data_wait_seconds": 0.0002496209999947041,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09331400899998243
+    },
+    {
+      "batch_index": 23,
+      "batch_size": 64,
+      "compute_seconds": 0.09427329599999723,
+      "data_wait_seconds": 0.00021015500000487464,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0944834510000021
+    },
+    {
+      "batch_index": 24,
+      "batch_size": 64,
+      "compute_seconds": 0.09425500000000397,
+      "data_wait_seconds": 0.00019969099999173068,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0944546909999957
+    },
+    {
+      "batch_index": 25,
+      "batch_size": 64,
+      "compute_seconds": 0.0937201840000057,
+      "data_wait_seconds": 0.00021262299999591505,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09393280700000162
+    },
+    {
+      "batch_index": 26,
+      "batch_size": 64,
+      "compute_seconds": 0.09462721999999246,
+      "data_wait_seconds": 0.0001934919999939666,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09482071199998643
+    },
+    {
+      "batch_index": 27,
+      "batch_size": 64,
+      "compute_seconds": 0.0915169760000083,
+      "data_wait_seconds": 0.0002135009999904014,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0917304769999987
+    },
+    {
+      "batch_index": 28,
+      "batch_size": 64,
+      "compute_seconds": 0.0930515090000057,
+      "data_wait_seconds": 0.00021200300000145944,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09326351200000715
+    },
+    {
+      "batch_index": 29,
+      "batch_size": 64,
+      "compute_seconds": 0.09438158999999757,
+      "data_wait_seconds": 0.0001990089999992506,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09458059899999682
+    },
+    {
+      "batch_index": 30,
+      "batch_size": 64,
+      "compute_seconds": 0.09366803700000048,
+      "data_wait_seconds": 0.00020325899998852037,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.093871295999989
+    },
+    {
+      "batch_index": 31,
+      "batch_size": 64,
+      "compute_seconds": 0.09401698000000636,
+      "data_wait_seconds": 0.00019917900000621103,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09421615900001257
+    },
+    {
+      "batch_index": 32,
+      "batch_size": 64,
+      "compute_seconds": 0.09255181899999343,
+      "data_wait_seconds": 0.00020517800000163788,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09275699699999507
+    },
+    {
+      "batch_index": 33,
+      "batch_size": 64,
+      "compute_seconds": 0.09408969800000477,
+      "data_wait_seconds": 0.00019404500000064218,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09428374300000542
+    },
+    {
+      "batch_index": 34,
+      "batch_size": 64,
+      "compute_seconds": 0.09320923199999243,
+      "data_wait_seconds": 0.0001959850000048391,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09340521699999726
+    },
+    {
+      "batch_index": 35,
+      "batch_size": 64,
+      "compute_seconds": 0.09403624600000171,
+      "data_wait_seconds": 0.00018581099999437356,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09422205699999608
+    },
+    {
+      "batch_index": 36,
+      "batch_size": 64,
+      "compute_seconds": 0.09332664599999418,
+      "data_wait_seconds": 0.00020451899999329726,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09353116499998748
+    },
+    {
+      "batch_index": 37,
+      "batch_size": 64,
+      "compute_seconds": 0.09404121500000429,
+      "data_wait_seconds": 0.000186385999995764,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09422760100000005
+    },
+    {
+      "batch_index": 38,
+      "batch_size": 64,
+      "compute_seconds": 0.09479921700000205,
+      "data_wait_seconds": 0.00021647200000529665,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09501568900000734
+    },
+    {
+      "batch_index": 39,
+      "batch_size": 64,
+      "compute_seconds": 0.12290427699998929,
+      "data_wait_seconds": 0.00022912700001143094,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.12313340400000072
+    },
+    {
+      "batch_index": 40,
+      "batch_size": 64,
+      "compute_seconds": 0.11109602499999482,
+      "data_wait_seconds": 0.00019648500000357672,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.1112925099999984
+    },
+    {
+      "batch_index": 41,
+      "batch_size": 64,
+      "compute_seconds": 0.09349425199999928,
+      "data_wait_seconds": 0.00021147900000073605,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09370573100000001
+    },
+    {
+      "batch_index": 42,
+      "batch_size": 64,
+      "compute_seconds": 0.09397416799998837,
+      "data_wait_seconds": 0.00020098299999915525,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09417515099998752
+    },
+    {
+      "batch_index": 43,
+      "batch_size": 64,
+      "compute_seconds": 0.09397813900000074,
+      "data_wait_seconds": 0.0001946670000023687,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0941728060000031
+    },
+    {
+      "batch_index": 44,
+      "batch_size": 64,
+      "compute_seconds": 0.09361253499999123,
+      "data_wait_seconds": 0.0002035970000093812,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09381613200000061
+    },
+    {
+      "batch_index": 45,
+      "batch_size": 64,
+      "compute_seconds": 0.09401179699999318,
+      "data_wait_seconds": 0.00018595400000265272,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09419775099999583
+    },
+    {
+      "batch_index": 46,
+      "batch_size": 64,
+      "compute_seconds": 0.091358838000005,
+      "data_wait_seconds": 0.0002114429999977574,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09157028100000275
+    },
+    {
+      "batch_index": 47,
+      "batch_size": 64,
+      "compute_seconds": 0.09422725599999637,
+      "data_wait_seconds": 0.0001872469999995019,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09441450299999588
+    },
+    {
+      "batch_index": 48,
+      "batch_size": 64,
+      "compute_seconds": 0.09300929599999108,
+      "data_wait_seconds": 0.00019319999999822812,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09320249599998931
+    },
+    {
+      "batch_index": 49,
+      "batch_size": 64,
+      "compute_seconds": 0.09453061600000012,
+      "data_wait_seconds": 0.00019321700000318742,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09472383300000331
+    },
+    {
+      "batch_index": 50,
+      "batch_size": 64,
+      "compute_seconds": 0.09468316100000607,
+      "data_wait_seconds": 0.0001987170000035121,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09488187800000958
+    },
+    {
+      "batch_index": 51,
+      "batch_size": 64,
+      "compute_seconds": 0.09403308899999274,
+      "data_wait_seconds": 0.00019361299999332005,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09422670199998606
+    },
+    {
+      "batch_index": 52,
+      "batch_size": 64,
+      "compute_seconds": 0.08958506699998736,
+      "data_wait_seconds": 0.00018141099999979815,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08976647799998716
+    },
+    {
+      "batch_index": 53,
+      "batch_size": 64,
+      "compute_seconds": 0.0905987940000017,
+      "data_wait_seconds": 0.0003133499999989908,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0909121440000007
+    },
+    {
+      "batch_index": 54,
+      "batch_size": 64,
+      "compute_seconds": 0.0907764259999908,
+      "data_wait_seconds": 0.0001887390000092637,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09096516500000007
+    },
+    {
+      "batch_index": 55,
+      "batch_size": 64,
+      "compute_seconds": 0.09347620199999085,
+      "data_wait_seconds": 0.0002004879999901732,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09367668999998102
+    },
+    {
+      "batch_index": 56,
+      "batch_size": 64,
+      "compute_seconds": 0.09430660600000351,
+      "data_wait_seconds": 0.0001906809999923098,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09449728699999582
+    },
+    {
+      "batch_index": 57,
+      "batch_size": 64,
+      "compute_seconds": 0.09417821800001036,
+      "data_wait_seconds": 0.00020091900000807073,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09437913700001843
+    },
+    {
+      "batch_index": 58,
+      "batch_size": 64,
+      "compute_seconds": 0.0934377390000094,
+      "data_wait_seconds": 0.00021723700000109147,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09365497600001049
+    },
+    {
+      "batch_index": 59,
+      "batch_size": 64,
+      "compute_seconds": 0.09399010100000282,
+      "data_wait_seconds": 0.0002276719999940724,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0942177729999969
+    },
+    {
+      "batch_index": 60,
+      "batch_size": 64,
+      "compute_seconds": 0.0945518350000043,
+      "data_wait_seconds": 0.0003196580000093263,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09487149300001363
+    },
+    {
+      "batch_index": 61,
+      "batch_size": 64,
+      "compute_seconds": 0.09417674300000556,
+      "data_wait_seconds": 0.00019666400000062367,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09437340700000618
+    },
+    {
+      "batch_index": 62,
+      "batch_size": 64,
+      "compute_seconds": 0.09454228200000614,
+      "data_wait_seconds": 0.00019481600000403887,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09473709800001018
+    },
+    {
+      "batch_index": 63,
+      "batch_size": 64,
+      "compute_seconds": 0.08942789500000003,
+      "data_wait_seconds": 0.00021701199999313303,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08964490699999317
+    },
+    {
+      "batch_index": 64,
+      "batch_size": 64,
+      "compute_seconds": 0.0944615369999866,
+      "data_wait_seconds": 0.0002035830000011174,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09466511999998772
+    },
+    {
+      "batch_index": 65,
+      "batch_size": 64,
+      "compute_seconds": 0.09426181999999983,
+      "data_wait_seconds": 0.00019619699999395834,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09445801699999379
+    },
+    {
+      "batch_index": 66,
+      "batch_size": 64,
+      "compute_seconds": 0.09415809499999739,
+      "data_wait_seconds": 0.00019180999998980042,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09434990499998719
+    },
+    {
+      "batch_index": 67,
+      "batch_size": 64,
+      "compute_seconds": 0.09312679399999979,
+      "data_wait_seconds": 0.00019893099999990227,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09332572499999969
+    },
+    {
+      "batch_index": 68,
+      "batch_size": 64,
+      "compute_seconds": 0.09452219199999945,
+      "data_wait_seconds": 0.0001888009999930773,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09471099299999253
+    },
+    {
+      "batch_index": 69,
+      "batch_size": 64,
+      "compute_seconds": 0.09399226600000077,
+      "data_wait_seconds": 0.00019658899999797086,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09418885499999874
+    },
+    {
+      "batch_index": 70,
+      "batch_size": 64,
+      "compute_seconds": 0.09443847499998981,
+      "data_wait_seconds": 0.00018565999999964333,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09462413499998945
+    },
+    {
+      "batch_index": 71,
+      "batch_size": 64,
+      "compute_seconds": 0.09341400799999633,
+      "data_wait_seconds": 0.00020431100000450897,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09361831900000084
+    },
+    {
+      "batch_index": 72,
+      "batch_size": 64,
+      "compute_seconds": 0.09487863299999333,
+      "data_wait_seconds": 0.0001905179999965867,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09506915099998992
+    },
+    {
+      "batch_index": 73,
+      "batch_size": 64,
+      "compute_seconds": 0.09419451700000536,
+      "data_wait_seconds": 0.00019361599999001555,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09438813299999538
+    },
+    {
+      "batch_index": 74,
+      "batch_size": 64,
+      "compute_seconds": 0.09473334899999486,
+      "data_wait_seconds": 0.00020148599999458838,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09493483499998945
+    },
+    {
+      "batch_index": 75,
+      "batch_size": 64,
+      "compute_seconds": 0.09507809400000156,
+      "data_wait_seconds": 0.0002109360000019933,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09528903000000355
+    },
+    {
+      "batch_index": 76,
+      "batch_size": 64,
+      "compute_seconds": 0.09117272700000001,
+      "data_wait_seconds": 0.00021982299999478982,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0913925499999948
+    },
+    {
+      "batch_index": 77,
+      "batch_size": 64,
+      "compute_seconds": 0.09563332000000457,
+      "data_wait_seconds": 0.00019040799999459068,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09582372799999916
+    },
+    {
+      "batch_index": 78,
+      "batch_size": 64,
+      "compute_seconds": 0.09518377999999927,
+      "data_wait_seconds": 0.0002643440000014152,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09544812400000069
+    },
+    {
+      "batch_index": 79,
+      "batch_size": 64,
+      "compute_seconds": 0.08937777700000993,
+      "data_wait_seconds": 0.00022118100000056984,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0895989580000105
+    },
+    {
+      "batch_index": 80,
+      "batch_size": 64,
+      "compute_seconds": 0.09408318500000235,
+      "data_wait_seconds": 0.00020012499999211286,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09428330999999446
+    },
+    {
+      "batch_index": 81,
+      "batch_size": 64,
+      "compute_seconds": 0.09408684699999981,
+      "data_wait_seconds": 0.00019024899999919853,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.094277095999999
+    },
+    {
+      "batch_index": 82,
+      "batch_size": 64,
+      "compute_seconds": 0.09361100499999964,
+      "data_wait_seconds": 0.00020048599999711314,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09381149099999675
+    },
+    {
+      "batch_index": 83,
+      "batch_size": 64,
+      "compute_seconds": 0.09484825199999136,
+      "data_wait_seconds": 0.0001916149999914296,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09503986699998279
+    },
+    {
+      "batch_index": 84,
+      "batch_size": 64,
+      "compute_seconds": 0.0938931150000002,
+      "data_wait_seconds": 0.00020188300000256731,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09409499800000276
+    },
+    {
+      "batch_index": 85,
+      "batch_size": 64,
+      "compute_seconds": 0.09442053600000122,
+      "data_wait_seconds": 0.0002050089999983129,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09462554499999953
+    },
+    {
+      "batch_index": 86,
+      "batch_size": 64,
+      "compute_seconds": 0.09421750299999587,
+      "data_wait_seconds": 0.00020144999999160973,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09441895299998748
+    },
+    {
+      "batch_index": 87,
+      "batch_size": 64,
+      "compute_seconds": 0.09487521399999821,
+      "data_wait_seconds": 0.00019922799999960716,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09507444199999782
+    },
+    {
+      "batch_index": 88,
+      "batch_size": 64,
+      "compute_seconds": 0.09233793399999968,
+      "data_wait_seconds": 0.00019477099999676284,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09253270499999644
+    },
+    {
+      "batch_index": 89,
+      "batch_size": 64,
+      "compute_seconds": 0.09566523700000573,
+      "data_wait_seconds": 0.00020512599999733538,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09587036300000307
+    },
+    {
+      "batch_index": 90,
+      "batch_size": 64,
+      "compute_seconds": 0.09360433000000512,
+      "data_wait_seconds": 0.00020122799999455765,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09380555799999968
+    },
+    {
+      "batch_index": 91,
+      "batch_size": 64,
+      "compute_seconds": 0.0898140320000067,
+      "data_wait_seconds": 0.00024814199998957065,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09006217399999628
+    },
+    {
+      "batch_index": 92,
+      "batch_size": 64,
+      "compute_seconds": 0.09131986199999176,
+      "data_wait_seconds": 0.00025864200000569326,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09157850399999745
+    },
+    {
+      "batch_index": 93,
+      "batch_size": 64,
+      "compute_seconds": 0.09500408399999571,
+      "data_wait_seconds": 0.00018979400000773694,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09519387800000345
+    },
+    {
+      "batch_index": 94,
+      "batch_size": 64,
+      "compute_seconds": 0.09480907500000058,
+      "data_wait_seconds": 0.00021036799999762934,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0950194429999982
+    },
+    {
+      "batch_index": 95,
+      "batch_size": 64,
+      "compute_seconds": 0.11187309400000345,
+      "data_wait_seconds": 0.00019945500000062566,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.11207254900000407
+    },
+    {
+      "batch_index": 96,
+      "batch_size": 64,
+      "compute_seconds": 0.10028269800000089,
+      "data_wait_seconds": 0.00018766399999492478,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.10047036199999582
+    },
+    {
+      "batch_index": 97,
+      "batch_size": 64,
+      "compute_seconds": 0.12773601500001064,
+      "data_wait_seconds": 0.00021293400000388374,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.12794894900001452
+    },
+    {
+      "batch_index": 98,
+      "batch_size": 64,
+      "compute_seconds": 0.0956851889999939,
+      "data_wait_seconds": 0.000196462999994651,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09588165199998855
+    },
+    {
+      "batch_index": 99,
+      "batch_size": 64,
+      "compute_seconds": 0.09529247199999702,
+      "data_wait_seconds": 0.00021498299999223036,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09550745499998925
+    },
+    {
+      "batch_index": 100,
+      "batch_size": 64,
+      "compute_seconds": 0.08969369300000096,
+      "data_wait_seconds": 0.0002107069999937039,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08990439999999467
+    },
+    {
+      "batch_index": 101,
+      "batch_size": 64,
+      "compute_seconds": 0.09526046000000576,
+      "data_wait_seconds": 0.00023100399999975707,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09549146400000552
+    },
+    {
+      "batch_index": 102,
+      "batch_size": 64,
+      "compute_seconds": 0.09421651700000666,
+      "data_wait_seconds": 0.00020643999999947482,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09442295700000614
+    },
+    {
+      "batch_index": 103,
+      "batch_size": 64,
+      "compute_seconds": 0.09283216699999741,
+      "data_wait_seconds": 0.0002472179999983837,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0930793849999958
+    },
+    {
+      "batch_index": 104,
+      "batch_size": 64,
+      "compute_seconds": 0.09435846799999581,
+      "data_wait_seconds": 0.0003301379999953724,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09468860599999118
+    },
+    {
+      "batch_index": 105,
+      "batch_size": 64,
+      "compute_seconds": 0.09422059600001376,
+      "data_wait_seconds": 0.0002063069999991285,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09442690300001289
+    },
+    {
+      "batch_index": 106,
+      "batch_size": 64,
+      "compute_seconds": 0.09366290100000185,
+      "data_wait_seconds": 0.00021814000000119904,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09388104100000305
+    },
+    {
+      "batch_index": 107,
+      "batch_size": 64,
+      "compute_seconds": 0.09431279099999301,
+      "data_wait_seconds": 0.00028758499999526066,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09460037599998827
+    },
+    {
+      "batch_index": 108,
+      "batch_size": 64,
+      "compute_seconds": 0.094133307000007,
+      "data_wait_seconds": 0.00018618400000036672,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09431949100000736
+    },
+    {
+      "batch_index": 109,
+      "batch_size": 64,
+      "compute_seconds": 0.09441364399999941,
+      "data_wait_seconds": 0.0002102340000078584,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09462387800000727
+    },
+    {
+      "batch_index": 110,
+      "batch_size": 64,
+      "compute_seconds": 0.09614890800000353,
+      "data_wait_seconds": 0.00019575900000745605,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09634466700001099
+    },
+    {
+      "batch_index": 111,
+      "batch_size": 64,
+      "compute_seconds": 0.09004325600000129,
+      "data_wait_seconds": 0.00019614900000419766,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09023940500000549
+    },
+    {
+      "batch_index": 112,
+      "batch_size": 64,
+      "compute_seconds": 0.09502421599999877,
+      "data_wait_seconds": 0.00021182100000771698,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09523603700000649
+    },
+    {
+      "batch_index": 113,
+      "batch_size": 64,
+      "compute_seconds": 0.09450283900000045,
+      "data_wait_seconds": 0.00022583800000575138,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0947286770000062
+    },
+    {
+      "batch_index": 114,
+      "batch_size": 64,
+      "compute_seconds": 0.09232082999999136,
+      "data_wait_seconds": 0.00019431300000860574,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09251514299999997
+    },
+    {
+      "batch_index": 115,
+      "batch_size": 64,
+      "compute_seconds": 0.09451489100000288,
+      "data_wait_seconds": 0.00021291699999892444,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0947278080000018
+    },
+    {
+      "batch_index": 116,
+      "batch_size": 64,
+      "compute_seconds": 0.09199003000000516,
+      "data_wait_seconds": 0.0002116000000000895,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09220163000000525
+    },
+    {
+      "batch_index": 117,
+      "batch_size": 64,
+      "compute_seconds": 0.09480800600000805,
+      "data_wait_seconds": 0.0002608230000049616,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09506882900001301
+    },
+    {
+      "batch_index": 118,
+      "batch_size": 64,
+      "compute_seconds": 0.0922504579999952,
+      "data_wait_seconds": 0.00023747999999557123,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09248793799999078
+    },
+    {
+      "batch_index": 119,
+      "batch_size": 64,
+      "compute_seconds": 0.09695973099999833,
+      "data_wait_seconds": 0.00025877100000570863,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09721850200000404
+    },
+    {
+      "batch_index": 120,
+      "batch_size": 64,
+      "compute_seconds": 0.09080790199999456,
+      "data_wait_seconds": 0.0002765659999965919,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09108446799999115
+    },
+    {
+      "batch_index": 121,
+      "batch_size": 64,
+      "compute_seconds": 0.08957527600000503,
+      "data_wait_seconds": 0.00013848499999369324,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08971376099999873
+    },
+    {
+      "batch_index": 122,
+      "batch_size": 64,
+      "compute_seconds": 0.08917985499999759,
+      "data_wait_seconds": 0.00014991999999836025,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08932977499999595
+    },
+    {
+      "batch_index": 123,
+      "batch_size": 64,
+      "compute_seconds": 0.09155824700000892,
+      "data_wait_seconds": 0.00012774399999671004,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09168599100000563
+    },
+    {
+      "batch_index": 124,
+      "batch_size": 64,
+      "compute_seconds": 0.08961384500000236,
+      "data_wait_seconds": 0.00015284700000961493,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08976669200001197
+    },
+    {
+      "batch_index": 125,
+      "batch_size": 64,
+      "compute_seconds": 0.09117129400002,
+      "data_wait_seconds": 0.00014148900001487164,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.09131278300003487
+    },
+    {
+      "batch_index": 126,
+      "batch_size": 64,
+      "compute_seconds": 0.08969888200002174,
+      "data_wait_seconds": 0.0001465050000035717,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.08984538700002531
+    },
+    {
+      "batch_index": 127,
+      "batch_size": 64,
+      "compute_seconds": 0.09063834799999881,
+      "data_wait_seconds": 0.0001418630000102894,
+      "epoch": 2,
+      "finite_loss": true,
+      "mode": "validation",
+      "total_seconds": 0.0907802110000091
+    }
+  ]
+}

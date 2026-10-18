@@ -1,0 +1,95 @@
+{
+  "batches": {
+    "train": {
+      "compute_seconds": {
+        "count": 224,
+        "max": 0.3354684689999914,
+        "mean": 0.2755947338839288,
+        "median": 0.27403170850000436,
+        "p10": 0.27054374279999466,
+        "p90": 0.2771557397000016
+      },
+      "data_wait_seconds": {
+        "count": 224,
+        "max": 0.000504782999996678,
+        "mean": 0.00021240900892850943,
+        "median": 0.00018397149999316298,
+        "p10": 0.00015178130000066404,
+        "p90": 0.0003600308999963886
+      },
+      "observed_total_batches": 256,
+      "total_seconds": {
+        "count": 224,
+        "max": 0.33562491399999317,
+        "mean": 0.2758071428928573,
+        "median": 0.2743023379999947,
+        "p10": 0.27073893749999484,
+        "p90": 0.2773869454
+      },
+      "warmup_batches_excluded_per_epoch": 16
+    },
+    "validation": {
+      "compute_seconds": {
+        "count": 224,
+        "max": 0.15338356399999498,
+        "mean": 0.09402360552678589,
+        "median": 0.0926371680000102,
+        "p10": 0.09036409459999532,
+        "p90": 0.09554312890000745
+      },
+      "data_wait_seconds": {
+        "count": 224,
+        "max": 0.001806939000005059,
+        "mean": 0.00028175800892883885,
+        "median": 0.0002268874999984405,
+        "p10": 0.0001899305000051754,
+        "p90": 0.00036336460000399037
+      },
+      "observed_total_batches": 256,
+      "total_seconds": {
+        "count": 224,
+        "max": 0.1540404329999916,
+        "mean": 0.09430536353571473,
+        "median": 0.09314094049999255,
+        "p10": 0.09072808880000025,
+        "p90": 0.09581651390000445
+      },
+      "warmup_batches_excluded_per_epoch": 16
+    }
+  },
+  "checkpoint_dir": "/vol/lewam/checkpoints/profile_tc_profile-20261018-v3",
+  "configuration_changes": [
+    "dataset_path=/vol/lewam/datasets/toolhang.h5",
+    "run_name=profile_tc_profile-20261018-v3",
+    "seed=42",
+    "data.load_in_ram=false",
+    "data.num_workers=4",
+    "data.prefetch_factor=2",
+    "train.epochs=2",
+    "train.steps_per_epoch=128",
+    "resume=false"
+  ],
+  "created_at": "2026-10-18T19:48:04.977688+00:00",
+  "cuda": "12.8",
+  "elapsed_seconds": 104.511418636,
+  "gpu": "NVIDIA L4",
+  "loaders": [
+    {
+      "batches": 128,
+      "mode": "train",
+      "samples": 85466
+    },
+    {
+      "batches": 128,
+      "mode": "validation",
+      "samples": 9496
+    }
+  ],
+  "run_id": "profile-20261018-v3",
+  "scope": "Synchronized CUDA throughput profile; not full baseline training",
+  "status": "passed",
+  "synthetic": false,
+  "timing_note": "Compute includes forward/backward/clip/optimizer. Total adds measured next(loader) wait. CUDA synchronization adds diagnostic overhead; loader startup and file saves are reported separately.",
+  "torch": "2.8.0+cu128",
+  "upstream_trainer_sha256": "6eea738b65998cf82a20f1dc377b8a538c5d84bf22e1b4aa2f826a704770377c"
+}

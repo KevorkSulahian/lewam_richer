@@ -1,0 +1,7 @@
+{
+  "app_id": "ap-tz5NWT3L8wtF0oYHhmUjIA",
+  "status": "stopped",
+  "stage": "CPU-only host counter diagnostic",
+  "error": "Ad-hoc probe imported modal_lewam without mounting that module; replaced by standalone minimal CPU probe",
+  "resolution": "host_counter_probe.json confirms /proc/PID/smaps exposes Pss/Rss while smaps_rollup and cgroup peak counters are unavailable"
+}

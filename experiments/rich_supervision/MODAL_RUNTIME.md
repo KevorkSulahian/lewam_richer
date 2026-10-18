@@ -47,8 +47,9 @@ measured throughput and runtime validation.
 |---|---:|---:|---|---:|
 | Prepare | 4 | 16 GiB | None | 2,400 seconds |
 | Smoke | 4 | 32 GiB | One L4 | 1,200 seconds |
+| Profile | 4 | 32 GiB | One L4 | 900 seconds |
 
-Both stages allow one container per function, zero automatic job retries,
+All stages allow one container per function, zero automatic job retries,
 single-use workers, a two-second scale-down window, and a separate 600-second
 startup limit. The controller runs stages sequentially and cancels unfinished
 calls when its bounded wait fails. It deploys no web server or minimum idle GPU.
@@ -86,8 +87,7 @@ empty after completion; no idle GPU service remains.
 The real dataset was downloaded, SHA-256 checked, inspected, and fully decoded.
 Tool Hang reset/render/step and a 16-update TC training plus two-episode
 evaluation smoke passed on an L4. All 43 local tests and nine upstream data
-tests passed. The full 120-epoch baseline remains pending steady-state profiling
-and a resource forecast. Smoke success is not baseline policy success.
+tests passed. The sustained profile and resource forecast now pass; the full 120-epoch baseline remains pending. Smoke success is not baseline policy success.
 
 Historical terminal DNS/approval failures are retained in
 `evidence/modal_connection/connection_probe.json` and `launch_attempt.json`.
@@ -95,3 +95,35 @@ The first image-build failure and corrected CMake order are retained in
 `build_failure_01.json` and the successful V2 source snapshot. These are no
 longer launch blockers. See the report for legacy dependency conflicts and the
 dataset/installed environment version mismatch.
+
+## Sustained profile
+
+Run `profile-20261018-v3` completed 256 real TC updates and validation batches.
+The [visual report](THROUGHPUT_REPORT.md) includes measured throughput,
+RAM/VRAM, checkpoint overhead, and full-baseline resource scenarios. Earlier
+V1/V2 runs preserve the host-counter availability investigation.
+
+For a new run ID:
+
+```bash
+/home/hero/RLM_test/.venv/bin/python -m modal run modal_lewam.py \
+  --stage profile --run-id YOUR_NEW_UNIQUE_RUN_ID \
+  --output-dir experiments/rich_supervision/evidence/modal
+```
+
+Use `--dry-run` to resolve work without submitting a remote function (Modal still
+creates an ephemeral app and function definitions). The profiler script also
+supports `--dry-run` without importing Torch or touching data. It leaves the
+upstream trainer unchanged, synchronizes CUDA for timing, caps both phases at
+128 batches per epoch for two epochs, and excludes 16 warmup batches per phase
+per epoch from steady summaries.
+
+Rebuild the standalone research figures/report using the existing plotting
+interpreter; this command submits no cloud work:
+
+```bash
+/home/hero/RLM_test/.venv/bin/python scripts/rich/report_profile.py \
+  --run experiments/rich_supervision/evidence/modal/profile-20261018-v3 \
+  --output-dir experiments/rich_supervision \
+  --smoke-run experiments/rich_supervision/evidence/modal/bootstrap-20261018-v2
+```

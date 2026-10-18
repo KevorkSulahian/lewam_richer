@@ -1,20 +1,20 @@
 # Implementation status
 
-**Current part:** Part 2 runtime/data bootstrap completed; full P baseline pending.
+**Current part:** Part 2 bootstrap, sustained throughput profile, and resource forecast completed; full P baseline pending.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reproduction:** not completed.
 **Teacher inference and rich-supervision training:** not run.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
 2026-10-18; its app has no running containers. No local GPU is required.
-See [bootstrap report](BOOTSTRAP_REPORT.md) for evidence and limitations.
+See the [bootstrap report](BOOTSTRAP_REPORT.md) and [visual throughput report](THROUGHPUT_REPORT.md) for evidence and limitations.
 Earlier terminal DNS/approval failures and the first image-build failure are
 historical records, not current blockers.
 
 ## Completed implementation
 
 - Full native checkout of upstream `f57659fb26858082975794d37a8f3d380ddc1fa7`
-  on branch `rich-supervision-native`. Original tracked files remain unchanged.
+  on branch `rich-supervision-native`. Original upstream model, trainer, and config files remain unchanged.
   The earlier verified source-import branch/tag is preserved.
 - Read-only source/runtime auditing, strict atomic JSON receipts, HDF5 schema
   inspection, canonical frame hashes, episode coverage, source IDs, action
@@ -25,12 +25,17 @@ historical records, not current blockers.
 - Reused the RLM project's SDK/profile without changing its experiment files,
   volumes, results, or budget ledgers. No credential values were copied.
 - Draft protocol and read-only Physical AI reuse inventory.
+- Optional trainer profiler with CUDA timing, data-loader wait, checkpoint/commit
+  timing, five-second GPU/workload-RAM samples, and exact sampled frame equality.
+- Reproducible PNG/SVG research figures, measured budget scenarios, and a planned
+  full P baseline manifest. GitHub pushes and visual-report preferences are
+  recorded in tracked `AGENTS.md`.
 
 ## Actual validation
 
 | Check | Result |
 |---|---|
-| Local integrity/audit/helper tests | 43 passed |
+| Local integrity/audit/helper/profile tests | 53 passed |
 | Upstream data tests on Modal | 9 passed |
 | Tool Hang acquisition | 5,030,456,346 bytes; pinned revision and LFS SHA-256 verified |
 | Dataset inspection | 200 episodes, 95,962 frames; all action rows finite |
@@ -39,7 +44,10 @@ historical records, not current blockers.
 | Tool Hang simulator | Reset, render, and 20 random steps passed |
 | Original TC training path | 16 real updates, finite losses, checkpoints saved |
 | Checkpoint reload and TC evaluation | Two real episodes completed; 0/2 success |
-| Shutdown | App container list empty after completion |
+| Sustained TC profile | 256 train + 256 validation batches; 224 steady measurements per phase |
+| HDF5/decompressed frame equivalence | All episode boundaries + 64 fixed random rows byte-identical |
+| RAM and VRAM | CUDA peaks recorded; procfs RAM proxy inconsistent, actual host peak unavailable |
+| Shutdown | App container lists empty after completion |
 
 The two rollouts validate execution only. Sixteen updates do not train a
 benchmark policy. Full baseline training and a meaningful success-rate estimate
@@ -49,10 +57,19 @@ does not declare a license. See the report for exact reproducibility notes.
 
 ## Evidence
 
-Current run: `evidence/modal/bootstrap-20261018-v2/` contains prepare/smoke
+Bootstrap run: `evidence/modal/bootstrap-20261018-v2/` contains prepare/smoke
 summaries, dataset manifests, runtime freeze, command logs, checkpoint hashes,
 evaluation artifacts, preliminary resource forecast, and the executed source
 snapshot. `evidence/modal_connection/bootstrap_v2.log` records the cloud launch.
+
+The completed profile is `evidence/modal/profile-20261018-v3/`, with frozen
+source, individual batch timings, telemetry, frame equality, checkpoint/commit
+timings, and forecast inputs. V1/V2 retain successful throughput measurements
+but missing host-memory accounting. V3 captured per-mapping counters, whose
+sum failed consistency checks; the report does not use them as physical RAM.
+A minimal CPU probe verified the supported
+`/proc/PID/smaps` interface before the final run. These earlier runs remain
+separate evidence; no missing memory measurement is represented as zero.
 
 Earlier `evidence/phase0/` receipts describe the local audit environment and
 source import. Their missing local CUDA/simulator checks do not describe the
@@ -60,12 +77,14 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Measure at least 100 steady-state TC updates and checkpoint overhead on the
-   selected L4 runtime. The eight-update warm epoch supports only a preliminary
-   forecast, currently roughly 10–14 GPU hours for 120 epochs before overhead.
-2. Record the full baseline resource envelope and run unmodified P training
-   (seed 42, 120 epochs), then the prescribed TC evaluation. Save a separate
-   baseline manifest; do not reuse the smoke checkpoint as a trained baseline.
+1. Run full P seed-42 training (120 epochs, 160,320 updates) with the measured
+   L4/mmap/four-worker settings, then the initial 50-episode TC evaluation.
+   The central planning scenario is 15.7 worker-hours / approximately
+   $19.54 requested compute, including contingency; see the report
+   for exclusions and uncertainty. `baseline_P_manifest.json` records the exact
+   intended upstream argument vectors. It is explicitly planned, not executed.
+2. Record trained checkpoints, task outcomes, logs, and the reproduction note;
+   complete additional evaluation seeds where feasible. G1 remains open.
 3. Implement Q episode splits, training-only statistics, exact frame/crop joins,
    and annotation export/review; then grounding A/B and teacher-gated C/D pilots.
 

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/profile_baseline.py",
+    "--storage",
+    "/vol/lewam",
+    "--run-id",
+    "profile-20261018-v1",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/profile-20261018-v1/profile",
+    "--steps-per-epoch",
+    "128"
+  ],
+  "elapsed_seconds": 138.831317562,
+  "log": "/vol/lewam/results/rich_supervision/modal/profile-20261018-v1/profile/tc_profile.log",
+  "output_tail": "19:36:18 | INFO  | __init__.py | generated new fontManager\n[lewam] data_source=decomp frames=(95962, 3, 224, 224) starts=94962 raw_dim=7 history_stride=1 goal_type=none\n[lewam] params=15.89M  w_reg=0.04\n[lewam] lr groups: encoder lr=1.00e-04 n=11292576, policy lr=1.00e-04 n=2746375, dynamics lr=1.00e-04 n=1851264\n[lewam] precision=fp32\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n[lewam] ep 1/2  train[act=2.01004 state=0.25828 reg=14.46398 zstd=0.41375]  val[act=1.93753 state=0.20596 reg=17.07705 zstd=0.38913]  lr=2.00e-05  53.7s\n[lewam] ep 2/2  train[act=1.68572 state=0.17653 reg=9.78566 zstd=0.54959]  val[act=1.41740 state=0.07979 reg=9.82848 zstd=0.63646]  lr=3.00e-05  48.3s\n[lewam] DONE best_val=1.41740\n{\"status\": \"passed\", \"elapsed_seconds\": 104.64673274300002, \"steady_training_updates\": 224}\n",
+  "returncode": 0,
+  "started_at": "2026-10-18T19:36:10.942703+00:00",
+  "status": "passed"
+}
