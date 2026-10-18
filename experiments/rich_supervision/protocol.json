@@ -71,16 +71,19 @@
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
     "smoke_evaluation_episodes": 2,
-    "full_baseline_status": "ready_for_full_training_after_measured_resource_forecast",
+    "full_baseline_status": "authorized_prepared",
     "completed_profile_run_id": "profile-20261018-v3",
     "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
     "gpu_profile_timeout_seconds": 900,
-    "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation"
+    "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation",
+    "baseline_run_id": "seed42-20261019-v1",
+    "baseline_timeout_seconds": 72000,
+    "baseline_detached": true
   },
   "budget": {
     "paid_inference": false,
     "cloud_jobs": true,
-    "cloud_scope": "Completed setup/smoke and three bounded profiles; full baseline/four-arm study not launched",
+    "cloud_scope": "User authorized one full P seed-42 baseline plus initial 50-episode evaluation on a single L4; four-arm study not launched",
     "pilot_max_fits": 6,
     "pilot_max_epochs": 10,
     "pilot_max_rollouts": 120,

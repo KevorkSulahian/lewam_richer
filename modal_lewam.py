@@ -10,6 +10,8 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 import time
 from uuid import uuid4
@@ -27,6 +29,10 @@ from lewam.rich_supervision.remote_runtime import (
     training_smoke_command, training_profile_command, validate_run_id,
 )
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now, verify_source_snapshot
+from lewam.rich_supervision.baseline import (
+    BASELINE_TIMEOUT, TRAIN_TIMEOUT, EVAL_TIMEOUT, evaluation_command as baseline_evaluation_command,
+    training_command as baseline_training_command, training_progress, require_complete, run_name as baseline_run_name,
+)
 
 APP_NAME = "lewam-rich-supervision"
 VOLUME_NAME = "lewam-rich-supervision-storage"
@@ -203,16 +209,118 @@ def profile(run_id: str) -> dict:
         return _finish(output, {"status": "failed", "stage": "profile", "error": f"{type(exc).__name__}: {exc}"})
 
 
+@app.function(image=image, gpu="L4", cpu=(4, 4), memory=(32768, 32768),
+              volumes={str(STORAGE): volume}, max_containers=1, retries=0,
+              timeout=BASELINE_TIMEOUT, startup_timeout=600, scaledown_window=2, single_use_containers=True)
+def baseline(run_id: str) -> dict:
+    output = _start(run_id, "baseline")
+    phase = "validating_inputs"
+    name = baseline_run_name(run_id)
+    local_run = Path("/tmp/lewam_p") / name
+    checkpoint_dir = STORAGE / "checkpoints" / name
+
+    def heartbeat():
+        log = output / "tc_training.log"
+        progress = training_progress(log.read_text(errors="replace")) if log.exists() else {}
+        receipt = {"updated_at": utc_now(), "status": "running", "phase": phase,
+                   "run_name": name, "checkpoint_dir": str(checkpoint_dir), **progress}
+        try:
+            gpu = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used",
+                "--format=csv,noheader,nounits"], capture_output=True, text=True, check=True, timeout=5)
+            receipt["gpu_util_percent"], receipt["gpu_used_MiB"] = [float(v.strip()) for v in gpu.stdout.strip().splitlines()[0].split(",")]
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            receipt["gpu_probe_error"] = type(exc).__name__
+        for filename in ("train_config.yaml", "lewam_config.json"):
+            if (local_run / filename).exists():
+                shutil.copyfile(local_run / filename, output / filename)
+        atomic_json(output / "progress.json", receipt)
+        volume.commit()
+
+    try:
+        import torch
+        heartbeat()
+        source = verify_source_snapshot(REMOTE, REMOTE / "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json")
+        atomic_json(output / "source_verification.json", source)
+        if source["status"] != "passed":
+            raise RuntimeError("Upstream source verification failed")
+        acquisition = json.loads((STORAGE / "datasets/toolhang_source_manifest.json").read_text())
+        fingerprint = json.loads((STORAGE / "decomp/toolhang/source_fingerprint.json").read_text())
+        protocol = json.loads((REMOTE / "experiments/rich_supervision/protocol.json").read_text())
+        if (acquisition["status"] != "passed" or acquisition["sha256"] != protocol["dataset"]["sha256"]
+                or acquisition["revision"] != protocol["dataset"]["revision"]
+                or fingerprint["source_sha256"] != acquisition["sha256"]):
+            raise RuntimeError("Prepared dataset differs from the frozen protocol")
+        atomic_json(output / "dataset_source.json", acquisition)
+        if file_sha256(STORAGE / "datasets/toolhang.h5") != acquisition["sha256"]:
+            raise RuntimeError("Dataset bytes changed after acquisition")
+        phase = "validating_decoded_frames"
+        heartbeat()
+        if file_sha256(STORAGE / "decomp/toolhang/pixels.npy") != fingerprint["decoded_sha256"]:
+            raise RuntimeError("Decoded bytes changed after preparation")
+        if not torch.cuda.is_available():
+            raise RuntimeError("Baseline worker has no CUDA device")
+        torch.ones(1, device="cuda").sum().item()
+        atomic_json(output / "gpu.json", {"device": torch.cuda.get_device_name(0),
+            "torch": torch.__version__, "cuda": torch.version.cuda})
+        if local_run.exists():
+            raise FileExistsError(f"Refuse to reuse local run: {local_run}")
+        checkpoint_dir.mkdir(parents=True, exist_ok=False)
+        atomic_json(output / "execution_plan.json", {"run_name": name, "training": baseline_training_command(STORAGE, run_id),
+            "evaluation": baseline_evaluation_command(run_id), "function_timeout_seconds": BASELINE_TIMEOUT,
+            "training_timeout_seconds": TRAIN_TIMEOUT, "evaluation_timeout_seconds": EVAL_TIMEOUT,
+            "resume": False, "automatic_retries": 0, "epoch_checkpoint_sync": "Upstream durable_sync uses temporary files and atomic replace on persistent Volume"})
+        phase = "training"
+        heartbeat()
+        training = run_logged(baseline_training_command(STORAGE, run_id), root=REMOTE,
+            output=output, name="tc_training", timeout=TRAIN_TIMEOUT, commit=heartbeat)
+        if training["status"] != "passed":
+            raise RuntimeError("Full TC training failed; preserved receipts identify the cause")
+        state = torch.load(checkpoint_dir / "lewam_full.pt", map_location="cpu", weights_only=False)
+        progress = training_progress((output / "tc_training.log").read_text())
+        require_complete(progress, checkpoint_epoch=state["epoch"], collapse_marker=(local_run / "collapse_killed").exists())
+        if not all(torch.isfinite(value).all().item() for value in state["model"].values()):
+            raise RuntimeError("Final model checkpoint contains nonfinite values")
+        del state
+        checkpoints = {p.name: {"sha256": file_sha256(p), "bytes": p.stat().st_size}
+                       for p in checkpoint_dir.glob("*.pt")}
+        if "lewam_best.pt" not in checkpoints:
+            raise RuntimeError("Full run has no best checkpoint")
+        atomic_json(output / "checkpoint_manifest.json", checkpoints)
+        phase = "evaluation"
+        heartbeat()
+        evaluation = run_logged(baseline_evaluation_command(run_id), root=REMOTE,
+            output=output, name="tc_evaluation", timeout=EVAL_TIMEOUT, commit=heartbeat)
+        if evaluation["status"] != "passed":
+            raise RuntimeError("50-episode TC evaluation failed")
+        eval_dir = STORAGE / "eval/lewam_policy" / name
+        for path in eval_dir.glob("*.txt"):
+            shutil.copyfile(path, output / path.name)
+        atomic_json(output / "progress.json", {"updated_at": utc_now(), "status": "completed",
+            "phase": "completed", "epochs_completed": 120, "evaluation_episodes": 50})
+        return _finish(output, {"status": "passed", "stage": "baseline", "synthetic": False,
+            "run_name": name, "epochs_completed": 120, "evaluation_episodes": 50,
+            "checkpoint_dir": str(checkpoint_dir), "evaluation_dir": str(eval_dir),
+            "scope": "P seed-42 full TC training and initial native-task evaluation; Q/teacher experiments not launched"})
+    except Exception as exc:
+        atomic_json(output / "progress.json", {"updated_at": utc_now(), "status": "failed", "phase": phase,
+            "error": f"{type(exc).__name__}: {exc}"})
+        return _finish(output, {"status": "failed", "stage": "baseline", "phase": phase,
+            "error": f"{type(exc).__name__}: {exc}"})
+
+
 @app.local_entrypoint()
 def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervision/evidence/modal",
          run_id: str = "", dry_run: bool = False):
-    if stage not in {"prepare", "smoke", "bootstrap", "profile"}:
-        raise ValueError("Choose prepare, smoke, bootstrap, or profile")
+    if stage not in {"prepare", "smoke", "bootstrap", "profile", "baseline"}:
+        raise ValueError("Choose prepare, smoke, bootstrap, profile, or baseline")
     run_id = validate_run_id(run_id or f"bootstrap-{uuid4().hex}")
     if dry_run:
         print(json.dumps({"stage": stage, "run_id": run_id, "volume": VOLUME_NAME,
             "profile_command": training_profile_command(STORAGE, run_id, STORAGE / "results/rich_supervision/modal" / run_id / "profile")
-                if stage == "profile" else None, "remote_functions_submitted": False}, indent=2))
+                if stage == "profile" else None,
+            "baseline_training": baseline_training_command(STORAGE, run_id) if stage == "baseline" else None,
+            "baseline_evaluation": baseline_evaluation_command(run_id) if stage == "baseline" else None,
+            "remote_functions_submitted": False}, indent=2))
         return
     destination = Path(output_dir) / run_id
     destination.mkdir(parents=True, exist_ok=False)
@@ -226,6 +334,15 @@ def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervisi
         target.write_bytes(path.read_bytes())
         source_manifest[str(relative)] = file_sha256(path)
     atomic_json(destination / "source/source_manifest.json", source_manifest)
+    if stage == "baseline":
+        call = baseline.spawn(run_id)
+        receipt = {"submitted_at": utc_now(), "stage": stage, "run_id": run_id, "run_name": baseline_run_name(run_id),
+            "call_id": call.object_id, "app_id": app.app_id, "volume": VOLUME_NAME, "status": "submitted",
+            "launch_mode": "submit_only; invoke modal run --detach so work survives local exit",
+            "remote_evidence_path": str(STORAGE / "results/rich_supervision/modal" / run_id / "baseline")}
+        atomic_json(destination / "baseline_call.json", receipt)
+        print(json.dumps(receipt, indent=2))
+        return
     stages = ["prepare", "smoke"] if stage == "bootstrap" else [stage]
     for current in stages:
         function = {"prepare": prepare, "smoke": smoke, "profile": profile}[current]

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "created_at": "2026-10-18T19:50:12.067897+00:00",
-  "status": "planned_not_launched",
+  "status": "authorized_prepared",
   "protocol": "P upstream TC baseline",
-  "run_name": "p_tc_seed42_20261018_v1",
+  "run_name": "p_tc_seed42-20261019-v1",
   "training_seed": 42,
   "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
   "dataset": {
@@ -17,8 +17,10 @@
     "--config-name",
     "tc",
     "dataset_path=/vol/lewam/datasets/toolhang.h5",
-    "run_name=p_tc_seed42_20261018_v1",
+    "run_name=p_tc_seed42-20261019-v1",
     "seed=42",
+    "run_dir=/tmp/lewam_p/p_tc_seed42-20261019-v1",
+    "ckpt_sync_dir=/vol/lewam/checkpoints/p_tc_seed42-20261019-v1",
     "data.source=decomp",
     "data.load_in_ram=false",
     "data.num_workers=4",
@@ -35,7 +37,7 @@
     "scripts/eval_lewam.py",
     "--config-name",
     "toolhang",
-    "policy=p_tc_seed42_20261018_v1",
+    "policy=p_tc_seed42-20261019-v1",
     "seed=42",
     "eval.num_eval=50",
     "eval.mode=lewam_policy",
@@ -47,7 +49,8 @@
   "resource_adaptations": {
     "data_source": "decompressed mmap instead of preloading",
     "workers": 4,
-    "prefetch_factor": 2
+    "prefetch_factor": 2,
+    "checkpoint_storage": "Ephemeral local run directory; upstream durable_sync atomically replaces checkpoints on persistent Volume after each epoch"
   },
   "hardware": {
     "gpu": "L4",
@@ -69,5 +72,13 @@
   "central_estimated_worker_hours": 15.71031809507241,
   "central_estimated_requested_compute_usd": 19.537100217942527,
   "large_study_launched": false,
-  "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation"
+  "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation",
+  "authorized_at": "2026-10-18T20:18:20.015631+00:00",
+  "authorization_source": "User: start the approximately 13-hour run and sleep after training begins (2026-10-19)",
+  "run_id": "seed42-20261019-v1",
+  "function_timeout_seconds": 72000,
+  "training_timeout_seconds": 64800,
+  "evaluation_timeout_seconds": 5400,
+  "automatic_retries": 0,
+  "launch_mode": "Modal detached submit-only; no local controller required"
 }

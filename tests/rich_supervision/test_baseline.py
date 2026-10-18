@@ -1,0 +1,34 @@
+"""Guard against silently shortening, resuming, or mislabeling the paper baseline."""
+
+import pytest
+
+from lewam.rich_supervision.baseline import evaluation_command, require_complete, training_command, training_progress
+
+
+def test_full_baseline_preserves_native_training_and_atomic_sync(tmp_path):
+    command = training_command(tmp_path, "seed42-test")
+    assert command[command.index("--config-name") + 1] == "tc"
+    for value in ["train.epochs=120", "train.warmup_epochs=10", "train.steps_per_epoch=0",
+                  "train.batch_size=64", "train.precision=fp32", "seed=42", "resume=false"]:
+        assert value in command
+    assert not any(arg.startswith("model.") for arg in command)
+    assert f"ckpt_sync_dir={tmp_path / 'checkpoints/p_tc_seed42-test'}" in command
+    assert "eval.num_eval=50" in evaluation_command("seed42-test")
+    assert "policy=p_tc_seed42-test" in evaluation_command("seed42-test")
+
+
+@pytest.mark.parametrize("text", ["train[act=nan]", "val[state=inf]", "val[reg=-inf]", "[lewam] COLLAPSE_KILL"])
+def test_failed_scientific_run_stops_before_evaluation(text):
+    with pytest.raises(ValueError):
+        training_progress(text)
+
+
+def test_truncated_successful_process_is_not_a_completed_baseline():
+    progress = training_progress("[lewam] precision=fp32\n[lewam] ep 12/120  train[act=1.2] val[act=1.1] lr=1e-4  384.1s\n[lewam] DONE best_val=1.1")
+    assert progress["last_epoch_logged"] == 12
+    with pytest.raises(ValueError):
+        require_complete(progress, checkpoint_epoch=11, collapse_marker=False)
+    progress = training_progress("[lewam] ep 120/120 train[act=1] val[act=1] lr=1e-4  380.2s\n[lewam] DONE")
+    require_complete(progress, checkpoint_epoch=119, collapse_marker=False)
+    with pytest.raises(ValueError):
+        require_complete(progress, checkpoint_epoch=118, collapse_marker=False)

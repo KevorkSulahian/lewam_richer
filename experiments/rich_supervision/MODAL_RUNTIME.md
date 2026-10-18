@@ -48,6 +48,7 @@ measured throughput and runtime validation.
 | Prepare | 4 | 16 GiB | None | 2,400 seconds |
 | Smoke | 4 | 32 GiB | One L4 | 1,200 seconds |
 | Profile | 4 | 32 GiB | One L4 | 900 seconds |
+| Full P baseline + initial evaluation | 4 | 32 GiB | One L4 | 20 hours |
 
 All stages allow one container per function, zero automatic job retries,
 single-use workers, a two-second scale-down window, and a separate 600-second
@@ -127,3 +128,33 @@ interpreter; this command submits no cloud work:
   --output-dir experiments/rich_supervision \
   --smoke-run experiments/rich_supervision/evidence/modal/bootstrap-20261018-v2
 ```
+
+## Authorized detached full baseline
+
+The user authorized the full P run on 2026-10-19. Launch exactly once with a
+fresh run ID; a baseline submission returns after saving its app/call IDs:
+
+```bash
+/home/hero/RLM_test/.venv/bin/python -m modal run --detach modal_lewam.py \
+  --stage baseline --run-id seed42-20261019-v1 \
+  --output-dir experiments/rich_supervision/evidence/modal
+```
+
+`--detach` is required for the submit-only baseline path to survive local exit,
+as described in [Modal app lifecycle documentation](https://modal.com/docs/guide/apps).
+The worker keeps the upstream TC schedule and model/loss code, with no profiler
+wrappers: 120 epochs, batch 64, fp32, warmup ten, no batch cap, seed 42. It then
+runs 50 full-trajectory native-task episodes using the best checkpoint.
+
+Upstream `durable_sync` mirrors completed checkpoint files using temporary files
+and atomic replace from an ephemeral local run directory to the Volume. The
+parent commits progress/logs about every 30 seconds. Checkpoints survive local
+client exit; automatic worker retries/resume are disabled because upstream
+resume does not restore all RNG state. A nonfinite loss, collapse stop, or an
+incomplete final epoch prevents the run from being labeled complete or evaluated
+as a completed baseline.
+
+Training has an 18-hour command limit, evaluation a 90-minute limit, and the
+function a 20-hour limit plus a separate 600-second startup allowance. These are
+execution bounds, not an exact 13-hour duration or billing guarantee. The
+measured forecast is in `THROUGHPUT_REPORT.md`. No A/B/C/D study is launched.
