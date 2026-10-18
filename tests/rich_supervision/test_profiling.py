@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from lewam.rich_supervision.profiling import TrainerProfiler, resource_forecast, summarize_batches
+from lewam.rich_supervision.profiling import TrainerProfiler, process_tree_memory, resource_forecast, summarize_batches
 
 
 def records():
@@ -70,3 +70,21 @@ def test_dry_run_needs_no_torch_gpu_or_dataset(tmp_path):
     payload = json.loads(result.stdout)
     assert payload["training_updates"] == 256 and payload["steady_updates_after_warmup"] == 224
     assert not output.exists()
+
+
+def test_memory_includes_descendants_and_preserves_missing_accounting(tmp_path):
+    for pid, parent, pss in [(10, 1, 100), (11, 10, 40), (12, 11, 20), (99, 1, 9000)]:
+        directory = tmp_path / str(pid)
+        directory.mkdir()
+        (directory / "status").write_text(f"Name:\tfixture\nPPid:\t{parent}\n")
+        (directory / "smaps_rollup").write_text(f"Rss: {pss * 2} kB\nPss: {pss} kB\n")
+    result = process_tree_memory(proc_root=tmp_path, pid=10)
+    assert result["process_tree_pss_bytes"] == 160 * 1024
+    assert result["process_tree_memory_status"] == "available"
+    (tmp_path / "12/smaps_rollup").unlink()
+    result = process_tree_memory(proc_root=tmp_path, pid=10)
+    assert result["process_tree_memory_status"] == "partial"
+    assert result["processes_accounted"] == 2
+    result = process_tree_memory(proc_root=tmp_path, pid=1000)
+    assert result["process_tree_memory_status"] == "unavailable"
+    assert "process_tree_pss_bytes" not in result

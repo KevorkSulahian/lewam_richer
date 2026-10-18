@@ -14,7 +14,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from lewam.rich_supervision.profiling import TrainerProfiler, summarize_batches
+from lewam.rich_supervision.profiling import TrainerProfiler, process_tree_memory, summarize_batches
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
 from lewam.rich_supervision.remote_runtime import validate_run_id
 
@@ -86,6 +86,7 @@ def main():
                 path = Path("/sys/fs/cgroup") / key
                 if path.exists():
                     sample[key] = int(path.read_text())
+            sample.update(process_tree_memory())
             try:
                 result = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,utilization.memory,memory.used,power.draw",
                     "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=3, check=True)
@@ -108,6 +109,7 @@ def main():
         monitor_thread.join(timeout=4)
         atomic_json(args.output / "batch_timings.json", {"records": profiler.records, "blocks": profiler.blocks})
         atomic_json(args.output / "telemetry.json", {"samples": telemetry,
+                    "host_memory_scope": "Sampled profiler process tree PSS; shared pages apportioned by Linux. Excludes Modal service processes and unresident file cache; not a container peak or hard bound.",
                     "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated(),
                     "cuda_peak_reserved_bytes": torch.cuda.max_memory_reserved()})
         atomic_json(args.output / "checkpoint_timings.json", {"saves": profiler.saves})

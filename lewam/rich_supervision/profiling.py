@@ -7,9 +7,48 @@ Pure summaries are kept independent of Torch for offline verification.
 from __future__ import annotations
 
 import math
+import os
 from pathlib import Path
 import statistics
 import time
+
+
+def process_tree_memory(*, proc_root: Path = Path("/proc"), pid: int | None = None) -> dict:
+    """Sample process-tree PSS; shared frame pages are apportioned, not repeated.
+
+    This is a sampled workload measure, not container peak RAM. Vanished children
+    and unavailable procfs accounting are reported explicitly.
+    """
+    pid = os.getpid() if pid is None else pid
+    parents = {}
+    for directory in proc_root.iterdir():
+        if not directory.name.isdigit():
+            continue
+        try:
+            fields = dict(line.split(":", 1) for line in (directory / "status").read_text().splitlines() if ":" in line)
+            parents[int(directory.name)] = int(fields["PPid"].strip())
+        except (OSError, ValueError, KeyError):
+            continue
+    descendants = {pid}
+    while True:
+        expanded = descendants | {child for child, parent in parents.items() if parent in descendants}
+        if expanded == descendants:
+            break
+        descendants = expanded
+    rss, pss, accounted = 0, 0, 0
+    for child in descendants:
+        try:
+            fields = dict(line.split(":", 1) for line in (proc_root / str(child) / "smaps_rollup").read_text().splitlines() if ":" in line)
+            pss += int(fields["Pss"].split()[0]) * 1024
+            rss += int(fields["Rss"].split()[0]) * 1024
+            accounted += 1
+        except (OSError, ValueError, KeyError):
+            continue
+    result = {"processes_found": len(descendants), "processes_accounted": accounted,
+              "process_tree_memory_status": "available" if accounted == len(descendants) else "partial" if accounted else "unavailable"}
+    if accounted:
+        result.update(process_tree_pss_bytes=pss, process_tree_rss_bytes=rss)
+    return result
 
 
 def quantile(values: list[float], q: float) -> float:
