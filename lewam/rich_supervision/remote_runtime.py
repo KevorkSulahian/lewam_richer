@@ -90,6 +90,12 @@ def evaluation_smoke_command(run_id: str, *, python: str = sys.executable) -> li
         "eval.mode=lewam_policy", "eval.full_traj=true", "eval.task_only=true"]
 
 
+def training_profile_command(storage: Path, run_id: str, output: Path, *, python: str = sys.executable) -> list[str]:
+    validate_run_id(run_id)
+    return [python, "scripts/rich/profile_baseline.py", "--storage", str(storage),
+            "--run-id", run_id, "--output", str(output), "--steps-per-epoch", "128"]
+
+
 def run_logged(command: list[str], *, root: Path, output: Path, name: str,
                timeout: int, commit=None) -> dict:
     """Persist stdout and an exit receipt, committing progress while work runs."""

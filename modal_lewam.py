@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import sys
+import time
 from uuid import uuid4
 
 import modal
@@ -23,7 +24,7 @@ sys.path.insert(0, str(ROOT))
 from lewam.rich_supervision.remote_runtime import (
     DEXMIMICGEN_SHA, ROBOMIMIC_SHA, UPSTREAM_SHA, acquire_toolhang, decode_frames,
     evaluation_smoke_command, evidence_bundle, extract_evidence, run_logged,
-    training_smoke_command, validate_run_id,
+    training_smoke_command, training_profile_command, validate_run_id,
 )
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now, verify_source_snapshot
 
@@ -164,17 +165,70 @@ def smoke(run_id: str) -> dict:
         return _finish(output, {"status": "failed", "stage": "smoke", "error": f"{type(exc).__name__}: {exc}"})
 
 
+@app.function(image=image, gpu="L4", cpu=(4, 4), memory=(32768, 32768),
+              volumes={str(STORAGE): volume}, max_containers=1, retries=0,
+              timeout=900, startup_timeout=600, scaledown_window=2, single_use_containers=True)
+def profile(run_id: str) -> dict:
+    output = _start(run_id, "profile")
+    try:
+        source = verify_source_snapshot(REMOTE, REMOTE / "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json")
+        atomic_json(output / "source_verification.json", source)
+        if source["status"] != "passed":
+            raise RuntimeError("Upstream source verification failed")
+        acquisition = json.loads((STORAGE / "datasets/toolhang_source_manifest.json").read_text())
+        fingerprint = json.loads((STORAGE / "decomp/toolhang/source_fingerprint.json").read_text())
+        if acquisition["status"] != "passed" or fingerprint["source_sha256"] != acquisition["sha256"]:
+            raise RuntimeError("Prepared dataset/decompression manifests do not agree")
+        atomic_json(output / "dataset_source.json", acquisition)
+        training = run_logged(training_profile_command(STORAGE, run_id, output), root=REMOTE,
+            output=output, name="tc_profile", timeout=660, commit=volume.commit)
+        if training["status"] != "passed":
+            raise RuntimeError("Sustained TC profile failed; inspect preserved logs")
+        checkpoint_dir = STORAGE / "checkpoints" / f"profile_tc_{run_id}"
+        checkpoints = {p.name: {"sha256": file_sha256(p), "bytes": p.stat().st_size}
+                       for p in checkpoint_dir.glob("*.pt")}
+        if "lewam_best.pt" not in checkpoints:
+            raise RuntimeError("Profile did not produce a best checkpoint")
+        atomic_json(output / "checkpoint_manifest.json", checkpoints)
+        commit_start = time.perf_counter()
+        volume.commit()
+        atomic_json(output / "final_volume_commit.json", {"elapsed_seconds": time.perf_counter() - commit_start,
+            "scope": "Final commit after periodic commits; not an isolated per-epoch flush benchmark"})
+        measured = json.loads((output / "profile.json").read_text())
+        return _finish(output, {"status": "passed", "stage": "profile", "synthetic": False,
+            "training_updates": measured["batches"]["train"]["observed_total_batches"],
+            "steady_training_updates": measured["batches"]["train"]["total_seconds"]["count"],
+            "scope": "Bounded sustained throughput and resource profile; full TC baseline remains untrained"})
+    except Exception as exc:
+        return _finish(output, {"status": "failed", "stage": "profile", "error": f"{type(exc).__name__}: {exc}"})
+
+
 @app.local_entrypoint()
 def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervision/evidence/modal",
-         run_id: str = ""):
-    if stage not in {"prepare", "smoke", "bootstrap"}:
-        raise ValueError("Choose prepare, smoke, or bootstrap")
+         run_id: str = "", dry_run: bool = False):
+    if stage not in {"prepare", "smoke", "bootstrap", "profile"}:
+        raise ValueError("Choose prepare, smoke, bootstrap, or profile")
     run_id = validate_run_id(run_id or f"bootstrap-{uuid4().hex}")
+    if dry_run:
+        print(json.dumps({"stage": stage, "run_id": run_id, "volume": VOLUME_NAME,
+            "profile_command": training_profile_command(STORAGE, run_id, STORAGE / "results/rich_supervision/modal" / run_id / "profile")
+                if stage == "profile" else None, "remote_functions_submitted": False}, indent=2))
+        return
     destination = Path(output_dir) / run_id
     destination.mkdir(parents=True, exist_ok=False)
+    sources = [ROOT / "modal_lewam.py", *sorted((ROOT / "lewam/rich_supervision").glob("*.py")),
+               *sorted((ROOT / "scripts/rich").glob("*.py"))]
+    source_manifest = {}
+    for path in sources:
+        relative = path.relative_to(ROOT)
+        target = destination / "source" / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(path.read_bytes())
+        source_manifest[str(relative)] = file_sha256(path)
+    atomic_json(destination / "source/source_manifest.json", source_manifest)
     stages = ["prepare", "smoke"] if stage == "bootstrap" else [stage]
     for current in stages:
-        function = prepare if current == "prepare" else smoke
+        function = {"prepare": prepare, "smoke": smoke, "profile": profile}[current]
         call = function.spawn(run_id)
         atomic_json(destination / f"{current}_call.json", {"stage": current, "run_id": run_id,
             "call_id": call.object_id, "volume": VOLUME_NAME, "status": "submitted"})
