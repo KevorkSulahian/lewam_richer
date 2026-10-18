@@ -1,0 +1,97 @@
+# Modal runtime and acquisition
+
+## Existing account
+
+The Modal SDK is already installed in `/home/hero/RLM_test/.venv/bin/python`.
+Its active profile is `rsb-research`, with credential fields present in the
+existing user configuration. Values are neither copied into this repository
+nor attached to remote containers. No RLM experiment files, volumes, budgets,
+or results were modified.
+
+The user explicitly requested Modal for this experiment. `protocol.json` now
+records that provider and permits the bounded setup/smoke stages. Local GPU
+availability is not a prerequisite for this execution design.
+
+## Implemented workflow
+
+`modal_lewam.py` defines the `lewam-rich-supervision` app and the new independent
+`lewam-rich-supervision-storage` persistent Volume.
+
+1. Build a Python 3.11 runtime, using the upstream dependency specification,
+   an explicit CUDA 12.8 Torch/torchvision pair, EGL system packages, and pinned
+   robomimic/DexMimicGen sources. Clone the full pinned upstream LeWAM revision
+   remotely and overlay the optional audit/runner helpers.
+2. On a CPU worker, resolve Tool Hang to an immutable Hub revision, require
+   its LFS SHA-256, download `toolhang.h5`, verify bytes, record source terms as
+   returned by metadata, inspect real frames/actions, and decompress the scene
+   camera. Keep source data and frame arrays on the Volume.
+3. Persist runtime package versions and dependency-check output, and run the
+   upstream decompressed-data tests. The upstream installer intentionally uses
+   `--no-deps` for old robot package requirements; dependency-check findings
+   remain visible rather than silently changing the released simulator pins.
+4. On a single L4 worker, check CUDA and Tool Hang reset/render/step behavior.
+   Run two short epochs capped at eight training updates each, with the
+   original model architecture and fp32/batch64 settings, then evaluate two
+   initializations through the TC policy path.
+5. Return small receipts/logs locally. Keep HDF5, decoded frames, checkpoints,
+   and videos on the Volume, with committed progress and source/checkpoint
+   hashes.
+
+This is an engineering smoke run. It does not produce a trained paper baseline
+or a meaningful two-episode benchmark success estimate. The full TC run follows
+measured throughput and runtime validation.
+
+## Resource limits
+
+| Stage | CPU cores | Host RAM | GPU | Function timeout |
+|---|---:|---:|---|---:|
+| Prepare | 4 | 16 GiB | None | 2,400 seconds |
+| Smoke | 4 | 32 GiB | One L4 | 1,200 seconds |
+
+Both stages allow one container per function, zero automatic job retries,
+single-use workers, a two-second scale-down window, and a separate 600-second
+startup limit. The controller runs stages sequentially and cancels unfinished
+calls when its bounded wait fails. It deploys no web server or minimum idle GPU.
+
+Using the [Modal resource prices](https://modal.com/pricing) inspected on
+2026-10-18, the sum of requested function-time GPU/CPU/RAM maxima is about
+$0.63 before startup/build/storage/egress and any account-specific differences.
+This is a planning calculation, not a bill or a guaranteed total spend ceiling.
+No large A/B/C/D training allocation has been launched or charged by this code.
+
+## Run command
+
+From `/home/hero/lewam_richer/lewam`:
+
+```bash
+/home/hero/RLM_test/.venv/bin/python -m modal run modal_lewam.py \
+  --stage bootstrap \
+  --run-id YOUR_NEW_UNIQUE_RUN_ID \
+  --output-dir experiments/rich_supervision/evidence/modal
+```
+
+`--stage prepare` runs acquisition/CPU checks only. `--stage smoke` uses prepared
+data on the same Volume. A run ID is claimed exclusively for each stage; after
+an actual failed cloud call, use a new run ID to preserve its failure evidence.
+Local output directories are also created exclusively. Do not blindly rerun
+an uncertain submission: inspect a saved call ID first.
+
+## Completed execution
+
+Run `bootstrap-20261018-v2` completed prepare and GPU smoke successfully on
+2026-10-18. Its [report](BOOTSTRAP_REPORT.md) links acquisition, environment,
+training/evaluation, and checkpoint evidence. The app's container list was
+empty after completion; no idle GPU service remains.
+
+The real dataset was downloaded, SHA-256 checked, inspected, and fully decoded.
+Tool Hang reset/render/step and a 16-update TC training plus two-episode
+evaluation smoke passed on an L4. All 43 local tests and nine upstream data
+tests passed. The full 120-epoch baseline remains pending steady-state profiling
+and a resource forecast. Smoke success is not baseline policy success.
+
+Historical terminal DNS/approval failures are retained in
+`evidence/modal_connection/connection_probe.json` and `launch_attempt.json`.
+The first image-build failure and corrected CMake order are retained in
+`build_failure_01.json` and the successful V2 source snapshot. These are no
+longer launch blockers. See the report for legacy dependency conflicts and the
+dataset/installed environment version mismatch.

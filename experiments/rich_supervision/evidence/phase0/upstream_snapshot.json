@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/MinghaoFu/lewam",
+  "revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+  "tree_sha": "0558bfe2833c01f365ba713215052b3b437763c8",
+  "acquisition": "GitHub connector; terminal git clone failed DNS",
+  "excluded": [
+    "robot/**",
+    "assets/lewam_teaser.gif"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "git_blob_sha": "f9890e331aa71a52aa5b6190985a49ff5904ca40",
+      "sha256": "e26c8008087660f187efc6ebdeb4859fb62c4943e345d289a6f114090e33ea2f",
+      "size": 826,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "63806fb26830fb92d27cad02a444e02c77466328",
+      "sha256": "45b57ac4b5dfe8d0d4658ac8fa4d63beb87f01c2e6ace3e01db9a508b3707d4f",
+      "size": 1177,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "8cd77a5df37a32b5cbf9a9dcf81f69511203d6ed",
+      "sha256": "265679ddee9f1bb07005bc30108bee948f0a3ac5638e7e86d9a93f068f463011",
+      "size": 5447,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/dexmg_drawer_env_meta.json",
+      "git_blob_sha": "cf31a21c16535941ee689df850bfd3e46b666434",
+      "sha256": "e90c06781359e590c125b92bfae775707284a66df5a8cb537b22e260efa68e8f",
+      "size": 1413,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/dexmg_transport_env_meta.json",
+      "git_blob_sha": "85a827905118d607a4b4d082c4721b0ff34a89d2",
+      "sha256": "47744ffdf5f0242349aa387fb5b895611e24c1708b1579703256c58878ce9765",
+      "size": 1391,
+      "mode": "100644"
+    },
+    {
+      "path": "assets/robomimic_toolhang_env_meta.json",
+      "git_blob_sha": "6582499ccd1523161a44f0006d8a8815721b3b46",
+      "sha256": "c635f76282d316ca709f14fa70714eaab2c41ad2bf3479773ed121d4e51883c5",
+      "size": 938,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/base.yaml",
+      "git_blob_sha": "37355b047046f04213eeabeaa3d2017101a63b8d",
+      "sha256": "7bb10f245d9657528dce90ea8fc9aaa2f3d118ef8fd7c3a5bf73610381fcbacf",
+      "size": 2190,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/cube.yaml",
+      "git_blob_sha": "ea8c08f972c4cfdc155b667fd8bcdb4ffbbd0a87",
+      "sha256": "853d86bdd929de6e0b3c46d71b8bc31852b3cb02904b6c4eae8bef26c3c06c97",
+      "size": 780,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/drawer.yaml",
+      "git_blob_sha": "ed20c82af311ff2c0d6e68392c64a0248700a785",
+      "sha256": "d4f0777a4065de3a8e864018ff4b2a0d36268ed65a8ee93065375d2f2da6ab59",
+      "size": 874,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/pointmaze.yaml",
+      "git_blob_sha": "e795ec2c73e43fde3b92010fc94da47f8b483573",
+      "sha256": "93b963d9aacc2d13da6dc77335a2e6ef97167109e0a9082b9671a98267ec8290",
+      "size": 546,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/pusht.yaml",
+      "git_blob_sha": "1d23cfa5f96c80a1ed101fca14c92a4bfb629686",
+      "sha256": "ded12a588b0765cc9eb10a10689b72ce14aa4e712732125a953f691939d0a64e",
+      "size": 348,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/puzzle.yaml",
+      "git_blob_sha": "0c9d4b6a797333197dbd091fb59312a575f4b969",
+      "sha256": "685761a2fad93ed937a7d400d8d83a89f7b3779e246e8e9fff917c4d54167ee4",
+      "size": 968,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/reacher.yaml",
+      "git_blob_sha": "0fea6c12156a74ce59e91b6912ff6d3bfc91b3a2",
+      "sha256": "335b3d3892786f06647de34eb85c3ee932924131075477b128def5ad90fb32b7",
+      "size": 592,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/scene.yaml",
+      "git_blob_sha": "b94c9094a88f1090dceb91c61a5445478587916e",
+      "sha256": "8a624745c57732e8be98eca0c8d39a093597b476c8e392524ea6980edea9da17",
+      "size": 1688,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/toolhang.yaml",
+      "git_blob_sha": "3ead54bbfcd98ba62aa8c17509caf9904056407e",
+      "sha256": "47dcdbcdf8c111ee50d2550048b21d8e49c66e530a86ca9d7a33bc51b775ca66",
+      "size": 636,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/transport.yaml",
+      "git_blob_sha": "5a4f257eff71904feb193a62bb0ece5e4b6a27ae",
+      "sha256": "9daaaba3aeb5c5daed6d968ae1ab1ce6a82e4db0f36f920bc5dec7274917da95",
+      "size": 771,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/eval/tworoom.yaml",
+      "git_blob_sha": "09c1b62ffb1349b494414fb77e1027a18e75a36b",
+      "sha256": "da6c7cc4b17c38c8605f364c8ccc227b012fe10d9d0a5bb68d0b0026ae39ebb5",
+      "size": 351,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/train/base.yaml",
+      "git_blob_sha": "458c769083ab5cb40afa8b597d4be0273592ee4d",
+      "sha256": "aca6b2678ca75892f34f81388cba176bfd41b926635cf950b1613fbe51c29a62",
+      "size": 3042,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/train/gr.yaml",
+      "git_blob_sha": "2c4618fa12dac860cc8c2a91c74069189c1ddc96",
+      "sha256": "9f5aeb3a8060d7983e587fdabed3db023fac299fbd51b97312975c722b116e76",
+      "size": 232,
+      "mode": "100644"
+    },
+    {
+      "path": "configs/train/tc.yaml",
+      "git_blob_sha": "357431e913ac4432c25ca50098a7707adc2fc00e",
+      "sha256": "95b3b750bc7a08bf44db1f02072871e1eab7899494260f6df5dc21e5c829646c",
+      "size": 199,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/DATA.md",
+      "git_blob_sha": "868faf9156995ff06df7b886419ac98affcd1344",
+      "sha256": "08ef304e177eb052d56581676fc4e55aa63025a6eeb32380523bde0e1d678418",
+      "size": 5958,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/REPRODUCE.md",
+      "git_blob_sha": "55d7ebfb3e2a03067e7c1c0e3c041b1ef2dc3558",
+      "sha256": "94ed475fbae9ef8b6dc863163830c13d75d3605684f314b14deb1d29c92b9317",
+      "size": 6205,
+      "mode": "100644"
+    },
+    {
+      "path": "install.sh",
+      "git_blob_sha": "f10155a97e9a8c9a535e5bcfb23bc976d44eef6f",
+      "sha256": "da30afd2533d5de610deb414a4b4125ecbb4b1de9578578d2ab108b3ba938c55",
+      "size": 1324,
+      "mode": "100755"
+    },
+    {
+      "path": "lewam/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/cube_env.py",
+      "git_blob_sha": "83917bbd08d001cf93d5b42e94345f8f8623d309",
+      "sha256": "eef86a8c6e6f111479cff15a799ca81e960c9f088d0b079e9bbee7e8b0e0e242",
+      "size": 2101,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/dexmimicgen_env.py",
+      "git_blob_sha": "945a9ead3c202180b98b4a95aa1de2ab69447134",
+      "sha256": "93d95f6c4a7134ce574195beda16eec9f0780d4a17b042231e8294259f8e43ae",
+      "size": 12492,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/pointmaze_env.py",
+      "git_blob_sha": "17b40f7bf65bb2d6e2f7b653fd2f4e8e755a0fcd",
+      "sha256": "9ae329e7f2116d00ec81ef64568f8e9ca7c784a06aa1b6022f52f734877f5278",
+      "size": 4769,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/puzzle_env.py",
+      "git_blob_sha": "473e955efc1fb2f8490da45f1cc0b738bbcf839c",
+      "sha256": "015f6d00070660eee847ac939484a87ff7e5331637cc2dba3bbd05bf565ded9b",
+      "size": 3042,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/reacher_visible_target_env.py",
+      "git_blob_sha": "f5d97256b3bb5353639b6b108def849ea81dd95c",
+      "sha256": "7e5488cf4ecd19b7fe063808c084b048cb7aa63396d37db1fed6f82036297396",
+      "size": 4169,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/robomimic_gc_env.py",
+      "git_blob_sha": "9fecb701509ba349f6496c52a6246a85213c6b94",
+      "sha256": "a46db9bd935a3db5179ac16de83de33797fba118968eef677af690e2df46d577",
+      "size": 10755,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/envs/scene_env.py",
+      "git_blob_sha": "a6e5030338fc3b0ba080a7d7c9741c93be587e1a",
+      "sha256": "d1fd5e99137d4ccf3538ba8b52ebbbdca51c2d2f20e5768257dbcb50017a62c2",
+      "size": 1674,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/build.py",
+      "git_blob_sha": "2bfe631895835f6a81190aca8f987441b1540388",
+      "sha256": "7d36d82d935c2f758bf76d36db6cbf7e4758a13072c29784ca42763b9303d417",
+      "size": 2559,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/episodes.py",
+      "git_blob_sha": "a8ba8a53571f6d4219acaf8b42fc7a7dec133e0f",
+      "sha256": "ad88b337a3c7024368487505b59dedd78915956866f631ba6819e3f9868462a2",
+      "size": 5571,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/loaders.py",
+      "git_blob_sha": "8347e6a4e39d0df445f1e8e58339d36e60b9c487",
+      "sha256": "9a489147ba707ea885405aaea0ad971cc868c673bc3e8ba00972c1c56be2e066",
+      "size": 1192,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/planners.py",
+      "git_blob_sha": "89b5784bad38657e9a3f5859b114706fa06fb3cf",
+      "sha256": "c1221c994dd6abd9cbc26af77695c6d5d1c52a3c2e6a0513350fa2d7877822aa",
+      "size": 33713,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/eval/policy.py",
+      "git_blob_sha": "008363b7eca2247bcc64de43f998a9be4bc68d9c",
+      "sha256": "d03dbf037d34ade5ff7a359c8b1ca5d05bd0f61a1a7484d8fa4c8a0aec58c738",
+      "size": 10425,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/models/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/models/encoders.py",
+      "git_blob_sha": "1364f24e44aa3c6476ad41ca9c22205fb04864e7",
+      "sha256": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f",
+      "size": 7555,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/models/lewam.py",
+      "git_blob_sha": "7fcb5644b23bbe2ad07842814e5b968ea0d9d296",
+      "sha256": "eab57177f3af581615494d8485cb13dd86e55cbea471d31195126009fb1fdd86",
+      "size": 32287,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/models/module.py",
+      "git_blob_sha": "bf0512f851c87cae613bdf5ae678e1358250ab69",
+      "sha256": "72e2cede7ee62138fe36f605f18e077d6dcc04417aaca9c3c2da31ce4b64de3d",
+      "size": 2390,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/train/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/train/datasets.py",
+      "git_blob_sha": "23feef5b33e0e6189dd1ef06a4f4fe7b1278bd9b",
+      "sha256": "dc9d61992291b49bbdca3799036a4127a3614c051adf4194861a38e212ade75a",
+      "size": 15112,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/train/utils.py",
+      "git_blob_sha": "3270f39fc00928979e708e8ffcd60bf3cbed60f6",
+      "sha256": "80c150f2f83c194d9d021c9269f2afa965f73024661804caa04bdb6543a7e7a0",
+      "size": 1012,
+      "mode": "100644"
+    },
+    {
+      "path": "lewam/views.py",
+      "git_blob_sha": "20a6f0a5e5257638573d7f6010ccbbf208cafd00",
+      "sha256": "72f00736084153bd604883af5042f1988d0e4cf574340b4e5a9e38b7e574a873",
+      "size": 1700,
+      "mode": "100644"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob_sha": "246014fd0f0e096ca66c03f16b16729301196eac",
+      "sha256": "ceabb28f958f1551c829c81be99528419175ec2e0d370e7a8f6a0ec6292bdb31",
+      "size": 1035,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/check_envs.py",
+      "git_blob_sha": "853d52f09df75bc3aebeedb94927220e6770efc6",
+      "sha256": "28e2149967c8eea0c41132caf67437619ad53b3d2137ffb8cb97cd327439480b",
+      "size": 2242,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/decompress_h5.py",
+      "git_blob_sha": "fbeb8f18908f44cfbb4c399ee6006939f9c2b924",
+      "sha256": "09936c8f6f1a44fe462f4066db4c952375aa2e5109f53dc7d73633767d127b1f",
+      "size": 3678,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/eval_lewam.py",
+      "git_blob_sha": "bd7497cc320e0762eb9dc11bb6d8e5f7f64aaee5",
+      "sha256": "6623a567bcf12dd96d2f7a6eead371434219b0b0ed4f40562d3f16d362ddc9fd",
+      "size": 6204,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/train_lewam.py",
+      "git_blob_sha": "01b043d9e9c03872e4d107e92cab726f7930cd49",
+      "sha256": "6eea738b65998cf82a20f1dc377b8a538c5d84bf22e1b4aa2f826a704770377c",
+      "size": 18114,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_decompressed_data.py",
+      "git_blob_sha": "13276595900f79e227b469bf4a603e44552ca7b5",
+      "sha256": "9031d4029209fe131082d7e007555d660794489f3811f423844f3d052cf7ac40",
+      "size": 3212,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_eef_success.py",
+      "git_blob_sha": "5750130a733811c3af73829c2c5d84804ed22ecb",
+      "sha256": "1d7c22e1481fa1abb994a8b263fea59634c8afb260e23ed8eb7cda8c6cff106d",
+      "size": 1574,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_egl_device.py",
+      "git_blob_sha": "ff975a36df21c1d2f4364de53ebf112b73d48c65",
+      "sha256": "1ccb24f8006c07e6640ed2960a9350badcc804a49c546f1af241946749334b28",
+      "size": 740,
+      "mode": "100644"
+    }
+  ],
+  "scope": "All simulator code/config/docs/tests; robot/ and teaser GIF intentionally omitted. Verified source snapshot, not a git clone."
+}

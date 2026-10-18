@@ -1,0 +1,58 @@
+{
+  "scope": "Preliminary extrapolation from the short smoke, not a capacity benchmark or billing guarantee. Measure >=100 steady-state updates and real checkpoint overhead before scheduling the full study.",
+  "source_epoch_seconds": [
+    18.6,
+    3.2
+  ],
+  "training_command_elapsed_seconds": 43.049072415,
+  "raw_frames": 95962,
+  "sample_starts": 94962,
+  "upstream_split_seed": 42,
+  "train_samples": 85466,
+  "validation_samples": 9496,
+  "batch_size": 64,
+  "full_train_batches_per_epoch": 1336,
+  "full_validation_batches_per_epoch": 149,
+  "full_training_epochs": 120,
+  "rates_source": "https://modal.com/pricing",
+  "rates_checked_date": "2026-10-18",
+  "rates": {
+    "L4_gpu_per_second": 0.000222,
+    "cpu_per_core_second": 1.31e-05,
+    "ram_per_GiB_second": 2.22e-06
+  },
+  "scenarios": [
+    {
+      "train_to_validation_batch_time_ratio": 1,
+      "estimated_train_batch_seconds": 0.2,
+      "estimated_validation_batch_seconds": 0.2,
+      "120_epoch_hours_excluding_overhead": 9.9,
+      "requested_resource_cost_excluding_overhead_usd": 12.3114816
+    },
+    {
+      "train_to_validation_batch_time_ratio": 2,
+      "estimated_train_batch_seconds": 0.26666666666666666,
+      "estimated_validation_batch_seconds": 0.13333333333333333,
+      "120_epoch_hours_excluding_overhead": 12.537777777777778,
+      "requested_resource_cost_excluding_overhead_usd": 15.591779840000001
+    },
+    {
+      "train_to_validation_batch_time_ratio": 3,
+      "estimated_train_batch_seconds": 0.30000000000000004,
+      "estimated_validation_batch_seconds": 0.1,
+      "120_epoch_hours_excluding_overhead": 13.85666666666667,
+      "requested_resource_cost_excluding_overhead_usd": 17.231928960000005
+    }
+  ],
+  "exclusions": [
+    "image builds",
+    "startup",
+    "cold data IO",
+    "checkpoint/volume overhead",
+    "evaluation",
+    "storage",
+    "egress",
+    "provider/account pricing differences"
+  ],
+  "larger_study_launched": false
+}

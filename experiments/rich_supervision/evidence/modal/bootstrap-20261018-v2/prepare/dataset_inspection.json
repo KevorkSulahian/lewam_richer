@@ -1,0 +1,5509 @@
+{
+  "actions": {
+    "dimensions": 7,
+    "frames": 95962,
+    "maximum": 1.0,
+    "minimum": -1.0,
+    "nonfinite_rows": 0
+  },
+  "bytes": 5030456346,
+  "columns": {
+    "action": {
+      "dtype": "float32",
+      "link_type": "HardLink",
+      "shape": [
+        95962,
+        7
+      ]
+    },
+    "ep_idx": {
+      "dtype": "int32",
+      "link_type": "HardLink",
+      "shape": [
+        95962
+      ]
+    },
+    "ep_len": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        200
+      ]
+    },
+    "ep_offset": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        200
+      ]
+    },
+    "id": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        95962
+      ]
+    },
+    "model_xml": {
+      "dtype": "object",
+      "link_type": "HardLink",
+      "shape": [
+        200
+      ]
+    },
+    "pixels": {
+      "dtype": "uint8",
+      "filter_ids": [
+        1
+      ],
+      "link_type": "HardLink",
+      "shape": [
+        95962,
+        224,
+        224,
+        3
+      ]
+    },
+    "proprio": {
+      "dtype": "float32",
+      "link_type": "HardLink",
+      "shape": [
+        95962,
+        9
+      ]
+    },
+    "state": {
+      "dtype": "float32",
+      "link_type": "HardLink",
+      "shape": [
+        95962,
+        58
+      ]
+    },
+    "step_idx": {
+      "dtype": "int32",
+      "link_type": "HardLink",
+      "shape": [
+        95962
+      ]
+    }
+  },
+  "created_at": "2026-10-18T19:12:40.256182+00:00",
+  "dataset_path": "/__modal/volumes/vo-1OkaFAHJrdJqO8D9LOBpW2/datasets/toolhang.h5",
+  "dataset_sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+  "decoded_sample_count": 400,
+  "episode_count": 200,
+  "episodes": [
+    {
+      "ep_idx": 0,
+      "episode_id": "episode_00000",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 681,
+      "offset": 0
+    },
+    {
+      "ep_idx": 1,
+      "episode_id": "episode_00001",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 613,
+      "offset": 681
+    },
+    {
+      "ep_idx": 2,
+      "episode_id": "episode_00002",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 737,
+      "offset": 1294
+    },
+    {
+      "ep_idx": 3,
+      "episode_id": "episode_00003",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 582,
+      "offset": 2031
+    },
+    {
+      "ep_idx": 4,
+      "episode_id": "episode_00004",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 552,
+      "offset": 2613
+    },
+    {
+      "ep_idx": 5,
+      "episode_id": "episode_00005",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 681,
+      "offset": 3165
+    },
+    {
+      "ep_idx": 6,
+      "episode_id": "episode_00006",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 587,
+      "offset": 3846
+    },
+    {
+      "ep_idx": 7,
+      "episode_id": "episode_00007",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 622,
+      "offset": 4433
+    },
+    {
+      "ep_idx": 8,
+      "episode_id": "episode_00008",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 514,
+      "offset": 5055
+    },
+    {
+      "ep_idx": 9,
+      "episode_id": "episode_00009",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 623,
+      "offset": 5569
+    },
+    {
+      "ep_idx": 10,
+      "episode_id": "episode_00010",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 497,
+      "offset": 6192
+    },
+    {
+      "ep_idx": 11,
+      "episode_id": "episode_00011",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 478,
+      "offset": 6689
+    },
+    {
+      "ep_idx": 12,
+      "episode_id": "episode_00012",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 496,
+      "offset": 7167
+    },
+    {
+      "ep_idx": 13,
+      "episode_id": "episode_00013",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 514,
+      "offset": 7663
+    },
+    {
+      "ep_idx": 14,
+      "episode_id": "episode_00014",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 708,
+      "offset": 8177
+    },
+    {
+      "ep_idx": 15,
+      "episode_id": "episode_00015",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 510,
+      "offset": 8885
+    },
+    {
+      "ep_idx": 16,
+      "episode_id": "episode_00016",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 676,
+      "offset": 9395
+    },
+    {
+      "ep_idx": 17,
+      "episode_id": "episode_00017",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 677,
+      "offset": 10071
+    },
+    {
+      "ep_idx": 18,
+      "episode_id": "episode_00018",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 632,
+      "offset": 10748
+    },
+    {
+      "ep_idx": 19,
+      "episode_id": "episode_00019",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 569,
+      "offset": 11380
+    },
+    {
+      "ep_idx": 20,
+      "episode_id": "episode_00020",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 565,
+      "offset": 11949
+    },
+    {
+      "ep_idx": 21,
+      "episode_id": "episode_00021",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 575,
+      "offset": 12514
+    },
+    {
+      "ep_idx": 22,
+      "episode_id": "episode_00022",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 711,
+      "offset": 13089
+    },
+    {
+      "ep_idx": 23,
+      "episode_id": "episode_00023",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 742,
+      "offset": 13800
+    },
+    {
+      "ep_idx": 24,
+      "episode_id": "episode_00024",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 537,
+      "offset": 14542
+    },
+    {
+      "ep_idx": 25,
+      "episode_id": "episode_00025",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 480,
+      "offset": 15079
+    },
+    {
+      "ep_idx": 26,
+      "episode_id": "episode_00026",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 429,
+      "offset": 15559
+    },
+    {
+      "ep_idx": 27,
+      "episode_id": "episode_00027",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 469,
+      "offset": 15988
+    },
+    {
+      "ep_idx": 28,
+      "episode_id": "episode_00028",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 512,
+      "offset": 16457
+    },
+    {
+      "ep_idx": 29,
+      "episode_id": "episode_00029",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 532,
+      "offset": 16969
+    },
+    {
+      "ep_idx": 30,
+      "episode_id": "episode_00030",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 409,
+      "offset": 17501
+    },
+    {
+      "ep_idx": 31,
+      "episode_id": "episode_00031",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 476,
+      "offset": 17910
+    },
+    {
+      "ep_idx": 32,
+      "episode_id": "episode_00032",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 473,
+      "offset": 18386
+    },
+    {
+      "ep_idx": 33,
+      "episode_id": "episode_00033",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 398,
+      "offset": 18859
+    },
+    {
+      "ep_idx": 34,
+      "episode_id": "episode_00034",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 574,
+      "offset": 19257
+    },
+    {
+      "ep_idx": 35,
+      "episode_id": "episode_00035",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 589,
+      "offset": 19831
+    },
+    {
+      "ep_idx": 36,
+      "episode_id": "episode_00036",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 532,
+      "offset": 20420
+    },
+    {
+      "ep_idx": 37,
+      "episode_id": "episode_00037",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 567,
+      "offset": 20952
+    },
+    {
+      "ep_idx": 38,
+      "episode_id": "episode_00038",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 471,
+      "offset": 21519
+    },
+    {
+      "ep_idx": 39,
+      "episode_id": "episode_00039",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 485,
+      "offset": 21990
+    },
+    {
+      "ep_idx": 40,
+      "episode_id": "episode_00040",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 649,
+      "offset": 22475
+    },
+    {
+      "ep_idx": 41,
+      "episode_id": "episode_00041",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 538,
+      "offset": 23124
+    },
+    {
+      "ep_idx": 42,
+      "episode_id": "episode_00042",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 580,
+      "offset": 23662
+    },
+    {
+      "ep_idx": 43,
+      "episode_id": "episode_00043",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 495,
+      "offset": 24242
+    },
+    {
+      "ep_idx": 44,
+      "episode_id": "episode_00044",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 523,
+      "offset": 24737
+    },
+    {
+      "ep_idx": 45,
+      "episode_id": "episode_00045",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 627,
+      "offset": 25260
+    },
+    {
+      "ep_idx": 46,
+      "episode_id": "episode_00046",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 450,
+      "offset": 25887
+    },
+    {
+      "ep_idx": 47,
+      "episode_id": "episode_00047",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 539,
+      "offset": 26337
+    },
+    {
+      "ep_idx": 48,
+      "episode_id": "episode_00048",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 508,
+      "offset": 26876
+    },
+    {
+      "ep_idx": 49,
+      "episode_id": "episode_00049",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 555,
+      "offset": 27384
+    },
+    {
+      "ep_idx": 50,
+      "episode_id": "episode_00050",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 509,
+      "offset": 27939
+    },
+    {
+      "ep_idx": 51,
+      "episode_id": "episode_00051",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 502,
+      "offset": 28448
+    },
+    {
+      "ep_idx": 52,
+      "episode_id": "episode_00052",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 577,
+      "offset": 28950
+    },
+    {
+      "ep_idx": 53,
+      "episode_id": "episode_00053",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 457,
+      "offset": 29527
+    },
+    {
+      "ep_idx": 54,
+      "episode_id": "episode_00054",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 489,
+      "offset": 29984
+    },
+    {
+      "ep_idx": 55,
+      "episode_id": "episode_00055",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 521,
+      "offset": 30473
+    },
+    {
+      "ep_idx": 56,
+      "episode_id": "episode_00056",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 469,
+      "offset": 30994
+    },
+    {
+      "ep_idx": 57,
+      "episode_id": "episode_00057",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 476,
+      "offset": 31463
+    },
+    {
+      "ep_idx": 58,
+      "episode_id": "episode_00058",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 433,
+      "offset": 31939
+    },
+    {
+      "ep_idx": 59,
+      "episode_id": "episode_00059",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 404,
+      "offset": 32372
+    },
+    {
+      "ep_idx": 60,
+      "episode_id": "episode_00060",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 477,
+      "offset": 32776
+    },
+    {
+      "ep_idx": 61,
+      "episode_id": "episode_00061",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 541,
+      "offset": 33253
+    },
+    {
+      "ep_idx": 62,
+      "episode_id": "episode_00062",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 490,
+      "offset": 33794
+    },
+    {
+      "ep_idx": 63,
+      "episode_id": "episode_00063",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 495,
+      "offset": 34284
+    },
+    {
+      "ep_idx": 64,
+      "episode_id": "episode_00064",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 508,
+      "offset": 34779
+    },
+    {
+      "ep_idx": 65,
+      "episode_id": "episode_00065",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 399,
+      "offset": 35287
+    },
+    {
+      "ep_idx": 66,
+      "episode_id": "episode_00066",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 461,
+      "offset": 35686
+    },
+    {
+      "ep_idx": 67,
+      "episode_id": "episode_00067",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 474,
+      "offset": 36147
+    },
+    {
+      "ep_idx": 68,
+      "episode_id": "episode_00068",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 419,
+      "offset": 36621
+    },
+    {
+      "ep_idx": 69,
+      "episode_id": "episode_00069",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 542,
+      "offset": 37040
+    },
+    {
+      "ep_idx": 70,
+      "episode_id": "episode_00070",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 421,
+      "offset": 37582
+    },
+    {
+      "ep_idx": 71,
+      "episode_id": "episode_00071",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 562,
+      "offset": 38003
+    },
+    {
+      "ep_idx": 72,
+      "episode_id": "episode_00072",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 416,
+      "offset": 38565
+    },
+    {
+      "ep_idx": 73,
+      "episode_id": "episode_00073",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 432,
+      "offset": 38981
+    },
+    {
+      "ep_idx": 74,
+      "episode_id": "episode_00074",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 470,
+      "offset": 39413
+    },
+    {
+      "ep_idx": 75,
+      "episode_id": "episode_00075",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 407,
+      "offset": 39883
+    },
+    {
+      "ep_idx": 76,
+      "episode_id": "episode_00076",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 439,
+      "offset": 40290
+    },
+    {
+      "ep_idx": 77,
+      "episode_id": "episode_00077",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 429,
+      "offset": 40729
+    },
+    {
+      "ep_idx": 78,
+      "episode_id": "episode_00078",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 452,
+      "offset": 41158
+    },
+    {
+      "ep_idx": 79,
+      "episode_id": "episode_00079",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 414,
+      "offset": 41610
+    },
+    {
+      "ep_idx": 80,
+      "episode_id": "episode_00080",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 537,
+      "offset": 42024
+    },
+    {
+      "ep_idx": 81,
+      "episode_id": "episode_00081",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 363,
+      "offset": 42561
+    },
+    {
+      "ep_idx": 82,
+      "episode_id": "episode_00082",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 422,
+      "offset": 42924
+    },
+    {
+      "ep_idx": 83,
+      "episode_id": "episode_00083",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 440,
+      "offset": 43346
+    },
+    {
+      "ep_idx": 84,
+      "episode_id": "episode_00084",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 430,
+      "offset": 43786
+    },
+    {
+      "ep_idx": 85,
+      "episode_id": "episode_00085",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 488,
+      "offset": 44216
+    },
+    {
+      "ep_idx": 86,
+      "episode_id": "episode_00086",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 479,
+      "offset": 44704
+    },
+    {
+      "ep_idx": 87,
+      "episode_id": "episode_00087",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 443,
+      "offset": 45183
+    },
+    {
+      "ep_idx": 88,
+      "episode_id": "episode_00088",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 433,
+      "offset": 45626
+    },
+    {
+      "ep_idx": 89,
+      "episode_id": "episode_00089",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 444,
+      "offset": 46059
+    },
+    {
+      "ep_idx": 90,
+      "episode_id": "episode_00090",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 410,
+      "offset": 46503
+    },
+    {
+      "ep_idx": 91,
+      "episode_id": "episode_00091",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 446,
+      "offset": 46913
+    },
+    {
+      "ep_idx": 92,
+      "episode_id": "episode_00092",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 369,
+      "offset": 47359
+    },
+    {
+      "ep_idx": 93,
+      "episode_id": "episode_00093",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 378,
+      "offset": 47728
+    },
+    {
+      "ep_idx": 94,
+      "episode_id": "episode_00094",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 399,
+      "offset": 48106
+    },
+    {
+      "ep_idx": 95,
+      "episode_id": "episode_00095",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 496,
+      "offset": 48505
+    },
+    {
+      "ep_idx": 96,
+      "episode_id": "episode_00096",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 523,
+      "offset": 49001
+    },
+    {
+      "ep_idx": 97,
+      "episode_id": "episode_00097",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 608,
+      "offset": 49524
+    },
+    {
+      "ep_idx": 98,
+      "episode_id": "episode_00098",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 394,
+      "offset": 50132
+    },
+    {
+      "ep_idx": 99,
+      "episode_id": "episode_00099",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 425,
+      "offset": 50526
+    },
+    {
+      "ep_idx": 100,
+      "episode_id": "episode_00100",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 545,
+      "offset": 50951
+    },
+    {
+      "ep_idx": 101,
+      "episode_id": "episode_00101",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 414,
+      "offset": 51496
+    },
+    {
+      "ep_idx": 102,
+      "episode_id": "episode_00102",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 590,
+      "offset": 51910
+    },
+    {
+      "ep_idx": 103,
+      "episode_id": "episode_00103",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 411,
+      "offset": 52500
+    },
+    {
+      "ep_idx": 104,
+      "episode_id": "episode_00104",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 402,
+      "offset": 52911
+    },
+    {
+      "ep_idx": 105,
+      "episode_id": "episode_00105",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 380,
+      "offset": 53313
+    },
+    {
+      "ep_idx": 106,
+      "episode_id": "episode_00106",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 423,
+      "offset": 53693
+    },
+    {
+      "ep_idx": 107,
+      "episode_id": "episode_00107",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 375,
+      "offset": 54116
+    },
+    {
+      "ep_idx": 108,
+      "episode_id": "episode_00108",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 476,
+      "offset": 54491
+    },
+    {
+      "ep_idx": 109,
+      "episode_id": "episode_00109",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 495,
+      "offset": 54967
+    },
+    {
+      "ep_idx": 110,
+      "episode_id": "episode_00110",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 377,
+      "offset": 55462
+    },
+    {
+      "ep_idx": 111,
+      "episode_id": "episode_00111",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 405,
+      "offset": 55839
+    },
+    {
+      "ep_idx": 112,
+      "episode_id": "episode_00112",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 486,
+      "offset": 56244
+    },
+    {
+      "ep_idx": 113,
+      "episode_id": "episode_00113",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 440,
+      "offset": 56730
+    },
+    {
+      "ep_idx": 114,
+      "episode_id": "episode_00114",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 459,
+      "offset": 57170
+    },
+    {
+      "ep_idx": 115,
+      "episode_id": "episode_00115",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 470,
+      "offset": 57629
+    },
+    {
+      "ep_idx": 116,
+      "episode_id": "episode_00116",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 472,
+      "offset": 58099
+    },
+    {
+      "ep_idx": 117,
+      "episode_id": "episode_00117",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 334,
+      "offset": 58571
+    },
+    {
+      "ep_idx": 118,
+      "episode_id": "episode_00118",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 404,
+      "offset": 58905
+    },
+    {
+      "ep_idx": 119,
+      "episode_id": "episode_00119",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 535,
+      "offset": 59309
+    },
+    {
+      "ep_idx": 120,
+      "episode_id": "episode_00120",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 389,
+      "offset": 59844
+    },
+    {
+      "ep_idx": 121,
+      "episode_id": "episode_00121",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 375,
+      "offset": 60233
+    },
+    {
+      "ep_idx": 122,
+      "episode_id": "episode_00122",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 370,
+      "offset": 60608
+    },
+    {
+      "ep_idx": 123,
+      "episode_id": "episode_00123",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 415,
+      "offset": 60978
+    },
+    {
+      "ep_idx": 124,
+      "episode_id": "episode_00124",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 412,
+      "offset": 61393
+    },
+    {
+      "ep_idx": 125,
+      "episode_id": "episode_00125",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 414,
+      "offset": 61805
+    },
+    {
+      "ep_idx": 126,
+      "episode_id": "episode_00126",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 371,
+      "offset": 62219
+    },
+    {
+      "ep_idx": 127,
+      "episode_id": "episode_00127",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 421,
+      "offset": 62590
+    },
+    {
+      "ep_idx": 128,
+      "episode_id": "episode_00128",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 567,
+      "offset": 63011
+    },
+    {
+      "ep_idx": 129,
+      "episode_id": "episode_00129",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 454,
+      "offset": 63578
+    },
+    {
+      "ep_idx": 130,
+      "episode_id": "episode_00130",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 478,
+      "offset": 64032
+    },
+    {
+      "ep_idx": 131,
+      "episode_id": "episode_00131",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 336,
+      "offset": 64510
+    },
+    {
+      "ep_idx": 132,
+      "episode_id": "episode_00132",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 431,
+      "offset": 64846
+    },
+    {
+      "ep_idx": 133,
+      "episode_id": "episode_00133",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 498,
+      "offset": 65277
+    },
+    {
+      "ep_idx": 134,
+      "episode_id": "episode_00134",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 332,
+      "offset": 65775
+    },
+    {
+      "ep_idx": 135,
+      "episode_id": "episode_00135",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 415,
+      "offset": 66107
+    },
+    {
+      "ep_idx": 136,
+      "episode_id": "episode_00136",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 380,
+      "offset": 66522
+    },
+    {
+      "ep_idx": 137,
+      "episode_id": "episode_00137",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 406,
+      "offset": 66902
+    },
+    {
+      "ep_idx": 138,
+      "episode_id": "episode_00138",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 580,
+      "offset": 67308
+    },
+    {
+      "ep_idx": 139,
+      "episode_id": "episode_00139",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 444,
+      "offset": 67888
+    },
+    {
+      "ep_idx": 140,
+      "episode_id": "episode_00140",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 572,
+      "offset": 68332
+    },
+    {
+      "ep_idx": 141,
+      "episode_id": "episode_00141",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 361,
+      "offset": 68904
+    },
+    {
+      "ep_idx": 142,
+      "episode_id": "episode_00142",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 446,
+      "offset": 69265
+    },
+    {
+      "ep_idx": 143,
+      "episode_id": "episode_00143",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 441,
+      "offset": 69711
+    },
+    {
+      "ep_idx": 144,
+      "episode_id": "episode_00144",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 409,
+      "offset": 70152
+    },
+    {
+      "ep_idx": 145,
+      "episode_id": "episode_00145",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 384,
+      "offset": 70561
+    },
+    {
+      "ep_idx": 146,
+      "episode_id": "episode_00146",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 355,
+      "offset": 70945
+    },
+    {
+      "ep_idx": 147,
+      "episode_id": "episode_00147",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 333,
+      "offset": 71300
+    },
+    {
+      "ep_idx": 148,
+      "episode_id": "episode_00148",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 339,
+      "offset": 71633
+    },
+    {
+      "ep_idx": 149,
+      "episode_id": "episode_00149",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 474,
+      "offset": 71972
+    },
+    {
+      "ep_idx": 150,
+      "episode_id": "episode_00150",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 362,
+      "offset": 72446
+    },
+    {
+      "ep_idx": 151,
+      "episode_id": "episode_00151",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 698,
+      "offset": 72808
+    },
+    {
+      "ep_idx": 152,
+      "episode_id": "episode_00152",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 744,
+      "offset": 73506
+    },
+    {
+      "ep_idx": 153,
+      "episode_id": "episode_00153",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 479,
+      "offset": 74250
+    },
+    {
+      "ep_idx": 154,
+      "episode_id": "episode_00154",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 397,
+      "offset": 74729
+    },
+    {
+      "ep_idx": 155,
+      "episode_id": "episode_00155",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 472,
+      "offset": 75126
+    },
+    {
+      "ep_idx": 156,
+      "episode_id": "episode_00156",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 682,
+      "offset": 75598
+    },
+    {
+      "ep_idx": 157,
+      "episode_id": "episode_00157",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 437,
+      "offset": 76280
+    },
+    {
+      "ep_idx": 158,
+      "episode_id": "episode_00158",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 426,
+      "offset": 76717
+    },
+    {
+      "ep_idx": 159,
+      "episode_id": "episode_00159",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 465,
+      "offset": 77143
+    },
+    {
+      "ep_idx": 160,
+      "episode_id": "episode_00160",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 448,
+      "offset": 77608
+    },
+    {
+      "ep_idx": 161,
+      "episode_id": "episode_00161",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 425,
+      "offset": 78056
+    },
+    {
+      "ep_idx": 162,
+      "episode_id": "episode_00162",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 487,
+      "offset": 78481
+    },
+    {
+      "ep_idx": 163,
+      "episode_id": "episode_00163",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 469,
+      "offset": 78968
+    },
+    {
+      "ep_idx": 164,
+      "episode_id": "episode_00164",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 533,
+      "offset": 79437
+    },
+    {
+      "ep_idx": 165,
+      "episode_id": "episode_00165",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 530,
+      "offset": 79970
+    },
+    {
+      "ep_idx": 166,
+      "episode_id": "episode_00166",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 401,
+      "offset": 80500
+    },
+    {
+      "ep_idx": 167,
+      "episode_id": "episode_00167",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 443,
+      "offset": 80901
+    },
+    {
+      "ep_idx": 168,
+      "episode_id": "episode_00168",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 437,
+      "offset": 81344
+    },
+    {
+      "ep_idx": 169,
+      "episode_id": "episode_00169",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 353,
+      "offset": 81781
+    },
+    {
+      "ep_idx": 170,
+      "episode_id": "episode_00170",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 524,
+      "offset": 82134
+    },
+    {
+      "ep_idx": 171,
+      "episode_id": "episode_00171",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 541,
+      "offset": 82658
+    },
+    {
+      "ep_idx": 172,
+      "episode_id": "episode_00172",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 554,
+      "offset": 83199
+    },
+    {
+      "ep_idx": 173,
+      "episode_id": "episode_00173",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 441,
+      "offset": 83753
+    },
+    {
+      "ep_idx": 174,
+      "episode_id": "episode_00174",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 452,
+      "offset": 84194
+    },
+    {
+      "ep_idx": 175,
+      "episode_id": "episode_00175",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 525,
+      "offset": 84646
+    },
+    {
+      "ep_idx": 176,
+      "episode_id": "episode_00176",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 395,
+      "offset": 85171
+    },
+    {
+      "ep_idx": 177,
+      "episode_id": "episode_00177",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 433,
+      "offset": 85566
+    },
+    {
+      "ep_idx": 178,
+      "episode_id": "episode_00178",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 384,
+      "offset": 85999
+    },
+    {
+      "ep_idx": 179,
+      "episode_id": "episode_00179",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 454,
+      "offset": 86383
+    },
+    {
+      "ep_idx": 180,
+      "episode_id": "episode_00180",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 472,
+      "offset": 86837
+    },
+    {
+      "ep_idx": 181,
+      "episode_id": "episode_00181",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 426,
+      "offset": 87309
+    },
+    {
+      "ep_idx": 182,
+      "episode_id": "episode_00182",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 586,
+      "offset": 87735
+    },
+    {
+      "ep_idx": 183,
+      "episode_id": "episode_00183",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 447,
+      "offset": 88321
+    },
+    {
+      "ep_idx": 184,
+      "episode_id": "episode_00184",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 399,
+      "offset": 88768
+    },
+    {
+      "ep_idx": 185,
+      "episode_id": "episode_00185",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 369,
+      "offset": 89167
+    },
+    {
+      "ep_idx": 186,
+      "episode_id": "episode_00186",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 451,
+      "offset": 89536
+    },
+    {
+      "ep_idx": 187,
+      "episode_id": "episode_00187",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 420,
+      "offset": 89987
+    },
+    {
+      "ep_idx": 188,
+      "episode_id": "episode_00188",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 709,
+      "offset": 90407
+    },
+    {
+      "ep_idx": 189,
+      "episode_id": "episode_00189",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 519,
+      "offset": 91116
+    },
+    {
+      "ep_idx": 190,
+      "episode_id": "episode_00190",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 421,
+      "offset": 91635
+    },
+    {
+      "ep_idx": 191,
+      "episode_id": "episode_00191",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 415,
+      "offset": 92056
+    },
+    {
+      "ep_idx": 192,
+      "episode_id": "episode_00192",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 416,
+      "offset": 92471
+    },
+    {
+      "ep_idx": 193,
+      "episode_id": "episode_00193",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 498,
+      "offset": 92887
+    },
+    {
+      "ep_idx": 194,
+      "episode_id": "episode_00194",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 364,
+      "offset": 93385
+    },
+    {
+      "ep_idx": 195,
+      "episode_id": "episode_00195",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 358,
+      "offset": 93749
+    },
+    {
+      "ep_idx": 196,
+      "episode_id": "episode_00196",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 423,
+      "offset": 94107
+    },
+    {
+      "ep_idx": 197,
+      "episode_id": "episode_00197",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 467,
+      "offset": 94530
+    },
+    {
+      "ep_idx": 198,
+      "episode_id": "episode_00198",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 492,
+      "offset": 94997
+    },
+    {
+      "ep_idx": 199,
+      "episode_id": "episode_00199",
+      "identity_source": "canonical_ep_offset_order",
+      "length": 473,
+      "offset": 95489
+    }
+  ],
+  "errors": [],
+  "frames": [
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00000",
+      "frame_index_episode": 0,
+      "frame_index_global": 0,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "74f467d75d62da4866c729ff32fc474a0672553a90e2b9010f3b2e2178fecbba",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00000",
+      "frame_index_episode": 680,
+      "frame_index_global": 680,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "33c29c3e0c9395e0a4f689c771a5000163d560cfef599720ff33ac41e7647a5b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00001",
+      "frame_index_episode": 0,
+      "frame_index_global": 681,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3e8ef95ca3bf458098cf4bc71c9ba25da6b17de1808c3fba36425d529ceb5ad9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00001",
+      "frame_index_episode": 612,
+      "frame_index_global": 1293,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3bb454a63aec1608a5792e9483206d65cef3628cc31ac164dc258c96f17a33a2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00002",
+      "frame_index_episode": 0,
+      "frame_index_global": 1294,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6950d03ca00d5378ae808357bbeda66858b0bd9259d00e6dd7a589c0a73fdb63",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00002",
+      "frame_index_episode": 736,
+      "frame_index_global": 2030,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "673a50b7f10024d23a26588b2f0629284414fd4a66cb3f9ea339e0a63739665d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00003",
+      "frame_index_episode": 0,
+      "frame_index_global": 2031,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "da4dd0cabf47e5b924d8214a4642d8e793fc8b0de415bcd08de489e0e3373271",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00003",
+      "frame_index_episode": 581,
+      "frame_index_global": 2612,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c0388036842e5137b5c8f57b02acc0e832d83dcf8d4226aca94ed6b906536f6d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00004",
+      "frame_index_episode": 0,
+      "frame_index_global": 2613,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a952bf4907959fdc5db03e8ea76e7a1fa187196f1ce9848502bb24dfc5632873",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00004",
+      "frame_index_episode": 551,
+      "frame_index_global": 3164,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1a77f803d0a6afa4093a14c639d5ae571b6bfe3e4b0b4fc2d633bb22905dc624",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00005",
+      "frame_index_episode": 0,
+      "frame_index_global": 3165,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "831784ee28ed34dd36d22de04a06c13c9d60ad6c7863d657e1e592975c0667f3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00005",
+      "frame_index_episode": 680,
+      "frame_index_global": 3845,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9d288c519bddf33395a30e6e42cbf68999f525845a5b590450cfc507e40dd7ba",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00006",
+      "frame_index_episode": 0,
+      "frame_index_global": 3846,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c68a32f5fcec3b4b8b23a45ce0c928f1095b548f6f512b9f60c8c2f5493ffd09",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00006",
+      "frame_index_episode": 586,
+      "frame_index_global": 4432,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5fd3e8e3ab88251094f039b64f3ab83f98fb200d0d52ab26f6eff81fa2f465d3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00007",
+      "frame_index_episode": 0,
+      "frame_index_global": 4433,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c40539f9760e69c2794cf7ecab9364dc92a071ea08869d4ae53be044fbfba149",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00007",
+      "frame_index_episode": 621,
+      "frame_index_global": 5054,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f2317e60e9bd9b060a1da1cb6b0e77e117d6b4910d8fb1a0745908ccc55dccf8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00008",
+      "frame_index_episode": 0,
+      "frame_index_global": 5055,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f7321510a2016ee644003c688c5dd860e78750e326d287e3c692f6ed9fe6515b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00008",
+      "frame_index_episode": 513,
+      "frame_index_global": 5568,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8406da53b43b80bd4a48ad46fe3392092a89ca8c093094436af65bd24ea11426",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00009",
+      "frame_index_episode": 0,
+      "frame_index_global": 5569,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "73d1f8e47885c1e49ee87a3b57196329c0e54cb32dcfc7f698f069cd6b18ca31",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00009",
+      "frame_index_episode": 622,
+      "frame_index_global": 6191,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "86dfaa3735a16ec8e10646a5527c31cffbd373e308796579e7153c751643bb5b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00010",
+      "frame_index_episode": 0,
+      "frame_index_global": 6192,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3a9a305db255df856671aaf61b92b4eeea91eee1c0b39da0ba345f4ba195604b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00010",
+      "frame_index_episode": 496,
+      "frame_index_global": 6688,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c1c3b9eb76699a7757220bf155adceec3cbe6772f7b03756790679939726b7cb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00011",
+      "frame_index_episode": 0,
+      "frame_index_global": 6689,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1b5f4451d079ac222787102591b0865dfc6daa4054612f4414317ec0dc94aa7b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00011",
+      "frame_index_episode": 477,
+      "frame_index_global": 7166,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "29d8ca291768e2c5fa47169728becd8c01ae20f9b11b27b2d55d71fb2f42cd6c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00012",
+      "frame_index_episode": 0,
+      "frame_index_global": 7167,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "024eacc296e506ea050042039a20c9e6fd1af1bf9a9d73f76d85df24e189301b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00012",
+      "frame_index_episode": 495,
+      "frame_index_global": 7662,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "eb36369d3e49ccfda41a0fb2ed122f0633c8b3f9650f131dd365d9c2fec90356",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00013",
+      "frame_index_episode": 0,
+      "frame_index_global": 7663,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1198819b0b70ca76f46a94ceb69fe864d13e4f0e6e1007298627ce0cd2870d73",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00013",
+      "frame_index_episode": 513,
+      "frame_index_global": 8176,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9f471c5d99b76af95a24532b7e3655c1a8e892a1c6c7cbfbdf161e16836bc0dc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00014",
+      "frame_index_episode": 0,
+      "frame_index_global": 8177,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5c3a9f4b9ab08c77740a57f7634f06fcd147670b15e71d5a7a3a12add90ce892",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00014",
+      "frame_index_episode": 707,
+      "frame_index_global": 8884,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "84ba911e8023a18c89296bfd52fd66957706e1ef8e9f8c5e68b8fb571fe7faf0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00015",
+      "frame_index_episode": 0,
+      "frame_index_global": 8885,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0bc4f1262ccbe5dadfdc49cf6634b06626ea5d5d3e5d9ead656d2dd40e3cada3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00015",
+      "frame_index_episode": 509,
+      "frame_index_global": 9394,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8fdac84cb0cf3da27a2747ebcee07f1c2dad23071fc641cb06e198c8f9026df2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00016",
+      "frame_index_episode": 0,
+      "frame_index_global": 9395,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b97caecbdf05925520ea2a78599fff7ad6eadfe7b71a8837edc725bf414661e4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00016",
+      "frame_index_episode": 675,
+      "frame_index_global": 10070,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "19e2c275139ce468a72da567a4f9352b7a6bd8ccffb60dab544d1d928e25d519",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00017",
+      "frame_index_episode": 0,
+      "frame_index_global": 10071,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "63084e74560eacb114d775ec673f20c9ac3d2e719075f5cac5ca775c61a7cc75",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00017",
+      "frame_index_episode": 676,
+      "frame_index_global": 10747,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c9f3eaf7e27521ed9139e33377a628b80741a18d97efd51c55cf84a5fa3df93a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00018",
+      "frame_index_episode": 0,
+      "frame_index_global": 10748,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5fcedc89fbcf4fc3d0b1a503108338cf9847528c1fc425ac5ca14241119ebe3d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00018",
+      "frame_index_episode": 631,
+      "frame_index_global": 11379,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f3cdc89e564c4783e56826463579de7a14f40e7412861f8f00b22098413c5b63",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00019",
+      "frame_index_episode": 0,
+      "frame_index_global": 11380,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "dae8b8067a2dc373faa71904971a5b7b3a51a473cf6329a76d64e3b87996591b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00019",
+      "frame_index_episode": 568,
+      "frame_index_global": 11948,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "515a2b27d02e85ddd03a09a38cd8d1aa89ff06182aa127919bcfa6393b774d0e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00020",
+      "frame_index_episode": 0,
+      "frame_index_global": 11949,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5bc79cde3bf3df3c4a147598511b14866529b03984d2f39cc68d3900b13b69b4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00020",
+      "frame_index_episode": 564,
+      "frame_index_global": 12513,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f2cfd2155c3b085b6b6e2af827355d5c00094c1674c9e9b705102686e5c43b79",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00021",
+      "frame_index_episode": 0,
+      "frame_index_global": 12514,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ab5d7ca9bac1a8dc0590611991d8993984605bfef3f3aaac9d73a2d81ce9fd5c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00021",
+      "frame_index_episode": 574,
+      "frame_index_global": 13088,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c325f08f12e4e979cc841d0fdededc11715b7a7d62e125d9aa57198502c6facf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00022",
+      "frame_index_episode": 0,
+      "frame_index_global": 13089,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "82cbb34a175af45f8471cc6f829b4c7bd8d48aa91a31e9fb7c670c0e923a86c3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00022",
+      "frame_index_episode": 710,
+      "frame_index_global": 13799,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f000add8d9a578058320574a2bff1118c2af6640456f5cd5913f3ead6d34fc80",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00023",
+      "frame_index_episode": 0,
+      "frame_index_global": 13800,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9df9c51be7a5a0a2eff2708fde52a88d83ec57fa2ddb7a493c61959147dd0da8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00023",
+      "frame_index_episode": 741,
+      "frame_index_global": 14541,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e070f598c94abc1f433e5421653bc0e4f783f1ab5381cf10de927646bb02cd7a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00024",
+      "frame_index_episode": 0,
+      "frame_index_global": 14542,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fbd297d32549d3ec836d7b2cc8bcc65dc47d60b11f8fd5811b3770e4dec30044",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00024",
+      "frame_index_episode": 536,
+      "frame_index_global": 15078,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "897c93d0ac7a1ef96482174dd4893a3687ae8a4bbb33bea1185ddc28c1e9aa68",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00025",
+      "frame_index_episode": 0,
+      "frame_index_global": 15079,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "65487245dcd582ea815b7d80f39e4c6d165abfce42fc78262850a45f48ff1f8d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00025",
+      "frame_index_episode": 479,
+      "frame_index_global": 15558,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8acb6e161750eb18802c4baf12b8611282389448533b0408083ec4e46706d1ec",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00026",
+      "frame_index_episode": 0,
+      "frame_index_global": 15559,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "88fa4f8f3a2d42acc1508814543eae51425b7e0af6cc57a108775d7613e9a134",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00026",
+      "frame_index_episode": 428,
+      "frame_index_global": 15987,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "374a22a0b16694cb95de95debb7a2286caeedeec8341cb20dbe50d506620a27c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00027",
+      "frame_index_episode": 0,
+      "frame_index_global": 15988,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5bcad8d860e3632524b8ef3b0d98aee8fa27146f540bae5e4cf27cbe6fe256d7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00027",
+      "frame_index_episode": 468,
+      "frame_index_global": 16456,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d6f160560dace0f7838652d04a3a0f6dd5180bd3ae03748c1ca00b5b35f7f2c5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00028",
+      "frame_index_episode": 0,
+      "frame_index_global": 16457,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "057e1ecb274def60fc3588f51603a9b6864d890045c841330fb12e973ecc561e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00028",
+      "frame_index_episode": 511,
+      "frame_index_global": 16968,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4284b10558d7eefe7b883b558ddd00f3f91b10b2134cb7616ad8e82805c20bbe",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00029",
+      "frame_index_episode": 0,
+      "frame_index_global": 16969,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c6ff2da1d60779291c46da8bafbaadf1fe48555b3059ccae1da1bfd3c94af372",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00029",
+      "frame_index_episode": 531,
+      "frame_index_global": 17500,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9ec1e0a9993cdfd2c2ebada50bd91d4073fe9a100a3eda22fd661116e92edcdc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00030",
+      "frame_index_episode": 0,
+      "frame_index_global": 17501,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6b4772993fdd2ae89622032f15d8e28720e1fa91976889616eefac558fdc108f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00030",
+      "frame_index_episode": 408,
+      "frame_index_global": 17909,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0481aff112ed587733db41e3e42839d59358af0a1159f70a9f1cb4c4b502202d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00031",
+      "frame_index_episode": 0,
+      "frame_index_global": 17910,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b60066a3ccf5dc6e518b77f1d112f84efbe79a7f30faff6ff2f8972debe24262",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00031",
+      "frame_index_episode": 475,
+      "frame_index_global": 18385,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6c560fef6a7fb17a39d29fc4617b745664aa869f5834806867356f02c92f2388",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00032",
+      "frame_index_episode": 0,
+      "frame_index_global": 18386,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "204f905e3bbc1d821d5262323f90348fdb531941329e33db2d3b5fea3bfe6984",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00032",
+      "frame_index_episode": 472,
+      "frame_index_global": 18858,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "88a85f5071836b448e283013616155e2805283b8d3af4261a4bead199c8f7275",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00033",
+      "frame_index_episode": 0,
+      "frame_index_global": 18859,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4053e41babde90df3f9ba2a1fe2c410cd989682c623b32ef4a458f6fc4c96a00",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00033",
+      "frame_index_episode": 397,
+      "frame_index_global": 19256,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "50a71d503935c54b244a837052fa58a69085def547d5bc4cc4baf1746ed30eba",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00034",
+      "frame_index_episode": 0,
+      "frame_index_global": 19257,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "874d10eb66d5cc6d4391eabb077b748ddacf834029868661936cc5984b7bdd29",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00034",
+      "frame_index_episode": 573,
+      "frame_index_global": 19830,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0ddb1a32bc33ae3ec137fc2c0332704e18f56f8761c60b8158ab9ba61c0a2b93",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00035",
+      "frame_index_episode": 0,
+      "frame_index_global": 19831,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9e9cde30972797fd93ca4a6a46efa9aabaf17b85d996ce93408c1e74fe1407a1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00035",
+      "frame_index_episode": 588,
+      "frame_index_global": 20419,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "58873fa582632d96b7bba97ba35f0e66f5557add28fd2c0374a5884212dcf8a1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00036",
+      "frame_index_episode": 0,
+      "frame_index_global": 20420,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "881c4e56a23b61eb907d94ada7ee7b0a853c89490e2fa08428c670ac951e3c26",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00036",
+      "frame_index_episode": 531,
+      "frame_index_global": 20951,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a078f08bf563a1182e97643620c0fa8839130debec467ba3401a07294fb14aeb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00037",
+      "frame_index_episode": 0,
+      "frame_index_global": 20952,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fab360b8eee8c78949b6ccbcae6ae1f8ed316bc303c5a83871c701a0869a86c6",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00037",
+      "frame_index_episode": 566,
+      "frame_index_global": 21518,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "12c1097ab967b416ee4a295e1495def21d23f26d65ccd54221346a1da282eca4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00038",
+      "frame_index_episode": 0,
+      "frame_index_global": 21519,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "08f9d3f539bc6eb1cd431003dd119b12aa53f4199cd8e25550f01fb51883e369",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00038",
+      "frame_index_episode": 470,
+      "frame_index_global": 21989,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "cd3c39c219001f8231635572f01f76213f1bf0681acc3f0322eecd7f9c6815ef",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00039",
+      "frame_index_episode": 0,
+      "frame_index_global": 21990,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "82c7443cffb74001b460ee5640b19888f85ceb94a94bd6ec8adb700f3469567f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00039",
+      "frame_index_episode": 484,
+      "frame_index_global": 22474,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5a0eb79350e37d19a82515259461cb956b0aedecb64b5695f169e2ec77fcf14e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00040",
+      "frame_index_episode": 0,
+      "frame_index_global": 22475,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0a8b48b512d1a41b928e318946796ef216e1a37616617118d92dd704d230c113",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00040",
+      "frame_index_episode": 648,
+      "frame_index_global": 23123,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6ebe8a0e7af068250e386c2582f515465eff06136699cd458787ec581b318809",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00041",
+      "frame_index_episode": 0,
+      "frame_index_global": 23124,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "19409eaa4e0aee8eebd9427ad126da4298102d9f40876e68e25323815574ae08",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00041",
+      "frame_index_episode": 537,
+      "frame_index_global": 23661,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8c13e3621481b68f8ada32f3f2b9eea0e80d4d7a80f83ec5ffc6e69ba23b3785",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00042",
+      "frame_index_episode": 0,
+      "frame_index_global": 23662,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c877ee53ea4956499910f118922a4488a5bdcb01fa5706b8738e5a892714f0aa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00042",
+      "frame_index_episode": 579,
+      "frame_index_global": 24241,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "268b0627c1c08cd0e05fa6bc5388f6b28137ea92dbe689928ee389900ff0d170",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00043",
+      "frame_index_episode": 0,
+      "frame_index_global": 24242,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b492f41477ba8e8e34b30224bb917bbf60c21f21b6b934a7180e7e1f02e6339d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00043",
+      "frame_index_episode": 494,
+      "frame_index_global": 24736,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "73249f1f9978292b8f6cd2dcbf3b1478418685e7bda14a20568f489cd6f8baa8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00044",
+      "frame_index_episode": 0,
+      "frame_index_global": 24737,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e8f157d65405eb29ecf676c4c66eed2ea95ecc1b8f66e7ee5ee11b3398c82421",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00044",
+      "frame_index_episode": 522,
+      "frame_index_global": 25259,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "edd664fcb48379dff977d2164119eae0f96b778125ad1f7f8846b7ca1faaa2f4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00045",
+      "frame_index_episode": 0,
+      "frame_index_global": 25260,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ff1e9e72af0770dd6217bcd386b4aa9aaa89fccf0d64a043def3f3705efc5cb5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00045",
+      "frame_index_episode": 626,
+      "frame_index_global": 25886,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f6219269a8a9154425aa080cc93f6b37598434620eee2f37a856d5d88868c285",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00046",
+      "frame_index_episode": 0,
+      "frame_index_global": 25887,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a7dee56e393c7b5be1def5b97d08f0943245f7df0ad3993f1f5f4661c756b6b6",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00046",
+      "frame_index_episode": 449,
+      "frame_index_global": 26336,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "57b7d30d68dcdfe731703474fe6de8d8726a88dd1250129e486209fed64b1917",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00047",
+      "frame_index_episode": 0,
+      "frame_index_global": 26337,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "18df46cc0b6270bbdc464039007c73719762f7bc96712139ed61763f9af98ca3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00047",
+      "frame_index_episode": 538,
+      "frame_index_global": 26875,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "838086c7eb48e0f9d4239fcb07ebf6a9b6888e2bd70bb5e5d92f221d70cca6f3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00048",
+      "frame_index_episode": 0,
+      "frame_index_global": 26876,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "66df7a2969d8bab207154a4e62c7a2fe7a1d558b0e7774d6d8707a97836675bc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00048",
+      "frame_index_episode": 507,
+      "frame_index_global": 27383,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "67af0e55a4aff337049a9f3ca4a0de195b899c1d9232ee6b7b70b689629d8433",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00049",
+      "frame_index_episode": 0,
+      "frame_index_global": 27384,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fcce80cccafc934b06b298a8489f3a502abb47f1987c0e0004b115d65b12d3fc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00049",
+      "frame_index_episode": 554,
+      "frame_index_global": 27938,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7bb1c931ab774839e18debaf10f0387c75b7fbea515d7b2c69e7b6da6c00ef79",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00050",
+      "frame_index_episode": 0,
+      "frame_index_global": 27939,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "57b5aceb4a065a8299182a58ddcff5213278c42139670e073795c689b77e5926",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00050",
+      "frame_index_episode": 508,
+      "frame_index_global": 28447,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "19431167ca16b704480144118f149dd85225c28d8b64312e3ca6fda9f98016b5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00051",
+      "frame_index_episode": 0,
+      "frame_index_global": 28448,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "88e2f402461c804b9f2ef352e03c6009d3790ce69e4aefe5e8567037921e32c1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00051",
+      "frame_index_episode": 501,
+      "frame_index_global": 28949,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f944f14dce3857826276e6caa6949ef18c1ec7fc7eaf9f0e57289786058c17d9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00052",
+      "frame_index_episode": 0,
+      "frame_index_global": 28950,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d39c169c9805a4785571a3afec58efb709933230860b4480a3888fd48f0299c5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00052",
+      "frame_index_episode": 576,
+      "frame_index_global": 29526,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d31aad9fb6597490957afc06074a64e8aab0811539c6197459644db32ad49aff",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00053",
+      "frame_index_episode": 0,
+      "frame_index_global": 29527,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "99192a06d67c83a32790ded79f710b64e5836f5c620b14e603ecffbe38367fc3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00053",
+      "frame_index_episode": 456,
+      "frame_index_global": 29983,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9ac671f22c58c052468a80a073a1e19b8529b62c7fc9b00426e8b3dbc30ad603",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00054",
+      "frame_index_episode": 0,
+      "frame_index_global": 29984,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "31a3ebf48a377246977115dbe49b99f988716d15a020db555f3d9f687d423936",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00054",
+      "frame_index_episode": 488,
+      "frame_index_global": 30472,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c016a569effe53514caa9255f0931280044f51ab9aa75e5b5d7517f9263d3358",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00055",
+      "frame_index_episode": 0,
+      "frame_index_global": 30473,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5c131c0121e22ea9014fbf43d87df64a5d2e059cd109b41a43120cc728437c02",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00055",
+      "frame_index_episode": 520,
+      "frame_index_global": 30993,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "07ae42aa2316b5cb8fce13dbbce8d89f855dd008c363321cb53536410a5319b3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00056",
+      "frame_index_episode": 0,
+      "frame_index_global": 30994,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ab38bb2a28b54603851b493fd380e60edff4e96cdce2875fa4285d887dce3b66",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00056",
+      "frame_index_episode": 468,
+      "frame_index_global": 31462,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c4e01e5ddf470f8855684256696d2eba50634c4f8be203a39757e511720789d9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00057",
+      "frame_index_episode": 0,
+      "frame_index_global": 31463,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "85abbf6b3e99477ce67226f670508e633fb28fa7a95e933dd9406ee6456f5778",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00057",
+      "frame_index_episode": 475,
+      "frame_index_global": 31938,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "2da622f25cd621e67f3ef0b1ae9f1fca30d669a72d9690f05ee74edc4d4fe683",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00058",
+      "frame_index_episode": 0,
+      "frame_index_global": 31939,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7f7d0888ca556d3cfe2f7448fc2c252031bc295f4eac3800c26c7e96846ad19a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00058",
+      "frame_index_episode": 432,
+      "frame_index_global": 32371,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3df4da324b939cc722ccb3595d3c04abe9f6daeb6656107a9066be30f0aad6d8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00059",
+      "frame_index_episode": 0,
+      "frame_index_global": 32372,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ae3862f175fae0d2655d38640abc0ad85fc08d6f0e8970c6df9e373cdb65f27c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00059",
+      "frame_index_episode": 403,
+      "frame_index_global": 32775,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5327b814184d67fdc4dd2461a1522f922ae56f46763e5ab5c977e332f0ab5450",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00060",
+      "frame_index_episode": 0,
+      "frame_index_global": 32776,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "aaaa591823b2a744837209ae2696aad29aaa7e9b53e89f71d6b0f0ec2c354ade",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00060",
+      "frame_index_episode": 476,
+      "frame_index_global": 33252,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5ae0b5ba1ba0249d1f75de1eecfc9aac22ec5f37e1a4156f1d0c6e805be6a155",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00061",
+      "frame_index_episode": 0,
+      "frame_index_global": 33253,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b73352b55e83e1413516397f3e02fe0232e7c6b6b085c8abb4731edd6d11e8e1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00061",
+      "frame_index_episode": 540,
+      "frame_index_global": 33793,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "51aef279d9864a318b81a145b7c9aadfc65e2aae3f3480564337f4fb4be29495",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00062",
+      "frame_index_episode": 0,
+      "frame_index_global": 33794,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e3bbe52699a901b05c4e2be190b941f27932834d082130a4179e91988986e682",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00062",
+      "frame_index_episode": 489,
+      "frame_index_global": 34283,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5bfb8f5bcac67e43ea1bd840a15b1d92277ced0067d1f83249860f75f078340a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00063",
+      "frame_index_episode": 0,
+      "frame_index_global": 34284,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0f99ae3d1d192414b317ea70f01caee4e9f689f4a85a58130acd6221aa66a1be",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00063",
+      "frame_index_episode": 494,
+      "frame_index_global": 34778,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "cd815fef6bdf6449c53a8268455840a3c01af26476acd13854671d11ddf89b34",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00064",
+      "frame_index_episode": 0,
+      "frame_index_global": 34779,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4911f8968c099e746ed72eeed81ae1b60a02b25a2e47f0f99da5c15756395aee",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00064",
+      "frame_index_episode": 507,
+      "frame_index_global": 35286,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e3c08d7a181bfffdadd3e993f72e9c5cf2b9189fbe28aa2e4a89439b06b528b6",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00065",
+      "frame_index_episode": 0,
+      "frame_index_global": 35287,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "169897d90e2538d4908ab4754d4563f22c57e985220ea6d3fcabfcd962f3d979",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00065",
+      "frame_index_episode": 398,
+      "frame_index_global": 35685,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ffd524ae26f386b533f845ede2c733c1e1fbb629d0cc2ebdc4daf39e808d9fea",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00066",
+      "frame_index_episode": 0,
+      "frame_index_global": 35686,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9db17ba60350934a093079eec421fb869c0903141283f5ef01c7544924c55384",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00066",
+      "frame_index_episode": 460,
+      "frame_index_global": 36146,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ad54f180de412f08cabaf6fe5a0dfdf1b92bc0dbf10e23657f5ad632e66bfdd8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00067",
+      "frame_index_episode": 0,
+      "frame_index_global": 36147,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "94c279e9525b212fa18e3213e80e14f3b2ab5db2c237b795e082b060654ca5b9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00067",
+      "frame_index_episode": 473,
+      "frame_index_global": 36620,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fd884607c2ea35c024392bf1bb1cb156c73b51293d066c1db745d5f48a639d88",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00068",
+      "frame_index_episode": 0,
+      "frame_index_global": 36621,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "de421af24c99861bbdc7307fff756861b6e7c700eb6aaebe63fcd2cfea003dc7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00068",
+      "frame_index_episode": 418,
+      "frame_index_global": 37039,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0bbf3c94f55e7df4cf1c2d57555ac0b1ca1740da0c9a3467bee3ab69a302883b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00069",
+      "frame_index_episode": 0,
+      "frame_index_global": 37040,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7f238f6197ee1849e0652987e76d446b3ac1de9decd5c740e656db646915a95a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00069",
+      "frame_index_episode": 541,
+      "frame_index_global": 37581,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d41ed8e495309f8657a9e712158ab1031c77f03ff70f8a8e58e738f5e3533d69",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00070",
+      "frame_index_episode": 0,
+      "frame_index_global": 37582,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fb9216026985faf0ea155befe3677773e3f397dfece76c233509e90e3eea0c51",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00070",
+      "frame_index_episode": 420,
+      "frame_index_global": 38002,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "062c8a37c10b070575f185c17811df64a775280460b6e0123730dd4f9a9704ae",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00071",
+      "frame_index_episode": 0,
+      "frame_index_global": 38003,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "36e0743d1e156556baaca7cdfb0c70967e1994aae9bf45a496b90bbde73ab457",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00071",
+      "frame_index_episode": 561,
+      "frame_index_global": 38564,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9f16ace107bb584bd6f5808ee366b3524c776878c6d8fe81d8bcd26724d9cfd0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00072",
+      "frame_index_episode": 0,
+      "frame_index_global": 38565,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "442645fea46f2a4cd39b4effef516718eafeac3c00f03f1143847496ef49ecfe",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00072",
+      "frame_index_episode": 415,
+      "frame_index_global": 38980,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3656ca88d46297d488387db1180220cc0e6be4398b03735dc521f98ee636a23b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00073",
+      "frame_index_episode": 0,
+      "frame_index_global": 38981,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5dbb428287885fef883c46a2390713514b4cf4e8b4d1694486306cc4de6c7ca4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00073",
+      "frame_index_episode": 431,
+      "frame_index_global": 39412,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f7e7f948948e12fed9d32e8d55be46927563a24d0c0e425daf18c6126353d181",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00074",
+      "frame_index_episode": 0,
+      "frame_index_global": 39413,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f57dbc623df47129e264e7430d03048c44a2bf4364b705b53cf9eebf37a598b2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00074",
+      "frame_index_episode": 469,
+      "frame_index_global": 39882,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1048631892a33ade0e77bce0a4115f7ea8cc84a7e9130115e9e923eac63a9e07",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00075",
+      "frame_index_episode": 0,
+      "frame_index_global": 39883,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "18193daf8fc104bb3c2814bab802faed3fd6393a58605842782a01c08bdb737b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00075",
+      "frame_index_episode": 406,
+      "frame_index_global": 40289,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "32436bccbbad30dbd89567a60a0440f874956d106a49dbe883391a350cba0ef2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00076",
+      "frame_index_episode": 0,
+      "frame_index_global": 40290,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fbc4bd8463c033ea6a33eee9c7249854d1008ce30e496b48d134200ce1ae8810",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00076",
+      "frame_index_episode": 438,
+      "frame_index_global": 40728,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ced8a862ffbee1828ec679d8c4574d1adc9b62d4cc3eed2cd0b6e97a3cd7da15",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00077",
+      "frame_index_episode": 0,
+      "frame_index_global": 40729,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "158fea5635dcd86678fb281500904181fc43834c62a19ae904e50af2d7bbd465",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00077",
+      "frame_index_episode": 428,
+      "frame_index_global": 41157,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6f56bd6523c180949aa6b34d009188d2d99d83816b1e279b5029b00feaa4e24c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00078",
+      "frame_index_episode": 0,
+      "frame_index_global": 41158,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ebf94d3fc5c6902e35783a2b5c40be23abec49ea0e0b20bcb0c0079dfb69c346",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00078",
+      "frame_index_episode": 451,
+      "frame_index_global": 41609,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a672d1dd057a87592c0fa5fbd0f26545090e72e7c426a39e1fa823d353c71a54",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00079",
+      "frame_index_episode": 0,
+      "frame_index_global": 41610,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3c1d0110c483ac74d56929315f305ad062d9f025025550ee2f948f78cf1db5bd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00079",
+      "frame_index_episode": 413,
+      "frame_index_global": 42023,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "04ce2d1155c236edab07c567bae8a300a6a2b51cfd49523efecf0c4d047c0324",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00080",
+      "frame_index_episode": 0,
+      "frame_index_global": 42024,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f603eba3db33131ccdb25f6cee6e577bb617f184ff17813cfe935d471753696a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00080",
+      "frame_index_episode": 536,
+      "frame_index_global": 42560,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "59e554d80f644f585a37d3feeaf4f7abdd177d55772012affe114264dfe269b9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00081",
+      "frame_index_episode": 0,
+      "frame_index_global": 42561,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b71e90d6eb05af3894ae7e5932e241defff7c43c12287094f7acb84e82e8cf02",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00081",
+      "frame_index_episode": 362,
+      "frame_index_global": 42923,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "df40ffc0951785e287556cb60ef45d98d977a656b6179472487bd8c0eb9d5a91",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00082",
+      "frame_index_episode": 0,
+      "frame_index_global": 42924,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5e1792e0acc9a62fd388667b3e494c95eb0eaa78dddc51ae9ddbee10ad4a200c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00082",
+      "frame_index_episode": 421,
+      "frame_index_global": 43345,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "25545229960dd7eeee70d05fde7254bed655fd60637f6b6db09ef025d1939117",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00083",
+      "frame_index_episode": 0,
+      "frame_index_global": 43346,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7e82114792027ba787bd6c6630a10b76625c95c2f4cff61229a38e255aec30d3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00083",
+      "frame_index_episode": 439,
+      "frame_index_global": 43785,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "feb0451cb35d8674fc81691dfb073aaa943930494cc636ef46bd1cd4fba00ab6",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00084",
+      "frame_index_episode": 0,
+      "frame_index_global": 43786,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b0932ed2bd0446e8e6b2354553d843fde75d7073d9c67982c6bce02873d86fcc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00084",
+      "frame_index_episode": 429,
+      "frame_index_global": 44215,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "2b2de9296b6ac154a27dd2989ab5de3ef51f73e262ef0e5580d01e893c4628e2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00085",
+      "frame_index_episode": 0,
+      "frame_index_global": 44216,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "26863e8a45f3e37db8da0588eef7c9cb6ca4c6868614cc8d825df5afcc7a9ee3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00085",
+      "frame_index_episode": 487,
+      "frame_index_global": 44703,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c4edf0c00cc2fc9935ef6f863af6057988b85f9af9e638dac832ff04bd566102",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00086",
+      "frame_index_episode": 0,
+      "frame_index_global": 44704,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a80c6bfd21cc535f82a7c27dbdcbc72c1e427ce5349545c9005b7a08eeb9a2fc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00086",
+      "frame_index_episode": 478,
+      "frame_index_global": 45182,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5d3d41e034951510a0472bdf5ae33f68a107c8e03fe497b76cfe83d3c08a8060",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00087",
+      "frame_index_episode": 0,
+      "frame_index_global": 45183,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7f8676f13f56f75eabafca62c8952eaa621a5fa765e7197d5ef38512785d5083",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00087",
+      "frame_index_episode": 442,
+      "frame_index_global": 45625,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "38d2ce00e97a955a0c33f648a6d09f78e760d781f3b42fe4bb7719a26f04eeb4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00088",
+      "frame_index_episode": 0,
+      "frame_index_global": 45626,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7010c2ee5ec18d87cd5ed9113412690bf9ed464bb31b8484db119c998526c460",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00088",
+      "frame_index_episode": 432,
+      "frame_index_global": 46058,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "dd0469099a2ede4206eb50c3f20da3771f0264105eccf4e7423c1405e8cc5994",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00089",
+      "frame_index_episode": 0,
+      "frame_index_global": 46059,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "cc5de788c38735844a3562e1d7d6421b16afa0e5f10129dcbb89589dec951fcb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00089",
+      "frame_index_episode": 443,
+      "frame_index_global": 46502,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "cee52f64d29fa9e6da47f006f0778a324e6f8caa478240a13fa508726e540275",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00090",
+      "frame_index_episode": 0,
+      "frame_index_global": 46503,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1359cea6807635ec70f086ce30e2b311eb179f5a2bbc92cc2a67668836d1856b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00090",
+      "frame_index_episode": 409,
+      "frame_index_global": 46912,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8891f03df165cc7347e77f92326ac0097801f9cc4a940b9a6ecf8f0893373625",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00091",
+      "frame_index_episode": 0,
+      "frame_index_global": 46913,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e1f08dd193ca8762054cdd3b877377882ba6b704911f8596da44c07433f1ca15",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00091",
+      "frame_index_episode": 445,
+      "frame_index_global": 47358,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c9490979ee7e1ed9add7fd16b10ecc1a20a26e883fd96d980c175128e4769a8b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00092",
+      "frame_index_episode": 0,
+      "frame_index_global": 47359,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fefce9100019f0778a62daed9409c750c156791bb8dbe4dbceb3189e85c85052",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00092",
+      "frame_index_episode": 368,
+      "frame_index_global": 47727,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e12a6d8ae285a36d62822397c78187084270b173436c8b74ce9c1a7895e4d3d7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00093",
+      "frame_index_episode": 0,
+      "frame_index_global": 47728,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1de146227f000c335600cd22b373d95c9b0521fb5d838fbfd1ea2006d25c7662",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00093",
+      "frame_index_episode": 377,
+      "frame_index_global": 48105,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "81de943ccf28e03557cec1816972c976bdc7ec73bf5701abb9e4fa14edf7359b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00094",
+      "frame_index_episode": 0,
+      "frame_index_global": 48106,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ce0f734391122416ea1547bd3de229299677d68da86b230a331efcd8a476c44a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00094",
+      "frame_index_episode": 398,
+      "frame_index_global": 48504,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9d9a4646fd1389c76d3c067b8b6b1e5775ee1fb436e93e1df270e1a7f123957f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00095",
+      "frame_index_episode": 0,
+      "frame_index_global": 48505,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9ce8eb59431d90c976f996f3d994ea44b14fcf0402175f57f98f921b27ea15c0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00095",
+      "frame_index_episode": 495,
+      "frame_index_global": 49000,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ea15f9eac157e774105bbb9c82f788e6391edacc36d69062ab540f446413a00e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00096",
+      "frame_index_episode": 0,
+      "frame_index_global": 49001,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "49e9b09dcd093e50deecee590a11446b57f3175acb628bf0a244c8ef9f351546",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00096",
+      "frame_index_episode": 522,
+      "frame_index_global": 49523,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "2f728a35b97e064a286904405b2a253d8b60ba6fc6db5d80c36f0629dbea1c72",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00097",
+      "frame_index_episode": 0,
+      "frame_index_global": 49524,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "25e41b6a8e65dd63b1e9c4ab5aeee74bd0a9ddd2f81dd1bbba6ec1d6e8c073c1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00097",
+      "frame_index_episode": 607,
+      "frame_index_global": 50131,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5b0b2dd8f30dec9aed7e52af1e7ec4be3ff384827cad283b35df04d04650e970",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00098",
+      "frame_index_episode": 0,
+      "frame_index_global": 50132,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "366821e1dfcbb885a3b02175d70aaf9f51820878beb38351af6500d4bb543a18",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00098",
+      "frame_index_episode": 393,
+      "frame_index_global": 50525,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6ff75f0f47d8bb3b4cd77302b370fbf725393ca0f99500a67999f855def05b23",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00099",
+      "frame_index_episode": 0,
+      "frame_index_global": 50526,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6cb23c60dffdaa1bbc486975bd0e01f12af705363eeaeb87153ed4b19a488d86",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00099",
+      "frame_index_episode": 424,
+      "frame_index_global": 50950,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "fff50930f98fd92cf884e2a6cd8dc84d422c3d6aa7c0a6f7955dbda7e88485f1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00100",
+      "frame_index_episode": 0,
+      "frame_index_global": 50951,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9838433edddbbb86b6efec27c05e46b1e08e22673e5dbbe4fe2fe97c8b7517c8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00100",
+      "frame_index_episode": 544,
+      "frame_index_global": 51495,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "31fdf81834ecbbdb0564985e4b834b3851f8555138894d8d623ea30c6421e21b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00101",
+      "frame_index_episode": 0,
+      "frame_index_global": 51496,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "76a4d39bdbefdb4c2916089a8a6d14ce4472c4e8c167d1f9c0f292cff83ceaaa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00101",
+      "frame_index_episode": 413,
+      "frame_index_global": 51909,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b3101eeb6dd8783fe0c5469d574898ea85cc774a3fd526083e0f7ea8643bef77",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00102",
+      "frame_index_episode": 0,
+      "frame_index_global": 51910,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "337184f28f362f105c4093dd375e9a00dfd1c7154c0d047fae5c88182a99bece",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00102",
+      "frame_index_episode": 589,
+      "frame_index_global": 52499,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6cdf1b4e267e43a2155062211c55f0b5e4641d8e858efd5b80407d776e54f962",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00103",
+      "frame_index_episode": 0,
+      "frame_index_global": 52500,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c8d1452ed3a56ef8d8fac7ed606e069794dfd02aa5fda59a4efba83daf64183c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00103",
+      "frame_index_episode": 410,
+      "frame_index_global": 52910,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "dd8e3329a6abba67e90387a860b9a21a565eac6096703e002ba19b92d6c43733",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00104",
+      "frame_index_episode": 0,
+      "frame_index_global": 52911,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b1c7af80c5e09114395ff31f6bd2b38f99ee105356ecd2b0e1e62c0d92baff1d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00104",
+      "frame_index_episode": 401,
+      "frame_index_global": 53312,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "680ec94f75dd2c8ea2538e718748388d79ae09015db570d8e874d72a705a0d02",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00105",
+      "frame_index_episode": 0,
+      "frame_index_global": 53313,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c47a2255b5679d0f27a1a39fbf70a25adb239c463aa3bc74b1ec9b3ad35dadbd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00105",
+      "frame_index_episode": 379,
+      "frame_index_global": 53692,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "59c9cfd27e329491828751fd454c3c192cd358ee513d346c1b8e2912b7cc7d51",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00106",
+      "frame_index_episode": 0,
+      "frame_index_global": 53693,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d20fca7396fca0406e4e836d88f0b9aab7f29a499660431d861bfb6b84a663a5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00106",
+      "frame_index_episode": 422,
+      "frame_index_global": 54115,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "88559be449c4b04ec932681ff7b62ec8e1bbc129f95b0d07d4e139bb540cb8b3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00107",
+      "frame_index_episode": 0,
+      "frame_index_global": 54116,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8901be6e00eb79b2586bca35ec8bb1362bfb3d7160b546a128abfcfc82202eaf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00107",
+      "frame_index_episode": 374,
+      "frame_index_global": 54490,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "44409c33a63c79287e527806356d986594e27f5f159d5db95f8672237b4f0ea5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00108",
+      "frame_index_episode": 0,
+      "frame_index_global": 54491,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4db66190c806727662e4c863c970fa15e62649b15ae6d857a347095937594d85",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00108",
+      "frame_index_episode": 475,
+      "frame_index_global": 54966,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "862ae23354d5d0a09bfbfa3a993060428f89345f24504437698918fcad97bde4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00109",
+      "frame_index_episode": 0,
+      "frame_index_global": 54967,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "91b5848c9c43791bd51b1bc52f82a20f482b0d1e0124642cc81775a4758b0d7f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00109",
+      "frame_index_episode": 494,
+      "frame_index_global": 55461,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6d372dd58bbbc288bc465cf4c35ce08c17d6cd10281eac1ebe27c26c12ce57c3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00110",
+      "frame_index_episode": 0,
+      "frame_index_global": 55462,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a6818291af4833317ee8cc4d29cdac05473afe9bdc0e34d5749a58c4b7b94af4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00110",
+      "frame_index_episode": 376,
+      "frame_index_global": 55838,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "241acba01ee38e2cc8ece4cbc897d2dc66064a886226befece6faee55e4c6434",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00111",
+      "frame_index_episode": 0,
+      "frame_index_global": 55839,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "dbc88ee0da178d56367feddf0a1491b554bf2f003166137ffadb6e36e83df3c1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00111",
+      "frame_index_episode": 404,
+      "frame_index_global": 56243,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "87714c82dbe1d4521b8a9253b640856c56d2be92b1a2c485e8f4c4a64ad0d48d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00112",
+      "frame_index_episode": 0,
+      "frame_index_global": 56244,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0d4a50773eb2a05ae2dcd24736b35068227d067244a7138fe59ba9f4d1560d68",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00112",
+      "frame_index_episode": 485,
+      "frame_index_global": 56729,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3657aae173bf77cff785d81aa7aefc2d0e287b05f30e4a7abbb3995b3cd24b9b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00113",
+      "frame_index_episode": 0,
+      "frame_index_global": 56730,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0ecada29305797e2f8f65223d064c49f203f63dde5e8b61615d95bc65adf78a4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00113",
+      "frame_index_episode": 439,
+      "frame_index_global": 57169,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "09971ac638a1d58d30c795b3f7df361993cc9f07f1377aabea935e1bca7f62ea",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00114",
+      "frame_index_episode": 0,
+      "frame_index_global": 57170,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "731f407b59bbdf4bdf28502ae36ec5335519befea0deda60b4719fed05867383",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00114",
+      "frame_index_episode": 458,
+      "frame_index_global": 57628,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "89a116fb2b6669881a081ce2206043ac7603e658397cecd2cab2784c81b769f3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00115",
+      "frame_index_episode": 0,
+      "frame_index_global": 57629,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b1a5bf0a48f64451ced92540942f56e34058692e3c2e3711611b88abb4946e1e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00115",
+      "frame_index_episode": 469,
+      "frame_index_global": 58098,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c62a8e5c93cab759059093b00944519153591398ca84cc0cd102a88460319708",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00116",
+      "frame_index_episode": 0,
+      "frame_index_global": 58099,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c8acfd008b6c15e999c1fbfc253f3a176cc0c9540a19370cba44c84bd0fc1094",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00116",
+      "frame_index_episode": 471,
+      "frame_index_global": 58570,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e65eac6076a8f9a47bded4dd8a7aa35356c2e7b511914b48a991c1e93eea663b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00117",
+      "frame_index_episode": 0,
+      "frame_index_global": 58571,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d462022b717167f74fda5ed7e2183aaa4434c73d882a22c624bb9b6c8f81c566",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00117",
+      "frame_index_episode": 333,
+      "frame_index_global": 58904,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f0c050295839cabd9f410dba9c97f342153faca8c9edafa0a5c9b336ed78a8c0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00118",
+      "frame_index_episode": 0,
+      "frame_index_global": 58905,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0e929f91f9cd9081e2b9dec50533ead7cf4a1a4697c6cab91ebe73c20136d1c4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00118",
+      "frame_index_episode": 403,
+      "frame_index_global": 59308,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9ec31882d8d3d3bb55d1ce8b3b5be42e62e502d31999fad8f62b7809c632b52e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00119",
+      "frame_index_episode": 0,
+      "frame_index_global": 59309,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b183a13f4cb064163f14f7ec3016baaec6403f13151cc4e6310fca873b673b6a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00119",
+      "frame_index_episode": 534,
+      "frame_index_global": 59843,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "54fc2681a9b8194f056562065e5f1484374f7efed8e982669bbda4ea81815f8d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00120",
+      "frame_index_episode": 0,
+      "frame_index_global": 59844,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "28f913737d3598c6aece4b51245810c3ab023bb4413e853864ee6c739eb9515c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00120",
+      "frame_index_episode": 388,
+      "frame_index_global": 60232,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "348b6d9f4a2b422b2cb27f5c8e1aba03e3c767c60b0cc2a65fa768c02a6ecb05",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00121",
+      "frame_index_episode": 0,
+      "frame_index_global": 60233,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "573f902c930fe89af6bb234f85380cffa33bb083aaefb46af5d1581cf21bf631",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00121",
+      "frame_index_episode": 374,
+      "frame_index_global": 60607,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e8ae6236299e6fc5b0801876ed1f2373bfd25bb80c8d9f31d0a188301de61cd9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00122",
+      "frame_index_episode": 0,
+      "frame_index_global": 60608,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "abd750c56ac18683f37643eaf678474066107ca068175a691298352980153415",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00122",
+      "frame_index_episode": 369,
+      "frame_index_global": 60977,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3b557a3becdaee6537e5b210117a92294cca2630265e5091d4f655614efead63",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00123",
+      "frame_index_episode": 0,
+      "frame_index_global": 60978,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d79a5d12850838642142523cc90263f8af8de4f01a156d54eeed53c7a66eaedf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00123",
+      "frame_index_episode": 414,
+      "frame_index_global": 61392,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f1d3bc17c9a1d7fa904a8665959d1675d771ffee82c99f38bf3f85876a2d098e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00124",
+      "frame_index_episode": 0,
+      "frame_index_global": 61393,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6f53d3f6fd40951ed4ec4584ff44f88320d519817137c2e0e4367b6ae61314fe",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00124",
+      "frame_index_episode": 411,
+      "frame_index_global": 61804,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a3a952cbf8d3240be30d8708ed7ecbdddb28c433781a8286890090a829f23eaf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00125",
+      "frame_index_episode": 0,
+      "frame_index_global": 61805,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "aef960fd9b1d0573748933e60615190431f52f52a23e59bcbf310183f2f6a7c8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00125",
+      "frame_index_episode": 413,
+      "frame_index_global": 62218,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "590e81bd522ba092f0db0d41cc6753c1979f1a5732aa58f9955806f8f6b6a69d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00126",
+      "frame_index_episode": 0,
+      "frame_index_global": 62219,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8072d02a04516f1ba1ae79b39ac56329962e4f877e805da4f74721ec629e7d08",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00126",
+      "frame_index_episode": 370,
+      "frame_index_global": 62589,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d136e3492cf90a98890fe46db3dedc3dcb5f7b3c63c8c64505472f36505419ce",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00127",
+      "frame_index_episode": 0,
+      "frame_index_global": 62590,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5d3ee88d188e1540430b9391feecb6250e51e1e34b706c8f24a2361627fa5d82",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00127",
+      "frame_index_episode": 420,
+      "frame_index_global": 63010,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "aec2bbfbe41b9ec9bcedd40d6a840c14fc7e6fa44c91e1b6d875f56373f87ad5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00128",
+      "frame_index_episode": 0,
+      "frame_index_global": 63011,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a279f108eb2e614c550b88fbe6cfc8752301b27d9cc538cde5e423d5dd7186bb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00128",
+      "frame_index_episode": 566,
+      "frame_index_global": 63577,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9fdcda37323607e9c120ffe8339fe6a38e6f48a06694ee2f3064d4db481acb02",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00129",
+      "frame_index_episode": 0,
+      "frame_index_global": 63578,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bd6a6c2825c15f26a47dab16336e07f0c960eb3fa66e73ed9d47932d47b648ef",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00129",
+      "frame_index_episode": 453,
+      "frame_index_global": 64031,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "82a5aba9e0b13082bac7eb8a7becc40b1a17eefb8ea765cfd464aaea095e251e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00130",
+      "frame_index_episode": 0,
+      "frame_index_global": 64032,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6455752d130e21014a15bb8128d002836670c52ffd925ab48a109585c88e92a8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00130",
+      "frame_index_episode": 477,
+      "frame_index_global": 64509,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "abacc0100552388d72e73c4154cd925cdd4435f1136d52e195136e72078f2d6d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00131",
+      "frame_index_episode": 0,
+      "frame_index_global": 64510,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0e60115efea35511f87b850a9616742c473b291e0c8cbef002dfe5db97fbde2b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00131",
+      "frame_index_episode": 335,
+      "frame_index_global": 64845,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e8e82a3ee11f5abf9fbee723f83a13a43bd25dd9d78845332d71be205d93ed51",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00132",
+      "frame_index_episode": 0,
+      "frame_index_global": 64846,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c87193e59ad4714d618c096d6a6e81bb366363b606a0a8f9278cd4698deda999",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00132",
+      "frame_index_episode": 430,
+      "frame_index_global": 65276,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "394711b132884ef3dea5a7baf0e1a5eaafd9019be2960dd18ceccb456d7c1218",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00133",
+      "frame_index_episode": 0,
+      "frame_index_global": 65277,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b6e1badcfb3ba2ab92c6e5067bae64bb16d5edfd8576d5a6f5ac668e54ec9a1a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00133",
+      "frame_index_episode": 497,
+      "frame_index_global": 65774,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "171fdf56d55725f8e29bc776cefefe78e3aa6cdd0f90ee08df2b1be2e2e9e6ae",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00134",
+      "frame_index_episode": 0,
+      "frame_index_global": 65775,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "2ea213d44a8da7cb856ecdcff612ca8f16eebcb3765a60338dd29f4a0efaa7fa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00134",
+      "frame_index_episode": 331,
+      "frame_index_global": 66106,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3e022914f8039f93a8563fdcc9cb7641cd23c4fbeb9b94cd4c5962a8f12cd77b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00135",
+      "frame_index_episode": 0,
+      "frame_index_global": 66107,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ae8fbd466bb19b365e1f07b0ce85eb513be38777355aa6d5330e0a2b8be0b5da",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00135",
+      "frame_index_episode": 414,
+      "frame_index_global": 66521,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "67eb38c20bf448c7556a2ce837a3670b3cc7458fc2f9989b05c6cb3239cffa06",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00136",
+      "frame_index_episode": 0,
+      "frame_index_global": 66522,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d082ad2ce11365155a7d18b99c63ad513ca20b9529a9220be40764f22e8804f7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00136",
+      "frame_index_episode": 379,
+      "frame_index_global": 66901,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8c5c33eff20dee313ef390954026ebc369e00d581629a13bd2d064a3daf1c040",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00137",
+      "frame_index_episode": 0,
+      "frame_index_global": 66902,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "91ca7a4f5da02325f9104ef82150522fd32dfcc410094ca26eb2a3f89f2c2e9a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00137",
+      "frame_index_episode": 405,
+      "frame_index_global": 67307,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f0776c92bac99e65851f974799195ff29332e3df3fb1fec88080ff8f584436cd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00138",
+      "frame_index_episode": 0,
+      "frame_index_global": 67308,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "039b0e291857ed1115a923a5e940c40fbfe39b04d34b7ecec626d7c97758ec21",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00138",
+      "frame_index_episode": 579,
+      "frame_index_global": 67887,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "57e847eb4069b277e3f1da644d3c519126c11931f97973968b8ef79d9bd25124",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00139",
+      "frame_index_episode": 0,
+      "frame_index_global": 67888,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4dcfd22526cd1804c06dea4f7dfaab2492d3ee22b752c69554e07b4d383202e7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00139",
+      "frame_index_episode": 443,
+      "frame_index_global": 68331,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a78ab12bdc46fdc5987747227d16751c243b0ddf144f5428e5390ae0084f3e3d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00140",
+      "frame_index_episode": 0,
+      "frame_index_global": 68332,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "069f43f2e119802b925343b8ccaf24485f474856217f4969ffd4fbe408e62ddf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00140",
+      "frame_index_episode": 571,
+      "frame_index_global": 68903,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3e084d1a43ab4dd4df4bbb318b6d3f6d5928e9d5c4969d0a29c422867576b6bf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00141",
+      "frame_index_episode": 0,
+      "frame_index_global": 68904,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d1f2c911ca7d89236e06d972482f12376d2f0887fdab49d96c8003235887f13f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00141",
+      "frame_index_episode": 360,
+      "frame_index_global": 69264,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "68dcda32d9d28825913eeedddb04992fc919354130d4bd51a6c50f7c560d599a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00142",
+      "frame_index_episode": 0,
+      "frame_index_global": 69265,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "af3d1ae34c1b6a40d2fa4d79a7c5f9fc2305471d420538abe57471f5cb19e645",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00142",
+      "frame_index_episode": 445,
+      "frame_index_global": 69710,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a42d58f7fbf680ec7ba13b5c879e5e469f936b60b187805412e69a960862d1f1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00143",
+      "frame_index_episode": 0,
+      "frame_index_global": 69711,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bc5b037983ced9f33c90c5dde80edf188ebc1874b9dfb5bfc523ac16910fa61d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00143",
+      "frame_index_episode": 440,
+      "frame_index_global": 70151,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9cdc78c0554754f7e2177e7c207a7ffb08825747bc67dd1d3aae3d96b4cb7cf6",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00144",
+      "frame_index_episode": 0,
+      "frame_index_global": 70152,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "05f7ac1e2d4f8a7e17b37845302a66f51d409bf7814afc63c58205b05e6caba0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00144",
+      "frame_index_episode": 408,
+      "frame_index_global": 70560,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f13aefdc3cb8b32ff79070e6bc05a1a6451338b9afad0cb961ff59b0ee09daa8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00145",
+      "frame_index_episode": 0,
+      "frame_index_global": 70561,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d909cbc9871c4fac462f839bd6a336f0dd2894878493d60de5073d2f092ca8fd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00145",
+      "frame_index_episode": 383,
+      "frame_index_global": 70944,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e7b3a49536982fcfe839c272490f2a195e786fa9984bc30b10ae06afdc3fc9da",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00146",
+      "frame_index_episode": 0,
+      "frame_index_global": 70945,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "560720d4e452351e2895ed4f1ddf2497461c671d23a4ead73eb66bd558467ab0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00146",
+      "frame_index_episode": 354,
+      "frame_index_global": 71299,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3e52db7a568096b46f221b75ab3293c36f85eaeb7c5f5476c94ddd889d4d4ff0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00147",
+      "frame_index_episode": 0,
+      "frame_index_global": 71300,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "91dbf3c239df6a9a5099514ca5f574ffde96477fb7bb65114772ac4b608b2f86",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00147",
+      "frame_index_episode": 332,
+      "frame_index_global": 71632,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c3a33ce8b4dcefa4b2d55bcc5cdf500f2a30f79d42c95504acb78323ac7f1136",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00148",
+      "frame_index_episode": 0,
+      "frame_index_global": 71633,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5e39270b3873e10bc20dd553d0e3650a6ebfdc007f19a6e5b1b1c73e1bbd6ec3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00148",
+      "frame_index_episode": 338,
+      "frame_index_global": 71971,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "72498b6c09b51cae040668be2ff8426c6e6a69bfad7fe7a8a97198bb381d6247",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00149",
+      "frame_index_episode": 0,
+      "frame_index_global": 71972,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "561fde7a8d7da2898d2f5ffda7ab51c3677632f1d7dea328bf9f731bbd2df211",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00149",
+      "frame_index_episode": 473,
+      "frame_index_global": 72445,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9c94d93719e264eb08c21b7adbd17ebe5446c3ba8370ea0f4b3ceb62e0509c10",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00150",
+      "frame_index_episode": 0,
+      "frame_index_global": 72446,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bfa65d8be1b52031d5ee83631b1b06c6210862a8cd2b79c82bd12af91b02823b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00150",
+      "frame_index_episode": 361,
+      "frame_index_global": 72807,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f6c8bae06332f15cde53b004225b0ff9debd491fc36fb96a98920a8d076f60c7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00151",
+      "frame_index_episode": 0,
+      "frame_index_global": 72808,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e2d74e2ff74a5df5255490dcd870bcd4a6de6c8bc870991f2577bfb8651eeb74",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00151",
+      "frame_index_episode": 697,
+      "frame_index_global": 73505,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "75bcc47394ef0989cd85ae826407b435a8d516301e4eb2043e529f06737cf399",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00152",
+      "frame_index_episode": 0,
+      "frame_index_global": 73506,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "85ea6b0c420f96766bb88ef053d4f9814f94e04b23ca4e6a8db2b09a101ddfcf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00152",
+      "frame_index_episode": 743,
+      "frame_index_global": 74249,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bb7262de5788097d32fb77477f47605d52caf9903aafb2fd90260c538a999857",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00153",
+      "frame_index_episode": 0,
+      "frame_index_global": 74250,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5398f150c37d91d4149bd1a0927cea3e6712aa744d22e2fc8e0b2de505f39395",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00153",
+      "frame_index_episode": 478,
+      "frame_index_global": 74728,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bca1cc0caf03c5bdff50b61623d77a54642a02c7ccdf3ca3e651fcef1a785f68",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00154",
+      "frame_index_episode": 0,
+      "frame_index_global": 74729,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d19cf37128f903896f3d4095587ae6838b0b0e7bb69d556dd2748034746f42d4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00154",
+      "frame_index_episode": 396,
+      "frame_index_global": 75125,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a84c49bb2a36938d1233d2e36de08c7bb398fc0d63ceb8765ec7bf1f63a04528",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00155",
+      "frame_index_episode": 0,
+      "frame_index_global": 75126,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ff030ffc932f632864d0a2e05766705f658b0150d4708c21b2ee1d4726f88e4a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00155",
+      "frame_index_episode": 471,
+      "frame_index_global": 75597,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d9e35f469a9e22337ce7d5d7abe4172a1af84c735daa8266b87c4647cc1f3202",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00156",
+      "frame_index_episode": 0,
+      "frame_index_global": 75598,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "506516aca936149324fd6f8c3cbbc0cacda45b4506349203e50b2e5c34d4730b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00156",
+      "frame_index_episode": 681,
+      "frame_index_global": 76279,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ea3f61a9fe1cc30767829e85e9ccdabc907b787655a5a1a788308c396b5b09ea",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00157",
+      "frame_index_episode": 0,
+      "frame_index_global": 76280,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "214fe31d969e57ffeaa212d240453d8d82937457982ad50062f9fbe65686b9e2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00157",
+      "frame_index_episode": 436,
+      "frame_index_global": 76716,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5b6b63323e5dbc0f3fa667fc0e35117b7fa03e565037a10950d7b3c0b293c7ef",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00158",
+      "frame_index_episode": 0,
+      "frame_index_global": 76717,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "48a8446c7e3f36862a0462e3ffd1e883d56c5efb50df557419187e97f0c8f197",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00158",
+      "frame_index_episode": 425,
+      "frame_index_global": 77142,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "13c740e53ebb5df0ed2a90159ef62ebffb6961d4b4d3846cac6f032645e01770",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00159",
+      "frame_index_episode": 0,
+      "frame_index_global": 77143,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d2f39abfe3249a8700a99c45d2b2917c2892228dab155449e26675de55045ced",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00159",
+      "frame_index_episode": 464,
+      "frame_index_global": 77607,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8680f5f13d0a630b097c39b62080a5167e964fe9584b0e3251a556964e9a75ef",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00160",
+      "frame_index_episode": 0,
+      "frame_index_global": 77608,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6f25f99f2210122b5e5004c0a5359cbe2d91db8f404f889c19ccd6bdf91a07e0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00160",
+      "frame_index_episode": 447,
+      "frame_index_global": 78055,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c99e2d4a8c50a3135e15b2930ea639a6dd1d9af88f7358871a8532ad4e4f5a47",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00161",
+      "frame_index_episode": 0,
+      "frame_index_global": 78056,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "10281abce28d93b26c09f4885cff44c2441dbbbb57550504aca79be45852c485",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00161",
+      "frame_index_episode": 424,
+      "frame_index_global": 78480,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bb78789aa0c4b8631a6bd5e2e847f7b94c4658d144a1e1bf0860a60e098f1687",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00162",
+      "frame_index_episode": 0,
+      "frame_index_global": 78481,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "09277fc8e68b94c088d41e318c368b7cfd1af4eb5d23608f495600b1e41d6334",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00162",
+      "frame_index_episode": 486,
+      "frame_index_global": 78967,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "519390ed1bd048f9c9d6e4ca09093b3808c0edbdc6791fb7b3dd9c5f5fff1d53",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00163",
+      "frame_index_episode": 0,
+      "frame_index_global": 78968,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bdad40c96530bde2c17cfdd37e6a65c0b91094fac1977b39e7279ecd72f4ccfa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00163",
+      "frame_index_episode": 468,
+      "frame_index_global": 79436,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "caa7173c6a76fe25f7cb80766369d1b49d0b873c4335b5e0a6b90cce4a3f2282",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00164",
+      "frame_index_episode": 0,
+      "frame_index_global": 79437,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f3c324c35c7c2c3e1a8bc16c9a910fb51e4684431bee75b8e71faacb4605562f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00164",
+      "frame_index_episode": 532,
+      "frame_index_global": 79969,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "67d0e666a914c8591aec7a66d84cb4b10447da4f584cd308d377677c9e90172a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00165",
+      "frame_index_episode": 0,
+      "frame_index_global": 79970,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d34215e6b7cd3bd021097de65a0ccedfd1d226d8de9c6362e1f32102b64c4349",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00165",
+      "frame_index_episode": 529,
+      "frame_index_global": 80499,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "6d2b864472d58f38f74b7167b778f069b00f534f8e1570d65997c06dde5f02c4",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00166",
+      "frame_index_episode": 0,
+      "frame_index_global": 80500,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "40e11a64d7a1f011478b7316e67fc87555a92e5eb2eb2f87caeb73460c854a28",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00166",
+      "frame_index_episode": 400,
+      "frame_index_global": 80900,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "141ff7f514475ef83a344b7257b28a14156944c35404de043fe1090b649aaada",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00167",
+      "frame_index_episode": 0,
+      "frame_index_global": 80901,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "37d63ec991c5111b0b587cc10b147def89a6746713d2f68b498b6db56e5055f3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00167",
+      "frame_index_episode": 442,
+      "frame_index_global": 81343,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4f67b0b8431c999a6c1224588baed5cf67870200024a5884510ab4516167fae3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00168",
+      "frame_index_episode": 0,
+      "frame_index_global": 81344,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4d8a8a58874a0cb7c8a55bbccca4d6db99c3178c7c322bcab1131c3720cac8af",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00168",
+      "frame_index_episode": 436,
+      "frame_index_global": 81780,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "750b35d9f49a5937a2804bd8314d84526f4d5a623dcfd0ec82967c43ff363c0e",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00169",
+      "frame_index_episode": 0,
+      "frame_index_global": 81781,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1a5ba980349c8f3b73854ebb5178a90fadfe8356bb5c2365d4658c42620c8151",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00169",
+      "frame_index_episode": 352,
+      "frame_index_global": 82133,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e0c560d27a3f4165c9673322f5893fecb8958150635fa43f65d3a7e637a1d1cf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00170",
+      "frame_index_episode": 0,
+      "frame_index_global": 82134,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "695d233d9b06324ffad96a9e42636e9330bd8eb4115b2c61fb8d7bed1124c35c",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00170",
+      "frame_index_episode": 523,
+      "frame_index_global": 82657,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "54074a0df9667a5c0ad4b2962c7561ac917a4c53b3b64b24899b7483d443fbc1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00171",
+      "frame_index_episode": 0,
+      "frame_index_global": 82658,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d62710ecdc78c39bb3baf128e93bc55b5a7f25506dd19eb718bcf938df29b2b8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00171",
+      "frame_index_episode": 540,
+      "frame_index_global": 83198,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "0c46c2734de35a9ae142d7daf3326e503238804e57eefa3ccd3984a6b21fdd41",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00172",
+      "frame_index_episode": 0,
+      "frame_index_global": 83199,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "46785460c5bd0ae8cc268bf14636a2f5f27a5a8fea4c91a5e4144b0dd9ec4ab5",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00172",
+      "frame_index_episode": 553,
+      "frame_index_global": 83752,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e638827441973a730b8c8e5f640efb2573129937facb67f88ea5530d3fd103f3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00173",
+      "frame_index_episode": 0,
+      "frame_index_global": 83753,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8e7e05d9aae027d67a39d7c60707896ef860ea2f02585598fdb56d5ce218b95f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00173",
+      "frame_index_episode": 440,
+      "frame_index_global": 84193,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7199fc7e770b6db29a8c4385c6b3b6c5bb292416296fe512603f15d4804ebbd3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00174",
+      "frame_index_episode": 0,
+      "frame_index_global": 84194,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e1cba9c33c97bca61a33bec04e42da3f86da27123b3b22fa31ecdc445f9037d1",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00174",
+      "frame_index_episode": 451,
+      "frame_index_global": 84645,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e120dd8ba38205e97bf22027f10dbe221f1200bf0134b2abfaee6a656f40aebc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00175",
+      "frame_index_episode": 0,
+      "frame_index_global": 84646,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d4d3ab613cee773abdf9f1f2a17ec5f045d53b73365a653c3e4d1d72065dbfcc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00175",
+      "frame_index_episode": 524,
+      "frame_index_global": 85170,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4fd09d5d9a2dd86f719d5c3c7ce0ab9310c3fa2cfda79b6a1c029aa4d19c6345",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00176",
+      "frame_index_episode": 0,
+      "frame_index_global": 85171,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7083a7c9c072d39c4685bf9d8b678db24112e537c1c8d6bf26a83bf84d8a097b",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00176",
+      "frame_index_episode": 394,
+      "frame_index_global": 85565,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b4906cf0cae70f361fb795d7180a96dc711a515552426429bc4628bde8a125b0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00177",
+      "frame_index_episode": 0,
+      "frame_index_global": 85566,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "234205aa747c3bf89c4b4ca3d98cf63c171016bbf39fd267a35100215a445657",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00177",
+      "frame_index_episode": 432,
+      "frame_index_global": 85998,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7c76e9a1ab8cf09a58b70581245a82144b30753404d32d5d007bff11bb3f60c8",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00178",
+      "frame_index_episode": 0,
+      "frame_index_global": 85999,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "014be1f0f1991e029bf6895e18cdbedb28fc6d2fdbf3444f5b017b3c7513ee28",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00178",
+      "frame_index_episode": 383,
+      "frame_index_global": 86382,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "f6a833eb99ab4db7b299261c64fdc2951a3e64e8cdbcb400d6a60db8e30d1fda",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00179",
+      "frame_index_episode": 0,
+      "frame_index_global": 86383,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4a1f02ae24fdd31fba76e25d965b7ad3bed82de3fbc07818305e3e8eab39596d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00179",
+      "frame_index_episode": 453,
+      "frame_index_global": 86836,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "50b1b8b6928fadcf7ab39b98382c0abba30fdbf13a277b0239cda06af34294c9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00180",
+      "frame_index_episode": 0,
+      "frame_index_global": 86837,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "166b901ee033061b3158c7b113d2b1260c326ba41ed037a50a47c1c7b6a7c9f2",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00180",
+      "frame_index_episode": 471,
+      "frame_index_global": 87308,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "9ba383789ef6844deaa567c3142c40515450e82326c4a4f8b1f7ee34d5d29490",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00181",
+      "frame_index_episode": 0,
+      "frame_index_global": 87309,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "32d23ede5b73b7a35cc1e6457e3e2d184199085ffdad10c726b04d807f081001",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00181",
+      "frame_index_episode": 425,
+      "frame_index_global": 87734,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5756572ee05289c58545881915103ba3f7cfacfdceeb24a8028cfd62050a5cce",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00182",
+      "frame_index_episode": 0,
+      "frame_index_global": 87735,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "5ab0f025d904b8b6560eb33aa324812e3d8d42a22bdfe9761b2069a8c6465b0f",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00182",
+      "frame_index_episode": 585,
+      "frame_index_global": 88320,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "faaa0ac9d8c15100ab8093288255648d2b962cad086107605195d0e7a401e095",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00183",
+      "frame_index_episode": 0,
+      "frame_index_global": 88321,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "54e5e5bf2343e1ae45279b8a36d5f3c99cddf264c540ae4d4cbac636f6b62244",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00183",
+      "frame_index_episode": 446,
+      "frame_index_global": 88767,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "cf9d09a11cea168cc6e6df63e54805f46b137c214aafd4cde77056f4d65a8333",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00184",
+      "frame_index_episode": 0,
+      "frame_index_global": 88768,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "8c76bd46a4e690a405325e4dd055702f03e8cd23df4a86fe61c5f988cc165a4d",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00184",
+      "frame_index_episode": 398,
+      "frame_index_global": 89166,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "bff11fa49156bdf28e060d3fe605a9194182a10485949e5d587c55b4496f5035",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00185",
+      "frame_index_episode": 0,
+      "frame_index_global": 89167,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3ae30ed498c7d1c07f367a5562c477a43de591c29d6191e678a27cab0ae7b748",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00185",
+      "frame_index_episode": 368,
+      "frame_index_global": 89535,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "09a47fdc9accbcb0c9957076250e1cdb47b28ab17e9291b2ca07fed7338efa52",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00186",
+      "frame_index_episode": 0,
+      "frame_index_global": 89536,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d5db61ec34eda7d52d23e873d69e5f9b9b2a12ac2a9cb413168649a9ff819de3",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00186",
+      "frame_index_episode": 450,
+      "frame_index_global": 89986,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "c52ad8703db048a9a269f9b41f80bd2782542d5b21de2b9a099a136bdd8353e0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00187",
+      "frame_index_episode": 0,
+      "frame_index_global": 89987,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "4062bcbcc0e813e00021bf8e66be359743165092417b1f4527b33ff160e762bd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00187",
+      "frame_index_episode": 419,
+      "frame_index_global": 90406,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "3b5fb4801ff04a50da026526415215d765c82e96827577fa6fcd5072b5c808cf",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00188",
+      "frame_index_episode": 0,
+      "frame_index_global": 90407,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a6419ea4c12a4e60b4e0695eee346455839d63017bf04e99f6f6e3b97162ec79",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00188",
+      "frame_index_episode": 708,
+      "frame_index_global": 91115,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1f143471d7f01f9941b34108bf84353f388e31d62d2d24f38b1088640a311fdd",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00189",
+      "frame_index_episode": 0,
+      "frame_index_global": 91116,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7d1265e43e55134ac9141e81b7e719dc095dec24986ea26f9a403e3d9f8a57a7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00189",
+      "frame_index_episode": 518,
+      "frame_index_global": 91634,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "87270bd2353eef9728f34923e78340d5fd532508a281a245bccedd2d41f03035",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00190",
+      "frame_index_episode": 0,
+      "frame_index_global": 91635,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7ddb5fca493993a38544d30ac308bf5c49a9bf479e16470464c8143449cabb20",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00190",
+      "frame_index_episode": 420,
+      "frame_index_global": 92055,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a4af0b759c090e4aa4d40c1dd34831d82789d1d8e844ba19d9e40746b35dd238",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00191",
+      "frame_index_episode": 0,
+      "frame_index_global": 92056,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "13c0b423e83391e9178a2266432398900175a7deeb04c25ffe383682f1a180f7",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00191",
+      "frame_index_episode": 414,
+      "frame_index_global": 92470,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "dc6e1aea184fa78c51d2d800a1a0a5a04fdac0c299440509295f1585a2137eeb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00192",
+      "frame_index_episode": 0,
+      "frame_index_global": 92471,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "40688cf25731f2ed97be98b7287391abd4ed594d6097fe62a50f65bb7ae0dd09",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00192",
+      "frame_index_episode": 415,
+      "frame_index_global": 92886,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "2df849f1bdebe10e9a3e8cd87d2d5948b51ab1dc57555a79d168b861074b4062",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00193",
+      "frame_index_episode": 0,
+      "frame_index_global": 92887,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a9731a4baf2a10e7202e10298accec24cceda4564a4152867631a5623de8e542",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00193",
+      "frame_index_episode": 497,
+      "frame_index_global": 93384,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "ec5321de798b8a6518e48efe477a969f74b8a2dcab57e63cf4c144d71251b907",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00194",
+      "frame_index_episode": 0,
+      "frame_index_global": 93385,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "834026c171208e7549c0e5cdcaccee1e7382605700ea8a3073c7eaf303ad69e0",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00194",
+      "frame_index_episode": 363,
+      "frame_index_global": 93748,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7dc809e54994cba53559e90086e556a133ac9ca5d214cc3ad1d3f1ca2197f671",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00195",
+      "frame_index_episode": 0,
+      "frame_index_global": 93749,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e719eb3e6f88ebb184832fa3119b3d85cab3272b80d51002c917f0981d127db9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00195",
+      "frame_index_episode": 357,
+      "frame_index_global": 94106,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "7965e30cc5c23d802a353e36180989aba9f358633d756bb9dc1e33c0d297f1c9",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00196",
+      "frame_index_episode": 0,
+      "frame_index_global": 94107,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a9bbd89d199f25859a860b6979e96a09430d91ecf3125f67b5ce66f9e748625a",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00196",
+      "frame_index_episode": 422,
+      "frame_index_global": 94529,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "a94e135989b48491fb7a1370f1819591e939551c383178996e28bbeeb317d1ac",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00197",
+      "frame_index_episode": 0,
+      "frame_index_global": 94530,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "1d94b3b2b99929f6dd501c61598e26d9e4678b2041333e69efeb5ac4f20aa8fc",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00197",
+      "frame_index_episode": 466,
+      "frame_index_global": 94996,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "b76621b024f1d912ccee6691ff3ece79ef1a5b55a30d5bbcb64e42095266a8fa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00198",
+      "frame_index_episode": 0,
+      "frame_index_global": 94997,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "009a95a3243880b89ef74ef6ad96835b0cc66ca8dfd219c3c776f50637073e75",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00198",
+      "frame_index_episode": 491,
+      "frame_index_global": 95488,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "d48cdfd67104b05cf365ce5e41be9198ad751621e0687322b92f90d594550bcb",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00199",
+      "frame_index_episode": 0,
+      "frame_index_global": 95489,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "e7db686bbce72b1090096794dc4adc68bc854121e09022742f93eda43efa28fa",
+      "image_width": 224
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00199",
+      "frame_index_episode": 472,
+      "frame_index_global": 95961,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 224,
+      "image_sha256": "16dfc75cf3c3b5f02a800ede7cbb4b52fb63b1e663b30c43434da2f19fd3fc52",
+      "image_width": 224
+    }
+  ],
+  "hdf5plugin": "available",
+  "kind": "dataset_inspection",
+  "pixel_validation_scope": "first_and_last_frame_per_episode_per_view",
+  "provenance_complete": true,
+  "schema_version": 1,
+  "status": "passed",
+  "synthetic": false,
+  "warnings": []
+}

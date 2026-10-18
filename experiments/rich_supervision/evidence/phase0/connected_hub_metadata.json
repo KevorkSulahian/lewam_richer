@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "scope": "Public connected Hub metadata only; not a file download/access, pinned data revision, or runtime inference test.",
+  "sources": [
+    {
+      "repo_type": "dataset",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "# LeWAM/lewam-toolhang\n\n## Description\n\n\t\n\t\t\n\t\n\t\n\t\tLeWAM Tool Hang\n\t\n\nSimulation training data used by LeWAM.\n\nEpisodes: 200\nFrames: 95,962\nCamera columns: pixels\nAction dimensions: 7\n\n\n\t\n\t\t\n\t\n\t\n\t\tFiles\n\t\n\n\n\t\n\t\t\nFile\nBytes\nPurpose\n\n\n\t\t\ntoolhang.h5\n5,030,456,346\nTraining data\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDownload and read\n\t\n\npip install huggingface_hub h5py hdf5plugin\n\nfrom pathlib import Path\nfrom huggingface_hub import snapshot_download\nimport hdf5plugin  # registers the image compression filters\nimport h5py\n\nroot =… See the full description on the dataset page: https://huggingface.co/datasets/LeWAM/lewam-toolhang.\n\n## Overview\n- **Author:** LeWAM\n- **Downloads:** 230\n- **Updated:** 7 Oct, 2026\n\n## Tags\n`size_categories:n<1K` `format:json` `modality:text` `library:datasets` `library:pandas` `library:polars` `library:mlcroissant` `region:us` `robotics` `simulation` `hdf5` `lewam`\n\n**Link:** [https://hf.co/datasets/LeWAM/lewam-toolhang](https://hf.co/datasets/LeWAM/lewam-toolhang)\n\n## Available deeper inspections\nCall `hub_repo_details` with:\n- `operations: [\"dataset_structure\"]` for configs, splits, sizes, parquet exports, and schema.\n- `operations: [\"dataset_preview\"]` with `config` and `split` for sample rows."
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "repo_type": "model",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "# google/embeddinggemma-2\n\n## Overview\n- **Author:** google\n- **Task:** feature-extraction\n- **Library:** transformers\n- **Downloads:** 164.5K | **Likes:** 2646\n- **Updated:** 6 Oct, 2026\n\n## Technical Details\n- **Model Class:** AutoModel\n- **Parameters:** 744.4M\n- **Architecture:** embedding_gemma2\n\n## Tags\n`transformers` `safetensors` `embedding_gemma2` `feature-extraction` `embedding` `sentence-transformers` `multimodal-embedding` `multimodal` `vision` `audio` `video` `image-feature-extraction` `audio-feature-extraction` `video-feature-extraction` `sentence-similarity` `multilingual` `license:apache-2.0` `endpoints_compatible` `region:us`\n\n## Metadata\n- **Language:** multilingual\n- **License:** apache-2.0\n\n## Demo Spaces\n- [model-pulse](https://hf.co/spaces/tardellirs/model-pulse)\n- [embeddinggemma-2-webgpu](https://hf.co/spaces/webml-community/embeddinggemma-2-webgpu)\n- [embedding-draw-challenge](https://hf.co/spaces/google/embedding-draw-challenge)\n- [EmbeddingGemma-2-in-FiftyOne](https://hf.co/spaces/harpreetsahota/EmbeddingGemma-2-in-FiftyOne)\n- [Decision-AI-Web](https://hf.co/spaces/FINAL-Bench/Decision-AI-Web)\n- [embeddinggemma-2](https://hf.co/spaces/henrybit/embeddinggemma-2)\n- [leaderboard](https://hf.co/spaces/hakari-bench/leaderboard)\n- [embeddinggemma-2-api](https://hf.co/spaces/misukisu/embeddinggemma-2-api)\n- [EmbeddingGemma-2-cmf](https://hf.co/spaces/infosave/EmbeddingGemma-2-cmf)\n- [RAG_met_codex_over_het_welzijn_op_het_werk](https://hf.co/spaces/to-be/RAG_met_codex_over_het_welzijn_op_het_werk)\n- [cardio](https://hf.co/spaces/midevibes/cardio)\n- [openweb](https://hf.co/spaces/Leon4gr45/openweb)\n- *... and 20 more spaces*\n\n## Inference Providers\n- **hf-inference** (error)\n\nTry this model in the [playground](https://hf.co/playground?modelId=google/embeddinggemma-2)\n\n**Link:** [https://hf.co/google/embeddinggemma-2](https://hf.co/google/embeddinggemma-2)\n\n---\n\n# LeWAM/lewam-toolhang\n\n## Overview\n- **Author:** LeWAM\n- **Updated:** 7 Oct, 2026\n\n## Tags\n`license:mit` `region:us`\n\n## Metadata\n- **License:** mit\n\n**Link:** [https://hf.co/LeWAM/lewam-toolhang](https://hf.co/LeWAM/lewam-toolhang)"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ]
+}

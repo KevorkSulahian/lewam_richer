@@ -1,0 +1,59 @@
+/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.
+  from stable_worldmodel.envs import ale  # noqa: F401
+[2026-10-18 19:17:43,064][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-10-18 19:17:43,068][OpenGL.acceleratesupport][INFO] - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[2026-10-18 19:17:43,094][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-10-18 19:17:43,152][root][INFO] - Cached 'action' from '/vol/lewam/datasets/toolhang.h5'
+[2026-10-18 19:17:43,158][root][INFO] - Cached 'proprio' from '/vol/lewam/datasets/toolhang.h5'
+[2026-10-18 19:17:43,180][root][INFO] - Cached 'state' from '/vol/lewam/datasets/toolhang.h5'
+[full-traj] 2 episodes, offsets 396..676, per-env budgets 792..1352
+[eval] eval mode=lewam_policy policy=LeWAMPolicy
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[2026-10-18 19:17:43,878][robosuite_logs][WARNING] - No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[2026-10-18 19:17:43,879][robosuite_logs][WARNING] - It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[2026-10-18 19:17:43,880][robosuite_logs][WARNING] - To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[2026-10-18 19:17:44,328][robosuite_logs][WARNING] - Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[2026-10-18 19:17:44,329][robosuite_logs][WARNING] - Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-18 19:17:44,330][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+WARNING: could not import mimicgen robosuite envs
+WARNING: could not import mimicgen envs
+WARNING: could not import LIBERO envs
+[2026-10-18 19:17:44,538][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-18 19:17:46,682][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-18 19:17:46,859][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[eval] task_only: no goal set in the env -> success = env.is_success()['task'] only; callables ['set_state']
+/usr/local/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:426: UserWarning: [33mWARN: No render fps was declared in the environment (env.metadata['render_fps'] is None or not defined), rendering may occur at inconsistent fps.[0m
+  logger.warn(
+/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+==== lewam_policy RESULTS ====
+{'success_rate': 0.0, 'episode_successes': array([False, False]), 'seeds': None}
+wrote /vol/lewam/eval/lewam_policy/smoke_tc_bootstrap-20261018-v2

@@ -1,0 +1,334 @@
+{
+  "blockers": [
+    {
+      "check": "runtime_dependencies",
+      "reason": "Missing packages: ['torch', 'torchvision', 'hdf5plugin', 'hydra', 'stable_worldmodel', 'stable_pretraining', 'mujoco', 'dm_control', 'robosuite', 'robomimic']; version mismatches: []"
+    },
+    {
+      "check": "upstream_imports",
+      "reason": "Upstream imports have not passed"
+    },
+    {
+      "check": "cuda_allocation",
+      "reason": "Canonical runtime cannot allocate CUDA tensors"
+    },
+    {
+      "check": "benchmark_data",
+      "reason": "Real benchmark HDF5 needs a pinned release/hash and passing schema/decode/provenance checks"
+    },
+    {
+      "check": "hub_revisions_and_licenses",
+      "reason": "Hub revisions/access/license metadata is incomplete; no source terms inferred"
+    },
+    {
+      "check": "toolhang_simulator",
+      "reason": "Tool Hang simulator reset/render/step check has not passed"
+    }
+  ],
+  "checks": {
+    "benchmark_data": {
+      "passed": false
+    },
+    "cuda_allocation": {
+      "passed": false
+    },
+    "hub_revisions_and_licenses": {
+      "passed": false
+    },
+    "pinned_source": {
+      "passed": true
+    },
+    "runtime_dependencies": {
+      "passed": false
+    },
+    "toolhang_simulator": {
+      "passed": false
+    },
+    "upstream_imports": {
+      "passed": false
+    }
+  },
+  "config_path": "/home/hero/lewam_richer/lewam/experiments/rich_supervision/protocol.json",
+  "config_sha256": "f49613f7b2e988e763b4b43ce89b90005097ff091773b3cb9b9497ba520f827e",
+  "created_at": "2026-10-18T18:26:55.937734+00:00",
+  "dataset": {
+    "reason": "No benchmark HDF5 supplied",
+    "status": "not_run"
+  },
+  "gate_G0_passed": false,
+  "git": {
+    "branch": {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "rich-supervision\n"
+    },
+    "head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "56a73264badceb956d9fc9f462f6d8d9a0c4c34e\n"
+    }
+  },
+  "host": {
+    "cpu_count": 8,
+    "disk_free_bytes": 475119616000,
+    "disk_total_bytes": 1081101176832,
+    "gpu_query": {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,memory.total,driver_version",
+        "--format=csv,noheader"
+      ],
+      "returncode": 255,
+      "stderr": "",
+      "stdout": "Failed to initialize NVML: GPU access blocked by the operating system\nFailed to properly shut down NVML: GPU access blocked by the operating system\n\n"
+    },
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "memory": {
+      "command": [
+        "free",
+        "-b"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "               total        used        free      shared  buff/cache   available\nMem:     29428924416  3020386304  6480916480     3702784 20286660608 26408538112\nSwap:    17179869184   696238080 16483631104\n"
+    },
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "hub": {
+    "dataset": {
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "status": "failed",
+      "url": "https://huggingface.co/api/datasets/LeWAM/lewam-toolhang"
+    },
+    "gr_checkpoint": {
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "status": "failed",
+      "url": "https://huggingface.co/api/models/LeWAM/lewam-toolhang"
+    },
+    "teacher": {
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "status": "failed",
+      "url": "https://huggingface.co/api/models/google/embeddinggemma-2"
+    }
+  },
+  "implementation_files": {
+    "lewam/rich_supervision/__init__.py": "60be56f782476deeb9882404127977627106b64e59d78f9f8ba862170e002972",
+    "lewam/rich_supervision/audit.py": "9852872f116733dce6762f92cd874bbbea70d23198af330916769e74352ef402",
+    "lewam/rich_supervision/inspection.py": "a9b5d003656d957c949969e375dae2f0002d83620d5d143250297e1221317ded",
+    "lewam/rich_supervision/provenance.py": "822e8b71ba87d9397f31e1d3a0e189879542b99e04a7c92c64c265292f5ec5aa",
+    "scripts/rich/audit.py": "85d2fdf4d6c61749e95111a8a6f17116a90fa6f0ee1125aa23c1334220a79691",
+    "scripts/rich/inspect_data.py": "44654835b4a59a5d63922930e39fc7c4fc82fe37cb0a3e682753f8bd78e10fb0"
+  },
+  "kind": "phase0_audit",
+  "repo_root": "/home/hero/lewam_richer/lewam",
+  "runtime": {
+    "command": {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "-c",
+        "\nimport importlib, importlib.metadata, importlib.util, json, sys\nmodules = {\n    \"torch\": \"torch\", \"torchvision\": \"torchvision\", \"numpy\": \"numpy\",\n    \"h5py\": \"h5py\", \"hdf5plugin\": \"hdf5plugin\", \"hydra\": \"hydra-core\",\n    \"stable_worldmodel\": \"stable-worldmodel\", \"stable_pretraining\": \"stable-pretraining\",\n    \"mujoco\": \"mujoco\", \"dm_control\": \"dm-control\", \"robosuite\": \"robosuite\",\n    \"robomimic\": \"robomimic\", \"pytest\": \"pytest\"\n}\nresult = {\"python\": sys.version, \"executable\": sys.executable, \"packages\": {}}\nfor module, distribution in modules.items():\n    try:\n        spec = importlib.util.find_spec(module)\n        version = importlib.metadata.version(distribution) if spec is not None else None\n        result[\"packages\"][module] = {\"available\": spec is not None, \"version\": version}\n    except (ImportError, ValueError, importlib.metadata.PackageNotFoundError) as exc:\n        result[\"packages\"][module] = {\"available\": False, \"error\": str(exc)}\ntry:\n    import torch\n    available = torch.cuda.is_available()\n    result[\"torch\"] = {\"version\": torch.__version__, \"cuda_build\": torch.version.cuda,\n        \"cuda_available\": available, \"device_count\": torch.cuda.device_count()}\n    if available:\n        torch.ones(1, device=\"cuda\").sum().item()\n        result[\"torch\"].update(cuda_allocation_passed=True, device_name=torch.cuda.get_device_name(0),\n            vram_bytes=torch.cuda.get_device_properties(0).total_memory,\n            cudnn_version=torch.backends.cudnn.version())\nexcept Exception as exc:\n    result[\"torch\"] = {\"error\": f\"{type(exc).__name__}: {exc}\", \"cuda_available\": False}\nfor name in [\"lewam.train.datasets\", \"lewam.models.lewam\"]:\n    try:\n        importlib.import_module(name)\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": True}\n    except Exception as exc:\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": False, \"error\": f\"{type(exc).__name__}: {exc}\"}\nprint(json.dumps(result))\n"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"python\": \"3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]\", \"executable\": \"/home/hero/lewam_richer/lewam/.venv/bin/python\", \"packages\": {\"torch\": {\"available\": false, \"version\": null}, \"torchvision\": {\"available\": false, \"version\": null}, \"numpy\": {\"available\": true, \"version\": \"1.26.4\"}, \"h5py\": {\"available\": true, \"version\": \"3.16.0\"}, \"hdf5plugin\": {\"available\": false, \"version\": null}, \"hydra\": {\"available\": false, \"version\": null}, \"stable_worldmodel\": {\"available\": false, \"version\": null}, \"stable_pretraining\": {\"available\": false, \"version\": null}, \"mujoco\": {\"available\": false, \"version\": null}, \"dm_control\": {\"available\": false, \"version\": null}, \"robosuite\": {\"available\": false, \"version\": null}, \"robomimic\": {\"available\": false, \"version\": null}, \"pytest\": {\"available\": true, \"version\": \"9.1.1\"}}, \"torch\": {\"error\": \"ModuleNotFoundError: No module named 'torch'\", \"cuda_available\": false}, \"upstream_imports\": {\"lewam.train.datasets\": {\"passed\": false, \"error\": \"ModuleNotFoundError: No module named 'hdf5plugin'\"}, \"lewam.models.lewam\": {\"passed\": false, \"error\": \"ModuleNotFoundError: No module named 'torch'\"}}}\n"
+    },
+    "result": {
+      "executable": "/home/hero/lewam_richer/lewam/.venv/bin/python",
+      "packages": {
+        "dm_control": {
+          "available": false,
+          "version": null
+        },
+        "h5py": {
+          "available": true,
+          "version": "3.16.0"
+        },
+        "hdf5plugin": {
+          "available": false,
+          "version": null
+        },
+        "hydra": {
+          "available": false,
+          "version": null
+        },
+        "mujoco": {
+          "available": false,
+          "version": null
+        },
+        "numpy": {
+          "available": true,
+          "version": "1.26.4"
+        },
+        "pytest": {
+          "available": true,
+          "version": "9.1.1"
+        },
+        "robomimic": {
+          "available": false,
+          "version": null
+        },
+        "robosuite": {
+          "available": false,
+          "version": null
+        },
+        "stable_pretraining": {
+          "available": false,
+          "version": null
+        },
+        "stable_worldmodel": {
+          "available": false,
+          "version": null
+        },
+        "torch": {
+          "available": false,
+          "version": null
+        },
+        "torchvision": {
+          "available": false,
+          "version": null
+        }
+      },
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "torch": {
+        "cuda_available": false,
+        "error": "ModuleNotFoundError: No module named 'torch'"
+      },
+      "upstream_imports": {
+        "lewam.models.lewam": {
+          "error": "ModuleNotFoundError: No module named 'torch'",
+          "passed": false
+        },
+        "lewam.train.datasets": {
+          "error": "ModuleNotFoundError: No module named 'hdf5plugin'",
+          "passed": false
+        }
+      }
+    }
+  },
+  "schema_version": 1,
+  "simulator": {
+    "command": [
+      "/home/hero/lewam_richer/lewam/.venv/bin/python",
+      "scripts/check_envs.py",
+      "toolhang"
+    ],
+    "returncode": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/home/hero/lewam_richer/lewam/scripts/check_envs.py\", line 13, in <module>\n    import stable_worldmodel as swm\nModuleNotFoundError: No module named 'stable_worldmodel'\n",
+    "stdout": ""
+  },
+  "source": {
+    "acquisition": "GitHub connector; terminal git clone failed DNS",
+    "errors": [],
+    "excluded": [
+      "robot/**",
+      "assets/lewam_teaser.gif"
+    ],
+    "manifest_sha256": "77abf8584e3bb8e65dafa43fbcc54fce22b27646c39007a6f149a9365d994fa0",
+    "scope": "All simulator code/config/docs/tests; robot/ and teaser GIF intentionally omitted. Verified source snapshot, not a git clone.",
+    "status": "passed",
+    "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "upstream_tree_sha": "0558bfe2833c01f365ba713215052b3b437763c8",
+    "verified_file_count": 54
+  },
+  "status": "incomplete",
+  "supplemental_runtime": {
+    "command": {
+      "command": [
+        "/home/hero/auto_label_xai_plan_bundle/gpt6_video_annotation/.venv-retrieval/bin/python",
+        "-c",
+        "\nimport importlib, importlib.metadata, importlib.util, json, sys\nmodules = {\n    \"torch\": \"torch\", \"torchvision\": \"torchvision\", \"numpy\": \"numpy\",\n    \"h5py\": \"h5py\", \"hdf5plugin\": \"hdf5plugin\", \"hydra\": \"hydra-core\",\n    \"stable_worldmodel\": \"stable-worldmodel\", \"stable_pretraining\": \"stable-pretraining\",\n    \"mujoco\": \"mujoco\", \"dm_control\": \"dm-control\", \"robosuite\": \"robosuite\",\n    \"robomimic\": \"robomimic\", \"pytest\": \"pytest\"\n}\nresult = {\"python\": sys.version, \"executable\": sys.executable, \"packages\": {}}\nfor module, distribution in modules.items():\n    try:\n        spec = importlib.util.find_spec(module)\n        version = importlib.metadata.version(distribution) if spec is not None else None\n        result[\"packages\"][module] = {\"available\": spec is not None, \"version\": version}\n    except (ImportError, ValueError, importlib.metadata.PackageNotFoundError) as exc:\n        result[\"packages\"][module] = {\"available\": False, \"error\": str(exc)}\ntry:\n    import torch\n    available = torch.cuda.is_available()\n    result[\"torch\"] = {\"version\": torch.__version__, \"cuda_build\": torch.version.cuda,\n        \"cuda_available\": available, \"device_count\": torch.cuda.device_count()}\n    if available:\n        torch.ones(1, device=\"cuda\").sum().item()\n        result[\"torch\"].update(cuda_allocation_passed=True, device_name=torch.cuda.get_device_name(0),\n            vram_bytes=torch.cuda.get_device_properties(0).total_memory,\n            cudnn_version=torch.backends.cudnn.version())\nexcept Exception as exc:\n    result[\"torch\"] = {\"error\": f\"{type(exc).__name__}: {exc}\", \"cuda_available\": False}\nfor name in [\"lewam.train.datasets\", \"lewam.models.lewam\"]:\n    try:\n        importlib.import_module(name)\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": True}\n    except Exception as exc:\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": False, \"error\": f\"{type(exc).__name__}: {exc}\"}\nprint(json.dumps(result))\n"
+      ],
+      "returncode": 0,
+      "stderr": "/home/hero/auto_label_xai_plan_bundle/gpt6_video_annotation/.venv-retrieval/lib/python3.12/site-packages/torch/cuda/__init__.py:789: UserWarning: Can't initialize NVML\n  warnings.warn(\"Can't initialize NVML\")\n",
+      "stdout": "{\"python\": \"3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]\", \"executable\": \"/home/hero/auto_label_xai_plan_bundle/gpt6_video_annotation/.venv-retrieval/bin/python\", \"packages\": {\"torch\": {\"available\": true, \"version\": \"2.7.1+cu126\"}, \"torchvision\": {\"available\": true, \"version\": \"0.22.1+cu126\"}, \"numpy\": {\"available\": true, \"version\": \"2.5.2\"}, \"h5py\": {\"available\": false, \"version\": null}, \"hdf5plugin\": {\"available\": false, \"version\": null}, \"hydra\": {\"available\": false, \"version\": null}, \"stable_worldmodel\": {\"available\": false, \"version\": null}, \"stable_pretraining\": {\"available\": false, \"version\": null}, \"mujoco\": {\"available\": false, \"version\": null}, \"dm_control\": {\"available\": false, \"version\": null}, \"robosuite\": {\"available\": false, \"version\": null}, \"robomimic\": {\"available\": false, \"version\": null}, \"pytest\": {\"available\": true, \"version\": \"9.1.1\"}}, \"torch\": {\"version\": \"2.7.1+cu126\", \"cuda_build\": \"12.6\", \"cuda_available\": false, \"device_count\": 0}, \"upstream_imports\": {\"lewam.train.datasets\": {\"passed\": false, \"error\": \"ModuleNotFoundError: No module named 'h5py'\"}, \"lewam.models.lewam\": {\"passed\": false, \"error\": \"ModuleNotFoundError: No module named 'stable_pretraining'\"}}}\n"
+    },
+    "result": {
+      "executable": "/home/hero/auto_label_xai_plan_bundle/gpt6_video_annotation/.venv-retrieval/bin/python",
+      "packages": {
+        "dm_control": {
+          "available": false,
+          "version": null
+        },
+        "h5py": {
+          "available": false,
+          "version": null
+        },
+        "hdf5plugin": {
+          "available": false,
+          "version": null
+        },
+        "hydra": {
+          "available": false,
+          "version": null
+        },
+        "mujoco": {
+          "available": false,
+          "version": null
+        },
+        "numpy": {
+          "available": true,
+          "version": "2.5.2"
+        },
+        "pytest": {
+          "available": true,
+          "version": "9.1.1"
+        },
+        "robomimic": {
+          "available": false,
+          "version": null
+        },
+        "robosuite": {
+          "available": false,
+          "version": null
+        },
+        "stable_pretraining": {
+          "available": false,
+          "version": null
+        },
+        "stable_worldmodel": {
+          "available": false,
+          "version": null
+        },
+        "torch": {
+          "available": true,
+          "version": "2.7.1+cu126"
+        },
+        "torchvision": {
+          "available": true,
+          "version": "0.22.1+cu126"
+        }
+      },
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "torch": {
+        "cuda_available": false,
+        "cuda_build": "12.6",
+        "device_count": 0,
+        "version": "2.7.1+cu126"
+      },
+      "upstream_imports": {
+        "lewam.models.lewam": {
+          "error": "ModuleNotFoundError: No module named 'stable_pretraining'",
+          "passed": false
+        },
+        "lewam.train.datasets": {
+          "error": "ModuleNotFoundError: No module named 'h5py'",
+          "passed": false
+        }
+      }
+    },
+    "scope": "Read-only CUDA diagnostic in a different environment; does not establish canonical LeWAM readiness"
+  },
+  "synthetic": false
+}

@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-10-18T18:43:31.778011+00:00",
+  "scope": "Local tests and Modal SDK import only, no remote compute",
+  "checks": [
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "-m",
+        "pytest",
+        "tests/rich_supervision",
+        "-q",
+        "--junitxml=experiments/rich_supervision/evidence/modal_connection/tests.xml"
+      ],
+      "exit_code": 0,
+      "stdout": "...........................................                              [100%]\n43 passed in 0.96s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "lewam/rich_supervision",
+        "modal_lewam.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/RLM_test/.venv/bin/python",
+        "-c",
+        "import modal_lewam; print('Modal definitions imported:',modal_lewam.APP_NAME)"
+      ],
+      "exit_code": 0,
+      "stdout": "Modal definitions imported: lewam-rich-supervision\n",
+      "stderr": ""
+    }
+  ]
+}

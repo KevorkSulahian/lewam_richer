@@ -1,0 +1,189 @@
+"""Bounded LeWAM data/setup and GPU smoke jobs using the existing Modal account.
+
+Run with the Modal Python environment already used by the RLM project:
+    python -m modal run modal_lewam.py --stage bootstrap
+No web service or minimum idle GPU allocation is deployed.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+import sys
+from uuid import uuid4
+
+import modal
+
+ROOT = Path(__file__).resolve().parent
+REMOTE = Path("/root/lewam")
+if not (ROOT / "pyproject.toml").exists():
+    ROOT = REMOTE
+sys.path.insert(0, str(ROOT))
+from lewam.rich_supervision.remote_runtime import (
+    DEXMIMICGEN_SHA, ROBOMIMIC_SHA, UPSTREAM_SHA, acquire_toolhang, decode_frames,
+    evaluation_smoke_command, evidence_bundle, extract_evidence, run_logged,
+    training_smoke_command, validate_run_id,
+)
+from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now, verify_source_snapshot
+
+APP_NAME = "lewam-rich-supervision"
+VOLUME_NAME = "lewam-rich-supervision-storage"
+STORAGE = Path("/vol/lewam")
+app = modal.App(APP_NAME)
+volume = modal.Volume.from_name(VOLUME_NAME, create_if_missing=True)
+
+# Use the upstream Python/CUDA family, with explicit robot-simulator revisions.
+# Image construction and downloads occur remotely, using Modal's network.
+image = (
+    modal.Image.debian_slim(python_version="3.11")
+    .apt_install("git", "build-essential", "libegl1", "libgles2", "libgl1", "libgl1-mesa-dri",
+                 "libglib2.0-0", "libglfw3", "libosmesa6", "ffmpeg")
+    .pip_install("torch==2.8.0", "torchvision==0.23.0", index_url="https://download.pytorch.org/whl/cu128")
+    .pip_install("cmake<4")
+    .pip_install_from_pyproject(str(ROOT / "pyproject.toml"))
+    .pip_install("huggingface_hub", "h5py", "hdf5plugin", "pytest")
+    .run_commands(
+        "git clone https://github.com/MinghaoFu/lewam.git /root/lewam",
+        f"git -C /root/lewam checkout {UPSTREAM_SHA}",
+        "python -m pip install --no-deps -e /root/lewam",
+        f"python -m pip install --no-deps 'robomimic @ git+https://github.com/ARISE-Initiative/robomimic@{ROBOMIMIC_SHA}'",
+        "git clone https://github.com/NVlabs/dexmimicgen.git /opt/dexmimicgen",
+        f"git -C /opt/dexmimicgen checkout {DEXMIMICGEN_SHA}",
+        "python -m pip install --no-deps -e /opt/dexmimicgen",
+    )
+    .env({"PYTHONPATH": str(REMOTE), "STABLEWM_HOME": str(STORAGE), "MUJOCO_GL": "egl",
+          "PYOPENGL_PLATFORM": "egl", "NVIDIA_DRIVER_CAPABILITIES": "compute,utility,graphics",
+          "HF_HOME": str(STORAGE / "hf_cache"), "HF_HUB_DISABLE_TELEMETRY": "1",
+          "PYTHONUNBUFFERED": "1"})
+    .add_local_dir(ROOT / "lewam/rich_supervision", str(REMOTE / "lewam/rich_supervision"))
+    .add_local_dir(ROOT / "scripts/rich", str(REMOTE / "scripts/rich"))
+    .add_local_dir(ROOT / "experiments/rich_supervision", str(REMOTE / "experiments/rich_supervision"))
+)
+
+
+def _start(run_id: str, stage: str) -> Path:
+    validate_run_id(run_id)
+    output = STORAGE / "results/rich_supervision/modal" / run_id / stage
+    output.mkdir(parents=True, exist_ok=True)
+    with (output / "started.json").open("x") as handle:
+        json.dump({"created_at": utc_now(), "stage": stage, "run_id": run_id,
+                   "volume": VOLUME_NAME, "upstream_sha": UPSTREAM_SHA}, handle, indent=2)
+    volume.commit()
+    return output
+
+
+def _finish(output: Path, summary: dict) -> dict:
+    summary.update(volume=VOLUME_NAME, remote_evidence_path=str(output))
+    atomic_json(output / "summary.json", summary)
+    volume.commit()
+    return {"summary": summary, "bundle": evidence_bundle(output)}
+
+
+@app.function(image=image, cpu=(4, 4), memory=(16384, 16384),
+              volumes={str(STORAGE): volume}, max_containers=1, retries=0,
+              timeout=2400, startup_timeout=600, scaledown_window=2, single_use_containers=True)
+def prepare(run_id: str) -> dict:
+    from lewam.rich_supervision.audit import probe_runtime
+    from lewam.rich_supervision.inspection import inspect_hdf5
+    output = _start(run_id, "prepare")
+    try:
+        source = verify_source_snapshot(REMOTE, REMOTE / "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json")
+        atomic_json(output / "source_verification.json", source)
+        if source["status"] != "passed":
+            raise RuntimeError("Remote source does not match the pinned snapshot")
+        atomic_json(output / "runtime_imports.json", probe_runtime(sys.executable, REMOTE))
+        packages = run_logged([sys.executable, "-m", "pip", "freeze", "--all"], root=REMOTE,
+                              output=output, name="environment_freeze", timeout=60, commit=volume.commit)
+        if packages["status"] != "passed":
+            raise RuntimeError("Cannot record the runtime environment")
+        # Upstream deliberately installs robot packages without their old pinned
+        # dependencies. Retain pip-check findings; actual import/simulator tests
+        # determine compatibility instead of silently loosening upstream pins.
+        run_logged([sys.executable, "-m", "pip", "check"], root=REMOTE,
+                   output=output, name="dependency_check", timeout=60, commit=volume.commit)
+        acquisition = acquire_toolhang(STORAGE)
+        atomic_json(output / "dataset_acquisition.json", acquisition)
+        volume.commit()
+        inspection = inspect_hdf5(acquisition["path"], expected_sha256=acquisition["sha256"])
+        atomic_json(output / "dataset_inspection.json", inspection)
+        if inspection["status"] != "passed":
+            raise RuntimeError("Benchmark inspection failed; see exact error receipt")
+        decoded = decode_frames(REMOTE, STORAGE, acquisition, output=output, commit=volume.commit)
+        atomic_json(output / "decoded_frames.json", decoded)
+        if decoded["status"] != "passed":
+            raise RuntimeError("Benchmark decompression failed")
+        tests = run_logged([sys.executable, "-m", "pytest", "tests/test_decompressed_data.py", "-q"],
+                           root=REMOTE, output=output, name="upstream_data_tests", timeout=180, commit=volume.commit)
+        if tests["status"] != "passed":
+            raise RuntimeError("Upstream data tests failed")
+        return _finish(output, {"status": "passed", "stage": "prepare", "synthetic": False,
+            "dataset": acquisition, "episode_count": inspection["episode_count"],
+            "scope": "Benchmark acquired/decoded and runtime recorded; no training or control score"})
+    except Exception as exc:
+        return _finish(output, {"status": "failed", "stage": "prepare", "error": f"{type(exc).__name__}: {exc}"})
+
+
+@app.function(image=image, gpu="L4", cpu=(4, 4), memory=(32768, 32768),
+              volumes={str(STORAGE): volume}, max_containers=1, retries=0,
+              timeout=1200, startup_timeout=600, scaledown_window=2, single_use_containers=True)
+def smoke(run_id: str) -> dict:
+    output = _start(run_id, "smoke")
+    try:
+        import torch
+        if not (STORAGE / "datasets/toolhang_source_manifest.json").is_file() or not (STORAGE / "decomp/toolhang/source_fingerprint.json").is_file():
+            raise RuntimeError("Run the prepare stage before requesting a GPU smoke job")
+        if not torch.cuda.is_available():
+            raise RuntimeError("Modal GPU worker cannot access CUDA")
+        torch.ones(1, device="cuda").sum().item()
+        atomic_json(output / "gpu.json", {"device": torch.cuda.get_device_name(0),
+            "vram_bytes": torch.cuda.get_device_properties(0).total_memory,
+            "torch": torch.__version__, "cuda": torch.version.cuda})
+        simulator = run_logged([sys.executable, "scripts/check_envs.py", "toolhang"],
+            root=REMOTE, output=output, name="toolhang_simulator", timeout=180, commit=volume.commit)
+        if simulator["status"] != "passed":
+            raise RuntimeError("Tool Hang reset/render/step failed")
+        training = run_logged(training_smoke_command(STORAGE, run_id), root=REMOTE,
+            output=output, name="tc_training_smoke", timeout=540, commit=volume.commit)
+        if training["status"] != "passed":
+            raise RuntimeError("Bounded TC training smoke failed")
+        checkpoint_dir = STORAGE / "checkpoints" / f"smoke_tc_{run_id}"
+        checkpoints = {p.name: {"sha256": file_sha256(p), "bytes": p.stat().st_size}
+                       for p in checkpoint_dir.glob("*.pt")}
+        if "lewam_best.pt" not in checkpoints:
+            raise RuntimeError("Training smoke produced no best checkpoint")
+        atomic_json(output / "checkpoint_manifest.json", checkpoints)
+        evaluation = run_logged(evaluation_smoke_command(run_id), root=REMOTE,
+            output=output, name="tc_evaluation_smoke", timeout=360, commit=volume.commit)
+        if evaluation["status"] != "passed":
+            raise RuntimeError("Two-episode TC evaluation smoke failed")
+        return _finish(output, {"status": "passed", "stage": "smoke", "synthetic": False,
+            "planned_training_updates": 16, "evaluation_episodes": 2, "checkpoint_dir": str(checkpoint_dir),
+            "scope": "GPU/simulator/trainer/evaluator engineering smoke; not a trained TC baseline or paper-comparable success estimate"})
+    except Exception as exc:
+        return _finish(output, {"status": "failed", "stage": "smoke", "error": f"{type(exc).__name__}: {exc}"})
+
+
+@app.local_entrypoint()
+def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervision/evidence/modal",
+         run_id: str = ""):
+    if stage not in {"prepare", "smoke", "bootstrap"}:
+        raise ValueError("Choose prepare, smoke, or bootstrap")
+    run_id = validate_run_id(run_id or f"bootstrap-{uuid4().hex}")
+    destination = Path(output_dir) / run_id
+    destination.mkdir(parents=True, exist_ok=False)
+    stages = ["prepare", "smoke"] if stage == "bootstrap" else [stage]
+    for current in stages:
+        function = prepare if current == "prepare" else smoke
+        call = function.spawn(run_id)
+        atomic_json(destination / f"{current}_call.json", {"stage": current, "run_id": run_id,
+            "call_id": call.object_id, "volume": VOLUME_NAME, "status": "submitted"})
+        try:
+            result = call.get(timeout=3060 if current == "prepare" else 1860)
+        except BaseException:
+            call.cancel(terminate_containers=True)
+            raise
+        extract_evidence(result["bundle"], destination / current)
+        print(json.dumps(result["summary"], indent=2))
+        if result["summary"]["status"] != "passed":
+            raise RuntimeError(f"Remote {current} failed; receipts saved under {destination}")

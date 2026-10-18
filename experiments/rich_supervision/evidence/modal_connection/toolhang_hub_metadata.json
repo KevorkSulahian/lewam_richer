@@ -1,0 +1,65 @@
+{
+  "_id": "6ac6c9d89e9edfcd3a6bfa47",
+  "id": "LeWAM/lewam-toolhang",
+  "author": "LeWAM",
+  "sha": "465df45efe1b87aead4f423d3f8670833c5ddaf4",
+  "lastModified": "2026-10-07T22:45:03.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "size_categories:n<1K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "robotics",
+    "simulation",
+    "hdf5",
+    "lewam"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tLeWAM Tool Hang\n\t\n\nSimulation training data used by LeWAM.\n\nEpisodes: 200\nFrames: 95,962\nCamera columns: pixels\nAction dimensions: 7\n\n\n\t\n\t\t\n\t\n\t\n\t\tFiles\n\t\n\n\n\t\n\t\t\nFile\nBytes\nPurpose\n\n\n\t\t\ntoolhang.h5\n5,030,456,346\nTraining data\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDownload and read\n\t\n\npip install huggingface_hub h5py hdf5plugin\n\nfrom pathlib import Path\nfrom huggingface_hub import snapshot_download\nimport hdf5plugin  # registers the image compression filters\nimport h5py\n\nroot =\u2026 See the full description on the dataset page: https://huggingface.co/datasets/LeWAM/lewam-toolhang.",
+  "downloads": 230,
+  "likes": 0,
+  "cardData": {
+    "pretty_name": "LeWAM Tool Hang",
+    "tags": [
+      "robotics",
+      "simulation",
+      "hdf5",
+      "lewam"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "b210b751fc83925d075192bcc8f6b4b23ace6169",
+      "size": 1217
+    },
+    {
+      "rfilename": "manifest.json",
+      "blobId": "351e7b4eff6c5a53a1c9afc524b0516284ceef78",
+      "size": 273
+    },
+    {
+      "rfilename": "toolhang.h5",
+      "blobId": "42086a65da562b52b9ba73e391ef1807bccccf6d",
+      "size": 5030456346,
+      "lfs": {
+        "sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+        "size": 5030456346,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "createdAt": "2026-10-07T22:38:16.000Z",
+  "usedStorage": 5030460024
+}

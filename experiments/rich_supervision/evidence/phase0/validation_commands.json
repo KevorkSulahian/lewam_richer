@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-10-18T18:26:57.716411+00:00",
+  "scope": "Unit/CLI/source and runtime readiness checks; no benchmark training/evaluation.",
+  "commands": [
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "-m",
+        "pytest",
+        "tests/rich_supervision",
+        "-q",
+        "--junitxml=experiments/rich_supervision/evidence/phase0/audit_tests.xml"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "stdout": "...............................                                          [100%]\n31 passed in 0.51s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "lewam",
+        "scripts"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "scripts/rich/audit.py",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "stdout": "usage: audit.py [-h] [--repo-root REPO_ROOT] [--config CONFIG]\n                [--output-dir OUTPUT_DIR] [--dataset DATASET]\n                [--runtime-python RUNTIME_PYTHON]\n                [--cuda-probe-python CUDA_PROBE_PYTHON] [--probe-network]\n                [--probe-simulator]\n\nAudit pinned source, runtime, data, and optional Tool Hang integration.\n\noptions:\n  -h, --help            show this help message and exit\n  --repo-root REPO_ROOT\n  --config CONFIG\n  --output-dir OUTPUT_DIR\n  --dataset DATASET\n  --runtime-python RUNTIME_PYTHON\n  --cuda-probe-python CUDA_PROBE_PYTHON\n                        Optional separate installed Torch environment;\n                        diagnostic only\n  --probe-network       Fetch public Hub metadata only\n  --probe-simulator     Run Tool Hang reset/render/step integration check\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "scripts/rich/inspect_data.py",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "stdout": "usage: inspect_data.py [-h] --dataset DATASET --output OUTPUT\n                       [--views VIEWS [VIEWS ...]] [--image-size IMAGE_SIZE]\n                       [--action-dim ACTION_DIM]\n                       [--expected-sha256 EXPECTED_SHA256] [--skip-file-hash]\n                       [--synthetic]\n\nInspect immutable benchmark inputs without importing Torch or a simulator.\n\noptions:\n  -h, --help            show this help message and exit\n  --dataset DATASET\n  --output OUTPUT       JSON receipt, also written on validation failures\n  --views VIEWS [VIEWS ...]\n  --image-size IMAGE_SIZE\n  --action-dim ACTION_DIM\n  --expected-sha256 EXPECTED_SHA256\n  --skip-file-hash      Diagnostic only; cannot establish immutable provenance\n  --synthetic           Required for generated fixture data; never a benchmark\n                        result\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/hero/lewam_richer/lewam/.venv/bin/python",
+        "scripts/rich/audit.py",
+        "--probe-network",
+        "--probe-simulator",
+        "--cuda-probe-python",
+        "/home/hero/auto_label_xai_plan_bundle/gpt6_video_annotation/.venv-retrieval/bin/python"
+      ],
+      "expected_exit_code": 1,
+      "exit_code": 1,
+      "stdout": "{\"status\": \"incomplete\", \"gate_G0_passed\": false, \"receipt\": \"/home/hero/lewam_richer/lewam/experiments/rich_supervision/evidence/phase0/run_manifest.json\", \"blockers\": [{\"check\": \"runtime_dependencies\", \"reason\": \"Missing packages: ['torch', 'torchvision', 'hdf5plugin', 'hydra', 'stable_worldmodel', 'stable_pretraining', 'mujoco', 'dm_control', 'robosuite', 'robomimic']; version mismatches: []\"}, {\"check\": \"upstream_imports\", \"reason\": \"Upstream imports have not passed\"}, {\"check\": \"cuda_allocation\", \"reason\": \"Canonical runtime cannot allocate CUDA tensors\"}, {\"check\": \"benchmark_data\", \"reason\": \"Real benchmark HDF5 needs a pinned release/hash and passing schema/decode/provenance checks\"}, {\"check\": \"hub_revisions_and_licenses\", \"reason\": \"Hub revisions/access/license metadata is incomplete; no source terms inferred\"}, {\"check\": \"toolhang_simulator\", \"reason\": \"Tool Hang simulator reset/render/step check has not passed\"}]}\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# Rich-supervision experiment workspace
+
+The Modal runtime/data bootstrap is complete. Tool Hang was downloaded and
+verified; CUDA, simulator rendering, 16 original TC training updates, checkpoint
+reload, and two rollouts passed. Full baseline reproduction is the next stage.
+
+- [Current implementation status](IMPLEMENTATION_STATUS.md)
+- [Bootstrap results and limitations](BOOTSTRAP_REPORT.md)
+- [Modal commands and resource limits](MODAL_RUNTIME.md)
+- [Full implementation plan](IMPLEMENTATION_PLAN.md)
+
+## Local audit and helper checks
+
+From `/home/hero/lewam_richer/lewam`:
+
+```bash
+.venv/bin/python -m pytest tests/rich_supervision -q
+.venv/bin/python scripts/rich/audit.py --help
+.venv/bin/python scripts/rich/inspect_data.py --help
+```
+
+The local `.venv` is an isolated audit/test environment. It does not contain
+the GPU/simulator stack; the canonical runtime runs on Modal. The historical
+local audit therefore reports incomplete runtime readiness. Its receipts are
+separate from the completed real-data Modal prepare/smoke results.
+
+The HDF5 inspector reads source bytes, every action row, episode boundaries,
+and first/last images per episode/view. It does not claim to decode all frames;
+the completed remote upstream decompressor performed that separate check.
+
+```bash
+.venv/bin/python scripts/rich/inspect_data.py \
+  --dataset /path/to/toolhang.h5 \
+  --output /path/to/toolhang_inspection.json \
+  --expected-sha256 98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b
+```
+
+Compressed images require `hdf5plugin`, installed in the Modal runtime.
+
+## Provenance and remaining work
+
+The full native checkout is pinned to `f57659f`; original tracked files remain
+unchanged. Rich additions are optional helper modules and launch scripts.
+Source history and the earlier import snapshot are documented in
+[upstream_audit.md](upstream_audit.md).
+
+`protocol.json` records the verified dataset revision/hash and completed
+bootstrap. Q splits and auxiliary weights remain draft. Teacher configuration
+availability does not establish successful image inference. Human-reviewed
+labels, teacher diagnostics, the full baseline, Q split/crop plumbing, and
+rich-supervision model implementation remain separate steps.
+
+Synthetic test receipts are marked explicitly and never count as real-data or
+rollout evidence. The completed Modal receipts use real benchmark data.

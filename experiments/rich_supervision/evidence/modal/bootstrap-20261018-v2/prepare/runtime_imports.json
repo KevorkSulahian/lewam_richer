@@ -1,0 +1,84 @@
+{
+  "command": {
+    "command": [
+      "/usr/local/bin/python",
+      "-c",
+      "\nimport importlib, importlib.metadata, importlib.util, json, sys\nmodules = {\n    \"torch\": \"torch\", \"torchvision\": \"torchvision\", \"numpy\": \"numpy\",\n    \"h5py\": \"h5py\", \"hdf5plugin\": \"hdf5plugin\", \"hydra\": \"hydra-core\",\n    \"stable_worldmodel\": \"stable-worldmodel\", \"stable_pretraining\": \"stable-pretraining\",\n    \"mujoco\": \"mujoco\", \"dm_control\": \"dm-control\", \"robosuite\": \"robosuite\",\n    \"robomimic\": \"robomimic\", \"pytest\": \"pytest\"\n}\nresult = {\"python\": sys.version, \"executable\": sys.executable, \"packages\": {}}\nfor module, distribution in modules.items():\n    try:\n        spec = importlib.util.find_spec(module)\n        version = importlib.metadata.version(distribution) if spec is not None else None\n        result[\"packages\"][module] = {\"available\": spec is not None, \"version\": version}\n    except (ImportError, ValueError, importlib.metadata.PackageNotFoundError) as exc:\n        result[\"packages\"][module] = {\"available\": False, \"error\": str(exc)}\ntry:\n    import torch\n    available = torch.cuda.is_available()\n    result[\"torch\"] = {\"version\": torch.__version__, \"cuda_build\": torch.version.cuda,\n        \"cuda_available\": available, \"device_count\": torch.cuda.device_count()}\n    if available:\n        torch.ones(1, device=\"cuda\").sum().item()\n        result[\"torch\"].update(cuda_allocation_passed=True, device_name=torch.cuda.get_device_name(0),\n            vram_bytes=torch.cuda.get_device_properties(0).total_memory,\n            cudnn_version=torch.backends.cudnn.version())\nexcept Exception as exc:\n    result[\"torch\"] = {\"error\": f\"{type(exc).__name__}: {exc}\", \"cuda_available\": False}\nfor name in [\"lewam.train.datasets\", \"lewam.models.lewam\"]:\n    try:\n        importlib.import_module(name)\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": True}\n    except Exception as exc:\n        result.setdefault(\"upstream_imports\", {})[name] = {\"passed\": False, \"error\": f\"{type(exc).__name__}: {exc}\"}\nprint(json.dumps(result))\n"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "19:10:58 | INFO  | __init__.py | generated new fontManager\n{\"python\": \"3.11.12 (main, May 21 2025, 23:34:13) [GCC 12.2.0]\", \"executable\": \"/usr/local/bin/python\", \"packages\": {\"torch\": {\"available\": true, \"version\": \"2.8.0+cu128\"}, \"torchvision\": {\"available\": true, \"version\": \"0.23.0+cu128\"}, \"numpy\": {\"available\": true, \"version\": \"2.4.6\"}, \"h5py\": {\"available\": true, \"version\": \"3.16.0\"}, \"hdf5plugin\": {\"available\": true, \"version\": \"7.1.0\"}, \"hydra\": {\"available\": true, \"version\": \"1.3.7\"}, \"stable_worldmodel\": {\"available\": true, \"version\": \"0.1.1\"}, \"stable_pretraining\": {\"available\": true, \"version\": \"0.1.7\"}, \"mujoco\": {\"available\": true, \"version\": \"3.8.1\"}, \"dm_control\": {\"available\": true, \"version\": \"1.0.41\"}, \"robosuite\": {\"available\": true, \"version\": \"1.5.1\"}, \"robomimic\": {\"available\": true, \"version\": \"0.3.1\"}, \"pytest\": {\"available\": true, \"version\": \"9.1.1\"}}, \"torch\": {\"version\": \"2.8.0+cu128\", \"cuda_build\": \"12.8\", \"cuda_available\": false, \"device_count\": 0}, \"upstream_imports\": {\"lewam.train.datasets\": {\"passed\": true}, \"lewam.models.lewam\": {\"passed\": true}}}\n"
+  },
+  "result": {
+    "executable": "/usr/local/bin/python",
+    "packages": {
+      "dm_control": {
+        "available": true,
+        "version": "1.0.41"
+      },
+      "h5py": {
+        "available": true,
+        "version": "3.16.0"
+      },
+      "hdf5plugin": {
+        "available": true,
+        "version": "7.1.0"
+      },
+      "hydra": {
+        "available": true,
+        "version": "1.3.7"
+      },
+      "mujoco": {
+        "available": true,
+        "version": "3.8.1"
+      },
+      "numpy": {
+        "available": true,
+        "version": "2.4.6"
+      },
+      "pytest": {
+        "available": true,
+        "version": "9.1.1"
+      },
+      "robomimic": {
+        "available": true,
+        "version": "0.3.1"
+      },
+      "robosuite": {
+        "available": true,
+        "version": "1.5.1"
+      },
+      "stable_pretraining": {
+        "available": true,
+        "version": "0.1.7"
+      },
+      "stable_worldmodel": {
+        "available": true,
+        "version": "0.1.1"
+      },
+      "torch": {
+        "available": true,
+        "version": "2.8.0+cu128"
+      },
+      "torchvision": {
+        "available": true,
+        "version": "0.23.0+cu128"
+      }
+    },
+    "python": "3.11.12 (main, May 21 2025, 23:34:13) [GCC 12.2.0]",
+    "torch": {
+      "cuda_available": false,
+      "cuda_build": "12.8",
+      "device_count": 0,
+      "version": "2.8.0+cu128"
+    },
+    "upstream_imports": {
+      "lewam.models.lewam": {
+        "passed": true
+      },
+      "lewam.train.datasets": {
+        "passed": true
+      }
+    }
+  }
+}

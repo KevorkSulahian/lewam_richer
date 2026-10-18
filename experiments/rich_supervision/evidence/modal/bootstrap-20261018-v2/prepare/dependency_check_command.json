@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "elapsed_seconds": 1.003251007000003,
+  "log": "/vol/lewam/results/rich_supervision/modal/bootstrap-20261018-v2/prepare/dependency_check.log",
+  "output_tail": "robomimic 0.3.1 requires tensorboard, which is not installed.\nrobomimic 0.3.1 requires tianshou, which is not installed.\nrobomimic 0.3.1 has requirement protobuf==3.20.3, but you have protobuf 7.36.2.\nrobomimic 0.3.1 has requirement tensorboardX==2.6, but you have tensorboardx 2.6.5.\ndexmimicgen 0.1 has requirement h5py==3.12.1, but you have h5py 3.16.0.\ndexmimicgen 0.1 has requirement huggingface_hub==0.29.1, but you have huggingface-hub 2.2.0.\ndexmimicgen 0.1 has requirement imageio==2.36.1, but you have imageio 2.38.1.\ndexmimicgen 0.1 has requirement numba==0.56.4, but you have numba 0.68.0.\ndexmimicgen 0.1 has requirement numpy==1.23.3, but you have numpy 2.4.6.\ndexmimicgen 0.1 has requirement setuptools==69.5.1, but you have setuptools 65.5.1.\ndexmimicgen 0.1 has requirement termcolor==2.5.0, but you have termcolor 3.3.0.\ndecord 0.6.0 is not supported on this platform\n",
+  "returncode": 1,
+  "started_at": "2026-10-18T19:11:19.143036+00:00",
+  "status": "failed"
+}

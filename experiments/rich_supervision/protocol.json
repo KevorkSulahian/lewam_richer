@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "status": "bootstrap_passed_full_baseline_pending",
+  "task": "toolhang_tc",
+  "views": [
+    "pixels"
+  ],
+  "upstream": {
+    "repository": "https://github.com/MinghaoFu/lewam",
+    "revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "snapshot_manifest": "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json"
+  },
+  "dataset": {
+    "id": "LeWAM/lewam-toolhang",
+    "revision": "465df45efe1b87aead4f423d3f8670833c5ddaf4",
+    "sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+    "expected_bytes": 5030456346,
+    "verification_status": "download_sha256_size_schema_and_full_decode_verified",
+    "license": null,
+    "episodes": 200,
+    "frames": 95962,
+    "evidence": "evidence/modal/bootstrap-20261018-v2/prepare/dataset_acquisition.json"
+  },
+  "teacher": {
+    "id": "google/embeddinggemma-2",
+    "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+    "revision_source": "existing_local_Hub_cache_ref; weights_and_image_inference_not_validated",
+    "frozen": true
+  },
+  "protocol_P": {
+    "upstream_behavior": true,
+    "first_training_seed": 42
+  },
+  "protocol_Q": {
+    "split_seed": 20261018,
+    "proposed_episode_counts": {
+      "train": 120,
+      "validation": 30,
+      "test": 50
+    },
+    "fit_statistics_on": "train",
+    "crop_bank_size": 4,
+    "training_seeds": [
+      42,
+      0,
+      1
+    ],
+    "pilot_seed": 7,
+    "epochs": 120,
+    "batch_size": 64,
+    "primary_contrast": "D_minus_A",
+    "auxiliary_weights": null,
+    "experiment_locked": false
+  },
+  "runtime": {
+    "provider": "modal",
+    "authorization_source": "User requested using the existing RLM Modal account and acquiring benchmark/simulator",
+    "app_name": "lewam-rich-supervision",
+    "volume_name": "lewam-rich-supervision-storage",
+    "initial_stages": [
+      "prepare",
+      "smoke"
+    ],
+    "setup_timeout_seconds": 2400,
+    "gpu": "L4",
+    "gpu_smoke_timeout_seconds": 1200,
+    "max_gpu_containers": 1,
+    "full_training_launched": false,
+    "launch_status": "prepare_and_gpu_smoke_passed_workers_stopped",
+    "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
+    "completed_run_id": "bootstrap-20261018-v2",
+    "smoke_training_updates": 16,
+    "smoke_evaluation_episodes": 2,
+    "full_baseline_status": "pending_steady_state_profile_and_budget_forecast"
+  },
+  "budget": {
+    "paid_inference": false,
+    "cloud_jobs": true,
+    "cloud_scope": "Modal benchmark/simulator setup and bounded GPU smoke completed; full study not launched",
+    "pilot_max_fits": 6,
+    "pilot_max_epochs": 10,
+    "pilot_max_rollouts": 120
+  }
+}

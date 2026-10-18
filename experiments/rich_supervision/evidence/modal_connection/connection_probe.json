@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-10-18T18:40:12.818898+00:00",
+  "scope": "Existing Modal SDK/profile connectivity probe only; no remote compute submitted.",
+  "exit_code": 1,
+  "stdout": "{\"server_host\": \"api.modal.com\"}\n",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,socket; from urllib.parse import urlparse; from modal.config import config; host=urlparse(config.get('server_url')).hostname; print(json.dumps({'server_host':host}),flush=True); print(socket.getaddrinfo(host,443))\n                                                                                                                                                                                                        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/home/hero/.local/share/uv/python/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/socket.py\", line 977, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -3] Temporary failure in name resolution\n"
+}

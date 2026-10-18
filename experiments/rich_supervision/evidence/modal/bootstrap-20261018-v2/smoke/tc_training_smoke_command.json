@@ -1,0 +1,27 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/train_lewam.py",
+    "--config-name",
+    "tc",
+    "dataset_path=/vol/lewam/datasets/toolhang.h5",
+    "run_name=smoke_tc_bootstrap-20261018-v2",
+    "seed=42",
+    "data.source=decomp",
+    "data.load_in_ram=false",
+    "data.num_workers=4",
+    "data.prefetch_factor=2",
+    "train.batch_size=64",
+    "train.epochs=2",
+    "train.warmup_epochs=1",
+    "train.steps_per_epoch=8",
+    "train.precision=fp32",
+    "resume=false"
+  ],
+  "elapsed_seconds": 43.049072415,
+  "log": "/vol/lewam/results/rich_supervision/modal/bootstrap-20261018-v2/smoke/tc_training_smoke.log",
+  "output_tail": "[lewam] data_source=decomp frames=(95962, 3, 224, 224) starts=94962 raw_dim=7 history_stride=1 goal_type=none\n[lewam] params=15.89M  w_reg=0.04\n[lewam] lr groups: encoder lr=1.00e-04 n=11292576, policy lr=1.00e-04 n=2746375, dynamics lr=1.00e-04 n=1851264\n[lewam] precision=fp32\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n[lewam] ep 1/2  train[act=2.04380 state=0.29693 reg=16.46478 zstd=0.36938]  val[act=1.99415 state=0.06154 reg=25.82081 zstd=0.00927]  lr=1.00e-04  18.6s\n[lewam] ep 2/2  train[act=1.97769 state=0.21292 reg=13.78440 zstd=0.42388]  val[act=2.00465 state=0.02383 reg=25.79047 zstd=0.01844]  lr=0.00e+00  3.2s\n[lewam] DONE best_val=1.99415\n",
+  "returncode": 0,
+  "started_at": "2026-10-18T19:16:36.543041+00:00",
+  "status": "passed"
+}

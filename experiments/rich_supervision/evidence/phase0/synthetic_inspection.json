@@ -1,0 +1,132 @@
+{
+  "actions": {
+    "dimensions": 7,
+    "frames": 8,
+    "maximum": 1.0,
+    "minimum": -1.0,
+    "nonfinite_rows": 0
+  },
+  "bytes": 5184,
+  "columns": {
+    "action": {
+      "dtype": "float32",
+      "link_type": "HardLink",
+      "shape": [
+        8,
+        7
+      ]
+    },
+    "ep_len": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        2
+      ]
+    },
+    "ep_offset": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        2
+      ]
+    },
+    "episode_idx": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        8
+      ]
+    },
+    "pixels": {
+      "dtype": "uint8",
+      "link_type": "HardLink",
+      "shape": [
+        8,
+        6,
+        6,
+        3
+      ]
+    },
+    "step_idx": {
+      "dtype": "int64",
+      "link_type": "HardLink",
+      "shape": [
+        8
+      ]
+    }
+  },
+  "created_at": "2026-10-18T18:26:53.441027+00:00",
+  "dataset_path": "/tmp/lewam-phase0-fixture.h5",
+  "dataset_sha256": "f414aa268ba67e2cbcd144b0976caac83594663952e3db856b8af58661d3aa3d",
+  "decoded_sample_count": 4,
+  "episode_count": 2,
+  "episodes": [
+    {
+      "episode_id": "episode_00000",
+      "episode_idx": 10,
+      "identity_source": "canonical_ep_offset_order",
+      "length": 4,
+      "offset": 0
+    },
+    {
+      "episode_id": "episode_00001",
+      "episode_idx": 25,
+      "identity_source": "canonical_ep_offset_order",
+      "length": 4,
+      "offset": 4
+    }
+  ],
+  "errors": [],
+  "frames": [
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00000",
+      "frame_index_episode": 0,
+      "frame_index_global": 0,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 6,
+      "image_sha256": "44d21db70716bd7644cb0d819fa6791805ebc526ea32996a60e41dc753fcfafc",
+      "image_width": 6
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00000",
+      "frame_index_episode": 3,
+      "frame_index_global": 3,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 6,
+      "image_sha256": "c4a365fbeae2d1d842d90324d7cf8e623cb1c171be7135be72bb927d29f8b3f8",
+      "image_width": 6
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00001",
+      "frame_index_episode": 0,
+      "frame_index_global": 4,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 6,
+      "image_sha256": "ed41f694ca020fcf2e0f283bbc2b1062866a68d82a517fb84bfe3bcf0d62891d",
+      "image_width": 6
+    },
+    {
+      "camera_view": "pixels",
+      "episode_id": "episode_00001",
+      "frame_index_episode": 3,
+      "frame_index_global": 7,
+      "hash_encoding": "contiguous_RGB_uint8_HWC",
+      "image_height": 6,
+      "image_sha256": "be4754076548d67f9ad239a9b5ec9b082ad36f296c61eca3ecc2c202dc60d561",
+      "image_width": 6
+    }
+  ],
+  "hdf5plugin": "unavailable",
+  "kind": "dataset_inspection",
+  "pixel_validation_scope": "first_and_last_frame_per_episode_per_view",
+  "provenance_complete": true,
+  "schema_version": 1,
+  "status": "passed",
+  "synthetic": true,
+  "warnings": [
+    "hdf5plugin is unavailable; filter-compressed frames may be unreadable"
+  ]
+}

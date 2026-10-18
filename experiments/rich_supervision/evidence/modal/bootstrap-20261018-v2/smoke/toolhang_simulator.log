@@ -1,0 +1,35 @@
+/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.
+  from stable_worldmodel.envs import ale  # noqa: F401
+19:16:01 | INFO  | __init__.py | generated new fontManager
+19:16:12 | INFO  | __init__.py | Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+19:16:12 | INFO  | __init__.py | No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+19:16:12 | INFO  | __init__.py | Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[robosuite WARNING] No private macro file found! (macros.py:53)
+19:16:12 | WARN  | __init__.py | No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+19:16:12 | WARN  | __init__.py | It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+19:16:12 | WARN  | __init__.py | To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+19:16:12 | WARN  | __init__.py | Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+19:16:12 | WARN  | __init__.py | Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+19:16:12 | INFO  | __init__.py | Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+WARNING: could not import mimicgen robosuite envs
+WARNING: could not import mimicgen envs
+WARNING: could not import LIBERO envs
+19:16:13 | INFO  | __init__.py | Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+/usr/local/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:426: UserWarning: [33mWARN: No render fps was declared in the environment (env.metadata['render_fps'] is None or not defined), rendering may occur at inconsistent fps.[0m
+  logger.warn(
+OK    toolhang   swm/RoboMimicGC-v0                       action (1, 7)  20.6s
+1/1 environments OK
