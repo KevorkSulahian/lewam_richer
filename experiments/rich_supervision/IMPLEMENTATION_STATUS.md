@@ -1,6 +1,6 @@
 # Implementation status
 
-**Current work:** both pretrained fine-tuning runs completed. Primary action-loss-selected outcomes: original 16/20, ordinary fine-tuning 17/20, extra tool supervision 15/20. Both selected epoch 1. A separate evaluation-only diagnostic is checking the fixed epoch-20 weights; it does not replace the primary comparison. See [the run scope and addendum](FINE_TUNING_RUN.md).
+**Latest completed work:** two copies of our trained model were fine-tuned for 5,120 updates each. The original scored 16/20. Primary, action-loss-selected epoch-1 policies scored ordinary 17/20 and extra supervision 15/20. The secondary, fixed epoch-20 policies scored ordinary 16/20 and extra supervision 14/20. Extra supervision did not improve task success in this run. Both workers stopped. See [the fine-tuning visual report](FINE_TUNING_REPORT.md); the fifty Q test episodes remain unevaluated.
 
 **Previous milestone:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
 **G0 technical readiness:** passed on Modal using real benchmark data.

@@ -1,6 +1,14 @@
 # Rich-supervision experiment workspace
 
-**Fine-tuning update:** both 5,120-update fits completed. The primary, action-loss-selected checkpoints scored original **16/20**, ordinary fine-tuning **17/20**, extra tool supervision **15/20**. Both selected epoch 1. Evaluation-only diagnostics of the fixed epoch-20 checkpoints are running; no further training is being launched. All starts were in the source model's pretraining pool.
+**Latest completed experiment:** we fine-tuned two copies of our trained checkpoint for 5,120 updates each. The unchanged model scored **16/20**. Action-loss-selected epoch-1 checkpoints scored **17/20 ordinary** versus **15/20 extra tool supervision**. Fixed final epoch-20 checkpoints scored **16/20 ordinary** versus **14/20 extra supervision**. Extra supervision did not improve task success in this experiment. All twenty starts were in the source model's pretraining pool; this is not an unseen-data generalization test. Both GPU workers stopped.
+
+- [Fine-tuning charts and actual inference](FINE_TUNING_REPORT.md)
+- [Integrity and source-weight validation](evidence/modal/ft-from-P-seed7-20261019-v1/milestone_validation.json)
+- [Selected-view browser checks](evidence/modal/ft-from-P-seed7-20261019-v1/browser_validation_selected.json), [final-view checks](evidence/modal/ft-from-P-seed7-20261019-v1/browser_validation_final.json), and [112-file persistent readback](evidence/modal/ft-from-P-seed7-20261019-v1/artifact_verification.json)
+- [Requested-compute estimate](evidence/modal/ft-from-P-seed7-20261019-v1/compute_estimate.json) (measured app windows, not an invoice)
+- [All 100 inference recordings: selected and final-checkpoint views](http://127.0.0.1:4175/)
+- [Primary fine-tuning evidence](evidence/modal/ft-from-P-seed7-20261019-v1/fine_tuning/summary.json)
+- [Fixed final-epoch diagnostic](evidence/modal/ft-final-epoch20-20261019-v1/final_epoch_diagnostic/summary.json)
 
 The previous three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
 the frozen Q held-out pipeline, and a matched seed-7 A/B-oracle short pilot.

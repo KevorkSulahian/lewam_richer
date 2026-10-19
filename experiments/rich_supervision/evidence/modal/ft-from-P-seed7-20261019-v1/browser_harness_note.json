@@ -1,0 +1,17 @@
+{
+  "final_result": "Both modes passed actual playback, filters, seeking, speed selection and mobile checks.",
+  "initial_check": "Parallel background-tab final-view check timed out waiting for media metadata.",
+  "observed_debug_state": {
+    "document_ready": "complete",
+    "media_error": "",
+    "rows": 20,
+    "video_ready_states": [
+      0,
+      0,
+      0
+    ],
+    "visibility": "hidden"
+  },
+  "repair": "Bring each target to the foreground and run the two browser checks sequentially.",
+  "scope": "Browser-only verification; no policy rollout, fit or outcome was repeated."
+}

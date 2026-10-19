@@ -1,0 +1,46 @@
+{
+  "actual_pretrained_initialization_verified": true,
+  "all_checkpoint_configurations_semantically_equal_to_P": true,
+  "both_fits_20_epochs_5120_updates": true,
+  "browser_modes_passed": [
+    "selected",
+    "final"
+  ],
+  "checked_at": "2026-10-19T19:41:29.581046+00:00",
+  "checkpoint_config_file_hashes": {
+    "/checkpoints/ft_A_ft-from-P-seed7-20261019-v1/lewam_config.json": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd",
+    "/checkpoints/ft_B_oracle_ft-from-P-seed7-20261019-v1/lewam_config.json": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd",
+    "/checkpoints/ft_final_A_ft-final-epoch20-20261019-v1/lewam_config.json": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd",
+    "/checkpoints/ft_final_B_oracle_ft-final-epoch20-20261019-v1/lewam_config.json": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd",
+    "/checkpoints/ft_reference_ft-from-P-seed7-20261019-v1/lewam_config.json": "4c1f832f928364ce6a7e0a78a8165ad51e02920c6b999e517909e45bdc8653ac"
+  },
+  "executed_ML_sources_match_current_and_preserved_copies": true,
+  "native_source_verification": {
+    "acquisition": "GitHub connector; terminal git clone failed DNS",
+    "errors": [],
+    "excluded": [
+      "robot/**",
+      "assets/lewam_teaser.gif"
+    ],
+    "manifest_sha256": "77abf8584e3bb8e65dafa43fbcc54fce22b27646c39007a6f149a9365d994fa0",
+    "scope": "All simulator code/config/docs/tests; robot/ and teaser GIF intentionally omitted. Verified source snapshot, not a git clone.",
+    "status": "passed",
+    "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "upstream_tree_sha": "0558bfe2833c01f365ba713215052b3b437763c8",
+    "verified_file_count": 54
+  },
+  "native_success_counts": {
+    "extra_final": 14,
+    "extra_selected": 15,
+    "ordinary_final": 16,
+    "ordinary_selected": 17,
+    "original": 16
+  },
+  "original_persistent_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+  "persistent_video_readback_count": 100,
+  "report_and_figure_hashes_verified": true,
+  "selected_and_final_weights_linked_to_training_manifests": true,
+  "status": "passed",
+  "synthetic": false,
+  "test_unlock_absent": true
+}

@@ -90,3 +90,13 @@ Bound the evaluation-only worker to 40 minutes on one L40S / 8 CPU / 96 GiB,
 zero retries, and no GPU overlap. The original estimated $8 requested-compute
 reservation covers this addition at the same-day rates; it is not an invoice cap.
 No Q test unlock, additional fitting or further search is authorized by this addendum.
+
+## Completed outcomes
+
+The primary run and final-epoch diagnostic completed with all native commands successful.
+Original: 16/20. Action-loss-selected epoch-1 policies: A 17/20, B-oracle 15/20.
+Fixed epoch-20 policies: A 16/20, B-oracle 14/20. The original source weights are
+unchanged, both workers stopped, and all 100 native recordings persist.
+The two checkpoint comparisons reuse twenty starts and are correlated; they do
+not establish an independent training-seed or unseen-demonstration result.
+See [the complete visual report](FINE_TUNING_REPORT.md).
