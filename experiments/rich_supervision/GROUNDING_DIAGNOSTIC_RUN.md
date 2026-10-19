@@ -64,3 +64,17 @@ head learning rate will improve this task.
 
 Commit/push the frozen scope and implementation before the run; retain executed
 sources, hashes, failures and receipts, then commit/push the visual results.
+
+## Inference-only gallery supplement · declared while the ordinary joint fit was finishing
+
+The first-frame previews mainly show the initial table scene. Before either
+supervised joint outcome is available, also declare a separate phase gallery:
+first two validation episodes by frame order, five uniformly spaced retained
+center-crop labels per episode. Show slow/fast frozen-head and joint-final
+predictions on all ten frames. This supplements the original sixteen previews;
+it changes no fitting, metric, selection or earlier comparison.
+
+Use one CPU-only 4-core / 16-GiB / five-minute worker, zero retries, no GPU,
+no new head fit and no simulator rollout. Requested compute at the same rates
+is at most about $0.027, excluding image build/startup/storage/egress. Keep this
+within the original approximate $3 diagnostic reservation.
