@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-19T18:20:26.363377+00:00",
+  "checks": {
+    "P_reference_counts": "passed",
+    "actual_training_and_checkpoint_hash_chain": "passed",
+    "executed_extension_sources_match_preserved_snapshot": "passed",
+    "protected_native_sources": "passed",
+    "reviewed_report_and_figure_hashes": "passed"
+  },
+  "native_source_verification": {
+    "acquisition": "GitHub connector; terminal git clone failed DNS",
+    "errors": [],
+    "excluded": [
+      "robot/**",
+      "assets/lewam_teaser.gif"
+    ],
+    "manifest_sha256": "77abf8584e3bb8e65dafa43fbcc54fce22b27646c39007a6f149a9365d994fa0",
+    "scope": "All simulator code/config/docs/tests; robot/ and teaser GIF intentionally omitted. Verified source snapshot, not a git clone.",
+    "status": "passed",
+    "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "upstream_tree_sha": "0558bfe2833c01f365ba713215052b3b437763c8",
+    "verified_file_count": 54
+  },
+  "status": "passed",
+  "synthetic": false,
+  "training_source_note": "The executed snapshot is immutable. Current launcher additionally releases calibration activations before training; no rerun or new memory result is claimed."
+}

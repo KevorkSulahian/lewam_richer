@@ -1,10 +1,10 @@
 # Implementation status
 
-**Current part:** P three-seed reference complete; Q data and oracle-supervision pipeline verified; first seed-7 A/B-oracle GPU pilot running.
+**Current part:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
 **Released author TC checkpoint:** evaluated on the same seed-42 starts; **33/50 (66%)**. See the [paired inference report](INFERENCE_COMPARISON.md).
-**Teacher inference:** not run. **B-oracle supervised pilot:** running; no result claimed yet.
+**Teacher inference:** not run. **B-oracle supervised pilot:** completed with 0/20 task success, matching A's 0/20; no richer-policy gain demonstrated. See [the full visual report](Q_PILOT_REPORT.md).
 **P three-seed reference:** ours 78.0 ± 2.0%, released checkpoint 55.3 ± 10.1% (sample SD of evaluation draws). See [the completed report](THREE_SEED_REFERENCE.md).
 
 **Q preparation:** 120/30/50 grouped episode partitions; 56,849 training-only action rows;
@@ -14,7 +14,7 @@ The core human-annotated B gold gate remains pending; this pilot is separately n
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
 2026-10-18; its app has no running containers. No local GPU is required.
-See the [bootstrap report](BOOTSTRAP_REPORT.md) and [visual throughput report](THROUGHPUT_REPORT.md) for evidence and limitations. The [active baseline run](BASELINE_RUN.md) records the detached job and storage paths.
+See the [bootstrap report](BOOTSTRAP_REPORT.md) and [visual throughput report](THROUGHPUT_REPORT.md) for evidence and limitations. The [completed baseline run](BASELINE_RUN.md) records the detached job and storage paths.
 Earlier terminal DNS/approval failures and the first image-build failure are
 historical records, not current blockers.
 
@@ -59,7 +59,11 @@ historical records, not current blockers.
 | Full P baseline | 120 epochs in 12.28 h; best val action loss 0.28403 at epoch 113 |
 | Full native TC evaluation | 39/50 successes (78%); recovery completed in 14.08 min |
 | Released author TC inference | 33/50 (66%) on matched seed-42 starts; identical saved model configuration; 50 additional videos |
-| Shutdown | Training and evaluation workers stopped; checkpoint/result artifacts persist |
+| Three-seed P reference | Ours 78.0 ± 2.0%; released 55.3 ± 10.1%, sample SD of three evaluation draws |
+| Q matched short fits | Five epochs, 1,280 updates each; equal shared init and all sample/crop traces; strict reload passed |
+| Q validation rollouts | 0/20 task successes per arm; all forty actual videos retained; test not evaluated |
+| B-oracle grounding | Final validation IoU 0.356 on 32 retained targets; core human-gold gate pending |
+| Shutdown | Reference and pilot workers stopped; checkpoint/result artifacts persist |
 
 The two rollouts validate execution only. Sixteen updates do not train a
 benchmark policy. The completed full baseline result below is separate from that engineering
@@ -88,26 +92,13 @@ Earlier `evidence/phase0/` receipts describe the local audit environment and
 source import. Their missing local CUDA/simulator checks do not describe the
 completed Modal runtime. The local `.venv` remains an audit/test environment.
 
-## Next part
+## Remaining work after this milestone
 
-1. P seed-0/1 comparisons completed; reference worker stopped before pilot startup.
-2. The pilot is running the discarded overfit check and two matched
-   seed-7 A/B-oracle short fits; use 20 validation starts, not sealed test starts.
-3. Obtain actual human review before core annotated-B gold claims. Teacher diagnostics,
-   semantic distillation, full-length Q fits and the final four-arm study remain later work.
+The authorized three-step milestone is complete. Full-length Q fits and multiple training seeds
+are needed before an efficacy claim. Human-reviewed core B, teacher diagnostics and distillation,
+future-latent probes, a dated final study lock and the final four-arm study remain pending.
+The pilot's fifty test episodes were not evaluated or used for supervision/selection.
 
-The [final visual report](BASELINE_REPORT.md) contains learning curves, the native
-success count, checkpoint hashes, source/command evidence, and limitations.
-
-The Q split and oracle cache are frozen. Pilot results, human annotation quality, teacher inference,
-and the final study protocol remain unresolved. The four-arm study has not started.
-
-Local checks from the checkout root:
-
-```bash
-.venv/bin/python -m pytest tests/rich_supervision -q
-```
-
-Cloud stage commands and their resource limits are in [MODAL_RUNTIME.md](MODAL_RUNTIME.md).
-
-See [BASELINE_REPORT.md](BASELINE_REPORT.md) for complete learning curves and the exact checkpoint. Training was performed once.
+- [Three-seed P reference](THREE_SEED_REFERENCE.md).
+- [Q data and oracle alignment](Q_PIPELINE_REPORT.md).
+- [Q pilot losses, task outcomes and actual inference](Q_PILOT_REPORT.md).

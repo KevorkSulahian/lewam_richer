@@ -1,0 +1,95 @@
+{
+  "CPU_command_estimate_usd": 0.039944687315742154,
+  "CPU_commands": [
+    {
+      "command_elapsed_seconds": 46.860783604,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-prepare-20261019-v1/q_prepare/prepare_command.json",
+      "status": "failed"
+    },
+    {
+      "command_elapsed_seconds": 104.96854974899999,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-prepare-20261019-v2/q_prepare/prepare_command.json",
+      "status": "failed"
+    },
+    {
+      "command_elapsed_seconds": 117.969715795,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-prepare-20261019-v3/q_prepare/prepare_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 106.907581869,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-prepare-20261019-v4/q_prepare/prepare_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 12.024464795,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v1/q_validation/q_tests_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 6.0086204940000005,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v2/q_validation/q_tests_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 17.522449374,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v2/q_validation/real_data_smoke_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 7.515314914000001,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v3/q_validation/q_tests_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 13.518986627,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v3/q_validation/real_data_smoke_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 7.0135339640000005,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v4/q_validation/q_tests_command.json",
+      "status": "passed"
+    },
+    {
+      "command_elapsed_seconds": 14.019927338,
+      "receipt": "experiments/rich_supervision/evidence/modal/q-tests-20261019-v4/q_validation/real_data_smoke_command.json",
+      "status": "passed"
+    }
+  ],
+  "GPU_app_windows": [
+    {
+      "app_lifetime_seconds": 3462.0,
+      "requested_resource_cost_estimate_usd": 2.97704304,
+      "resources": {
+        "CPU_cores": 8,
+        "GPU": "L40S",
+        "memory_GiB": 96
+      },
+      "run_id": "p-three-seeds-20261019-v1"
+    },
+    {
+      "app_lifetime_seconds": 1385.0,
+      "requested_resource_cost_estimate_usd": 1.1909892,
+      "resources": {
+        "CPU_cores": 8,
+        "GPU": "L40S",
+        "memory_GiB": 96
+      },
+      "run_id": "q-pilot-seed7-20261019-v1"
+    }
+  ],
+  "GPU_window_estimate_usd": 4.16803224,
+  "created_at": "2026-10-19T18:19:20.267333+00:00",
+  "kind": "estimate_from_measured_run_windows_not_invoice",
+  "limits": "App-lifetime proxy for two GPU workers; CPU command times exclude startup and image-build costs. Storage, egress and workspace-wide charges are not measured. This is not a billing ledger or total invoice. RLM ledgers were not modified.",
+  "price_source": "https://modal.com/pricing",
+  "prices_checked_on": "2026-10-19",
+  "reservation_estimate_usd": 15,
+  "synthetic": false,
+  "unit_prices_per_second": {
+    "CPU_core": 1.31e-05,
+    "L40S": 0.000542,
+    "memory_GiB": 2.22e-06
+  }
+}

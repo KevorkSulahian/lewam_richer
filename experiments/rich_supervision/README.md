@@ -1,8 +1,19 @@
 # Rich-supervision experiment workspace
 
-The Modal runtime/data bootstrap is complete. Tool Hang was downloaded and
-verified; CUDA, simulator rendering, 16 original TC training updates, checkpoint
-reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are also complete; the full baseline is complete: **39/50 task successes (78%)** after 120 epochs.
+The three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
+the frozen Q held-out pipeline, and a matched seed-7 A/B-oracle short pilot.
+
+| Experiment | Training and models | Evaluation | Measured result |
+|---|---|---|---|
+| P reference | Released TC checkpoint vs our full 120-epoch vanilla fit | Shared released pool; 50 starts × evaluation seeds 42/0/1 | Released 55.3 ± 10.1%; ours 78.0 ± 2.0% (sample SD) |
+| Q pilot | Fresh identical initialization; vanilla A vs simulator tool-box B-oracle; 1,280 updates each | Same 20 validation starts; seed 70007 | Both 0/20 task success; best val action losses 0.5695 / 0.5724 |
+| Q sealed test | 50 whole episodes | Not evaluated | Pending final study lock |
+
+The Q pilot verifies the supervised training/inference path. It does not demonstrate a task-success gain.
+Its budget is about 0.8% of the full P fit's update count; P and Q also use different data partitions.
+B-oracle's final validation box IoU is 0.356 on 32 retained labeled targets in the fixed validation subset.
+Human-reviewed core B, teacher inference, full-length Q training and the final four-arm study remain pending.
+Both GPU workers stopped; artifacts persist on the project Modal Volume.
 
 - [Current implementation status](IMPLEMENTATION_STATUS.md)
 - [Bootstrap results and limitations](BOOTSTRAP_REPORT.md)
@@ -10,6 +21,9 @@ reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are
 - [Full baseline learning curves and results](BASELINE_REPORT.md)
 - [Released TC checkpoint comparison and inference videos](INFERENCE_COMPARISON.md)
 - [Completed three-seed reference comparison](THREE_SEED_REFERENCE.md)
+- [Q pilot learning curves and paired inference](Q_PILOT_REPORT.md)
+- [Inference browser checks](evidence/modal/q-pilot-seed7-20261019-v1/browser_validation.json) and [47-file persistent readback](evidence/modal/q-pilot-seed7-20261019-v1/artifact_verification.json)
+- [Requested-compute estimate from measured run windows](evidence/modal/next_stage_compute_estimate.json) (estimate, not invoice)
 - [Held-out Q pipeline and validated simulator tool targets](Q_PIPELINE_REPORT.md)
 - [Current three-seed reference and bounded pilot scope](NEXT_STAGE_EXECUTION.md)
 - [Completed baseline run](BASELINE_RUN.md)
@@ -54,8 +68,8 @@ Source history and the earlier import snapshot are documented in
 
 `protocol.json` records the verified dataset revision/hash and completed
 bootstrap. The Q split, training-only statistics, crop plumbing and simulator tool-box cache are frozen and validated.
-The seed-7 A/B-oracle training and inference path is implemented; its first GPU pilot is running after the completed
-P reference evaluations (ours: 78.0 ± 2.0%; released checkpoint: 55.3 ± 10.1%, sample SD across three evaluation draws). Teacher configuration availability does not establish
+The seed-7 A/B-oracle training and inference path is implemented; the matched seed-7 A/B-oracle pilot completed with 0/20 task successes in both arms.
+See the report for learning curves, exact budget, hashes and limitations. Teacher configuration availability does not establish
 successful image inference. Human-reviewed labels, teacher diagnostics, full-length Q training
 and the final four-arm study remain pending.
 

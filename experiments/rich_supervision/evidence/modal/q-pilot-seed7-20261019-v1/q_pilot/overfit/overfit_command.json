@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/train_q.py",
+    "--q-artifacts",
+    "/vol/lewam/q/q-prepare-20261019-v4",
+    "--storage",
+    "/vol/lewam",
+    "--run-name",
+    "q_overfit_q-pilot-seed7-20261019-v1",
+    "--arm",
+    "B-oracle",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/q-pilot-seed7-20261019-v1/q_pilot/overfit",
+    "--overfit"
+  ],
+  "elapsed_seconds": 38.345047547,
+  "log": "/vol/lewam/results/rich_supervision/modal/q-pilot-seed7-20261019-v1/q_pilot/overfit/overfit.log",
+  "output_tail": "16:09:38 | INFO  | __init__.py | generated new fontManager\n/usr/local/lib/python3.11/site-packages/torch/autograd/graph.py:829: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:233.)\n  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n",
+  "returncode": 0,
+  "started_at": "2026-10-19T16:09:33.241095+00:00",
+  "status": "passed"
+}

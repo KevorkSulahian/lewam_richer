@@ -33,6 +33,7 @@ Do not attribute the gap to a specific cause without further evidence.
 ## Evidence and inference
 
 - [Machine-readable results](evidence/modal/p-three-seeds-20261019-v1/three_seed_results.json).
+- [Post-run sampler/configuration pairing audit](evidence/modal/p-three-seeds-20261019-v1/pairing_audit.json).
 - [Four new native evaluations](evidence/modal/p-three-seeds-20261019-v1/seed_comparison/summary.json).
 - [Seed-42 comparison and inference videos](INFERENCE_COMPARISON.md).
 - [Pinned release](https://huggingface.co/LeWAM/lewam-toolhang-tc/tree/2bbc3ab88e3ce5cec0e2479735ec24fedf130853).

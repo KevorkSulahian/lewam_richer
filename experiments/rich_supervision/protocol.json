@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "P_three_seed_reference_completed_Q_pilot_running",
+  "status": "three_next_steps_completed_Q_pilot_no_task_success",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -70,7 +70,7 @@
     "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
     "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
     "pilot": {
-      "status": "running",
+      "status": "completed_diagnostic_no_task_success",
       "arms": [
         "A",
         "B-oracle"
@@ -85,7 +85,18 @@
       "test_evaluated": false,
       "human_gold_gate": "pending",
       "scope": "NEXT_STAGE_EXECUTION.md",
-      "run_id": "q-pilot-seed7-20261019-v1"
+      "run_id": "q-pilot-seed7-20261019-v1",
+      "validation_successes": {
+        "A": 0,
+        "B-oracle": 0
+      },
+      "validation_episodes_per_arm": 20,
+      "matched_shared_init_and_traces": true,
+      "validation_action_loss": {
+        "A": 0.5694897696375847,
+        "B-oracle": 0.572397799231112
+      },
+      "oracle_validation_box_iou": 0.35633631027303636
     }
   },
   "runtime": {
@@ -102,7 +113,7 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": true,
-    "launch_status": "Q_seed7_AB_oracle_pilot_running_reference_stopped",
+    "launch_status": "next_stage_complete_workers_stopped",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,

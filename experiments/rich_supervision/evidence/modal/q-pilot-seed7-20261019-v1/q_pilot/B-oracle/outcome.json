@@ -1,0 +1,158 @@
+{
+  "arm": "B-oracle",
+  "best_validation_action_loss": 0.572397799231112,
+  "checkpoint_sha256": "cdf2ebb37156fa1f93fcf1a4e9647ea9b5d933f433f8fa8f47983dce3310de91",
+  "config_sha256": "3d2771bc1fa5fe69fa82fd322c71fddb3b4d32c3fd3d9972ffa945500cebdc5b",
+  "epochs": 5,
+  "history": [
+    {
+      "data_crop_trace_sha256": "4b4e168c62097ca42c3f3f0179499f351b283eeb7b05bf84bfe03dc31a897add",
+      "elapsed_seconds": 32.83594469700006,
+      "empty_aux_batches": 12,
+      "epoch": 1,
+      "train": {
+        "act": 1.2382155244704336,
+        "aux": 0.9931794967560563,
+        "box": 0.935845055966638,
+        "iou": 0.12285798872784251,
+        "reg": 7.435408880934119,
+        "state": 0.11207921474124305,
+        "zstd": 0.7060365786310285
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 652,
+      "validation": {
+        "act": 1.017025975510478,
+        "aux": 0.5063209101790562,
+        "iou": 0.22811415046453476,
+        "reg": 11.214755982160568,
+        "state": 0.12228402937762439,
+        "zstd": 0.8287125043570995
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "0bf528f276e13631f50f391b973bbfcf6f5275ff9467727355eb4b4e7f4b9096",
+      "elapsed_seconds": 32.548478673999966,
+      "empty_aux_batches": 16,
+      "epoch": 2,
+      "train": {
+        "act": 0.7920330793131143,
+        "aux": 0.7885981006984366,
+        "box": 0.7456772773293778,
+        "iou": 0.24755094753662313,
+        "reg": 4.911384031176567,
+        "state": 0.05152281893242616,
+        "zstd": 0.850732339778915
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 643,
+      "validation": {
+        "act": 0.7054655998945236,
+        "aux": 0.47936595795908943,
+        "iou": 0.25409624562598765,
+        "reg": 5.874430567026138,
+        "state": 0.05296624591574073,
+        "zstd": 0.8938975967466831
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "d519d1d1fba5fcde3bc372fd387d7e967184e73159ce52131a9af5f4aa56b96d",
+      "elapsed_seconds": 32.429198892000045,
+      "empty_aux_batches": 28,
+      "epoch": 3,
+      "train": {
+        "act": 0.6827389805112034,
+        "aux": 0.6862188147279085,
+        "box": 0.6545508126728237,
+        "iou": 0.28942612079724206,
+        "reg": 4.2617146437987685,
+        "state": 0.0413039001650759,
+        "zstd": 0.8804258310701698
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 613,
+      "validation": {
+        "act": 0.6360139306634665,
+        "aux": 0.4424107401864603,
+        "iou": 0.30998933454975486,
+        "reg": 5.813408583402634,
+        "state": 0.042809288832359016,
+        "zstd": 0.9180186577141285
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "0f32fca333b9e2e011d26a303cc76874ad3b4f04d247180cffbf7db991430a8b",
+      "elapsed_seconds": 33.67316034599992,
+      "empty_aux_batches": 24,
+      "epoch": 4,
+      "train": {
+        "act": 0.6318010410759598,
+        "aux": 0.6451292686724628,
+        "box": 0.6190883472445421,
+        "iou": 0.3412508089924425,
+        "reg": 3.8750319331884384,
+        "state": 0.034747157798847184,
+        "zstd": 0.8981951691675931
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 674,
+      "validation": {
+        "act": 0.6370221264660358,
+        "aux": 0.4213098426407669,
+        "iou": 0.32690618792548776,
+        "reg": 5.875817164778709,
+        "state": 0.035565018246416,
+        "zstd": 0.8836531583219767
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "elapsed_seconds": 32.911803461999966,
+      "empty_aux_batches": 18,
+      "epoch": 5,
+      "train": {
+        "act": 0.6005061130272225,
+        "aux": 0.6525586405223294,
+        "box": 0.6277714733732864,
+        "iou": 0.3557777552729189,
+        "reg": 3.679215651936829,
+        "state": 0.030962400924181566,
+        "zstd": 0.9077751776203513
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 663,
+      "validation": {
+        "act": 0.572397799231112,
+        "aux": 0.39728034831932746,
+        "iou": 0.35633631027303636,
+        "reg": 4.345666274428368,
+        "state": 0.022617908369284123,
+        "zstd": 0.9159588497132063
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  ],
+  "host_memory_peak": "unavailable",
+  "initial_shared_state_sha256": "936e254eb4eab055d1e5605af9c3b00f009374c9ce6c739e5153bd53f5f26504",
+  "native_policy_has_auxiliary_inputs": false,
+  "optimizer_updates": 1280,
+  "status": "passed",
+  "strict_policy_reload": "passed",
+  "synthetic": false,
+  "training_peak_allocated_gpu_bytes": 7497596928,
+  "training_peak_reserved_gpu_bytes": 7629438976
+}

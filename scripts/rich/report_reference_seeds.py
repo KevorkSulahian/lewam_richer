@@ -12,6 +12,8 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256
 def main():
     base=ROOT/"experiments/rich_supervision"
     batch=base/"evidence/modal/p-three-seeds-20261019-v1/seed_comparison"
+    pairing_path=batch.parent/"pairing_audit.json"
+    assert json.loads(pairing_path.read_text())["status"]=="passed"
     initial={"authors":base/"evidence/modal/authors-tc-seed42-20261019-v2/author_eval/outcome.json",
              "ours":base/"evidence/modal/seed42-20261019-eval-v2/baseline_eval/outcome.json"}
     source=[];results={model:{} for model in initial}
@@ -100,6 +102,7 @@ Do not attribute the gap to a specific cause without further evidence.
 ## Evidence and inference
 
 - [Machine-readable results](evidence/modal/p-three-seeds-20261019-v1/three_seed_results.json).
+- [Post-run sampler/configuration pairing audit](evidence/modal/p-three-seeds-20261019-v1/pairing_audit.json).
 - [Four new native evaluations](evidence/modal/p-three-seeds-20261019-v1/seed_comparison/summary.json).
 - [Seed-42 comparison and inference videos](INFERENCE_COMPARISON.md).
 - [Pinned release](https://huggingface.co/LeWAM/lewam-toolhang-tc/tree/2bbc3ab88e3ce5cec0e2479735ec24fedf130853).
@@ -110,7 +113,7 @@ Original inference videos remain on `lewam-rich-supervision-storage` under each 
 '''
     target=base/"THREE_SEED_REFERENCE.md";target.write_text(report)
     atomic_json(batch.parent/"reference_report_build.json",{"renderer_sha256":file_sha256(Path(__file__)),
-        "source_outcomes":{str(p.relative_to(base)):file_sha256(p) for p in source},
+        "source_outcomes":{str(p.relative_to(base)):file_sha256(p) for p in source},"pairing_audit_sha256":file_sha256(pairing_path),
         "results_sha256":file_sha256(batch.parent/"three_seed_results.json"),"figure_sha256":file_sha256(image),"report_sha256":file_sha256(target)})
     print(json.dumps(summary,indent=2))
 

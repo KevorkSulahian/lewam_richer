@@ -1,0 +1,36 @@
+{
+  "arm": "A",
+  "auxiliary_parameters": 0,
+  "auxiliary_weight": 0.0,
+  "batch_size": 64,
+  "config_sha256": "6e4e305dd6ad93235f7864706de68cceb915f9ba8b3ad4c665818d1f1e751bca",
+  "crop_bank_sha256": "e8162e7d139c8254ff078990591363d7a6f2df00c5f32d4ad2eab51d13358b2f",
+  "data_manifest_sha256": "94a3a0ed3540c8c4ae7075a9e4d9e8e4b31517edda89ae7e5cda033bae3b2b32",
+  "epochs": 5,
+  "extension_source_sha256": "5270a19c57b4c0604d41fcace1246b35c8844aa03781b4567ba47f9ab9fcd3ab",
+  "fit_partition": "train",
+  "initial_shared_state_sha256": "936e254eb4eab055d1e5605af9c3b00f009374c9ce6c739e5153bd53f5f26504",
+  "learning_rate": 0.0001,
+  "precision": "fp32",
+  "protocol": "Q",
+  "runtime": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA L40S",
+    "torch": "2.8.0+cu128"
+  },
+  "schema_version": 1,
+  "seed": 7,
+  "seeds": {
+    "auxiliary_initialization": 9007,
+    "base_noise": "stable_seed(7, epoch, batch, train-flow-dropout)",
+    "crop_bank": 20261018,
+    "pilot_policy": 70007,
+    "shared_initialization": 7,
+    "validation_noise": "stable_seed(7, 0, batch, validation-flow)"
+  },
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
+  "steps_per_epoch": 256,
+  "train_script_sha256": "122be83ac40d79cebfaa6b7b4b72ba9d83822eeab87bd03d230e35b9a8c26c9e",
+  "validation_batches": 32
+}

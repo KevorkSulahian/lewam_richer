@@ -157,6 +157,7 @@ def main():
             if diagnostic_step>=15:raise ValueError("Grounding coverage too sparse for calibration")
         if weight<=0:raise ValueError("No calibrated auxiliary coefficient")
         model.load_state_dict(initial_state,strict=True)
+        del base,aux  # Free diagnostic activations before the first training forward.
     captured.clear();del initial_state
     checkpoint=args.storage/"checkpoints"/args.run_name
     checkpoint.mkdir(parents=True,exist_ok=args.resume)

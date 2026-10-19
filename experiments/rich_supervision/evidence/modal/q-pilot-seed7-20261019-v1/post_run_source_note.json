@@ -1,0 +1,7 @@
+{
+  "change": "Future runs explicitly release the calibration graph before their first training forward. No completed pilot fit or result was repeated or rewritten.",
+  "current_train_script_sha256": "ad774fbe3962a3b30fb61396b0eebb0a6594e802b8610f614e071669b541a99c",
+  "evidence_source": "source/scripts/rich/train_q.py is the immutable executed training source",
+  "executed_train_script_sha256": "122be83ac40d79cebfaa6b7b4b72ba9d83822eeab87bd03d230e35b9a8c26c9e",
+  "validation": "Python compilation passed; no new GPU memory measurement claimed."
+}

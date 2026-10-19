@@ -133,10 +133,12 @@ def main():
     rel=evidence.relative_to(exp)
     report=f'''# Q seed-7 pilot: vanilla and tool-box supervision
 
-Both matched short fits completed **1,280 updates** (five epochs × 256 batches × 64 examples).
+Both matched short fits completed **1,280 updates** (five epochs × 256 batches; 64 examples per batch).
 A scored **{outcomes[0]['validation_successes']}/20** and B-oracle **{outcomes[1]['validation_successes']}/20**
 on the same twenty validation initializations, policy seed 70007. **The 50 test episodes were not evaluated.**
 These are engineering diagnostics after short training, not a final estimate of richer supervision's benefit.
+The completed P model received 160,320 updates over 120 epochs; each Q pilot receives only
+1,280 updates (about 0.8% of P's update count), with a different training/evaluation split.
 
 ![Learning curves, grounding check and actual native validation](figures/q_pilot_results.png)
 
@@ -145,6 +147,8 @@ These are engineering diagnostics after short training, not a final estimate of 
 {chr(10).join(table)}
 
 *PyTorch allocator peak, including strict checkpoint reload; not host memory or total GPU process usage.
+B-oracle retained its calibration graph through the first training forward, so this peak is not
+a controlled steady-state memory comparison. The executed source snapshot is authoritative.
 The best epoch is selected by validation action loss. Training and validation action loss use
 the original native LeWAM objective; comparisons with P's full-length fit are not controlled.
 Both models start fresh from an identical shared state, rather than fine-tuning P or the authors' release.
@@ -155,14 +159,15 @@ Both models start fresh from an identical shared state, rather than fine-tuning 
 - Original native model and base objective unchanged. A never loads annotations. B-oracle adds a training-only head on the final image latent; the head is absent from deployed inference.
 - The discarded eight-frame fit reduced mean auxiliary loss from {overfit['initial_loss']:.4f} to {overfit['final_loss']:.4f}; its weights were discarded before either arm.
 - Auxiliary coefficient {calibration['auxiliary_weight']:.6g}; calibrated encoder-gradient ratio {calibration['realized_ratio']:.4f} on one fixed training batch (target 0.1). This is an initialization diagnostic, not a claim of constant gradient balance during training.
-- B-oracle saw {sum(r["valid_training_boxes"] for r in histories[1]):,} retained labeled targets across the training updates; {sum(r["empty_aux_batches"] for r in histories[1])} training batches had no retained box. Validation IoU is weighted by valid labeled targets and is not a policy success metric.
+- B-oracle saw {sum(r["valid_training_boxes"] for r in histories[1]):,} retained labeled targets across the training updates; {sum(r["empty_aux_batches"] for r in histories[1])} training batches had no retained box. Validation IoU is weighted by valid labeled targets and is not a policy success metric. It uses {histories[1][-1]["validation_boxes"]} retained labeled rows in the fixed 2,048-row validation subset, rather than all 300 cached validation labels. Training target counts include repeated presentations across epochs.
 - Strict native reload succeeded for both selected checkpoints, followed by actual simulator rollouts and all forty native videos. No boxes, simulator state, teacher or goal image is a deployed policy input.
 
 Box targets are privileged simulator geometry, validated against restored scene images.
 They are **not human-reviewed gold annotations**; core annotated-B gates remain pending.
 The Q pilot is a separate protocol from the P full-pool reference. One short training seed and
 twenty validation episodes cannot establish a generalization gain or a negative result for longer training.
-All outcomes, including failures, are retained. No valid failed rollouts were retried.
+The runtime emitted cuBLAS and memory-efficient-attention nondeterminism warnings: matched initial states, crop traces and
+scoped random seeds do not establish bitwise GPU replay. All outcomes, including failures, are retained. No valid failed rollouts were retried.
 
 ## Watch the inference
 
@@ -199,6 +204,7 @@ and the final four-arm study remain pending. A later test unlock requires a date
         "split_sha256":configs[0]["split_sha256"],"statistics_sha256":configs[0]["statistics_sha256"],"viewer":str(out),"selected_indices":[r["index"] for r in samples[:2]],
         "outcomes_sha256":file_sha256(evidence/"summary.json"),"renderer_sha256":file_sha256(Path(__file__)),
         "viewer_template_sha256":file_sha256(Path(__file__).with_name("pilot_viewer.html")),
+        "viewer_files":{name:file_sha256(out/name) for name in ("index.html","data.js","data.json")},
         "report_sha256":file_sha256(report_path),"figures":{p.name:{"sha256":file_sha256(p),"bytes":p.stat().st_size} for p in [figure,*animated]}}
     atomic_json(evidence.parent/"pilot_report_build.json",build);atomic_json(out/"manifest.json",build)
     if args.upload:
