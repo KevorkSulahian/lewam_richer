@@ -3,6 +3,7 @@
 **Current part:** Initial P baseline completed: 120 epochs and 50 native control episodes.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
+**Released author TC checkpoint:** evaluated on the same seed-42 starts; **33/50 (66%)**. See the [paired inference report](INFERENCE_COMPARISON.md).
 **Teacher inference and rich-supervision training:** not run.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
@@ -49,6 +50,7 @@ historical records, not current blockers.
 | RAM and VRAM | CUDA peaks recorded; procfs RAM proxy inconsistent, actual host peak unavailable |
 | Full P baseline | 120 epochs in 12.28 h; best val action loss 0.28403 at epoch 113 |
 | Full native TC evaluation | 39/50 successes (78%); recovery completed in 14.08 min |
+| Released author TC inference | 33/50 (66%) on matched seed-42 starts; identical saved model configuration; 50 additional videos |
 | Shutdown | Training and evaluation workers stopped; checkpoint/result artifacts persist |
 
 The two rollouts validate execution only. Sixteen updates do not train a
@@ -86,7 +88,8 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 2. Export benchmark-specific annotation queues, import labels, and obtain human
    quality review before gold claims or grounding training.
 3. Run the gated grounding A/B pilot and teacher diagnostics. Optional additional
-   P evaluation/training seeds are separate expansions; none has been launched.
+   P evaluation/training seeds are separate expansions. The released authors' TC
+   checkpoint has been evaluated once at seed 42; evaluation seeds 0 and 1 remain pending.
 
 The [final visual report](BASELINE_REPORT.md) contains learning curves, the native
 success count, checkpoint hashes, source/command evidence, and limitations.

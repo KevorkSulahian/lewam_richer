@@ -8,6 +8,7 @@ reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are
 - [Bootstrap results and limitations](BOOTSTRAP_REPORT.md)
 - [Visual throughput report and measured baseline budget](THROUGHPUT_REPORT.md)
 - [Full baseline learning curves and results](BASELINE_REPORT.md)
+- [Released TC checkpoint comparison and inference videos](INFERENCE_COMPARISON.md)
 - [Completed baseline run](BASELINE_RUN.md)
 - [Full baseline manifest](baseline_P_manifest.json)
 - [Modal commands and resource limits](MODAL_RUNTIME.md)

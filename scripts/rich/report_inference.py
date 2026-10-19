@@ -39,6 +39,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--upload", action="store_true")
     args = parser.parse_args()
+    args.author_run = args.author_run.resolve()
     author_root = args.author_run / "author_eval"
     authors = json.loads((author_root / "outcome.json").read_text())
     ours = json.loads(OUR_OUTCOME.read_text())
@@ -56,10 +57,26 @@ def main():
     assert len(selection["episodes"]) == 50 and selection["starts"] == [0] * 50
     assert len(set(selection["episodes"])) == 50
     assert release["config_differences"] == {}, "Review config differences before claiming a matched configuration"
+    # Cross-check the draw independently against the pre-training data inventory.
+    import numpy as np
+    inventory_path = EXPERIMENT / "evidence/modal/bootstrap-20261018-v2/prepare/dataset_inspection.json"
+    inventory = json.loads(inventory_path.read_text())
+    original_episodes = sorted(inventory["episodes"], key=lambda row: row["offset"])
+    picked = np.sort(np.random.default_rng(42).choice(len(original_episodes), 50, replace=False))
+    expected = [original_episodes[int(i)] for i in picked]
+    assert selection["episodes"] == [row["ep_idx"] for row in expected]
+    assert selection["goal_offsets"] == [row["length"] - 1 for row in expected]
+    assert selection["budgets"] == [2 * (row["length"] - 1) for row in expected]
+    atomic_json(args.author_run / "pairing_validation.json", {"status": "passed", "seed": 42,
+        "episodes": 50, "source_inventory_sha256": file_sha256(inventory_path),
+        "selection_sha256": file_sha256(author_root / "episode_selection.json"),
+        "validation": "Independent reconstruction from the pre-training 200-episode inventory matches the pinned sampler draw and budgets"})
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
     figures = EXPERIMENT / "figures"
-    vremote = __import__("modal").Volume.from_name(VOLUME)
+    figures.mkdir(parents=True, exist_ok=True)
+    import modal
+    vremote = modal.Volume.from_name(VOLUME)
     video_receipts = {}
 
     def download(item):
@@ -106,7 +123,6 @@ def main():
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    import numpy as np
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11,
                          "axes.spines.top": False, "axes.spines.right": False})
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), layout="constrained", gridspec_kw={"width_ratios": [1.25, 1]})
@@ -114,7 +130,8 @@ def main():
     values = [100 * authors["success_rate"], 100 * ours["success_rate"]]
     axis.barh([1, 0], values, height=.5, color=["#b45309", "#2563eb"])
     for y, value, result in zip([1, 0], values, [authors, ours]):
-        axis.text(value + 1, y, f"{value:.0f}% ({result['successes']}/50)", va="center", fontsize=11)
+        axis.text(value + 1, y, f"{value:.0f}% ({result['successes']}/50)", va="center", fontsize=11,
+                  bbox={"facecolor": "white", "edgecolor": "none", "alpha": .95, "pad": 1})
     axis.axvspan(76.5, 83.5, color="#64748b", alpha=.10)
     axis.axvline(80, color="#475569", linestyle="--", linewidth=1.2)
     axis.set(yticks=[1, 0], yticklabels=["Released authors' TC", "Our vanilla TC"], xlim=(0, 115),
@@ -167,8 +184,8 @@ def main():
     animated = []
     for row in samples[:2]:
         dest = figures / f"inference_pair_{row['index']}.gif"
-        left_label = "Authors: " + ("success" if row["authors"] else "failure")
-        right_label = "Ours: " + ("success" if row["ours"] else "failure")
+        left_label = "Authors | " + ("success" if row["authors"] else "failure")
+        right_label = "Ours | " + ("success" if row["ours"] else "failure")
         filters = (f"[0:v]setpts=PTS/8,fps=4,scale=180:180,pad=180:204:0:24:color=white,drawtext=text='{left_label}':x=6:y=4:fontsize=13:fontcolor=black[a];"
                    f"[1:v]setpts=PTS/8,fps=4,scale=180:180,pad=180:204:0:24:color=white,drawtext=text='{right_label}':x=6:y=4:fontsize=13:fontcolor=black[b];"
                    "[a][b]hstack=shortest=1,split[x][y];[x]palettegen=max_colors=80[p];[y][p]paletteuse=dither=bayer")
@@ -195,10 +212,16 @@ native task success predicate, per-episode budgets, L40S GPU, and 96 GiB host RA
 Their saved model configurations, including action normalization, are identical.
 The weights are distinct. One evaluation seed does not establish superiority or equivalence.
 These are evaluations on the released episode pool, not an episode-held-out generalization test.
+The released checkpoint scored {(authors['success_rate']*100-80):+.0f} percentage points relative to the paper's
+80% three-seed mean in this runtime. We have not established the cause of that difference.
+Both local evaluations use robosuite 1.5.1; the dataset metadata names 1.4.1.
+The matched local comparison is valid for this runtime, but it does not establish exact reproduction
+of the authors' environment or paper result. The authors' evaluation command took
+{authors['elapsed_seconds']/60:.2f} minutes, including simulation and video export.
 
 ## Watch actual policy inference
 
-The local [inference viewer](../../../artifacts/inference_comparison/index.html) contains all **100 rollouts**,
+The [local inference viewer](http://127.0.0.1:4173/) contains all **100 rollouts**,
 with paired playback, seeking, episode selection and outcome filters. Serve the artifact directory
 over HTTP with `python -m http.server 4173 --bind 127.0.0.1 --directory /home/hero/lewam_richer/artifacts/inference_comparison`.
 Persistent copy: Modal Volume `{VOLUME}`, `/artifacts/inference_comparison/{args.author_run.name}/`.
@@ -208,11 +231,12 @@ Each inference cycle uses two scene observations → shared ResNet-18 encoder �
 (eight integration steps) → ten-action chunk → execute five actions → observe again.
 The TC policy receives **no goal image**. Native videos also show dataset and goal reference panels;
 the viewer defaults to the cropped agent camera to avoid confusing those references with policy inputs.
+This evaluation executes the policy directly; it does not use the goal-reaching planner.
 Video timestamps and evaluation wall time are not model-only inference latency measurements.
 
 """
     for row, path in zip(samples[:2], animated):
-        report += f"### {row['group']}: episode {row['episode']}\n\nAuthors on the left; ours on the right. **8× recorded video playback**; no interpolation.\n\n![Paired inference]({path.relative_to(EXPERIMENT)})\n\n"
+        report += f"### {row['group']}: episode {row['episode']}\n\nAuthors on the left; ours on the right. **8× recorded video playback**; no interpolation. The preview stops at the shorter recording; full videos are in the viewer.\n\n![Paired inference]({path.relative_to(EXPERIMENT)})\n\n"
     report += "## Deterministically selected examples\n\nThe first evaluation index in each nonempty outcome group is shown below. These are illustrative examples; the success rates use all 50 episodes.\n\n"
     for case, row in enumerate(samples):
         report += f"![{row['group']}: episode {row['episode']}](figures/inference_case_{case}.png)\n\n"
@@ -243,11 +267,29 @@ Compare richer supervision against a matched vanilla arm on the same frozen held
     atomic_json(out / "manifest.json", build)
     if args.upload:
         destination = f"/artifacts/inference_comparison/{args.author_run.name}"
+        # Do not re-upload identical video bytes on a prose or styling revision.
+        # Trust the previous hash only when the file also exists on the Volume.
+        try:
+            previous = json.loads(b"".join(vremote.read_file(destination + "/manifest.json")))
+            present = {entry.path for entry in vremote.iterdir(destination)}
+        except FileNotFoundError:
+            previous, present = {}, set()
+        skipped, uploaded = 0, 0
         with vremote.batch_upload(force=True) as batch:
             for path in out.rglob("*"):
-                if path.is_file() and (path.suffix in {".html", ".js", ".json"} or "agent" in path.relative_to(out).parts):
-                    batch.put_file(path, f"{destination}/{path.relative_to(out)}")
-        print("Uploaded persistent viewer", destination)
+                relative = path.relative_to(out)
+                if not path.is_file() or not (path.suffix in {".html", ".js", ".json"} or "agent" in relative.parts):
+                    continue
+                remote = f"{destination}/{relative}"
+                if relative.parts[0] == "agent":
+                    key = f"{relative.parts[1]}/{path.stem.removeprefix('env_')}"
+                    prior = previous.get("videos", {}).get(key, {}).get("agent_sha256")
+                    if remote.lstrip("/") in present and prior == file_sha256(path):
+                        skipped += 1
+                        continue
+                batch.put_file(path, remote)
+                uploaded += 1
+        print(f"Uploaded persistent viewer {destination}; {uploaded} files updated, {skipped} identical videos reused")
     print(json.dumps({"report": str(report_path), "viewer": str(out / "index.html"), "paired_counts": counts,
                       "authors_successes": authors["successes"], "our_successes": ours["successes"]}, indent=2))
 

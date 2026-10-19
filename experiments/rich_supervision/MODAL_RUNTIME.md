@@ -181,3 +181,35 @@ Do not submit a duplicate recovery to check status. The active attempt is
 Recovery `seed42-20261019-eval-v2` completed successfully: 39/50 successes (78%),
 844.87 seconds command time, with the original checkpoint hash unchanged.
 Its worker has shut down. See [BASELINE_REPORT.md](BASELINE_REPORT.md).
+
+## Released TC checkpoint inference
+
+The separate `LeWAM/lewam-toolhang-tc` model is available. The organization
+listing supersedes the older reproduction guide's GR-only checkpoint list.
+`modal_checkpoint_eval.py` pins revision `2bbc3ab88e3ce5cec0e2479735ec24fedf130853`,
+checks the published weights hash, strictly loads the model, verifies the same
+dataset/evaluator, and evaluates seed 42 with the original 50-episode TC command.
+It performs no training. Its L40S/96 GiB/8 CPU worker has a 45-minute function
+cap, a 35-minute evaluation limit, zero retries and no idle allocation.
+
+Run `authors-tc-seed42-20261019-v2` completed **33/50 (66%)** in **791.15 seconds**
+of evaluation command time. The first launch failed before inference because
+an imported launcher file was not mounted; that call was cancelled and the
+explicit dependency mount fixed in V2. These are not repeated valid evaluations.
+The completed GPU worker has stopped.
+
+The [comparison report](INFERENCE_COMPARISON.md) includes matched outcomes,
+research figures, deterministic success/failure examples and animated previews.
+To regenerate its viewer and retrieve the 100 native videos:
+
+```bash
+/home/hero/RLM_test/.venv/bin/python scripts/rich/report_inference.py \
+  --author-run experiments/rich_supervision/evidence/modal/authors-tc-seed42-20261019-v2 \
+  --output /home/hero/lewam_richer/artifacts/inference_comparison --upload
+```
+
+`--upload` stores the viewer and cropped agent-camera clips on this project's
+Volume under `/artifacts/inference_comparison/authors-tc-seed42-20261019-v2/`.
+The original native videos remain under `/eval/lewam_policy/` for each checkpoint.
+The local viewer is served at `http://127.0.0.1:4173/`. Additional evaluation seeds
+0 and 1 and the richer-supervision study have not been launched.

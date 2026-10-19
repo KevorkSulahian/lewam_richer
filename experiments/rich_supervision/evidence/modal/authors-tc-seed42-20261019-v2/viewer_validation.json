@@ -1,0 +1,73 @@
+{
+  "browser": "Chrome for Testing 153",
+  "checked_at": "2026-10-19T13:43:42.659Z",
+  "data_js_sha256": "e88434648f63799f36bb66632e071fb0dd466aca27fa493e1c1466f39f1c8a14",
+  "existing_project_tests": {
+    "command": ".venv/bin/python -m pytest tests/rich_supervision -q",
+    "passed": 66
+  },
+  "filters": [
+    {
+      "count": 25,
+      "empty": false,
+      "expected": 25,
+      "group": "Both succeed"
+    },
+    {
+      "count": 8,
+      "empty": false,
+      "expected": 8,
+      "group": "Authors only"
+    },
+    {
+      "count": 14,
+      "empty": false,
+      "expected": 14,
+      "group": "Ours only"
+    },
+    {
+      "count": 3,
+      "empty": false,
+      "expected": 3,
+      "group": "Both fail"
+    },
+    {
+      "count": 50,
+      "empty": false,
+      "expected": 50,
+      "group": "All episodes"
+    }
+  ],
+  "initial": {
+    "authors": "66% \u00b7 33/50",
+    "ours": "78% \u00b7 39/50",
+    "rows": 50,
+    "videoWidths": [
+      224,
+      224
+    ]
+  },
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "playback": {
+    "authors": 1.402556,
+    "error": "",
+    "ours": 1.402435
+  },
+  "screenshots": {
+    "viewer_desktop.png": "26de6d3a90df39c0616aef5c63a6e9ed5fc42c06d7b45568fd1db02fdd57089e",
+    "viewer_mobile.png": "c39acb7f37f849502097004929ba6312aab2bcf179e988e36d2d37b66aee2707"
+  },
+  "seek": [
+    10,
+    10
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4173/",
+  "viewer_sha256": "999ac3e574d4d5fe2e398d39a3b846a58de745809c87858942f3dbedcc852c2c",
+  "visual_inspection": "Desktop, mobile, all four contact sheets, the comparison figure and both animated previews reviewed; no clipping or unreadable labels observed"
+}

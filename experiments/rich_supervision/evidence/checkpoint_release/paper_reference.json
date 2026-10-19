@@ -1,0 +1,18 @@
+{
+  "source_url": "https://arxiv.org/html/2610.12818v1#Sx3.SS6",
+  "paper_id": "2610.12818v1",
+  "table": 11,
+  "method": "LeWAM",
+  "task": "ToolHang",
+  "protocol": "task_completion",
+  "success_mean_percent": 80.0,
+  "success_sd_percentage_points": 3.5,
+  "evaluation_seeds": [
+    42,
+    0,
+    1
+  ],
+  "episodes_per_evaluation_seed": 50,
+  "seed_ids_source": "https://github.com/MinghaoFu/lewam/blob/f57659fb26858082975794d37a8f3d380ddc1fa7/docs/REPRODUCE.md",
+  "classification": "reported_in_paper_not_measured_here"
+}
