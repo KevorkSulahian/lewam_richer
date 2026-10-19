@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "initial_P_baseline_completed",
+  "status": "P_three_seed_evaluation_running_Q_pipeline_verified",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -50,7 +50,28 @@
     "batch_size": 64,
     "primary_contrast": "D_minus_A",
     "auxiliary_weights": null,
-    "experiment_locked": false
+    "experiment_locked": false,
+    "preparation_status": "frozen_and_verified",
+    "preparation_run_id": "q-prepare-20261019-v4",
+    "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+    "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
+    "pilot": {
+      "status": "ready_pending_reference_GPU_shutdown",
+      "arms": [
+        "A",
+        "B-oracle"
+      ],
+      "seed": 7,
+      "epochs_per_arm": 5,
+      "training_batches_per_epoch": 256,
+      "batch_size": 64,
+      "validation_rollouts_per_arm": 20,
+      "policy_seed": 70007,
+      "label_source": "simulator_geometry_not_human_gold",
+      "test_evaluated": false,
+      "human_gold_gate": "pending",
+      "scope": "NEXT_STAGE_EXECUTION.md"
+    }
   },
   "runtime": {
     "provider": "modal",
@@ -66,7 +87,7 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": true,
-    "launch_status": "baseline_complete_workers_stopped",
+    "launch_status": "P_three_seed_reference_running_Q_CPU_preparation_completed",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
@@ -87,17 +108,26 @@
     "evaluation_success_rate": 0.78,
     "evaluation_successes": 39,
     "evaluation_episodes": 50,
-    "baseline_gate_G1": "passed_initial_seed42_reference"
+    "baseline_gate_G1": "passed_initial_seed42_reference",
+    "reference_app_id": "ap-ZNo3zwTriTIc6Fpgp9GWwh"
   },
   "budget": {
     "paid_inference": false,
     "cloud_jobs": true,
-    "cloud_scope": "User authorized one full P seed-42 baseline plus initial 50-episode evaluation on a single L4; four-arm study not launched",
+    "cloud_scope": "Existing completed P baseline plus authorized remaining P seed-0/1 evaluations, frozen Q pipeline and one bounded matched seed-7 A/B-oracle pilot; final four-arm study not launched",
     "pilot_max_fits": 6,
     "pilot_max_epochs": 10,
     "pilot_max_rollouts": 120,
     "baseline_resource_forecast": "evidence/modal/profile-20261018-v3/resource_forecast.json",
     "baseline_central_worker_hours": 15.71031809507241,
-    "baseline_central_requested_compute_usd": 19.537100217942527
+    "baseline_central_requested_compute_usd": 19.537100217942527,
+    "active_next_stage": {
+      "requested_compute_reservation_usd": 15,
+      "not_invoice_or_storage_cap": true,
+      "pilot_max_main_fits": 2,
+      "discarded_overfit_updates": 128,
+      "pilot_function_timeout_seconds": 5400,
+      "GPU_overlap_allowed": false
+    }
   }
 }

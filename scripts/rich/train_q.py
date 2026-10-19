@@ -188,6 +188,7 @@ def main():
         if head:head.load_state_dict(state["head"],strict=True)
         optimizer.load_state_dict(state["optimizer"]);scheduler.load_state_dict(state["scheduler"]);restore_rng(state["rng"])
         start_epoch=state["epoch"]+1;best=state["best_validation_action_loss"];history=state["history"]
+    torch.cuda.reset_peak_memory_stats()
     for epoch in range(start_epoch,args.epochs):
         tick=time.monotonic();model.train()
         if head:head.train()
@@ -245,7 +246,9 @@ def main():
     result={"status":"passed","synthetic":False,"arm":args.arm,"initial_shared_state_sha256":initial_hash,
         "best_validation_action_loss":best,"epochs":len(history),"optimizer_updates":sum(r["train_examples"]//64 for r in history),
         "checkpoint_sha256":file_sha256(checkpoint/"lewam_best.pt"),"strict_policy_reload":"passed",
-        "native_policy_has_auxiliary_inputs":False,"history":history,"config_sha256":config_hash}
+        "native_policy_has_auxiliary_inputs":False,"history":history,"config_sha256":config_hash,
+        "training_peak_allocated_gpu_bytes":torch.cuda.max_memory_allocated(),
+        "training_peak_reserved_gpu_bytes":torch.cuda.max_memory_reserved(),"host_memory_peak":"unavailable"}
     atomic_json(out/"outcome.json",result)
     print(json.dumps(result,indent=2))
 

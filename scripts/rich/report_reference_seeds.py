@@ -59,6 +59,8 @@ def main():
     axes[1].bar(["42","0","1"],[r["delta_percentage_points"] for r in summary["paired"]],color="#2563eb")
     axes[1].axhline(0,color="#475569",linewidth=1)
     axes[1].set(xlabel="Evaluation seed",ylabel="Ours minus released checkpoint (pp)",title="Paired differences in this runtime")
+    deltas=[r["delta_percentage_points"] for r in summary["paired"]]
+    axes[1].set_ylim(min(-2,min(deltas)-4),max(4,max(deltas)+5))
     for i,row in enumerate(summary["paired"]):axes[1].text(i,row["delta_percentage_points"]+.5,f"{row['delta_percentage_points']:+.0f}",ha="center")
     fig.suptitle("P reference · two fixed vanilla checkpoints · three evaluation seeds",fontsize=15)
     fig.supxlabel("Shared released episode pool. Evaluation draws may overlap; this does not measure training-seed robustness or held-out Q performance.",fontsize=9)

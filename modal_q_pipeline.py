@@ -101,6 +101,9 @@ def pilot(run_id:str,q_run_id:str):
             texts=list(native_dir.glob("*_results.txt"))
             if len(texts)!=1:raise ValueError("Native pilot results missing")
             flags=episode_successes(texts[0].read_text(),expected_count=20)
+            videos={p.name:{"sha256":file_sha256(p),"bytes":p.stat().st_size} for p in native_dir.glob("*.mp4")}
+            if len(videos)!=20:raise ValueError("Incomplete pilot video export")
+            atomic_json(stage/"video_manifest.json",videos)
             shutil.copyfile(texts[0],stage/"native_validation_results.txt")
             checkpoint=STORAGE/"checkpoints"/name
             hashes={p.name:{"sha256":file_sha256(p),"bytes":p.stat().st_size} for p in checkpoint.glob("*.pt")}

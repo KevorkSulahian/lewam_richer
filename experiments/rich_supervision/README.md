@@ -52,10 +52,11 @@ Source history and the earlier import snapshot are documented in
 [upstream_audit.md](upstream_audit.md).
 
 `protocol.json` records the verified dataset revision/hash and completed
-bootstrap. Q splits and auxiliary weights remain draft. Teacher configuration
-availability does not establish successful image inference. Human-reviewed
-labels, teacher diagnostics, the full baseline, Q split/crop plumbing, and
-rich-supervision model implementation remain separate steps.
+bootstrap. The Q split, training-only statistics, crop plumbing and simulator tool-box cache are frozen and validated.
+The seed-7 A/B-oracle training and inference path is implemented; its first GPU pilot follows
+the remaining P reference evaluations. Teacher configuration availability does not establish
+successful image inference. Human-reviewed labels, teacher diagnostics, full-length Q training
+and the final four-arm study remain pending.
 
 Synthetic test receipts are marked explicitly and never count as real-data or
 rollout evidence. The completed Modal receipts use real benchmark data.
