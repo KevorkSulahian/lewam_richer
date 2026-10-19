@@ -1,6 +1,8 @@
 # Implementation status
 
-**Current part:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
+**Current work:** fine-tuning two copies of our completed P checkpoint, ordinary versus tool supervision. The unchanged model is being evaluated on the fixed 20 comparison starts; see [the frozen run scope](FINE_TUNING_RUN.md).
+
+**Previous milestone:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
 **Released author TC checkpoint:** evaluated on the same seed-42 starts; **33/50 (66%)**. See the [paired inference report](INFERENCE_COMPARISON.md).

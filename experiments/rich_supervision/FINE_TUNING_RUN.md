@@ -57,3 +57,16 @@ charges, storage and egress are not measured. RLM files, volumes and ledgers rem
 This authorization does not launch a new from-scratch Q fit, four-arm study,
 teacher workload, or further hyperparameter search. Finish the bounded comparison,
 report its actual outcomes and stop the worker.
+
+## Launch evidence
+
+CPU validation `ft-checks-20261019-v1`: twelve tests passed; strict pretrained
+loading and real-data disabled-auxiliary gradient equality passed. Source state
+hash differs from the fresh pilot's state; the source checkpoint is actually loaded.
+
+GPU run `ft-from-P-seed7-20261019-v1` started on Modal after the CPU gate.
+App `ap-fl9ofg2IA7fylESVwhmRF0`, call `fc-01M5AQEDYKZKEHSR6H7Y3MNEDN`.
+Source and call receipts are under `evidence/modal/ft-from-P-seed7-20261019-v1/`.
+Persistent results: `lewam-rich-supervision-storage`,
+`/results/rich_supervision/modal/ft-from-P-seed7-20261019-v1/fine_tuning/`.
+No result is claimed by this launch record.

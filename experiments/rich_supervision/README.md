@@ -1,6 +1,6 @@
 # Rich-supervision experiment workspace
 
-**New active work:** fine-tuning two copies of the completed P checkpoint, ordinary versus extra tool supervision. CPU readiness checks passed: twelve Modal tests and a real-data check of the actual pretrained weights.
+**New active work:** fine-tuning two copies of the completed P checkpoint, ordinary versus extra tool supervision. The bounded Modal run is active after twelve Modal tests and a real-data check of the actual pretrained weights passed.
 
 The previous three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
 the frozen Q held-out pipeline, and a matched seed-7 A/B-oracle short pilot.

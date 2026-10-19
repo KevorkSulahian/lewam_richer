@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "fine_tuning_ready",
+  "status": "fine_tuning_run_active",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -113,7 +113,7 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": true,
-    "launch_status": "next_stage_complete_workers_stopped",
+    "launch_status": "fine_tuning_active",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
@@ -158,7 +158,7 @@
     }
   },
   "protocol_FT": {
-    "status": "CPU_checks_passed",
+    "status": "running_original_reference_evaluation",
     "source_policy": "p_tc_seed42-20261019-v1",
     "initial_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
     "arms": [
@@ -174,6 +174,9 @@
     "generalization_claim": false,
     "test_evaluated": false,
     "scope": "FINE_TUNING_RUN.md",
-    "CPU_check_run_id": "ft-checks-20261019-v1"
+    "CPU_check_run_id": "ft-checks-20261019-v1",
+    "run_id": "ft-from-P-seed7-20261019-v1",
+    "app_id": "ap-fl9ofg2IA7fylESVwhmRF0",
+    "call_id": "fc-01M5AQEDYKZKEHSR6H7Y3MNEDN"
   }
 }
