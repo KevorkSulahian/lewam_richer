@@ -1,10 +1,15 @@
 # Implementation status
 
-**Current part:** Initial P baseline completed: 120 epochs and 50 native control episodes.
+**Current part:** Completing P evaluation seeds 0/1 for both checkpoints; Q data and oracle-supervision pipeline verified; first seed-7 A/B-oracle GPU pilot pending.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
 **Released author TC checkpoint:** evaluated on the same seed-42 starts; **33/50 (66%)**. See the [paired inference report](INFERENCE_COMPARISON.md).
 **Teacher inference and rich-supervision training:** not run.
+
+**Q preparation:** 120/30/50 grouped episode partitions; 56,849 training-only action rows;
+four-crop bank; 2,400 training + 300 validation simulator tool boxes; zero test labels.
+The [Q pipeline report](Q_PIPELINE_REPORT.md) records the passed alignment and real-data gradient checks.
+The core human-annotated B gold gate remains pending; this pilot is separately named B-oracle.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
 2026-10-18; its app has no running containers. No local GPU is required.
@@ -36,7 +41,9 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local integrity/audit/helper/profile/baseline/results tests | 66 passed |
+| Local integrity/audit/helper/profile/baseline/results/Q tests | 72 passed; Torch module skipped locally |
+| Pinned Modal Q tests | 10 passed, including Torch joins, gradients and optimizer/RNG replay |
+| Real-data Q native-model check | Equal disabled-mode losses/gradients; nonzero final-latent auxiliary gradient |
 | Upstream data tests on Modal | 9 passed |
 | Tool Hang acquisition | 5,030,456,346 bytes; pinned revision and LFS SHA-256 verified |
 | Dataset inspection | 200 episodes, 95,962 frames; all action rows finite |
@@ -82,14 +89,11 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Implement Q grouped episode splits, training-only statistics, exact frame/crop
-   joins, and held-out initialization contracts. P retains upstream behavior;
-   its 78% score is not an episode-held-out Q result.
-2. Export benchmark-specific annotation queues, import labels, and obtain human
-   quality review before gold claims or grounding training.
-3. Run the gated grounding A/B pilot and teacher diagnostics. Optional additional
-   P evaluation/training seeds are separate expansions. The released authors' TC
-   checkpoint has been evaluated once at seed 42; evaluation seeds 0 and 1 remain pending.
+1. Finish the authorized P seed-0/1 comparisons already running sequentially on Modal.
+2. After the reference GPU job stops, run the discarded overfit check and two matched
+   seed-7 A/B-oracle short fits; use 20 validation starts, not sealed test starts.
+3. Obtain actual human review before core annotated-B gold claims. Teacher diagnostics,
+   semantic distillation, full-length Q fits and the final four-arm study remain later work.
 
 The [final visual report](BASELINE_REPORT.md) contains learning curves, the native
 success count, checkpoint hashes, source/command evidence, and limitations.

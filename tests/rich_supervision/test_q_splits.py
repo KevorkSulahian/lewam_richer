@@ -2,7 +2,7 @@
 import copy
 import numpy as np
 import pytest
-from lewam.rich_supervision.splits import grouped_split, train_action_statistics, evaluation_manifest, validate_evaluation, content_hash, validate_split
+from lewam.rich_supervision.splits import grouped_split, train_action_statistics, evaluation_manifest, validate_evaluation, content_hash, validate_split,require_test_lock
 from lewam.rich_supervision.transforms import frame_crop_bank, transform_box, crop_choice
 
 
@@ -55,3 +55,10 @@ def test_crop_clip_masks_do_not_create_absence_labels():
     r=transform_box([0,0,5,5],11,11)
     assert not r["box_valid"] and not r["presence_known"] and r["presence"] is None
     with pytest.raises(ValueError):transform_box([4,1,2,10],0,0)
+
+
+def test_test_access_requires_a_dated_matching_protocol_lock():
+    require_test_lock("validation",None,"split")
+    for lock in [None,{}, {"status":"locked","split_sha256":"wrong","locked_at":"2026-10-19","protocol_sha256":"a"*64}]:
+        with pytest.raises(ValueError):require_test_lock("test",lock,"split")
+    require_test_lock("test",{"status":"locked","split_sha256":"split","locked_at":"2026-10-19","protocol_sha256":"a"*64},"split")

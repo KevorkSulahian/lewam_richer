@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+import re
 
 
 def content_hash(value) -> str:
@@ -135,3 +136,11 @@ def validate_evaluation(evaluation, split, partition):
                 or row["goal_offset"] != source["length"]-1 or row["budget"] != 2*(source["length"]-1)):
             raise ValueError("Initialization or budget differs from source")
         seen.add(key)
+
+
+def require_test_lock(partition: str, lock: dict | None, split_sha256: str):
+    if partition=="validation":return
+    if (partition!="test" or not lock or lock.get("status")!="locked"
+            or lock.get("split_sha256")!=split_sha256 or not lock.get("locked_at")
+            or not re.fullmatch(r"[a-f0-9]{64}",lock.get("protocol_sha256",""))):
+        raise ValueError("Final test is sealed until a dated study protocol is locked")

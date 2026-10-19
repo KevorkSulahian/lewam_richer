@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision",
+    "-q"
+  ],
+  "returncode": 0,
+  "output": "........................................................................ [100%]\n72 passed, 1 skipped in 1.13s\n",
+  "scope": "software checks; not benchmark results"
+}

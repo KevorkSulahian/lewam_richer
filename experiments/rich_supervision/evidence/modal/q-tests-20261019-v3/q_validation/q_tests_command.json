@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_q_splits.py",
+    "tests/rich_supervision/test_q_runtime.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation/tests.xml"
+  ],
+  "elapsed_seconds": 7.515314914000001,
+  "log": "/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation/q_tests.log",
+  "output_tail": "..........                                                               [100%]\n10 passed in 4.64s\n",
+  "returncode": 0,
+  "started_at": "2026-10-19T15:34:52.826356+00:00",
+  "status": "passed"
+}

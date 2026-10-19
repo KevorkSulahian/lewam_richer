@@ -1,0 +1,55 @@
+{
+  "artifacts": "/vol/lewam/q/q-prepare-20261019-v3",
+  "core_annotated_B_gate": "pending_human_review_separate_from_oracle_pilot",
+  "elapsed_seconds": 114.597008293,
+  "files": {
+    "action_statistics.json": {
+      "bytes": 746,
+      "sha256": "85d5ccb728b7827ce40f9c664a4e8cc0b9433cbfe286e7639c9ef168c1ce06b8"
+    },
+    "crop_bank.npy": {
+      "bytes": 767824,
+      "sha256": "e8162e7d139c8254ff078990591363d7a6f2df00c5f32d4ad2eab51d13358b2f"
+    },
+    "crop_manifest.json": {
+      "bytes": 410,
+      "sha256": "8db2e3d365dcb0cb002938d34e4c6cadfb54da68cb1130af2c0895bea76cdfa3"
+    },
+    "oracle_alignment.png": {
+      "bytes": 783093,
+      "sha256": "4ccb62fcbe7af9dc2b779a16e64bf9e7febbf6e8db3931dece3526705d43289b"
+    },
+    "oracle_labels.jsonl": {
+      "bytes": 1556066,
+      "sha256": "cac204d071172826ee65e62b3705273086ce46d3584d0c9c839a59a21296698e"
+    },
+    "pilot_validation.json": {
+      "bytes": 4878,
+      "sha256": "1046d190168f1e981bef5bc1e78342cc24d5152d0a0fef48bc85e83b50cb60e0"
+    },
+    "sealed_test_initializations.json": {
+      "bytes": 11774,
+      "sha256": "27bfbb388abd515c0bfa457e0f033690b47ab1925296f409f76cf1d41ecedda3"
+    },
+    "split.json": {
+      "bytes": 111514,
+      "sha256": "7a756920335af6bbbaefcccca11196b0d906bfb0bd6f06dc2549e9c008c8298c"
+    }
+  },
+  "human_gold_status": "not_reviewed",
+  "label_counts": {
+    "test": 0,
+    "train": 2400,
+    "validation": 300
+  },
+  "label_source": "simulator_geometry_not_human_gold",
+  "protocol": "Q-B-oracle",
+  "schema_version": 1,
+  "source_sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
+  "status": "passed",
+  "synthetic": false,
+  "test_labels_generated": false,
+  "visible_labels": 2700
+}

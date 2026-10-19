@@ -1,0 +1,38 @@
+{
+  "real_data_smoke": {
+    "command": [
+      "/usr/local/bin/python",
+      "scripts/rich/check_q.py",
+      "--storage",
+      "/vol/lewam",
+      "--q-artifacts",
+      "/vol/lewam/q/q-prepare-20261019-v3",
+      "--output",
+      "/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation"
+    ],
+    "elapsed_seconds": 13.518986627,
+    "log": "/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation/real_data_smoke.log",
+    "output_tail": "15:35:06 | INFO  | __init__.py | generated new fontManager\n{\n  \"status\": \"passed\",\n  \"synthetic\": false,\n  \"device\": \"cpu\",\n  \"source_rows\": [\n    681,\n    712\n  ],\n  \"shared_initialization_equal\": true,\n  \"base_losses\": [\n    2.804140090942383,\n    2.804140090942383\n  ],\n  \"disabled_auxiliary_max_gradient_difference\": 0.0,\n  \"auxiliary_loss\": 1.4406930208206177,\n  \"final_latent_projector_gradient_norm\": 0.588390588760376,\n  \"valid_boxes\": 2,\n  \"history_shape\": [\n    2,\n    2,\n    3,\n    202,\n    202\n  ],\n  \"future_shape\": [\n    2,\n    1,\n    3,\n    202,\n    202\n  ],\n  \"split_sha256\": \"80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e\"\n}\n",
+    "returncode": 0,
+    "started_at": "2026-10-19T15:35:02.873730+00:00",
+    "status": "passed"
+  },
+  "status": "passed",
+  "tests": {
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "pytest",
+      "tests/rich_supervision/test_q_splits.py",
+      "tests/rich_supervision/test_q_runtime.py",
+      "-q",
+      "--junitxml=/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation/tests.xml"
+    ],
+    "elapsed_seconds": 7.515314914000001,
+    "log": "/vol/lewam/results/rich_supervision/modal/q-tests-20261019-v3/q_validation/q_tests.log",
+    "output_tail": "..........                                                               [100%]\n10 passed in 4.64s\n",
+    "returncode": 0,
+    "started_at": "2026-10-19T15:34:52.826356+00:00",
+    "status": "passed"
+  }
+}

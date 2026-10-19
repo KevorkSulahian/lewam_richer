@@ -1,0 +1,6 @@
+{
+  "status": "failed_before_labels_and_training",
+  "cause": "MuJoCo Renderer default shows collision geometry (group 0); robosuite policy renderer hides it",
+  "evidence": "oracle_alignment.json and paired RGB preview",
+  "resolution": "Match visual-only geometry groups; retain original quality thresholds"
+}
