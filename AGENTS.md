@@ -6,3 +6,8 @@
 - The existing Modal account is authorized for this project's benchmark/simulator setup and bounded engineering runs. Keep RLM project jobs, files, volumes, and budget ledgers separate.
 
 - On 2026-10-19 the user authorized launching the full P seed-42 baseline and going idle after startup verification. This includes the planned initial 50-episode evaluation; it does not authorize launching the four-arm study.
+
+- Later on 2026-10-19 the user said “ok do it all” for the proposed next steps:
+  remaining P evaluations at seeds 0 and 1 for both checkpoints, a frozen Q
+  held-out pipeline, and the first matched seed-7 supervised pilot. This covers
+  bounded A/B-oracle engineering/pilot runs; it does not launch the final four-arm study.
