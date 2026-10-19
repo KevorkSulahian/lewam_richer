@@ -70,3 +70,23 @@ Source and call receipts are under `evidence/modal/ft-from-P-seed7-20261019-v1/`
 Persistent results: `lewam-rich-supervision-storage`,
 `/results/rich_supervision/modal/ft-from-P-seed7-20261019-v1/fine_tuning/`.
 No result is claimed by this launch record.
+
+## Final-epoch diagnostic addendum (before supervised task outcomes)
+
+At ordinary epoch 20 and supervised epoch 16, the fixed action-loss rule selects
+epoch 1 for both runs. That means the primary policy checkpoints have only 256
+additional updates, even though both fits perform 5,120 updates. To make the
+full-budget fine-tuning outcome visible, also evaluate both **fixed epoch-20**
+checkpoints on the exact same twenty starts, after the primary GPU job stops.
+
+This adds no training, new seed, coefficient search or retry of a valid failure.
+The originally declared selected-checkpoint comparison remains primary. Report
+all five policy versions (original; selected A/B; final A/B), regardless of the
+result, and do not choose a winner by inspecting these task outcomes. Explicitly
+label final-epoch results as a secondary diagnostic; all checkpoint evaluations
+share starts and are correlated. The demonstration pool was seen in pretraining.
+
+Bound the evaluation-only worker to 40 minutes on one L40S / 8 CPU / 96 GiB,
+zero retries, and no GPU overlap. The original estimated $8 requested-compute
+reservation covers this addition at the same-day rates; it is not an invoice cap.
+No Q test unlock, additional fitting or further search is authorized by this addendum.
