@@ -1,0 +1,75 @@
+
+==== CONFIG ====
+seed: 0
+policy: ours_p_seed0_p-three-seeds-20261019-v1
+seq_which: best
+cache_dir: null
+world:
+  num_envs: ${eval.num_eval}
+  max_episode_steps: 2944
+  env_name: swm/RoboMimicGC-v0
+  task: ToolHang
+  resolution: 224
+  goal_threshold: 0.04
+  eef_threshold: 0.04
+  env_meta: assets/robomimic_toolhang_env_meta.json
+dataset:
+  keys_to_cache:
+  - action
+  - proprio
+  - state
+eval:
+  num_eval: 50
+  goal_offset_steps: 50
+  eval_budget: 1472
+  img_size: 224
+  dataset_name: toolhang
+  callables:
+  - method: set_state
+    args:
+      state:
+        value: state
+  - method: _set_goal_state
+    args:
+      goal_state:
+        value: goal_state
+  - method: _set_goal_proprio
+    args:
+      goal_proprio:
+        value: goal_proprio
+  full_traj: true
+  task_only: true
+  random_start: true
+  min_episode_len: 0
+  mode: lewam_policy
+  h0: null
+  exec_actions: 0
+  plan_mode: grad
+  num_proposals: 32
+  rollout_steps: 1
+  plan_random_candidates: false
+  plan_goal_time: true
+  grad_steps: 5
+  grad_lr: 0.05
+  grad_clip: 10.0
+  grad_tr: 0.0
+  grad_action_clip: 3.0
+  grad_all_k: true
+  steer_steps: 20
+  steer_lr: 0.02
+  steer_max_bias: 0.3
+  steer_k: 0
+  steer_env_batch: 8
+  cem_iters: 3
+  cem_elites: 6
+  cem_std: 0.5
+  cem_init: policy
+
+==== RESULTS (lewam_policy) ====
+metrics: {'success_rate': 80.0, 'episode_successes': array([ True,  True,  True, False,  True, False,  True,  True,  True,
+        True,  True,  True,  True,  True,  True, False, False,  True,
+        True,  True,  True,  True,  True,  True,  True,  True, False,
+        True,  True, False,  True,  True, False,  True,  True,  True,
+       False,  True,  True,  True, False,  True,  True,  True,  True,
+        True,  True,  True,  True, False]), 'seeds': None}
+time: 725.8s

@@ -1,10 +1,11 @@
 # Implementation status
 
-**Current part:** Completing P evaluation seeds 0/1 for both checkpoints; Q data and oracle-supervision pipeline verified; first seed-7 A/B-oracle GPU pilot pending.
+**Current part:** P three-seed reference complete; Q data and oracle-supervision pipeline verified; first seed-7 A/B-oracle GPU pilot running.
 **G0 technical readiness:** passed on Modal using real benchmark data.
 **G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
 **Released author TC checkpoint:** evaluated on the same seed-42 starts; **33/50 (66%)**. See the [paired inference report](INFERENCE_COMPARISON.md).
-**Teacher inference and rich-supervision training:** not run.
+**Teacher inference:** not run. **B-oracle supervised pilot:** running; no result claimed yet.
+**P three-seed reference:** ours 78.0 ± 2.0%, released checkpoint 55.3 ± 10.1% (sample SD of evaluation draws). See [the completed report](THREE_SEED_REFERENCE.md).
 
 **Q preparation:** 120/30/50 grouped episode partitions; 56,849 training-only action rows;
 four-crop bank; 2,400 training + 300 validation simulator tool boxes; zero test labels.
@@ -89,8 +90,8 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Finish the authorized P seed-0/1 comparisons already running sequentially on Modal.
-2. After the reference GPU job stops, run the discarded overfit check and two matched
+1. P seed-0/1 comparisons completed; reference worker stopped before pilot startup.
+2. The pilot is running the discarded overfit check and two matched
    seed-7 A/B-oracle short fits; use 20 validation starts, not sealed test starts.
 3. Obtain actual human review before core annotated-B gold claims. Teacher diagnostics,
    semantic distillation, full-length Q fits and the final four-arm study remain later work.
@@ -98,8 +99,8 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 The [final visual report](BASELINE_REPORT.md) contains learning curves, the native
 success count, checkpoint hashes, source/command evidence, and limitations.
 
-The proposed Q split, auxiliary weights, annotation quality, teacher inference,
-and final study protocol remain unresolved. The four-arm study has not started.
+The Q split and oracle cache are frozen. Pilot results, human annotation quality, teacher inference,
+and the final study protocol remain unresolved. The four-arm study has not started.
 
 Local checks from the checkout root:
 

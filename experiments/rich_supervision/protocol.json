@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "P_three_seed_evaluation_running_Q_pipeline_verified",
+  "status": "P_three_seed_reference_completed_Q_pilot_running",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -29,7 +29,21 @@
   },
   "protocol_P": {
     "upstream_behavior": true,
-    "first_training_seed": 42
+    "first_training_seed": 42,
+    "three_seed_evaluation": {
+      "status": "passed",
+      "run_id": "p-three-seeds-20261019-v1",
+      "seeds": [
+        42,
+        0,
+        1
+      ],
+      "our_mean_percent": 78,
+      "our_sample_sd_pp": 2,
+      "authors_mean_percent": 55.333333333333336,
+      "authors_sample_sd_pp": 10.066445913694333,
+      "training_repeated": false
+    }
   },
   "protocol_Q": {
     "split_seed": 20261018,
@@ -56,7 +70,7 @@
     "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
     "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
     "pilot": {
-      "status": "ready_pending_reference_GPU_shutdown",
+      "status": "running",
       "arms": [
         "A",
         "B-oracle"
@@ -70,7 +84,8 @@
       "label_source": "simulator_geometry_not_human_gold",
       "test_evaluated": false,
       "human_gold_gate": "pending",
-      "scope": "NEXT_STAGE_EXECUTION.md"
+      "scope": "NEXT_STAGE_EXECUTION.md",
+      "run_id": "q-pilot-seed7-20261019-v1"
     }
   },
   "runtime": {
@@ -87,7 +102,7 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": true,
-    "launch_status": "P_three_seed_reference_running_Q_CPU_preparation_completed",
+    "launch_status": "Q_seed7_AB_oracle_pilot_running_reference_stopped",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
@@ -109,7 +124,8 @@
     "evaluation_successes": 39,
     "evaluation_episodes": 50,
     "baseline_gate_G1": "passed_initial_seed42_reference",
-    "reference_app_id": "ap-ZNo3zwTriTIc6Fpgp9GWwh"
+    "reference_app_id": "ap-ZNo3zwTriTIc6Fpgp9GWwh",
+    "pilot_app_id": "ap-QrSyUIYgOatsgXcj6vHwGs"
   },
   "budget": {
     "paid_inference": false,

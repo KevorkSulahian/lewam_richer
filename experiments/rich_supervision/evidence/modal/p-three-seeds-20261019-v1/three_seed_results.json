@@ -1,0 +1,69 @@
+{
+  "models": {
+    "authors": {
+      "checkpoint_sha256": "0252daddd9aa19e858c20f64855de52a27e3ba52967223eacb9098c5b2835761",
+      "evaluation_episodes": 150,
+      "mean_percent": 55.333333333333336,
+      "rates_percent": [
+        66.0,
+        54.0,
+        46.0
+      ],
+      "sample_sd_percentage_points": 10.066445913694333,
+      "successes": 83
+    },
+    "ours": {
+      "checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+      "evaluation_episodes": 150,
+      "mean_percent": 78.0,
+      "rates_percent": [
+        78.0,
+        80.0,
+        76.0
+      ],
+      "sample_sd_percentage_points": 2.0,
+      "successes": 117
+    }
+  },
+  "paired": [
+    {
+      "authors_only": 8,
+      "authors_successes": 33,
+      "both_fail": 3,
+      "both_succeed": 25,
+      "delta_percentage_points": 12.0,
+      "our_successes": 39,
+      "ours_only": 14,
+      "seed": 42
+    },
+    {
+      "authors_only": 7,
+      "authors_successes": 27,
+      "both_fail": 3,
+      "both_succeed": 20,
+      "delta_percentage_points": 26.0,
+      "our_successes": 40,
+      "ours_only": 20,
+      "seed": 0
+    },
+    {
+      "authors_only": 5,
+      "authors_successes": 23,
+      "both_fail": 7,
+      "both_succeed": 18,
+      "delta_percentage_points": 30.0,
+      "our_successes": 38,
+      "ours_only": 20,
+      "seed": 1
+    }
+  ],
+  "protocol": "P",
+  "scope": "three evaluation seeds of each fixed checkpoint; not three training fits",
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "status": "passed",
+  "synthetic": false
+}

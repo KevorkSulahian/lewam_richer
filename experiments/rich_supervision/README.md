@@ -9,6 +9,7 @@ reload, and two rollouts passed. Sustained throughput and RAM/VRAM profiling are
 - [Visual throughput report and measured baseline budget](THROUGHPUT_REPORT.md)
 - [Full baseline learning curves and results](BASELINE_REPORT.md)
 - [Released TC checkpoint comparison and inference videos](INFERENCE_COMPARISON.md)
+- [Completed three-seed reference comparison](THREE_SEED_REFERENCE.md)
 - [Held-out Q pipeline and validated simulator tool targets](Q_PIPELINE_REPORT.md)
 - [Current three-seed reference and bounded pilot scope](NEXT_STAGE_EXECUTION.md)
 - [Completed baseline run](BASELINE_RUN.md)
@@ -53,8 +54,8 @@ Source history and the earlier import snapshot are documented in
 
 `protocol.json` records the verified dataset revision/hash and completed
 bootstrap. The Q split, training-only statistics, crop plumbing and simulator tool-box cache are frozen and validated.
-The seed-7 A/B-oracle training and inference path is implemented; its first GPU pilot follows
-the remaining P reference evaluations. Teacher configuration availability does not establish
+The seed-7 A/B-oracle training and inference path is implemented; its first GPU pilot is running after the completed
+P reference evaluations (ours: 78.0 ± 2.0%; released checkpoint: 55.3 ± 10.1%, sample SD across three evaluation draws). Teacher configuration availability does not establish
 successful image inference. Human-reviewed labels, teacher diagnostics, full-length Q training
 and the final four-arm study remain pending.
 
