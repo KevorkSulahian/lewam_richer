@@ -1,0 +1,20 @@
+Runner killed (SIGKILL), exit code: 137. Most often this happens when the process runs out of memory. Consider raising the memory limit to avoid unexpected termination: https://modal.com/docs/guide/resources
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 915, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 218, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_lewam.py", line 216, in baseline
+    output = _start(run_id, "baseline")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_lewam.py", line 76, in _start
+    with (output / "started.json").open("x") as handle:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/vol/lewam/results/rich_supervision/modal/seed42-20261019-v1/baseline/started.json'

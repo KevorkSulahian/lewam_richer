@@ -1,0 +1,42 @@
+{
+  "automatic_retries": 0,
+  "epoch_checkpoint_sync": "Upstream durable_sync uses temporary files and atomic replace on persistent Volume",
+  "evaluation": [
+    "/usr/local/bin/python",
+    "scripts/eval_lewam.py",
+    "--config-name",
+    "toolhang",
+    "policy=p_tc_seed42-20261019-v1",
+    "seed=42",
+    "eval.num_eval=50",
+    "eval.mode=lewam_policy",
+    "eval.full_traj=true",
+    "eval.task_only=true"
+  ],
+  "evaluation_timeout_seconds": 5400,
+  "function_timeout_seconds": 72000,
+  "resume": false,
+  "run_name": "p_tc_seed42-20261019-v1",
+  "training": [
+    "/usr/local/bin/python",
+    "scripts/train_lewam.py",
+    "--config-name",
+    "tc",
+    "dataset_path=/vol/lewam/datasets/toolhang.h5",
+    "run_name=p_tc_seed42-20261019-v1",
+    "seed=42",
+    "run_dir=/tmp/lewam_p/p_tc_seed42-20261019-v1",
+    "ckpt_sync_dir=/vol/lewam/checkpoints/p_tc_seed42-20261019-v1",
+    "data.source=decomp",
+    "data.load_in_ram=false",
+    "data.num_workers=4",
+    "data.prefetch_factor=2",
+    "train.epochs=120",
+    "train.warmup_epochs=10",
+    "train.batch_size=64",
+    "train.precision=fp32",
+    "train.steps_per_epoch=0",
+    "resume=false"
+  ],
+  "training_timeout_seconds": 64800
+}

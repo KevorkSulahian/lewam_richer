@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at": "2026-10-18T19:50:12.067897+00:00",
-  "status": "running",
+  "status": "training_complete_evaluation_recovery_prepared",
   "protocol": "P upstream TC baseline",
   "run_name": "p_tc_seed42-20261019-v1",
   "training_seed": 42,
@@ -87,5 +87,13 @@
   "implementation_commit": "7826e55",
   "remote_evidence_path": "/vol/lewam/results/rich_supervision/modal/seed42-20261019-v1/baseline",
   "startup_verified_at": "2026-10-18T20:20:53.682916+00:00",
-  "startup_evidence": "evidence/modal/seed42-20261019-v1/startup_verification.json"
+  "startup_evidence": "evidence/modal/seed42-20261019-v1/startup_verification.json",
+  "training_epochs_completed": 120,
+  "training_best_validation_action_loss": 0.28403,
+  "evaluation_recovery_run_id": "seed42-20261019-eval-v2",
+  "evaluation_recovery_hardware": {
+    "gpu": "L40S",
+    "host_memory_GiB": 96,
+    "cpu_physical_cores": 8
+  }
 }

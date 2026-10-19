@@ -2,7 +2,7 @@
 
 import pytest
 
-from lewam.rich_supervision.baseline import evaluation_command, require_complete, training_command, training_progress
+from lewam.rich_supervision.baseline import archive_incomplete_evaluation, episode_successes, evaluation_command, require_complete, training_command, training_progress
 
 
 def test_full_baseline_preserves_native_training_and_atomic_sync(tmp_path):
@@ -32,3 +32,25 @@ def test_truncated_successful_process_is_not_a_completed_baseline():
     require_complete(progress, checkpoint_epoch=119, collapse_marker=False)
     with pytest.raises(ValueError):
         require_complete(progress, checkpoint_epoch=118, collapse_marker=False)
+
+
+def test_evaluation_recovery_preserves_partial_artifacts_and_rejects_results(tmp_path):
+    original = tmp_path / "policy"
+    original.mkdir()
+    (original / "partial.mp4").write_bytes(b"fixture")
+    archived = archive_incomplete_evaluation(original, "attempt-one")
+    assert (archived / "partial.mp4").read_bytes() == b"fixture"
+    assert not original.exists()
+    original.mkdir()
+    (original / "native_results.txt").write_text("needs review")
+    with pytest.raises(FileExistsError):
+        archive_incomplete_evaluation(original, "attempt-two")
+
+
+def test_native_outcome_array_must_be_complete_and_boolean():
+    text = "metrics: {'success_rate': 0.5, 'episode_successes': array([True,\nFalse])}"
+    assert episode_successes(text, expected_count=2) == [True, False]
+    with pytest.raises(ValueError):
+        episode_successes(text)
+    with pytest.raises(ValueError):
+        episode_successes("{'episode_successes': array([True, 1])}", expected_count=2)

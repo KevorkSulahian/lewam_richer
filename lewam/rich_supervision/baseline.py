@@ -47,3 +47,26 @@ def training_progress(text: str) -> dict:
 def require_complete(progress: dict, *, checkpoint_epoch: int, collapse_marker: bool) -> None:
     if collapse_marker or checkpoint_epoch != 119 or progress["last_epoch_logged"] != 120 or not progress["trainer_reported_done"]:
         raise ValueError("Full 120-epoch baseline is incomplete; do not evaluate it as a completed reference")
+
+
+def archive_incomplete_evaluation(directory: Path, attempt_id: str) -> Path | None:
+    validate_run_id(attempt_id)
+    if not directory.exists():
+        return None
+    if list(directory.glob("*_results.txt")):
+        raise FileExistsError("Evaluation already has a results file; inspect it before repeating")
+    archive = directory.with_name(f"{directory.name}_incomplete_{attempt_id}")
+    if archive.exists():
+        raise FileExistsError(f"Refuse to overwrite archived evaluation: {archive}")
+    directory.rename(archive)
+    return archive
+
+
+def episode_successes(text: str, *, expected_count: int = 50) -> list[bool]:
+    match = re.search(r"['\"]episode_successes['\"]\s*:\s*array\(\s*\[([^\]]+)\]", text)
+    if not match or re.sub(r"\b(?:True|False)\b|[\s,]", "", match[1]):
+        raise ValueError("Missing or malformed native episode-success array")
+    values = [value == "True" for value in re.findall(r"\b(True|False)\b", match[1])]
+    if len(values) != expected_count:
+        raise ValueError(f"Expected {expected_count} native episode outcomes, found {len(values)}")
+    return values

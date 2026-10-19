@@ -32,6 +32,7 @@ from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now,
 from lewam.rich_supervision.baseline import (
     BASELINE_TIMEOUT, TRAIN_TIMEOUT, EVAL_TIMEOUT, evaluation_command as baseline_evaluation_command,
     training_command as baseline_training_command, training_progress, require_complete, run_name as baseline_run_name,
+    archive_incomplete_evaluation, episode_successes,
 )
 
 APP_NAME = "lewam-rich-supervision"
@@ -308,11 +309,88 @@ def baseline(run_id: str) -> dict:
             "error": f"{type(exc).__name__}: {exc}"})
 
 
+@app.function(image=image, gpu="L40S", cpu=(8, 8), memory=(98304, 98304),
+              volumes={str(STORAGE): volume}, max_containers=1, retries=0,
+              timeout=5400, startup_timeout=600, scaledown_window=2, single_use_containers=True)
+def baseline_eval(run_id: str, trained_run_id: str) -> dict:
+    """Recover the originally authorized 50 episodes without any training."""
+    output = _start(run_id, "baseline_eval")
+    name = baseline_run_name(trained_run_id)
+    checkpoint_dir = STORAGE / "checkpoints" / name
+    original = STORAGE / "results/rich_supervision/modal" / trained_run_id / "baseline"
+
+    def heartbeat():
+        receipt = {"updated_at": utc_now(), "status": "running", "phase": "evaluation",
+                   "trained_run_name": name, "training_repeated": False}
+        try:
+            gpu = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used",
+                "--format=csv,noheader,nounits"], capture_output=True, text=True, check=True, timeout=5)
+            receipt["gpu_util_percent"], receipt["gpu_used_MiB"] = [float(v.strip()) for v in gpu.stdout.strip().splitlines()[0].split(",")]
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            receipt["gpu_probe_error"] = type(exc).__name__
+        atomic_json(output / "progress.json", receipt)
+        volume.commit()
+
+    try:
+        import torch
+        source = verify_source_snapshot(REMOTE, REMOTE / "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json")
+        atomic_json(output / "source_verification.json", source)
+        if source["status"] != "passed":
+            raise RuntimeError("Pinned source verification failed")
+        expected = json.loads((original / "checkpoint_manifest.json").read_text())
+        actual = {p.name: {"bytes": p.stat().st_size, "sha256": file_sha256(p)}
+                  for p in checkpoint_dir.glob("*.pt")}
+        if actual != expected or "lewam_best.pt" not in actual:
+            raise RuntimeError("Trained checkpoints changed since the completed training run")
+        atomic_json(output / "checkpoint_manifest.json", actual)
+        state = torch.load(checkpoint_dir / "lewam_full.pt", map_location="cpu", weights_only=False)
+        require_complete(training_progress((original / "tc_training.log").read_text()),
+                         checkpoint_epoch=state["epoch"], collapse_marker=False)
+        del state
+        atomic_json(output / "gpu.json", {"device": torch.cuda.get_device_name(0),
+            "vram_bytes": torch.cuda.get_device_properties(0).total_memory,
+            "torch": torch.__version__, "cuda": torch.version.cuda,
+            "host_memory_request_GiB": 96, "cpu_physical_cores": 8})
+        eval_dir = STORAGE / "eval/lewam_policy" / name
+        archive = archive_incomplete_evaluation(eval_dir, run_id)
+        atomic_json(output / "recovery_plan.json", {"trained_run_id": trained_run_id,
+            "checkpoint_sha256": actual["lewam_best.pt"]["sha256"], "training_repeated": False,
+            "reason": "Original worker SIGKILL/137 during 50-environment evaluation; probable host-memory exhaustion",
+            "resource_change": "L4/32GiB/4CPU to L40S/96GiB/8CPU; native evaluation argv unchanged",
+            "archived_incomplete_evaluation": str(archive) if archive else None,
+            "evaluation": baseline_evaluation_command(trained_run_id)})
+        heartbeat()
+        command = run_logged(baseline_evaluation_command(trained_run_id), root=REMOTE,
+            output=output, name="tc_evaluation", timeout=4500, commit=heartbeat)
+        if command["status"] != "passed":
+            raise RuntimeError("Evaluation recovery failed; inspect preserved logs")
+        results = list(eval_dir.glob("*_results.txt"))
+        if len(results) != 1:
+            raise RuntimeError("Expected one native evaluation results file")
+        values = episode_successes(results[0].read_text())
+        shutil.copyfile(results[0], output / results[0].name)
+        outcome = {"status": "passed", "synthetic": False, "trained_run_name": name,
+            "seed": 42, "episodes": 50, "successes": sum(values), "success_rate": sum(values) / len(values),
+            "episode_successes": values, "checkpoint_sha256": actual["lewam_best.pt"]["sha256"],
+            "native_argv": baseline_evaluation_command(trained_run_id)}
+        atomic_json(output / "outcome.json", outcome)
+        atomic_json(output / "progress.json", {"updated_at": utc_now(), "status": "completed",
+            "phase": "completed", "evaluation_episodes": 50, "training_repeated": False})
+        return _finish(output, {"status": "passed", "stage": "baseline_eval", "synthetic": False,
+            "trained_run_name": name, "training_repeated": False, "outcome": outcome})
+    except Exception as exc:
+        atomic_json(output / "progress.json", {"updated_at": utc_now(), "status": "failed",
+            "phase": "evaluation", "error": f"{type(exc).__name__}: {exc}"})
+        return _finish(output, {"status": "failed", "stage": "baseline_eval", "error": f"{type(exc).__name__}: {exc}"})
+
+
 @app.local_entrypoint()
 def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervision/evidence/modal",
-         run_id: str = "", dry_run: bool = False):
-    if stage not in {"prepare", "smoke", "bootstrap", "profile", "baseline"}:
-        raise ValueError("Choose prepare, smoke, bootstrap, profile, or baseline")
+         run_id: str = "", dry_run: bool = False, trained_run_id: str = ""):
+    if stage not in {"prepare", "smoke", "bootstrap", "profile", "baseline", "baseline_eval"}:
+        raise ValueError("Choose prepare, smoke, bootstrap, profile, baseline, or baseline_eval")
+    if stage == "baseline_eval":
+        validate_run_id(trained_run_id)
     run_id = validate_run_id(run_id or f"bootstrap-{uuid4().hex}")
     if dry_run:
         print(json.dumps({"stage": stage, "run_id": run_id, "volume": VOLUME_NAME,
@@ -320,6 +398,7 @@ def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervisi
                 if stage == "profile" else None,
             "baseline_training": baseline_training_command(STORAGE, run_id) if stage == "baseline" else None,
             "baseline_evaluation": baseline_evaluation_command(run_id) if stage == "baseline" else None,
+            "recovery_evaluation": baseline_evaluation_command(trained_run_id) if stage == "baseline_eval" else None,
             "remote_functions_submitted": False}, indent=2))
         return
     destination = Path(output_dir) / run_id
@@ -345,12 +424,12 @@ def main(stage: str = "bootstrap", output_dir: str = "experiments/rich_supervisi
         return
     stages = ["prepare", "smoke"] if stage == "bootstrap" else [stage]
     for current in stages:
-        function = {"prepare": prepare, "smoke": smoke, "profile": profile}[current]
-        call = function.spawn(run_id)
+        function = {"prepare": prepare, "smoke": smoke, "profile": profile, "baseline_eval": baseline_eval}[current]
+        call = function.spawn(run_id, trained_run_id) if current == "baseline_eval" else function.spawn(run_id)
         atomic_json(destination / f"{current}_call.json", {"stage": current, "run_id": run_id,
             "call_id": call.object_id, "volume": VOLUME_NAME, "status": "submitted"})
         try:
-            result = call.get(timeout=3060 if current == "prepare" else 1860)
+            result = call.get(timeout=6060 if current == "baseline_eval" else 3060 if current == "prepare" else 1860)
         except BaseException:
             call.cancel(terminate_containers=True)
             raise

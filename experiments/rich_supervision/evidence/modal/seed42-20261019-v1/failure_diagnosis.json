@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-19T09:54:48.282220+00:00",
+  "training_status": "completed_120_epochs",
+  "evaluation_status": "incomplete",
+  "worker_exit_code": 137,
+  "worker_log": "Runner killed (SIGKILL), exit code: 137. Most often this happens when the process runs out of memory.",
+  "cause_assessment": "Probable host memory exhaustion during 50-environment evaluation; not an observed training failure",
+  "function_call_terminal_exception": "FileExistsError: baseline/started.json already exists on replacement worker",
+  "lease_prevented_retraining": true,
+  "checkpoint_manifest": "post_training_snapshot/baseline/checkpoint_manifest.json",
+  "recovery": "Evaluation only on a higher-memory worker; same trained checkpoint, seed 42 and 50 episodes"
+}
