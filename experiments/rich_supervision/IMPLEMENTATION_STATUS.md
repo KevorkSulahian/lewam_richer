@@ -1,6 +1,6 @@
 # Implementation status
 
-**Current work:** fine-tuning two copies of our completed P checkpoint, ordinary versus tool supervision. The unchanged model is being evaluated on the fixed 20 comparison starts; see [the frozen run scope](FINE_TUNING_RUN.md).
+**Current work:** both pretrained fine-tuning runs completed. Primary action-loss-selected outcomes: original 16/20, ordinary fine-tuning 17/20, extra tool supervision 15/20. Both selected epoch 1. A separate evaluation-only diagnostic is checking the fixed epoch-20 weights; it does not replace the primary comparison. See [the run scope and addendum](FINE_TUNING_RUN.md).
 
 **Previous milestone:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
 **G0 technical readiness:** passed on Modal using real benchmark data.
