@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "fine_tuning_comparison_completed",
+  "status": "grounding_diagnostics_completed",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -202,5 +202,35 @@
       "fixed_final_epoch": -2
     },
     "original_checkpoint_unchanged": true
+  },
+  "grounding_diagnostics": {
+    "diagnostic_apps_stopped": true,
+    "frozen_probe_validation_iou": {
+      "0.0001": 0.6082285642623901,
+      "0.001": 0.7112694382667542,
+      "1e-05": 0.12048843502998352
+    },
+    "joint_final_validation_action_loss": {
+      "ordinary": 0.2818243126384914,
+      "same_rate": 0.2819001963362098,
+      "separate_rate": 0.28195601142942905
+    },
+    "joint_final_validation_iou": {
+      "same_rate": 0.06894582980950939,
+      "separate_rate": 0.5926351720672786
+    },
+    "joint_updates_per_fit": 1280,
+    "max_sampled_separate_rate_encoder_gradient_ratio": 1.307457685659282,
+    "pretraining_evaluation_overlap": true,
+    "report": "GROUNDING_DIAGNOSTIC_REPORT.md",
+    "retained_train_labels": 2385,
+    "retained_validation_labels": 299,
+    "robot_success_evaluated": false,
+    "run_id": "grounding-check-20261020-v1",
+    "scope": "GROUNDING_DIAGNOSTIC_RUN.md",
+    "source_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "source_checkpoint_unchanged": true,
+    "status": "completed",
+    "test_evaluated": false
   }
 }

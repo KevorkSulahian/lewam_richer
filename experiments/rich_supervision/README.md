@@ -1,5 +1,11 @@
 # Rich-supervision experiment workspace
 
+**Latest completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
+
+- [Diagnostic integrity checks and canonical Torch tests](evidence/modal/grounding-check-20261020-v1/grounding_diagnostics/milestone_validation.json)
+- [Thirty-file persistent report/figure/receipt readback](evidence/modal/grounding-check-20261020-v1/grounding_diagnostics/artifact_verification.json)
+- [Both apps stopped](evidence/modal/grounding-check-20261020-v1/grounding_diagnostics/shutdown.json), [approximately $0.57 requested-compute proxy](evidence/modal/grounding-check-20261020-v1/grounding_diagnostics/total_compute_estimate.json) (not an invoice)
+
 **Latest completed experiment:** we fine-tuned two copies of our trained checkpoint for 5,120 updates each. The unchanged model scored **16/20**. Action-loss-selected epoch-1 checkpoints scored **17/20 ordinary** versus **15/20 extra tool supervision**. Fixed final epoch-20 checkpoints scored **16/20 ordinary** versus **14/20 extra supervision**. Extra supervision did not improve task success in this experiment. All twenty starts were in the source model's pretraining pool; this is not an unseen-data generalization test. Both GPU workers stopped.
 
 - [Fine-tuning charts and actual inference](FINE_TUNING_REPORT.md)

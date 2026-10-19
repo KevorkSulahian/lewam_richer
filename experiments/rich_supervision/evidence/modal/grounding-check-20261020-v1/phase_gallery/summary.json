@@ -1,0 +1,23 @@
+{
+  "device": "cpu",
+  "frames": 10,
+  "inference_only": true,
+  "input_checkpoint_hashes": {
+    "/vol/lewam/checkpoints/diag_same_rate_grounding-check-20261020-v1/q_full.pt": "9e4b757f14f572606f15dc8ff017164f0d7953c7b1c21e40a54d2bf1efea9499",
+    "/vol/lewam/checkpoints/diag_separate_rate_grounding-check-20261020-v1/q_full.pt": "1da5e3f6eaf1b9476f57f5ab72b45bfc38267f464857179ac18d186e1a50d198",
+    "/vol/lewam/results/rich_supervision/modal/grounding-check-20261020-v1/grounding_diagnostics/frozen_probe_lr0.001.pt": "9ed23d1dbe4bdf732dcdb029a54ef29f770d564b8c5d5eb6b70f43ef098f26f9",
+    "/vol/lewam/results/rich_supervision/modal/grounding-check-20261020-v1/grounding_diagnostics/frozen_probe_lr1e-05.pt": "434a4dd97379b4adfb40d1593a6ed0d0d8981a021855ff5d7e4b3245191f86ac"
+  },
+  "new_fits": 0,
+  "output_hashes": {
+    "inference.log": "5b1fc4a905c7a8393baed674556a02cdbce0004a78a099bd2a803366700e3534",
+    "phase_images.npz": "4921b929ba8047bf6bb5841609a3f4f3ff662d9d048b82d941ba298a895ff03a",
+    "phase_predictions.json": "d1c71e1b335d70444edb7876ed2c42fba6172df39b7ff27d7b5e06550b831e7f"
+  },
+  "pretraining_evaluation_overlap": true,
+  "robot_rollouts": 0,
+  "script_sha256": "ad90e7b567e0d69a0ed1b19583ad6c029bf134ba8ca8678b0a91e0cafdb12b8a",
+  "selection": "First two validation episodes by frame order; five uniformly spaced retained labels per episode, no prediction-based selection",
+  "status": "passed",
+  "test_evaluated": false
+}

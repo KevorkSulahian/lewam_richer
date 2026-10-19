@@ -1,0 +1,204 @@
+{
+  "created_at": "2026-10-19T23:21:42.798465+00:00",
+  "eight_frame_loss_drop_gate": {
+    "0.001": true,
+    "1e-05": true
+  },
+  "executed_sources_match_preserved_snapshot": true,
+  "figure_hashes": {
+    "figures/grounding_diagnostic_gradients.png": "9232782a82b4780801d4a4003fc1108ddc28f75ed4e2940f8fe0c91a33043e76",
+    "figures/grounding_diagnostic_learning.png": "14a9c7111cfbe7fe3c399a9ee3ee93e8639146f3ff8040d2f6e86559f95e717c",
+    "figures/grounding_eight_frame_boxes.png": "5bd6901e599736ad84eca7fe00abb89deb6682724d59352af198748a41b9bf31",
+    "figures/grounding_frozen_validation_boxes.png": "796c3e295982ed59012350f7a0ca9284b66a700b0b4dd01a2a12e6314ee4d13f",
+    "figures/grounding_joint_validation_boxes.png": "e3d6f1ac153cb0ef89a63c85dd48a5cce9c72ad4419edace21bca2a2b84d98e6",
+    "figures/grounding_phase_frozen_boxes.png": "0ce4f925e8c8325d174b210a3224f002cfe6971d98c7eacbb1911df65440a9c4",
+    "figures/grounding_phase_joint_boxes.png": "bfd9e8cb61d97267efbf7ce843909a265f4a415f2d1de30679b4883848c9f46e"
+  },
+  "gradient_statistics": {
+    "same_rate": {
+      "encoder": {
+        "cosine_max": 0.036625195406785306,
+        "cosine_median": -0.0069853903085832425,
+        "cosine_min": -0.07617363793524097,
+        "negative_cosine_samples": 9,
+        "nonzero_samples": 14,
+        "ratio_max": 0.18253650101504476,
+        "ratio_median": 0.12166518767076856,
+        "ratio_min": 0.057331215689483885,
+        "zero_samples": 0
+      },
+      "projector": {
+        "cosine_max": 0.015517790634347047,
+        "cosine_median": -0.016588091883378016,
+        "cosine_min": -0.06261100663773542,
+        "negative_cosine_samples": 9,
+        "nonzero_samples": 14,
+        "ratio_max": 0.31337600232907065,
+        "ratio_median": 0.17108246752174106,
+        "ratio_min": 0.08883647427572422,
+        "zero_samples": 0
+      }
+    },
+    "separate_rate": {
+      "encoder": {
+        "cosine_max": 0.03703414538865391,
+        "cosine_median": -0.015286639701775573,
+        "cosine_min": -0.06780720415196176,
+        "negative_cosine_samples": 8,
+        "nonzero_samples": 14,
+        "ratio_max": 1.307457685659282,
+        "ratio_median": 0.2915441434035658,
+        "ratio_min": 0.06303108473903833,
+        "zero_samples": 0
+      },
+      "projector": {
+        "cosine_max": 0.038818321896149977,
+        "cosine_median": -0.007285277068994005,
+        "cosine_min": -0.04547866726740089,
+        "negative_cosine_samples": 8,
+        "nonzero_samples": 14,
+        "ratio_max": 1.7170756883920426,
+        "ratio_median": 0.32897910238991707,
+        "ratio_min": 0.09145390843071755,
+        "zero_samples": 0
+      }
+    }
+  },
+  "matched_head_initialization": true,
+  "overlay_statistics": {
+    "grounding_eight_frame_boxes.png": [
+      {
+        "fast_iou": 0.5889024010177007,
+        "row": 681,
+        "slow_iou": 0.8920382153733046
+      },
+      {
+        "fast_iou": 0.5513113594292903,
+        "row": 2031,
+        "slow_iou": 0.9109269750599727
+      },
+      {
+        "fast_iou": 0.5943934577250655,
+        "row": 2613,
+        "slow_iou": 0.7690073631372012
+      },
+      {
+        "fast_iou": 0.5025574177991665,
+        "row": 3165,
+        "slow_iou": 0.5530890599162467
+      },
+      {
+        "fast_iou": 0.5634761717874707,
+        "row": 4433,
+        "slow_iou": 0.9178306553792264
+      },
+      {
+        "fast_iou": 0.5472604771845325,
+        "row": 5055,
+        "slow_iou": 0.6843070420775931
+      },
+      {
+        "fast_iou": 0.6046385199334292,
+        "row": 6192,
+        "slow_iou": 0.5907871881670562
+      },
+      {
+        "fast_iou": 0.4583206778892578,
+        "row": 6689,
+        "slow_iou": 0.5047537529457135
+      }
+    ],
+    "grounding_frozen_validation_boxes.png": [
+      {
+        "fast_iou": 0.5984587505681211,
+        "row": 0,
+        "slow_iou": 0.15646435081206644
+      },
+      {
+        "fast_iou": 0.6618975167733896,
+        "row": 1294,
+        "slow_iou": 0.17348660552771755
+      },
+      {
+        "fast_iou": 0.6358915972100364,
+        "row": 15079,
+        "slow_iou": 0.20899925456906424
+      },
+      {
+        "fast_iou": 0.6933057519017437,
+        "row": 18859,
+        "slow_iou": 0.18755584188990013
+      },
+      {
+        "fast_iou": 0.726948086372905,
+        "row": 19257,
+        "slow_iou": 0.19567336343583142
+      },
+      {
+        "fast_iou": 0.8361729067057155,
+        "row": 21990,
+        "slow_iou": 0.24069898922088598
+      },
+      {
+        "fast_iou": 0.4142302777904471,
+        "row": 23662,
+        "slow_iou": 0.11047009608112793
+      },
+      {
+        "fast_iou": 0.6757056303493099,
+        "row": 28950,
+        "slow_iou": 0.17531418386547123
+      }
+    ],
+    "grounding_joint_validation_boxes.png": [
+      {
+        "fast_iou": 0.4250984614090096,
+        "row": 0,
+        "slow_iou": 0.06773220140057999
+      },
+      {
+        "fast_iou": 0.6556513111524397,
+        "row": 1294,
+        "slow_iou": 0.12838158955552562
+      },
+      {
+        "fast_iou": 0.4792255488913118,
+        "row": 15079,
+        "slow_iou": 0.15952295933318034
+      },
+      {
+        "fast_iou": 0.6478860448876,
+        "row": 18859,
+        "slow_iou": 0.13097138586454174
+      },
+      {
+        "fast_iou": 0.7073279944867362,
+        "row": 19257,
+        "slow_iou": 0.16034849804444803
+      },
+      {
+        "fast_iou": 0.6155852068742662,
+        "row": 21990,
+        "slow_iou": 0.15524431338697323
+      },
+      {
+        "fast_iou": 0.2739166254986269,
+        "row": 23662,
+        "slow_iou": 0.0560287091869618
+      },
+      {
+        "fast_iou": 0.617662276164942,
+        "row": 28950,
+        "slow_iou": 0.12828101017507054
+      }
+    ]
+  },
+  "phase_gallery_hash_verified": true,
+  "phase_gallery_new_fits": 0,
+  "preview_hash_verified": true,
+  "preview_selection_distinct_episodes": true,
+  "renderer_sha256": "088c867e4c1bd4bcb2a7216e2a9482e29ee0c873b328b1acad51e01da96e0774",
+  "report_sha256": "dbc4f41e8aefce07b634f33d01cbb33e4a117556838e8afc4a663278942a07f5",
+  "status": "passed",
+  "visual_review": "All seven standalone figures inspected; gradient-label overlap fixed and re-inspected; phase gallery spans moving-tool frames; redundant color/line styles and common IoU scales checked."
+}

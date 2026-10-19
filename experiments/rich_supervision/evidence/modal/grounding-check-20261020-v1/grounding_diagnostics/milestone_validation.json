@@ -1,0 +1,30 @@
+{
+  "canonical_torch_tests": "8 passed",
+  "controlled_joint_checks": {
+    "same_rate": {
+      "actual_head_to_encoder_learning_rate_ratio": 1.0,
+      "gradient_samples": 14,
+      "initial_auxiliary_weight": 0.07043974964515827,
+      "strict_native_reload": "passed"
+    },
+    "separate_rate": {
+      "actual_head_to_encoder_learning_rate_ratio": 100.0,
+      "gradient_samples": 14,
+      "initial_auxiliary_weight": 0.07043974964515827,
+      "strict_native_reload": "passed"
+    }
+  },
+  "created_at": "2026-10-19T23:22:39.821112+00:00",
+  "executed_source_snapshot_match": true,
+  "local_tests": "74 passed, 2 Torch modules skipped",
+  "matched_samples_and_crops": true,
+  "report_renderer_and_measured_values_verified": true,
+  "report_sha256": "dbc4f41e8aefce07b634f33d01cbb33e4a117556838e8afc4a663278942a07f5",
+  "robot_success_evaluated": false,
+  "source_checkpoint_unchanged": true,
+  "source_config_sha256": "4c1f832f928364ce6a7e0a78a8165ad51e02920c6b999e517909e45bdc8653ac",
+  "status": "passed",
+  "test_evaluated": false,
+  "validation_labels": 299,
+  "visual_review": "All seven standalone figures inspected; gradient-label overlap fixed and re-inspected; phase gallery spans moving-tool frames; redundant color/line styles and common IoU scales checked."
+}

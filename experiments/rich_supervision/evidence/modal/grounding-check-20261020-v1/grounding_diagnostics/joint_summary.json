@@ -1,0 +1,161 @@
+[
+  {
+    "checkpoint_dir": "/vol/lewam/checkpoints/diag_ordinary_grounding-check-20261020-v1",
+    "final": {
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "elapsed_seconds": 29.524576233999994,
+      "empty_aux_batches": 256,
+      "epoch": 5,
+      "learning_rates": [
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        1.4644660940672628e-06
+      ],
+      "train": {
+        "act": 0.3015129665727727,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2878897478803992,
+        "state": 0.010531761814490892,
+        "zstd": 0.9662923936266452
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.2818243126384914,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 2.036811351776123,
+        "state": 0.0068166791897965595,
+        "zstd": 0.9831545408815145
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    "full_labeled_validation": null,
+    "head_lr": null,
+    "initial_validation": {
+      "action_loss": 0.2782850470393896,
+      "examples": 2048,
+      "normalization_source": "unchanged_P_checkpoint",
+      "source_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+      "status": "passed"
+    },
+    "name": "ordinary",
+    "policy": "diag_ordinary_grounding-check-20261020-v1",
+    "success_evaluation": "not_run",
+    "updates": 1280
+  },
+  {
+    "checkpoint_dir": "/vol/lewam/checkpoints/diag_same_rate_grounding-check-20261020-v1",
+    "final": {
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "elapsed_seconds": 29.307154897999965,
+      "empty_aux_batches": 18,
+      "epoch": 5,
+      "learning_rates": [
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        1.4644660940672628e-06
+      ],
+      "train": {
+        "act": 0.30161600845167413,
+        "aux": 1.1115914289985085,
+        "box": 1.0509599309880286,
+        "iou": 0.06060689169074918,
+        "reg": 1.3006716999225318,
+        "state": 0.010631915964040672,
+        "zstd": 0.9677663419861346
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 663,
+      "validation": {
+        "act": 0.2819001963362098,
+        "aux": 0.6967667320277542,
+        "iou": 0.08721997989960073,
+        "reg": 2.0543632619082928,
+        "state": 0.0069209172506816685,
+        "zstd": 0.9851691350340843
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    "full_labeled_validation": {
+      "checkpoint": "fixed_final",
+      "epoch": 5,
+      "examples": 299,
+      "iou": 0.06894582980950939
+    },
+    "head_lr": 1e-05,
+    "initial_validation": {
+      "action_loss": 0.2782850470393896,
+      "examples": 2048,
+      "normalization_source": "unchanged_P_checkpoint",
+      "source_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+      "status": "passed"
+    },
+    "name": "same_rate",
+    "policy": "diag_same_rate_grounding-check-20261020-v1",
+    "success_evaluation": "not_run",
+    "updates": 1280
+  },
+  {
+    "checkpoint_dir": "/vol/lewam/checkpoints/diag_separate_rate_grounding-check-20261020-v1",
+    "final": {
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "elapsed_seconds": 29.460303940000017,
+      "empty_aux_batches": 18,
+      "epoch": 5,
+      "learning_rates": [
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        0.00014644660940672628
+      ],
+      "train": {
+        "act": 0.3016913487808779,
+        "aux": 0.5110050645343733,
+        "box": 0.5101455075200647,
+        "iou": 0.4896725308976022,
+        "reg": 1.2901924904435873,
+        "state": 0.010466329167684307,
+        "zstd": 0.965170168550685
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 663,
+      "validation": {
+        "act": 0.28195601142942905,
+        "aux": 0.2686305173920118,
+        "iou": 0.5928508173674345,
+        "reg": 2.0385128669440746,
+        "state": 0.0067676484904950485,
+        "zstd": 0.9817836862057447
+      },
+      "validation_boxes": 32,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    "full_labeled_validation": {
+      "checkpoint": "fixed_final",
+      "epoch": 5,
+      "examples": 299,
+      "iou": 0.5926351720672786
+    },
+    "head_lr": 0.001,
+    "initial_validation": {
+      "action_loss": 0.2782850470393896,
+      "examples": 2048,
+      "normalization_source": "unchanged_P_checkpoint",
+      "source_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+      "status": "passed"
+    },
+    "name": "separate_rate",
+    "policy": "diag_separate_rate_grounding-check-20261020-v1",
+    "success_evaluation": "not_run",
+    "updates": 1280
+  }
+]

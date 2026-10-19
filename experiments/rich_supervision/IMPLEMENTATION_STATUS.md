@@ -1,6 +1,8 @@
 # Implementation status
 
-**Latest completed work:** two copies of our trained model were fine-tuned for 5,120 updates each. The original scored 16/20. Primary, action-loss-selected epoch-1 policies scored ordinary 17/20 and extra supervision 15/20. The secondary, fixed epoch-20 policies scored ordinary 16/20 and extra supervision 14/20. Extra supervision did not improve task success in this run. Both workers stopped. See [the fine-tuning visual report](FINE_TUNING_REPORT.md); the fifty Q test episodes remain unevaluated.
+**Latest completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
+
+**Previous policy comparison:** two copies of our trained model were fine-tuned for 5,120 updates each. The original scored 16/20. Primary, action-loss-selected epoch-1 policies scored ordinary 17/20 and extra supervision 15/20. The secondary, fixed epoch-20 policies scored ordinary 16/20 and extra supervision 14/20. Extra supervision did not improve task success in this run. Both workers stopped. See [the fine-tuning visual report](FINE_TUNING_REPORT.md); the fifty Q test episodes remain unevaluated.
 
 **Previous milestone:** All three next steps completed; the seed-7 A/B-oracle diagnostic pilot had 0/20 task successes per arm. GPU workers stopped.
 **G0 technical readiness:** passed on Modal using real benchmark data.

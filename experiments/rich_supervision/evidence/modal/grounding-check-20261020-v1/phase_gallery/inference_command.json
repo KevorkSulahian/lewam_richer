@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/preview_grounding_phases.py",
+    "--storage",
+    "/vol/lewam",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/grounding-check-20261020-v1/phase_gallery",
+    "--run-id",
+    "grounding-check-20261020-v1"
+  ],
+  "elapsed_seconds": 22.033657507999997,
+  "log": "/vol/lewam/results/rich_supervision/modal/grounding-check-20261020-v1/phase_gallery/inference.log",
+  "output_tail": "23:19:42 | INFO  | __init__.py | generated new fontManager\n",
+  "returncode": 0,
+  "started_at": "2026-10-19T23:19:36.153636+00:00",
+  "status": "passed"
+}

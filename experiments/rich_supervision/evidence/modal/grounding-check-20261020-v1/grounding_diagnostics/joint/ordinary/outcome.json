@@ -1,0 +1,183 @@
+{
+  "arm": "A",
+  "best_validation_action_loss": 0.2818243126384914,
+  "checkpoint_sha256": "c9686115366c8d7e9a7faf73bee641ed95a2f70cd4c2f8b92dde5c6e16d3e533",
+  "config_sha256": "6206e7b6caafd369672657c73fab29995961e360d5d8975be29dc6649678b25e",
+  "epochs": 5,
+  "history": [
+    {
+      "data_crop_trace_sha256": "4b4e168c62097ca42c3f3f0179499f351b283eeb7b05bf84bfe03dc31a897add",
+      "elapsed_seconds": 29.552043185000002,
+      "empty_aux_batches": 256,
+      "epoch": 1,
+      "learning_rates": [
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      "train": {
+        "act": 0.3049266699817963,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2982600941322744,
+        "state": 0.01070349713700125,
+        "zstd": 0.9668078606482595
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.28186358604580164,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 1.999738309532404,
+        "state": 0.006899378873640671,
+        "zstd": 0.9855032339692116
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "0bf528f276e13631f50f391b973bbfcf6f5275ff9467727355eb4b4e7f4b9096",
+      "elapsed_seconds": 29.495424850999996,
+      "empty_aux_batches": 256,
+      "epoch": 2,
+      "learning_rates": [
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      "train": {
+        "act": 0.3060998079017736,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2959916479885578,
+        "state": 0.01063576755404938,
+        "zstd": 0.9660556933376938
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.28224391117691994,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 2.0240648463368416,
+        "state": 0.00678389634413179,
+        "zstd": 0.9724812526255846
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "d519d1d1fba5fcde3bc372fd387d7e967184e73159ce52131a9af5f4aa56b96d",
+      "elapsed_seconds": 29.500163751000002,
+      "empty_aux_batches": 256,
+      "epoch": 3,
+      "learning_rates": [
+        8.535533905932739e-06,
+        8.535533905932739e-06,
+        8.535533905932739e-06
+      ],
+      "train": {
+        "act": 0.30367803858825937,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2927906750701368,
+        "state": 0.010668604034435702,
+        "zstd": 0.9675695295445621
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.2830711202695966,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 2.031960293650627,
+        "state": 0.006789153921999969,
+        "zstd": 0.9787571020424366
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "0f32fca333b9e2e011d26a303cc76874ad3b4f04d247180cffbf7db991430a8b",
+      "elapsed_seconds": 29.51106854699998,
+      "empty_aux_batches": 256,
+      "epoch": 4,
+      "learning_rates": [
+        5e-06,
+        5e-06,
+        5e-06
+      ],
+      "train": {
+        "act": 0.2998419757350348,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2908666534349322,
+        "state": 0.010630139713612152,
+        "zstd": 0.9666314942296594
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.2827116986736655,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 2.0607884153723717,
+        "state": 0.006945616682060063,
+        "zstd": 0.9874526876956224
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    },
+    {
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "elapsed_seconds": 29.524576233999994,
+      "empty_aux_batches": 256,
+      "epoch": 5,
+      "learning_rates": [
+        1.4644660940672628e-06,
+        1.4644660940672628e-06,
+        1.4644660940672628e-06
+      ],
+      "train": {
+        "act": 0.3015129665727727,
+        "aux": 0.0,
+        "box": 0.0,
+        "iou": 0.0,
+        "reg": 1.2878897478803992,
+        "state": 0.010531761814490892,
+        "zstd": 0.9662923936266452
+      },
+      "train_examples": 16384,
+      "valid_training_boxes": 0,
+      "validation": {
+        "act": 0.2818243126384914,
+        "aux": 0.0,
+        "iou": 0.0,
+        "reg": 2.036811351776123,
+        "state": 0.0068166791897965595,
+        "zstd": 0.9831545408815145
+      },
+      "validation_boxes": 0,
+      "validation_examples": 2048,
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  ],
+  "host_memory_peak": "unavailable",
+  "initial_shared_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+  "native_policy_has_auxiliary_inputs": false,
+  "optimizer_updates": 1280,
+  "status": "passed",
+  "strict_policy_reload": "passed",
+  "synthetic": false,
+  "training_peak_allocated_gpu_bytes": 3984502784,
+  "training_peak_reserved_gpu_bytes": 6798966784
+}

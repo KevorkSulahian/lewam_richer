@@ -98,10 +98,10 @@ def main():
         for t in trace:
             assert t["measurement"]=="raw_loss_gradients_before_clipping_not_Adam_updates"
     for row,group in enumerate(("encoder","projector")):
-        axes[row,0].axhline(.1,color="#64748b",ls="--",label="Initial encoder calibration target")
+        if group=="encoder":axes[row,0].axhline(.1,color="#64748b",ls="--",label="Initial encoder calibration target")
         axes[row,0].set(title=f"{group.capitalize()} · relative gradient magnitude",ylabel="Weighted auxiliary / base gradient norm",yscale="log")
         axes[row,1].axhline(0,color="#64748b",ls="--")
-        axes[row,1].set(title=f"{group.capitalize()} · gradient direction",ylabel="Cosine · below zero means opposing directions",ylim=(-1,1))
+        axes[row,1].set(title=f"{group.capitalize()} · gradient direction",ylabel="Cosine of gradient directions",ylim=(-1,1))
     for ax in axes.flat:
         ax.set_xlabel("Optimizer updates completed before sampled batch");ax.grid(alpha=.15);ax.legend(frameon=False,fontsize=8)
     fig.suptitle("How the box objective interacts with the existing training objective",fontsize=15)
@@ -174,6 +174,12 @@ def main():
     probes={f["head_lr"]:f["history"][-1] for f in fits if f["experiment"]=="frozen_probe"}
     eight={f["head_lr"]:f["history"][-1] for f in fits if f["experiment"]=="eight_frame_memorization"}
     by_name={j["name"]:j for j in joint}
+    slow_history=histories["same_rate"];fast_history=histories["separate_rate"]
+    for a,b in zip(slow_history,fast_history):
+        assert a["valid_training_boxes"]==b["valid_training_boxes"]
+        assert a["data_crop_trace_sha256"]==b["data_crop_trace_sha256"]
+    labeled_presentations=sum(r["valid_training_boxes"] for r in slow_history)
+    presentations=sum(r["train_examples"] for r in slow_history)
     slow_joint=by_name["same_rate"]["full_labeled_validation"]["iou"]
     fast_joint=by_name["separate_rate"]["full_labeled_validation"]["iou"]
     gradient_table=[]
@@ -199,6 +205,23 @@ and {fast_joint:.3f} with the separate rate**. The corresponding action-validati
 **{by_name['same_rate']['final']['validation']['act']:.5f} and {by_name['separate_rate']['final']['validation']['act']:.5f}**;
 ordinary continued training was **{by_name['ordinary']['final']['validation']['act']:.5f}**.
 These are prediction diagnostics; none of these three new policies has a robot-task success score.
+
+Each supervised joint fit used **{labeled_presentations:,} usable box targets across {presentations:,}
+training-example presentations ({labeled_presentations/presentations:.1%})**. The dense frozen probes instead
+use a label on every sampled example. This difference is one reason a strong frozen probe does not
+guarantee strong joint training under the original sparse sampler.
+
+There is a second weakness to address before a longer run: the coefficient is calibrated only once.
+In sampled batches of the separate-rate fit, the weighted auxiliary encoder-gradient norm reached
+**{gradient_statistics['separate_rate']['encoder']['ratio_max']:.2f} times the base norm**, despite the initial
+0.10 calibration target. The old-rate fit peaked at **{gradient_statistics['same_rate']['encoder']['ratio_max']:.2f}**.
+The separate-rate gradients pointed against the combined base objective in
+**{gradient_statistics['separate_rate']['encoder']['negative_cosine_samples']}/{gradient_statistics['separate_rate']['encoder']['nonzero_samples']}**
+sampled nonzero batches. These are raw gradients before clipping, not proof of actual optimizer displacement or task harm.
+The cosines were small ({gradient_statistics['separate_rate']['encoder']['cosine_min']:.3f} to
+{gradient_statistics['separate_rate']['encoder']['cosine_max']:.3f}), so the directions were close to perpendicular.
+Negative signs alone do not establish a substantial conflict with the task.
+Better box learning alone does not establish that this setting produces a better robot policy.
 
 The higher rate is not universally better: on the fixed eight-frame memorization check,
 final training IoU was **{eight[1e-5]['train']['iou']:.3f} at 1e-5 and {eight[1e-3]['train']['iou']:.3f} at 1e-3**.
@@ -268,6 +291,12 @@ These measurements precede gradient clipping and AdamW; they do not measure actu
 and do not establish that a particular gradient caused task failure. Zero-norm observations are excluded from cosine statistics.
 
 ## Scope, artifacts and reproducibility
+
+**Proposed next experiment, not executed here:** first teach the new predictor with the existing policy frozen,
+then permit limited changes to the policy's image encoder while monitoring and bounding the auxiliary-gradient
+contribution. Compare complete robot-task success against both the unchanged source and ordinary continued
+training on identical starts before promoting any setting. The present results support that diagnostic direction;
+they do not establish that this next experiment will improve task completion.
 
 - One initialization and small bounded diagnostics. Pretraining already saw this demonstration pool.
   No unseen-data generalization or robot-task improvement has been measured here. No test episodes were evaluated.

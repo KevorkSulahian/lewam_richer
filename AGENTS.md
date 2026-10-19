@@ -16,3 +16,5 @@
   completed P checkpoint: ordinary continued training versus B-oracle supervision.
   The first bounded run is frozen in `experiments/rich_supervision/FINE_TUNING_RUN.md`.
   Preserve pretrained action units; disclose that the source saw the evaluation pool.
+
+- On 2026-10-20 the user authorized the focused grounding-learning checks and separate-head-rate diagnostic in `experiments/rich_supervision/GROUNDING_DIAGNOSTIC_RUN.md`. These completed with no new simulator rollout or full study. Preserve both the weak original-rate and stronger separate-rate box results, the increased auxiliary-gradient measurements, and the distinction from task success.

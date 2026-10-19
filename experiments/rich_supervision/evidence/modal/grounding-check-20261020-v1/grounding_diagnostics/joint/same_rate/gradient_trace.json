@@ -1,0 +1,422 @@
+[
+  {
+    "auxiliary_loss": 1.2362021207809448,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.35663580894470215,
+    "batch": 0,
+    "encoder": {
+      "auxiliary_norm": 0.8022080155272939,
+      "base_norm": 0.5567528862435153,
+      "cosine": -0.0355739946744522,
+      "weighted_auxiliary_norm": 0.05650733177708182,
+      "weighted_ratio": 0.10149445682867349
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.6664843210549646,
+      "base_norm": 0.30074804296118396,
+      "cosine": 0.015509441349189489,
+      "weighted_auxiliary_norm": 0.04694698871753499,
+      "weighted_ratio": 0.15610072888685167
+    },
+    "updates_completed": 0,
+    "valid_boxes": 2
+  },
+  {
+    "auxiliary_loss": 1.3557615280151367,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.339519739151001,
+    "batch": 1,
+    "encoder": {
+      "auxiliary_norm": 0.5569589875632807,
+      "base_norm": 0.6843052458379064,
+      "cosine": -0.01868663659705031,
+      "weighted_auxiliary_norm": 0.03923205164657831,
+      "weighted_ratio": 0.057331215689483885
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.4775296387785975,
+      "base_norm": 0.37864028798922134,
+      "cosine": 0.008570494388716246,
+      "weighted_auxiliary_norm": 0.03363706820370727,
+      "weighted_ratio": 0.08883647427572422
+    },
+    "updates_completed": 1,
+    "valid_boxes": 6
+  },
+  {
+    "auxiliary_loss": 1.3590164184570312,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.3547167479991913,
+    "batch": 2,
+    "encoder": {
+      "auxiliary_norm": 0.7086626484105956,
+      "base_norm": 0.5434031224139674,
+      "cosine": -0.0035132647749746577,
+      "weighted_auxiliary_norm": 0.04991801953691717,
+      "weighted_ratio": 0.0918618562866655
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.6201390780692709,
+      "base_norm": 0.2926631096129165,
+      "cosine": -0.028700348383659854,
+      "weighted_auxiliary_norm": 0.04368244140437871,
+      "weighted_ratio": 0.14925844757869958
+    },
+    "updates_completed": 2,
+    "valid_boxes": 4
+  },
+  {
+    "auxiliary_loss": 1.467594027519226,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.32811644673347473,
+    "batch": 3,
+    "encoder": {
+      "auxiliary_norm": 1.121296083487806,
+      "base_norm": 0.5253640774397653,
+      "cosine": 0.02857538157366052,
+      "weighted_auxiliary_norm": 0.07898381539897754,
+      "weighted_ratio": 0.1503411039899912
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.9789570252568826,
+      "base_norm": 0.29722436626102694,
+      "cosine": 0.015517790634347047,
+      "weighted_auxiliary_norm": 0.06895748777246369,
+      "weighted_ratio": 0.23200482732934546
+    },
+    "updates_completed": 3,
+    "valid_boxes": 2
+  },
+  {
+    "auxiliary_loss": 0.9718025326728821,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.33305901288986206,
+    "batch": 127,
+    "encoder": {
+      "auxiliary_norm": 1.4364059265328895,
+      "base_norm": 0.5685805581856436,
+      "cosine": -0.012343477713057742,
+      "weighted_auxiliary_norm": 0.10118007385379833,
+      "weighted_ratio": 0.1779520463673024
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 1.154864795995234,
+      "base_norm": 0.2595871620651046,
+      "cosine": 0.00830924772471058,
+      "weighted_auxiliary_norm": 0.08134838710391107,
+      "weighted_ratio": 0.31337600232907065
+    },
+    "updates_completed": 127,
+    "valid_boxes": 2
+  },
+  {
+    "auxiliary_loss": 1.3201857805252075,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.36973634362220764,
+    "batch": 255,
+    "encoder": {
+      "auxiliary_norm": 0.8434356527742876,
+      "base_norm": 0.6222993198618482,
+      "cosine": -0.009089246691214305,
+      "weighted_auxiliary_norm": 0.059411396223221453,
+      "weighted_ratio": 0.09547077158369853
+    },
+    "epoch": 1,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.619616184449719,
+      "base_norm": 0.33293164408528564,
+      "cosine": -0.01175292535285343,
+      "weighted_auxiliary_norm": 0.043645608908726416,
+      "weighted_ratio": 0.131094804846925
+    },
+    "updates_completed": 255,
+    "valid_boxes": 3
+  },
+  {
+    "auxiliary_loss": 1.1393882036209106,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.4190007746219635,
+    "batch": 127,
+    "encoder": {
+      "auxiliary_norm": 1.5053773496920366,
+      "base_norm": 0.580916162214916,
+      "cosine": -0.07617363793524097,
+      "weighted_auxiliary_norm": 0.10603840363379893,
+      "weighted_ratio": 0.18253650101504476
+    },
+    "epoch": 2,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 1.3215149138753257,
+      "base_norm": 0.30213950994084304,
+      "cosine": -0.06261100663773542,
+      "weighted_auxiliary_norm": 0.09308717968572083,
+      "weighted_ratio": 0.30809336952968086
+    },
+    "updates_completed": 383,
+    "valid_boxes": 3
+  },
+  {
+    "auxiliary_loss": 1.5594943761825562,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.39658284187316895,
+    "batch": 255,
+    "encoder": {
+      "auxiliary_norm": 1.4038714744748457,
+      "base_norm": 0.6490361311454995,
+      "cosine": -0.0054047376132316995,
+      "weighted_auxiliary_norm": 0.09888835519598733,
+      "weighted_ratio": 0.1523618646953551
+    },
+    "epoch": 2,
+    "learning_rates": [
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 1.2380843141313156,
+      "base_norm": 0.3385676948616411,
+      "cosine": -0.03447793154950118,
+      "weighted_auxiliary_norm": 0.08721034912700736,
+      "weighted_ratio": 0.25758615027534354
+    },
+    "updates_completed": 511,
+    "valid_boxes": 1
+  },
+  {
+    "auxiliary_loss": 1.328165054321289,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.34700167179107666,
+    "batch": 127,
+    "encoder": {
+      "auxiliary_norm": 1.4003225227513159,
+      "base_norm": 0.7118350221897753,
+      "cosine": 0.008408231638936354,
+      "weighted_auxiliary_norm": 0.09863836792507913,
+      "weighted_ratio": 0.13856914151490304
+    },
+    "epoch": 3,
+    "learning_rates": [
+      8.535533905932739e-06,
+      8.535533905932739e-06,
+      8.535533905932739e-06,
+      8.535533905932739e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 1.12708602994266,
+      "base_norm": 0.34683053401806924,
+      "cosine": -0.040727893432072615,
+      "weighted_auxiliary_norm": 0.07939165777771633,
+      "weighted_ratio": 0.2289061947861262
+    },
+    "updates_completed": 639,
+    "valid_boxes": 2
+  },
+  {
+    "auxiliary_loss": 1.0751633644104004,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.38366609811782837,
+    "batch": 255,
+    "encoder": {
+      "auxiliary_norm": 1.0452248392568986,
+      "base_norm": 0.559287673910745,
+      "cosine": -0.009151750691706224,
+      "weighted_auxiliary_norm": 0.07362537600015673,
+      "weighted_ratio": 0.13164133492401334
+    },
+    "epoch": 3,
+    "learning_rates": [
+      8.535533905932739e-06,
+      8.535533905932739e-06,
+      8.535533905932739e-06,
+      8.535533905932739e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.8575285061026756,
+      "base_norm": 0.29978034451842117,
+      "cosine": -0.056806171512041224,
+      "weighted_auxiliary_norm": 0.06040409328345905,
+      "weighted_ratio": 0.20149450885612444
+    },
+    "updates_completed": 767,
+    "valid_boxes": 3
+  },
+  {
+    "auxiliary_loss": 1.2243913412094116,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.33648860454559326,
+    "batch": 127,
+    "encoder": {
+      "auxiliary_norm": 0.8707099719182654,
+      "base_norm": 0.7424416357921195,
+      "cosine": 0.005802381568052454,
+      "weighted_auxiliary_norm": 0.0613325924354654,
+      "weighted_ratio": 0.0826093115993272
+    },
+    "epoch": 4,
+    "learning_rates": [
+      5e-06,
+      5e-06,
+      5e-06,
+      5e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.6382269519883496,
+      "base_norm": 0.3966078730328834,
+      "cosine": -0.018927006265502845,
+      "weighted_auxiliary_norm": 0.04495654671485179,
+      "weighted_ratio": 0.11335263309592537
+    },
+    "updates_completed": 895,
+    "valid_boxes": 5
+  },
+  {
+    "auxiliary_loss": 1.2450510263442993,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.3670201599597931,
+    "batch": 255,
+    "encoder": {
+      "auxiliary_norm": 0.7856496143354441,
+      "base_norm": 0.49549142812691715,
+      "cosine": 0.0034078316979615202,
+      "weighted_auxiliary_norm": 0.05534096214260383,
+      "weighted_ratio": 0.11168904041752378
+    },
+    "epoch": 4,
+    "learning_rates": [
+      5e-06,
+      5e-06,
+      5e-06,
+      5e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.6762963905922353,
+      "base_norm": 0.2999143617309486,
+      "cosine": -0.01912452383611345,
+      "weighted_auxiliary_norm": 0.047638148439241225,
+      "weighted_ratio": 0.15883917050286883
+    },
+    "updates_completed": 1023,
+    "valid_boxes": 5
+  },
+  {
+    "auxiliary_loss": 0.9846059679985046,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.34872740507125854,
+    "batch": 127,
+    "encoder": {
+      "auxiliary_norm": 1.2783304305874637,
+      "base_norm": 0.6626261267171224,
+      "cosine": 0.036625195406785306,
+      "weighted_auxiliary_norm": 0.0900452754943683,
+      "weighted_ratio": 0.13589152595066475
+    },
+    "epoch": 5,
+    "learning_rates": [
+      1.4644660940672628e-06,
+      1.4644660940672628e-06,
+      1.4644660940672628e-06,
+      1.4644660940672628e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.8281977639529919,
+      "base_norm": 0.33903978333206597,
+      "cosine": -0.014249177501253183,
+      "weighted_auxiliary_norm": 0.05833804314952864,
+      "weighted_ratio": 0.17206842977595513
+    },
+    "updates_completed": 1151,
+    "valid_boxes": 3
+  },
+  {
+    "auxiliary_loss": 1.0792725086212158,
+    "auxiliary_weight": 0.07043974964515827,
+    "base_loss": 0.44644540548324585,
+    "batch": 255,
+    "encoder": {
+      "auxiliary_norm": 0.6363140060141703,
+      "base_norm": 0.42351647094574524,
+      "cosine": -0.008566043003934785,
+      "weighted_auxiliary_norm": 0.04482179927934589,
+      "weighted_ratio": 0.10583248197940288
+    },
+    "epoch": 5,
+    "learning_rates": [
+      1.4644660940672628e-06,
+      1.4644660940672628e-06,
+      1.4644660940672628e-06,
+      1.4644660940672628e-06
+    ],
+    "measurement": "raw_loss_gradients_before_clipping_not_Adam_updates",
+    "projector": {
+      "auxiliary_norm": 0.5567346326182845,
+      "base_norm": 0.23055293275274524,
+      "cosine": 0.0035936607296257863,
+      "weighted_auxiliary_norm": 0.03921624814042112,
+      "weighted_ratio": 0.17009650526752695
+    },
+    "updates_completed": 1279,
+    "valid_boxes": 2
+  }
+]
