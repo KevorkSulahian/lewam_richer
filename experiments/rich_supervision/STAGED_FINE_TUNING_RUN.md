@@ -70,6 +70,7 @@ and body learning rates prevent attributing any task gain to labels alone.
 - Preserve all sixty videos. Show side-by-side inference and ten deterministic
   box previews: first two validation episodes, five uniformly spaced retained
   labels per episode. Do not choose previews by prediction quality or task success.
+  The two animated robot previews use the first two frozen-manifest starts regardless of outcome.
 
 ## Runtime bound and evidence
 
