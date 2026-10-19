@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at": "2026-10-18T19:50:12.067897+00:00",
-  "status": "training_complete_evaluation_recovery_prepared",
+  "status": "training_complete_evaluation_recovery_running",
   "protocol": "P upstream TC baseline",
   "run_name": "p_tc_seed42-20261019-v1",
   "training_seed": 42,
@@ -95,5 +95,8 @@
     "gpu": "L40S",
     "host_memory_GiB": 96,
     "cpu_physical_cores": 8
-  }
+  },
+  "evaluation_recovery_app_id": "ap-zzGSHgOF5BiEPlsDvkeMad",
+  "training_elapsed_hours": 12.283528206045279,
+  "best_epoch": 113
 }

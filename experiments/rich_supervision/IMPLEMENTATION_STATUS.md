@@ -1,8 +1,8 @@
 # Implementation status
 
-**Current part:** Full P baseline training is running on Modal; detached startup verified.
+**Current part:** Full P training completed; native evaluation is recovering from a memory-limited worker failure.
 **G0 technical readiness:** passed on Modal using real benchmark data.
-**G1 baseline reproduction:** running; no completed baseline result yet.
+**G1 baseline reproduction:** training complete; final control evaluation pending.
 **Teacher inference and rich-supervision training:** not run.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
@@ -35,7 +35,7 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local integrity/audit/helper/profile/baseline tests | 59 passed |
+| Local integrity/audit/helper/profile/baseline/results tests | 66 passed |
 | Upstream data tests on Modal | 9 passed |
 | Tool Hang acquisition | 5,030,456,346 bytes; pinned revision and LFS SHA-256 verified |
 | Dataset inspection | 200 episodes, 95,962 frames; all action rows finite |
@@ -77,8 +77,9 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Await the active full P seed-42 training (120 epochs, 160,320 updates) with the measured
-   L4/mmap/four-worker settings, then the initial 50-episode TC evaluation.
+1. Finish the evaluation-only recovery for the completed P seed-42 fit
+   (120 epochs; 12.28 hours training). The recovery uses L40S / 96 GiB RAM
+   after the original worker was killed during the 50-environment evaluation.
    The central planning scenario is 15.7 worker-hours / approximately
    $19.54 requested compute, including contingency; see the report
    for exclusions and uncertainty. `baseline_P_manifest.json` records the exact
@@ -98,3 +99,5 @@ Local checks from the checkout root:
 ```
 
 Cloud stage commands and their resource limits are in [MODAL_RUNTIME.md](MODAL_RUNTIME.md).
+
+See [BASELINE_REPORT.md](BASELINE_REPORT.md) for complete learning curves and the exact checkpoint. Training is not being repeated.

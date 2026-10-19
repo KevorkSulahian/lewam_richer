@@ -158,3 +158,22 @@ Training has an 18-hour command limit, evaluation a 90-minute limit, and the
 function a 20-hour limit plus a separate 600-second startup allowance. These are
 execution bounds, not an exact 13-hour duration or billing guarantee. The
 measured forecast is in `THROUGHPUT_REPORT.md`. No A/B/C/D study is launched.
+
+## Evaluation-only recovery
+
+The original 32 GiB worker was killed (SIGKILL/137) during 50-environment
+evaluation after all 120 training epochs completed. Recovery uses one L40S,
+eight CPU cores, and 96 GiB host RAM; the native evaluation command is unchanged.
+The worker verifies the completed training epoch and all checkpoint hashes,
+archives incomplete evaluation artifacts without deletion, and requires all
+50 boolean native episode outcomes. Its function timeout is 90 minutes,
+subprocess limit 75 minutes, and automatic retries remain disabled.
+
+```bash
+/home/hero/RLM_test/.venv/bin/python -m modal run --detach modal_lewam.py \
+  --stage baseline_eval --run-id YOUR_NEW_UNIQUE_EVAL_ATTEMPT \
+  --trained-run-id seed42-20261019-v1
+```
+
+Do not submit a duplicate recovery to check status. The active attempt is
+`seed42-20261019-eval-v2`. The full training function is not called by this stage.
