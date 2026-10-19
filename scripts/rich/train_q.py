@@ -38,9 +38,14 @@ def main():
     parser.add_argument("--overfit",action="store_true")
     parser.add_argument("--resume",action="store_true")
     parser.add_argument("--init-policy",help="Continue the pinned P checkpoint; separate FT_from_P protocol")
+    parser.add_argument("--head-lr",type=float,help="Separate training-only grounding-head rate for FT diagnostics")
+    parser.add_argument("--gradient-every",type=int,default=0,help="Observe pre-clip loss gradients at this interval")
     args=parser.parse_args()
     from lewam.rich_supervision.remote_runtime import validate_run_id
     validate_run_id(args.run_name)
+    if args.head_lr is not None and (not args.init_policy or args.arm!="B-oracle" or not 1e-6<=args.head_lr<=1e-3):
+        raise ValueError("Separate head rate requires pretrained B-oracle and bounds [1e-6,1e-3]")
+    if not 0<=args.gradient_every<=256:raise ValueError("Gradient observation interval must be 0..256")
     if not 1<=args.epochs<=(20 if args.init_policy else 10) or not 1<=args.steps<=256:raise ValueError("Run bounds exceeded")
     if args.init_policy and args.overfit:raise ValueError("The fine-tuning run reuses the passed oracle gate; no overfit on P weights")
     q=args.q_artifacts;out=args.output;out.mkdir(parents=True,exist_ok=True)
@@ -129,7 +134,7 @@ def main():
         if receipt["status"]!="passed":raise ValueError("One-batch overfit gate failed")
         return
     groups=native.build_param_groups(model,None,cfg.train)
-    if head is not None:groups.append({"params":list(head.parameters()),"lr":cfg.train.lr,"name":"grounding"})
+    if head is not None:groups.append({"params":list(head.parameters()),"lr":args.head_lr if args.head_lr is not None else cfg.train.lr,"name":"grounding"})
     parameters=[p for group in groups for p in group["params"]]
     if len({id(p) for p in parameters})!=len(parameters):raise ValueError("Duplicated optimizer parameters")
     if {id(p) for p in parameters}!={id(p) for p in model.parameters()}|({id(p) for p in head.parameters()} if head else set()):
@@ -187,6 +192,9 @@ def main():
         for name in (("datasets.py","heads.py","reproducibility.py","splits.py","transforms.py")+(("finetuning.py",) if args.init_policy else ()))})
     run_config["runtime"]={"torch":torch.__version__,"cuda":torch.version.cuda,"gpu":torch.cuda.get_device_name(0)}
     run_config["auxiliary_parameters"]=sum(p.numel() for p in head.parameters()) if head else 0
+    if args.head_lr is not None or args.gradient_every:
+        run_config.update(head_learning_rate=args.head_lr if args.head_lr is not None else float(cfg.train.lr),
+            gradient_observation_interval=args.gradient_every,diagnostic_run=True)
     run_config["validation_batches"]=32
     run_config["seeds"]={"shared_initialization":7,"auxiliary_initialization":9007,"crop_bank":20261018,
         "pilot_policy":70007,"base_noise":"stable_seed(7, epoch, batch, train-flow-dropout)",
@@ -223,6 +231,7 @@ def main():
             "examples":initial_count,"source_state_sha256":initial_hash,"normalization_source":"unchanged_P_checkpoint"})
         captured.clear();del base,aux
     torch.cuda.reset_peak_memory_stats()
+    gradient_trace=json.loads((out/"gradient_trace.json").read_text()) if args.resume and (out/"gradient_trace.json").exists() else []
     for epoch in range(start_epoch,args.epochs):
         tick=time.monotonic();model.train()
         if head:head.train()
@@ -233,6 +242,16 @@ def main():
             base,aux,terms,aux_terms,n=run(batch,meta,training=True,seed=stable_seed(7,epoch,step,"train-flow-dropout"))
             loss=base if head is None else base+weight*aux
             if not torch.isfinite(loss):raise ValueError("Nonfinite Q loss")
+            update=epoch*args.steps+step
+            if head and args.gradient_every and (update<4 or (update+1)%args.gradient_every==0):
+                from lewam.rich_supervision.gradient_diagnostics import gradient_comparison
+                observation=gradient_comparison(base,aux,model.encoder.named_parameters(),weight)
+                gradient_trace.append({"updates_completed":update,"epoch":epoch+1,"batch":step,
+                    "valid_boxes":aux_terms["valid_boxes"],"base_loss":float(base.detach()),
+                    "auxiliary_loss":float(aux.detach()),"auxiliary_weight":weight,
+                    "learning_rates":[float(g["lr"]) for g in optimizer.param_groups],
+                    "measurement":"raw_loss_gradients_before_clipping_not_Adam_updates",**observation})
+                atomic_json(out/"gradient_trace.json",gradient_trace)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(),1.)
             if head:torch.nn.utils.clip_grad_norm_(head.parameters(),1.)
@@ -255,6 +274,7 @@ def main():
             "train_examples":counts,"validation_examples":val_count,"valid_training_boxes":valid_total,"empty_aux_batches":empty,
             "validation_boxes":val_boxes,"data_crop_trace_sha256":trace.hexdigest(),"validation_trace_sha256":val_trace.hexdigest(),
             "elapsed_seconds":time.monotonic()-tick}
+        if args.gradient_every or args.head_lr is not None:row["learning_rates"]=[float(g["lr"]) for g in optimizer.param_groups]
         row["train"]["iou"]=iou_total/max(1,valid_total)
         row["validation"]["iou"]=val_iou_total/max(1,val_boxes)
         if not all(np.isfinite(v) for v in row["train"].values()) or not all(np.isfinite(v) for v in row["validation"].values()):
