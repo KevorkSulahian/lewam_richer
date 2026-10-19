@@ -86,7 +86,11 @@ def main():
     assert len(active)==1024
     for r in active:
         assert r["cap"]==.1 and r["measurement"]=="raw_gradients_before_clipping_not_Adam_displacement"
-        for group in ("encoder","projector"):assert r[group]["weighted_ratio"]<=.1+1e-6
+        for group in ("encoder","projector"):
+            a,b=r[group]["base_norm"],r[group]["auxiliary_norm"]
+            computed=r["weight"]*b/a if a else 0.
+            if not a:assert r["weight"]*b==0.
+            assert abs(computed-r[group]["weighted_ratio"])<1e-9 and computed<=.1+1e-6
     max_ratios={g:max(r[g]["weighted_ratio"] for r in active) for g in ("encoder","projector")}
     assert fits[2]["cap_enforced_updates"]==1024
     for group in max_ratios:assert abs(max_ratios[group]-fits[2]["maximum_capped_ratios"][group])<1e-9

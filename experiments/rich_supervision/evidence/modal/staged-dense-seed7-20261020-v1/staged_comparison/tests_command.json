@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_staged.py",
+    "tests/rich_supervision/test_gradient_diagnostics.py",
+    "tests/rich_supervision/test_q_runtime.py",
+    "tests/rich_supervision/test_finetuning.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/staged-dense-seed7-20261020-v1/staged_comparison/tests.xml"
+  ],
+  "elapsed_seconds": 5.008269196,
+  "log": "/vol/lewam/results/rich_supervision/modal/staged-dense-seed7-20261020-v1/staged_comparison/tests.log",
+  "output_tail": "............                                                             [100%]\n12 passed in 3.52s\n",
+  "returncode": 0,
+  "started_at": "2026-10-19T23:42:47.746238+00:00",
+  "status": "passed"
+}

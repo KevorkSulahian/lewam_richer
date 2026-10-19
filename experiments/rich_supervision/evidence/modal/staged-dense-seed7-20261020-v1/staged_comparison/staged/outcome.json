@@ -1,0 +1,209 @@
+{
+  "arm": "staged",
+  "cap_enforced_updates": 1024,
+  "checkpoint_dir": "/vol/lewam/checkpoints/stage_staged_staged-dense-seed7-20261020-v1",
+  "checkpoint_manifest": {
+    "grounding_final.pt": {
+      "bytes": 104075,
+      "sha256": "1103465cfc26e077d26a634c0964fce73472f9621ca144fbaa33d332a13aac66"
+    },
+    "lewam_best.pt": {
+      "bytes": 63625531,
+      "sha256": "adb0deca6b44ea4bfcbb5cf9f5801bddfbb55fdcd737a5d120a25c0c417d6cfd"
+    },
+    "staged_full.pt": {
+      "bytes": 132038672,
+      "sha256": "2638d72842f409b0a56fe33787c21b0fbf412b2d20d0749eb62143d9cf4791ed"
+    }
+  },
+  "final_policy_file_sha256": "adb0deca6b44ea4bfcbb5cf9f5801bddfbb55fdcd737a5d120a25c0c417d6cfd",
+  "final_policy_state_sha256": "f5583d33494ddf26154ad1fe0a447154d6bf00dceebf08546337644e186090b3",
+  "forbidden_parameter_or_buffer_changes": [],
+  "full_gradient_trace_path": "/vol/lewam/results/rich_supervision/modal/staged-dense-seed7-20261020-v1/staged_comparison/staged/all_gradient_updates.jsonl",
+  "full_gradient_trace_sha256": "cc924dd856faf7017efa80b0e26585b8f3d01f0a20a2f6699f817f85c701bfb5",
+  "head_updates": 1280,
+  "history": [
+    {
+      "action_presentations": 16384,
+      "body_lr": 1e-06,
+      "data_crop_trace_sha256": "4b4e168c62097ca42c3f3f0179499f351b283eeb7b05bf84bfe03dc31a897add",
+      "dense_label_trace_sha256": "a6f63b2caab6755438674fe4108b070de64a517cf00624df1f0cb941757b2a57",
+      "elapsed_seconds": 11.841061990000014,
+      "epoch": 1,
+      "head_lr": 0.001,
+      "labeled_presentations": 8192,
+      "train_action_loss": 0.2939083513338119,
+      "train_box_iou": 0.7287807422690094,
+      "train_box_loss": 0.2816712353960611,
+      "trainable_parameter_names": [],
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.27828504517674446,
+        "box_examples": 299,
+        "box_iou": 0.7118561112362406,
+        "box_loss": 0.3008842751333945,
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    {
+      "action_presentations": 16384,
+      "body_lr": 1e-06,
+      "data_crop_trace_sha256": "0bf528f276e13631f50f391b973bbfcf6f5275ff9467727355eb4b4e7f4b9096",
+      "dense_label_trace_sha256": "5b20bdfa1a82ce6d0c222eae1218c59ff81188a05130f5061dcb052c7f08310b",
+      "elapsed_seconds": 13.992035412999996,
+      "epoch": 2,
+      "head_lr": 0.001,
+      "labeled_presentations": 8192,
+      "train_action_loss": 0.295412287930958,
+      "train_box_iou": 0.7461130304727703,
+      "train_box_loss": 0.2629323916626163,
+      "trainable_parameter_names": [
+        "encoder.projector.net.0.weight",
+        "encoder.projector.net.0.bias",
+        "encoder.projector.net.1.weight",
+        "encoder.projector.net.1.bias",
+        "encoder.projector.net.3.weight",
+        "encoder.projector.net.3.bias"
+      ],
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.27816592575982213,
+        "box_examples": 299,
+        "box_iou": 0.7148917672227457,
+        "box_loss": 0.2993575572768183,
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    {
+      "action_presentations": 16384,
+      "body_lr": 8.535533905932737e-07,
+      "data_crop_trace_sha256": "d519d1d1fba5fcde3bc372fd387d7e967184e73159ce52131a9af5f4aa56b96d",
+      "dense_label_trace_sha256": "125ddd91a057fc06702d1ba9168a18cfa197f6fb04471d4568b0b09b89f0de1b",
+      "elapsed_seconds": 13.966680789000009,
+      "epoch": 3,
+      "head_lr": 0.0008535533905932737,
+      "labeled_presentations": 8192,
+      "train_action_loss": 0.294178367825225,
+      "train_box_iou": 0.75806850544177,
+      "train_box_loss": 0.2502426185528748,
+      "trainable_parameter_names": [
+        "encoder.projector.net.0.weight",
+        "encoder.projector.net.0.bias",
+        "encoder.projector.net.1.weight",
+        "encoder.projector.net.1.bias",
+        "encoder.projector.net.3.weight",
+        "encoder.projector.net.3.bias"
+      ],
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.2781026344746351,
+        "box_examples": 299,
+        "box_iou": 0.718635504660399,
+        "box_loss": 0.2935859441358509,
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    {
+      "action_presentations": 16384,
+      "body_lr": 5e-07,
+      "data_crop_trace_sha256": "0f32fca333b9e2e011d26a303cc76874ad3b4f04d247180cffbf7db991430a8b",
+      "dense_label_trace_sha256": "6a14d3a05bc15efbecd90ec536ce00954165c2053a3838ae172d7cb90b73bbc3",
+      "elapsed_seconds": 16.117393368999956,
+      "epoch": 4,
+      "head_lr": 0.0005,
+      "labeled_presentations": 8192,
+      "train_action_loss": 0.2914945468073711,
+      "train_box_iou": 0.7757831073831767,
+      "train_box_loss": 0.23137620667694137,
+      "trainable_parameter_names": [
+        "encoder.trunk.7.0.conv1.weight",
+        "encoder.trunk.7.0.bn1.weight",
+        "encoder.trunk.7.0.bn1.bias",
+        "encoder.trunk.7.0.conv2.weight",
+        "encoder.trunk.7.0.bn2.weight",
+        "encoder.trunk.7.0.bn2.bias",
+        "encoder.trunk.7.0.downsample.0.weight",
+        "encoder.trunk.7.0.downsample.1.weight",
+        "encoder.trunk.7.0.downsample.1.bias",
+        "encoder.trunk.7.1.conv1.weight",
+        "encoder.trunk.7.1.bn1.weight",
+        "encoder.trunk.7.1.bn1.bias",
+        "encoder.trunk.7.1.conv2.weight",
+        "encoder.trunk.7.1.bn2.weight",
+        "encoder.trunk.7.1.bn2.bias",
+        "encoder.kp_conv.weight",
+        "encoder.kp_conv.bias",
+        "encoder.projector.net.0.weight",
+        "encoder.projector.net.0.bias",
+        "encoder.projector.net.1.weight",
+        "encoder.projector.net.1.bias",
+        "encoder.projector.net.3.weight",
+        "encoder.projector.net.3.bias"
+      ],
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.27800030214712024,
+        "box_examples": 299,
+        "box_iou": 0.7371777148549772,
+        "box_loss": 0.27406393559680736,
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    {
+      "action_presentations": 16384,
+      "body_lr": 1.4644660940672627e-07,
+      "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+      "dense_label_trace_sha256": "dd3bf1ac5d7ab0f48833aec6d15c923eb7d760087fa4ee3a6b38f886f1f35f44",
+      "elapsed_seconds": 15.981351301000018,
+      "epoch": 5,
+      "head_lr": 0.00014644660940672628,
+      "labeled_presentations": 8192,
+      "train_action_loss": 0.2940332652069628,
+      "train_box_iou": 0.7956525792833418,
+      "train_box_loss": 0.21030007035005838,
+      "trainable_parameter_names": [
+        "encoder.trunk.7.0.conv1.weight",
+        "encoder.trunk.7.0.bn1.weight",
+        "encoder.trunk.7.0.bn1.bias",
+        "encoder.trunk.7.0.conv2.weight",
+        "encoder.trunk.7.0.bn2.weight",
+        "encoder.trunk.7.0.bn2.bias",
+        "encoder.trunk.7.0.downsample.0.weight",
+        "encoder.trunk.7.0.downsample.1.weight",
+        "encoder.trunk.7.0.downsample.1.bias",
+        "encoder.trunk.7.1.conv1.weight",
+        "encoder.trunk.7.1.bn1.weight",
+        "encoder.trunk.7.1.bn1.bias",
+        "encoder.trunk.7.1.conv2.weight",
+        "encoder.trunk.7.1.bn2.weight",
+        "encoder.trunk.7.1.bn2.bias",
+        "encoder.kp_conv.weight",
+        "encoder.kp_conv.bias",
+        "encoder.projector.net.0.weight",
+        "encoder.projector.net.0.bias",
+        "encoder.projector.net.1.weight",
+        "encoder.projector.net.1.bias",
+        "encoder.projector.net.3.weight",
+        "encoder.projector.net.3.bias"
+      ],
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.27796539245173335,
+        "box_examples": 299,
+        "box_iou": 0.7536180033332927,
+        "box_loss": 0.25680466604272656,
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    }
+  ],
+  "initial_head_state_sha256": "d7ae9a3fd624c5adbd57047084bd9a19ca5538d7ca95200135fcb3dff7022680",
+  "initial_policy_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+  "maximum_capped_ratios": {
+    "encoder": 0.10000000000000003,
+    "projector": 0.10000000000000003
+  },
+  "policy": "stage_staged_staged-dense-seed7-20261020-v1",
+  "policy_updates": 1024,
+  "status": "passed",
+  "strict_native_reload": "passed"
+}
