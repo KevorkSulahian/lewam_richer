@@ -18,3 +18,5 @@
   Preserve pretrained action units; disclose that the source saw the evaluation pool.
 
 - On 2026-10-20 the user authorized the focused grounding-learning checks and separate-head-rate diagnostic in `experiments/rich_supervision/GROUNDING_DIAGNOSTIC_RUN.md`. These completed with no new simulator rollout or full study. Preserve both the weak original-rate and stronger separate-rate box results, the increased auxiliary-gradient measurements, and the distinction from task success.
+
+- The subsequent “let's do it” authorizes `experiments/rich_supervision/STAGED_FINE_TUNING_RUN.md`: one bounded frozen/ordinary/staged warm-head comparison, matched dense labels, ongoing gradient caps, and sixty native rollouts on twenty shared validation starts. This is separate from the final four-arm study; retain all outcomes and familiar-data limitations.
