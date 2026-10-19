@@ -1,6 +1,8 @@
 # Rich-supervision experiment workspace
 
-The three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
+**New active work:** fine-tuning two copies of the completed P checkpoint, ordinary versus extra tool supervision. CPU readiness checks passed: twelve Modal tests and a real-data check of the actual pretrained weights.
+
+The previous three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
 the frozen Q held-out pipeline, and a matched seed-7 A/B-oracle short pilot.
 
 | Experiment | Training and models | Evaluation | Measured result |
@@ -15,6 +17,7 @@ B-oracle's final validation box IoU is 0.356 on 32 retained labeled targets in t
 Human-reviewed core B, teacher inference, full-length Q training and the final four-arm study remain pending.
 Both GPU workers stopped; artifacts persist on the project Modal Volume.
 
+- [Current paired fine-tuning scope](FINE_TUNING_RUN.md)
 - [Current implementation status](IMPLEMENTATION_STATUS.md)
 - [Bootstrap results and limitations](BOOTSTRAP_REPORT.md)
 - [Visual throughput report and measured baseline budget](THROUGHPUT_REPORT.md)

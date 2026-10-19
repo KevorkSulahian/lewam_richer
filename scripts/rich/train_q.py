@@ -37,10 +37,12 @@ def main():
     parser.add_argument("--steps",type=int,default=256)
     parser.add_argument("--overfit",action="store_true")
     parser.add_argument("--resume",action="store_true")
+    parser.add_argument("--init-policy",help="Continue the pinned P checkpoint; separate FT_from_P protocol")
     args=parser.parse_args()
     from lewam.rich_supervision.remote_runtime import validate_run_id
     validate_run_id(args.run_name)
-    if not 1<=args.epochs<=10 or not 1<=args.steps<=256:raise ValueError("Pilot bounds exceeded")
+    if not 1<=args.epochs<=(20 if args.init_policy else 10) or not 1<=args.steps<=256:raise ValueError("Run bounds exceeded")
+    if args.init_policy and args.overfit:raise ValueError("The fine-tuning run reuses the passed oracle gate; no overfit on P weights")
     q=args.q_artifacts;out=args.output;out.mkdir(parents=True,exist_ok=True)
     split=json.loads((q/"split.json").read_text());validate_split(split)
     statistics=json.loads((q/"action_statistics.json").read_text())
@@ -53,7 +55,7 @@ def main():
     with initialize_config_dir(version_base="1.3",config_dir=str(ROOT/"configs/train")):
         cfg=compose(config_name="tc",overrides=["seed=7",f"dataset_path={args.storage/'datasets/toolhang.h5'}",f"run_name={args.run_name}",
             f"train.epochs={args.epochs}",f"train.steps_per_epoch={args.steps}",f"resume={str(args.resume).lower()}",
-            "train.warmup_epochs=1","data.load_in_ram=false","data.num_workers=2"])
+            "train.warmup_epochs=1","data.load_in_ram=false","data.num_workers=2"]+(["train.lr=1e-5"] if args.init_policy else []))
     torch.backends.cudnn.benchmark=False
     torch.use_deterministic_algorithms(True,warn_only=True)
     device="cuda" if torch.cuda.is_available() else "cpu"
@@ -63,6 +65,16 @@ def main():
     if file_sha256(args.storage/"decomp/toolhang/pixels.npy")!=fingerprint["decoded_sha256"]:
         raise ValueError("Decoded image source changed")
     with h5py.File(args.storage/"datasets/toolhang.h5","r") as h:raw=np.asarray(h["action"][:])
+    model_cfg=native.model_config(cfg,7)
+    source_config=None;source_weights=None;source_state_hash=None
+    if args.init_policy:
+        from lewam.rich_supervision.finetuning import SOURCE_POLICY,SOURCE_SHA256,source_statistics
+        if args.init_policy!=SOURCE_POLICY:raise ValueError("Only the pinned completed P checkpoint is authorized")
+        source_dir=args.storage/"checkpoints"/args.init_policy
+        source_weights=source_dir/"lewam_best.pt"
+        if file_sha256(source_weights)!=SOURCE_SHA256:raise ValueError("Pretrained checkpoint hash differs")
+        source_config=json.loads((source_dir/"lewam_config.json").read_text())
+        statistics=source_statistics(source_config,model_cfg,file_sha256(source_dir/"lewam_config.json"))
     mean=torch.tensor(statistics["action_mean"]);std=torch.tensor(statistics["action_std"])
     actions=((torch.from_numpy(raw).float()-mean)/std).half()
     starts,firsts,to_terminal=get_start_indices(str(args.storage/"datasets/toolhang.h5"),5)
@@ -74,11 +86,16 @@ def main():
         indices=torch.nonzero(torch.isin(firsts,allowed)).reshape(-1)
         original=TrajectoryDataset(frames,actions,starts,firsts,to_terminal,indices,2,1,10,1,5,"none",10)
         return QTrajectoryDataset(original,bank,seed=7,epoch=epoch,training=training,labels=labels)
-    model_cfg=native.model_config(cfg,7)
     with rng_scope(7,device):model=native.build_model(model_cfg).to(device)
+    if source_weights:
+        source_state=torch.load(source_weights,map_location=device,weights_only=True)
+        source_state_hash=state_hash(source_state)
+        model.load_state_dict(source_state,strict=True)
+        del source_state
     model.encoder.crop_size=None  # Q has already applied its recorded 202px crop.
     initial_state={k:v.detach().clone() for k,v in model.state_dict().items()}
     initial_hash=state_hash(initial_state)
+    if source_state_hash and initial_hash!=source_state_hash:raise ValueError("Loaded parameters differ from source checkpoint")
     with rng_scope(9007,device):head=GroundingHead().to(device) if args.arm=="B-oracle" or args.overfit else None
     def metadata_targets(meta):
         return {key:meta[key].to(device) for key in ("box","box_mask","presence_known")}
@@ -164,21 +181,26 @@ def main():
     run_config={"schema_version":1,"protocol":"Q","arm":args.arm,"seed":7,"fit_partition":"train",
         "split_sha256":split["sha256"],"statistics_sha256":statistics["sha256"],"data_manifest_sha256":file_sha256(q/"manifest.json"),
         "initial_shared_state_sha256":initial_hash,"epochs":args.epochs,"steps_per_epoch":args.steps,
-        "batch_size":64,"learning_rate":1e-4,"precision":"fp32","auxiliary_weight":weight,
+        "batch_size":64,"learning_rate":float(cfg.train.lr),"precision":"fp32","auxiliary_weight":weight,
         "crop_bank_sha256":manifest["files"]["crop_bank.npy"]["sha256"],"train_script_sha256":file_sha256(Path(__file__))}
     run_config["extension_source_sha256"]=content_hash({name:file_sha256(ROOT/"lewam/rich_supervision"/name)
-        for name in ("datasets.py","heads.py","reproducibility.py","splits.py","transforms.py")})
+        for name in (("datasets.py","heads.py","reproducibility.py","splits.py","transforms.py")+(("finetuning.py",) if args.init_policy else ()))})
     run_config["runtime"]={"torch":torch.__version__,"cuda":torch.version.cuda,"gpu":torch.cuda.get_device_name(0)}
     run_config["auxiliary_parameters"]=sum(p.numel() for p in head.parameters()) if head else 0
     run_config["validation_batches"]=32
     run_config["seeds"]={"shared_initialization":7,"auxiliary_initialization":9007,"crop_bank":20261018,
         "pilot_policy":70007,"base_noise":"stable_seed(7, epoch, batch, train-flow-dropout)",
         "validation_noise":"stable_seed(7, 0, batch, validation-flow)"}
+    if args.init_policy:
+        run_config.update(protocol="FT_from_P",initial_checkpoint=args.init_policy,initial_checkpoint_sha256=SOURCE_SHA256,
+            source_state_sha256=source_state_hash,normalization_source="unchanged_P_checkpoint",
+            source_config_sha256=statistics["source_config_sha256"],pretraining_evaluation_overlap=True,
+            generalization_claim=False,optimizer_initialization="fresh_AdamW_no_pretraining_moments")
     config_hash=content_hash(run_config)
-    atomic_json(checkpoint/"q_run.json",run_config)
+    atomic_json(checkpoint/("ft_run.json" if args.init_policy else "q_run.json"),run_config)
     from omegaconf import OmegaConf
-    (checkpoint/"native_train_config.yaml").write_text("# Base objective/model settings; Q partition, crop and sampler contracts are in q_run.json.\n"+OmegaConf.to_yaml(cfg,resolve=True))
-    atomic_json(checkpoint/"lewam_config.json",{**model_cfg,"action_mean":statistics["action_mean"],"action_std":statistics["action_std"]})
+    (checkpoint/"native_train_config.yaml").write_text("# Base objective/model settings; partition, crop and provenance contracts are in the run metadata JSON.\n"+OmegaConf.to_yaml(cfg,resolve=True))
+    atomic_json(checkpoint/"lewam_config.json",source_config if args.init_policy else {**model_cfg,"action_mean":statistics["action_mean"],"action_std":statistics["action_std"]})
     atomic_json(out/"run_config.json",{**run_config,"config_sha256":config_hash})
     atomic_json(out/"gradient_calibration.json",diagnostic)
     best=float("inf");start_epoch=0;history=[]
@@ -189,6 +211,17 @@ def main():
         if head:head.load_state_dict(state["head"],strict=True)
         optimizer.load_state_dict(state["optimizer"]);scheduler.load_state_dict(state["scheduler"]);restore_rng(state["rng"])
         start_epoch=state["epoch"]+1;best=state["best_validation_action_loss"];history=state["history"]
+    if args.init_policy and not args.resume:
+        model.eval()
+        if head:head.eval()
+        initial_sum=0.;initial_count=0
+        with torch.no_grad():
+            for step,(batch,meta) in enumerate(loader("validation",0,False)):
+                base,aux,terms,aux_terms,n=run(batch,meta,training=False,seed=stable_seed(7,0,step,"validation-flow"))
+                initial_sum+=terms["act"]*n;initial_count+=n
+        atomic_json(out/"initial_validation.json",{"status":"passed","action_loss":initial_sum/initial_count,
+            "examples":initial_count,"source_state_sha256":initial_hash,"normalization_source":"unchanged_P_checkpoint"})
+        captured.clear();del base,aux
     torch.cuda.reset_peak_memory_stats()
     for epoch in range(start_epoch,args.epochs):
         tick=time.monotonic();model.train()

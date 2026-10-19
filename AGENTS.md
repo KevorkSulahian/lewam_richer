@@ -11,3 +11,8 @@
   remaining P evaluations at seeds 0 and 1 for both checkpoints, a frozen Q
   held-out pipeline, and the first matched seed-7 supervised pilot. This covers
   bounded A/B-oracle engineering/pilot runs; it does not launch the final four-arm study.
+
+- The user's later “ok let's do that” authorizes fine-tuning two copies of the
+  completed P checkpoint: ordinary continued training versus B-oracle supervision.
+  The first bounded run is frozen in `experiments/rich_supervision/FINE_TUNING_RUN.md`.
+  Preserve pretrained action units; disclose that the source saw the evaluation pool.

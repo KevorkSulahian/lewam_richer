@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "three_next_steps_completed_Q_pilot_no_task_success",
+  "status": "fine_tuning_ready",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -156,5 +156,24 @@
       "pilot_function_timeout_seconds": 5400,
       "GPU_overlap_allowed": false
     }
+  },
+  "protocol_FT": {
+    "status": "CPU_checks_passed",
+    "source_policy": "p_tc_seed42-20261019-v1",
+    "initial_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "arms": [
+      "A",
+      "B-oracle"
+    ],
+    "epochs_per_arm": 20,
+    "updates_per_arm": 5120,
+    "learning_rate": 1e-05,
+    "seed": 7,
+    "normalization_source": "unchanged_P_checkpoint",
+    "pretraining_evaluation_overlap": true,
+    "generalization_claim": false,
+    "test_evaluated": false,
+    "scope": "FINE_TUNING_RUN.md",
+    "CPU_check_run_id": "ft-checks-20261019-v1"
   }
 }

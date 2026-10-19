@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_finetuning.py",
+    "tests/rich_supervision/test_q_runtime.py",
+    "tests/rich_supervision/test_q_splits.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation/tests.xml"
+  ],
+  "elapsed_seconds": 10.51731346,
+  "log": "/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation/tests.log",
+  "output_tail": "............                                                             [100%]\n12 passed in 7.07s\n",
+  "returncode": 0,
+  "started_at": "2026-10-19T18:38:15.704598+00:00",
+  "status": "passed"
+}

@@ -17,6 +17,7 @@ def main():
     parser.add_argument("--policy",required=True)
     parser.add_argument("--partition",choices=["validation","test"],required=True)
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--protocol",choices=["Q","FT_from_P"],default="Q")
     args=parser.parse_args()
     from hydra import initialize_config_dir,compose
     import h5py
@@ -30,8 +31,11 @@ def main():
     # Verify every initialization against actual HDF5 source bytes.
     import os,hashlib
     checkpoint=Path(os.environ["STABLEWM_HOME"])/"checkpoints"/args.policy
-    run=json.loads((checkpoint/"q_run.json").read_text())
-    if run["split_sha256"]!=split["sha256"] or run["fit_partition"]!="train":
+    run=json.loads((checkpoint/("q_run.json" if args.protocol=="Q" else "ft_run.json")).read_text())
+    if args.protocol=="FT_from_P":
+        from lewam.rich_supervision.finetuning import validate_finetuning_run
+        validate_finetuning_run(run,split["sha256"],args.partition)
+    elif run["split_sha256"]!=split["sha256"] or run["fit_partition"]!="train":
         raise ValueError("Checkpoint is not a matched Q training-only model")
     if args.partition=="test":
         unlock=args.q_artifacts/"test_unlock.json"
@@ -57,7 +61,9 @@ def main():
     atomic_json(args.output/"allowlist_receipt.json",{"status":"passed","partition":args.partition,
         "split_sha256":split["sha256"],"evaluation_sha256":manifest["sha256"],"episodes":len(records),
         "policy":args.policy,"native_evaluator_sha256":file_sha256(ROOT/"scripts/eval_lewam.py"),
-        "training_overlap":False,"test_used_for_pilot":False,"episode_ids":[r["episode_id"] for r in records]})
+        "protocol":args.protocol,"training_overlap":args.protocol=="FT_from_P",
+        "fine_tuning_partition_overlap":False,"pretraining_overlap":args.protocol=="FT_from_P",
+        "test_used_for_pilot":False,"episode_ids":[r["episode_id"] for r in records]})
 
 
 if __name__=="__main__":main()

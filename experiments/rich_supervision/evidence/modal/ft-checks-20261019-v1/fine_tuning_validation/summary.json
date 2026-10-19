@@ -1,0 +1,41 @@
+{
+  "smoke": {
+    "command": [
+      "/usr/local/bin/python",
+      "scripts/rich/check_q.py",
+      "--storage",
+      "/vol/lewam",
+      "--q-artifacts",
+      "/vol/lewam/q/q-prepare-20261019-v4",
+      "--output",
+      "/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation",
+      "--init-policy",
+      "p_tc_seed42-20261019-v1"
+    ],
+    "elapsed_seconds": 28.041674569999998,
+    "log": "/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation/pretrained_smoke.log",
+    "output_tail": "18:38:48 | INFO  | __init__.py | generated new fontManager\n{\n  \"status\": \"passed\",\n  \"synthetic\": false,\n  \"device\": \"cpu\",\n  \"source_rows\": [\n    681,\n    712\n  ],\n  \"shared_initialization_equal\": true,\n  \"source_policy\": \"p_tc_seed42-20261019-v1\",\n  \"source_state_sha256\": \"1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c\",\n  \"fresh_state_sha256\": \"936e254eb4eab055d1e5605af9c3b00f009374c9ce6c739e5153bd53f5f26504\",\n  \"normalization_source\": \"unchanged_P_checkpoint\",\n  \"base_losses\": [\n    1.4327417612075806,\n    1.4327417612075806\n  ],\n  \"disabled_auxiliary_max_gradient_difference\": 0.0,\n  \"auxiliary_loss\": 1.4390326738357544,\n  \"final_latent_projector_gradient_norm\": 0.735479474067688,\n  \"valid_boxes\": 2,\n  \"history_shape\": [\n    2,\n    2,\n    3,\n    202,\n    202\n  ],\n  \"future_shape\": [\n    2,\n    1,\n    3,\n    202,\n    202\n  ],\n  \"split_sha256\": \"80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e\"\n}\n",
+    "returncode": 0,
+    "started_at": "2026-10-19T18:38:43.357351+00:00",
+    "status": "passed"
+  },
+  "status": "passed",
+  "tests": {
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "pytest",
+      "tests/rich_supervision/test_finetuning.py",
+      "tests/rich_supervision/test_q_runtime.py",
+      "tests/rich_supervision/test_q_splits.py",
+      "-q",
+      "--junitxml=/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation/tests.xml"
+    ],
+    "elapsed_seconds": 10.51731346,
+    "log": "/vol/lewam/results/rich_supervision/modal/ft-checks-20261019-v1/fine_tuning_validation/tests.log",
+    "output_tail": "............                                                             [100%]\n12 passed in 7.07s\n",
+    "returncode": 0,
+    "started_at": "2026-10-19T18:38:15.704598+00:00",
+    "status": "passed"
+  }
+}

@@ -21,10 +21,24 @@ def main():
     from lewam.rich_supervision.reproducibility import rng_scope,state_hash
     from lewam.rich_supervision.provenance import atomic_json
     p=argparse.ArgumentParser();p.add_argument("--storage",type=Path,required=True);p.add_argument("--q-artifacts",type=Path,required=True);p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--init-policy")
     args=p.parse_args();torch.set_num_threads(4)
     native=importlib.import_module("scripts.train_lewam")
+    dataset_path=args.storage/"datasets/toolhang.h5"
+    with initialize_config_dir(version_base="1.3",config_dir=str(ROOT/"configs/train")):
+        cfg=compose(config_name="tc",overrides=["seed=7",f"dataset_path={dataset_path}","run_name=q_cpu_check"])
     split=json.loads((args.q_artifacts/"split.json").read_text())
     stats=json.loads((args.q_artifacts/"action_statistics.json").read_text())
+    source_state=None;source_digest=None
+    if args.init_policy:
+        from lewam.rich_supervision.finetuning import SOURCE_POLICY,SOURCE_SHA256,source_statistics
+        from lewam.rich_supervision.provenance import file_sha256
+        if args.init_policy!=SOURCE_POLICY:raise ValueError("Unexpected source policy")
+        source=args.storage/"checkpoints"/args.init_policy
+        if file_sha256(source/"lewam_best.pt")!=SOURCE_SHA256:raise ValueError("Pretrained weights differ")
+        stats=source_statistics(json.loads((source/"lewam_config.json").read_text()),native.model_config(cfg,7),file_sha256(source/"lewam_config.json"))
+        source_state=torch.load(source/"lewam_best.pt",map_location="cpu",weights_only=True)
+        source_digest=state_hash(source_state)
     labels=load_oracle_labels(args.q_artifacts/"oracle_labels.jsonl",split)
     rows=sorted(r for r,label in labels.items() if label["partition"]=="train" and label["bbox_xyxy"] is not None)[:2]
     dataset_path=args.storage/"datasets/toolhang.h5"
@@ -37,10 +51,12 @@ def main():
     qds=QTrajectoryDataset(ds,np.load(args.q_artifacts/"crop_bank.npy",mmap_mode="r"),seed=7,epoch=0,training=False,labels=labels)
     batch,meta=next(iter(DataLoader(qds,batch_size=2)))
     if not meta["box_mask"].any():raise ValueError("No retained real oracle targets in smoke")
-    with initialize_config_dir(version_base="1.3",config_dir=str(ROOT/"configs/train")):
-        cfg=compose(config_name="tc",overrides=["seed=7",f"dataset_path={dataset_path}","run_name=q_cpu_check"])
     with rng_scope(7):a=native.build_model(native.model_config(cfg,7))
     with rng_scope(7):b=native.build_model(native.model_config(cfg,7))
+    fresh_digest=state_hash(a.state_dict())
+    if source_state is not None:
+        a.load_state_dict(source_state,strict=True);b.load_state_dict(source_state,strict=True)
+        assert state_hash(a.state_dict())==source_digest and source_digest!=fresh_digest
     initial_equal=state_hash(a.state_dict())==state_hash(b.state_dict())
     a.encoder.crop_size=None;b.encoder.crop_size=None
     with rng_scope(9007):head=GroundingHead()
@@ -63,7 +79,9 @@ def main():
     if not initial_equal or not torch.isfinite(aux) or norm<=0:raise ValueError("Real Q forward/gradient invariant failed")
     handle.remove()
     receipt={"status":"passed","synthetic":False,"device":"cpu","source_rows":rows,
-        "shared_initialization_equal":initial_equal,"base_losses":[float(base_a.detach()),float(base_b.detach())],
+        "shared_initialization_equal":initial_equal,"source_policy":args.init_policy,
+        "source_state_sha256":source_digest,"fresh_state_sha256":fresh_digest,
+        "normalization_source":"unchanged_P_checkpoint" if args.init_policy else "Q_training_only","base_losses":[float(base_a.detach()),float(base_b.detach())],
         "disabled_auxiliary_max_gradient_difference":max_difference,"auxiliary_loss":float(aux.detach()),
         "final_latent_projector_gradient_norm":norm,"valid_boxes":terms["valid_boxes"],
         "history_shape":list(batch[0].shape),"future_shape":list(batch[4].shape),"split_sha256":split["sha256"]}
