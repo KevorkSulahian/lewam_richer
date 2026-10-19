@@ -133,6 +133,34 @@ def main():
             Line2D([0],[0],color=colors[1e-5],ls="--",lw=2,label="Predicted · head LR 1e-5"),
             Line2D([0],[0],color=colors[1e-3],ls=":",lw=2,label="Predicted · head LR 1e-3")],loc="outside lower center",ncol=3,frameon=False,fontsize=10)
         path=figures/filename;fig.savefig(path,dpi=150);plt.close(fig);generated.append(path)
+    gallery=ev.parent/"phase_gallery"
+    gallery_summary=json.loads((gallery/"summary.json").read_text())
+    assert gallery_summary["status"]=="passed" and gallery_summary["inference_only"] and gallery_summary["new_fits"]==0
+    gallery_image=args.artifacts/"phase_images.npz"
+    assert file_sha256(gallery_image)==gallery_summary["output_hashes"]["phase_images.npz"]
+    gallery_payload=json.loads((gallery/"phase_predictions.json").read_text())
+    assert file_sha256(gallery/"phase_predictions.json")==gallery_summary["output_hashes"]["phase_predictions.json"]
+    assert file_sha256(gallery/"executed_script.py")==gallery_summary["script_sha256"]
+    phase_images=np.load(gallery_image)["images"];phase_records=gallery_payload["records"]
+    assert len(phase_images)==len(phase_records)==10 and len({r["episode_id"] for r in phase_records})==2
+    for title,keys,filename in [
+        ("Across the task sequence · frozen original policy",["frozen_probe_lr1e-05","frozen_probe_lr0.001"],"grounding_phase_frozen_boxes.png"),
+        ("Across the task sequence · fixed final short joint fits",["joint_same_rate","joint_separate_rate"],"grounding_phase_joint_boxes.png")]:
+        fig,axes=plt.subplots(2,5,figsize=(15,7.1),layout="constrained")
+        for axis,index in zip(axes.flat,range(10)):
+            record=phase_records[index];axis.imshow(phase_images[index]);axis.set_axis_off()
+            for box,color,style in [(record["target"],"#16a34a","-"),
+                (gallery_payload["predictions"][keys[0]][index],colors[1e-5],"--"),
+                (gallery_payload["predictions"][keys[1]][index],colors[1e-3],":")]:
+                x1,y1,x2,y2=np.array(box)*202
+                axis.add_patch(Rectangle((x1,y1),x2-x1,y2-y1,fill=False,color=color,ls=style,lw=2))
+            values=[iou(gallery_payload["predictions"][k][index],record["target"]) for k in keys]
+            axis.set_title(f"{record['episode_id']} · frame {record['frame_index_episode']}\nIoU: slow {values[0]:.2f} / fast {values[1]:.2f}",fontsize=9)
+        fig.suptitle(title,fontsize=15)
+        fig.legend(handles=[Line2D([0],[0],color="#16a34a",lw=2,label="Correct box"),
+            Line2D([0],[0],color=colors[1e-5],ls="--",lw=2,label="Predicted · head LR 1e-5"),
+            Line2D([0],[0],color=colors[1e-3],ls=":",lw=2,label="Predicted · head LR 1e-3")],loc="outside lower center",ncol=3,frameon=False)
+        path=figures/filename;fig.savefig(path,dpi=150);plt.close(fig);generated.append(path)
     tables=[]
     for fit in fits:
         first,last=fit["history"][0],fit["history"][-1]
@@ -143,10 +171,38 @@ def main():
         subset=f"{j['final']['validation']['iou']:.3f}" if full else "—"
         joint_table.append(f"| {names[j['name']]} | {j['final']['validation']['act']:.5f} | {subset}"+
             (f" | {full['iou']:.3f} ({full['examples']} labels) |" if full else " | — |"))
+    probes={f["head_lr"]:f["history"][-1] for f in fits if f["experiment"]=="frozen_probe"}
+    eight={f["head_lr"]:f["history"][-1] for f in fits if f["experiment"]=="eight_frame_memorization"}
+    by_name={j["name"]:j for j in joint}
+    slow_joint=by_name["same_rate"]["full_labeled_validation"]["iou"]
+    fast_joint=by_name["separate_rate"]["full_labeled_validation"]["iou"]
+    gradient_table=[]
+    for name,groups in gradient_statistics.items():
+        for group,stats in groups.items():
+            gradient_table.append(f"| {names[name]} | {group} | {stats['ratio_min']:.3f}–{stats['ratio_max']:.3f} | {stats['cosine_median']:.3f} | {stats['negative_cosine_samples']}/{stats['nonzero_samples']} |")
     report=f'''# Learning the tool box: diagnostic results
 
 These are measured learning diagnostics from the original trained LeWAM, **not new robot-success results**.
 The [earlier task comparison](FINE_TUNING_REPORT.md) remains unchanged: extra supervision did not help in that run.
+
+## What we learned
+
+With the policy completely frozen, validation box IoU at 1,024 head updates was
+**{probes[1e-5]['validation']['iou']:.3f} at 1e-5, {probes[1e-4]['validation']['iou']:.3f} at 1e-4,
+and {probes[1e-3]['validation']['iou']:.3f} at 1e-3**, on {probes[1e-3]['validation']['examples']} labels.
+This demonstrates that useful tool-location information can be decoded from the existing image latent.
+In this matched frozen probe, the original low predictor rate was a learning bottleneck.
+It does not establish that this explains all of the earlier robot-task result.
+
+In the short joint fits, all-label validation IoU was **{slow_joint:.3f} with the original head rate
+and {fast_joint:.3f} with the separate rate**. The corresponding action-validation losses were
+**{by_name['same_rate']['final']['validation']['act']:.5f} and {by_name['separate_rate']['final']['validation']['act']:.5f}**;
+ordinary continued training was **{by_name['ordinary']['final']['validation']['act']:.5f}**.
+These are prediction diagnostics; none of these three new policies has a robot-task success score.
+
+The higher rate is not universally better: on the fixed eight-frame memorization check,
+final training IoU was **{eight[1e-5]['train']['iou']:.3f} at 1e-5 and {eight[1e-3]['train']['iou']:.3f} at 1e-3**.
+Both runs passed the declared 50% training-loss reduction gate. There is no monotonic-learning-rate claim.
 
 ## Frozen pretrained policy: can a new predictor learn the boxes?
 
@@ -186,9 +242,24 @@ it does not directly determine robot-task success. The five-epoch schedule diffe
 
 ![Joint fit: validation box predictions](figures/grounding_joint_validation_boxes.png)
 
+## Predictions as the tool moves
+
+The original fixed previews mostly show the initial scene. This inference-only supplement shows
+the first two validation episodes, five uniformly spaced retained labels per episode. All ten frames
+are shown. It changes no fitting or metrics and was declared before supervised joint final outcomes.
+The same correct boxes and slow/fast predictor styles apply in both figures.
+
+![Frozen original: phase-spaced predictions](figures/grounding_phase_frozen_boxes.png)
+
+![Joint final: phase-spaced predictions](figures/grounding_phase_joint_boxes.png)
+
 ## Is the extra objective pushing against the existing objective?
 
 ![Sampled loss gradients](figures/grounding_diagnostic_gradients.png)
+
+| Fit | Parameter group | Observed weighted auxiliary/base norm ratio | Median gradient cosine | Opposing directions / nonzero samples |
+|---|---|---:|---:|---:|
+{chr(10).join(gradient_table)}
 
 The initial coefficient targets auxiliary encoder gradients at 10% of the base gradient norm.
 It is calibrated once; the ratio can change as training progresses. The projector was not separately
@@ -217,6 +288,7 @@ and do not establish that a particular gradient caused task failure. Zero-norm o
     atomic_json(ev/"report_validation.json",{"created_at":utc_now(),"status":"passed",
         "executed_sources_match_preserved_snapshot":True,"matched_head_initialization":True,
         "preview_hash_verified":True,"preview_selection_distinct_episodes":True,
+        "phase_gallery_hash_verified":True,"phase_gallery_new_fits":0,
         "gradient_statistics":gradient_statistics,"overlay_statistics":overlay_statistics,
         "eight_frame_loss_drop_gate":{str(f["head_lr"]):f["history"][-1]["train"]["loss"]<.5*f["history"][0]["train"]["loss"] for f in fits if f["experiment"]=="eight_frame_memorization"},
         "renderer_sha256":file_sha256(Path(__file__)),"report_sha256":file_sha256(dest),

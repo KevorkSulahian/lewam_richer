@@ -22,6 +22,8 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--storage",type=Path,required=True);p.add_argument("--output",type=Path,required=True)
     p.add_argument("--run-id",required=True);args=p.parse_args()
+    from lewam.rich_supervision.remote_runtime import validate_run_id
+    validate_run_id(args.run_id)
     stage=args.storage/"results/rich_supervision/modal"/args.run_id/"grounding_diagnostics"
     summary=json.loads((stage/"summary.json").read_text())
     if summary["status"]!="passed":raise ValueError("Complete the diagnostic run first")

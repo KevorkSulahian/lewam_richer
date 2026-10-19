@@ -65,7 +65,7 @@ head learning rate will improve this task.
 Commit/push the frozen scope and implementation before the run; retain executed
 sources, hashes, failures and receipts, then commit/push the visual results.
 
-## Inference-only gallery supplement · declared while the ordinary joint fit was finishing
+## Inference-only gallery supplement · declared before supervised joint final outcomes
 
 The first-frame previews mainly show the initial table scene. Before either
 supervised joint outcome is available, also declare a separate phase gallery:
