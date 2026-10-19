@@ -177,3 +177,7 @@ subprocess limit 75 minutes, and automatic retries remain disabled.
 
 Do not submit a duplicate recovery to check status. The active attempt is
 `seed42-20261019-eval-v2`. The full training function is not called by this stage.
+
+Recovery `seed42-20261019-eval-v2` completed successfully: 39/50 successes (78%),
+844.87 seconds command time, with the original checkpoint hash unchanged.
+Its worker has shut down. See [BASELINE_REPORT.md](BASELINE_REPORT.md).

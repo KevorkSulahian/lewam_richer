@@ -1,5 +1,7 @@
 # Full P baseline results
 
+Vanilla LeWAM TC achieved **78% native task success (39/50 episodes)** on Tool Hang, with training seed 42 and evaluation seed 42.
+
 The seed-42 TC baseline completed **120 epochs / 160,320 expected optimizer updates**
 in **12.28 hours**. The upstream model, loss code,
 batch size 64, fp32 precision, ten-epoch warmup, and 120-epoch schedule were kept.
@@ -25,7 +27,21 @@ across training seeds, generalization, or a rich-supervision improvement.
 
 ## Native control evaluation
 
-The initial worker was killed during evaluation (SIGKILL/137; probable host-memory exhaustion). The trained checkpoint is intact. Evaluation recovery is pending.
+The recovered native TC evaluation completed **50 episodes**, with
+**39/50 successes (78.0%)**, evaluation seed 42.
+
+![Native Tool Hang task outcomes](figures/baseline_p_control_success.png)
+
+The original L4/32 GiB worker was killed during 50-environment evaluation
+(SIGKILL/137; probable host-memory exhaustion). The recovery used L40S / 96 GiB
+host RAM / eight CPU cores. It kept the native 50-environment invocation,
+checkpoint, seed, task-only success check, initialization draw, and per-episode
+budgets unchanged. No training was repeated. Incomplete output from the first
+attempt was archived on the Volume before recovery. Different GPU hardware can
+produce floating-point variation; the evaluation resource adaptation is explicit.
+
+
+The successful evaluation command took **14.08 minutes** including its initialization and video output.
 
 ## Inspectable evidence
 
@@ -45,3 +61,5 @@ and legacy dependency findings remain documented in [BOOTSTRAP_REPORT.md](BOOTST
 The next research work is Q split/index/crop/annotation plumbing and the grounding
 pilot after evaluating baseline quality. No Q arms, teacher cache jobs, or final
 four-arm study have been launched.
+
+[Recovered evaluation outcome](evidence/modal/seed42-20261019-eval-v2/baseline_eval/outcome.json) · [Complete evaluation log](evidence/modal/seed42-20261019-eval-v2/baseline_eval/tc_evaluation.log).

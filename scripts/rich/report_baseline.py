@@ -35,6 +35,8 @@ def main():
         assert evaluation["checkpoint_sha256"] == checkpoints["lewam_best.pt"]["sha256"]
         assert evaluation["successes"] == sum(evaluation["episode_successes"])
         assert evaluation["success_rate"] == evaluation["successes"] / evaluation["episodes"]
+        eval_command = json.loads((eval_path.parent / "tc_evaluation_command.json").read_text())
+        assert eval_command["status"] == "passed" and eval_command["returncode"] == 0
     atomic_json(args.training_run / "training_results.json", {"status": "passed", "synthetic": False,
         "epochs": len(rows), "expected_updates": 160320, "training_elapsed_seconds": command["elapsed_seconds"],
         "best_epoch": best["epoch"], "best_validation_action_loss": best["validation_act"],
@@ -110,9 +112,10 @@ produce floating-point variation; the evaluation resource adaptation is explicit
     def relative(path):
         import os
         return os.path.relpath(path, output)
+    headline = f"Vanilla LeWAM TC achieved **{evaluation['success_rate']:.0%} native task success ({evaluation['successes']}/{evaluation['episodes']} episodes)** on Tool Hang, with training seed 42 and evaluation seed 42.\n\n" if evaluation else ""
     report = f'''# Full P baseline results
 
-The seed-42 TC baseline completed **120 epochs / 160,320 expected optimizer updates**
+{headline}The seed-42 TC baseline completed **120 epochs / 160,320 expected optimizer updates**
 in **{command['elapsed_seconds']/3600:.2f} hours**. The upstream model, loss code,
 batch size 64, fp32 precision, ten-epoch warmup, and 120-epoch schedule were kept.
 Mmap/four workers/prefetch two and local-to-Volume atomic checkpoint sync are
@@ -138,6 +141,8 @@ across training seeds, generalization, or a rich-supervision improvement.
 ## Native control evaluation
 
 {outcome_text}
+
+{f"The successful evaluation command took **{eval_command['elapsed_seconds']/60:.2f} minutes** including its initialization and video output." if evaluation else ""}
 
 ## Inspectable evidence
 

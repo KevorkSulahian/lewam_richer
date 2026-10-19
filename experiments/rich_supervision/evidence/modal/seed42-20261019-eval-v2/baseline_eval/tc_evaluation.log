@@ -1,0 +1,737 @@
+/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.
+  from stable_worldmodel.envs import ale  # noqa: F401
+09:55:55 | INFO  | __init__.py | generated new fontManager
+[2026-10-19 09:56:01,131][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-10-19 09:56:01,137][OpenGL.acceleratesupport][INFO] - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[2026-10-19 09:56:01,166][OpenGL.platform.ctypesloader][INFO] - Failed to load library ( 'libOpenGL.so.0' ): libOpenGL.so.0: cannot open shared object file: No such file or directory
+[2026-10-19 09:56:01,704][root][INFO] - Cached 'action' from '/vol/lewam/datasets/toolhang.h5'
+[2026-10-19 09:56:01,708][root][INFO] - Cached 'proprio' from '/vol/lewam/datasets/toolhang.h5'
+[2026-10-19 09:56:01,724][root][INFO] - Cached 'state' from '/vol/lewam/datasets/toolhang.h5'
+[full-traj] 50 episodes, offsets 331..681, per-env budgets 662..1362
+[eval] eval mode=lewam_policy policy=LeWAMPolicy
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[2026-10-19 09:56:03,445][robosuite_logs][WARNING] - No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[2026-10-19 09:56:03,446][robosuite_logs][WARNING] - It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[2026-10-19 09:56:03,446][robosuite_logs][WARNING] - To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[2026-10-19 09:56:03,915][robosuite_logs][WARNING] - Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[2026-10-19 09:56:03,916][robosuite_logs][WARNING] - Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot.
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:03,916][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+WARNING: could not import mimicgen robosuite envs
+WARNING: could not import mimicgen envs
+WARNING: could not import LIBERO envs
+[2026-10-19 09:56:04,080][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:09,250][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:09,384][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:09,902][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:10,034][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:10,531][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:10,660][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:11,178][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:11,298][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:11,784][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:11,906][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:12,397][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:12,528][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:13,011][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:13,121][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:13,610][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:13,740][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:14,227][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:14,345][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:14,827][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:14,944][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:15,437][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:15,553][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:16,039][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:16,156][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:16,661][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:16,791][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:17,349][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:17,475][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:18,058][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:18,182][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:18,668][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:18,794][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:19,285][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:19,430][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:19,922][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:20,047][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:20,530][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:20,651][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:21,136][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:21,260][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:21,789][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:21,919][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:22,403][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:22,544][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:23,053][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:23,197][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:23,694][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:23,820][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:24,309][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:24,523][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:25,028][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:25,157][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:25,655][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:25,780][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:26,271][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:26,388][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:26,866][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:26,979][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:27,457][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:27,588][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:28,075][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:28,214][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:28,730][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:28,857][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:29,344][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:29,471][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:29,943][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:30,065][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:30,545][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:30,670][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:31,166][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:31,288][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:31,787][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:31,918][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:32,417][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:32,554][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:33,037][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:33,152][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:33,642][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:33,770][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:34,313][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:34,447][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:34,942][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:35,069][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:35,558][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:35,686][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:36,172][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:36,325][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:36,815][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:36,933][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:37,410][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:37,541][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:38,023][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:38,153][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:38,638][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:38,754][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+[2026-10-19 09:56:39,238][robosuite_logs][INFO] - Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json
+[2026-10-19 09:56:39,364][root][INFO] - Device 0 is available for rendering
+Created environment with name ToolHang
+Action size is 7
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.4.1
+    Installed environment version: 1.5.1
+)
+[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]
+[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site
+[eval] task_only: no goal set in the env -> success = env.is_success()['task'] only; callables ['set_state']
+/usr/local/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:426: UserWarning: [33mWARN: No render fps was declared in the environment (env.metadata['render_fps'] is None or not defined), rendering may occur at inconsistent fps.[0m
+  logger.warn(
+/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/usr/local/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+==== lewam_policy RESULTS ====
+{'success_rate': 78.0, 'episode_successes': array([ True,  True, False, False,  True, False, False,  True,  True,
+       False,  True,  True,  True,  True, False,  True, False,  True,
+        True,  True, False,  True, False,  True,  True,  True,  True,
+        True,  True,  True,  True,  True,  True,  True,  True,  True,
+        True,  True,  True, False,  True,  True,  True,  True,  True,
+        True,  True, False,  True,  True]), 'seeds': None}
+wrote /vol/lewam/eval/lewam_policy/p_tc_seed42-20261019-v1

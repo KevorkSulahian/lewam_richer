@@ -1,0 +1,98 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-zzGSHgOF5BiEPlsDvkeMad
+✓ Created objects.
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/modal_lewam.py
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/scripts/rich
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/lewam/rich_supervision
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/experiments/rich_supervision
+├── 🔨 Created function prepare.
+├── 🔨 Created function smoke.
+├── 🔨 Created function profile.
+├── 🔨 Created function baseline.
+└── 🔨 Created function baseline_eval.
+{
+  "status": "passed",
+  "stage": "baseline_eval",
+  "synthetic": false,
+  "trained_run_name": "p_tc_seed42-20261019-v1",
+  "training_repeated": false,
+  "outcome": {
+    "status": "passed",
+    "synthetic": false,
+    "trained_run_name": "p_tc_seed42-20261019-v1",
+    "seed": 42,
+    "episodes": 50,
+    "successes": 39,
+    "success_rate": 0.78,
+    "episode_successes": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "native_argv": [
+      "/usr/local/bin/python",
+      "scripts/eval_lewam.py",
+      "--config-name",
+      "toolhang",
+      "policy=p_tc_seed42-20261019-v1",
+      "seed=42",
+      "eval.num_eval=50",
+      "eval.mode=lewam_policy",
+      "eval.full_traj=true",
+      "eval.task_only=true"
+    ]
+  },
+  "volume": "lewam-rich-supervision-storage",
+  "remote_evidence_path": "/vol/lewam/results/rich_supervision/modal/seed42-20261019-eval-v2/baseline_eval"
+}
+✓ App completed. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-zzGSHgOF5BiEPlsDvkeMad

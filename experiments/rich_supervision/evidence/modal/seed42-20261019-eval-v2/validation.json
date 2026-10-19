@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-19T13:05:00.087102+00:00",
+  "status": "passed",
+  "native_percent_rate": 78.0,
+  "native_boolean_outcomes": 50,
+  "native_successes": 39,
+  "json_fraction_rate": 0.78,
+  "all_checkpoint_hashes_match_training": true,
+  "native_best_checkpoint_selected": true,
+  "complete_training_epochs": 120,
+  "best_epoch": 113,
+  "training_repeated": false,
+  "figures_visually_inspected": [
+    "baseline_p_learning_curves.png",
+    "baseline_p_control_success.png"
+  ],
+  "report_links_checked": true,
+  "evaluation_workers_running": false,
+  "local_test_count": 66,
+  "scope": "One training seed and one 50-episode P evaluation seed; not Q held-out evaluation or evidence for richer supervision"
+}

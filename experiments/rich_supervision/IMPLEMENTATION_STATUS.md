@@ -1,8 +1,8 @@
 # Implementation status
 
-**Current part:** Full P training completed; native evaluation is recovering from a memory-limited worker failure.
+**Current part:** Initial P baseline completed: 120 epochs and 50 native control episodes.
 **G0 technical readiness:** passed on Modal using real benchmark data.
-**G1 baseline reproduction:** training complete; final control evaluation pending.
+**G1 baseline reference:** passed for seed 42; **39/50 task successes (78%)**.
 **Teacher inference and rich-supervision training:** not run.
 
 The existing Modal profile works. Run `bootstrap-20261018-v2` completed on
@@ -27,7 +27,7 @@ historical records, not current blockers.
 - Draft protocol and read-only Physical AI reuse inventory.
 - Optional trainer profiler with CUDA timing, data-loader wait, checkpoint/commit
   timing, five-second GPU/workload-RAM samples, and exact sampled frame equality.
-- Reproducible PNG/SVG research figures, measured budget scenarios, and a planned
+- Reproducible PNG/SVG research figures, measured budget scenarios, and a completed
   full P baseline manifest. GitHub pushes and visual-report preferences are
   recorded in tracked `AGENTS.md`.
 
@@ -47,11 +47,14 @@ historical records, not current blockers.
 | Sustained TC profile | 256 train + 256 validation batches; 224 steady measurements per phase |
 | HDF5/decompressed frame equivalence | All episode boundaries + 64 fixed random rows byte-identical |
 | RAM and VRAM | CUDA peaks recorded; procfs RAM proxy inconsistent, actual host peak unavailable |
-| Bootstrap/profile shutdown | Earlier app container lists empty after completion; active baseline is separate |
+| Full P baseline | 120 epochs in 12.28 h; best val action loss 0.28403 at epoch 113 |
+| Full native TC evaluation | 39/50 successes (78%); recovery completed in 14.08 min |
+| Shutdown | Training and evaluation workers stopped; checkpoint/result artifacts persist |
 
 The two rollouts validate execution only. Sixteen updates do not train a
-benchmark policy. Full baseline training and a meaningful success-rate estimate
-remain outstanding. `pip check` reports legacy robot dependency conflicts;
+benchmark policy. The completed full baseline result below is separate from that engineering
+smoke. The first full evaluation attempt was killed (137); evaluation-only
+recovery on L40S/96 GiB completed the same 50-episode native invocation. `pip check` reports legacy robot dependency conflicts;
 these are retained alongside the successful integration checks. Dataset metadata
 does not declare a license. See the report for exact reproducibility notes.
 
@@ -77,17 +80,16 @@ completed Modal runtime. The local `.venv` remains an audit/test environment.
 
 ## Next part
 
-1. Finish the evaluation-only recovery for the completed P seed-42 fit
-   (120 epochs; 12.28 hours training). The recovery uses L40S / 96 GiB RAM
-   after the original worker was killed during the 50-environment evaluation.
-   The central planning scenario is 15.7 worker-hours / approximately
-   $19.54 requested compute, including contingency; see the report
-   for exclusions and uncertainty. `baseline_P_manifest.json` records the exact
-   intended upstream argument vectors. The user authorized this run on 2026-10-19; the [run record](BASELINE_RUN.md) tracks its execution.
-2. Record trained checkpoints, task outcomes, logs, and the reproduction note;
-   complete additional evaluation seeds where feasible. G1 remains open.
-3. Implement Q episode splits, training-only statistics, exact frame/crop joins,
-   and annotation export/review; then grounding A/B and teacher-gated C/D pilots.
+1. Implement Q grouped episode splits, training-only statistics, exact frame/crop
+   joins, and held-out initialization contracts. P retains upstream behavior;
+   its 78% score is not an episode-held-out Q result.
+2. Export benchmark-specific annotation queues, import labels, and obtain human
+   quality review before gold claims or grounding training.
+3. Run the gated grounding A/B pilot and teacher diagnostics. Optional additional
+   P evaluation/training seeds are separate expansions; none has been launched.
+
+The [final visual report](BASELINE_REPORT.md) contains learning curves, the native
+success count, checkpoint hashes, source/command evidence, and limitations.
 
 The proposed Q split, auxiliary weights, annotation quality, teacher inference,
 and final study protocol remain unresolved. The four-arm study has not started.
@@ -100,4 +102,4 @@ Local checks from the checkout root:
 
 Cloud stage commands and their resource limits are in [MODAL_RUNTIME.md](MODAL_RUNTIME.md).
 
-See [BASELINE_REPORT.md](BASELINE_REPORT.md) for complete learning curves and the exact checkpoint. Training is not being repeated.
+See [BASELINE_REPORT.md](BASELINE_REPORT.md) for complete learning curves and the exact checkpoint. Training was performed once.

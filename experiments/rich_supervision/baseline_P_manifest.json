@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at": "2026-10-18T19:50:12.067897+00:00",
-  "status": "training_complete_evaluation_recovery_running",
+  "status": "initial_P_baseline_completed",
   "protocol": "P upstream TC baseline",
   "run_name": "p_tc_seed42-20261019-v1",
   "training_seed": 42,
@@ -98,5 +98,13 @@
   },
   "evaluation_recovery_app_id": "ap-zzGSHgOF5BiEPlsDvkeMad",
   "training_elapsed_hours": 12.283528206045279,
-  "best_epoch": 113
+  "best_epoch": 113,
+  "evaluation_status": "completed",
+  "evaluation_episodes": 50,
+  "evaluation_successes": 39,
+  "evaluation_success_rate": 0.78,
+  "evaluation_outcome": "evidence/modal/seed42-20261019-eval-v2/baseline_eval/outcome.json",
+  "evaluation_completed_at": "2026-10-19T10:09:52.782192+00:00",
+  "baseline_gate_G1": "passed_initial_seed42_reference",
+  "workers_running": false
 }

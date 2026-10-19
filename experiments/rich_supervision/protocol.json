@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "training_complete_evaluation_recovery_running",
+  "status": "initial_P_baseline_completed",
   "task": "toolhang_tc",
   "views": [
     "pixels"
@@ -66,12 +66,12 @@
     "gpu_smoke_timeout_seconds": 1200,
     "max_gpu_containers": 1,
     "full_training_launched": true,
-    "launch_status": "detached_baseline_running",
+    "launch_status": "baseline_complete_workers_stopped",
     "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
     "completed_run_id": "bootstrap-20261018-v2",
     "smoke_training_updates": 16,
     "smoke_evaluation_episodes": 2,
-    "full_baseline_status": "training_complete_evaluation_recovery_running",
+    "full_baseline_status": "completed_initial_seed42_reference",
     "completed_profile_run_id": "profile-20261018-v3",
     "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
     "gpu_profile_timeout_seconds": 900,
@@ -83,7 +83,11 @@
     "baseline_call_id": "fc-01M58ANC0V5TMNXVGP4N89N71P",
     "baseline_startup_verified_at": "2026-10-18T20:20:53.682916+00:00",
     "evaluation_recovery_app_id": "ap-zzGSHgOF5BiEPlsDvkeMad",
-    "evaluation_recovery_run_id": "seed42-20261019-eval-v2"
+    "evaluation_recovery_run_id": "seed42-20261019-eval-v2",
+    "evaluation_success_rate": 0.78,
+    "evaluation_successes": 39,
+    "evaluation_episodes": 50,
+    "baseline_gate_G1": "passed_initial_seed42_reference"
   },
   "budget": {
     "paid_inference": false,

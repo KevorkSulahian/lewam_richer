@@ -1,0 +1,20 @@
+{
+  "archived_incomplete_evaluation": "/vol/lewam/eval/lewam_policy/p_tc_seed42-20261019-v1_incomplete_seed42-20261019-eval-v2",
+  "checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+  "evaluation": [
+    "/usr/local/bin/python",
+    "scripts/eval_lewam.py",
+    "--config-name",
+    "toolhang",
+    "policy=p_tc_seed42-20261019-v1",
+    "seed=42",
+    "eval.num_eval=50",
+    "eval.mode=lewam_policy",
+    "eval.full_traj=true",
+    "eval.task_only=true"
+  ],
+  "reason": "Original worker SIGKILL/137 during 50-environment evaluation; probable host-memory exhaustion",
+  "resource_change": "L4/32GiB/4CPU to L40S/96GiB/8CPU; native evaluation argv unchanged",
+  "trained_run_id": "seed42-20261019-v1",
+  "training_repeated": false
+}
