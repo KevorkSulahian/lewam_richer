@@ -132,8 +132,8 @@ def main():
             'native_frames':native_frames,'agent_frames':executed,'crop_xywh':[16,16,224,224],
             'trim':'Only executed post-action frames; removes native batch idle tail.'}
     with ThreadPoolExecutor(4) as pool:videos=dict(pool.map(retrieve_video,[(m,i) for m in range(len(arms)) for i in range(20)]))
-    best_index=max(range(1,len(arms)),key=lambda i:scores[i]);best_arm=arms[best_index]
-    best=scores[best_index];finding=(f'The highest observed candidate scored {best}/20 versus frozen {scores[0]}/20. '
+    best_index=max((i for i,a in enumerate(arms) if a in (*BLENDS,*FITS)),key=lambda i:scores[i]);best_arm=arms[best_index]
+    best=scores[best_index];finding=(f'The highest observed new candidate scored {best}/20 versus frozen {scores[0]}/20. '
         +('A validation gain was observed; independent confirmation is pending.' if best>scores[0] else 'No candidate exceeded frozen in this comparison.'))
     payload={'arms':arms,'models':labels,'scores':scores,'finding':finding,'rows':rows,'paired':paired,'videos':videos,'defaultRight':best_index,
         'limitations':comp['limits'],'test_evaluated':False,'comparison_sha256':file_sha256(comp_path)}
@@ -159,7 +159,8 @@ def main():
         sensitivity=comp.get('secondary_paired_vs_retained_16_frozen',{}).get(a)
         context=f"{sensitivity['net']:+d}" if sensitivity else 'Unavailable'
         return f"| {LABEL[a]} | {comp['successes'][a]}/20 ({comp['successes'][a]*5}%) | {change} | {context} |"
-    table='\n'.join(map(table_row,arms));costs=[json.loads(p.read_text()) for p in sorted(ev.glob('compute_*.json'))];total_cost=sum(r['estimated_usd'] for r in costs)
+    table='\n'.join(map(table_row,arms));costs=[json.loads(p.read_text()) for p in sorted(ev.glob('compute_*.json'))
+        if not p.name.startswith('compute_total_')];total_cost=sum(r['estimated_usd'] for r in costs)
     atomic_json(ev/f'compute_total_{args.phase}.json',{'kind':'requested_function_resource_proxy_not_invoice','estimated_usd':total_cost,'calls':costs})
     inference='\n\n'.join(f'**Start {i+1} · {rows[i]["episode"]} · frozen versus {LABEL[best_arm]}**\n\n![Recorded simulator inference]({p.relative_to(exp)})' for i,p in zip(selected,gifs))
     training_text='''The action-preserving and task-specific training arms are pending. Their results are not included in this blend-only milestone.'''
