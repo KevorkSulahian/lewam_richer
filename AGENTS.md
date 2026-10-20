@@ -30,3 +30,5 @@
 - The user's following “ok” authorizes `experiments/rich_supervision/FULL_REPLAY_RUN.md`: two sequential single-use full-trajectory frozen-policy trace calls, on the existing twenty familiar starts. Preserve both new diagnostic outcome vectors and all historical scores. No training, sealed-test evaluation or four-arm study.
 
 - Full replay diagnostic completed: two unchanged-policy runs on distinct physical GPUs both 16/20, 1,080 global steps, exact numeric/replan trace equality; all forty videos reproduce the earlier 16/20 recordings byte for byte. Historical 13/20 remains unresolved and retained. No training/test study; the two calls ended. See `experiments/rich_supervision/FULL_REPLAY_REPORT.md`; do not relaunch this completed diagnostic as pending work.
+
+- The following “ok” authorizes `experiments/rich_supervision/MATCHED_EVALUATION_RUN.md`: two new full native evaluations of the completed ordinary/staged final checkpoints against the existing verified frozen reference, plus retrospective task-stage and visual failure analysis. No new training, sealed-test work or four-arm study.

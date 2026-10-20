@@ -48,6 +48,7 @@ def main():
     p.add_argument("--variant", choices=["native", "seeded", "deterministic"], required=True)
     p.add_argument("--repeat", type=int, choices=[0, 1], required=True)
     p.add_argument("--full-trajectory", action="store_true")
+    p.add_argument("--arm", choices=["frozen", "ordinary", "staged"], default="frozen")
     p.add_argument("--output", type=Path, required=True)
     args = p.parse_args(); args.output.mkdir(parents=True, exist_ok=False)
     import numpy as np
@@ -74,10 +75,10 @@ def main():
     validate_evaluation(manifest, split, "validation")
     records = manifest["episodes"]
     assert len(records) == 20 and manifest["policy_seed"] == 70007
-    original_policy = "stage_frozen_staged-dense-seed7-20261020-v1"
-    source = storage / "checkpoints" / original_policy
-    expected = json.loads((ROOT / "experiments/rich_supervision/evidence/modal/staged-dense-seed7-20261020-v1/staged_comparison/frozen/evaluation_outcome.json").read_text())["checkpoint_sha256"]
-    assert file_sha256(source / "lewam_best.pt") == expected
+    if args.arm != "frozen" and (not args.full_trajectory or args.variant != "native"):
+        raise ValueError("Matched trained checkpoints require complete native evaluation")
+    from lewam.rich_supervision.matched import verify_checkpoint
+    original_policy, source, expected = verify_checkpoint(storage, args.arm)
     from lewam.rich_supervision.finetuning import validate_finetuning_run
     validate_finetuning_run(json.loads((source / "ft_run.json").read_text()), split["sha256"], "validation")
     # The original sampler sidecar verifies source initialization bytes, repeated here.
@@ -178,7 +179,7 @@ def main():
             full_result.update({"episode_successes": np.asarray(result["episode_successes"], bool).tolist(),
                 "success_rate": float(result["success_rate"]), "seeds": None if result.get("seeds") is None else np.asarray(result["seeds"]).tolist()})
             arrays["final_states"] = np.stack([np.asarray(env.unwrapped.env.get_state()["states"]).copy() for env in self.envs.envs])
-            metrics.append("Full instrumented frozen-policy replay; preserves all historical outcomes, no winner selection")
+            metrics.append("Full instrumented fixed-checkpoint replay; preserves all historical outcomes, no winner selection")
         else: metrics.append("Native partial-prefix metrics intentionally not used as benchmark scores")
         return result
     swm.World.evaluate = evaluate
@@ -227,6 +228,7 @@ def main():
              "world_module": Path(world_module.__file__), "sidecar": Path(__file__)}
     for dependency in ["robosuite.environments.base", "robosuite.robots.robot", "robosuite.controllers.parts.arm.osc", "robomimic.envs.env_robosuite", "robomimic.utils.env_utils"]:
         paths[dependency] = Path(importlib.import_module(dependency).__file__)
+    paths["task_definition"] = Path(inspect.getsourcefile(type(created[0].env)))
     hardware = {}
     if args.full_trajectory:
         hardware = {"nvidia_smi": subprocess.check_output(["nvidia-smi", "--query-gpu=uuid,name,driver_version", "--format=csv,noheader"], text=True).strip(),
@@ -240,6 +242,7 @@ def main():
     if args.full_trajectory: assert set(video_manifest) == {f"env_{i}.mp4" for i in range(20)}
     atomic_json(args.output / "outcome.json", {"status": "passed", "created_at": utc_now(),
         "variant": args.variant, "repeat": args.repeat, "prefix_actions": None if args.full_trajectory else 32, "world_steps": len(actions), "full_trajectory": args.full_trajectory,
+        "arm": args.arm, "policy": original_policy,
         "native_budget": native_budget[0], "unique_starts": 20, "full_result": full_result, "hardware": hardware,
         "video_manifest": video_manifest, "native_video_dir": str(native_dir) if args.full_trajectory else None,
         "replans_sha256": file_sha256(args.output / "replans.json") if args.full_trajectory else None,
