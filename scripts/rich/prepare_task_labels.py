@@ -11,6 +11,8 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from lewam.rich_supervision.provenance import atomic_json,file_sha256
 from lewam.rich_supervision.task_supervision import snapshot,REGRESSION_NAMES,BINARY_NAMES
 from lewam.rich_supervision.staged import WARM_RUN
+from lewam.rich_supervision.splits import content_hash
+from lewam.rich_supervision.replay import array_sha256
 
 
 def main():
@@ -59,7 +61,10 @@ def main():
     if np.any(positive<10) or np.any(train_count-positive<10):raise ValueError('Insufficient positive/negative training support')
     manifest={'status':'passed','split_sha256':split['sha256'],'source_dataset_sha256':split['dataset_sha256'],
         'cache_sha256':file_sha256(cache_path),'label_sha256':file_sha256(labels),
-        'records':records,'regression_names':REGRESSION_NAMES,'binary_names':BINARY_NAMES,
+        'record_identity_sha256':{p:content_hash(records[p]) for p in records},
+        'record_counts':{p:len(records[p]) for p in records},
+        'row_array_sha256':{p:array_sha256(arrays[p+'_rows']) for p in records},
+        'regression_names':REGRESSION_NAMES,'binary_names':BINARY_NAMES,
         'positive_counts':counts,'pos_weight_train_only':np.clip((train_count-positive)/positive,.5,20).tolist(),
         'test_labels_generated':False,'translation_scale_m':.1,'persistent_frames':3,
         'contact_semantics':'Recomputed bilateral-contact/hanging proxies; not human labels or live-step ground truth.',

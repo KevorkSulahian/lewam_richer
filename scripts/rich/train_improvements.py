@@ -27,7 +27,8 @@ def main():
     from lewam.rich_supervision.datasets import QTrajectoryDataset,load_oracle_labels
     from lewam.rich_supervision.heads import GroundingHead,grounding_loss
     from lewam.rich_supervision.reproducibility import rng_scope,state_hash,atomic_torch_save
-    from lewam.rich_supervision.splits import validate_split
+    from lewam.rich_supervision.splits import validate_split,content_hash
+    from lewam.rich_supervision.replay import array_sha256
     from lewam.rich_supervision.transforms import stable_seed,transform_box
     from lewam.rich_supervision.staged import set_trainable,add_auxiliary_gradients
     from lewam.rich_supervision.task_supervision import make_head,task_loss
@@ -70,7 +71,10 @@ def main():
     pos_weight=torch.tensor(task_manifest["pos_weight_train_only"],device=device)
     for partition in ("train","validation"):
         expected=cache[partition]["records"]
-        if task_manifest["records"][partition]!=expected or not np.array_equal(task_arrays[partition+"_rows"],[r["row"] for r in expected]):
+        if (task_manifest["record_identity_sha256"][partition]!=content_hash(expected)
+            or task_manifest["record_counts"][partition]!=len(expected)
+            or task_manifest["row_array_sha256"][partition]!=array_sha256(task_arrays[partition+"_rows"])
+            or not np.array_equal(task_arrays[partition+"_rows"],[r["row"] for r in expected])):
             raise ValueError("Task-label row/crop identity differs")
         task_targets[partition]=(torch.tensor(task_arrays[partition+"_geometry"],device=device),torch.tensor(task_arrays[partition+"_binary"],device=device))
     labels=load_oracle_labels(q/"oracle_labels.jsonl",split)

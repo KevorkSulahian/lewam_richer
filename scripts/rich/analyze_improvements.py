@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from lewam.rich_supervision.improvements import RUN_ID,BLENDS,FITS
 from lewam.rich_supervision.matched import CHECKPOINTS,checkpoint_spec,paired_counts
 from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
-from lewam.rich_supervision.replay import validate_execution_masks,compare_numeric
+from lewam.rich_supervision.replay import validate_execution_masks,compare_numeric,array_sha256
 from lewam.rich_supervision.baseline import episode_successes
 
 
@@ -112,9 +112,10 @@ def main():
         retrieve(f'{remote}/task_labels/task_targets.npz',bulk/'task_targets.npz',label['label_sha256'])
         with np.load(bulk/'task_targets.npz') as arrays:
             for partition in ['train','validation']:
-                assert np.array_equal(arrays[partition+'_rows'],[r['row'] for r in label['records'][partition]])
-                assert arrays[partition+'_geometry'].shape==(len(label['records'][partition]),15)
-                assert arrays[partition+'_binary'].shape==(len(label['records'][partition]),5)
+                assert array_sha256(arrays[partition+'_rows'])==label['row_array_sha256'][partition]
+                assert len(np.unique(arrays[partition+'_rows']))==label['record_counts'][partition]
+                assert arrays[partition+'_geometry'].shape==(label['record_counts'][partition],15)
+                assert arrays[partition+'_binary'].shape==(label['record_counts'][partition],5)
                 assert np.array_equal(arrays[partition+'_binary'].sum(0),label['positive_counts'][partition])
         for row in training['outcomes']:
             assert row['policy_updates']==1024 and row['head_updates']==1280 and row['cap_enforced_updates']==1024
