@@ -56,6 +56,7 @@ def main():
     import numpy as np
     import torch
     if args.interop_threads is not None:
+        torch.set_num_threads(8)
         torch.set_num_interop_threads(args.interop_threads)
         assert torch.get_num_interop_threads() == args.interop_threads
     seeded = args.variant != "native"
