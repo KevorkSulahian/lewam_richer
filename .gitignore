@@ -39,3 +39,6 @@ docs/proposal/papers/
 docs/wip/
 third_party/
 *.egg-info/
+
+# Full per-replan replay hash streams persist on the project Volume.
+experiments/rich_supervision/evidence/modal/**/replans.json
