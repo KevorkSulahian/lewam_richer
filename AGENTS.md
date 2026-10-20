@@ -1,5 +1,7 @@
 # Project collaboration preferences
 
+- On 2026-10-21 the user explicitly said "stop to continue later" during the recovery pilot. Work is paused; do not launch or continue any study until the user resumes. Read `experiments/rich_supervision/RECOVERY_STATUS.md` for the exact saved point. The first offline failure audit stopped at a verification assertion; no recovery expert or new training has started.
+
 - The user's 2026-10-21 "ok let's do that" authorizes the new bounded recovery-data pilot in `experiments/rich_supervision/RECOVERY_RUN.md`: diagnose existing controlled failures, verify actual successful training-only recovery actions, then a gated equal-update ordinary-versus-recovery comparison. Do not train on validation/test corrections or unverified expert actions. Keep the completed coverage study unchanged; preserve every expert control and failed attempt. An invalid expert gate stops dependent fitting and must be reported honestly. No sealed test or final four-arm study.
 
 - Commit completed changes and push them to the project's GitHub remote at each completed milestone. Verify the push succeeded and include the commit or repository link in the handoff. Do not force-push or rewrite shared history without explicit authorization.
