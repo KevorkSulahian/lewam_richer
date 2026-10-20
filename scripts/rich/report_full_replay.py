@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse
 import json
+import shutil
 import subprocess
 import sys
 import numpy as np
@@ -27,6 +28,9 @@ def main():
     comp=json.loads((ev/'comparison.json').read_text())
     assert comp['status']=='compared' and not comp['test_evaluated'] and not comp['training']
     outs=[json.loads((ev/f'repeat_{i}/outcome.json').read_text()) for i in [0,1]]
+    costs=[json.loads((ev/f'compute_{i}.json').read_text()) for i in [0,1]]
+    total_cost=sum(cost['estimated_usd'] for cost in costs)
+    atomic_json(ev/'total_compute_estimate.json',{'kind':'requested_function_resource_proxy_not_invoice','estimated_usd':total_cost,'calls':costs})
     out=ROOT.parent/'artifacts/full_replay_viewer';out.mkdir(parents=True,exist_ok=True)
     rows=[];video_hashes={}
     for env,episode in enumerate(comp['episodes']):
@@ -41,7 +45,7 @@ def main():
     fig.suptitle('Complete replay of the unchanged policy',x=.05,y=.97,ha='left',fontsize=20,fontweight='bold')
     fig.text(.05,.91,f"Same 20 familiar starts · two fresh containers · native budgets · no training",color='#475569')
     fig.text(.05,.87,f"Observed diagnostic task counts: {comp['successes'][0]}/20 and {comp['successes'][1]}/20. Historical 16/20 and 13/20 scores remain intact.",color='#475569')
-    for axis,key,title,units,color in [(axes[0,0],'actions','Executed action differences','Maximum absolute action difference','#0072b2'),(axes[0,1],'post_states','Post-action physics differences','Maximum absolute state difference · mixed units','#b45309')]:
+    for axis,key,title,units,color in [(axes[0,0],'actions','Executed action differences','Max |action delta|','#0072b2'),(axes[0,1],'post_states','Post-action physics differences','Max |state delta| · mixed units','#b45309')]:
         values=comp['numeric'][key]['executed']['per_step_max_absolute_finite_difference'];ys=[np.nan if v is None else v for v in values]
         axis.plot(range(len(ys)),ys,color=color,lw=1.5);axis.set_title(title,loc='left');axis.set_xlabel('Action index · zero based');axis.set_ylabel(units)
         upper=max((v for v in values if v is not None),default=0);axis.set_yscale('symlog',linthresh=1e-10);axis.set_ylim(0,upper*1.2 if upper else 1e-8);axis.grid(alpha=.17)
@@ -78,10 +82,20 @@ def main():
         for env in range(20):
             name=f'env_{env}.mp4';original=out/f'videos/{repeat}/{name}';original.parent.mkdir(parents=True,exist_ok=True)
             remote=str(Path(o['native_video_dir'])/name).removeprefix('/vol/lewam')
-            if not original.exists():original.write_bytes(b''.join(volume.read_file(remote)))
+            if not original.exists():
+                previous=ROOT.parent/'artifacts/fine_tuning_inference/videos/0'/name
+                if previous.exists() and file_sha256(previous)==o['video_manifest'][name]['sha256']:
+                    shutil.copyfile(previous,original)
+                else:original.write_bytes(b''.join(volume.read_file(remote)))
             assert file_sha256(original)==o['video_manifest'][name]['sha256']
             cropped=out/f'agent/{repeat}/{name}';cropped.parent.mkdir(parents=True,exist_ok=True)
-            if not cropped.exists():subprocess.run(['ffmpeg','-v','error','-threads','1','-i',str(original),'-vf','crop=224:224:16:16','-an','-c:v','libx264','-crf','22','-preset','veryfast',str(cropped)],check=True)
+            if not cropped.exists():subprocess.run(['ffmpeg','-v','error','-threads','1','-i',str(original),'-vf','crop=224:224:16:16','-an','-c:v','libx264','-crf','22','-preset','veryfast','-movflags','+faststart',str(cropped)],check=True)
+            # Put MP4 indexing metadata before media data so local browser seeking works.
+            encoded=cropped.read_bytes()
+            if encoded.find(b'moov')>encoded.find(b'mdat')>=0:
+                temp=cropped.with_name(cropped.stem+'.faststart.mp4')
+                subprocess.run(['ffmpeg','-v','error','-y','-i',str(cropped),'-c','copy','-movflags','+faststart',str(temp)],check=True)
+                temp.replace(cropped)
             video_hashes[f'{repeat}/{env}']={'native_volume_path':remote,'native_sha256':file_sha256(original),'agent_sha256':file_sha256(cropped),'crop_xywh':[16,16,224,224]}
     # Select the earliest observed per-environment trace mismatch for a diagnostic preview.
     event=next((e for e in events if e['environment'] is not None),None)
@@ -92,14 +106,25 @@ def main():
         raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(clip),'-vf',f"select=between(n\\,{start}\\,{start+59})",'-vsync','0','-frames:v','60','-f','rawvideo','-pix_fmt','rgb24','pipe:1'])
         frames.append(np.frombuffer(raw,np.uint8).reshape(-1,224,224,3))
     animated=[]
-    for frame in range(min(map(len,frames))):
+    for frame in range(0,min(map(len,frames)),2):
         canvas=Image.new('RGB',(448,248),'white');draw=ImageDraw.Draw(canvas)
         for repeat in [0,1]:
             canvas.paste(Image.fromarray(frames[repeat][frame]),(repeat*224,24));draw.text((repeat*224+5,5),f"Replay {repeat+1} | {'success' if rows[selected_env]['flags'][repeat] else 'failure'}",fill='#172033')
         animated.append(canvas)
-    preview=exp/'figures/full_replay_inference.gif';animated[0].save(preview,save_all=True,append_images=animated[1:],duration=67,loop=0)
+    preview=exp/'figures/full_replay_inference.gif';animated[0].save(preview,save_all=True,append_images=animated[1:],duration=134,loop=0)
     payload={'scores':comp['successes'],'finding':finding,'rows':rows,'checkpoint_sha256':comp['checkpoint_sha256'],'videos':video_hashes,'gpu_identities':comp['gpu_identities']}
     atomic_json(out/'data.json',payload);(out/'data.js').write_text('window.FULL_REPLAY_DATA='+json.dumps(payload)+';\n');(out/'index.html').write_text((ROOT/'scripts/rich/full_replay_viewer.html').read_text())
+    historical=comp['historical_references']
+    historical_table='\n'.join(f"| {('Earlier reference' if name=='earlier_16_of_20' else 'Staged-study reference')} | {entry['successes']}/20 | {entry['byte_identical_native_videos_by_new_replay'][0]}/20 | {entry['byte_identical_native_videos_by_new_replay'][1]}/20 |" for name,entry in historical.items())
+    trace_files_equal=len(set(comp['trace_sha256']))==1 and len(set(comp['replans_sha256']))==1
+    gpu_uuids=[identity.split(',')[0].strip() for identity in comp['gpu_identities']]
+    identity_note=("The two complete numeric trace files and per-replan hash streams are byte-identical" if trace_files_equal else "The saved numeric or per-replan traces differ")
+    identity_note += (" across distinct physical GPUs. " if len(set(gpu_uuids))==2 else ". ")
+    if historical['earlier_16_of_20']['byte_identical_native_videos_by_new_replay']==[20,20]:
+        identity_note += "Both new sets of twenty native videos also match the earlier 16/20 recordings byte for byte. "
+    if not any(historical['staged_reference_13_of_20']['flags_match_new_replays']):
+        identity_note += "Neither new run reproduced the historical 13/20 success vector. "
+    identity_note += "The cause of that historical run remains unresolved; full historical action/state traces were not recorded. These measurements do not establish a correction to the earlier run."
     table='\n'.join(f"| {i+1} | {score}/20 | {comp['world_steps'][i]} | `{comp['gpu_identities'][i]}` |" for i,score in enumerate(comp['successes']))
     report=f'''# Full-trajectory frozen-policy replay
 
@@ -109,6 +134,8 @@ def main():
 The historical reference scores **16/20** and **13/20** remain preserved. These two
 instrumented repeats evaluate the same frozen policy, not a newly trained candidate.
 They do not replace the staged comparison (frozen 13/20, ordinary 11/20, staged 12/20).
+
+{identity_note}
 
 ![Complete measured replay comparison]({figure.relative_to(exp)})
 
@@ -120,7 +147,19 @@ These are twenty shared familiar starts, not forty independent tasks. The source
 policy already saw the released demonstration pool. No training, checkpoint selection,
 sealed-test evaluation, retries of valid outcomes, or final four-arm study occurred.
 
-## Where the observed traces separate
+## Match to existing historical recordings
+
+| Preserved historical reference | Original task success | Native MP4 bytes identical to replay 1 | Identical to replay 2 |
+|---|---:|---:|---:|
+{historical_table}
+
+These counts compare the complete recorded MP4 file hashes, not sampled frames.
+A byte-identical video reproduces that recording exactly; it is not a serialization
+of every hidden simulator variable. Historical inputs did not include full action
+traces, so numerical ordering can be compared between the two new runs only.
+No historical recording or outcome is discarded based on this comparison.
+
+## Comparison by start
 
 ![First mismatch by start]({onsets.relative_to(exp)})
 
@@ -150,10 +189,10 @@ Native originals and every derived crop are hashed; clips/models remain outside 
 
 ![Paired actual inference]({preview.relative_to(exp)})
 
-This diagnostic preview uses start **{selected_env+1}**, recorded frames **{start}–{start+len(animated)-1}**,
+This diagnostic preview uses start **{selected_env+1}**, recorded frames **{start}–{start+2*(len(animated)-1)}**,
 selected around the earliest observed per-environment numerical mismatch, or the first
 manifest start if none was observed. Recorded frame 0 follows action 0. Playback is
-15 fps. Videos are lossy and do not establish raw-observation or physics differences.
+7.5 fps, sampling every second native frame. Videos are lossy and do not establish raw-observation or physics differences.
 
 ## Evidence and limits
 
@@ -164,6 +203,8 @@ manifest start if none was observed. Recorded frame 0 follows action 0. Playback
 - Full numeric/replan traces and native videos persist on Modal Volume
   `lewam-rich-supervision-storage`, `/results/rich_supervision/modal/{args.run_id}/full_replay/`.
   Local bulk traces: `{comp['local_bulk_directory']}`; local viewer: `{out}`.
+- [Combined requested-function compute proxy]({ev.relative_to(exp)}/total_compute_estimate.json): **${total_cost:.2f}**,
+  not an invoice; startup/build, storage and egress excluded. RLM resources and ledgers remain separate.
 - Two full instrumented repeats are a bounded engineering check. Agreement here
   would not prove universal determinism; disagreement alone would not identify the
   responsible kernel, simulator variable or RNG. Keep every outcome and resolve
@@ -173,7 +214,7 @@ manifest start if none was observed. Recorded frame 0 follows action 0. Playback
     build={'status':'passed','created_at':utc_now(),'report_sha256':file_sha256(target),'renderer_sha256':file_sha256(Path(__file__)),
         'figure_sha256':{p.name:file_sha256(p) for p in [figure,onsets,preview]},'viewer_hashes':{name:file_sha256(out/name) for name in ['index.html','data.json','data.js']},
         'videos':video_hashes,'video_count':40,'scores':comp['successes'],'shared_steps':comp['shared_world_steps'],'executed_numeric_equal':all_equal,
-        'selected_preview':{'environment':selected_env,'recorded_frame_start':start,'frame_count':len(animated),'rule':'earliest observed numerical mismatch, else first manifest start'},'test_evaluated':False,'training':False}
+        'selected_preview':{'environment':selected_env,'recorded_frame_start':start,'frame_count':len(animated),'native_frame_stride':2,'playback_fps':7.5,'rule':'earliest observed numerical mismatch, else first manifest start'},'test_evaluated':False,'training':False}
     atomic_json(ev/'report_build.json',build);atomic_json(out/'manifest.json',build)
     print(json.dumps({'report':str(target),'scores':comp['successes'],'video_count':40,'first_events':events[:5]},indent=2))
 

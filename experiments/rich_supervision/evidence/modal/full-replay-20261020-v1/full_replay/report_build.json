@@ -1,0 +1,475 @@
+{
+  "created_at": "2026-10-20T13:12:00.967487+00:00",
+  "executed_numeric_equal": true,
+  "figure_sha256": {
+    "full_replay_inference.gif": "ce8e9b3c47bef786b61865124646fb14a6d04ce80363a1e44103983ee6d54d37",
+    "full_replay_onsets.png": "cfce2bcb2399010e544c1007646ea697ef2d1f07d87f35fc576962057876c9f8",
+    "full_replay_results.png": "e9526659b3af008811665f3ac70d4c8f1be8d62ab2244873ebe97b44b199179f"
+  },
+  "renderer_sha256": "daf7b8e774de381c7b0beaa3db964b5e9477303e0bea65098d0fae49d8390a8c",
+  "report_sha256": "9150fb36d56e0f3a28cea96283d08adff8b37fcc903b05a057a2f4bb09b8969d",
+  "scores": [
+    16,
+    16
+  ],
+  "selected_preview": {
+    "environment": 0,
+    "frame_count": 30,
+    "native_frame_stride": 2,
+    "playback_fps": 7.5,
+    "recorded_frame_start": 0,
+    "rule": "earliest observed numerical mismatch, else first manifest start"
+  },
+  "shared_steps": 1080,
+  "status": "passed",
+  "test_evaluated": false,
+  "training": false,
+  "video_count": 40,
+  "videos": {
+    "0/0": {
+      "agent_sha256": "99c0c27d89f63240b00d3cd951c57078fed4f833de7bfd43fba17dbc913d03f8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "18ef48a6f25054a03c9862fac416afb4508d3d88d661b1a607757229c23d75fa",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4"
+    },
+    "0/1": {
+      "agent_sha256": "d17cc03a8ea6e0ab6e2815d9b587ec4349f8e6f6a90d17e3772198a0799cd917",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "6dd32357a09e78539618140d5a1d0b0c39d5a9db8e403393eaa53e340b1c1fc7",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4"
+    },
+    "0/10": {
+      "agent_sha256": "3a2c38773fc54f956e07a7802156b2d3b05d33e4adb73c23980d8498076ae397",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "e3c0b037ceac74ca5ea5d9e71f9f5cc89770f50df0069862372031b39de19128",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4"
+    },
+    "0/11": {
+      "agent_sha256": "bc8b236b907ebccb24ba2d183dacef7514663eb9b09435f22594f41e5b18f77c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "a3ab49aeb935eecbf31e93b809881c8edd1e3e492076466b8e9b5cd7fb1c9591",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4"
+    },
+    "0/12": {
+      "agent_sha256": "3edaa7ace5c774638c66f4bc3251431d844a138ebfed669c527a9d6a4a5a90e7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "c034c0b10ed18ee0ba9a65bda496a552b4534234207b9dd25cb5def21160c2ba",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4"
+    },
+    "0/13": {
+      "agent_sha256": "ab112c6df470ddbb0399380265bfd41d1894f069e0d37984a3ac80c14202b304",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "9a18df07834c389fb41c58dffe9d4dec5a89d5b4debe13bd77c7e488f0993426",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4"
+    },
+    "0/14": {
+      "agent_sha256": "6a253e965fa014b420f21f69969be90628501aa8d5da95a947ca53c015303a91",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "b5fdfb1239f9cf7d6218ca71bcbfe874e50f81caa38c151ca6f1e84292e7c560",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4"
+    },
+    "0/15": {
+      "agent_sha256": "eedaa07c1be1b9b993cb81eb545030db6e56739312ecb842b4679698e0786cd2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "99902fdeb8c5c88611ed5d4431f6898df30ef85ff119b9ced538c2b1bbee93c8",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4"
+    },
+    "0/16": {
+      "agent_sha256": "7a3cfc0ed1e9341b7dc591c84708f05fb3fc638c2364ff44aae171112edbb594",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "4736e3694235968a0ac345e28fac0056c7adb44f4ae601caeda4759f76f246b2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4"
+    },
+    "0/17": {
+      "agent_sha256": "7519626ee396d301893eddf70e13dd5b633404db38f3c19a715429ef2ead4ca9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "8077d7b3600510f27a9bdef4b3691bde76a7072fb3cd59d777294904d1d5d875",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4"
+    },
+    "0/18": {
+      "agent_sha256": "402abaa2f90879a210757101ff5ca8ba9ba8e5053d089bffd280ddcaba7a2225",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "8e1462888595952b211c64ae92d7d9d5cfa7df21370ee6ac8089a91865d669ec",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4"
+    },
+    "0/19": {
+      "agent_sha256": "854473df2ea10e0693025068395a28887a30b9585ed5273d40841948bd1eda3d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "ba3f6f5cd7c994ca95455a1e0e80c637bce3bdba1e8835f8b49a531cb170358f",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4"
+    },
+    "0/2": {
+      "agent_sha256": "f407351f350cc8e8accab3143dfee32c391ad735e20f217207c5c1a5bf648b58",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "9ce90849f8872d8216ed9f53f21f8c217a8b3fcb1a5817625aaea497be038a5b",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4"
+    },
+    "0/3": {
+      "agent_sha256": "01474ff6d6704767fa65515d1027dcdb10e10687e6a65b2ab71167180f3d1ec4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "949ea5dde48743d45b4fb6ef005f4982f1e107246b595bf05c27c3b8eb501830",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4"
+    },
+    "0/4": {
+      "agent_sha256": "88e3d596c492c8b05efca7bc92e0c5eefb18ecfca26b4dbaa0f7092dadd11d1d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "7ca5bfb0dc90b5c974769137e49539bf3430c7c45ee47d609622e8f1eeeae9d2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4"
+    },
+    "0/5": {
+      "agent_sha256": "1e9fd92c1a0ab7a60df0de3012bc651f9bea16f7009d2cbcdbda9db80480c6d9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "675a271e89abd08bd476b31c18b15c59cbb46647f2afb918d5630536bc229451",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4"
+    },
+    "0/6": {
+      "agent_sha256": "0d3021b5c0f4bdf6872ec67780bc6ec63a42cbfb7801a22d62e54d32cc3e1238",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "2c4d25dd1039f2e0669151c89fb3a22a737b053f561950df63e0be581e3b11a4",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4"
+    },
+    "0/7": {
+      "agent_sha256": "be6b533b56f3669c17a8b426a7df6f6daffe6cb00b3708752d37ddd74e9ec7bf",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "705ce853dd3607854c4a7ac39ca5ba14d735dd4712b4d61c5bd81544601ca812",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4"
+    },
+    "0/8": {
+      "agent_sha256": "f0a82d399969208207df8de0ef0249b43591d18a7d122a1d20a40a08c58eb759",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "15a1e25555b048629798683bfe5678a7afd7a74e2fbc4a7afb7e6bf3de362406",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4"
+    },
+    "0/9": {
+      "agent_sha256": "fdfa47b3594c7d7a5ab19107f947ecf5bbaf37c777e26860debee2379e3a6c05",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "00bc49eaf27dfba00672e4df403f82285f118983abaa0afc007e84c12eb0c2f2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4"
+    },
+    "1/0": {
+      "agent_sha256": "99c0c27d89f63240b00d3cd951c57078fed4f833de7bfd43fba17dbc913d03f8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "18ef48a6f25054a03c9862fac416afb4508d3d88d661b1a607757229c23d75fa",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4"
+    },
+    "1/1": {
+      "agent_sha256": "d17cc03a8ea6e0ab6e2815d9b587ec4349f8e6f6a90d17e3772198a0799cd917",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "6dd32357a09e78539618140d5a1d0b0c39d5a9db8e403393eaa53e340b1c1fc7",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4"
+    },
+    "1/10": {
+      "agent_sha256": "3a2c38773fc54f956e07a7802156b2d3b05d33e4adb73c23980d8498076ae397",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "e3c0b037ceac74ca5ea5d9e71f9f5cc89770f50df0069862372031b39de19128",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4"
+    },
+    "1/11": {
+      "agent_sha256": "bc8b236b907ebccb24ba2d183dacef7514663eb9b09435f22594f41e5b18f77c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "a3ab49aeb935eecbf31e93b809881c8edd1e3e492076466b8e9b5cd7fb1c9591",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4"
+    },
+    "1/12": {
+      "agent_sha256": "3edaa7ace5c774638c66f4bc3251431d844a138ebfed669c527a9d6a4a5a90e7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "c034c0b10ed18ee0ba9a65bda496a552b4534234207b9dd25cb5def21160c2ba",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4"
+    },
+    "1/13": {
+      "agent_sha256": "ab112c6df470ddbb0399380265bfd41d1894f069e0d37984a3ac80c14202b304",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "9a18df07834c389fb41c58dffe9d4dec5a89d5b4debe13bd77c7e488f0993426",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4"
+    },
+    "1/14": {
+      "agent_sha256": "6a253e965fa014b420f21f69969be90628501aa8d5da95a947ca53c015303a91",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "b5fdfb1239f9cf7d6218ca71bcbfe874e50f81caa38c151ca6f1e84292e7c560",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4"
+    },
+    "1/15": {
+      "agent_sha256": "eedaa07c1be1b9b993cb81eb545030db6e56739312ecb842b4679698e0786cd2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "99902fdeb8c5c88611ed5d4431f6898df30ef85ff119b9ced538c2b1bbee93c8",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4"
+    },
+    "1/16": {
+      "agent_sha256": "7a3cfc0ed1e9341b7dc591c84708f05fb3fc638c2364ff44aae171112edbb594",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "4736e3694235968a0ac345e28fac0056c7adb44f4ae601caeda4759f76f246b2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4"
+    },
+    "1/17": {
+      "agent_sha256": "7519626ee396d301893eddf70e13dd5b633404db38f3c19a715429ef2ead4ca9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "8077d7b3600510f27a9bdef4b3691bde76a7072fb3cd59d777294904d1d5d875",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4"
+    },
+    "1/18": {
+      "agent_sha256": "402abaa2f90879a210757101ff5ca8ba9ba8e5053d089bffd280ddcaba7a2225",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "8e1462888595952b211c64ae92d7d9d5cfa7df21370ee6ac8089a91865d669ec",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4"
+    },
+    "1/19": {
+      "agent_sha256": "854473df2ea10e0693025068395a28887a30b9585ed5273d40841948bd1eda3d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "ba3f6f5cd7c994ca95455a1e0e80c637bce3bdba1e8835f8b49a531cb170358f",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4"
+    },
+    "1/2": {
+      "agent_sha256": "f407351f350cc8e8accab3143dfee32c391ad735e20f217207c5c1a5bf648b58",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "9ce90849f8872d8216ed9f53f21f8c217a8b3fcb1a5817625aaea497be038a5b",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4"
+    },
+    "1/3": {
+      "agent_sha256": "01474ff6d6704767fa65515d1027dcdb10e10687e6a65b2ab71167180f3d1ec4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "949ea5dde48743d45b4fb6ef005f4982f1e107246b595bf05c27c3b8eb501830",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4"
+    },
+    "1/4": {
+      "agent_sha256": "88e3d596c492c8b05efca7bc92e0c5eefb18ecfca26b4dbaa0f7092dadd11d1d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "7ca5bfb0dc90b5c974769137e49539bf3430c7c45ee47d609622e8f1eeeae9d2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4"
+    },
+    "1/5": {
+      "agent_sha256": "1e9fd92c1a0ab7a60df0de3012bc651f9bea16f7009d2cbcdbda9db80480c6d9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "675a271e89abd08bd476b31c18b15c59cbb46647f2afb918d5630536bc229451",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4"
+    },
+    "1/6": {
+      "agent_sha256": "0d3021b5c0f4bdf6872ec67780bc6ec63a42cbfb7801a22d62e54d32cc3e1238",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "2c4d25dd1039f2e0669151c89fb3a22a737b053f561950df63e0be581e3b11a4",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4"
+    },
+    "1/7": {
+      "agent_sha256": "be6b533b56f3669c17a8b426a7df6f6daffe6cb00b3708752d37ddd74e9ec7bf",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "705ce853dd3607854c4a7ac39ca5ba14d735dd4712b4d61c5bd81544601ca812",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4"
+    },
+    "1/8": {
+      "agent_sha256": "f0a82d399969208207df8de0ef0249b43591d18a7d122a1d20a40a08c58eb759",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "15a1e25555b048629798683bfe5678a7afd7a74e2fbc4a7afb7e6bf3de362406",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4"
+    },
+    "1/9": {
+      "agent_sha256": "fdfa47b3594c7d7a5ab19107f947ecf5bbaf37c777e26860debee2379e3a6c05",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_sha256": "00bc49eaf27dfba00672e4df403f82285f118983abaa0afc007e84c12eb0c2f2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_1/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4"
+    }
+  },
+  "viewer_hashes": {
+    "data.js": "8082d436f7da2b871d62667974a5360e7345d03109ce490cb3b29cd6968a088a",
+    "data.json": "3bf817e939bf78950ce763b2e37a4f1025efafcc6ee2c13b95df889031c768a9",
+    "index.html": "0f8d310e17805137b3a6edfe1e8e3e99d040878242d16b9bc8c03013878abc9b"
+  }
+}

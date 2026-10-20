@@ -1,6 +1,8 @@
 # Implementation status
 
-**Latest completed replay diagnostic:** six 32-action prefixes (two repeats per setting) produced identical numeric traces on all twenty familiar starts, under current settings, explicit simulator seeds, and deterministic GPU settings. The 16/20 versus 13/20 historical reference discrepancy is **still unexplained**; no full-task score was rerun or revised and no training occurred. An initial constructor compatibility failure was preserved and repaired before the four unfinished checks. Both apps ended. See the [visual replay report](REPLAY_DIAGNOSTIC_REPORT.md). Next priority: full-trajectory action/state tracing before larger fine-tuning.
+**Latest completed full replay diagnostic:** two full unchanged-policy replays on distinct physical L40S GPUs both scored **16/20**. Their complete numeric traces and per-replan hash streams were byte-identical over 1,080 recorded global steps; every native video in both runs matched the earlier 16/20 reference byte for byte. The historical 13/20 run remains preserved and unexplained. No new training or sealed-test evaluation occurred. The app ended. See the [visual full-replay report](FULL_REPLAY_REPORT.md) and [all forty inference recordings](http://127.0.0.1:4177/).
+
+**Previous completed replay diagnostic:** six 32-action prefixes (two repeats per setting) produced identical numeric traces on all twenty familiar starts, under current settings, explicit simulator seeds, and deterministic GPU settings. The 16/20 versus 13/20 historical reference discrepancy is **still unexplained**; no full-task score was rerun or revised and no training occurred. An initial constructor compatibility failure was preserved and repaired before the four unfinished checks. Both apps ended. See the [visual replay report](REPLAY_DIAGNOSTIC_REPORT.md). Next priority: full-trajectory action/state tracing before larger fine-tuning.
 
 **Previous completed experiment:** matched dense supervision and gradual visual unfreezing did not improve task success over the frozen policy: **frozen 13/20, ordinary 11/20, staged 12/20**. All three started from our trained 13-hour checkpoint and the same learned box predictor; each predictor received 40,960 labeled-example presentations. All 1,024 active staged updates passed the 10% auxiliary-gradient cap. These are twenty familiar starts and one training seed, not an unseen-data result. The unchanged reference previously scored 16/20 on the same nominal setup; its replay variation remains unexplained and limits interpretation. The Modal app stopped; the fifty test episodes remain unevaluated. See the [visual report](STAGED_FINE_TUNING_REPORT.md) and [all sixty inference recordings](http://127.0.0.1:4176/). Evaluation repeatability is the next priority before larger training.
 
@@ -50,7 +52,8 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local rich-supervision tests | 77 passed; 3 Torch modules skipped locally |
+| Local rich-supervision tests | 82 passed; 3 Torch modules skipped locally |
+| Full replay diagnostics | Two sequential containers, five tracing tests each; two 16/20 outcomes, exact complete trace equality on distinct GPUs |
 | Replay diagnostic tests and source integrity | 3 passed on Modal; 54 protected upstream files unchanged |
 | Staged-comparison pinned Modal Torch tests | 12 passed; all 1,024 active capped-gradient updates independently verified |
 | Pinned Modal Q tests | 10 passed, including Torch joins, gradients and optimizer/RNG replay |

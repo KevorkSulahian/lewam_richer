@@ -299,5 +299,39 @@
     "physical_gpu_coverage": "unknown; two containers, no GPU UUID recorded",
     "gpu_state": "stopped",
     "next_priority": "full-trajectory action/state tracing; no larger training yet"
+  },
+  "full_replay_diagnostic": {
+    "status": "completed_full_trace_equal_historical_cause_unresolved",
+    "run_id": "full-replay-20261020-v1",
+    "report": "FULL_REPLAY_REPORT.md",
+    "training": false,
+    "test_evaluated": false,
+    "unique_familiar_starts": 20,
+    "complete_replay_runs": 2,
+    "successes": [
+      16,
+      16
+    ],
+    "global_steps_per_run": [
+      1080,
+      1080
+    ],
+    "distinct_physical_gpu_uuids": true,
+    "native_videos": 40,
+    "numeric_traces_byte_identical": true,
+    "replan_hash_streams_byte_identical": true,
+    "native_videos_equal_to_earlier_16_of_20_per_run": [
+      20,
+      20
+    ],
+    "historical_successes_preserved": [
+      16,
+      13
+    ],
+    "historical_13_of_20_cause": "unresolved",
+    "app_id": "ap-qou1JkZ9r2fhkmaCl5V3wS",
+    "gpu_state": "stopped",
+    "large_traces_and_videos_in_git": false,
+    "next_priority": "audit remaining differences in the archived staged evaluation context; preserve verified replay harness before any further training"
   }
 }

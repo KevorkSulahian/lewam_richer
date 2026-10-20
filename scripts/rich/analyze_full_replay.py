@@ -111,6 +111,16 @@ def main():
     if replan['steps_present_in_only_one_run']:
         first_events.append({'channel':'replan_call_presence','step':replan['steps_present_in_only_one_run'][0],'environment':None})
     first_events.sort(key=lambda e:(e['step'],e['channel'],e['environment'] if e['environment'] is not None else -1))
+    historical={}
+    evidence=ROOT/'experiments/rich_supervision/evidence/modal'
+    for name,relative in [('earlier_16_of_20','ft-from-P-seed7-20261019-v1/fine_tuning/Original'),('staged_reference_13_of_20','staged-dense-seed7-20261020-v1/staged_comparison/frozen')]:
+        folder=evidence/relative
+        old=json.loads((folder/'evaluation_outcome.json').read_text());videos=json.loads((folder/'video_manifest.json').read_text())
+        assert old['checkpoint_sha256']==outcomes[0]['checkpoint_sha256']
+        historical[name]={'successes':old['successes'],'episode_successes':old['episode_successes'],
+            'flags_match_new_replays':[old['episode_successes']==f for f in flags],
+            'byte_identical_native_videos_by_new_replay':[sum(videos[n]['sha256']==m['sha256'] for n,m in o['video_manifest'].items()) for o in outcomes],
+            'source_outcome_sha256':file_sha256(folder/'evaluation_outcome.json'),'source_video_manifest_sha256':file_sha256(folder/'video_manifest.json')}
     comparison={'status':'compared','created_at':utc_now(),'run_id':args.run_id,'shared_world_steps':n,
         'world_steps':[len(t['actions']) for t in data],'successes':[sum(f) for f in flags],'episode_successes':flags,
         'outcome_flip_indices':[i for i in range(20) if flags[0][i]!=flags[1][i]],
@@ -118,7 +128,7 @@ def main():
         'initial_fields':initial,'replans':replan,'first_events':first_events,'first_32':before32,
         'first_32_against_prior_fixed_prefix':prefix_reference,'checkpoint_sha256':outcomes[0]['checkpoint_sha256'],
         'gpu_identities':[o['hardware']['nvidia_smi'] for o in outcomes],'hardware':[o['hardware'] for o in outcomes],
-        'trace_sha256':[o['trace_sha256'] for o in outcomes],'replans_sha256':[o['replans_sha256'] for o in outcomes],
+        'historical_references':historical,'trace_sha256':[o['trace_sha256'] for o in outcomes],'replans_sha256':[o['replans_sha256'] for o in outcomes],
         'full_trace_files_verified':4,'evaluation_manifest_sha256':file_sha256(manifest_path),'episodes':manifest['episodes'],'local_bulk_directory':str(bulk),'test_evaluated':False,'training':False,
         'limits':'Two instrumented full replay runs only; different stop lengths explicit. Exact matches do not establish global determinism; first divergence alone does not prove a causal mechanism.'}
     atomic_json(ev/'comparison.json',comparison)

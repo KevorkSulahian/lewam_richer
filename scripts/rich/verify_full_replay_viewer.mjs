@@ -9,7 +9,7 @@ ws.onmessage=e=>{const d=JSON.parse(e.data);if(d.id){const p=pending.get(d.id);i
 const call=(method,params={})=>new Promise((resolve,reject)=>{const next=++id;pending.set(next,{resolve,reject});ws.send(JSON.stringify({id:next,method,params}))});
 const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true,userGesture:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 const delay=ms=>new Promise(r=>setTimeout(r,ms));const until=async expression=>{for(let i=0;i<60;i++){if(await evaluate(expression))return;await delay(300)}throw Error('Timed out '+expression)};
-await call('Page.enable');await call('Runtime.enable');await call('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});await call('Page.navigate',{url});
+await call('Page.enable');await call('Runtime.enable');await call('Network.enable');await call('Network.setCacheDisabled',{cacheDisabled:true});await call('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});await call('Page.navigate',{url});
 await until("document.getElementById('episode')?.options.length===20&&[0,1].every(i=>document.getElementById('video'+i).readyState>=2)");
 const initial=await evaluate("({scores:[0,1].map(i=>document.getElementById('score'+i).textContent),expected:FULL_REPLAY_DATA.scores.map(s=>`${s}/20 (${s*5}%)`),rows:document.querySelectorAll('#rows tr').length,widths:[0,1].map(i=>document.getElementById('video'+i).videoWidth)})");
 if(JSON.stringify(initial.scores)!==JSON.stringify(initial.expected)||initial.rows!==20||initial.widths.some(x=>x!==224))throw Error('Incorrect measured values or decoded videos');

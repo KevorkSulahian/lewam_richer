@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_replay.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/tests_1.xml"
+  ],
+  "elapsed_seconds": 3.014334928,
+  "log": "/vol/lewam/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/tests_1.log",
+  "output_tail": ".....                                                                    [100%]\n5 passed in 0.27s\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T12:59:05.734120+00:00",
+  "status": "passed"
+}
