@@ -33,6 +33,10 @@ alignment gate, with median pixel error 2.445/255. The paired source/restored
 [image sheet](figures/coverage_duration_alignment.png) was visually inspected.
 The dataset's robosuite-1.4.1 metadata versus pinned 1.5.1 reconstruction remains a
 known limitation; these are not human-verified contact/success annotations.
+The executed task-source hash exactly matches the official
+[robosuite v1.5.1 task definition](https://github.com/ARISE-Initiative/robosuite/blob/v1.5.1/robosuite/environments/manipulation/tool_hang.py#L535).
+Its success predicate combines frame assembly with tool hanging; persistence
+requires that condition at three consecutive recorded states.
 
 **Measured repeatability:** both frozen seed-70007 calls completed **21/30** tasks.
 Every full trace array, recorded initial field, policy input, noise/proposal record,
@@ -48,8 +52,14 @@ labels, task-head loss was 0.378/0.490/0.629 at the three snapshots; geometry MA
 was 1.097/1.115/1.027 cm. These prediction diagnostics do not establish policy gain.
 Each block has 256 minibatches, rather than a full pass through the dataset.
 
-**Pending:** the six trained-checkpoint/noise evaluations and full duration comparison.
-No trained-candidate task-performance result or checkpoint promotion yet.
+**Pending:** five of the six trained-checkpoint/noise evaluations and the full
+duration comparison. The first completed pair, epoch 5 at noise seed 70007,
+scored **20/30 versus frozen 21/30**, rescuing four frozen failures and losing
+five frozen successes. This first comparison shows no task gain; no checkpoint
+was promoted. The [partial recorded-inference preview](http://127.0.0.1:4182/)
+contains all thirty attempt pairs and passed desktop/mobile playback, filtering,
+seeking, shorter-attempt frame hold and HTTP range checks. The remaining outcomes
+are not yet known.
 The controlled evaluator uses independently seeded episode/replan action noise and
 seeded simulator construction; its results must remain separate from historical
 native scores. All policies have pretraining exposure to this demonstration pool.

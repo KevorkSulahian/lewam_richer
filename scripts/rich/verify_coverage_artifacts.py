@@ -41,14 +41,15 @@ def main():
     original_sheet=b''.join(volume.read_file(f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration/labels/ending_alignment.png'))
     assert hashlib.sha256(original_sheet).hexdigest()==file_sha256(exp/'figures/coverage_duration_alignment.png')
     prefix=f'/artifacts/coverage_duration/{RUN_ID}'
-    files=[exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',ROOT/'modal_coverage.py',ROOT/'AGENTS.md']
+    files=[exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',exp/'README.md',
+        exp/'IMPLEMENTATION_STATUS.md',ROOT/'modal_coverage.py',ROOT/'AGENTS.md']
     files += [exp/'evidence/local/coverage_tests.xml']
     files+=[ROOT/'lewam/rich_supervision/coverage.py']
     files+=[p for p in (ROOT/'scripts/rich').glob('*coverage*') if p.is_file()]
     files+=[p for p in (ROOT/'tests/rich_supervision').glob('test_coverage*.py')]
     files+=[exp/'figures'/name for name in build['figure_sha256']]
     files+=[exp/'figures/coverage_duration_labels.png',exp/'figures/coverage_duration_alignment.png']
-    files+=[p for p in evidence.rglob('*') if p.is_file() and p.suffix in {'.json','.py','.md','.txt','.xml'} and p.name!='artifact_verification.json']
+    files+=[p for p in evidence.rglob('*') if p.is_file() and p.suffix in {'.json','.py','.md','.txt','.xml','.html','.mjs'} and p.name!='artifact_verification.json']
     pairs=[(p,f'{prefix}/report/{p.relative_to(ROOT)}') for p in dict.fromkeys(files)]
     for name in ['index.html','data.js','data.json','manifest.json','browser_validation.json','viewer_desktop.png','viewer_mobile.png']:
         pairs.append((viewer/name,f'{prefix}/viewer/{name}'))

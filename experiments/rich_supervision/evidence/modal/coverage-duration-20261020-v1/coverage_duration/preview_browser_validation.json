@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-20T21:43:04.027Z",
+  "url": "http://127.0.0.1:4182/",
+  "browser": "Chrome/153.0.8010.12",
+  "initial": {
+    "models": 2,
+    "scoreRows": 2,
+    "scores": [
+      "21/30 (70.0%)",
+      "20/30 (66.7%)"
+    ],
+    "expected": [
+      "21/30 (70.0%)",
+      "20/30 (66.7%)"
+    ],
+    "widths": [
+      224,
+      224
+    ]
+  },
+  "playback": [
+    4.41034,
+    4.408832
+  ],
+  "seek": [
+    10,
+    10
+  ],
+  "policies": [
+    {
+      "source": "http://127.0.0.1:4182/agent/0/env_0.mp4",
+      "name": "Frozen P · noise 70007",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4182/agent/1/env_0.mp4",
+      "name": "Epoch 5 · noise 70007",
+      "width": 224
+    }
+  ],
+  "filters": [
+    {
+      "mode": "different",
+      "actual": 9,
+      "expected": 9
+    },
+    {
+      "mode": "gained",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "mode": "lost",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "mode": "failure",
+      "actual": 5,
+      "expected": 5
+    }
+  ],
+  "empty": {
+    "count": 0,
+    "sources": [
+      null,
+      null
+    ],
+    "detail": "No starts match this filter."
+  },
+  "held": [
+    {
+      "time": 31.866667,
+      "duration": 31.866667
+    },
+    {
+      "time": 62.503036,
+      "duration": 90.666667
+    }
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100,
+    "range": "bytes 100-199/329960"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "desktopFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 161.2666015625,
+      "range": 237
+    }
+  ],
+  "mobileFrames": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 162.03059895833334,
+      "range": 237
+    }
+  ],
+  "uncaught_exceptions": 0
+}

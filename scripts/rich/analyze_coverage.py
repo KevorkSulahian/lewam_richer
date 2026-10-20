@@ -6,7 +6,7 @@ import sys
 import xml.etree.ElementTree as ET
 import numpy as np
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
-from lewam.rich_supervision.coverage import RUN_ID,FLOW_SEEDS
+from lewam.rich_supervision.coverage import RUN_ID,FLOW_SEEDS,episode_seed
 from lewam.rich_supervision.provenance import atomic_json,file_sha256
 from lewam.rich_supervision.baseline import episode_successes
 
@@ -43,6 +43,8 @@ def main():
         assert json.loads(raw)==source_config
         config_checks[policy]={'semantic_identity_to_source':True,'sha256':__import__('hashlib').sha256(raw).hexdigest()}
     manifest=json.loads((ev/'labels/manifest.json').read_text())
+    definition=json.loads((ev/'task_definition_check.json').read_text())
+    assert definition['source_hashes_match'] and definition['official_source_sha256']==manifest['task_definition_sha256']
     remote_root=f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration'
     new_labels=np.load(retrieve(f'{remote_root}/labels/task_targets.npz',bulk/'task_targets.npz',manifest['label_sha256']))
     old_manifest=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/task_labels_v2/manifest.json').read_text())
@@ -95,7 +97,7 @@ def main():
     if args.fit_only:
         print(json.dumps(fit_verification));return
     initial=json.loads((ev/'training/task/initial_validation.json').read_text())
-    arms=('frozen','e5','e10','e20');outcomes={};traces={};videos={}
+    arms=('frozen','e5','e10','e20');outcomes={};traces={};videos={};noise_draws={}
     for arm in arms:
         for seed in FLOW_SEEDS:
             label=f'{arm}_{seed}_r0';folder=ev/'evaluations'/label
@@ -110,13 +112,22 @@ def main():
             assert np.isfinite(data['actions'][mask]).all()
             outcomes[label]=out;traces[label]={'executed':mask.sum(0).tolist(),'world_steps':len(mask)}
             videos[label]=out['videos']
+            draws={};counters=[0]*30
+            noise_path=folder/'noise_trace.json';assert file_sha256(noise_path)==out['noise_trace_sha256']
+            for row in json.loads(noise_path.read_text()):
+                assert len(row['environments'])==len(row['seeds'])==len(row['noise_sha256'])
+                for index,seed_value,digest in zip(row['environments'],row['seeds'],row['noise_sha256']):
+                    count=counters[index]
+                    assert seed_value==episode_seed(out['episode_ids'][index],seed,count)
+                    draws[(index,count)]=(seed_value,digest);counters[index]+=1
+            noise_draws[label]=draws
     # The duplicate is evidence of repeatability, not an extra baseline sample.
     duplicate=json.loads((ev/'evaluations/frozen_70007_r1/outcome.json').read_text())
     assert duplicate['trace_sha256']==outcomes['frozen_70007_r0']['trace_sha256']
     originals=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/q-prepare-20261019-v4/q_prepare/pilot_validation.json').read_text())
     familiar={r['episode_id'] for r in originals['episodes']}
     ids=outcomes['frozen_70007_r0']['episode_ids'];assert len(familiar)==20 and familiar<=set(ids)
-    results={};pairs={};duration={}
+    results={};pairs={};duration={};matched_noise_checks={}
     for seed in FLOW_SEEDS:
         baseline=outcomes[f'frozen_{seed}_r0']
         for arm in arms:
@@ -126,6 +137,11 @@ def main():
             results[f'{arm}_{seed}']={'successes':int(flags.sum()),'episode_successes':flags.tolist(),
                 'previous_20_successes':int(flags[old].sum()),'additional_10_successes':int(flags[~old].sum())}
             pairs[f'{arm}_{seed}']=paired(baseline['episode_successes'],flags)
+            base_draws=noise_draws[f'frozen_{seed}_r0'];draws=noise_draws[f'{arm}_{seed}_r0']
+            common=set(base_draws)&set(draws);assert len(common)>=30
+            assert all(base_draws[key]==draws[key] for key in common)
+            matched_noise_checks[f'{arm}_{seed}']={'common_episode_replan_draws_verified':len(common),
+                'shared_noise_bytes_exact':True,'total_draws':len(draws)}
         duration[str(seed)]=paired(outcomes[f'e5_{seed}_r0']['episode_successes'],outcomes[f'e20_{seed}_r0']['episode_successes'])
     tests={}
     for name in ('audit_tests','evaluation_tests','fit_tests'):
@@ -154,6 +170,7 @@ def main():
     comparison={'status':'passed','run_id':RUN_ID,'protocol':'controlled_episode_noise_v1',
         'arms':list(arms),'flow_seeds':list(FLOW_SEEDS),'episode_ids':ids,'results':results,
         'paired_vs_frozen':pairs,'duration_e20_vs_e5':duration,'trace_summaries':traces,
+        'matched_noise_checks':matched_noise_checks,
         'repeatability':repeat,'task_labels':manifest,'initial_validation':initial,'history':history,
         'checkpoint_registry':registry,'canonical_tests':tests,'full_gradient_updates_verified':len(updates),
         'shared_old_label_checks':shared_label_checks,

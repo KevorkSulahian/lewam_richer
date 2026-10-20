@@ -1,0 +1,7 @@
+{
+  "official_source_url": "https://raw.githubusercontent.com/ARISE-Initiative/robosuite/v1.5.1/robosuite/environments/manipulation/tool_hang.py",
+  "official_source_sha256": "856f8d9789f60544752a75889b3a1d94ccd3cd4fdb076b20eb3e3e982d51f6f7",
+  "executed_task_source_sha256": "856f8d9789f60544752a75889b3a1d94ccd3cd4fdb076b20eb3e3e982d51f6f7",
+  "source_hashes_match": true,
+  "success_expression": "return self._check_frame_assembled() and self._check_tool_on_frame()"
+}

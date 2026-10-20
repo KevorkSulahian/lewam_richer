@@ -1,6 +1,22 @@
 # Rich-supervision experiment workspace
 
-**Latest completed three-improvement pilot:** all three routes were implemented and evaluated on the same twenty familiar starts. Fresh frozen scored **13/20** (retained frozen replay **16/20**); previous supervised **16/20**; blends 25/50/75% **16/14/15**; new recipe control **15/20**, action-preserving **15/20**, task-supervised **12/20**. **No robust improvement over frozen was established.** All three P-initialized fits and all **160 native rollouts** completed; no checkpoint was promoted.
+**Active coverage/duration study:** a full state audit found the old sampling cutoff
+missed 97.0% of eligible sustained-success labels. The new selection retains 280
+hanging and 233 sustained-success positives across 118/115 training demonstrations.
+Two controlled frozen repeats scored 21/30 with exact numeric/noise/video equality;
+a second noise seed scored 23/30. One continuous fine-tune completed fixed epochs
+5/10/20, with all 5,120 update records and checkpoint bytes independently checked.
+The first candidate result is epoch 5 at 20/30 versus frozen 21/30 (+4 gained/−5 lost).
+Five candidate/noise evaluations remain pending at this milestone; no promotion.
+
+See the [current visual report](COVERAGE_DURATION_REPORT.md),
+[partial thirty-pair inference preview](http://127.0.0.1:4182/), and
+[fixed scope](COVERAGE_DURATION_RUN.md). This is a changed controlled evaluation
+protocol on thirty familiar starts, separate from historical native results.
+The test split remains sealed. The remote controller continues the declared calls;
+do not launch another fit or repeat completed evaluations.
+
+**Previous completed three-improvement pilot:** all three routes were implemented and evaluated on the same twenty familiar starts. Fresh frozen scored **13/20** (retained frozen replay **16/20**); previous supervised **16/20**; blends 25/50/75% **16/14/15**; new recipe control **15/20**, action-preserving **15/20**, task-supervised **12/20**. **No robust improvement over frozen was established.** All three P-initialized fits and all **160 native rollouts** completed; no checkpoint was promoted.
 
 See the [complete visual report](IMPROVEMENT_STUDY_REPORT.md), [all 160 inference recordings](http://127.0.0.1:4179/), [fixed scope and recorded repair](IMPROVEMENT_STUDY_RUN.md), and [final source/gradient/artifact readback](evidence/modal/improve-three-20261020-v1/improvements/artifact_verification_all.json). The [blend-only report](BLEND_RESULTS.md) remains preserved. All three milestone apps stopped; the fifty-start test and final four-arm study remain untouched.
 

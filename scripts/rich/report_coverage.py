@@ -16,6 +16,21 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256
 from scripts.rich.report_improvements import frame_count
 
 
+def inference_gif(left,right,target,left_label,right_label):
+    """Four-times recording playback; hold a shorter attempt's last real frame."""
+    from scripts.rich.report_improvements import duration
+    length=max(duration(left),duration(right))/4
+    font='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+    parts=[]
+    for index,label in enumerate((left_label,right_label)):
+        parts.append(f'[{index}:v]setpts=PTS/4,fps=5,tpad=stop_mode=clone:stop_duration={length:.6f},'
+            f'trim=duration={length:.6f},pad=224:252:0:28:color=white,'
+            f"drawtext=fontfile={font}:text='{label}':x=5:y=6:fontsize=13:fontcolor=0x172033[v{index}]")
+    parts.append('[v0][v1]hstack=inputs=2,split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=bayer')
+    subprocess.run(['ffmpeg','-v','error','-y','-i',str(left),'-i',str(right),
+        '-filter_complex',';'.join(parts),'-loop','0','-threads','1',str(target)],check=True)
+
+
 def main():
     import modal
     exp=ROOT/'experiments/rich_supervision';ev=exp/'evidence/modal'/RUN_ID/'coverage_duration'
@@ -92,6 +107,17 @@ def main():
         return f'{model}/{index}',{'native_sha256':metadata['sha256'],'native_frames':native_frames,
             'agent_sha256':file_sha256(cropped),'agent_frames':executed,'volume_native':str(Path(out['video_dir'])/name)}
     with ThreadPoolExecutor(4) as pool:video_metadata=dict(pool.map(retrieve,[(m,i) for m in range(8) for i in range(30)]))
+    illustrations=[]
+    pair=comp['paired_vs_frozen']['e20_70007']
+    for category,field in [('gained','gained_indices'),('lost','lost_indices')]:
+        if not pair[field]:continue
+        index=pair[field][0];target=exp/'figures'/f'coverage_duration_inference_{category}.gif'
+        inference_gif(viewer/f'agent/0/env_{index}.mp4',viewer/f'agent/6/env_{index}.mp4',target,
+            'Frozen P','Epoch 20')
+        figures.append(target)
+        illustrations.append({'category':category,'index':index,'episode_id':comp['episode_ids'][index],
+            'figure':target.name,'selection':'First index in the declared gained/lost group; outcome-selected illustration',
+            'recording_playback_speed':4,'shorter_attempt':'Last real frame held'})
     records=json.loads((ev/'evaluations/frozen_70007_r0/allowlist.json').read_text())
     rows=[{'index':i,'episode':record['episode_id'],'budget':record['budget'],
         'flags':[comp['results'][key]['episode_successes'][i] for key in keys],
@@ -111,10 +137,20 @@ def main():
     prefix=(exp/'COVERAGE_DURATION_REPORT.md').read_text().split('**Pending:**')[0]
     report=prefix+f'''**Completed:** all 270 declared simulator rollouts, the one 20-epoch fit and\nthe fixed three-checkpoint comparison. The duplicate frozen repeat is used only\nfor repeatability; the comparison below uses thirty starts per noise seed.\n\n| Checkpoint | Noise seed 70007 | Noise seed 170007 |\n|---|---:|---:|\n{table}\n\n![Measured completion](figures/coverage_duration_results.png)\n\nPrimary duration comparison, epoch 20 minus epoch 5: **{deltas}**.\nThese are matched descriptive outcomes on the same thirty starts, not independent\ntraining replications or an unseen-generalization estimate. All endpoints are\nretained; none was selected or retried using rollout scores. The frozen baseline\nis the same P checkpoint used to initialize the fit. The new evaluation protocol\nchanges simulator construction seeding and episode-specific flow-noise draws;\nits scores do not replace or explain historical native 13/20 versus 16/20.\n\n![Learning diagnostics](figures/coverage_duration_learning.png)\n\n![Every starting state](figures/coverage_duration_matrix.png)\n\nEpochs 5/10/20 received **1,024 / 2,304 / 4,864 policy updates**, respectively,\nwith the action decoder and batchnorm statistics frozen. All use the same label\npool, objective and constant learning rates; epoch 5 is the exact prefix of the\nlonger trajectory. This tests duration within this constrained recipe, not\nunrestricted full-policy training or a clean causal effect of the coverage change\nversus the earlier pilot. An epoch here is a fixed 256-minibatch block, not a full\npass through every row. Twenty blocks present 327,680 action and 163,840 task-label\nexamples, with repeats; these are not new independent demonstrations. Prediction\nloss is a diagnostic, not task completion.\n\nThe [controlled repeatability gate](evidence/modal/{RUN_ID}/coverage_duration/summary_repeatability.json)\npassed exact trace/input/noise/proposal equality on distinct physical GPUs; all\nthirty videos also match byte for byte. Original native evaluation variation\nremains unresolved. Training has one seed; the two flow seeds are repeated\nmeasurements on thirty familiar validation starts. The fifty test demos remain\nsealed.\n\nThe local recorded-inference viewer contains all **240 unique checkpoint/noise\nattempts**, with matching start selection, outcome filters, seeking, playback\nspeed and paired videos. The duplicate frozen thirty recordings remain on the\nproject Volume and are byte-identical to the first repeat.\n\nIndependent analysis checked all **5,120 gradient-update records**, the raw\nauxiliary-gradient cap on all active updates, checkpoint bytes, native strict\nreloads, fixed validation-example traces, authoritative native success flags and\nactual recording frame counts. Exact evidence is in the\n[comparison receipt](evidence/modal/{RUN_ID}/coverage_duration/comparison.json)\nand [run contract](COVERAGE_DURATION_RUN.md).\n\nRequested-function resource proxy: **${comp['requested_function_resource_proxy_usd_not_invoice']:.3f}**,\nnot a Modal invoice; build/startup/storage/egress excluded. Persistent raw evidence:\nModal Volume `lewam-rich-supervision-storage`, under\n`/results/rich_supervision/modal/{RUN_ID}/coverage_duration`. Fixed model snapshots:\n`/checkpoints/coverage_e{{5,10,20}}_{RUN_ID}`. Datasets, models and videos stay out\nof Git. Browser checks, artifact readback and shutdown receipts are recorded\nseparately when completed.\n'''
     (exp/'COVERAGE_DURATION_REPORT.md').write_text(report)
+    if illustrations:
+        with (exp/'COVERAGE_DURATION_REPORT.md').open('a') as stream:
+            stream.write('\nSelected inference examples, frozen versus fixed epoch 20 at noise seed 70007.\n'
+                'These are the first starts in the gained/lost groups, chosen after outcomes;\n'
+                'they illustrate behavior and do not estimate its frequency. Playback is 4×;\n'
+                'a shorter attempt holds its final real frame.\n')
+            for item in illustrations:
+                title='Rescued a frozen failure' if item['category']=='gained' else 'Lost a frozen success'
+                stream.write(f"\n**{title} · {item['episode_id']}**\n\n"
+                    f"![Selected recorded inference](figures/{item['figure']})\n")
     atomic_json(ev/'report_build.json',{'status':'passed','viewer_directory':str(viewer),
         'renderer_sha256':file_sha256(Path(__file__)),'comparison_sha256':file_sha256(ev/'comparison.json'),
         'report_sha256':file_sha256(exp/'COVERAGE_DURATION_REPORT.md'),
-        'figure_sha256':{p.name:file_sha256(p) for p in figures},'videos':video_metadata,
+        'figure_sha256':{p.name:file_sha256(p) for p in figures},'videos':video_metadata,'inference_illustrations':illustrations,
         'viewer_hashes':{p:file_sha256(viewer/p) for p in ['index.html','data.js','data.json','manifest.json']}})
     print(json.dumps({'status':'passed','viewer':str(viewer),'unique_recordings':len(video_metadata)}))
 
