@@ -88,7 +88,8 @@ def test_canonical_checkpoint_anchor_and_full_decoder_interfaces():
         assert float(action_anchor(student,teacher,batch,7,device))==0.
         result=decoded_action_drift(student,teacher,batch,7,device,cfg['action_std'])
         assert result['normalized_rms']==0.
-        next(student.encoder.projector.parameters()).add_(.001)
+        bias=list(student.encoder.projector.parameters())[-1]
+        bias.add_(torch.linspace(-.01,.01,bias.numel(),device=device).reshape_as(bias))
     loss=action_anchor(student,teacher,batch,7,device);loss.backward()
     assert loss>0 and any(p.grad is not None and p.grad.abs().sum()>0 for p in student.encoder.projector.parameters())
     assert all(p.grad is None for p in teacher.parameters())

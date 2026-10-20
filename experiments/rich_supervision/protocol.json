@@ -411,13 +411,35 @@
     "test_evaluated": false,
     "training_seed": 7
   },
-  "status": "matched_evaluation_completed",
+  "status": "three_improvements_in_progress",
   "task": "toolhang_tc",
   "teacher": {
     "frozen": true,
     "id": "google/embeddinggemma-2",
     "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
     "revision_source": "existing_local_Hub_cache_ref; weights_and_image_inference_not_validated"
+  },
+  "three_improvements": {
+    "blend_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "evaluation_variation_cause": "unresolved",
+    "fresh_frozen_successes": 13,
+    "max_requested_function_resource_proxy_usd": 19.09,
+    "planned_rollouts": 160,
+    "reservation_usd": 20,
+    "run_id": "improve-three-20261020-v1",
+    "scope": "IMPROVEMENT_STUDY_RUN.md",
+    "status": "reference_and_blends_running",
+    "test_evaluated": false,
+    "training_arms": [
+      "recipe",
+      "anchored",
+      "task"
+    ],
+    "unique_starts": 20
   },
   "upstream": {
     "repository": "https://github.com/MinghaoFu/lewam",
