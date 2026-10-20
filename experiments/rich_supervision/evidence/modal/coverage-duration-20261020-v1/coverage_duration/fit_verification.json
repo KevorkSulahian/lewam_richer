@@ -2,6 +2,62 @@
   "active_policy_updates_verified": 4864,
   "checkpoint_bytes_read_back_and_verified": true,
   "full_gradient_updates_verified": 5120,
+  "label_join_checks": {
+    "train": {
+      "eligible_full_positive_counts": [
+        24006.0,
+        14085.0,
+        23895.0,
+        280.0,
+        233.0
+      ],
+      "eligible_positives_excluded_by_old_last_five_rule": [
+        0.0,
+        1.0,
+        360.0,
+        235.0,
+        226.0
+      ],
+      "full_rows": 56849,
+      "persistence_recomputed_per_episode": true,
+      "positive_counts": [
+        3655.0,
+        4030.0,
+        7678.0,
+        280.0,
+        233.0
+      ],
+      "selected_targets_join_exact": true,
+      "selected_unique_rows": 12772
+    },
+    "validation": {
+      "eligible_full_positive_counts": [
+        6346.0,
+        3591.0,
+        5782.0,
+        75.0,
+        68.0
+      ],
+      "eligible_positives_excluded_by_old_last_five_rule": [
+        0.0,
+        0.0,
+        90.0,
+        64.0,
+        63.0
+      ],
+      "full_rows": 14490,
+      "persistence_recomputed_per_episode": true,
+      "positive_counts": [
+        250.0,
+        191.0,
+        513.0,
+        73.0,
+        68.0
+      ],
+      "selected_targets_join_exact": true,
+      "selected_unique_rows": 870
+    }
+  },
   "shared_old_label_checks": {
     "train": {
       "binary_labels_exact": true,

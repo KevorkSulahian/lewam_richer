@@ -1,0 +1,176 @@
+{
+  "browser": "Chrome/153.0.8010.12",
+  "checked_at": "2026-10-20T22:39:32.711Z",
+  "desktopFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 161.263671875,
+      "range": 237
+    }
+  ],
+  "empty": {
+    "count": 0,
+    "detail": "No starts match this filter.",
+    "sources": [
+      null,
+      null
+    ]
+  },
+  "filters": [
+    {
+      "actual": 16,
+      "expected": 16,
+      "mode": "different"
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "mode": "gained"
+    },
+    {
+      "actual": 11,
+      "expected": 11,
+      "mode": "lost"
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "mode": "failure"
+    }
+  ],
+  "held": [
+    {
+      "duration": 31.866667,
+      "time": 31.866667
+    },
+    {
+      "duration": 90.666667,
+      "time": 62.503916
+    }
+  ],
+  "initial": {
+    "expected": [
+      "21/30 (70.0%)",
+      "23/30 (76.7%)",
+      "20/30 (66.7%)",
+      "19/30 (63.3%)",
+      "22/30 (73.3%)",
+      "21/30 (70.0%)",
+      "15/30 (50.0%)",
+      "23/30 (76.7%)"
+    ],
+    "models": 8,
+    "scoreRows": 8,
+    "scores": [
+      "21/30 (70.0%)",
+      "23/30 (76.7%)",
+      "20/30 (66.7%)",
+      "19/30 (63.3%)",
+      "22/30 (73.3%)",
+      "21/30 (70.0%)",
+      "15/30 (50.0%)",
+      "23/30 (76.7%)"
+    ],
+    "widths": [
+      224,
+      224
+    ]
+  },
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "mobileFrames": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 162.0732421875,
+      "range": 237
+    }
+  ],
+  "playback": [
+    4.39408,
+    4.393944
+  ],
+  "policies": [
+    {
+      "name": "Frozen P \u00b7 noise 70007",
+      "pairContext": "Same random draws for each attempt: this is a matched checkpoint comparison.",
+      "sameSeed": true,
+      "source": "http://127.0.0.1:4181/agent/0/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Frozen P \u00b7 noise 170007",
+      "pairContext": "Different random draws are selected. Differences can reflect randomness as well as the chosen checkpoint.",
+      "sameSeed": false,
+      "source": "http://127.0.0.1:4181/agent/1/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 5 \u00b7 noise 70007",
+      "pairContext": "Same random draws for each attempt: this is a matched checkpoint comparison.",
+      "sameSeed": true,
+      "source": "http://127.0.0.1:4181/agent/2/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 5 \u00b7 noise 170007",
+      "pairContext": "Different random draws are selected. Differences can reflect randomness as well as the chosen checkpoint.",
+      "sameSeed": false,
+      "source": "http://127.0.0.1:4181/agent/3/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 10 \u00b7 noise 70007",
+      "pairContext": "Same random draws for each attempt: this is a matched checkpoint comparison.",
+      "sameSeed": true,
+      "source": "http://127.0.0.1:4181/agent/4/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 10 \u00b7 noise 170007",
+      "pairContext": "Different random draws are selected. Differences can reflect randomness as well as the chosen checkpoint.",
+      "sameSeed": false,
+      "source": "http://127.0.0.1:4181/agent/5/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 20 \u00b7 noise 70007",
+      "pairContext": "Same random draws for each attempt: this is a matched checkpoint comparison.",
+      "sameSeed": true,
+      "source": "http://127.0.0.1:4181/agent/6/env_0.mp4",
+      "width": 224
+    },
+    {
+      "name": "Epoch 20 \u00b7 noise 170007",
+      "pairContext": "Different random draws are selected. Differences can reflect randomness as well as the chosen checkpoint.",
+      "sameSeed": false,
+      "source": "http://127.0.0.1:4181/agent/7/env_0.mp4",
+      "width": 224
+    }
+  ],
+  "range": {
+    "bytes": 100,
+    "range": "bytes 100-199/329960",
+    "status": 206
+  },
+  "seek": [
+    10,
+    10
+  ],
+  "sourceBinding": {
+    "introMatches": true,
+    "jsonMatchesLoadedData": true,
+    "rows": 30
+  },
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4181/"
+}

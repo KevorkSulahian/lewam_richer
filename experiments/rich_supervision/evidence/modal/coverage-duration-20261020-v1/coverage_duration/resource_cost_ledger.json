@@ -1,0 +1,96 @@
+{
+  "controller_cpu_ram_reconciled_usd": 0.09902543779097557,
+  "controller_original_estimate_usd": 0.09727527326901421,
+  "cpu_equality_gate_call_window_upper_bound_seconds": 10.629284,
+  "cpu_equality_gate_proxy_upper_bound_usd": 0.00037287528271999997,
+  "exclusions": "Build/startup/storage/egress; CPU gate actual billed duration unavailable; call-window upper bound used",
+  "kind": "requested_function_resource_proxy_not_invoice",
+  "original_receipts": [
+    {
+      "estimated_usd": 0.08773566553256522,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 102.02770668500001
+    },
+    {
+      "estimated_usd": 0.09727527326901421,
+      "exclusions": "Build/startup/storage/egress; no RLM resources",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 1.723e-05,
+      "resources": "1 CPU, 2 GiB; GPU child resources recorded separately",
+      "seconds": 5645.692006327
+    },
+    {
+      "estimated_usd": 0.557698380304687,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 648.5468186630001
+    },
+    {
+      "estimated_usd": 0.6041963275771037,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 702.619229204
+    },
+    {
+      "estimated_usd": 0.5236744795735558,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 608.980462803
+    },
+    {
+      "estimated_usd": 0.5894666122619123,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 685.4900598449999
+    },
+    {
+      "estimated_usd": 0.6347950011952153,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 738.20239231
+    },
+    {
+      "estimated_usd": 0.6531255389649562,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 759.518954048
+    },
+    {
+      "estimated_usd": 0.6652640749527292,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 773.6348438839999
+    },
+    {
+      "estimated_usd": 0.4634143202021357,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 538.903991304
+    },
+    {
+      "estimated_usd": 0.6161671078766489,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 716.540036139
+    },
+    {
+      "estimated_usd": 0.6036166574829197,
+      "exclusions": "Build/startup/storage/egress; no RLM resource or ledger changes",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate_usd_per_second": 0.00085992,
+      "seconds": 701.945131504
+    }
+  ],
+  "total_proxy_including_cpu_gate_upper_bound_usd": 6.098552478998124
+}

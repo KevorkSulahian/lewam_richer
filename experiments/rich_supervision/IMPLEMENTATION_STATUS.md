@@ -1,21 +1,37 @@
 # Implementation status
 
-**Active coverage/duration study:** a full state audit found the old sampling cutoff
-missed 97.0% of eligible sustained-success labels. The new selection retains 280
-hanging and 233 sustained-success positives across 118/115 training demonstrations.
-Two controlled frozen repeats scored 21/30 with exact numeric/noise/video equality;
-a second noise seed scored 23/30. One continuous fine-tune completed fixed epochs
-5/10/20, with all 5,120 update records and checkpoint bytes independently checked.
-Epoch 5 scored 20/30 and 19/30, and epoch 10 scored 22/30 and 21/30, versus
-frozen 21/30 and 23/30 at the two declared noise seeds. Only the two epoch-20
-evaluations remain pending at this milestone; no checkpoint was promoted.
+**Completed coverage/duration study:** all three requested steps are complete. The
+label audit repaired a sampling cutoff that missed 97.0% of eligible sustained-success
+positives. The new selection retains 280 hanging and 233 sustained-success positives
+across 118/115 training demonstrations. Two controlled frozen repeats scored 21/30
+with exact full trace/noise/video equality on distinct GPUs.
 
-See the [current visual report](COVERAGE_DURATION_REPORT.md),
-[partial thirty-pair inference preview](http://127.0.0.1:4182/), and
-[fixed scope](COVERAGE_DURATION_RUN.md). This is a changed controlled evaluation
-protocol on thirty familiar starts, separate from historical native results.
-The test split remains sealed. The remote controller continues the declared calls;
-do not launch another fit or repeat completed evaluations.
+| Checkpoint | Noise seed 70007 | Noise seed 170007 |
+|---|---:|---:|
+| Frozen P | 21/30 | 23/30 |
+| Fixed epoch 5 | 20/30 | 19/30 |
+| Fixed epoch 10 | 22/30 | 21/30 |
+| Fixed epoch 20 (primary) | 15/30 | 23/30 |
+
+**No consistent improvement over frozen; keep frozen as the reference.** Longer
+training changed success by −5/+4 tasks versus epoch 5, and −6/0 versus frozen.
+One continuous P-initialized fine-tune produced all three snapshots; all 5,120
+update records, source/config identities and checkpoint bytes were checked.
+An epoch here is 256 minibatches, not a full dataset pass. The action decoder
+remained frozen, so this does not exhaust full-policy training options.
+
+See the [complete visual report](COVERAGE_DURATION_REPORT.md),
+[all 240 unique inference recordings](http://127.0.0.1:4181/),
+[fixed scope](COVERAGE_DURATION_RUN.md), and
+[artifact verification receipt](evidence/modal/coverage-duration-20261020-v1/coverage_duration/artifact_verification.json).
+All 270 declared rollouts completed, including one duplicate frozen repeat.
+The controlled protocol uses thirty familiar starts at two flow-noise seeds,
+not sixty independent demonstrations; the original P model saw this pool.
+Historical native scores remain separate and their variation remains unexplained.
+All three study apps stopped; no further fit or evaluation is queued. The sealed
+test and final four-arm study remain untouched. Resource proxy: $6.099, not an
+invoice; build/startup/storage/egress excluded. Raw data, checkpoint hashes and
+recordings persist on the separate project Modal Volume; RLM resources are unchanged.
 
 **Previous completed three-improvement pilot:** all three routes were implemented and evaluated on the same twenty familiar starts. Fresh frozen scored **13/20** (retained frozen replay **16/20**); previous supervised **16/20**; blends 25/50/75% **16/14/15**; new recipe control **15/20**, action-preserving **15/20**, task-supervised **12/20**. **No robust improvement over frozen was established.** All three P-initialized fits and all **160 native rollouts** completed; no checkpoint was promoted.
 

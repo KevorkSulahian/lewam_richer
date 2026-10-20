@@ -42,3 +42,7 @@ third_party/
 
 # Full per-replan replay hash streams persist on the project Volume.
 experiments/rich_supervision/evidence/modal/**/replans.json
+experiments/rich_supervision/evidence/modal/**/noise_trace.json
+# Full row identities and per-frame label indices persist on the project Volume.
+experiments/rich_supervision/evidence/modal/coverage-duration-*/coverage_duration/labels/records.json
+experiments/rich_supervision/evidence/modal/coverage-duration-*/coverage_duration/labels/episodes.json

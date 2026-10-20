@@ -7,7 +7,17 @@ import numpy as np
 from PIL import Image
 root=Path(__file__).resolve().parents[2]
 p=root/'experiments/rich_supervision/evidence/modal/coverage-duration-20261020-v1/coverage_duration'
-m=json.loads((p/'labels/manifest.json').read_text()); episodes=json.loads((p/'labels/episodes.json').read_text())
+episode_path=p/'labels/episodes.json'
+if not episode_path.exists():
+ import modal
+ episode_path.parent.mkdir(parents=True,exist_ok=True)
+ volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+ episode_path.write_bytes(b''.join(volume.read_file('/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/labels/episodes.json')))
+if (p/'bulk_metadata_manifest.json').exists():
+ import hashlib
+ expected=json.loads((p/'bulk_metadata_manifest.json').read_text())['files']['labels/episodes.json']['sha256']
+ assert hashlib.sha256(episode_path.read_bytes()).hexdigest()==expected
+m=json.loads((p/'labels/manifest.json').read_text()); episodes=json.loads(episode_path.read_text())
 fig,axes=plt.subplots(1,3,figsize=(12,4.4))
 colors=['#596e85','#c47a20'];x=np.arange(2)
 for dx,values,label,color in [(-.19,[10,1],'Previous sample',colors[0]),(.19,[280,233],'New coverage',colors[1])]:

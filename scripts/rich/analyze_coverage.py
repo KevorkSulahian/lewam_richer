@@ -84,7 +84,8 @@ def main():
     assert definition['source_hashes_match'] and definition['official_source_sha256']==manifest['task_definition_sha256']
     remote_root=f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration'
     new_labels=np.load(retrieve(f'{remote_root}/labels/task_targets.npz',bulk/'task_targets.npz',manifest['label_sha256']))
-    assert file_sha256(ev/'labels/records.json')==manifest['records_sha256']
+    retrieve(f'{remote_root}/labels/records.json',ev/'labels/records.json',manifest['records_sha256'])
+    retrieve(f'{remote_root}/labels/episodes.json',ev/'labels/episodes.json')
     label_join_checks=check_label_joins(new_labels,manifest,json.loads((ev/'labels/episodes.json').read_text()))
     old_manifest=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/task_labels_v2/manifest.json').read_text())
     old_labels=np.load(retrieve('/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels_v2/task_targets.npz',
@@ -153,7 +154,7 @@ def main():
             outcomes[label]=out;traces[label]={'executed':mask.sum(0).tolist(),'world_steps':len(mask)}
             videos[label]=out['videos']
             draws={};counters=[0]*30
-            noise_path=folder/'noise_trace.json';assert file_sha256(noise_path)==out['noise_trace_sha256']
+            noise_path=retrieve(f'{remote_root}/evaluations/{label}/noise_trace.json',folder/'noise_trace.json',out['noise_trace_sha256'])
             for row in json.loads(noise_path.read_text()):
                 assert len(row['environments'])==len(row['seeds'])==len(row['noise_sha256'])
                 for index,seed_value,digest in zip(row['environments'],row['seeds'],row['noise_sha256']):
@@ -207,6 +208,11 @@ def main():
         'total_proxy_including_cpu_gate_upper_bound_usd':total_proxy,
         'exclusions':'Build/startup/storage/egress; CPU gate actual billed duration unavailable; call-window upper bound used'}
     atomic_json(ev/'resource_cost_ledger.json',cost_ledger)
+    bulk_paths=[ev/'labels/records.json',ev/'labels/episodes.json',*sorted((ev/'evaluations').glob('*/noise_trace.json'))]
+    bulk_manifest={'storage':'Modal Volume lewam-rich-supervision-storage','git_policy':'Full streams/caches stay out of the Git tip; concise checksums remain tracked',
+        'files':{str(path.relative_to(ev)):{'volume_path':f'{remote_root}/{path.relative_to(ev)}',
+            'sha256':file_sha256(path),'bytes':path.stat().st_size} for path in bulk_paths}}
+    atomic_json(ev/'bulk_metadata_manifest.json',bulk_manifest)
     comparison={'status':'passed','run_id':RUN_ID,'protocol':'controlled_episode_noise_v1',
         'arms':list(arms),'flow_seeds':list(FLOW_SEEDS),'episode_ids':ids,'results':results,
         'paired_vs_frozen':pairs,'duration_e20_vs_e5':duration,'trace_summaries':traces,

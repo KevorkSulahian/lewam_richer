@@ -22,6 +22,7 @@ def main():
     assert file_sha256(ev/'comparison.json')==build['comparison_sha256']
     assert file_sha256(ROOT/'scripts/rich/report_coverage.py')==build['renderer_sha256']
     assert file_sha256(exp/'COVERAGE_DURATION_REPORT.md')==build['report_sha256']
+    assert file_sha256(exp/'COVERAGE_DURATION_AUDIT.md')==build['audit_narrative_sha256']
     viewer=Path(build['viewer_directory']);qa=json.loads((viewer/'browser_validation.json').read_text());assert qa['status']=='passed'
     for name,digest in build['figure_sha256'].items():assert file_sha256(exp/'figures'/name)==digest
     for name,digest in build['viewer_hashes'].items():assert file_sha256(viewer/name)==digest
@@ -33,20 +34,49 @@ def main():
     sources={json.loads(path.read_text())['app_id'] for path in evidence.glob('call_*.json') if 'app_id' in json.loads(path.read_text())}
     apps=json.loads(subprocess.check_output([sys.executable,'-m','modal','app','list','--json'],text=True))
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
-    selected=[row for row in apps if row['app_id'] in sources]
+    # CLI lists omit older stopped apps. Query each recorded study ID directly;
+    # this reads lifecycle metadata without launching or stopping any workload.
+    lifecycle_query='''import asyncio,json,sys
+from modal.client import _Client
+from modal_proto import api_pb2
+async def main():
+    client=await _Client.from_env()
+    rows=[]
+    for app_id in sys.argv[1:]:
+        result=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=app_id))
+        state=result.lifecycle
+        rows.append(dict(app_id=app_id,state=api_pb2.AppState.Name(state.app_state),
+                         created_at=state.created_at,stopped_at=state.stopped_at))
+    print(json.dumps(rows))
+asyncio.run(main())
+'''
+    selected=json.loads(subprocess.check_output([sys.executable,'-c',lifecycle_query,*sorted(sources)],text=True))
     active=[row for row in containers if row['app_id'] in sources]
-    assert {row['app_id'] for row in selected}==sources and all(row['state']=='stopped' for row in selected) and not active
+    assert len(sources)==3 and {row['app_id'] for row in selected}==sources
+    assert all(row['state']=='APP_STATE_STOPPED' and row['stopped_at']>0 for row in selected) and not active
     atomic_json(ev/'shutdown.json',{'status':'passed','checked_at':utc_now(),'apps':selected,'active_containers':active,
+        'recent_cli_inventory':[row for row in apps if row['app_id'] in sources],
         'scope':'Read-only inventory of this study; RLM apps, files, volumes and ledgers untouched'})
+    atomic_json(ev/'browser_validation.json',qa)
     for label in ['audit','repeatability','continuation_controller','fit','frozen_70007_r0','frozen_70007_r1','frozen_170007_r0',
                   'e5_70007_r0','e5_170007_r0','e10_70007_r0','e10_170007_r0','e20_70007_r0','e20_170007_r0']:
         protected=json.loads((ev/f'protected_{label}.json').read_text())
         assert protected['status']=='passed' and protected['verified_file_count']==54
     volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    duplicate=json.loads((ev/'evaluations/frozen_70007_r1/outcome.json').read_text())
+    primary=json.loads((ev/'evaluations/frozen_70007_r0/outcome.json').read_text())
+    def verify_duplicate(name):
+        remote=str(Path(duplicate['video_dir'])/name).removeprefix('/vol/lewam')
+        digest=hashlib.sha256();size=0
+        for chunk in volume.read_file(remote):digest.update(chunk);size+=len(chunk)
+        assert digest.hexdigest()==duplicate['videos'][name]['sha256']==primary['videos'][name]['sha256']
+        assert size==duplicate['videos'][name]['bytes']==primary['videos'][name]['bytes']
+        return {'volume_path':remote,'sha256':digest.hexdigest(),'bytes':size}
+    with ThreadPoolExecutor(4) as pool:duplicate_videos=list(pool.map(verify_duplicate,sorted(duplicate['videos'])))
     original_sheet=b''.join(volume.read_file(f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration/labels/ending_alignment.png'))
     assert hashlib.sha256(original_sheet).hexdigest()==file_sha256(exp/'figures/coverage_duration_alignment.png')
     prefix=f'/artifacts/coverage_duration/{RUN_ID}'
-    files=[exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',exp/'README.md',
+    files=[ROOT/'.gitignore',exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',exp/'COVERAGE_DURATION_AUDIT.md',exp/'README.md',
         exp/'IMPLEMENTATION_STATUS.md',ROOT/'modal_coverage.py',ROOT/'AGENTS.md']
     files += [exp/'evidence/local/coverage_tests.xml']
     files+=[ROOT/'lewam/rich_supervision/coverage.py']
@@ -73,6 +103,7 @@ def main():
     atomic_json(ev/'artifact_verification.json',{'status':'passed','checked_at':utc_now(),'volume':'lewam-rich-supervision-storage',
         'prefix':prefix,'readback_files':len(verified),'files':verified,'native_recordings_checked':240,
         'duplicate_native_recordings_verified_exact':30,'gradient_updates_verified':5120,
+        'duplicate_native_recording_readbacks':duplicate_videos,
         'local_tests':local_tests,'canonical_tests':comp['canonical_tests'],
         'browser_validation':'passed','shutdown':'passed','test_evaluated':False})
     with volume.batch_upload(force=True) as batch:

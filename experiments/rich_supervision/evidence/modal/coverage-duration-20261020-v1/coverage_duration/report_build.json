@@ -1,0 +1,1723 @@
+{
+  "audit_narrative_sha256": "e0e8918123da153f022b9943e88642568aea367db978058d51f63a36bb1252c3",
+  "comparison_sha256": "00cc05e858c724b9c279197515541f5c97236b409e7d6d76f4dd2c5cb4b08607",
+  "figure_sha256": {
+    "coverage_duration_inference_gained.gif": "ebaad5bd564beb71350fe53ab697ff2c413c78f776ea84d617224ed8958b6afc",
+    "coverage_duration_inference_lost.gif": "351eeeb2489074386a142ca8e596707c61075fb1ecc54171b68528b95ff9edec",
+    "coverage_duration_learning.png": "f1918709f998ac50dddf0f4db538c435b7623459cfc419b45bea79b785c0a645",
+    "coverage_duration_matrix.png": "c5e44e2e5a453d2fed1f9e1875e93089ad87bad412e85de1851d3008bd8362e1",
+    "coverage_duration_results.png": "e5706d10860fb7fb3d794d73285f56560d9e34b169a8bb136826b81e21f825de"
+  },
+  "inference_illustrations": [
+    {
+      "category": "gained",
+      "episode_id": "episode_00042",
+      "figure": "coverage_duration_inference_gained.gif",
+      "index": 6,
+      "recording_playback_speed": 4,
+      "selection": "First index in the declared gained/lost group; outcome-selected illustration",
+      "shorter_attempt": "Last real frame held"
+    },
+    {
+      "category": "lost",
+      "episode_id": "episode_00000",
+      "figure": "coverage_duration_inference_lost.gif",
+      "index": 0,
+      "recording_playback_speed": 4,
+      "selection": "First index in the declared gained/lost group; outcome-selected illustration",
+      "shorter_attempt": "Last real frame held"
+    }
+  ],
+  "renderer_sha256": "11599f2bf8acf72b202537d6a4e174ad9bea1310bee5cae0397d80fb18d789f1",
+  "report_sha256": "1d62a81ee7f588386ca2583ba3d4eb403744bf19ba1bf68e98b2a91cd5b9d31a",
+  "status": "passed",
+  "videos": {
+    "0/0": {
+      "agent_frames": 478,
+      "agent_sha256": "1b29bcafa4fa6b4bda2ed02a59fe1518f5a1b0cf00a124ef5264a8b13af0fde1",
+      "native_frames": 1158,
+      "native_sha256": "f70978e1ca74f9fb3e88e8026c4134c04e345610a456216f22aa55e0b1e1105c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4"
+    },
+    "0/1": {
+      "agent_frames": 399,
+      "agent_sha256": "bef512de1eaf7519284f1d8e8d7c0ab4c9f71c81865abdb0e37ba1510e558a38",
+      "native_frames": 1158,
+      "native_sha256": "2dbeefc7d174d96b3c8e322761c401c5c24408359dfb1d14b23ed605b923e094",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4"
+    },
+    "0/10": {
+      "agent_frames": 510,
+      "agent_sha256": "0395ef704120ccc7768068e01aae4d2fe1513d57a60a8e73fea546ce0fde148e",
+      "native_frames": 1158,
+      "native_sha256": "d603a5b613f24f0ab8273248318dfe3f88ca1c6d40b95305bc575a868f7f1ea8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4"
+    },
+    "0/11": {
+      "agent_frames": 603,
+      "agent_sha256": "9b3aa089635a8c43e81bcd6994ec50ccbb6497af9d4d31ede71a48db73ca1731",
+      "native_frames": 1158,
+      "native_sha256": "0bac4dd2289f525ce031ec9dbfa8dde96cedc31c0e89fa8ddd74ff227cd60b3d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4"
+    },
+    "0/12": {
+      "agent_frames": 490,
+      "agent_sha256": "51f5427b6f326f94577b15cd6704421447319aed5dc77cb35d2066043dced5b7",
+      "native_frames": 1158,
+      "native_sha256": "1a842582af1a9ce9152cdf5399ca629a78f73870c9289876dabb8e3bb6e6f73b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4"
+    },
+    "0/13": {
+      "agent_frames": 484,
+      "agent_sha256": "12ee807bf4cb1572a454ee088f673cc9133558392a6a5460253e9f3ab651e138",
+      "native_frames": 1158,
+      "native_sha256": "437b7a01be20baf0fea493dce55d0a183ac84f2997a39816d5880ff82ef107b9",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4"
+    },
+    "0/14": {
+      "agent_frames": 786,
+      "agent_sha256": "77773f1930437823e7abd809fcdc45fae87db07802136c32f6cde4b75d660552",
+      "native_frames": 1158,
+      "native_sha256": "44ead125790afad64e80363a69ba5bf11ee2dd67cfe7fb123392be68a5ccc723",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4"
+    },
+    "0/15": {
+      "agent_frames": 950,
+      "agent_sha256": "49fc21559ad2b28cf139bffdd64c75daba605294034d04e64707340cbbbddba8",
+      "native_frames": 1158,
+      "native_sha256": "316e9248d7a3f6531e6ec7ec0369923ba79478f2020437aa801f45d29e365860",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4"
+    },
+    "0/16": {
+      "agent_frames": 417,
+      "agent_sha256": "21d4273ee141fea5cccc5b04129ddca59493515f7e6d8649de00df357426d0c4",
+      "native_frames": 1158,
+      "native_sha256": "5a176cb8d732b63c3c42c2147bbf2f0c76fb6be4cb384e94650d58bfe5bba084",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4"
+    },
+    "0/17": {
+      "agent_frames": 585,
+      "agent_sha256": "2ee4dfb1463c84190ac9193defd20fabe997cb0077012b934303234a5d093470",
+      "native_frames": 1158,
+      "native_sha256": "461a06da1bcf8782d9185cd924fe9d5986df465caf28c10d6e35fc7535544755",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4"
+    },
+    "0/18": {
+      "agent_frames": 425,
+      "agent_sha256": "75c3ded8884655cee82bf4a2b34383c79bf5e1212ebf3ce66c2b95ee5688e7f1",
+      "native_frames": 1158,
+      "native_sha256": "95d1872f7380a6ccf3c42a29c3ab6fca4749788e87242ba9a3bad025d59521b0",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4"
+    },
+    "0/19": {
+      "agent_frames": 1132,
+      "agent_sha256": "de020edfea1c2bfc234abf5c0fd01f5612909a2126e10ce0fb71c59c3bae88ee",
+      "native_frames": 1158,
+      "native_sha256": "1bc792ca5f318c49c78194cf3baa5199ff5bac0dd2d31b73e72a529fa767263f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4"
+    },
+    "0/2": {
+      "agent_frames": 368,
+      "agent_sha256": "4a17637b0ff7a0f349b1a8a6833559ef6c8da9db8c2a38226e7717ff4cd78250",
+      "native_frames": 1158,
+      "native_sha256": "44566a7ff7529c5185dcdf522bd44f2380d369897f6af58a44e0bdd85d4943bb",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4"
+    },
+    "0/20": {
+      "agent_frames": 860,
+      "agent_sha256": "b52c9c4a07d1cc5b3ec8c153a53d1d7a455257efa8ba43d476b2c334be92680b",
+      "native_frames": 1158,
+      "native_sha256": "6d8a5704a16fef3a59976833e27c582be55bf0ab6791ea78106b4728f887fce7",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_20.mp4"
+    },
+    "0/21": {
+      "agent_frames": 437,
+      "agent_sha256": "2e6058a2a9238b1830a55764da3e80728a59fb9cd09f5d5dc11f659aae01c3f9",
+      "native_frames": 1158,
+      "native_sha256": "373df28a48e0ba6b2513ace2787bc1d932225d7099b1a142cbd7865875cb29ea",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_21.mp4"
+    },
+    "0/22": {
+      "agent_frames": 370,
+      "agent_sha256": "0beaa972c8238f9e6cf7f9f7f6505c692306e014794360af9afad8cdacd77d2d",
+      "native_frames": 1158,
+      "native_sha256": "c8377b3486db8851d1fb0bbafe07721a1c610ccd0642ddac7103be5b43715bf3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_22.mp4"
+    },
+    "0/23": {
+      "agent_frames": 942,
+      "agent_sha256": "3285d14b72faaf6275e9e7c22b4fd99a55d13b2367346769ea2ab26bd7af8d6d",
+      "native_frames": 1158,
+      "native_sha256": "a0b20d59e2d19ec7e93fd7a413b3db6b3c4d620d58c3c70f2cbe1c9885af30cb",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_23.mp4"
+    },
+    "0/24": {
+      "agent_frames": 652,
+      "agent_sha256": "fe1a2acefb3aace8d672b1833fda82ca7f74304e4add2cb9f7026db209cd6f38",
+      "native_frames": 1158,
+      "native_sha256": "180e82ab58da3b9411d5ac29da0f04609afee72fc30ce741687c35f4d1c68449",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_24.mp4"
+    },
+    "0/25": {
+      "agent_frames": 574,
+      "agent_sha256": "d3c7fdd04f9c008f1a413c90cf313ca1cfcc99557b78886b30a87d2004db054d",
+      "native_frames": 1158,
+      "native_sha256": "d8ad17fa87b1244132272b5393a19678d6f402a195292995bbf4f5505999d140",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_25.mp4"
+    },
+    "0/26": {
+      "agent_frames": 894,
+      "agent_sha256": "48ea2ea0baaadec6e2c8d44a129911608e5a5380f6c8cdc994a352dc5f8bd170",
+      "native_frames": 1158,
+      "native_sha256": "e98cbace29252354b60554dbe5cbcc2eea1257edb038817e2254cada60b5863e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_26.mp4"
+    },
+    "0/27": {
+      "agent_frames": 1048,
+      "agent_sha256": "ca2d78b855976431944867a6554f435089b30816006b526596e35b5db0167a93",
+      "native_frames": 1158,
+      "native_sha256": "334f4b35b41dd7f41cd53346ac7467c034a11d2cb408518c9e73c99921c5dd70",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_27.mp4"
+    },
+    "0/28": {
+      "agent_frames": 363,
+      "agent_sha256": "9e6e6d323f177c278faf2a2526aaedf0b9b199069f23910abb3f4f9e5eafa94d",
+      "native_frames": 1158,
+      "native_sha256": "ba41a249379536fc1ef98962e4f7e1d7aef1fa48bc18e16044c53a9a0729b214",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_28.mp4"
+    },
+    "0/29": {
+      "agent_frames": 646,
+      "agent_sha256": "3ec56c1e6c92a4c77f2fff249fc9f1a3a50070686fb61f0fe82203585e04412e",
+      "native_frames": 1158,
+      "native_sha256": "3930adcf0c2090b67ed6cc5f62e5b9e0d771d6a3843d5d7a7c573c77990f28b8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_29.mp4"
+    },
+    "0/3": {
+      "agent_frames": 531,
+      "agent_sha256": "32587325ef84382981146290bd5f304743dbe3c6c8db5a415f1a469ff07431d2",
+      "native_frames": 1158,
+      "native_sha256": "2bd4e99d988489530d7bdb0647d7fda5f882d24fb27c877186f444898dae1b45",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4"
+    },
+    "0/4": {
+      "agent_frames": 528,
+      "agent_sha256": "82974bbb7b783cd746dc140ec3aae57d621127c9d0b87b6c3dbeda130628b253",
+      "native_frames": 1158,
+      "native_sha256": "eab81539fff88a44b70ba19eef46791ea4db3f0e60f1be4e3f7a6ca91517fedf",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4"
+    },
+    "0/5": {
+      "agent_frames": 375,
+      "agent_sha256": "9059a5c7aef178a899c47bf68c5a422cd825b9f1c1912724d8500a87bfbc2c58",
+      "native_frames": 1158,
+      "native_sha256": "9739eadbb85ebf93ed1fd20ee02b49026b95f156d04bcb0d108d9fbef91253ce",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4"
+    },
+    "0/6": {
+      "agent_frames": 1158,
+      "agent_sha256": "bc5cdccebb0b30928dd46e4ad53a3b526b658f5e86d550e55a1678336dba2e7b",
+      "native_frames": 1158,
+      "native_sha256": "30291ed5e1a55de2fc4615e5be2db5f9df0fb35aa1e1eb5791639a934aae6338",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4"
+    },
+    "0/7": {
+      "agent_frames": 469,
+      "agent_sha256": "32f3f718e781bd23b00f4720c61d516d5f0839f1e360567ceb2e4af96c412491",
+      "native_frames": 1158,
+      "native_sha256": "ffa04bded183477961358b26e5ea5d3b07b28fbf32ed0c9b3bddf8ea79d0cffb",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4"
+    },
+    "0/8": {
+      "agent_frames": 414,
+      "agent_sha256": "eaf81d94b70b1d9a471df3dbdace19defea1067b7b404675a37e1481b346a7b9",
+      "native_frames": 1158,
+      "native_sha256": "717766fb097ea7b46f3317c9012bf41b0146231ab4736a405b0111074d962527",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4"
+    },
+    "0/9": {
+      "agent_frames": 988,
+      "agent_sha256": "4d0a9f096b36aff9c72e83050f133473585868c9b79636864d8dbc33a096101c",
+      "native_frames": 1158,
+      "native_sha256": "904fe6cb343c3227e616faef187384da157b1ca4f0ccb0153243cf038c4ba8aa",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_70007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4"
+    },
+    "1/0": {
+      "agent_frames": 495,
+      "agent_sha256": "0df54bc340143bdb67017de6530f39ec15f4092c53a6feb28858bdb46b644cc7",
+      "native_frames": 1146,
+      "native_sha256": "d83de9b29726c960368bfb2c993ec741e8b2087ca7f2d6a066f5418e9f03034c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4"
+    },
+    "1/1": {
+      "agent_frames": 552,
+      "agent_sha256": "2e5ebd1b09f9737bdfaa91739b2b8b75f4a034a9695bd647c7c241b5320e8d2b",
+      "native_frames": 1146,
+      "native_sha256": "b035a24e875b26ea5fc5248c4f0e87136eccca885ec4e48a4fb8eb176deeef63",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4"
+    },
+    "1/10": {
+      "agent_frames": 796,
+      "agent_sha256": "173a56cc6600f1ccb163494f211f8f544cbe858ffb15f850084b761e72deb864",
+      "native_frames": 1146,
+      "native_sha256": "1221958f499b95a0d443638bfcd7e9f1c86360392787f3d773b260d7ea18cd14",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4"
+    },
+    "1/11": {
+      "agent_frames": 417,
+      "agent_sha256": "ed63dfe95342aee1c2c61a5c3df8f462a7e9c43f2b9c69b8f1c98be4ab8d840f",
+      "native_frames": 1146,
+      "native_sha256": "b3378e57c4a70a4356db1b7f5ad1a438ac39cf772047f7ee5480d93e6a651f79",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4"
+    },
+    "1/12": {
+      "agent_frames": 494,
+      "agent_sha256": "bde47bec0119c849cf00b7802669111eecee484cf9fdb62521f6b653f97746f1",
+      "native_frames": 1146,
+      "native_sha256": "014b3b00dce7accf505a51784ef8e17a6b590e41fa9b943eeecbffb5f445bce3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4"
+    },
+    "1/13": {
+      "agent_frames": 355,
+      "agent_sha256": "9138491ea04872a5f28689bed9c8e550bbf7a27cc07b701ca29f4808ab352a35",
+      "native_frames": 1146,
+      "native_sha256": "1a9ae54479ce58cc05c20b3c03f7d834578d20d0417d0d290a423db258281c21",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4"
+    },
+    "1/14": {
+      "agent_frames": 407,
+      "agent_sha256": "9f127b00039f87f780a3ac052af6ab02d695ca4b9f9177115236cbfcc20b2065",
+      "native_frames": 1146,
+      "native_sha256": "9dc2c5252ab5f688f6d98c2c1652540c34f6434a55225d14f512302dd491d61d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4"
+    },
+    "1/15": {
+      "agent_frames": 950,
+      "agent_sha256": "550a123d1687a2ff56aa2dfff51679ad6889c75381495b3ec653b604041effc0",
+      "native_frames": 1146,
+      "native_sha256": "6d7085ab12e1572c4b77c1913374a963c07ff19afd0605cec9d4efc26e6901b1",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4"
+    },
+    "1/16": {
+      "agent_frames": 970,
+      "agent_sha256": "73a91e13e4c6221ab26369c572f3bc30168bea69ea07771a0bc746d76880eda3",
+      "native_frames": 1146,
+      "native_sha256": "8093ade321bff35d403a16b537f50506d6684f0f52af4f613b6882f7a0c0e826",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4"
+    },
+    "1/17": {
+      "agent_frames": 490,
+      "agent_sha256": "8c76c5c17e4d79e5651e57042b8982f9ae8250de10ddccb29b1c1335fe6e7942",
+      "native_frames": 1146,
+      "native_sha256": "db34ddde85d67ebae62461ce416500825faafeaa9034f93e34f2246e2d841c0d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4"
+    },
+    "1/18": {
+      "agent_frames": 381,
+      "agent_sha256": "b99cb4fab8bfbaf877ac1458db813854c72f0059a7c93dc06836834d8a30cdc1",
+      "native_frames": 1146,
+      "native_sha256": "1d9c6a900a7e7931a5305095bf8f17443486e5d357d7bfd8a4e8658d916003d2",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4"
+    },
+    "1/19": {
+      "agent_frames": 362,
+      "agent_sha256": "f3c22f5bbefd1d3be1ab382d1462e1bdfc75c3c9be18aeb48a26abad64187acc",
+      "native_frames": 1146,
+      "native_sha256": "76e77cfc57786a260bdb248f9d174851c9da8a911543ea3f9b93959b11bc3b8d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4"
+    },
+    "1/2": {
+      "agent_frames": 378,
+      "agent_sha256": "76232353d22337f41e1f9d3fba92fcf2eb45c7270d34069f64564d4f39890227",
+      "native_frames": 1146,
+      "native_sha256": "5de45d6fdfa6eb01c2c9960eef359b420ef79812dd28f4eceabf08a2cf2cb042",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4"
+    },
+    "1/20": {
+      "agent_frames": 518,
+      "agent_sha256": "9381b304d53c59895b5490d33aba1f28e1f775b19cc516ff9312862c1489611f",
+      "native_frames": 1146,
+      "native_sha256": "0ba993420cbbd6d77b52c78cce814af7acf86f6966ecc91044e57b83d13aaad7",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_20.mp4"
+    },
+    "1/21": {
+      "agent_frames": 346,
+      "agent_sha256": "4f2ec850c33c8ff20c5faddd6ba72763335c973b100ed702b03a42e236b06abb",
+      "native_frames": 1146,
+      "native_sha256": "49ccaa87f7a19a4db8e2b915fa0e9a246fe948b9048a0788c21db25080f4ce0c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_21.mp4"
+    },
+    "1/22": {
+      "agent_frames": 374,
+      "agent_sha256": "a5c8443c9469468524ca4a4d24acab4643d39d2e679f9218fb867d16c6131380",
+      "native_frames": 1146,
+      "native_sha256": "01fece695705565f60ba7506bf516393425a559daecff06eff3b72d01435ed70",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_22.mp4"
+    },
+    "1/23": {
+      "agent_frames": 500,
+      "agent_sha256": "2861a012cfa9e7fdfa5b2722dd8ab65959c561ca70874ac6fa4c752549c7ac1f",
+      "native_frames": 1146,
+      "native_sha256": "86e73f08415042d2a675ee1ee18dcc303712f17e42c9b13724d7dbb84a7d1bfd",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_23.mp4"
+    },
+    "1/24": {
+      "agent_frames": 445,
+      "agent_sha256": "4916ca2f6e0cc3cea3f690ab23b025670103b407b500b2277a1f990ccfcdab52",
+      "native_frames": 1146,
+      "native_sha256": "ad689a6d849c23781a28825e3070a1272a61c18c8e726b2f94133c5e42f9c7df",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_24.mp4"
+    },
+    "1/25": {
+      "agent_frames": 928,
+      "agent_sha256": "ca8b5816b500bf55d9c33fbba09b11d610ad93ccaf27112e8794765a40180216",
+      "native_frames": 1146,
+      "native_sha256": "ed7886ac5189119e5673de3703729e7e598f3cfe1f30bf84a9d4a9870715bb78",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_25.mp4"
+    },
+    "1/26": {
+      "agent_frames": 894,
+      "agent_sha256": "32c7010cdc33e94f0948ff479c50bd64bf8a515eb041478607d1e89465a26e1a",
+      "native_frames": 1146,
+      "native_sha256": "46acd9403fbecfdfdaf7fa59ecd1e98a005d1dd0af6e86c6f54c7bc06f73b3a7",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_26.mp4"
+    },
+    "1/27": {
+      "agent_frames": 687,
+      "agent_sha256": "bb1204d2b7f6d3d33686a9fef88cbb6ac15719fe293620caf386457bd677c186",
+      "native_frames": 1146,
+      "native_sha256": "2dd5c077f2a46f3f5ca524d8e9d5eb75a08ca7e5988ad7302325d5b796f4f13e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_27.mp4"
+    },
+    "1/28": {
+      "agent_frames": 840,
+      "agent_sha256": "04265dfc54168e2601ade12511cfda7cfc3f70158240586882dc88003164f2de",
+      "native_frames": 1146,
+      "native_sha256": "05975c3501bdcb031735c29712fd37a5b02a81bf5d56c0ff191e974f93773e36",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_28.mp4"
+    },
+    "1/29": {
+      "agent_frames": 400,
+      "agent_sha256": "ba34c1fc490f23ae4a1cba1c1ac38c786e123c9dd999ee9ed8952fe4c72e3d4d",
+      "native_frames": 1146,
+      "native_sha256": "1fa55295560dc5fe05e0cfecce10c7744192fbfff16b160f6d97f5d3f027064b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_29.mp4"
+    },
+    "1/3": {
+      "agent_frames": 376,
+      "agent_sha256": "8a26e7712c320a8179050d8ead46540ace30f07ca1d33ca1299efd4f4fa8d532",
+      "native_frames": 1146,
+      "native_sha256": "9bb6dc77224bc7fc85b33d235a9102abef0c782e454ab7fb7fe821b451351136",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4"
+    },
+    "1/4": {
+      "agent_frames": 1146,
+      "agent_sha256": "6abbd308955c1d58cb3a05f437b83d4e8747abfb3a6e421863cd05e2eb91c9c9",
+      "native_frames": 1146,
+      "native_sha256": "fc531ddb37d156cab03cdbb15db0133ad118cfbb09b5f9115571786924388c02",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4"
+    },
+    "1/5": {
+      "agent_frames": 440,
+      "agent_sha256": "0ed886e841ec2e45fd759211b2ad2852147310c192f3f03fca61990939fe997d",
+      "native_frames": 1146,
+      "native_sha256": "a1c9835e338d103592ebae19ef0861864b6fa9eb48d6fadb8174cad8c5a6ab34",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4"
+    },
+    "1/6": {
+      "agent_frames": 476,
+      "agent_sha256": "21e527d676dd6f68869c0f761d3eadc3f0ee8a1bb5842325eec2d671a4f6acbe",
+      "native_frames": 1146,
+      "native_sha256": "d396ec6648972288513beb784337985711d96675208366102448da0f95dbfb79",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4"
+    },
+    "1/7": {
+      "agent_frames": 356,
+      "agent_sha256": "eb5e970ae2e954113eecc565b2a455dc47723a3c44407b15a850f4aa42532747",
+      "native_frames": 1146,
+      "native_sha256": "02fa04d793fdc2c4f58c57231bfb8a4c0bf493e272d41270117a6582075744df",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4"
+    },
+    "1/8": {
+      "agent_frames": 670,
+      "agent_sha256": "0859a84577d43563b298317285d5af581ff04909e01a7a9f3f10d73cc2de2491",
+      "native_frames": 1146,
+      "native_sha256": "5c9b87816f15bf3ae9b67dd0ac7a3e02f036a03161824c790dcc2cc87f53e481",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4"
+    },
+    "1/9": {
+      "agent_frames": 398,
+      "agent_sha256": "4b4f95b6ed321ac6ef99a0ccbee87f661a6020b8912f7efb8e4cc94a85821e89",
+      "native_frames": 1146,
+      "native_sha256": "6b4a6a9bec1cba873164914a179d839fc9b0784cf0f1479c64b739ec26365d9e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/frozen_170007_r0/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4"
+    },
+    "2/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "dfdc24aeb7ae142b313f6f5a8ee18a3173b7930f939109df7d277a7a11eb9e8f",
+      "native_frames": 1360,
+      "native_sha256": "3477feeaad9b1475e6aa072014587517bf155828e3f928fb5cbf4d221cf772af",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "2/1": {
+      "agent_frames": 405,
+      "agent_sha256": "2f2f4dc018a9d6c32297843dd4d59d66216ff3de95f62b6005160d6686ba0bce",
+      "native_frames": 1360,
+      "native_sha256": "d525095ad873c2a4cef36012fd44eeec8e7a40b02fa04087198081db229d29bb",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "2/10": {
+      "agent_frames": 752,
+      "agent_sha256": "1b85794fabd8818d69bb4463f835920c7e67115ab7808e119dd36924988f15db",
+      "native_frames": 1360,
+      "native_sha256": "8c6a5ce24f6ea64a1737544f23c6c248eb3ca9e0903a69a7c0dba5cb47c59e81",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "2/11": {
+      "agent_frames": 481,
+      "agent_sha256": "bf1c1725eb979d4638dc2bc794d372f06837a19af8734860ccda93ec00cb6faf",
+      "native_frames": 1360,
+      "native_sha256": "a47cac00b251aa8befa5e08897fa22c93889b8d0b52c248942008a5a5cba6779",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "2/12": {
+      "agent_frames": 862,
+      "agent_sha256": "add0b1616f06857e3e328ed3520bec7e4cf5a289744b44a22ba9bd64a6e7d03b",
+      "native_frames": 1360,
+      "native_sha256": "335542273b546e276735747141f3502c66fcf50db5b5c530851ff6d094cb7aea",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "2/13": {
+      "agent_frames": 478,
+      "agent_sha256": "98e64185d064a9e85bc4952a6c11bc2c985cbf6511c8a589f78f1e5d8653fbee",
+      "native_frames": 1360,
+      "native_sha256": "7cc84e582c98d57a5f4918e2e1251d8b527f74587734f750995476267651c38e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "2/14": {
+      "agent_frames": 786,
+      "agent_sha256": "bfb1584de022a49d74667e6ed2c19bd97b8fa8fea678c0eb84a15c89e4071493",
+      "native_frames": 1360,
+      "native_sha256": "085c2723071c039689c1d7bbac53c9f5cc8779a80d3736703192ed09b10235bd",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "2/15": {
+      "agent_frames": 652,
+      "agent_sha256": "2a9de1e37edc5226155c62d04d7ff5d287a039510ec9df7415627afe49f91d16",
+      "native_frames": 1360,
+      "native_sha256": "6fca3ec2f2ac0d5ae685c27343aa28cc81ce61b7b625391c8d46f8c0377f524c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "2/16": {
+      "agent_frames": 482,
+      "agent_sha256": "cfd7aef0c6e332d3915328198b07cab5255d6a10ab034b1984e2476dc4dbb64c",
+      "native_frames": 1360,
+      "native_sha256": "58a2e8e4ae2bb20659a765e17523a5c875bde5efefeca46c426dc89f78a76bb3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "2/17": {
+      "agent_frames": 377,
+      "agent_sha256": "0a242aaefc7298e6eb0687bf9dbf1771847aa31788ed835d08be5de0c2d60d94",
+      "native_frames": 1360,
+      "native_sha256": "7e1945d4a5831b72ba287bb2edea440e1330bb850882d4d42194bc735200c146",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "2/18": {
+      "agent_frames": 519,
+      "agent_sha256": "c19b11120bb6e3df1997c6a76342e1dbd2cba3a10f8e5252b5177bc60c70fd59",
+      "native_frames": 1360,
+      "native_sha256": "5f70894fe2f877c489dc85153ffcdbed8410e2322518eca1ba20aa2ed518634a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "2/19": {
+      "agent_frames": 771,
+      "agent_sha256": "090f55e636e14e7779327ca615ce90d9c7980bf0df1a55b61d2c2baa1428a699",
+      "native_frames": 1360,
+      "native_sha256": "1d85f41742c5039e9f330c897bf512549c59d8b6af80364ccfdbce329eceb89c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "2/2": {
+      "agent_frames": 543,
+      "agent_sha256": "8624a1b1ca3ad33aac23f7d13409971345fefe5921ce2133084ee76ed27f2a24",
+      "native_frames": 1360,
+      "native_sha256": "197950b0e1ed1dd67d96cb1162b300ec86182f4b4873a08ae0c4ce861984531b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "2/20": {
+      "agent_frames": 479,
+      "agent_sha256": "e725b85a9b3e8abe71f70ada1c575a2807b03390c0ea5692459060ef79d7534d",
+      "native_frames": 1360,
+      "native_sha256": "67eb781e7f97f738371f794f93f4d390db84703d0ee23d62cb75cf7b54fd4616",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "2/21": {
+      "agent_frames": 456,
+      "agent_sha256": "f48d93d47a8ef00d2ad6d57ff1e9023042f7548fa17358bb28677eada8448c31",
+      "native_frames": 1360,
+      "native_sha256": "7a33e1f26e0cf45623a8761b492051e9351cf18b75274d875f0c4a7876f6355c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "2/22": {
+      "agent_frames": 367,
+      "agent_sha256": "314893e45bd8bdf71ce983bd69a84f8f89a4882dd74c45eff1938b6f00acf7cf",
+      "native_frames": 1360,
+      "native_sha256": "68071a8cb48fa1ea601c670e5f346dda72d0ae1f41f05928a700332a6acb53c8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "2/23": {
+      "agent_frames": 942,
+      "agent_sha256": "95a04df2800c387960914aa1fcc00062be216d0a0da5098abf2d418a3dde1165",
+      "native_frames": 1360,
+      "native_sha256": "b875d61238f8442cf7a782d69c5dec3e76ac0a86279523660257ba6d3737f139",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "2/24": {
+      "agent_frames": 464,
+      "agent_sha256": "34e849c93e8cbe02958ed00b8bef15606f0de75abb8a2c89c2cfded38d3f96ea",
+      "native_frames": 1360,
+      "native_sha256": "95c2cd0f90ac2742f80f57b903c300139b5fea99f24e62ff565c8054f3fc9317",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "2/25": {
+      "agent_frames": 615,
+      "agent_sha256": "403bb194fa133347215d88033bb6d2694042fd67eecf79acc9cd09bc8c61fdce",
+      "native_frames": 1360,
+      "native_sha256": "df03d0d950a5bd41543a7558e9cc1537bba12baabcca6129ffca82b74acee624",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "2/26": {
+      "agent_frames": 894,
+      "agent_sha256": "00248aa9bb4efd947603537c35266a8d11dfe6fa0a2bd25a75ee24a62345db83",
+      "native_frames": 1360,
+      "native_sha256": "66572fec2823dd34ae8a8058920fe2fa395a11fcc35cefd5ac6e4d0653b00cda",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "2/27": {
+      "agent_frames": 438,
+      "agent_sha256": "fbc7ed45eb1e5cfc75c08e4155857f726d732fd73cb0315e6f1ff38de1bf5d8e",
+      "native_frames": 1360,
+      "native_sha256": "a9cc7fd5f516d5bc0fefffd4e18baa7de9cf321e3ea3c029d3014099405dc514",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "2/28": {
+      "agent_frames": 840,
+      "agent_sha256": "9bfff11c249ccb9707e8296c7991f28c20dfb8eb71e3ddc19d2e0fe8fa5c3b30",
+      "native_frames": 1360,
+      "native_sha256": "21dc7eae822c5074b42416f446627cde6232804fecc69dacf353a63b4d9f2349",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "2/29": {
+      "agent_frames": 496,
+      "agent_sha256": "04dab4ec5963017af6a7252282fdd0aa8646991ce6edbc0aa316af3ad9c6063e",
+      "native_frames": 1360,
+      "native_sha256": "3742a2d8d910fd6fd899d278b58634f03b6d4007878820267ced7f70af2e08bb",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "2/3": {
+      "agent_frames": 366,
+      "agent_sha256": "d078701273665f03f3d6c6cd8b369f1182eea3287a42c1a504eb4589bdcb63a2",
+      "native_frames": 1360,
+      "native_sha256": "e8d9e0efb1f4fe8f21ef56e369fe710ed1680937446f315d296e9ee5b1b9e46e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "2/4": {
+      "agent_frames": 1146,
+      "agent_sha256": "0b022efe018091fda62a8a46873edc55e2250a027266bb3b73407a086ba0320b",
+      "native_frames": 1360,
+      "native_sha256": "1fcc35b106e0df40ccacf873a468bf2af8c43083d45de377f96fd88ac4a82572",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "2/5": {
+      "agent_frames": 629,
+      "agent_sha256": "1131f5a5b2b28ec0927a29f7043ad22d20ea4a4b367a91898288c50fe74e0cc8",
+      "native_frames": 1360,
+      "native_sha256": "64784ea399b4479fb7d053e08956a368094a3fdae0a7c6b96238af0b462d8893",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "2/6": {
+      "agent_frames": 1158,
+      "agent_sha256": "dd7cc20605bacc49e84108301b42b7d9df78846bf1a26a61c6d6fa4290597826",
+      "native_frames": 1360,
+      "native_sha256": "f34be078f19bafc2b040b1b30581bc408959ba6b6fbc372775754c49be9a1110",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "2/7": {
+      "agent_frames": 1152,
+      "agent_sha256": "24323c32f79a56226e1ad6a5f6d380f42e71b075d0221e7bfa0a8c7af2268e0a",
+      "native_frames": 1360,
+      "native_sha256": "c59d9a71ce66dd4ba623671387adca432fdf25c618471215fade02e95a2f2cbe",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "2/8": {
+      "agent_frames": 453,
+      "agent_sha256": "189e907d98b914d7f26e8935e4135f64571639542d162ae9f59d137853712f9d",
+      "native_frames": 1360,
+      "native_sha256": "b310b5d4844bc706e46a6399178dd666efb87c6b5ca062b7f718bba5b98e2af7",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "2/9": {
+      "agent_frames": 988,
+      "agent_sha256": "5b7f111c4f6adc009e7bb08640b147eaabf9166fbb42a80f6819825d7daf05cf",
+      "native_frames": 1360,
+      "native_sha256": "9bb4e9efa295069066df37dd259f2c1fb5842c73f208d6bc31b0fbcaa588f483",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_70007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_9.mp4"
+    },
+    "3/0": {
+      "agent_frames": 569,
+      "agent_sha256": "cdc4f7a65832adfec68c915a3fef1c2446f72a20f03515d65d51a25aec3e88b1",
+      "native_frames": 1472,
+      "native_sha256": "53b3205f6aa9ce7776f97b2c6658b43eade0b6353ce73d631e8d027b0c59fc68",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "3/1": {
+      "agent_frames": 1472,
+      "agent_sha256": "fd81b4ac893a8fc182b85abd5ebebab0b9ad9b47c05042552bfb53e1420e694b",
+      "native_frames": 1472,
+      "native_sha256": "8e45592fea5e5808c31d31e378069354e1d671ad08c1cb5bc53d8b5cc423def3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "3/10": {
+      "agent_frames": 796,
+      "agent_sha256": "94bcdee25d21af1c4238447e0c7665e118b6194a889622641b4d18f0786f6ae8",
+      "native_frames": 1472,
+      "native_sha256": "2f204eb14e9b1ec823ddf53d330aa288ee9840400fc6d59f9d216433eca5ece9",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "3/11": {
+      "agent_frames": 520,
+      "agent_sha256": "3bdde4b68efca97d78fcf7f88fed1d2dbaa2619468d8a5930758c09ef5a9aac7",
+      "native_frames": 1472,
+      "native_sha256": "188beaef3161a718e4dcee64f0e5b976e67b1bc3ee3f1031626bfb7c6259665f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "3/12": {
+      "agent_frames": 459,
+      "agent_sha256": "24e8b464443a68971df2ad46b2a2bca8b6bdc8d034e942cd6663f71b6367be9e",
+      "native_frames": 1472,
+      "native_sha256": "9adc24dc01128e985c1900cbc7880be99eb0fc4262918ee94f8368453f36f707",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "3/13": {
+      "agent_frames": 374,
+      "agent_sha256": "fe861cd5652408da40843711af46fa6719f5401745ff9c4f1c854248a52dfc34",
+      "native_frames": 1472,
+      "native_sha256": "9020e043146e9a6358468ae516893e9ca16ec4c96bf9e5353f7b9a3e3ecc8429",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "3/14": {
+      "agent_frames": 786,
+      "agent_sha256": "70ccbab6660527db805164a803195f5d4998bd9d70f4338fb28f487a084d786c",
+      "native_frames": 1472,
+      "native_sha256": "c1235a3271aa52321e6111c5ad3702e2054835e43d4de018132da0dd42a8a9b0",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "3/15": {
+      "agent_frames": 495,
+      "agent_sha256": "da85723115181185ad2da97ba2d47f38961e429d6b1b03cbc68acde1d40669a5",
+      "native_frames": 1472,
+      "native_sha256": "39454cf3170465cfc714ef129f65d759054dfbef8ba86ec42712508c5fcd2178",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "3/16": {
+      "agent_frames": 359,
+      "agent_sha256": "649aadfa47788758e05aa4ee548fc9f66c9de08ff1f42fe0a7e3d3d338e040f9",
+      "native_frames": 1472,
+      "native_sha256": "fcfbcf0762431ef114ac9263dd11558de9d86c8a03f1f9317a37bfb0f1cc8799",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "3/17": {
+      "agent_frames": 806,
+      "agent_sha256": "51267f2c919fcef289bb00292cd647f2e6ce1944598acdbd17f66b19906b5bdb",
+      "native_frames": 1472,
+      "native_sha256": "0909a28697726c7afbbac0813bdf8f04f1a8b02d5e3b8d631469045af2146289",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "3/18": {
+      "agent_frames": 776,
+      "agent_sha256": "2cfe5b2f365e3418f5c2a94d37b17537f44648eb4026a3811e411917770887be",
+      "native_frames": 1472,
+      "native_sha256": "edcb8f46527ba9c45c08e697a597f0b4269ead594a5481e48ca709443bb111e5",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "3/19": {
+      "agent_frames": 415,
+      "agent_sha256": "dc22709d91cd49246ebc3181e1218bf2256fd5611b68540e87e0a4f34aedf33b",
+      "native_frames": 1472,
+      "native_sha256": "844e51565967aad845ed47d1d2d4f92b814727c4751e49260c01763b1db67a7a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "3/2": {
+      "agent_frames": 814,
+      "agent_sha256": "cd81480767dbfdbdf724d7ce8a75749a59f1e6fe681b3a3f927a2ef3d643792f",
+      "native_frames": 1472,
+      "native_sha256": "e90e1dd713f48de9eeb7ab583fd35472abf7a119236b14dec25038c59a86d104",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "3/20": {
+      "agent_frames": 367,
+      "agent_sha256": "c893cf7f7cd296a4486e086897662e7e7d3f9c2203990561b98f85b5aab21de5",
+      "native_frames": 1472,
+      "native_sha256": "1f850ff412a45b0f4ef74705a87f9167e03fda3f6716c9bec5e64e923bbe6f51",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "3/21": {
+      "agent_frames": 361,
+      "agent_sha256": "087ddce975dbb1ad1fbdcd2fc45fa450ce0839ed6ec048c57b681330f6e8d536",
+      "native_frames": 1472,
+      "native_sha256": "658024e43c5aff4bb126fb11a260833f1f863a6a8de500f4bbb45f2511a565c4",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "3/22": {
+      "agent_frames": 390,
+      "agent_sha256": "2632430dfb8b69aa76431e42c320109109e22c0e38457b273d2b6c8232131365",
+      "native_frames": 1472,
+      "native_sha256": "c0c2bb86bd2e9f9672853d1e61b141334e8919eb75a814853dfbb3a320509255",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "3/23": {
+      "agent_frames": 488,
+      "agent_sha256": "37a5d836ee4101db7b160348853a214dd744826a1aae516673d4982cc4ba3294",
+      "native_frames": 1472,
+      "native_sha256": "1d5375f76b7dcf28c0f7d2521ae591948208523255e75eaabdb40ca37744573f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "3/24": {
+      "agent_frames": 425,
+      "agent_sha256": "da40f23c44da648674ef0bacfafe33a4bbb68311add30d12924d56e267782ff1",
+      "native_frames": 1472,
+      "native_sha256": "84dbbefaf664d1025066c5510f41d43ff2dca8333be28bdf3c05230f6302bcb2",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "3/25": {
+      "agent_frames": 928,
+      "agent_sha256": "3082d7de05cc5d8f8cfb013b7e119bfc05f2843eba30a116d2de6a975bc7012d",
+      "native_frames": 1472,
+      "native_sha256": "1780966c6eb420b2d9de98f3921cbe9432b7a5c3acccff2bcc64626830470b02",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "3/26": {
+      "agent_frames": 894,
+      "agent_sha256": "03004730370bb70230ab117f9f81e0bc50eac01f6b7c884987c11429e80b303b",
+      "native_frames": 1472,
+      "native_sha256": "05151f6ab20efce9c9adc3d7d098ff1dad42610a6f0b8f4a7be436344fc934bc",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "3/27": {
+      "agent_frames": 411,
+      "agent_sha256": "c7b97deff04b0514554d41ef8e607419ff1c2e359c1c27c49cd290fa1d12924d",
+      "native_frames": 1472,
+      "native_sha256": "9083b3294c71495b650e965e0a6778127f3b378f58298dde4408e410e0131266",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "3/28": {
+      "agent_frames": 840,
+      "agent_sha256": "881e14fde3158d6bfa23528582bd448e461ef1549381c468f3d51a8b9e0d0b6a",
+      "native_frames": 1472,
+      "native_sha256": "88c93d04b784d6cc91d56313e08fb39b4ae6e7650120c18917555e1943a95cbd",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "3/29": {
+      "agent_frames": 994,
+      "agent_sha256": "b5413e96757932aeec1b3618b55e45d00241ad1d25ddef6104891b60618f539f",
+      "native_frames": 1472,
+      "native_sha256": "9a02b7fe3c49e8fc07d26a556d7a3307bc4b22b1c0674a6dbebe9a8e3a681874",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "3/3": {
+      "agent_frames": 371,
+      "agent_sha256": "5b739541de189681e0ac03e8d66b8adad89cebd77ac3729d1070017cfe1ceba9",
+      "native_frames": 1472,
+      "native_sha256": "239eb1e34410a831015a46cd11c62a4cb7393fe8be572c69d5d3bc9f42460246",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "3/4": {
+      "agent_frames": 1146,
+      "agent_sha256": "6cd27c492f1f064d0ccc50eca3f16e2270eb06824863326d2dea220a053723be",
+      "native_frames": 1472,
+      "native_sha256": "a1b06a0007ee30402f43bb52ec1de949ff9137dbe94627ef68bc2ddbf0cce2b4",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "3/5": {
+      "agent_frames": 441,
+      "agent_sha256": "f1066324fdce55b34a6fe8595a704cbc11aa650c43f25b81d31f538aad3546b9",
+      "native_frames": 1472,
+      "native_sha256": "5ca86f8e5153613f450cf1912671f8fde0f622c97552e5f55dfbf2025d8d1b36",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "3/6": {
+      "agent_frames": 1158,
+      "agent_sha256": "948ae17cc0c06f6105d4fc45152a08147a792dc006fa59d337cd0cf00afe8b41",
+      "native_frames": 1472,
+      "native_sha256": "020b85f0da4d278abdc5b002df6f4aeafcdce1e70a454b067eeaed4ba48e2bbc",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "3/7": {
+      "agent_frames": 588,
+      "agent_sha256": "70a2ab141c363d5e46100b760f24baf91c94c08ffc4511ded7a8c604ae384d8d",
+      "native_frames": 1472,
+      "native_sha256": "91368d4eb43f3e6a48540489dbc184d55c3a8e47019e1202075caefcfa5c19b5",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "3/8": {
+      "agent_frames": 499,
+      "agent_sha256": "24f426d5756d7d6963a5fbb605e0f08c8afd0becc8173455738bd09d01d0388a",
+      "native_frames": 1472,
+      "native_sha256": "1a6b68d2f453b4770ad6d6ec5c25f12c16034c8b1485112d1aa209b4e1a4b6e2",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "3/9": {
+      "agent_frames": 382,
+      "agent_sha256": "d844c7711f70f7e57c5975a6ca0c5d2dba8d582090921c63740d2c7a7083ed69",
+      "native_frames": 1472,
+      "native_sha256": "ce13ef73776a314d297b7316ae8a9571eb0e13303edf03240dc7eceab4abfd2a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e5_170007_r0/native_output/eval/lewam_policy/coverage_e5_coverage-duration-20261020-v1/env_9.mp4"
+    },
+    "4/0": {
+      "agent_frames": 442,
+      "agent_sha256": "0ff73a916743b038147aae66094b9218633c21d16d7ca2357bc6dff63acc4bc1",
+      "native_frames": 1152,
+      "native_sha256": "804deab9f742bc462f1de0c80d5d3d1ee6744d3502f3de064b9dbe7223ad8a20",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "4/1": {
+      "agent_frames": 427,
+      "agent_sha256": "3d95119c937283ff571a5a8bcaa1a73fceaa84d1c40f61103bb8c54215b2e22f",
+      "native_frames": 1152,
+      "native_sha256": "d137d15efea53378e96912455cc29f4d965400092a86ce733a6cc0e909b2389b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "4/10": {
+      "agent_frames": 502,
+      "agent_sha256": "646a02414d27358876fa22914d0671ab35f3d99e5d271e2bb5ff6a549a6ba39b",
+      "native_frames": 1152,
+      "native_sha256": "565ca6cb6121cc54c1751ab955f84f98138740391058dde7a0b3a612fb4b8667",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "4/11": {
+      "agent_frames": 404,
+      "agent_sha256": "1cae3d1e4cf41fba58dca1c463e8fd3b7b827a229f313671e7117ff74dd7ef49",
+      "native_frames": 1152,
+      "native_sha256": "0877a4ccb4f2df74af44d85a548be6435d0f4f0213bec6fd6493502e42ea4180",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "4/12": {
+      "agent_frames": 668,
+      "agent_sha256": "bdafe8113f8e82929ae2218e52318afe19a92e5a6c1cbda83f997ec51b08305f",
+      "native_frames": 1152,
+      "native_sha256": "04e1cf3e0b14246a4d39ead931aede40e19d4ccc0d1c27d2db5843fee91249bf",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "4/13": {
+      "agent_frames": 390,
+      "agent_sha256": "52afcd55a58889c2238df292886a6744741cf4233eedea8df749701739cf050a",
+      "native_frames": 1152,
+      "native_sha256": "659adbbc6ebca690fb13e8b9795d1946a64488126f889c8d763566103e72b4e8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "4/14": {
+      "agent_frames": 786,
+      "agent_sha256": "c5ee3a2c5db3f62a2780867d06afcd52538a8f704d308ff4334454d09e936e10",
+      "native_frames": 1152,
+      "native_sha256": "140acc32678aaefaefc282528586f81f2602435781dc09fbecf04227b27a1d7d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "4/15": {
+      "agent_frames": 950,
+      "agent_sha256": "cb7c815b7c1ea2f6ab590a729f2466947d2304e6043ccd95de5ab6ebf4a9fbc2",
+      "native_frames": 1152,
+      "native_sha256": "4e7d5169774822ea5708be235e80cfca11de5e2eb0d682c0772079c4dbb2cc1a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "4/16": {
+      "agent_frames": 651,
+      "agent_sha256": "8ac0037971da3c755d237dc55f4bca3bbeb01624a2996ee218c242dbf080badc",
+      "native_frames": 1152,
+      "native_sha256": "b39acdc0be0fa78c194527be4b7b7f71b194e99a4b919a6dd9d33b93d5b05ff4",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "4/17": {
+      "agent_frames": 390,
+      "agent_sha256": "8f2d0ef5a12c36cbb96f53fc34bd269628b7980d2176e584f2594769eab3f8ee",
+      "native_frames": 1152,
+      "native_sha256": "c09dffc1cf4b44cf38e0bb309c8563be9f97ed7d0f989e460715c54873d7f07f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "4/18": {
+      "agent_frames": 428,
+      "agent_sha256": "e3c5aec57f969b5f54dc42bcdb9b986cf446a31d34642e1783650bc4f388e1ed",
+      "native_frames": 1152,
+      "native_sha256": "488d352245cd11a534782f12373e6a228c629b13c9338392a687d23a919ab191",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "4/19": {
+      "agent_frames": 361,
+      "agent_sha256": "9d025a87d996d52362fb3870bbc172d9fe7f18804142a6c56a65b9bb77ccdd8a",
+      "native_frames": 1152,
+      "native_sha256": "b8e02f2cd4e9ba23d9d5668c332bea2583fef9bc2916cc9614d4cd0c70e8bbf9",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "4/2": {
+      "agent_frames": 958,
+      "agent_sha256": "7ee68b263d2d2f40377363c69e3946640af0ed85a27268ea4e1197b112fca8a1",
+      "native_frames": 1152,
+      "native_sha256": "4b9f5b8dbed8bdc9a0d69e57a32ba850b402d7f21ec308599bfeb89db54759ee",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "4/20": {
+      "agent_frames": 420,
+      "agent_sha256": "b713b280db30b0a7e3c79c0064f5441c4a0dffe4ce2db32e093362fb9b07ea45",
+      "native_frames": 1152,
+      "native_sha256": "81b3a0f7a485f7ea3d64015d4f485f74456b4bccc16612b5615fc8437c65aead",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "4/21": {
+      "agent_frames": 480,
+      "agent_sha256": "981418ea5e54c1042e9690dbbc02d002772ea157e67512aa295cb2f3ff9471fc",
+      "native_frames": 1152,
+      "native_sha256": "0aea4af2a0dfa7784c83e7e698f4c53880e9e7bfc5fff9ec0a23bb8d78f97447",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "4/22": {
+      "agent_frames": 338,
+      "agent_sha256": "618163f9bfffd66f007c3eb742a9549b831903b2a457e49efde707130a8c6be7",
+      "native_frames": 1152,
+      "native_sha256": "78525a1f9fe40b86fe2d48a1b7d77f826b14416cb2a1e5dcd1cb97c102d23801",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "4/23": {
+      "agent_frames": 455,
+      "agent_sha256": "650b33fb6f6322f19fa946964d3f40c428e2afbaa8587b111100a2735e6359b5",
+      "native_frames": 1152,
+      "native_sha256": "81fae33632f167b1075804054f66fee8d54a222a5f79fbe3abea3b019d7b3b8c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "4/24": {
+      "agent_frames": 559,
+      "agent_sha256": "116b44c14edf42f2e67dc9aa4b20e75d89f19591a7c74712397556d1c35f01b3",
+      "native_frames": 1152,
+      "native_sha256": "8cc12342cf8686ebee7f3449f03ed1ca577b1539bbabcdead96a68f5a29a976b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "4/25": {
+      "agent_frames": 928,
+      "agent_sha256": "8cf879345f9c9f9e6bb1512031628916ab61d384ed6cdc867d0ace93cf9ba9d0",
+      "native_frames": 1152,
+      "native_sha256": "b052836139c8cc926c81642c8f40ed0f7a4d27b64e3d55bfa990e897aae5cc90",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "4/26": {
+      "agent_frames": 464,
+      "agent_sha256": "f0966a46ca4b8b2dec5baebbd6f6707da4f8aa8f830363e11d80a0fd84b8b8dc",
+      "native_frames": 1152,
+      "native_sha256": "18f10931cfe51001e76729b16d550b85c7849ee5167dc573e4b0617384eca171",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "4/27": {
+      "agent_frames": 1048,
+      "agent_sha256": "8396f87d8cb0ac93e1a5f920ec2f6a6c473b141a10b983b538111d136e5db3cf",
+      "native_frames": 1152,
+      "native_sha256": "6075ad3b8b8b819cc3dcde2ca8c1bb2c2c5da17406baca5f5847decf8dcfa080",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "4/28": {
+      "agent_frames": 840,
+      "agent_sha256": "58b9a26e340c7f9fd34994e22c0895019b92a45e27e1c69a6ab3d3e3fd5ab548",
+      "native_frames": 1152,
+      "native_sha256": "66429ba1fe841150b17cfbacf85b0b1445053d162c2d12b74b17183b79ad7874",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "4/29": {
+      "agent_frames": 433,
+      "agent_sha256": "d6ff540145654865942cedc0e0e8d6e7a3ee6579dc3f9c1cff76460565bd33fa",
+      "native_frames": 1152,
+      "native_sha256": "28f3ca7ad24246bda112d53e3a7ac31d2d578137b9f3fa5bc3cacf6d8d9281d9",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "4/3": {
+      "agent_frames": 392,
+      "agent_sha256": "a8a6ccfe0ba45a0f121223d9fc844b9d944ebecd20f073c2f6a1efcb00f5826d",
+      "native_frames": 1152,
+      "native_sha256": "38dff192bcb5482a6debbb68c6dde810561673c211bf4cfb65264fcf7451e501",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "4/4": {
+      "agent_frames": 504,
+      "agent_sha256": "d6eda0cc774107107715690e18b98b8daacb593df6f49eac5c88d6f37663408d",
+      "native_frames": 1152,
+      "native_sha256": "5a2ad3ccd7aee00529a6f94ee5258551bd7a1f702313948ebba050bb200f206e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "4/5": {
+      "agent_frames": 968,
+      "agent_sha256": "9594aef2681ccc85b9f98758d74083abb208b8ff83058d586bc2b5c1b77b9d14",
+      "native_frames": 1152,
+      "native_sha256": "8c34832be4cd8a449bbd10fe128525538ac50f8e5e07df8ae766d170719fedb2",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "4/6": {
+      "agent_frames": 578,
+      "agent_sha256": "a44e0aea4c9471ae906269d17a4f8362cf71e2003036dc758596c5892f7c871e",
+      "native_frames": 1152,
+      "native_sha256": "a0b7c8cab7be1adb422ebcd171de9f7be09c6b5c837b09ff0a85c7566391d0a2",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "4/7": {
+      "agent_frames": 1152,
+      "agent_sha256": "1da2b2a5a275005969a6bef5a2e29aade6b13a33dac3798cb78073d1b69431d5",
+      "native_frames": 1152,
+      "native_sha256": "bba6f5301623736f911cb170ea49ab29a9508ad9bf84029e61e7f18800c0504c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "4/8": {
+      "agent_frames": 422,
+      "agent_sha256": "87980793b41e59dd693a486001243fcabe9b68456225362b861c815f4a4613d8",
+      "native_frames": 1152,
+      "native_sha256": "36d4685110d3bb1536273d007e41bb3b68b39fb31145ff1a0fba1bf4c3c35c89",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "4/9": {
+      "agent_frames": 973,
+      "agent_sha256": "46f9a782546966fae38df8f7b5f45f9703041250fec1cd82db9d188a3988170b",
+      "native_frames": 1152,
+      "native_sha256": "9387888bef245bf858c65d38513bcb7aa5d1938c850fb5639c5e6c84541fe7e3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_70007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_9.mp4"
+    },
+    "5/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "6845f28e481a217b4a20209fef997baaabdaa518bb738d91101827f284179c1b",
+      "native_frames": 1360,
+      "native_sha256": "54fe1570ff2262550ada98fa1184a5eae24170d6a9ceb85a63cea7c161da0839",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "5/1": {
+      "agent_frames": 444,
+      "agent_sha256": "15b3cda3a04251fdf7ee7a5c280bd8a60a03278b054757c4da5805dd9d1e97ae",
+      "native_frames": 1360,
+      "native_sha256": "55829cddfc9957577282f45bf966a6127b7280d194d9ea3de78bd0ebf86f6d9e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "5/10": {
+      "agent_frames": 406,
+      "agent_sha256": "32da1f334faebef5e9f40d111ff46664cc7ed1c9984d3aa6c7ccd0c6298e1298",
+      "native_frames": 1360,
+      "native_sha256": "202063b54d0d236925aff8d8a5199bf52d330ba7e218d850b84e8e0df405f0a3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "5/11": {
+      "agent_frames": 370,
+      "agent_sha256": "2eae7c0ceb190308967298745d8972a3728aa66eeef1c74bc92aea7184be03d2",
+      "native_frames": 1360,
+      "native_sha256": "d6b7933d6e6b7d2e8227de9c56781525a015638c2d8f4c612c4816749773396f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "5/12": {
+      "agent_frames": 440,
+      "agent_sha256": "8169d60e5bccdae1c87d249702c5bbf057b538dbd100b7ad18c9ee0a225c677f",
+      "native_frames": 1360,
+      "native_sha256": "3c1deafb220f0547eb30d60e322802825b5d0449f364b5fbeadd14e229347e28",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "5/13": {
+      "agent_frames": 886,
+      "agent_sha256": "293aa874f22cb3e739f130ba6620201d176f7d1b38286f0f98bbfba46728d4bc",
+      "native_frames": 1360,
+      "native_sha256": "55bfc877a76ad40cac3e13330b40ae09c65f2ce1e53061bf619253628ec80c09",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "5/14": {
+      "agent_frames": 786,
+      "agent_sha256": "136fab98a0a5743e6f1a418cf012384927333b5fb8df38182b7e9b6098cdf3b3",
+      "native_frames": 1360,
+      "native_sha256": "273923c789c65d1a1b285bf5b7526ce01247cf2ce3640f6892f6b0ba10d9a4ec",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "5/15": {
+      "agent_frames": 415,
+      "agent_sha256": "3f88fd3bd761cb9faec3d583eb868c98dfdfb44bbe9e1fe2d14e6b126575a356",
+      "native_frames": 1360,
+      "native_sha256": "a07dd01964657b537728d5e5c01947aa316368c85ad4773e58a320879d2af9a5",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "5/16": {
+      "agent_frames": 410,
+      "agent_sha256": "eb6601f2ad714508449766c6cf58d591f99b14344560c8e0b65704275b226de9",
+      "native_frames": 1360,
+      "native_sha256": "89e95bc237e87800f1e0719d310fe94e8db0bc66bb4a733568a795fefb5c41e3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "5/17": {
+      "agent_frames": 419,
+      "agent_sha256": "c99357b20ad32788ad6fdc039e25e7011420fdb52d353e9cdaac636feaa14be1",
+      "native_frames": 1360,
+      "native_sha256": "44106439223fced43ee3ef4a104e79c216c55ddb880284ec3ccc26e1f53e530b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "5/18": {
+      "agent_frames": 465,
+      "agent_sha256": "d6d044da56a5d43f5416a6836d1bee6dfb21ee8452fb154202ad663c759d697f",
+      "native_frames": 1360,
+      "native_sha256": "ee37f07f968b78af40a811ef4a605a3fd24d36972e939a84f91f30a7bcf98020",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "5/19": {
+      "agent_frames": 400,
+      "agent_sha256": "50c9f2ad8926a00e348072d6365f2b9b10b719f8aeece446d573ea343f7ccd6e",
+      "native_frames": 1360,
+      "native_sha256": "714debfb47224cc880eb59e062e85d2b9658a654ed911d72347f76457c38412a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "5/2": {
+      "agent_frames": 808,
+      "agent_sha256": "fa84fbd8b9a54c2cedfec30f3c27cbbe55a9a477f43eba942f15125ca25231f9",
+      "native_frames": 1360,
+      "native_sha256": "9d7227c5a66de0fda63d4fee095e920f543a89ad88b01172a37ab7f1b2e36a8c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "5/20": {
+      "agent_frames": 381,
+      "agent_sha256": "e6a16d2156582f175f7f7093ad51cd274068bd1e18e04e69365aea3285cee99c",
+      "native_frames": 1360,
+      "native_sha256": "e21c84612a5f926d522ff16045524aa3cb4ad7c76f7dd9c324bbec18d1a69971",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "5/21": {
+      "agent_frames": 366,
+      "agent_sha256": "2610d4b1cff3eea31df361171e1125bec066a47bc6fe1c5b1b3fdaf8b41c799b",
+      "native_frames": 1360,
+      "native_sha256": "c7a556e1b5a590594e69872460d8abbbdefa13fede38243bcc13b319008ab891",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "5/22": {
+      "agent_frames": 676,
+      "agent_sha256": "d9ddbd10839d745cbda2fc6ba90fd2fb4bd58e6eb60558d2c10f2e8326787251",
+      "native_frames": 1360,
+      "native_sha256": "e5019d8067c85a6d80707777aab7d1822a099a612233916eda7f7447effaa995",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "5/23": {
+      "agent_frames": 454,
+      "agent_sha256": "a1cdc2776097a12c8cb274a1d81bca7c4b56f34630e941da74734914ea40fe23",
+      "native_frames": 1360,
+      "native_sha256": "691e4ad1641d2bf9606332acd9c24bc5cedd4641740fe9badb326b97082eee5e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "5/24": {
+      "agent_frames": 386,
+      "agent_sha256": "c539b5262258477ca7171776e231087cf5c31f08ed905a8c39bc708cf9a7d156",
+      "native_frames": 1360,
+      "native_sha256": "9e0ad19a37df19c47ba6a4575faac93d10eb054834c12fa780ceecebae835cc0",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "5/25": {
+      "agent_frames": 709,
+      "agent_sha256": "41c02679870f9c85d3de6f717d8ee70d57dc0e0a890a5ea2f3c68bf67e5111fd",
+      "native_frames": 1360,
+      "native_sha256": "82d2fbf0e4ab637bb5e8abfe12a76c01191501dcafe19cfed7926c5bb391e3e1",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "5/26": {
+      "agent_frames": 894,
+      "agent_sha256": "fdc2182fa7b2cfccf8eba035b47f22bb11b0cef98591df137f073afd195d09b9",
+      "native_frames": 1360,
+      "native_sha256": "0d667c004287828e7f8bd0908e74d0e7a322424a4d602c809ded97332e16cfa9",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "5/27": {
+      "agent_frames": 463,
+      "agent_sha256": "dc6cf2f9a9fee2b25824ac6b76cc0a3afb083e59fc58403b6d613217e19ce2fc",
+      "native_frames": 1360,
+      "native_sha256": "3602aa5831b2892b8106e6545149ffc3ce501dff45e123c5cecd8b19c1aa0ecf",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "5/28": {
+      "agent_frames": 840,
+      "agent_sha256": "c29c2a68a626ea148a3a1e90899c11de15406e96bae8e09e3a1af19edafbea20",
+      "native_frames": 1360,
+      "native_sha256": "593bc0e68ff52636a10ca45341efaa1cb5ce17d13267393e38cfb4b7cac675ec",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "5/29": {
+      "agent_frames": 442,
+      "agent_sha256": "a25e101685e0a2208f81c984ec881448bd2b30a44dccee94ae9b48c9dd341cb2",
+      "native_frames": 1360,
+      "native_sha256": "fbc2f6bb8e23171b590da3586d307a082a8baea60df18b5c4cfcf544e3d239a3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "5/3": {
+      "agent_frames": 367,
+      "agent_sha256": "51e8ab9a2a21061d3cab88c27a61f0ef500d7ca43ef7f3eeb8a5264dd93c9d4a",
+      "native_frames": 1360,
+      "native_sha256": "22a7d266ae23942b06b7c339ad52371b08d6786527db9fc2703e79d17617fa1f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "5/4": {
+      "agent_frames": 1146,
+      "agent_sha256": "429fa7dec39832eebdb4c8d11e072bdd01e59b5f848cf1b06081c828bfbf55a3",
+      "native_frames": 1360,
+      "native_sha256": "7a797a82d4eeffc95a8e1948c6fc75837f5179f3b6a8233239c5849473603b74",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "5/5": {
+      "agent_frames": 968,
+      "agent_sha256": "1ccb727a3f80df10f4148ec269687af2f8618b9bad50a13794dca6a2eea7bbe5",
+      "native_frames": 1360,
+      "native_sha256": "8628029fa7f50bce69392d484709a1ff231bc87439d8b90168f503718d952dda",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "5/6": {
+      "agent_frames": 1158,
+      "agent_sha256": "5e65c04b816dfb042f92985648e64608798da296fca49ceb70134cf10da886d1",
+      "native_frames": 1360,
+      "native_sha256": "d2d7a0e4ec558973bf7eabd80413e6dd079b34b2f5d8567e9e609e1752216887",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "5/7": {
+      "agent_frames": 514,
+      "agent_sha256": "cf865a51cc38043888f5c711285fc11b6f1d1d0565489a9d35c987f03a38468e",
+      "native_frames": 1360,
+      "native_sha256": "7afb287c8efaf3f596c6d783b0f1364709c2811e8207dfd759fc35dd7570ce3e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "5/8": {
+      "agent_frames": 752,
+      "agent_sha256": "b1b659f6cfed85cda415b56d115f14d04ce72f965e2d5bfcd474d00b5f23ccbc",
+      "native_frames": 1360,
+      "native_sha256": "1242222a7696a9a42de20c83ebc39b995230ebe0fbcf6ee4a0c99e47c630bfde",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "5/9": {
+      "agent_frames": 591,
+      "agent_sha256": "8d825558b344485034736333bc732137fb667e2d2c3ae125267c1dcd8f9fc78d",
+      "native_frames": 1360,
+      "native_sha256": "52bbc6a411b942429e2f1f0642ab31f0439c4dc85b00820bb3ccfbd3dec57c41",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e10_170007_r0/native_output/eval/lewam_policy/coverage_e10_coverage-duration-20261020-v1/env_9.mp4"
+    },
+    "6/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "84a807d03673b463c56c94d0e92e63d80bc0af02351430fff105757ee6de8fc6",
+      "native_frames": 1360,
+      "native_sha256": "c4e66adff863e6c7028a4b0480cedc6a7086b8c45362dc1187198b037a183ad8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "6/1": {
+      "agent_frames": 408,
+      "agent_sha256": "f84dba9d21859c11006a8c3b88a34544ad523721618cb3ae36ba708b5db9d6af",
+      "native_frames": 1360,
+      "native_sha256": "08feb126a666e9240238551dc498f59e5fda4c82e32fd44ada6a77083f4297f1",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "6/10": {
+      "agent_frames": 796,
+      "agent_sha256": "2114d9073385f77f0afdedcadbd4aedfb8c4ca9d574c118ef791dcbb36ee5df6",
+      "native_frames": 1360,
+      "native_sha256": "57ac2112d2f4ba91c95df6e3a0b4530d43c3316349806a98ed943fbf403bdcca",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "6/11": {
+      "agent_frames": 638,
+      "agent_sha256": "99b79147fb1ce53ee505360dcc301b20aa5ae075d13a6d26bcd9709991935050",
+      "native_frames": 1360,
+      "native_sha256": "4c0af430168a39cef21bdec21f0fa6be8ff4d256aade3d1ab58ef813609e77f6",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "6/12": {
+      "agent_frames": 431,
+      "agent_sha256": "3ecc1591c69787e61b84a86a7b29cdf96208b3e02540aa3e933b444685528d77",
+      "native_frames": 1360,
+      "native_sha256": "8f03e30407bccd79952d32fb192056f97c00193e7c81f1bd03abef8a4d8ad30b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "6/13": {
+      "agent_frames": 462,
+      "agent_sha256": "0dd18cd28eff06587b127386a2dcee0d3338417e1fe7ed945ba78a957dda7fde",
+      "native_frames": 1360,
+      "native_sha256": "910d7e1c05aa848c2c06bfa10e4dd393d9ca6ea22dc1c164723b124e19bc9f0c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "6/14": {
+      "agent_frames": 786,
+      "agent_sha256": "946250319b5440e51149e1cd71cbd55ae13d8c841f089f907754726a61172490",
+      "native_frames": 1360,
+      "native_sha256": "74a8f8d300ef344cac7072ef08a59a610717ecf35072d7edcd4dfcde7c1f5cf3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "6/15": {
+      "agent_frames": 474,
+      "agent_sha256": "0ef70d796135a6b345bafb1fa99867f73d7ee08839dc50a211e814d5d3dbc48d",
+      "native_frames": 1360,
+      "native_sha256": "5705e9d34bb4328ec5c9a5c698d4405bc9b9810d08c680b8db540fc330252245",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "6/16": {
+      "agent_frames": 439,
+      "agent_sha256": "926ab0778788ec4dc440e9465672df678cc8f380a2ac4f7bb7d226cc97d650ec",
+      "native_frames": 1360,
+      "native_sha256": "2fdd139b1a6d10ddc44b63285f1763e9974420abc41a43988d0de4917736c797",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "6/17": {
+      "agent_frames": 806,
+      "agent_sha256": "e06186c6fc46ea6a7ccebeffa1d6c2ba400aa437167714d6a319de4a92c895ab",
+      "native_frames": 1360,
+      "native_sha256": "f94ccc91053578e5e0611fb3f2854ff7523046c561dd1f75f18a80b2327cb58c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "6/18": {
+      "agent_frames": 776,
+      "agent_sha256": "5c2e2ed7b41e6a077bb68ed3c6da3234fbf5cab1496b863928ba015c63e998a0",
+      "native_frames": 1360,
+      "native_sha256": "360f9236268ed94c7addb035822d90171b31f3e4e76658c9e17602bb56b2a836",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "6/19": {
+      "agent_frames": 1132,
+      "agent_sha256": "04091d9cdafde79ada8b85a2ecad8e6c85b303c98fb69a568d0f92bcf02a0761",
+      "native_frames": 1360,
+      "native_sha256": "f823220f76cacac8a7af610c1fb4462405bb39475e3e2ac13fa5efa1748f09fc",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "6/2": {
+      "agent_frames": 958,
+      "agent_sha256": "56a50d3fb32673d0e4cbda39c0bd6ec1a267ec50a0e75be45bbb8867b56f7ef7",
+      "native_frames": 1360,
+      "native_sha256": "fa82f0f0c411f173c232ecb6810dd3bc21f04da4f777b0e0a59c7404e6a42d56",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "6/20": {
+      "agent_frames": 475,
+      "agent_sha256": "9c8887c80c67e31e351109a69eb694e93ae3873ee764b17e18937a9e0045c56f",
+      "native_frames": 1360,
+      "native_sha256": "ee79a5f2cb7360102b687240baa1535d45fd4e56a8ed4ab9bdb47cfc52b68db7",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "6/21": {
+      "agent_frames": 410,
+      "agent_sha256": "269823e77582a4423ff279e3b61029232fd541c8cb790a5f9c46518972335303",
+      "native_frames": 1360,
+      "native_sha256": "e8bca7f5b8678bf1bc106c09b37b328274d7086be1ab577223d1c38093a7280b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "6/22": {
+      "agent_frames": 334,
+      "agent_sha256": "d65850eb7acd5b681ddd3fcfc8ff27790a714c93b7180462536a7b115b67dd2e",
+      "native_frames": 1360,
+      "native_sha256": "d04b358a537264b97844e99397784ec4ebeee97b809e3ffc5757d26cb4501077",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "6/23": {
+      "agent_frames": 942,
+      "agent_sha256": "a1577a1f3ac029e7b4253c5ebc868d26a586fe08e880717ab3a828f1859d5ea1",
+      "native_frames": 1360,
+      "native_sha256": "51e14d226bbebbde2a6442026cd833cbceaebd9da194764c71e8a3b83d8364c1",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "6/24": {
+      "agent_frames": 872,
+      "agent_sha256": "0c5b1f04a15610e6092740a8f02a5ad28613f220211ba4a198cfba75676bb662",
+      "native_frames": 1360,
+      "native_sha256": "164cc8eb5fd3a7b8a4700d783a929c18ebcc21df184fb337d1197b15d9caf262",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "6/25": {
+      "agent_frames": 928,
+      "agent_sha256": "1540ab992c07b6035a6643b274e8ae9dbc6f58c058a6c8b9498e8d59e144ecdb",
+      "native_frames": 1360,
+      "native_sha256": "cd9a05db7dfc5c3cf9b77b82c7567f36f7423867c18e1ea1339baed76b76cb92",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "6/26": {
+      "agent_frames": 825,
+      "agent_sha256": "e9f38b88fefd2fe6e2d028ad5d2041f377becf493a028162bec6390775cae20d",
+      "native_frames": 1360,
+      "native_sha256": "80453ad927fbc5dd8d565cf198e289921f34fac7c073ecfc4c092e4b52772f92",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "6/27": {
+      "agent_frames": 422,
+      "agent_sha256": "c7ea72075ebdfaed5594a8ee1be21df0d58ebcc79250069f8b3fc3e39efdad37",
+      "native_frames": 1360,
+      "native_sha256": "415a75a2dd6017a421e1a245e44adb1f9dabaab06f75e74e7233b65a9c22dd0b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "6/28": {
+      "agent_frames": 370,
+      "agent_sha256": "c23699413cd2fdb7784d8655a32f2d831e4964b31258e0c391f128033fd63f46",
+      "native_frames": 1360,
+      "native_sha256": "8c93d1fb4ade3085749eaa6082039004a206e9cd7866d595137aa5832114335e",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "6/29": {
+      "agent_frames": 546,
+      "agent_sha256": "a807db14fa7010363151d8d31b3a0478e18c642485e99a7d32fd2a4231510e2c",
+      "native_frames": 1360,
+      "native_sha256": "7ddfba459f5333f9ed44efc8f5acfe40e66081c99916ea64dc057230cb4bdd1b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "6/3": {
+      "agent_frames": 794,
+      "agent_sha256": "e15c447de3137033d65143c864fa69fbe8c413b21966dba19f486e0f441387b6",
+      "native_frames": 1360,
+      "native_sha256": "c4075825eae71f25c331580194b66e07d22ea322eda0be2746db71234d41004c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "6/4": {
+      "agent_frames": 1146,
+      "agent_sha256": "ab78e3037378aed45ca0c1e5621a942403baa301f000537f76d8f54922edbc4a",
+      "native_frames": 1360,
+      "native_sha256": "2c9ac9517c65e8a83e75339d701e2ca1fd8e933c8387a5bc5d9ce114b320a607",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "6/5": {
+      "agent_frames": 414,
+      "agent_sha256": "03602c73b73cd7ec336afdf25d0ed04bfb1c217b0c9b700c23b00798247dfb07",
+      "native_frames": 1360,
+      "native_sha256": "bc13f005c0a03ffd0d005dae2dce2be991b2edee8054295940fc23828a3a50b0",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "6/6": {
+      "agent_frames": 614,
+      "agent_sha256": "20fa7a5db6d6dd8b9c564b178a2d0843bbefbab72baa92c29ad6efba5a07e940",
+      "native_frames": 1360,
+      "native_sha256": "02d38a999d99a667605854eb21951e11225cca0f9bf386d4f17d4edb4e0a0798",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "6/7": {
+      "agent_frames": 1152,
+      "agent_sha256": "b3bd14a45cb30b4b3f0941ed6892fbdade70867fc7aeec7e2e586ca7f0f56a98",
+      "native_frames": 1360,
+      "native_sha256": "828db268f4f898a191ef800119476310770049ba6c0c836c6a28ade3d90667bf",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "6/8": {
+      "agent_frames": 1080,
+      "agent_sha256": "43da71acd7e7f7fcd97eb3527ba228f93d68e3611ff851c3ad878bdf49a192e0",
+      "native_frames": 1360,
+      "native_sha256": "850e2ea8bb5b15fe4cb8148ad0af506f6e0f7c3bbd11943886e424522f58ed1a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "6/9": {
+      "agent_frames": 988,
+      "agent_sha256": "8bb5e9ef24a347bed8bb4649d0fc960321c6483d71792569379bab71f158e9ed",
+      "native_frames": 1360,
+      "native_sha256": "f626df1c289fe8ef6fdfbb0b431fb5e84eca70549301de99b7d3fce8c19237e8",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_70007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_9.mp4"
+    },
+    "7/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "b9dd6477ffd607cb3a5885d9f57a8015d837aeb5286cc855009c2fe075387fca",
+      "native_frames": 1360,
+      "native_sha256": "b824ccc1858ceb289a942ba19082ef2d712afdb61140f3efc2de0f249f29abf0",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_0.mp4"
+    },
+    "7/1": {
+      "agent_frames": 337,
+      "agent_sha256": "ac81e5800bf5748f25e496e51d975b6bc140ce1772442b7d0c44a8bb85fb908c",
+      "native_frames": 1360,
+      "native_sha256": "dc089deafaf56430d06671986ecb657facbbf048d6ba5bb9ab10b870b19a9fc6",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_1.mp4"
+    },
+    "7/10": {
+      "agent_frames": 720,
+      "agent_sha256": "f07b70c627704df6e27caf75982093ab5ea7a603777a1a1934b25d306ed469e9",
+      "native_frames": 1360,
+      "native_sha256": "6c3f66040a5d9c3b2eabfbb4dcc2a40fae4d0a810e06e97f5d95018f1561fb95",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_10.mp4"
+    },
+    "7/11": {
+      "agent_frames": 946,
+      "agent_sha256": "c55dac925b73acec0da3afdbf84b99054c90c89207379960cbef765bf66f827e",
+      "native_frames": 1360,
+      "native_sha256": "0ab3fe181f8d3e2d032f5cc772d9ed0e2df46c3605001a565c96c9fff22ce684",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_11.mp4"
+    },
+    "7/12": {
+      "agent_frames": 418,
+      "agent_sha256": "a5ec974fd2c8fed9c85b438feac214f6e742ec162b7929292b3eec353b18c07b",
+      "native_frames": 1360,
+      "native_sha256": "a7dc9fa688cd5dbd884122597e416cca737a98882f38e028bd7c59bfa319b83a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_12.mp4"
+    },
+    "7/13": {
+      "agent_frames": 376,
+      "agent_sha256": "21ef64a73229d6c8048303875e4de2d8676d11b524c09a86fd353b6d9662c82e",
+      "native_frames": 1360,
+      "native_sha256": "b5c0c4d32bbcca9bb4848cafb3c65f4abfa897b75a578cd3ee92ce0a7ada72c3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_13.mp4"
+    },
+    "7/14": {
+      "agent_frames": 786,
+      "agent_sha256": "1012cff94795c176a975b339a14840f93c9181089a3c232fd5dfb6e44b327671",
+      "native_frames": 1360,
+      "native_sha256": "173c72694c6562d4de6b0eb159bcc419a7729bd939e8e332fad09e3c054a280b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_14.mp4"
+    },
+    "7/15": {
+      "agent_frames": 950,
+      "agent_sha256": "47c8ce5bf126092eb9b4c2df6641e801c5837e28cfb2b7b7d88771baa6962f67",
+      "native_frames": 1360,
+      "native_sha256": "3017f433ecd5b7b42aedae9f072febdbf9a86a554d1dae5bfe11648e0a17e340",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_15.mp4"
+    },
+    "7/16": {
+      "agent_frames": 373,
+      "agent_sha256": "5d730ede2504ee60b68c6df4ef177717866fd1e120fe0391ed860bcef3ae7269",
+      "native_frames": 1360,
+      "native_sha256": "94f2dc29c4b82ae83609a19a89178c8956c412806d5ff4dced5a56cb3226c62d",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_16.mp4"
+    },
+    "7/17": {
+      "agent_frames": 806,
+      "agent_sha256": "f8eb859f65daeaad6d4c95bfb9f512644e2b4b0533bf2db573582694a3cd34d9",
+      "native_frames": 1360,
+      "native_sha256": "06d9603f3585576d5548ed9ea1795d796efe3e6beca4070fab9ec83d75526529",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_17.mp4"
+    },
+    "7/18": {
+      "agent_frames": 417,
+      "agent_sha256": "102da7d32762c403c2a47174b2e45e7553d3ef6eabde4338a2e84eba34c3b600",
+      "native_frames": 1360,
+      "native_sha256": "201bfe33404d64c49f2377667650cc648f3bb18a0f434fe77b58e5c791744b53",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_18.mp4"
+    },
+    "7/19": {
+      "agent_frames": 427,
+      "agent_sha256": "59b9f8bd96fe676710bd6c327e2e038b9ef21c1f24f32a5ebdc825fe07cae29d",
+      "native_frames": 1360,
+      "native_sha256": "d45969b709120d093fca52ff78552726dc1fc967781b289d328450a076f42eda",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_19.mp4"
+    },
+    "7/2": {
+      "agent_frames": 878,
+      "agent_sha256": "381da36232f05d9ef422045442d22fe2404ed0ba40bdb107ced62475ff9e3327",
+      "native_frames": 1360,
+      "native_sha256": "92cf7928d6ffa1f96155c7a2c6f0f1b5ae6f06b819ed4e5396bab7450a069239",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_2.mp4"
+    },
+    "7/20": {
+      "agent_frames": 401,
+      "agent_sha256": "ef48b73f333d3f91ef42a08eade742f6927b63dca7b71a05a6a290e7c3964e1c",
+      "native_frames": 1360,
+      "native_sha256": "2c2e94f7cdd464c1d7e6b2fd8cde685cec11d0bc9d8378df440be8064d9cb533",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_20.mp4"
+    },
+    "7/21": {
+      "agent_frames": 399,
+      "agent_sha256": "21bf92c03a68d8b5ae327309477629106e97a4e178dae3f3b7e82c7ed132d017",
+      "native_frames": 1360,
+      "native_sha256": "a910a715025e5b925c0dba085649764106c0f9b9d6ee6cc88f77868aaad49186",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_21.mp4"
+    },
+    "7/22": {
+      "agent_frames": 384,
+      "agent_sha256": "64ae42320ea330888cd9e94f7bf0e5828d0d6d4c929c2fd50e7341739fdc0ced",
+      "native_frames": 1360,
+      "native_sha256": "d89842c41ded0bd58f962ad89ba0104dc35f0199bfd9782c235a98fac2c2eb66",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_22.mp4"
+    },
+    "7/23": {
+      "agent_frames": 444,
+      "agent_sha256": "6be426ac5ceb137029b1d7de2607eef4ef41191894a63a05eb6f4c08d6246455",
+      "native_frames": 1360,
+      "native_sha256": "0b81aaf6dd683703942c09e4314cd7b459b39d9690bdd40bac8521d8a3f92b9a",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_23.mp4"
+    },
+    "7/24": {
+      "agent_frames": 433,
+      "agent_sha256": "6aa6f5163cf219e954a5159288f5a052b402ccb26895a7628cf1dbcef767bc6b",
+      "native_frames": 1360,
+      "native_sha256": "0ab6be72bb6eff17c2bd3b1aa17c5bfd6f376eb487a81d7305962fcda042a8d5",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_24.mp4"
+    },
+    "7/25": {
+      "agent_frames": 560,
+      "agent_sha256": "687f2b13cd7dd87666ec570a5c9ac770f2d4aab31990e9a694bdab565839b8c1",
+      "native_frames": 1360,
+      "native_sha256": "48090ef48beb2c6ff9486770e8dcecd9aaebe35ef4d209a7a6578881f1c91318",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_25.mp4"
+    },
+    "7/26": {
+      "agent_frames": 881,
+      "agent_sha256": "77ac8c3f78e9ed8cc3f47ded90e60d0e24a33cf7c0cc124dbfe4900c4f6d84c6",
+      "native_frames": 1360,
+      "native_sha256": "0229b238a890e6913aa1d0f823d8ee13bfd7c3b017ef1caa6609fd2d563502cd",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_26.mp4"
+    },
+    "7/27": {
+      "agent_frames": 454,
+      "agent_sha256": "93ae5aeed58ae09f5741c9a39f1cbd5a2043b07e68deff2f0e3c8be5be8ea8fd",
+      "native_frames": 1360,
+      "native_sha256": "4280877ab6f00e24ec448cc392c0d8744f4ee4ab6ec277187eebfb89c5763f75",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_27.mp4"
+    },
+    "7/28": {
+      "agent_frames": 443,
+      "agent_sha256": "dde2c252a714f6e22170b8fe5ada381af505f3904cc68731319ee95db9da0679",
+      "native_frames": 1360,
+      "native_sha256": "70b4124978a67513ea6be8b651b0f9e68c3737156a91afad48773e150a2bb3a3",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_28.mp4"
+    },
+    "7/29": {
+      "agent_frames": 410,
+      "agent_sha256": "ecbad7effc1688f65e181ea2f070cc2526d257c81ea185b4f50cc1aed20ac9cd",
+      "native_frames": 1360,
+      "native_sha256": "604e0d67561f5898669ad91bfd07df554114865cabe36aba7fbe41275e8bbf3f",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_29.mp4"
+    },
+    "7/3": {
+      "agent_frames": 348,
+      "agent_sha256": "8a46916990d231fba1693e27818e806a06db1ada8305d63f01f913fc4416a57d",
+      "native_frames": 1360,
+      "native_sha256": "cba1458252f5c35962907f5f4de69910c3387603ed29d93644a52ce68f1fa206",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_3.mp4"
+    },
+    "7/4": {
+      "agent_frames": 399,
+      "agent_sha256": "823bc000261bb1e157855a912701d8111e8da3c5abcfeb553aa4394391c2f020",
+      "native_frames": 1360,
+      "native_sha256": "516ffcca2f4e383f76344dae5b5b2fa68058b0cb0b0478e77939477db39a505b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_4.mp4"
+    },
+    "7/5": {
+      "agent_frames": 583,
+      "agent_sha256": "4d12fa78af8217f4065b4ca08f315793b34a965168eb71fac8a9e5e950710ca6",
+      "native_frames": 1360,
+      "native_sha256": "c58adbd63d25fdbc9dd082b2a8c14fbf320380ccdae2e6a2b81051175991a586",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_5.mp4"
+    },
+    "7/6": {
+      "agent_frames": 1158,
+      "agent_sha256": "f4cc6460391d88b78b65f26a084e9f4ed3c19882a888433e0244ef01c8928c23",
+      "native_frames": 1360,
+      "native_sha256": "5be747972c960861aa154a04e494431d7e5ded5f02fe074ccbe0b1a072c3307b",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_6.mp4"
+    },
+    "7/7": {
+      "agent_frames": 671,
+      "agent_sha256": "865abb82ece851c938995067d79b9817766b66ccc09b001dd081fcc8bbf85555",
+      "native_frames": 1360,
+      "native_sha256": "45fd2e6609a87ef3a0893074a9fbd588071c95768372ba15b6b499649f05c14c",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_7.mp4"
+    },
+    "7/8": {
+      "agent_frames": 1080,
+      "agent_sha256": "c131cf071238fcd9b0c8f1164fcb7ea705a9a3f867891b94dda88bbb81eae0aa",
+      "native_frames": 1360,
+      "native_sha256": "8272827ebdcd739f5e5e8ac3c920fe5b37da2ba84d952fa2cad554a3ce2243da",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_8.mp4"
+    },
+    "7/9": {
+      "agent_frames": 588,
+      "agent_sha256": "2173cf39fedcc3b1d6fe82db662267b3a550480b407f9b8f7b4ba34e02ff66de",
+      "native_frames": 1360,
+      "native_sha256": "d6f27be38da6a127b9b3c3ac55761af465dfca811ca62664ee71e2d311017fe1",
+      "volume_native": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluations/e20_170007_r0/native_output/eval/lewam_policy/coverage_e20_coverage-duration-20261020-v1/env_9.mp4"
+    }
+  },
+  "viewer_directory": "/home/hero/lewam_richer/artifacts/coverage_duration_viewer",
+  "viewer_hashes": {
+    "data.js": "a0c926264bde4681405319e24f3ce1802ab64d657f0843b0ab86910f46dac14c",
+    "data.json": "8c8ec148e6ca47d65be6916bd7c006560452db57322230a28c60cf50b8741640",
+    "index.html": "e6bacc9004dcc9aae1b4a7d94d25ef1741093517a0dbe8472edf4cc643e3ebe9",
+    "manifest.json": "b7c7495c9ebe5b17a4eb50d5f29295dcf45adc11a20e6db9696f5602bd6858c8"
+  }
+}
