@@ -1,0 +1,66 @@
+{
+  "action_examples": 2048,
+  "action_loss": 0.2782850470393896,
+  "anchor_velocity_mse": 8.979932615105039e-14,
+  "binary_confusion_tp_tn_fp_fn": [
+    [
+      89,
+      369,
+      251,
+      161
+    ],
+    [
+      117,
+      272,
+      407,
+      74
+    ],
+    [
+      198,
+      235,
+      122,
+      315
+    ],
+    [
+      12,
+      358,
+      439,
+      61
+    ],
+    [
+      2,
+      582,
+      220,
+      66
+    ]
+  ],
+  "binary_threshold_logit": 0.0,
+  "box_examples": 299,
+  "box_iou": 0.7112653235527983,
+  "box_loss": 0.3017352792530953,
+  "decoded_action_drift": {
+    "histories": 16,
+    "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+    "normalized_rms": 1.4168865902774996e-07,
+    "raw_action_rms_per_dimension": [
+      3.705251572228008e-08,
+      5.600692887242076e-08,
+      5.301878758245948e-08,
+      7.638440990831441e-09,
+      1.1765492580195769e-08,
+      1.8625813780204226e-08,
+      5.2614780088333646e-08
+    ],
+    "valid_actions": 160
+  },
+  "task_examples": 870,
+  "task_loss": 1.483579433649436,
+  "task_metrics": {
+    "active_binary_targets": 5.0,
+    "binary_accuracy": 0.5135632323807684,
+    "persistent_brier": 0.23311031638890847,
+    "scaled_geometry_mae": 0.5339022055439565,
+    "translation_mae_cm": 6.213217006332573
+  },
+  "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+}

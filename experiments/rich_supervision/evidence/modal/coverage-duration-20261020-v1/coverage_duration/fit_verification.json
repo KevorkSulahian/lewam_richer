@@ -1,0 +1,55 @@
+{
+  "active_policy_updates_verified": 4864,
+  "checkpoint_bytes_read_back_and_verified": true,
+  "full_gradient_updates_verified": 5120,
+  "shared_old_label_checks": {
+    "train": {
+      "binary_labels_exact": true,
+      "geometry_max_absolute_difference": 0.0,
+      "rows": 2385
+    },
+    "validation": {
+      "binary_labels_exact": true,
+      "geometry_max_absolute_difference": 0.0,
+      "rows": 299
+    }
+  },
+  "snapshots": {
+    "e10": {
+      "epoch": 10,
+      "policy_updates": 2304,
+      "sha256": "9090a60d63b4a9047a5a20b4f8baab7adac352e0c35229e920c0111a3f042f05"
+    },
+    "e20": {
+      "epoch": 20,
+      "policy_updates": 4864,
+      "sha256": "bbb74eefb83300a61891db38649bf4bf228d0a15d2745ea00e2691539ec8d71e"
+    },
+    "e5": {
+      "epoch": 5,
+      "policy_updates": 1024,
+      "sha256": "c226101733aa80db8cc53c907a7050d1df49eacab4ca5936671250a74703815a"
+    }
+  },
+  "source_hashes_verified": true,
+  "source_model_configuration_and_action_normalization_checks": {
+    "coverage_e10_coverage-duration-20261020-v1": {
+      "semantic_identity_to_source": true,
+      "sha256": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd"
+    },
+    "coverage_e20_coverage-duration-20261020-v1": {
+      "semantic_identity_to_source": true,
+      "sha256": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd"
+    },
+    "coverage_e5_coverage-duration-20261020-v1": {
+      "semantic_identity_to_source": true,
+      "sha256": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd"
+    },
+    "stage_frozen_staged-dense-seed7-20261020-v1": {
+      "semantic_identity_to_source": true,
+      "sha256": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd"
+    }
+  },
+  "status": "passed",
+  "test_evaluated": false
+}

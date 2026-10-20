@@ -1,0 +1,98 @@
+{
+  "checkpoint_manifest": {
+    "coverage_full.pt": {
+      "bytes": 132401154,
+      "sha256": "e989403d5a501aa359b29522effc31181ec25b569403c7e88cf96233f21cb1e4"
+    },
+    "grounding_final.pt": {
+      "bytes": 104075,
+      "sha256": "89859e4e54d5a9c381c5f14ca69db9826f184c4ab32b34ebe4c210e7e08d657a"
+    },
+    "lewam_best.pt": {
+      "bytes": 63625531,
+      "sha256": "bbb74eefb83300a61891db38649bf4bf228d0a15d2745ea00e2691539ec8d71e"
+    },
+    "task_head_final.pt": {
+      "bytes": 111755,
+      "sha256": "c08c78edf068ccbbd20e889054e0ea5667a90519c8c1beb9394e1bcdc75d8d22"
+    }
+  },
+  "epoch": 20,
+  "forbidden_state_changes": [],
+  "head_updates": 5120,
+  "maximum_capped_ratios": {
+    "encoder": 0.10000000000000003,
+    "projector": 0.10000000000000003
+  },
+  "policy": "coverage_e20_coverage-duration-20261020-v1",
+  "policy_updates": 4864,
+  "sha256": "bbb74eefb83300a61891db38649bf4bf228d0a15d2745ea00e2691539ec8d71e",
+  "state_sha256": "c01ffcb48019ccf4433168a8997627a70e04503824a79f2fc06596905e00dcd4",
+  "strict_native_reload": "passed",
+  "validation": {
+    "action_examples": 2048,
+    "action_loss": 0.2780538215301931,
+    "anchor_velocity_mse": 0.00037566054379567504,
+    "binary_confusion_tp_tn_fp_fn": [
+      [
+        249,
+        618,
+        2,
+        1
+      ],
+      [
+        182,
+        659,
+        20,
+        9
+      ],
+      [
+        508,
+        342,
+        15,
+        5
+      ],
+      [
+        52,
+        688,
+        109,
+        21
+      ],
+      [
+        44,
+        723,
+        79,
+        24
+      ]
+    ],
+    "binary_threshold_logit": 0.0,
+    "box_examples": 299,
+    "box_iou": 0.7526339806840572,
+    "box_loss": 0.2597066221328882,
+    "decoded_action_drift": {
+      "histories": 16,
+      "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+      "normalized_rms": 0.01248108223080635,
+      "raw_action_rms_per_dimension": [
+        0.0036285691894590855,
+        0.0043114866130054,
+        0.004515055567026138,
+        0.0006739597301930189,
+        0.001272976747713983,
+        0.0014603667659685016,
+        0.0005310491542331874
+      ],
+      "valid_actions": 160
+    },
+    "task_examples": 870,
+    "task_loss": 0.6285683373610179,
+    "task_metrics": {
+      "active_binary_targets": 5.0,
+      "binary_accuracy": 0.934482780407215,
+      "persistent_brier": 0.08393318954555468,
+      "scaled_geometry_mae": 0.08467990973557549,
+      "translation_mae_cm": 1.0272945509902363
+    },
+    "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+  }
+}

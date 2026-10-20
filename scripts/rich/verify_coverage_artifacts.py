@@ -5,6 +5,7 @@ import hashlib
 import json
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 import modal
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from lewam.rich_supervision.coverage import RUN_ID
@@ -15,6 +16,9 @@ def main():
     exp=ROOT/'experiments/rich_supervision';evidence=exp/'evidence/modal'/RUN_ID;ev=evidence/'coverage_duration'
     comp=json.loads((ev/'comparison.json').read_text());build=json.loads((ev/'report_build.json').read_text())
     assert comp['status']==build['status']=='passed'
+    suites=ET.parse(exp/'evidence/local/coverage_tests.xml').getroot().findall('testsuite')
+    local_tests={key:sum(int(s.attrib[key]) for s in suites) for key in ('tests','failures','errors','skipped')}
+    assert local_tests['errors']==local_tests['failures']==0
     assert file_sha256(ev/'comparison.json')==build['comparison_sha256']
     assert file_sha256(ROOT/'scripts/rich/report_coverage.py')==build['renderer_sha256']
     assert file_sha256(exp/'COVERAGE_DURATION_REPORT.md')==build['report_sha256']
@@ -34,8 +38,11 @@ def main():
         protected=json.loads((ev/f'protected_{label}.json').read_text())
         assert protected['status']=='passed' and protected['verified_file_count']==54
     volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    original_sheet=b''.join(volume.read_file(f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration/labels/ending_alignment.png'))
+    assert hashlib.sha256(original_sheet).hexdigest()==file_sha256(exp/'figures/coverage_duration_alignment.png')
     prefix=f'/artifacts/coverage_duration/{RUN_ID}'
     files=[exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',ROOT/'modal_coverage.py',ROOT/'AGENTS.md']
+    files += [exp/'evidence/local/coverage_tests.xml']
     files+=[ROOT/'lewam/rich_supervision/coverage.py']
     files+=[p for p in (ROOT/'scripts/rich').glob('*coverage*') if p.is_file()]
     files+=[p for p in (ROOT/'tests/rich_supervision').glob('test_coverage*.py')]
@@ -60,6 +67,7 @@ def main():
     atomic_json(ev/'artifact_verification.json',{'status':'passed','checked_at':utc_now(),'volume':'lewam-rich-supervision-storage',
         'prefix':prefix,'readback_files':len(verified),'files':verified,'native_recordings_checked':240,
         'duplicate_native_recordings_verified_exact':30,'gradient_updates_verified':5120,
+        'local_tests':local_tests,'canonical_tests':comp['canonical_tests'],
         'browser_validation':'passed','shutdown':'passed','test_evaluated':False})
     with volume.batch_upload(force=True) as batch:
         batch.put_file(ev/'artifact_verification.json',f'{prefix}/artifact_verification.json')

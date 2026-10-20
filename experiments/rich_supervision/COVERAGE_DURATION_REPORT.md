@@ -40,8 +40,16 @@ and all thirty native videos matched exactly across distinct physical L40S GPUs.
 The controlled equality gate passed. These scores use the new diagnostic protocol;
 they do not replace historical native results or explain their discrepancy.
 
-**Pending:** the second noise-seed baseline and the fixed epoch-5/10/20
-duration comparison. No trained-candidate task-performance result or checkpoint promotion yet.
+**Completed fit:** the second frozen noise seed scored **23/30**. One continuous
+twenty-block fit saved the declared epoch-5/10/20 snapshots with 1,024/2,304/4,864
+policy updates. All three passed strict native reload and unchanged frozen-state
+checks; all seventeen canonical training tests passed. On the fixed validation
+labels, task-head loss was 0.378/0.490/0.629 at the three snapshots; geometry MAE
+was 1.097/1.115/1.027 cm. These prediction diagnostics do not establish policy gain.
+Each block has 256 minibatches, rather than a full pass through the dataset.
+
+**Pending:** the six trained-checkpoint/noise evaluations and full duration comparison.
+No trained-candidate task-performance result or checkpoint promotion yet.
 The controlled evaluator uses independently seeded episode/replan action noise and
 seeded simulator construction; its results must remain separate from historical
 native scores. All policies have pretraining exposure to this demonstration pool.

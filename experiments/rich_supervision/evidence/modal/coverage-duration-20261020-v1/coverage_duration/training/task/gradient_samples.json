@@ -1,0 +1,2802 @@
+[
+  {
+    "anchor_velocity_mse": 0.0,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.3729555010795593,
+    "base_loss": 0.37432196736335754,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "epoch": 1,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "task_loss": 1.2314393520355225,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.4937500059604645,
+      "persistent_brier": 0.22978687286376953,
+      "scaled_geometry_mae": 0.5323386192321777,
+      "translation_mae_cm": 6.134398579597473
+    },
+    "trainable_parameters": 0,
+    "updates_completed": 0,
+    "weight": 0.0
+  },
+  {
+    "anchor_velocity_mse": 0.0,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.40426933765411377,
+    "base_loss": 0.345951646566391,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "epoch": 1,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "task_loss": 1.3022173643112183,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.59375,
+      "persistent_brier": 0.2386626899242401,
+      "scaled_geometry_mae": 0.5367109179496765,
+      "translation_mae_cm": 6.448078155517578
+    },
+    "trainable_parameters": 0,
+    "updates_completed": 1,
+    "weight": 0.0
+  },
+  {
+    "anchor_velocity_mse": 0.0,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2914925217628479,
+    "base_loss": 0.3393557071685791,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "epoch": 1,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "task_loss": 0.1462259292602539,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.04952257499098778,
+      "scaled_geometry_mae": 0.15217535197734833,
+      "translation_mae_cm": 1.8704532086849213
+    },
+    "trainable_parameters": 0,
+    "updates_completed": 127,
+    "weight": 0.0
+  },
+  {
+    "anchor_velocity_mse": 0.0,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2993644177913666,
+    "base_loss": 0.37398573756217957,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "epoch": 1,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.0,
+      "base_norm": 0.0,
+      "cosine": null,
+      "weighted_ratio": 0.0
+    },
+    "task_loss": 0.2135148048400879,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.07829113304615021,
+      "scaled_geometry_mae": 0.11483817547559738,
+      "translation_mae_cm": 1.4455993473529816
+    },
+    "trainable_parameters": 0,
+    "updates_completed": 255,
+    "weight": 0.0
+  },
+  {
+    "anchor_velocity_mse": 0.0,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.35888049006462097,
+    "base_loss": 0.4347098469734192,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.4222136712479494,
+      "base_norm": 0.38660354054093254,
+      "cosine": 0.0405695181972063,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 2,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4222136712479494,
+      "base_norm": 0.38660354054093254,
+      "cosine": 0.0405695181972063,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.5205247402191162,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.049645647406578064,
+      "scaled_geometry_mae": 0.11901461333036423,
+      "translation_mae_cm": 1.3964101672172546
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 256,
+    "weight": 0.0271832248808085
+  },
+  {
+    "anchor_velocity_mse": 2.6125015040179278e-08,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2861892282962799,
+    "base_loss": 0.40785425901412964,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.48050015297953,
+      "base_norm": 0.47238993432491594,
+      "cosine": 0.05003457783247634,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 2,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.48050015297953,
+      "base_norm": 0.47238993432491594,
+      "cosine": 0.05003457783247634,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.19424733519554138,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.07696069777011871,
+      "scaled_geometry_mae": 0.10619084537029266,
+      "translation_mae_cm": 1.2623357772827148
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 257,
+    "weight": 0.031907455961704814
+  },
+  {
+    "anchor_velocity_mse": 1.2597733984875958e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.29090791940689087,
+    "base_loss": 0.4245441257953644,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6155432851996754,
+      "base_norm": 0.40654362557747803,
+      "cosine": -0.08549891467589041,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 2,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6155432851996754,
+      "base_norm": 0.40654362557747803,
+      "cosine": -0.08549891467589041,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.12406028807163239,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.029362235218286514,
+      "scaled_geometry_mae": 0.10522910207509995,
+      "translation_mae_cm": 1.4092274010181427
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 383,
+    "weight": 0.02516451458168332
+  },
+  {
+    "anchor_velocity_mse": 3.8594502257183194e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2576710283756256,
+    "base_loss": 0.4072367548942566,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.5092739474191403,
+      "base_norm": 0.44601041078818815,
+      "cosine": -0.013734003753253827,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 2,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.5092739474191403,
+      "base_norm": 0.44601041078818815,
+      "cosine": -0.013734003753253827,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17238911986351013,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.04214267060160637,
+      "scaled_geometry_mae": 0.09967201203107834,
+      "translation_mae_cm": 1.2493686378002167
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 511,
+    "weight": 0.02955132244552862
+  },
+  {
+    "anchor_velocity_mse": 3.264343467890285e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.31174251437187195,
+    "base_loss": 0.40464869141578674,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.5206020475474888,
+      "base_norm": 0.44411533454815677,
+      "cosine": 0.10648879668989893,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 3,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.5206020475474888,
+      "base_norm": 0.44411533454815677,
+      "cosine": 0.10648879668989893,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16398069262504578,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.01720103994011879,
+      "scaled_geometry_mae": 0.10561025142669678,
+      "translation_mae_cm": 1.4353907108306885
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 512,
+    "weight": 0.029206545872041315
+  },
+  {
+    "anchor_velocity_mse": 1.6297084584948607e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.28367921710014343,
+    "base_loss": 0.36661142110824585,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.4756298853895529,
+      "base_norm": 0.386505164301916,
+      "cosine": 0.0018013345439418821,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 3,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4756298853895529,
+      "base_norm": 0.386505164301916,
+      "cosine": 0.0018013345439418821,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1935899406671524,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.052029870450496674,
+      "scaled_geometry_mae": 0.08764354139566422,
+      "translation_mae_cm": 1.0771452635526657
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 513,
+    "weight": 0.026192554659455285
+  },
+  {
+    "anchor_velocity_mse": 2.4799623133731075e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2891378104686737,
+    "base_loss": 0.3520808815956116,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.4081251146610245,
+      "base_norm": 0.41385967757291425,
+      "cosine": 0.006719279546668872,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 3,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4081251146610245,
+      "base_norm": 0.41385967757291425,
+      "cosine": 0.006719279546668872,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.18657156825065613,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.031335290521383286,
+      "scaled_geometry_mae": 0.09523258358240128,
+      "translation_mae_cm": 1.2697449326515198
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 639,
+    "weight": 0.02939083134473757
+  },
+  {
+    "anchor_velocity_mse": 4.1760642488952726e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.27502965927124023,
+    "base_loss": 0.3972405195236206,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.4007741490709065,
+      "base_norm": 0.3669450446399154,
+      "cosine": -0.05198084524167724,
+      "weighted_ratio": 0.1
+    },
+    "epoch": 3,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4007741490709065,
+      "base_norm": 0.3669450446399154,
+      "cosine": -0.05198084524167724,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17498773336410522,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.01857641711831093,
+      "scaled_geometry_mae": 0.1122177466750145,
+      "translation_mae_cm": 1.4128941297531128
+    },
+    "trainable_parameters": 99648,
+    "updates_completed": 767,
+    "weight": 0.026195874965518146
+  },
+  {
+    "anchor_velocity_mse": 5.13201484864112e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23372001945972443,
+    "base_loss": 0.33541107177734375,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0420690127077323,
+      "base_norm": 0.6265527272591944,
+      "cosine": -0.016610810101612725,
+      "weighted_ratio": 0.08278082503374713
+    },
+    "epoch": 4,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.5573585606457576,
+      "base_norm": 0.39555381224830904,
+      "cosine": 0.013075683703325642,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.2461390495300293,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.0627877414226532,
+      "scaled_geometry_mae": 0.09849678725004196,
+      "translation_mae_cm": 1.2859910726547241
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 768,
+    "weight": 0.025399019997314743
+  },
+  {
+    "anchor_velocity_mse": 6.938212754903361e-05,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2557043135166168,
+    "base_loss": 0.3680571913719177,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6384667869509983,
+      "base_norm": 0.6758801382401108,
+      "cosine": -0.051231261110371615,
+      "weighted_ratio": 0.08619376490704186
+    },
+    "epoch": 4,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.237106825281183,
+      "base_norm": 0.43986063394613306,
+      "cosine": -0.022973332161193745,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.18032793700695038,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.01824645698070526,
+      "scaled_geometry_mae": 0.1008150726556778,
+      "translation_mae_cm": 1.3325181603431702
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 769,
+    "weight": 0.03555559026571184
+  },
+  {
+    "anchor_velocity_mse": 0.0002271809644298628,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24367138743400574,
+    "base_loss": 0.34221282601356506,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.246649495625347,
+      "base_norm": 0.6968405787772453,
+      "cosine": -0.09827498950448096,
+      "weighted_ratio": 0.09058504442306312
+    },
+    "epoch": 4,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.8691666845636802,
+      "base_norm": 0.4400972350739033,
+      "cosine": -0.06896940556564782,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.22174106538295746,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.054983437061309814,
+      "scaled_geometry_mae": 0.08286406844854355,
+      "translation_mae_cm": 0.9151995182037354
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 895,
+    "weight": 0.05063438841938945
+  },
+  {
+    "anchor_velocity_mse": 0.00021754656336270273,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23534122109413147,
+    "base_loss": 0.3789208233356476,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9512994398052237,
+      "base_norm": 0.5992256701292399,
+      "cosine": 0.10640247102912742,
+      "weighted_ratio": 0.08355083366070881
+    },
+    "epoch": 4,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4544445322527437,
+      "base_norm": 0.37317663202926205,
+      "cosine": 0.07980694605123827,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.14705613255500793,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.925000011920929,
+      "persistent_brier": 0.08531665802001953,
+      "scaled_geometry_mae": 0.08109242469072342,
+      "translation_mae_cm": 1.0682980716228485
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1023,
+    "weight": 0.025657673685998902
+  },
+  {
+    "anchor_velocity_mse": 0.0002834727638401091,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23475177586078644,
+    "base_loss": 0.38064539432525635,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.78929989501581,
+      "base_norm": 0.5923007041607519,
+      "cosine": -0.07999331169474003,
+      "weighted_ratio": 0.08111721972089649
+    },
+    "epoch": 5,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3314898780727387,
+      "base_norm": 0.3575279828770799,
+      "cosine": -0.07628419196718146,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.12283162772655487,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.02508075349032879,
+      "scaled_geometry_mae": 0.07890806347131729,
+      "translation_mae_cm": 0.9966810792684555
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1024,
+    "weight": 0.026851723679235384
+  },
+  {
+    "anchor_velocity_mse": 0.0002194371190853417,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.279786080121994,
+    "base_loss": 0.3768979609012604,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9127866891641128,
+      "base_norm": 0.44320044000445397,
+      "cosine": 0.03664085737687397,
+      "weighted_ratio": 0.08122376278802906
+    },
+    "epoch": 5,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4670271813306457,
+      "base_norm": 0.27609268952507665,
+      "cosine": 0.0010193531332393473,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08931779116392136,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.029586873948574066,
+      "scaled_geometry_mae": 0.08882793039083481,
+      "translation_mae_cm": 1.093987450003624
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1025,
+    "weight": 0.018819875530503176
+  },
+  {
+    "anchor_velocity_mse": 0.0001434658042853698,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2414950430393219,
+    "base_loss": 0.37009674310684204,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.2513092258590848,
+      "base_norm": 0.7840395145384358,
+      "cosine": -0.04095207929608943,
+      "weighted_ratio": 0.07889108154289022
+    },
+    "epoch": 5,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.7218842798664906,
+      "base_norm": 0.47308009036544435,
+      "cosine": -0.01803349728571675,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.22608067095279694,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.918749988079071,
+      "persistent_brier": 0.1339741200208664,
+      "scaled_geometry_mae": 0.08480409532785416,
+      "translation_mae_cm": 1.1363212764263153
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1151,
+    "weight": 0.027474557721272972
+  },
+  {
+    "anchor_velocity_mse": 0.00026200490538030863,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24485716223716736,
+    "base_loss": 0.45712172985076904,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.197832392181236,
+      "base_norm": 0.5373808296190877,
+      "cosine": 0.015862726696320516,
+      "weighted_ratio": 0.09035901508023941
+    },
+    "epoch": 5,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6106219599631844,
+      "base_norm": 0.3558383110503746,
+      "cosine": 0.05483698110793678,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16382044553756714,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.925000011920929,
+      "persistent_brier": 0.08364100009202957,
+      "scaled_geometry_mae": 0.07663760334253311,
+      "translation_mae_cm": 0.9205137193202972
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1279,
+    "weight": 0.022093223605277826
+  },
+  {
+    "anchor_velocity_mse": 0.00020680368470493704,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2662946581840515,
+    "base_loss": 0.30988019704818726,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.3445144075960198,
+      "base_norm": 0.7343381507231828,
+      "cosine": 0.053347643060063454,
+      "weighted_ratio": 0.08757864900618964
+    },
+    "epoch": 6,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.017839394560459,
+      "base_norm": 0.4868645218589649,
+      "cosine": 0.07446922735231933,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16817326843738556,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.925000011920929,
+      "persistent_brier": 0.10464491695165634,
+      "scaled_geometry_mae": 0.0880923792719841,
+      "translation_mae_cm": 1.0059148073196411
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1280,
+    "weight": 0.0478331379646797
+  },
+  {
+    "anchor_velocity_mse": 0.000293322722427547,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2608570456504822,
+    "base_loss": 0.4703584313392639,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.1002556236545074,
+      "base_norm": 0.6525697602145009,
+      "cosine": 0.03365982032974354,
+      "weighted_ratio": 0.08374585155933126
+    },
+    "epoch": 6,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6310190088414507,
+      "base_norm": 0.4244016994004557,
+      "cosine": 0.022092243297686255,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1523338109254837,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.023870714008808136,
+      "scaled_geometry_mae": 0.09547484666109085,
+      "translation_mae_cm": 1.2090393155813217
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1281,
+    "weight": 0.026020647037211277
+  },
+  {
+    "anchor_velocity_mse": 0.00021528276556637138,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2267019897699356,
+    "base_loss": 0.36964651942253113,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.077050067274285,
+      "base_norm": 0.6614302581676149,
+      "cosine": -0.01030038374006088,
+      "weighted_ratio": 0.08027934833120719
+    },
+    "epoch": 6,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6496104907737317,
+      "base_norm": 0.4217181973985498,
+      "cosine": -0.008487049366641405,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.10367924720048904,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.056238528341054916,
+      "scaled_geometry_mae": 0.09213298559188843,
+      "translation_mae_cm": 1.2203752994537354
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1407,
+    "weight": 0.025564713594949773
+  },
+  {
+    "anchor_velocity_mse": 0.00017261382890865207,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2680525481700897,
+    "base_loss": 0.3232516050338745,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.379323838137065,
+      "base_norm": 0.5852970946932818,
+      "cosine": 0.06860033370090872,
+      "weighted_ratio": 0.08831402875810808
+    },
+    "epoch": 6,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.7121791427639497,
+      "base_norm": 0.3719646874633549,
+      "cosine": 0.04050277112347376,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.13947170972824097,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.0413716658949852,
+      "scaled_geometry_mae": 0.09657695144414902,
+      "translation_mae_cm": 1.320163607597351
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1535,
+    "weight": 0.021724636060155303
+  },
+  {
+    "anchor_velocity_mse": 0.0002715808223001659,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2653926908969879,
+    "base_loss": 0.33062219619750977,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8538821212799481,
+      "base_norm": 0.6126943562104652,
+      "cosine": 0.07531154215850458,
+      "weighted_ratio": 0.07710576037392032
+    },
+    "epoch": 7,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4376324302375851,
+      "base_norm": 0.36635021358711284,
+      "cosine": 0.06277793482831862,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.12818379700183868,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.022802114486694336,
+      "scaled_geometry_mae": 0.08483507484197617,
+      "translation_mae_cm": 1.1444340646266937
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1536,
+    "weight": 0.025482884629040352
+  },
+  {
+    "anchor_velocity_mse": 0.0003106939257122576,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2661822736263275,
+    "base_loss": 0.34461742639541626,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.620280246160782,
+      "base_norm": 0.48443032533256447,
+      "cosine": 0.04967455166888111,
+      "weighted_ratio": 0.077714999477095
+    },
+    "epoch": 7,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 2.0315597298038024,
+      "base_norm": 0.29188919802732916,
+      "cosine": 0.034720359111368136,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16997748613357544,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.03470349684357643,
+      "scaled_geometry_mae": 0.08114185184240341,
+      "translation_mae_cm": 0.9465168416500092
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1537,
+    "weight": 0.014367738922227914
+  },
+  {
+    "anchor_velocity_mse": 0.0003322050906717777,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.28922364115715027,
+    "base_loss": 0.44116997718811035,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.4932812051712703,
+      "base_norm": 0.7132085222016435,
+      "cosine": -0.09169630122165649,
+      "weighted_ratio": 0.08475569668028937
+    },
+    "epoch": 7,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.8969556888719945,
+      "base_norm": 0.459908403445868,
+      "cosine": -0.03559394843452649,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.31030112504959106,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.013891380280256271,
+      "scaled_geometry_mae": 0.0859113410115242,
+      "translation_mae_cm": 1.106800064444542
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1663,
+    "weight": 0.024244551738546297
+  },
+  {
+    "anchor_velocity_mse": 0.000263512774836272,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2519189417362213,
+    "base_loss": 0.36435937881469727,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.571886554774139,
+      "base_norm": 0.610863115704396,
+      "cosine": -0.05791256345402184,
+      "weighted_ratio": 0.08679391561779838
+    },
+    "epoch": 7,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.1659629209227083,
+      "base_norm": 0.39327534873878556,
+      "cosine": -0.04479237661824235,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08588847517967224,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.035270705819129944,
+      "scaled_geometry_mae": 0.08017157018184662,
+      "translation_mae_cm": 1.0666867345571518
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1791,
+    "weight": 0.03372966169692251
+  },
+  {
+    "anchor_velocity_mse": 0.0002593350945971906,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24527888000011444,
+    "base_loss": 0.3684764802455902,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9741950048385586,
+      "base_norm": 0.6033853186512751,
+      "cosine": -0.001777076925913443,
+      "weighted_ratio": 0.08032832606609297
+    },
+    "epoch": 8,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4321667795931843,
+      "base_norm": 0.3516146833050205,
+      "cosine": -0.01577942385311784,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1649603694677353,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.06674353778362274,
+      "scaled_geometry_mae": 0.07456634938716888,
+      "translation_mae_cm": 0.9057985991239548
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1792,
+    "weight": 0.024551238606784247
+  },
+  {
+    "anchor_velocity_mse": 0.00020235826377756894,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.26209577918052673,
+    "base_loss": 0.4150558114051819,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.1438596469431053,
+      "base_norm": 0.676804071692186,
+      "cosine": 0.07368305663250892,
+      "weighted_ratio": 0.07928125458510599
+    },
+    "epoch": 8,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6380534044998816,
+      "base_norm": 0.4099823719398645,
+      "cosine": 0.05473067917852237,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.20244765281677246,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.019137926399707794,
+      "scaled_geometry_mae": 0.07413262128829956,
+      "translation_mae_cm": 0.9502305835485458
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1793,
+    "weight": 0.025028632815853602
+  },
+  {
+    "anchor_velocity_mse": 0.0002654005656950176,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2609727680683136,
+    "base_loss": 0.4020554721355438,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.5761693791366158,
+      "base_norm": 0.6871309373518225,
+      "cosine": 0.017901175823218315,
+      "weighted_ratio": 0.07289472603671132
+    },
+    "epoch": 8,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2390094625467292,
+      "base_norm": 0.39373801531036634,
+      "cosine": -0.021018865192183076,
+      "weighted_ratio": 0.09999999999999999
+    },
+    "task_loss": 0.06127317622303963,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.981249988079071,
+      "persistent_brier": 0.012341884896159172,
+      "scaled_geometry_mae": 0.07010051608085632,
+      "translation_mae_cm": 0.9548016637563705
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 1919,
+    "weight": 0.03177845102982953
+  },
+  {
+    "anchor_velocity_mse": 0.0003929430968128145,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23146739602088928,
+    "base_loss": 0.3418913185596466,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9537854718229983,
+      "base_norm": 0.6351098638396536,
+      "cosine": -0.025623975621677644,
+      "weighted_ratio": 0.07680811610292321
+    },
+    "epoch": 8,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4903339637687327,
+      "base_norm": 0.372102590847863,
+      "cosine": 0.018557553177746572,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.0887296199798584,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.03395380079746246,
+      "scaled_geometry_mae": 0.08285115659236908,
+      "translation_mae_cm": 1.052706241607666
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2047,
+    "weight": 0.024967732058316375
+  },
+  {
+    "anchor_velocity_mse": 0.00030991024686954916,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24224691092967987,
+    "base_loss": 0.3681420087814331,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.9337839199554656,
+      "base_norm": 0.6217899379350448,
+      "cosine": 0.07714823281658716,
+      "weighted_ratio": 0.08505694364181748
+    },
+    "epoch": 9,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 2.1295537961213733,
+      "base_norm": 0.38389632495165427,
+      "cosine": 0.0795850261186956,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16800780594348907,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.038240522146224976,
+      "scaled_geometry_mae": 0.08172521740198135,
+      "translation_mae_cm": 1.0230273008346558
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2048,
+    "weight": 0.018027078050381135
+  },
+  {
+    "anchor_velocity_mse": 0.00032980862306430936,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24144098162651062,
+    "base_loss": 0.4350621700286865,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6728795678889374,
+      "base_norm": 0.7058289352972051,
+      "cosine": -0.051730558381581665,
+      "weighted_ratio": 0.0836909008439215
+    },
+    "epoch": 9,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2321450576999513,
+      "base_norm": 0.4350857538892546,
+      "cosine": -0.04490421891141753,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17468808591365814,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.03724448382854462,
+      "scaled_geometry_mae": 0.07858535647392273,
+      "translation_mae_cm": 0.9989401698112488
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2049,
+    "weight": 0.0353112444975781
+  },
+  {
+    "anchor_velocity_mse": 0.0003972384729422629,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22086670994758606,
+    "base_loss": 0.34850576519966125,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9213501128183852,
+      "base_norm": 0.6703069708891783,
+      "cosine": -0.08768152751553966,
+      "weighted_ratio": 0.07939570339359564
+    },
+    "epoch": 9,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4890059661540755,
+      "base_norm": 0.41243989174177237,
+      "cosine": -0.029969576342096044,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.15039615333080292,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.06657271832227707,
+      "scaled_geometry_mae": 0.0784812793135643,
+      "translation_mae_cm": 1.0070143640041351
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2175,
+    "weight": 0.02769900867536853
+  },
+  {
+    "anchor_velocity_mse": 0.00023669304209761322,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24408850073814392,
+    "base_loss": 0.34870094060897827,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.7978809360506145,
+      "base_norm": 0.5822194198482514,
+      "cosine": -0.06439130377296642,
+      "weighted_ratio": 0.0787878259633564
+    },
+    "epoch": 9,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.34874117759103,
+      "base_norm": 0.3441228361868874,
+      "cosine": -0.06844054496413889,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.0992099940776825,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.036462318152189255,
+      "scaled_geometry_mae": 0.08794931322336197,
+      "translation_mae_cm": 1.1175340414047241
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2303,
+    "weight": 0.02551437161587377
+  },
+  {
+    "anchor_velocity_mse": 0.0002548810443840921,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2517261207103729,
+    "base_loss": 0.3308199644088745,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6031130100567788,
+      "base_norm": 0.5920121459214353,
+      "cosine": 0.006637022731726606,
+      "weighted_ratio": 0.07847455210797252
+    },
+    "epoch": 10,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.211093671018883,
+      "base_norm": 0.3509724752095813,
+      "cosine": -0.03499145734607444,
+      "weighted_ratio": 0.09999999999999999
+    },
+    "task_loss": 0.08943673968315125,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.03999818488955498,
+      "scaled_geometry_mae": 0.06941011548042297,
+      "translation_mae_cm": 0.8892720937728882
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2304,
+    "weight": 0.02897979599829888
+  },
+  {
+    "anchor_velocity_mse": 0.00013844284694641829,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22022339701652527,
+    "base_loss": 0.3833082318305969,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.880216462882969,
+      "base_norm": 0.7238529915405988,
+      "cosine": -0.03611745853646558,
+      "weighted_ratio": 0.07760572469570841
+    },
+    "epoch": 10,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4793289346295757,
+      "base_norm": 0.44197838762142594,
+      "cosine": -0.022048237500623874,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.07893326878547668,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.025487422943115234,
+      "scaled_geometry_mae": 0.08954741805791855,
+      "translation_mae_cm": 1.1650466918945312
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2305,
+    "weight": 0.029876951452456883
+  },
+  {
+    "anchor_velocity_mse": 0.0003437428385950625,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24544741213321686,
+    "base_loss": 0.4349611699581146,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8724983056421087,
+      "base_norm": 0.6400531216643838,
+      "cosine": 0.0727607896264349,
+      "weighted_ratio": 0.07688015846944671
+    },
+    "epoch": 10,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4376310205873344,
+      "base_norm": 0.37779507469841006,
+      "cosine": 0.048913793233502874,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.10129259526729584,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.030629459768533707,
+      "scaled_geometry_mae": 0.08605048060417175,
+      "translation_mae_cm": 1.0397551953792572
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2431,
+    "weight": 0.02627900130758618
+  },
+  {
+    "anchor_velocity_mse": 0.00040530654950998724,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2345592975616455,
+    "base_loss": 0.3949264883995056,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.220867811821642,
+      "base_norm": 0.7467940873246571,
+      "cosine": -0.01960360766805708,
+      "weighted_ratio": 0.07562801346731099
+    },
+    "epoch": 10,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.7317622669744268,
+      "base_norm": 0.4404018418672004,
+      "cosine": 0.006309717154790606,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1753816306591034,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.918749988079071,
+      "persistent_brier": 0.050703663378953934,
+      "scaled_geometry_mae": 0.0790601521730423,
+      "translation_mae_cm": 1.0491286218166351
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2559,
+    "weight": 0.02543084869475932
+  },
+  {
+    "anchor_velocity_mse": 0.0003145535010844469,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23409350216388702,
+    "base_loss": 0.4486902356147766,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.774640251023736,
+      "base_norm": 0.5812505824588605,
+      "cosine": 0.05271814091457076,
+      "weighted_ratio": 0.08160685728086675
+    },
+    "epoch": 11,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3791288460946094,
+      "base_norm": 0.36862481627099136,
+      "cosine": 0.06638061710612443,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.09235376119613647,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.04566792771220207,
+      "scaled_geometry_mae": 0.07431051135063171,
+      "translation_mae_cm": 0.903494656085968
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2560,
+    "weight": 0.02672881633321325
+  },
+  {
+    "anchor_velocity_mse": 0.00041941629024222493,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2651337683200836,
+    "base_loss": 0.31113332509994507,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.916691372200783,
+      "base_norm": 0.5822017855076617,
+      "cosine": -0.05294839932204962,
+      "weighted_ratio": 0.08201766967090424
+    },
+    "epoch": 11,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4898341130073494,
+      "base_norm": 0.3711647166607876,
+      "cosine": -0.013187929665049244,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.21819444000720978,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.925000011920929,
+      "persistent_brier": 0.08771694451570511,
+      "scaled_geometry_mae": 0.07837583124637604,
+      "translation_mae_cm": 0.9421103447675705
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2561,
+    "weight": 0.024913157338810152
+  },
+  {
+    "anchor_velocity_mse": 0.00025285512674599886,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2266424298286438,
+    "base_loss": 0.39440545439720154,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6151060263253874,
+      "base_norm": 0.6922018355355426,
+      "cosine": 0.13207636197693984,
+      "weighted_ratio": 0.08284401763831445
+    },
+    "epoch": 11,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2150866888069831,
+      "base_norm": 0.4314198511916262,
+      "cosine": 0.088688381060719,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.15499486029148102,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.02990625984966755,
+      "scaled_geometry_mae": 0.07970507442951202,
+      "translation_mae_cm": 0.9729518741369247
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2687,
+    "weight": 0.0355052734233481
+  },
+  {
+    "anchor_velocity_mse": 0.00035080022644251585,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24171265959739685,
+    "base_loss": 0.4250715970993042,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6034565216583687,
+      "base_norm": 0.7287230413694881,
+      "cosine": -0.022659384223206763,
+      "weighted_ratio": 0.08284815564491156
+    },
+    "epoch": 11,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.230696884078426,
+      "base_norm": 0.46338210592180173,
+      "cosine": -0.03775018411420757,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.09195952117443085,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.03883091360330582,
+      "scaled_geometry_mae": 0.06980584561824799,
+      "translation_mae_cm": 0.8959933370351791
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2815,
+    "weight": 0.03765200935474805
+  },
+  {
+    "anchor_velocity_mse": 0.00025348024792037904,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2555522918701172,
+    "base_loss": 0.4096415042877197,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6583648710590635,
+      "base_norm": 0.5839634512020274,
+      "cosine": 0.021380608308075203,
+      "weighted_ratio": 0.0785343404138706
+    },
+    "epoch": 12,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2723564755003531,
+      "base_norm": 0.3518633085378506,
+      "cosine": 0.0036277607786996185,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.12294328957796097,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.056337371468544006,
+      "scaled_geometry_mae": 0.07608228921890259,
+      "translation_mae_cm": 0.9854447096586227
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2816,
+    "weight": 0.02765445968273008
+  },
+  {
+    "anchor_velocity_mse": 0.00019669516768772155,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22138603031635284,
+    "base_loss": 0.3982260227203369,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.2361021392772893,
+      "base_norm": 0.7143037768191874,
+      "cosine": 0.047484294206871204,
+      "weighted_ratio": 0.07917746791844182
+    },
+    "epoch": 12,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.9579263977235715,
+      "base_norm": 0.4382907839195418,
+      "cosine": 0.060387146024487325,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.11047707498073578,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.030837425962090492,
+      "scaled_geometry_mae": 0.0827588215470314,
+      "translation_mae_cm": 1.086539849638939
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2817,
+    "weight": 0.045754118997148596
+  },
+  {
+    "anchor_velocity_mse": 0.0003045134653802961,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2534547448158264,
+    "base_loss": 0.35779717564582825,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.559985693719261,
+      "base_norm": 0.6974790016896596,
+      "cosine": -0.0109356869092122,
+      "weighted_ratio": 0.07820279320648364
+    },
+    "epoch": 12,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.1938015232651,
+      "base_norm": 0.41741198597095763,
+      "cosine": -0.002493741572325065,
+      "weighted_ratio": 0.10000000000000003
+    },
+    "task_loss": 0.07877010852098465,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.03297217935323715,
+      "scaled_geometry_mae": 0.08313634991645813,
+      "translation_mae_cm": 1.09146349132061
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 2943,
+    "weight": 0.034964939970030987
+  },
+  {
+    "anchor_velocity_mse": 0.0004408966051414609,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22734244167804718,
+    "base_loss": 0.3852508068084717,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.3822056732425323,
+      "base_norm": 0.7611826257064918,
+      "cosine": 0.0834808693386621,
+      "weighted_ratio": 0.07802776905858488
+    },
+    "epoch": 12,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.8512430680046656,
+      "base_norm": 0.4615537112877253,
+      "cosine": 0.06841053753635952,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.0847962349653244,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.0179840549826622,
+      "scaled_geometry_mae": 0.08155149221420288,
+      "translation_mae_cm": 1.0685807466506958
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3071,
+    "weight": 0.0249320966687105
+  },
+  {
+    "anchor_velocity_mse": 0.0006211604340933263,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2608351409435272,
+    "base_loss": 0.3732112646102905,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9590516768177981,
+      "base_norm": 0.8725208173962705,
+      "cosine": 0.07924006432891705,
+      "weighted_ratio": 0.08357877404734426
+    },
+    "epoch": 13,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4397754903458762,
+      "base_norm": 0.5359455608506862,
+      "cosine": 0.06352273216264324,
+      "weighted_ratio": 0.09999999999999999
+    },
+    "task_loss": 0.05933849513530731,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.022284019738435745,
+      "scaled_geometry_mae": 0.07909220457077026,
+      "translation_mae_cm": 0.9937511384487152
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3072,
+    "weight": 0.03722424533855181
+  },
+  {
+    "anchor_velocity_mse": 0.0003116321167908609,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2452043890953064,
+    "base_loss": 0.3771980106830597,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8226077299367909,
+      "base_norm": 0.6621353009304679,
+      "cosine": 0.0643355872262369,
+      "weighted_ratio": 0.08033593924887121
+    },
+    "epoch": 13,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3792822652046803,
+      "base_norm": 0.4025469701916627,
+      "cosine": 0.08549464522668485,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08120600134134293,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.040351010859012604,
+      "scaled_geometry_mae": 0.06799676269292831,
+      "translation_mae_cm": 0.9339241683483124
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3073,
+    "weight": 0.029185249484225496
+  },
+  {
+    "anchor_velocity_mse": 0.0004765995836351067,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23775336146354675,
+    "base_loss": 0.4308604300022125,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.2335552439076385,
+      "base_norm": 0.6948780674284254,
+      "cosine": -0.05011956591638631,
+      "weighted_ratio": 0.08349536263523734
+    },
+    "epoch": 13,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.9422160104768252,
+      "base_norm": 0.4431623281459235,
+      "cosine": -0.029120923229771882,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08793853223323822,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.022112231701612473,
+      "scaled_geometry_mae": 0.06732577085494995,
+      "translation_mae_cm": 0.8193232119083405
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3199,
+    "weight": 0.04703404773621425
+  },
+  {
+    "anchor_velocity_mse": 0.0004272873920854181,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.19402512907981873,
+    "base_loss": 0.37454211711883545,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.219967789974753,
+      "base_norm": 0.7457577013493436,
+      "cosine": 0.0009408513067058555,
+      "weighted_ratio": 0.08332671311187377
+    },
+    "epoch": 13,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6434234729958155,
+      "base_norm": 0.46002857658522084,
+      "cosine": -0.0030747287197056264,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.141311377286911,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.04286536946892738,
+      "scaled_geometry_mae": 0.0753418505191803,
+      "translation_mae_cm": 1.0299672931432724
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3327,
+    "weight": 0.02799208993568952
+  },
+  {
+    "anchor_velocity_mse": 0.0003125907387584448,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21574945747852325,
+    "base_loss": 0.4253561496734619,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.5243149797886368,
+      "base_norm": 0.754501700582035,
+      "cosine": -0.008701317745182692,
+      "weighted_ratio": 0.0787783659755091
+    },
+    "epoch": 14,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.182411131795843,
+      "base_norm": 0.46106375565370167,
+      "cosine": -0.018590750318883933,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.07208482921123505,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.02659020572900772,
+      "scaled_geometry_mae": 0.08972309529781342,
+      "translation_mae_cm": 1.242348998785019
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3328,
+    "weight": 0.03899352291731551
+  },
+  {
+    "anchor_velocity_mse": 0.00021448206098284572,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2519141435623169,
+    "base_loss": 0.36809253692626953,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0362722664699286,
+      "base_norm": 0.6103587890197193,
+      "cosine": -0.03452635418322806,
+      "weighted_ratio": 0.07659465646005645
+    },
+    "epoch": 14,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6711910667100325,
+      "base_norm": 0.3836842168035872,
+      "cosine": -0.05891860691923491,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.0850723385810852,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.03140025585889816,
+      "scaled_geometry_mae": 0.0700993537902832,
+      "translation_mae_cm": 0.8635734766721725
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3329,
+    "weight": 0.022958728325356715
+  },
+  {
+    "anchor_velocity_mse": 0.0003035247209481895,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2619173526763916,
+    "base_loss": 0.34714940190315247,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0711348142117973,
+      "base_norm": 0.6095260530713279,
+      "cosine": 0.08944385652656733,
+      "weighted_ratio": 0.07425990190120912
+    },
+    "epoch": 14,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6744684799430762,
+      "base_norm": 0.36594452386202125,
+      "cosine": 0.07482787715584233,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.10524050146341324,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.06009163334965706,
+      "scaled_geometry_mae": 0.07705362886190414,
+      "translation_mae_cm": 0.9706514328718185
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3455,
+    "weight": 0.02185436920702512
+  },
+  {
+    "anchor_velocity_mse": 0.00041115927160717547,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2712874412536621,
+    "base_loss": 0.3176994025707245,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.6316902644053903,
+      "base_norm": 0.6093553882279578,
+      "cosine": -0.006375283343965018,
+      "weighted_ratio": 0.08259461152918936
+    },
+    "epoch": 14,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 2.014051310979454,
+      "base_norm": 0.3851750320900036,
+      "cosine": 0.018930796089434213,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.15331818163394928,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.05303375422954559,
+      "scaled_geometry_mae": 0.08117542415857315,
+      "translation_mae_cm": 1.0539188235998154
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3583,
+    "weight": 0.019124390227311983
+  },
+  {
+    "anchor_velocity_mse": 0.0006459117284975946,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21108563244342804,
+    "base_loss": 0.37155860662460327,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.077034685744297,
+      "base_norm": 0.5720038482513224,
+      "cosine": 0.03590532830248583,
+      "weighted_ratio": 0.08051784436954493
+    },
+    "epoch": 15,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6253110881286603,
+      "base_norm": 0.36039921721993684,
+      "cosine": 0.007974700395956862,
+      "weighted_ratio": 0.09999999999999999
+    },
+    "task_loss": 0.05418647080659866,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.0017427596030756831,
+      "scaled_geometry_mae": 0.08506984263658524,
+      "translation_mae_cm": 1.1238299310207367
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3584,
+    "weight": 0.022174168370123582
+  },
+  {
+    "anchor_velocity_mse": 0.00016109607531689107,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2484886199235916,
+    "base_loss": 0.3797910809516907,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.5932411705873686,
+      "base_norm": 0.7151809897466097,
+      "cosine": 0.20706686703237245,
+      "weighted_ratio": 0.08122840847127863
+    },
+    "epoch": 15,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.986339407769701,
+      "base_norm": 0.44497381682464476,
+      "cosine": 0.1537070115207991,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.11740504950284958,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.0274658240377903,
+      "scaled_geometry_mae": 0.07107678055763245,
+      "translation_mae_cm": 0.9567992389202118
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3585,
+    "weight": 0.02240170109318174
+  },
+  {
+    "anchor_velocity_mse": 0.00046585340169258416,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2223258912563324,
+    "base_loss": 0.42457520961761475,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8551415727166962,
+      "base_norm": 0.6898783380255213,
+      "cosine": -0.03431756888630842,
+      "weighted_ratio": 0.07552007653314993
+    },
+    "epoch": 15,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4982087248067801,
+      "base_norm": 0.4207558799826909,
+      "cosine": -0.023323862336999228,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1596231311559677,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.04350872337818146,
+      "scaled_geometry_mae": 0.08868976682424545,
+      "translation_mae_cm": 1.1088033765554428
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3711,
+    "weight": 0.02808392936284326
+  },
+  {
+    "anchor_velocity_mse": 0.0005068822065368295,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2515548765659332,
+    "base_loss": 0.40528398752212524,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8042730871211115,
+      "base_norm": 0.7709441019493799,
+      "cosine": -0.03802362927536211,
+      "weighted_ratio": 0.0863413864090377
+    },
+    "epoch": 15,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3395147336695608,
+      "base_norm": 0.49418223812707557,
+      "cosine": -0.014537184092926354,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08656282722949982,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.043981749564409256,
+      "scaled_geometry_mae": 0.07813872396945953,
+      "translation_mae_cm": 0.9365125745534897
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3839,
+    "weight": 0.036892631764734535
+  },
+  {
+    "anchor_velocity_mse": 0.0005511349299922585,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.24183915555477142,
+    "base_loss": 0.3578251600265503,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.645470430306093,
+      "base_norm": 0.688106875895543,
+      "cosine": -0.011644706372560478,
+      "weighted_ratio": 0.07525281368672447
+    },
+    "epoch": 16,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2766699924292875,
+      "base_norm": 0.40176047480493415,
+      "cosine": -0.03814153884014998,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.1227051392197609,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.918749988079071,
+      "persistent_brier": 0.05627856403589249,
+      "scaled_geometry_mae": 0.075581394135952,
+      "translation_mae_cm": 0.9896902740001678
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3840,
+    "weight": 0.0314694069091772
+  },
+  {
+    "anchor_velocity_mse": 0.00028582740924321115,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21799635887145996,
+    "base_loss": 0.37170106172561646,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0010111160236455,
+      "base_norm": 0.5753359145124638,
+      "cosine": -0.023532980003289333,
+      "weighted_ratio": 0.0808136001146119
+    },
+    "epoch": 16,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.557771241034813,
+      "base_norm": 0.3619596169587561,
+      "cosine": -0.027143902754369616,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.05101358890533447,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.022178620100021362,
+      "scaled_geometry_mae": 0.06681551039218903,
+      "translation_mae_cm": 0.861668735742569
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3841,
+    "weight": 0.02323573625087017
+  },
+  {
+    "anchor_velocity_mse": 0.0002988260821439326,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.27930596470832825,
+    "base_loss": 0.3425860106945038,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.020252917857518,
+      "base_norm": 0.6279355252055382,
+      "cosine": -0.02647668351797003,
+      "weighted_ratio": 0.07826500150575874
+    },
+    "epoch": 16,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6085875723647465,
+      "base_norm": 0.3913106051479707,
+      "cosine": -0.02422780986304134,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.14629198610782623,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.05297641456127167,
+      "scaled_geometry_mae": 0.06797776371240616,
+      "translation_mae_cm": 0.8849085867404938
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 3967,
+    "weight": 0.024326347652475912
+  },
+  {
+    "anchor_velocity_mse": 0.00032137532252818346,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22169354557991028,
+    "base_loss": 0.4067835211753845,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.4776782306247627,
+      "base_norm": 0.66543885256337,
+      "cosine": -0.028590183908111633,
+      "weighted_ratio": 0.08204831536283194
+    },
+    "epoch": 16,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.141132085251037,
+      "base_norm": 0.42163229071236674,
+      "cosine": -0.03138897143259544,
+      "weighted_ratio": 0.10000000000000003
+    },
+    "task_loss": 0.10619284212589264,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.030729107558727264,
+      "scaled_geometry_mae": 0.06166917830705643,
+      "translation_mae_cm": 0.8304184675216675
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4095,
+    "weight": 0.03694859658771335
+  },
+  {
+    "anchor_velocity_mse": 0.0005188363138586283,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23153698444366455,
+    "base_loss": 0.4266752302646637,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9360596009451427,
+      "base_norm": 0.7341997465055813,
+      "cosine": 0.08973330613381396,
+      "weighted_ratio": 0.07970877844822452
+    },
+    "epoch": 17,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.5060875864434116,
+      "base_norm": 0.4552520288697669,
+      "cosine": 0.07889050000105692,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.09943588823080063,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.981249988079071,
+      "persistent_brier": 0.0010059095220640302,
+      "scaled_geometry_mae": 0.07460090517997742,
+      "translation_mae_cm": 0.9527376294136047
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4096,
+    "weight": 0.03022746040586081
+  },
+  {
+    "anchor_velocity_mse": 0.00032041946542449296,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2622523307800293,
+    "base_loss": 0.36776530742645264,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.6980095430337376,
+      "base_norm": 0.5932257747357808,
+      "cosine": -0.1497125063305241,
+      "weighted_ratio": 0.07952500272400445
+    },
+    "epoch": 17,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.33709876022561,
+      "base_norm": 0.37148994578006256,
+      "cosine": -0.12568535867010652,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16365811228752136,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.0949278473854065,
+      "scaled_geometry_mae": 0.07638203352689743,
+      "translation_mae_cm": 0.854254812002182
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4097,
+    "weight": 0.027783283989985957
+  },
+  {
+    "anchor_velocity_mse": 0.00018002474098466337,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21478769183158875,
+    "base_loss": 0.3758479654788971,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.167688080086438,
+      "base_norm": 0.6786432685325406,
+      "cosine": -0.03239429410787196,
+      "weighted_ratio": 0.07611910679210246
+    },
+    "epoch": 17,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6913515571050508,
+      "base_norm": 0.4030624378066474,
+      "cosine": -0.01821149503013112,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.04320115968585014,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.987500011920929,
+      "persistent_brier": 0.000446342455688864,
+      "scaled_geometry_mae": 0.07633231580257416,
+      "translation_mae_cm": 0.9855549037456512
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4223,
+    "weight": 0.023830790004210404
+  },
+  {
+    "anchor_velocity_mse": 0.0002073522045975551,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.23026862740516663,
+    "base_loss": 0.3561304807662964,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8452724055134289,
+      "base_norm": 0.7141066956981158,
+      "cosine": -0.10938159162430816,
+      "weighted_ratio": 0.07895321677271526
+    },
+    "epoch": 17,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3986909519444275,
+      "base_norm": 0.4273603362886826,
+      "cosine": -0.07410652686948267,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17607325315475464,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9375,
+      "persistent_brier": 0.07325077056884766,
+      "scaled_geometry_mae": 0.07289215922355652,
+      "translation_mae_cm": 0.9032728523015976
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4351,
+    "weight": 0.030554307632760208
+  },
+  {
+    "anchor_velocity_mse": 0.00027257128385826945,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.28152912855148315,
+    "base_loss": 0.37644433975219727,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.006574315747897,
+      "base_norm": 0.5856210744312994,
+      "cosine": 0.04493251395532591,
+      "weighted_ratio": 0.07620494959085573
+    },
+    "epoch": 18,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.567164363671287,
+      "base_norm": 0.34854525580594203,
+      "cosine": -0.009068895481623157,
+      "weighted_ratio": 0.09999999999999999
+    },
+    "task_loss": 0.08148220181465149,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.96875,
+      "persistent_brier": 0.03232533857226372,
+      "scaled_geometry_mae": 0.07742501050233841,
+      "translation_mae_cm": 1.0173764824867249
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4352,
+    "weight": 0.02224050417975491
+  },
+  {
+    "anchor_velocity_mse": 0.0004841958580072969,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.22925728559494019,
+    "base_loss": 0.3099079430103302,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.245178556238869,
+      "base_norm": 0.6443232345138291,
+      "cosine": 0.04749910521776708,
+      "weighted_ratio": 0.0795670284824514
+    },
+    "epoch": 18,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 0.9903262244369252,
+      "base_norm": 0.40774024381724494,
+      "cosine": 0.04022500973503009,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.1995592564344406,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.034720733761787415,
+      "scaled_geometry_mae": 0.069048210978508,
+      "translation_mae_cm": 0.8630029857158661
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4353,
+    "weight": 0.04117231612735247
+  },
+  {
+    "anchor_velocity_mse": 0.0002452324260957539,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2809886038303375,
+    "base_loss": 0.306244432926178,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0477167393476305,
+      "base_norm": 0.6275506425460505,
+      "cosine": -0.07257889060429729,
+      "weighted_ratio": 0.08154957309726907
+    },
+    "epoch": 18,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.5415037515837744,
+      "base_norm": 0.3852522430577415,
+      "cosine": -0.07910528323726357,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.2776258885860443,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.056647129356861115,
+      "scaled_geometry_mae": 0.07760713249444962,
+      "translation_mae_cm": 1.0402708500623703
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4479,
+    "weight": 0.024991975703070785
+  },
+  {
+    "anchor_velocity_mse": 0.0003388920449651778,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2706311345100403,
+    "base_loss": 0.4211394190788269,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8076117137824,
+      "base_norm": 0.5267809655204078,
+      "cosine": -0.0009410727741777394,
+      "weighted_ratio": 0.08261087551768093
+    },
+    "epoch": 18,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3724297863731207,
+      "base_norm": 0.33040931834595905,
+      "cosine": 0.016858918497673698,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.10084713995456696,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9625000357627869,
+      "persistent_brier": 0.033821891993284225,
+      "scaled_geometry_mae": 0.07203158736228943,
+      "translation_mae_cm": 0.9189759194850922
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4607,
+    "weight": 0.024074770281627442
+  },
+  {
+    "anchor_velocity_mse": 0.00042708648834377527,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2065366804599762,
+    "base_loss": 0.36087900400161743,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.554250377756226,
+      "base_norm": 0.5317080990971386,
+      "cosine": -0.10134724194874647,
+      "weighted_ratio": 0.0771226595290389
+    },
+    "epoch": 19,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2194167538547287,
+      "base_norm": 0.321726214640476,
+      "cosine": -0.044814268181341765,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17394286394119263,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9312500357627869,
+      "persistent_brier": 0.11419804394245148,
+      "scaled_geometry_mae": 0.08511281758546829,
+      "translation_mae_cm": 1.0845022648572922
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4608,
+    "weight": 0.02638361443070708
+  },
+  {
+    "anchor_velocity_mse": 0.00048441835679113865,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.26646777987480164,
+    "base_loss": 0.42689406871795654,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.3216269523617736,
+      "base_norm": 0.6315180643673859,
+      "cosine": -0.07368719156513928,
+      "weighted_ratio": 0.07318181799953229
+    },
+    "epoch": 19,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.8353534175209445,
+      "base_norm": 0.3653559966742568,
+      "cosine": -0.03288357930708545,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.12235933542251587,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.956250011920929,
+      "persistent_brier": 0.06801870465278625,
+      "scaled_geometry_mae": 0.06389523297548294,
+      "translation_mae_cm": 0.7790344953536987
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4609,
+    "weight": 0.019906574569586267
+  },
+  {
+    "anchor_velocity_mse": 0.00023029731528367847,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21083950996398926,
+    "base_loss": 0.37093064188957214,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.7053818754401349,
+      "base_norm": 0.623925764054307,
+      "cosine": 0.16627552294785644,
+      "weighted_ratio": 0.07454079761707229
+    },
+    "epoch": 19,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.3458271827596577,
+      "base_norm": 0.36702412156238384,
+      "cosine": 0.10643127836031092,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.13687598705291748,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 1.0,
+      "persistent_brier": 0.005986645817756653,
+      "scaled_geometry_mae": 0.08485628664493561,
+      "translation_mae_cm": 1.0496596992015839
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4735,
+    "weight": 0.02727126679146057
+  },
+  {
+    "anchor_velocity_mse": 0.00041637211688794196,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2182144671678543,
+    "base_loss": 0.37208741903305054,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.5570348912802772,
+      "base_norm": 0.8679428934525939,
+      "cosine": -0.07366689214097753,
+      "weighted_ratio": 0.0856369158790228
+    },
+    "epoch": 19,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.2398241220614015,
+      "base_norm": 0.5918530730200993,
+      "cosine": -0.05302446335670683,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08072710782289505,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.949999988079071,
+      "persistent_brier": 0.046635907143354416,
+      "scaled_geometry_mae": 0.06972073018550873,
+      "translation_mae_cm": 0.897630900144577
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4863,
+    "weight": 0.047736857388776324
+  },
+  {
+    "anchor_velocity_mse": 0.0002793172898236662,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.20690351724624634,
+    "base_loss": 0.37144166231155396,
+    "batch": 0,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.0781858048112176,
+      "base_norm": 0.6563747151261051,
+      "cosine": -0.02605707572628066,
+      "weighted_ratio": 0.08252387436350421
+    },
+    "epoch": 20,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.6057989147610692,
+      "base_norm": 0.4185412220962819,
+      "cosine": -0.023833324975692655,
+      "weighted_ratio": 0.10000000000000002
+    },
+    "task_loss": 0.06383215636014938,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.981249988079071,
+      "persistent_brier": 0.0029192836955189705,
+      "scaled_geometry_mae": 0.07035291194915771,
+      "translation_mae_cm": 0.9427894651889801
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4864,
+    "weight": 0.02606436075207821
+  },
+  {
+    "anchor_velocity_mse": 0.0005337254842743278,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.2336549460887909,
+    "base_loss": 0.4017227292060852,
+    "batch": 1,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 2.318464988610323,
+      "base_norm": 0.5893894239503276,
+      "cosine": 0.007972070770410851,
+      "weighted_ratio": 0.07580221002684154
+    },
+    "epoch": 20,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.864130494379697,
+      "base_norm": 0.35921955893393515,
+      "cosine": -0.005534846205258793,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.17211315035820007,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9437500238418579,
+      "persistent_brier": 0.06319119036197662,
+      "scaled_geometry_mae": 0.08595389127731323,
+      "translation_mae_cm": 1.0537155717611313
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4865,
+    "weight": 0.01927008651041182
+  },
+  {
+    "anchor_velocity_mse": 0.00026230691582895815,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.20105969905853271,
+    "base_loss": 0.3608264923095703,
+    "batch": 127,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.8612554321824653,
+      "base_norm": 0.6404121091709855,
+      "cosine": 0.06364231467506143,
+      "weighted_ratio": 0.07772248190989887
+    },
+    "epoch": 20,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.4505428218944154,
+      "base_norm": 0.3879098178690531,
+      "cosine": 0.03923672260206002,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.16003312170505524,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.9750000238418579,
+      "persistent_brier": 0.014745843596756458,
+      "scaled_geometry_mae": 0.08182848244905472,
+      "translation_mae_cm": 1.0669581592082977
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 4991,
+    "weight": 0.026742389953192915
+  },
+  {
+    "anchor_velocity_mse": 0.00037657906068488955,
+    "anchor_weight": 1.0,
+    "auxiliary_loss": 0.21692129969596863,
+    "base_loss": 0.383247047662735,
+    "batch": 255,
+    "body_lr": 1e-06,
+    "cap": 0.1,
+    "encoder": {
+      "auxiliary_norm": 1.9941137239171678,
+      "base_norm": 0.5738831921480684,
+      "cosine": -0.07083945997814352,
+      "weighted_ratio": 0.08010938915871944
+    },
+    "epoch": 20,
+    "head_lr": 0.001,
+    "measurement": "raw_gradients_before_clipping_not_Adam_displacement",
+    "projector": {
+      "auxiliary_norm": 1.615186328473172,
+      "base_norm": 0.3723742427658162,
+      "cosine": -0.05267222588701589,
+      "weighted_ratio": 0.1
+    },
+    "task_loss": 0.08786500990390778,
+    "task_metrics": {
+      "active_binary_targets": 5,
+      "binary_accuracy": 0.981249988079071,
+      "persistent_brier": 0.007290555629879236,
+      "scaled_geometry_mae": 0.0719260722398758,
+      "translation_mae_cm": 0.9384428709745407
+    },
+    "trainable_parameters": 8509792,
+    "updates_completed": 5119,
+    "weight": 0.02305456876407689
+  }
+]

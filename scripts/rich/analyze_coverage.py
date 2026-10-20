@@ -1,5 +1,6 @@
 """Independently validate duration-study receipts and full numeric/gradient evidence."""
 from pathlib import Path
+import argparse
 import json
 import sys
 import xml.etree.ElementTree as ET
@@ -18,6 +19,8 @@ def paired(a,b):
 
 def main():
     import modal
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--fit-only',action='store_true')
+    args=parser.parse_args()
     evidence=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     ev=evidence/'coverage_duration';bulk=ROOT.parent/'artifacts/coverage_duration'/RUN_ID
     volume=modal.Volume.from_name('lewam-rich-supervision-storage')
@@ -31,6 +34,14 @@ def main():
             assert file_sha256(evidence/snapshot/'source'/name)==digest
     repeat=json.loads((ev/'summary_repeatability.json').read_text());assert repeat['status']=='passed'
     registry=json.loads((ev/'checkpoints.json').read_text());assert set(registry['candidates'])=={'e5','e10','e20'}
+    source_config=json.loads(b''.join(volume.read_file('/checkpoints/p_tc_seed42-20261019-v1/lewam_config.json')))
+    from lewam.rich_supervision.matched import checkpoint_spec
+    config_policies=[checkpoint_spec('frozen')[0],*[entry['policy'] for entry in registry['candidates'].values()]]
+    config_checks={}
+    for policy in config_policies:
+        raw=b''.join(volume.read_file(f'/checkpoints/{policy}/lewam_config.json'))
+        assert json.loads(raw)==source_config
+        config_checks[policy]={'semantic_identity_to_source':True,'sha256':__import__('hashlib').sha256(raw).hexdigest()}
     manifest=json.loads((ev/'labels/manifest.json').read_text())
     remote_root=f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration'
     new_labels=np.load(retrieve(f'{remote_root}/labels/task_targets.npz',bulk/'task_targets.npz',manifest['label_sha256']))
@@ -74,6 +85,15 @@ def main():
             item=row[group];assert item['weighted_ratio']<=.100001
             expected=row['weight']*item['auxiliary_norm']/item['base_norm'] if item['base_norm'] else 0.
             assert abs(expected-item['weighted_ratio'])<1e-8
+    fit_verification={'status':'passed','snapshots':{key:{'epoch':entry['epoch'],
+        'policy_updates':entry['policy_updates'],'sha256':entry['sha256']} for key,entry in registry['candidates'].items()},
+        'full_gradient_updates_verified':len(updates),'active_policy_updates_verified':4864,
+        'source_model_configuration_and_action_normalization_checks':config_checks,
+        'shared_old_label_checks':shared_label_checks,'source_hashes_verified':True,
+        'checkpoint_bytes_read_back_and_verified':True,'test_evaluated':False}
+    atomic_json(ev/'fit_verification.json',fit_verification)
+    if args.fit_only:
+        print(json.dumps(fit_verification));return
     initial=json.loads((ev/'training/task/initial_validation.json').read_text())
     arms=('frozen','e5','e10','e20');outcomes={};traces={};videos={}
     for arm in arms:
@@ -113,13 +133,33 @@ def main():
         tests[name]={key:sum(int(s.attrib[key]) for s in suites) for key in ('tests','failures','errors','skipped')}
         assert tests[name]['failures']==tests[name]['errors']==tests[name]['skipped']==0
     costs=[json.loads(path.read_text()) for path in sorted(ev.glob('compute_*.json'))]
+    # Preserve the original controller receipt, then reconcile CPU/RAM consistently
+    # with the retained 8-CPU/96-GiB proxy: .0000131/core + .00000222/GiB/s.
+    controller=json.loads((ev/'compute_controller.json').read_text())
+    cpu_rate=.0000131;ram_rate=.00000222
+    controller_corrected=controller['seconds']*(cpu_rate+2*ram_rate)
+    from datetime import datetime
+    calls=json.loads((ev/'controller_calls.json').read_text())
+    gate_window=(datetime.fromisoformat(calls[1]['created_at'])-datetime.fromisoformat(calls[0]['created_at'])).total_seconds()
+    gate_proxy_upper_bound=gate_window*(2*cpu_rate+4*ram_rate)
+    total_proxy=sum(row['estimated_usd'] for row in costs)-controller['estimated_usd']+controller_corrected+gate_proxy_upper_bound
+    cost_ledger={'kind':'requested_function_resource_proxy_not_invoice',
+        'original_receipts':costs,'controller_original_estimate_usd':controller['estimated_usd'],
+        'controller_cpu_ram_reconciled_usd':controller_corrected,
+        'cpu_equality_gate_call_window_upper_bound_seconds':gate_window,
+        'cpu_equality_gate_proxy_upper_bound_usd':gate_proxy_upper_bound,
+        'total_proxy_including_cpu_gate_upper_bound_usd':total_proxy,
+        'exclusions':'Build/startup/storage/egress; CPU gate actual billed duration unavailable; call-window upper bound used'}
+    atomic_json(ev/'resource_cost_ledger.json',cost_ledger)
     comparison={'status':'passed','run_id':RUN_ID,'protocol':'controlled_episode_noise_v1',
         'arms':list(arms),'flow_seeds':list(FLOW_SEEDS),'episode_ids':ids,'results':results,
         'paired_vs_frozen':pairs,'duration_e20_vs_e5':duration,'trace_summaries':traces,
         'repeatability':repeat,'task_labels':manifest,'initial_validation':initial,'history':history,
         'checkpoint_registry':registry,'canonical_tests':tests,'full_gradient_updates_verified':len(updates),
         'shared_old_label_checks':shared_label_checks,
-        'requested_function_resource_proxy_usd_not_invoice':sum(r['estimated_usd'] for r in costs),
+        'source_model_configuration_and_action_normalization_checks':config_checks,
+        'requested_function_resource_proxy_usd_not_invoice':total_proxy,
+        'resource_cost_ledger':cost_ledger,
         'rollouts':270,'unique_starts':30,'training_seeds':[7],'test_evaluated':False,
         'pretraining_overlap':True,'historical_native_discrepancy_resolved':False,
         'repeated_seed_outcomes_not_independent_training_replications':True,

@@ -1,0 +1,300 @@
+{
+  "candidates": {
+    "e10": {
+      "checkpoint_manifest": {
+        "coverage_full.pt": {
+          "bytes": 132383234,
+          "sha256": "3c0be602fd4a080c9ad430d78592571dfb98e0a20007e46b23159f2f82e834bf"
+        },
+        "grounding_final.pt": {
+          "bytes": 104075,
+          "sha256": "3a1d7790cd4fbae6aa35fbc1c385947d4ee2ff41cc696a72e87602c678ea90ac"
+        },
+        "lewam_best.pt": {
+          "bytes": 63625531,
+          "sha256": "9090a60d63b4a9047a5a20b4f8baab7adac352e0c35229e920c0111a3f042f05"
+        },
+        "task_head_final.pt": {
+          "bytes": 111755,
+          "sha256": "1b6bf0a10dabd3da5ee356c1d85db884f782201dbfc2d51bd485c94b7bd524b1"
+        }
+      },
+      "epoch": 10,
+      "forbidden_state_changes": [],
+      "head_updates": 2560,
+      "maximum_capped_ratios": {
+        "encoder": 0.10000000000000003,
+        "projector": 0.10000000000000003
+      },
+      "policy": "coverage_e10_coverage-duration-20261020-v1",
+      "policy_updates": 2304,
+      "sha256": "9090a60d63b4a9047a5a20b4f8baab7adac352e0c35229e920c0111a3f042f05",
+      "state_sha256": "5c6a9dea3e5ae621f77d966ac679ab9d01f87c77307f833b1f4660e1c3d958a8",
+      "strict_native_reload": "passed",
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.2779181092046201,
+        "anchor_velocity_mse": 0.00036180344613967463,
+        "binary_confusion_tp_tn_fp_fn": [
+          [
+            249,
+            618,
+            2,
+            1
+          ],
+          [
+            187,
+            653,
+            26,
+            4
+          ],
+          [
+            511,
+            342,
+            15,
+            2
+          ],
+          [
+            64,
+            664,
+            133,
+            9
+          ],
+          [
+            53,
+            685,
+            117,
+            15
+          ]
+        ],
+        "binary_threshold_logit": 0.0,
+        "box_examples": 299,
+        "box_iou": 0.747891424890346,
+        "box_loss": 0.26484684641145945,
+        "decoded_action_drift": {
+          "histories": 16,
+          "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+          "normalized_rms": 0.011727391742169857,
+          "raw_action_rms_per_dimension": [
+            0.0037292465567588806,
+            0.0034307551104575396,
+            0.003825567429885268,
+            0.0006567626842297614,
+            0.0011441494571045041,
+            0.001482127932831645,
+            0.0003378127876203507
+          ],
+          "valid_actions": 160
+        },
+        "task_examples": 870,
+        "task_loss": 0.4895715008521902,
+        "task_metrics": {
+          "active_binary_targets": 5.0,
+          "binary_accuracy": 0.925517252395893,
+          "persistent_brier": 0.09394713309647024,
+          "scaled_geometry_mae": 0.09056060016155243,
+          "translation_mae_cm": 1.1149541898362938
+        },
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    "e20": {
+      "checkpoint_manifest": {
+        "coverage_full.pt": {
+          "bytes": 132401154,
+          "sha256": "e989403d5a501aa359b29522effc31181ec25b569403c7e88cf96233f21cb1e4"
+        },
+        "grounding_final.pt": {
+          "bytes": 104075,
+          "sha256": "89859e4e54d5a9c381c5f14ca69db9826f184c4ab32b34ebe4c210e7e08d657a"
+        },
+        "lewam_best.pt": {
+          "bytes": 63625531,
+          "sha256": "bbb74eefb83300a61891db38649bf4bf228d0a15d2745ea00e2691539ec8d71e"
+        },
+        "task_head_final.pt": {
+          "bytes": 111755,
+          "sha256": "c08c78edf068ccbbd20e889054e0ea5667a90519c8c1beb9394e1bcdc75d8d22"
+        }
+      },
+      "epoch": 20,
+      "forbidden_state_changes": [],
+      "head_updates": 5120,
+      "maximum_capped_ratios": {
+        "encoder": 0.10000000000000003,
+        "projector": 0.10000000000000003
+      },
+      "policy": "coverage_e20_coverage-duration-20261020-v1",
+      "policy_updates": 4864,
+      "sha256": "bbb74eefb83300a61891db38649bf4bf228d0a15d2745ea00e2691539ec8d71e",
+      "state_sha256": "c01ffcb48019ccf4433168a8997627a70e04503824a79f2fc06596905e00dcd4",
+      "strict_native_reload": "passed",
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.2780538215301931,
+        "anchor_velocity_mse": 0.00037566054379567504,
+        "binary_confusion_tp_tn_fp_fn": [
+          [
+            249,
+            618,
+            2,
+            1
+          ],
+          [
+            182,
+            659,
+            20,
+            9
+          ],
+          [
+            508,
+            342,
+            15,
+            5
+          ],
+          [
+            52,
+            688,
+            109,
+            21
+          ],
+          [
+            44,
+            723,
+            79,
+            24
+          ]
+        ],
+        "binary_threshold_logit": 0.0,
+        "box_examples": 299,
+        "box_iou": 0.7526339806840572,
+        "box_loss": 0.2597066221328882,
+        "decoded_action_drift": {
+          "histories": 16,
+          "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+          "normalized_rms": 0.01248108223080635,
+          "raw_action_rms_per_dimension": [
+            0.0036285691894590855,
+            0.0043114866130054,
+            0.004515055567026138,
+            0.0006739597301930189,
+            0.001272976747713983,
+            0.0014603667659685016,
+            0.0005310491542331874
+          ],
+          "valid_actions": 160
+        },
+        "task_examples": 870,
+        "task_loss": 0.6285683373610179,
+        "task_metrics": {
+          "active_binary_targets": 5.0,
+          "binary_accuracy": 0.934482780407215,
+          "persistent_brier": 0.08393318954555468,
+          "scaled_geometry_mae": 0.08467990973557549,
+          "translation_mae_cm": 1.0272945509902363
+        },
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    },
+    "e5": {
+      "checkpoint_manifest": {
+        "coverage_full.pt": {
+          "bytes": 132374210,
+          "sha256": "7ac8a18787158e2a75c0aa89e7e9dc9c15ec8fbd893715cc528f28926a838d88"
+        },
+        "grounding_final.pt": {
+          "bytes": 104075,
+          "sha256": "10858e5d425a00fdb187c931370efd82b514ec60763b4770cc47f49aa9de66b0"
+        },
+        "lewam_best.pt": {
+          "bytes": 63625531,
+          "sha256": "c226101733aa80db8cc53c907a7050d1df49eacab4ca5936671250a74703815a"
+        },
+        "task_head_final.pt": {
+          "bytes": 111755,
+          "sha256": "084297292359bc7b86a9c638ade4988a80ed4b5c666bee2114041a6661de7129"
+        }
+      },
+      "epoch": 5,
+      "forbidden_state_changes": [],
+      "head_updates": 1280,
+      "maximum_capped_ratios": {
+        "encoder": 0.10000000000000003,
+        "projector": 0.10000000000000003
+      },
+      "policy": "coverage_e5_coverage-duration-20261020-v1",
+      "policy_updates": 1024,
+      "sha256": "c226101733aa80db8cc53c907a7050d1df49eacab4ca5936671250a74703815a",
+      "state_sha256": "815d181d20ac0098aa7684a215f23194c8fd3fa7af64d89746226f89ceb89060",
+      "strict_native_reload": "passed",
+      "validation": {
+        "action_examples": 2048,
+        "action_loss": 0.2779424828477204,
+        "anchor_velocity_mse": 0.00022990856450633146,
+        "binary_confusion_tp_tn_fp_fn": [
+          [
+            249,
+            616,
+            4,
+            1
+          ],
+          [
+            182,
+            663,
+            16,
+            9
+          ],
+          [
+            509,
+            342,
+            15,
+            4
+          ],
+          [
+            67,
+            624,
+            173,
+            6
+          ],
+          [
+            60,
+            656,
+            146,
+            8
+          ]
+        ],
+        "binary_threshold_logit": 0.0,
+        "box_examples": 299,
+        "box_iou": 0.731720272513935,
+        "box_loss": 0.2790725946825085,
+        "decoded_action_drift": {
+          "histories": 16,
+          "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+          "normalized_rms": 0.008755679242312908,
+          "raw_action_rms_per_dimension": [
+            0.002581800799816847,
+            0.0029195474926382303,
+            0.003431159071624279,
+            0.000495942251291126,
+            0.0008652802207507193,
+            0.0008566052420064807,
+            0.0002838632499333471
+          ],
+          "valid_actions": 160
+        },
+        "task_examples": 870,
+        "task_loss": 0.37763383361114855,
+        "task_metrics": {
+          "active_binary_targets": 5.0,
+          "binary_accuracy": 0.9121839232828425,
+          "persistent_brier": 0.11248931997808917,
+          "scaled_geometry_mae": 0.09512404215404358,
+          "translation_mae_cm": 1.096662219057138
+        },
+        "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+      }
+    }
+  },
+  "run_id": "coverage-duration-20261020-v1",
+  "source_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0"
+}

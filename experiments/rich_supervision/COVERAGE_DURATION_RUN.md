@@ -43,6 +43,9 @@ not a relaunch of completed pilots or the final four-arm study.
    1e-6 and head LR 1e-3 after the head warmup, with no horizon-dependent decay:
    the short snapshot is the exact prefix of the longer trajectory. This tests
    duration for this constrained recipe, not unrestricted full-policy capacity.
+   Here an epoch is a fixed 256-minibatch block, not a full pass over every row.
+   Twenty blocks present 327,680 action examples and 163,840 task-label examples;
+   repeated presentations are not new independent frames or demonstrations.
    Evaluate each snapshot at both declared flow seeds on the same thirty starts:
    180 trained-policy rollouts plus 90 frozen/reference rollouts = 270 total.
    Primary duration comparison is epoch 20 versus epoch 5; epoch 10 is diagnostic.
