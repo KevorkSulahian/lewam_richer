@@ -67,3 +67,15 @@ staged invocation with its original evaluation/analysis caps and unchanged evalu
 The maximum function-resource proxy for the original 20-minute cap, 10-minute repair,
 and remaining 20-minute cap is $2.580, within the $3 reservation (same exclusions).
 The repair and original source snapshots, receipts and costs remain distinct.
+
+The first analysis-only repair was deliberately cancelled after finding a second
+reader bottleneck: accessing `NPZ['post_states']` inside the timestep loop repeatedly
+decompressed the entire member. No rollout occurred in this call. Version 2 loads
+the post-state array once before iteration, retains all earlier partial evidence,
+and uses fresh `recovered_stages_v2_*` output directories. Its one analysis call
+retains the 10-minute cap and 240-second child caps; only afterward may the unstarted
+staged evaluation proceed. No automatic retry or completed evaluation rerun. The
+new absolute function-proxy envelope, including both 10-minute repair caps plus
+the two 20-minute evaluation caps, is $3.096; **actual used time** from the original
+ordinary call and cancelled repair plus the two remaining caps stays below the
+original $3 reservation. Record the cancelled-call wall-time proxy separately.

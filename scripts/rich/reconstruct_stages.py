@@ -35,6 +35,8 @@ def main():
     names = ['frame_grasp', 'tool_grasp', 'assembled', 'tool_hanging']
     with np.load(trace_path) as trace:
         masks = trace['execution_masks']
+        # NPZ members are decompressed on every __getitem__, so materialize once.
+        post_states = trace['post_states']
         phases = np.zeros((*masks.shape, len(names)), bool)
         image_matches = []
         records = []
@@ -45,7 +47,7 @@ def main():
             image_matches.append(array_sha256(actual_rgb) == array_sha256(trace[f'initial_rgb_{index}']))
             steps = np.flatnonzero(masks[:, index])
             for step in steps:
-                task.sim.set_state_from_flattened(trace['post_states'][step, index])
+                task.sim.set_state_from_flattened(post_states[step, index])
                 task.sim.forward()
                 phases[step, index] = [
                     bool(task._check_grasp(task.robots[0].gripper, task.frame.contact_geoms)),
