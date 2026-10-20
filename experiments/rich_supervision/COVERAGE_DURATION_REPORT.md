@@ -52,10 +52,10 @@ labels, task-head loss was 0.378/0.490/0.629 at the three snapshots; geometry MA
 was 1.097/1.115/1.027 cm. These prediction diagnostics do not establish policy gain.
 Each block has 256 minibatches, rather than a full pass through the dataset.
 
-**Pending:** five of the six trained-checkpoint/noise evaluations and the full
-duration comparison. The first completed pair, epoch 5 at noise seed 70007,
-scored **20/30 versus frozen 21/30**, rescuing four frozen failures and losing
-five frozen successes. This first comparison shows no task gain; no checkpoint
+**Pending:** four of the six trained-checkpoint/noise evaluations and the full
+duration comparison. Epoch 5 scored **20/30 versus frozen 21/30** at seed 70007
+and **19/30 versus frozen 23/30** at seed 170007. The first pair rescued four frozen
+failures and lost five frozen successes. This first comparison shows no task gain; no checkpoint
 was promoted. The [partial recorded-inference preview](http://127.0.0.1:4182/)
 contains all thirty attempt pairs and passed desktop/mobile playback, filtering,
 seeking, shorter-attempt frame hold and HTTP range checks. The remaining outcomes
