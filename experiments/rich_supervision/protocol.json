@@ -411,7 +411,7 @@
     "test_evaluated": false,
     "training_seed": 7
   },
-  "status": "improvement_label_repair_pre_fit",
+  "status": "improvement_matched_fits_running",
   "task": "toolhang_tc",
   "teacher": {
     "frozen": true,
@@ -420,6 +420,13 @@
     "revision_source": "existing_local_Hub_cache_ref; weights_and_image_inference_not_validated"
   },
   "three_improvements": {
+    "binary_loss_mask": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
     "blend_app": "ap-R9dt43MjRX7RBwPWASTeBx",
     "blend_app_state": "stopped",
     "blend_fractions": [
@@ -447,13 +454,15 @@
     "label_repair": "Keep unchanged labels; mask only unsupported persistent-success loss in all arms",
     "max_requested_function_resource_proxy_usd": 19.09,
     "planned_rollouts": 160,
-    "policy_fits_started": 0,
+    "policy_fits_started": "first fit initializing; three-arm sequential driver active",
     "previous_supervised_fresh_successes": 16,
+    "repair_app": "ap-ZYvj4CYqHqprR9P8Tx79By",
     "repair_gpu": false,
+    "repair_tests_passed": 19,
     "reservation_usd": 20,
     "run_id": "improve-three-20261020-v1",
     "scope": "IMPROVEMENT_STUDY_RUN.md",
-    "status": "label_support_gate_stopped_before_fit",
+    "status": "matched_fits_running_after_label_gate_repair",
     "test_evaluated": false,
     "training_app": "ap-hipGeuUuopZESn6pWvHaZn",
     "training_arms": [

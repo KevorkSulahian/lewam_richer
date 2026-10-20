@@ -1,0 +1,94 @@
+{
+  "binary_loss_mask": [
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "binary_names": [
+    "frame_finger_contact",
+    "tool_finger_contact",
+    "assembled",
+    "tool_hanging",
+    "persistent_task_success"
+  ],
+  "cache_sha256": "620e58fcc3c84919108d8f3b747b286a638027ccb30244116eba1034380954a7",
+  "contact_semantics": "Reconstructed contact/hanging proxies; hanging has only ten train positives. Persistence excluded, not repaired into fabricated positives.",
+  "excluded_binary_targets": {
+    "persistent_task_success": {
+      "loss_weight": 0,
+      "positive_train_rows": 1,
+      "reason": "Only one positive training row; requires at least ten positives and ten negatives"
+    }
+  },
+  "label_sha256": "12e7077e9a3b0b42104ec260e6010f0013a1baa06aff6851fccd1b83bb534403",
+  "new_simulation_steps": 0,
+  "original_producer_sha256": "e5756a0fe40536db065f6a99af2cf06c4dafcf6b984a9db0b1c47af5084a98de",
+  "original_task_helper_sha256": "686953d837809358d7fa69119fa8414d6e45a119f98e242c557be757383b4a6d",
+  "persistent_frames": 3,
+  "pos_weight_train_only": [
+    1.4613003095975232,
+    3.2063492063492065,
+    1.4139676113360324,
+    20.0,
+    20.0
+  ],
+  "positive_counts": {
+    "train": [
+      969.0,
+      567.0,
+      988.0,
+      10.0,
+      1.0
+    ],
+    "validation": [
+      116.0,
+      58.0,
+      121.0,
+      2.0,
+      1.0
+    ]
+  },
+  "producer_sha256": "e29fcde469a67b176852ba6b7e9ce6b4c3e88b1098bba3cd47a842ef9c1dad07",
+  "record_counts": {
+    "train": 2385,
+    "validation": 299
+  },
+  "record_identity_sha256": {
+    "train": "55a843e227d0a9c821c1f8bbd6d466cce7cbedb4a107a359c7880a7004d309be",
+    "validation": "79443187daad431317f080998f8d114de0957d3cbab81f9631ae5186e6e0ec8a"
+  },
+  "regression_names": [
+    "tip_delta_stand_x",
+    "tip_delta_stand_y",
+    "tip_delta_stand_z",
+    "frame_axis_stand_x",
+    "frame_axis_stand_y",
+    "frame_axis_stand_z",
+    "hole_delta_frame_x",
+    "hole_delta_frame_y",
+    "hole_delta_frame_z",
+    "hole_rotation_col0_x",
+    "hole_rotation_col0_y",
+    "hole_rotation_col0_z",
+    "hole_rotation_col1_x",
+    "hole_rotation_col1_y",
+    "hole_rotation_col1_z"
+  ],
+  "repair": "Exclude unsupported persistent-success channel from training/learning metrics; values unchanged",
+  "row_array_sha256": {
+    "train": "0bee3fe2b26faa897e7f2f55329fbfb77bbd506f52a7c3f7725d811b5797bc1d",
+    "validation": "9c1cd04b5571125b8bc3fb101ccfc7efaaa4b64f0fc99077793650efe9450019"
+  },
+  "source_dataset_sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+  "source_failed_cache_path": "/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels/task_targets.npz",
+  "source_failed_cache_sha256": "12e7077e9a3b0b42104ec260e6010f0013a1baa06aff6851fccd1b83bb534403",
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "state_image_alignment_gate": "Original V1 producer verified source/decoded/cache and each image/row before saving this exact NPZ; reused passed Q alignment, known 1.4.1/1.5.1 mismatch.",
+  "status": "passed",
+  "support_rule": "Training counts only; unchanged minimum ten positives/negatives; mandatory other four channels pass",
+  "target_values_changed": false,
+  "test_labels_generated": false,
+  "translation_scale_m": 0.1
+}

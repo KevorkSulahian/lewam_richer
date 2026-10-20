@@ -28,6 +28,12 @@ def main():
     for snapshot in sources:
         for name,digest in json.loads((evidence/snapshot/'source_manifest.json').read_text()).items():
             assert file_sha256(evidence/snapshot/'source'/name)==digest
+    if args.phase=='all':
+        snapshot=evidence/'blend_report_source'
+        for name,digest in json.loads((snapshot/'source_manifest.json').read_text()).items():
+            assert file_sha256(snapshot/name)==digest
+        prior=json.loads((ev/'report_build_blends.json').read_text())
+        assert file_sha256(snapshot/'report_improvements.py')==prior['renderer_sha256']
     protected=['prepare',*comp['arms']]+(['labels','label_repair','fit'] if args.phase=='all' else [])
     for label in protected:
         source=json.loads((ev/f'protected_{label}.json').read_text());assert source['status']=='passed' and source['verified_file_count']==54
@@ -99,7 +105,7 @@ def main():
         'agent_video_frames_match_executed_actions':len(build['videos']),'native_video_hashes_verified':len(build['videos']),
         'trace_and_replan_files_sha_verified':2*len(comp['arms']),'phase_files_sha_verified':len(comp['arms']),
         'local_tests':local_tests,'canonical_tests':tests,'protected_upstream_files':54,
-        'all_3840_training_gradient_rows_verified':args.phase=='all','manual_visual_review':['results','paired stages','replay variation','recorded inference','desktop/mobile viewer'],
+        'all_3840_training_gradient_rows_verified':args.phase=='all','manual_visual_review':['results','paired stages','replay variation','recorded inference','desktop/mobile viewer']+(['learning mechanisms','label coverage'] if args.phase=='all' else []),
         'test_evaluated':False,'historical_results_preserved':True})
     remote=f'{report_prefix}/{target.relative_to(ROOT)}'
     with volume.batch_upload(force=True) as batch:batch.put_file(target,remote)

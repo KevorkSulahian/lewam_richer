@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/repair_task_labels.py",
+    "--storage",
+    "/vol/lewam"
+  ],
+  "elapsed_seconds": 2.5056102670000016,
+  "log": "/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/label_repair.log",
+  "output_tail": "{\n  \"status\": \"passed\",\n  \"binary_loss_mask\": [\n    true,\n    true,\n    true,\n    true,\n    false\n  ],\n  \"positive_counts\": {\n    \"train\": [\n      969.0,\n      567.0,\n      988.0,\n      10.0,\n      1.0\n    ],\n    \"validation\": [\n      116.0,\n      58.0,\n      121.0,\n      2.0,\n      1.0\n    ]\n  },\n  \"label_sha256\": \"12e7077e9a3b0b42104ec260e6010f0013a1baa06aff6851fccd1b83bb534403\"\n}\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T17:53:29.371971+00:00",
+  "status": "passed"
+}
