@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "mode": "fixed_final_epoch_5",
+  "browser": "Chrome/153.0.8010.12",
+  "url": "http://127.0.0.1:4176/",
+  "initial": {
+    "a": "65% · 13/20",
+    "b": "55% · 11/20",
+    "c": "60% · 12/20",
+    "rows": 20,
+    "videoWidths": [
+      224,
+      224,
+      224
+    ]
+  },
+  "playback": {
+    "a": 1.402996,
+    "b": 1.402849,
+    "c": 1.402783,
+    "error": ""
+  },
+  "filters": [
+    {
+      "group": "Both succeed",
+      "count": 5,
+      "expected": 5,
+      "empty": false
+    },
+    {
+      "group": "Ordinary only",
+      "count": 6,
+      "expected": 6,
+      "empty": false
+    },
+    {
+      "group": "Staged only",
+      "count": 7,
+      "expected": 7,
+      "empty": false
+    },
+    {
+      "group": "Both fail",
+      "count": 2,
+      "expected": 2,
+      "empty": false
+    },
+    {
+      "group": "All starts",
+      "count": 20,
+      "expected": 20,
+      "empty": false
+    }
+  ],
+  "seek": [
+    10,
+    10,
+    10
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "uncaught_exceptions": 0,
+  "checked_at": "2026-10-20T10:54:30.507Z"
+}

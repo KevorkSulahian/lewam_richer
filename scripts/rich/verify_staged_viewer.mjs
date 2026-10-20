@@ -42,7 +42,7 @@ if(mobile.scrollWidth>mobile.width||!mobile.stacked)throw Error('Mobile overflow
 shot=await call('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
 await writeFile(output+'/viewer_mobile.png',Buffer.from(shot.data,'base64'));
 if(errors.length)throw Error('Browser exceptions '+JSON.stringify(errors));
-const mode=await evaluate("new URLSearchParams(location.search).get('checkpoint')||'selected'");
+const mode='fixed_final_epoch_5';
 const result={status:'passed',mode,browser:(await call('Browser.getVersion')).product,url,initial,playback,filters,seek,mobile,uncaught_exceptions:errors.length,checked_at:new Date().toISOString()};
 await writeFile(output+'/browser_validation.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));ws.close();

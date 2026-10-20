@@ -1,0 +1,29 @@
+{
+  "checkpoint_bytes_equal": true,
+  "created_at": "2026-10-19T23:56:24.508748+00:00",
+  "current_successes": 13,
+  "first_recorded_agent_frame_start_1": {
+    "current_decoded_sha256": "aa78572f77fe875ce655d9e92199f0aa233f1afcb098d83265bccbb5f689578f",
+    "mean_absolute_rgb_difference": 0.0,
+    "pixel_identical": true,
+    "previous_decoded_sha256": "aa78572f77fe875ce655d9e92199f0aa233f1afcb098d83265bccbb5f689578f"
+  },
+  "limits": "One reference rerun in the declared new comparison, no repeated valid failures or winner selection. Recorded first frame is not a full simulator/controller-state or action-trace audit. No cause established; comparisons are run-specific and not bitwise-replay claims. Video is lossy; differences in decoded frames would not by themselves establish different raw simulator observations.",
+  "model_configs_semantically_equal": true,
+  "native_eval_configs_equal_except_policy_identifier": true,
+  "outcome_flip_indices": [
+    8,
+    15,
+    18
+  ],
+  "previous_successes": 16,
+  "same_evaluation_manifest": true,
+  "same_nominal_policy_seed": true,
+  "source_observation": {
+    "file": "lewam/envs/robomimic_gc_env.py",
+    "interpretation": "Possible uncontrolled randomness path; not established as the cause, because source-state restoration may override parts of initialization.",
+    "reset_accepts_seed_but_calls_underlying_reset_without_forwarding_it": true,
+    "sha256": "a46db9bd935a3db5179ac16de83de33797fba118968eef677af690e2df46d577"
+  },
+  "status": "audited_reference_discrepancy_cause_unresolved"
+}

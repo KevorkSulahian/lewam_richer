@@ -1,0 +1,59 @@
+{
+  "browser_qa_script_sha256": "ba8d63b54533bd6a386c392e9e4f3e20b53e5b1b608411dc28c0b30a78d5a43e",
+  "browser_validation": "browser_validation.json",
+  "canonical_modal_torch_tests": {
+    "passed": 12,
+    "receipt": "staged_comparison/tests.xml"
+  },
+  "checked_at": "2026-10-20T10:55:31.301214+00:00",
+  "current_reference_successes": 13,
+  "fixed_final_epoch": 5,
+  "forbidden_parameter_or_buffer_changes": [],
+  "gradient_updates_verified": 1024,
+  "head_updates_per_condition": 1280,
+  "labeled_presentations_per_condition": 40960,
+  "local_tests_prior_milestone": {
+    "passed": 74,
+    "torch_modules_skipped": 3
+  },
+  "manual_visual_review": [
+    "result and box-prediction figures",
+    "two GIF contact sheets",
+    "desktop and mobile viewer screenshots"
+  ],
+  "matched_initial_policy_head_and_sample_traces": true,
+  "maximum_gradient_ratios": {
+    "encoder": 0.10000000000000003,
+    "projector": 0.10000000000000003
+  },
+  "native_recordings": 60,
+  "policy_file_sha256": {
+    "frozen": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "ordinary": "52176f829560d596aa3208efeaebde86d99b0beb327f39f6fafeb9de9f1e52a6",
+    "staged": "adb0deca6b44ea4bfcbb5cf9f5801bddfbb55fdcd737a5d120a25c0c417d6cfd"
+  },
+  "policy_updates": [
+    0,
+    1280,
+    1024
+  ],
+  "pretraining_evaluation_overlap": true,
+  "previous_reference_successes": 16,
+  "reference_replay_cause": "unresolved",
+  "renderer_sha256": "b6abb78737b4d02055b1f486bd05d467312efe517f514243c4492a67d587bc24",
+  "report_sha256": "d317e116678c40728f619568264ca6cee978431738c1f11101d427e6bc0adedd",
+  "status": "passed_with_disclosed_evaluation_replay_limitation",
+  "strict_native_reload": [
+    "passed",
+    "passed",
+    "passed"
+  ],
+  "successes_frozen_ordinary_staged": [
+    13,
+    11,
+    12
+  ],
+  "task_gain_over_frozen": false,
+  "test_evaluated": false,
+  "unique_starts": 20
+}

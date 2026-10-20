@@ -232,5 +232,43 @@
     "source_checkpoint_unchanged": true,
     "status": "completed",
     "test_evaluated": false
+  },
+  "staged_comparison": {
+    "status": "completed_no_task_gain",
+    "run_id": "staged-dense-seed7-20261020-v1",
+    "report": "STAGED_FINE_TUNING_REPORT.md",
+    "source": "completed P seed-42 checkpoint; identical warm box head in all conditions",
+    "successes": {
+      "frozen": 13,
+      "ordinary": 11,
+      "staged": 12
+    },
+    "starts_per_condition": 20,
+    "native_rollouts": 60,
+    "training_seed": 7,
+    "policy_seed": 70007,
+    "policy_updates": {
+      "frozen": 0,
+      "ordinary": 1280,
+      "staged": 1024
+    },
+    "head_updates_per_condition": 1280,
+    "labeled_presentations_per_condition": 40960,
+    "gradient_cap_verified_updates": 1024,
+    "gradient_cap": 0.1,
+    "reference_replay": {
+      "previous_successes": 16,
+      "current_successes": 13,
+      "identical_checkpoint": true,
+      "same_nominal_seed_and_start_manifest": true,
+      "cause": "unresolved",
+      "audit": "evidence/modal/staged-dense-seed7-20261020-v1/staged_comparison/reference_replay_audit.json"
+    },
+    "pretraining_evaluation_overlap": true,
+    "test_evaluated": false,
+    "source_policy_unchanged": true,
+    "modal_app": "ap-hLb6u7yL1P8pfQ6jGXA6GV",
+    "gpu_state": "stopped",
+    "next_priority": "evaluation repeatability before larger training"
   }
 }

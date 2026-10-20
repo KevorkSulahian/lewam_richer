@@ -1,6 +1,8 @@
 # Implementation status
 
-**Latest completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
+**Latest completed experiment:** matched dense supervision and gradual visual unfreezing did not improve task success over the frozen policy: **frozen 13/20, ordinary 11/20, staged 12/20**. All three started from our trained 13-hour checkpoint and the same learned box predictor; each predictor received 40,960 labeled-example presentations. All 1,024 active staged updates passed the 10% auxiliary-gradient cap. These are twenty familiar starts and one training seed, not an unseen-data result. The unchanged reference previously scored 16/20 on the same nominal setup; its replay variation remains unexplained and limits interpretation. The Modal app stopped; the fifty test episodes remain unevaluated. See the [visual report](STAGED_FINE_TUNING_REPORT.md) and [all sixty inference recordings](http://127.0.0.1:4176/). Evaluation repeatability is the next priority before larger training.
+
+**Previous completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
 
 **Previous policy comparison:** two copies of our trained model were fine-tuned for 5,120 updates each. The original scored 16/20. Primary, action-loss-selected epoch-1 policies scored ordinary 17/20 and extra supervision 15/20. The secondary, fixed epoch-20 policies scored ordinary 16/20 and extra supervision 14/20. Extra supervision did not improve task success in this run. Both workers stopped. See [the fine-tuning visual report](FINE_TUNING_REPORT.md); the fifty Q test episodes remain unevaluated.
 
@@ -46,7 +48,8 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local integrity/audit/helper/profile/baseline/results/Q tests | 72 passed; Torch module skipped locally |
+| Local rich-supervision tests | 74 passed; 3 Torch modules skipped locally |
+| Staged-comparison pinned Modal Torch tests | 12 passed; all 1,024 active capped-gradient updates independently verified |
 | Pinned Modal Q tests | 10 passed, including Torch joins, gradients and optimizer/RNG replay |
 | Real-data Q native-model check | Equal disabled-mode losses/gradients; nonzero final-latent auxiliary gradient |
 | Upstream data tests on Modal | 9 passed |

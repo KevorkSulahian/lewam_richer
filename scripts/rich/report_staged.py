@@ -170,13 +170,21 @@ def main():
     previews_md="\n\n".join(f"**Start {r['index']+1} · {r['episode']} · frozen / ordinary / staged**\n\n![Actual inference]({path.relative_to(exp)})" for r,path in zip(samples,gifs))
     report=f'''# Staged fine-tuning: box prediction and complete robot tasks
 
-All three conditions start from the original trained policy and the same trained box predictor.
+All three conditions start from our completed 13-hour policy and the same trained box predictor.
 Each predictor gets the same 40,960 labeled-example presentations. This removes the earlier
 dense-versus-sparse label mismatch. The frozen policy remains byte-for-byte unchanged.
 
 **Measured task difference:** staged minus frozen **{delta_frozen:+d}/20 tasks ({5*delta_frozen:+d} percentage points)**;
 staged minus ordinary **{delta_control:+d}/20 tasks ({5*delta_control:+d} percentage points)**.
 These are one-seed engineering results on twenty familiar starts, not a robust method-level conclusion.
+
+**Observed replay limitation:** the unchanged frozen policy scored 13/20 here versus 16/20 in the
+earlier same-start reference. A [read-only audit]({ev.relative_to(exp)}/reference_replay_audit.json)
+confirmed identical checkpoint bytes, semantically identical model/evaluation configurations,
+the same dataset-start manifest and the same nominal flow seed. Three outcome flags changed;
+the first recorded agent frame for start 1 was pixel-identical. The cause is unresolved.
+This is evidence of run-to-run evaluation variation, so current within-run differences remain provisional.
+Neither the earlier nor current valid reference was discarded or repeated to select a favorable baseline.
 
 | Fixed final policy | Complete task success | Box IoU · all 299 validation labels | Action-validation loss | Policy updates |
 |---|---:|---:|---:|---:|
@@ -238,6 +246,7 @@ These are simulator visible-geometry boxes, not human gold, teacher labels or co
 
 The exact paired test conditions on discordant starts. It is exploratory: the starts are a small fixed
 validation set, the two comparisons share one candidate, and training seeds were not replicated.
+The observed unchanged-reference replay variation is an additional limitation on causal interpretation.
 It does not establish unseen-task performance, simulator-version robustness or a general method ranking.
 No checkpoint was chosen after inspecting task outcomes; every evaluated policy is fixed final epoch 5.
 
@@ -262,6 +271,9 @@ New relation/contact labels, teacher/human-gold supervision, multiple training s
         "selected_preview_indices":[r["index"] for r in samples],"report_sha256":file_sha256(report_path),
         "renderer_sha256":file_sha256(Path(__file__)),"figures":{path.name:{"sha256":file_sha256(path),"bytes":path.stat().st_size} for path in [figure,boxes_figure,*gifs]},
         "viewer_hashes":{name:file_sha256(out/name) for name in ("index.html","data.json","data.js")},"pretraining_evaluation_overlap":True,"test_evaluated":False}
+    audit=json.loads((ev/"reference_replay_audit.json").read_text())
+    assert audit["current_successes"]==evaluations[0]["successes"] and audit["checkpoint_bytes_equal"]
+    build["reference_replay_audit_sha256"]=file_sha256(ev/"reference_replay_audit.json")
     atomic_json(run/"staged_report_build.json",build);atomic_json(out/"manifest.json",build)
     if args.upload:
         destination=f"/artifacts/staged_inference/{args.run_id}"
