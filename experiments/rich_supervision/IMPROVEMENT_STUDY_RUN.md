@@ -72,3 +72,30 @@ actual-inference comparisons, verify GPU shutdown, persist and commit/push resul
 
 Training arms isolate the reference penalty and the extra task gradient within this
 new recipe; they do not isolate every difference from earlier historical runs.
+
+## Recorded label-support repair · before any policy fit
+
+V1 passed all eighteen canonical tests and all row/image/source checks, then stopped
+at the fixed ten-positive/ten-negative support gate. Training positives for the five
+binary targets were **969 / 567 / 988 / 10 / 1** across 2,385 rows. No policy fit or
+trained-policy evaluation was launched. Preserve the failed cache and receipts.
+
+Reuse its exact NPZ bytes (SHA-256
+`12e7077e9a3b0b42104ec260e6010f0013a1baa06aff6851fccd1b83bb534403`)
+without new simulator calls or target-value changes. Keep all fifteen geometry
+channels and the first four supported binary losses. Exclude only three-frame
+persistent success from loss and learning metrics in **all three arms**; retain its
+raw labels/counts as diagnostic evidence. Its unused head output is not interpreted.
+Do not lower the support threshold, fabricate positives, tune a validation threshold,
+or claim persistence supervision succeeded. Hanging has only ten positives and must
+be described as thin-support reconstructed supervision.
+
+A CPU-only repair (8 CPU, 96 GiB, maximum 600 seconds, no retries) verifies the
+original producer/source/cache/row hashes, writes a separate `task_labels_v2`
+manifest, and tests excluded-target gradient isolation. Original label-stage runtime
+was 140.27 seconds; together these remain below its original fifteen-minute bound.
+Use the previously recorded CPU+RAM proxy $0.00031792/s for this call. Overall
+$19.09 function proxy bound and $20 reservation remain unchanged. The label-only
+repair does not retry any rollout or policy fit. Preserve separate failed/repaired
+source snapshots and app receipts; then run the three originally declared fits and
+sixty evaluations exactly once. The fifty-start test remains sealed.

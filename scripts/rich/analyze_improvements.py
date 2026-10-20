@@ -107,9 +107,11 @@ def main():
         training=json.loads((ev/'training/training_summary.json').read_text())
         assert training['status']=='passed' and training['matched_warm_initialization_and_traces'] and training['teacher_state_unchanged']
         assert training['source_checkpoint_unchanged'] and not training['test_evaluated']
-        label=json.loads((ev/'task_labels/manifest.json').read_text())
+        assert training['task_label_relative_directory']=='task_labels_v2'
+        label=json.loads((ev/'task_labels_v2/manifest.json').read_text())
         assert label['status']=='passed' and not label['test_labels_generated']
-        retrieve(f'{remote}/task_labels/task_targets.npz',bulk/'task_targets.npz',label['label_sha256'])
+        assert label['binary_loss_mask']==[True,True,True,True,False] and not label['target_values_changed']
+        retrieve(f'{remote}/task_labels_v2/task_targets.npz',bulk/'task_targets.npz',label['label_sha256'])
         with np.load(bulk/'task_targets.npz') as arrays:
             for partition in ['train','validation']:
                 assert array_sha256(arrays[partition+'_rows'])==label['row_array_sha256'][partition]

@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-20T17:44:01.496Z",
+  "url": "http://127.0.0.1:4180/",
+  "browser": "Chrome/153.0.8010.12",
+  "initial": {
+    "models": 5,
+    "scoreRows": 5,
+    "scores": [
+      "13/20 (65%)",
+      "16/20 (80%)",
+      "16/20 (80%)",
+      "14/20 (70%)",
+      "15/20 (75%)"
+    ],
+    "expected": [
+      "13/20 (65%)",
+      "16/20 (80%)",
+      "16/20 (80%)",
+      "14/20 (70%)",
+      "15/20 (75%)"
+    ],
+    "widths": [
+      224,
+      224
+    ]
+  },
+  "playback": [
+    4.411208,
+    4.41112
+  ],
+  "seek": [
+    10,
+    10
+  ],
+  "policies": [
+    {
+      "source": "http://127.0.0.1:4180/agent/0/env_0.mp4",
+      "name": "Frozen P",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4180/agent/1/env_0.mp4",
+      "name": "Previous supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4180/agent/2/env_0.mp4",
+      "name": "Blend · 25% supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4180/agent/3/env_0.mp4",
+      "name": "Blend · 50% supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4180/agent/4/env_0.mp4",
+      "name": "Blend · 75% supervised",
+      "width": 224
+    }
+  ],
+  "filters": [
+    {
+      "mode": "different",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "mode": "gained",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "mode": "lost",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "mode": "failure",
+      "actual": 3,
+      "expected": 3
+    }
+  ],
+  "empty": {
+    "count": 0,
+    "sources": [
+      null,
+      null
+    ],
+    "detail": "No starts match this filter."
+  },
+  "held": [
+    {
+      "time": 54.305834,
+      "duration": 63.866667
+    },
+    {
+      "time": 42.266667,
+      "duration": 42.266667
+    }
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100,
+    "range": "bytes 100-199/294731"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "uncaught_exceptions": 0
+}

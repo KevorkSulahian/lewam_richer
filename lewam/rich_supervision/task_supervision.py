@@ -37,12 +37,17 @@ def make_head():
     return nn.Sequential(nn.Linear(192,128),nn.SiLU(),nn.Linear(128,20))
 
 
-def task_loss(prediction,geometry,binary,pos_weight):
+def task_loss(prediction,geometry,binary,pos_weight,binary_mask=None):
+    import torch
     import torch.nn.functional as F
+    mask=torch.ones(5,dtype=torch.bool,device=prediction.device) if binary_mask is None else torch.as_tensor(binary_mask,dtype=torch.bool,device=prediction.device)
+    if mask.shape!=(5,) or not bool(mask.any()):raise ValueError('Invalid binary loss mask')
     reg=F.smooth_l1_loss(prediction[:,:15],geometry)
-    classification=F.binary_cross_entropy_with_logits(prediction[:,15:],binary,pos_weight=pos_weight)
+    classification=F.binary_cross_entropy_with_logits(prediction[:,15:][:,mask],binary[:,mask],pos_weight=pos_weight[mask])
     delta=(prediction[:,:15]-geometry).detach().abs()
-    return reg+classification,{'scaled_geometry_mae':float(delta.mean()),
+    metrics={'scaled_geometry_mae':float(delta.mean()),
         'translation_mae_cm':float(delta[:,[0,1,2,6,7,8]].mean())*10,
-        'binary_accuracy':float(((prediction[:,15:].detach()>0)==(binary>0)).float().mean()),
-        'persistent_brier':float((prediction[:,-1].detach().sigmoid()-binary[:,-1]).square().mean())}
+        'binary_accuracy':float(((prediction[:,15:][:,mask].detach()>0)==(binary[:,mask]>0)).float().mean()),
+        'active_binary_targets':int(mask.sum())}
+    if bool(mask[-1]):metrics['persistent_brier']=float((prediction[:,-1].detach().sigmoid()-binary[:,-1]).square().mean())
+    return reg+classification,metrics

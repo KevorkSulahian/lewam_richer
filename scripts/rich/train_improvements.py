@@ -36,6 +36,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--storage",type=Path,required=True);p.add_argument("--q-artifacts",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True);p.add_argument("--run-id",required=True)
+    p.add_argument("--task-labels",type=Path,required=True)
     args=p.parse_args();validate_run_id(args.run_id)
     if args.run_id!=RUN_ID:raise ValueError("Undeclared run")
     out=args.output;out.mkdir(parents=True,exist_ok=False)
@@ -61,7 +62,8 @@ def main():
     prior_manifest=json.loads((prior/"persistent_artifacts.json").read_text())
     if file_sha256(prior/"frozen_features.pt")!=prior_manifest["frozen_features.pt"]["sha256"]:raise ValueError("Frozen cache differs")
     cache=torch.load(prior/"frozen_features.pt",map_location="cpu",weights_only=False)
-    task_root=out.parent/"task_labels"
+    task_root=args.task_labels
+    if task_root.resolve()!= (out.parent/'task_labels_v2').resolve():raise ValueError('Undeclared repaired label directory')
     task_manifest=json.loads((task_root/"manifest.json").read_text())
     if task_manifest["status"]!="passed" or task_manifest["split_sha256"]!=split["sha256"] or task_manifest["test_labels_generated"]:
         raise ValueError("Invalid task-label provenance")
@@ -69,6 +71,8 @@ def main():
         raise ValueError("Task labels/cache differ")
     task_arrays=np.load(task_root/"task_targets.npz");task_targets={}
     pos_weight=torch.tensor(task_manifest["pos_weight_train_only"],device=device)
+    binary_mask=task_manifest['binary_loss_mask']
+    if binary_mask!=[True,True,True,True,False]:raise ValueError('Repair mask differs')
     for partition in ("train","validation"):
         expected=cache[partition]["records"]
         if (task_manifest["record_identity_sha256"][partition]!=content_hash(expected)
@@ -131,7 +135,7 @@ def main():
         loss,terms=grounding_loss(predicted,logits,target,mask,mask)
         task_pred=task_head(features if task_gradient else features.detach())
         geometry,binary=task_targets[partition]
-        task_value,task_terms=task_loss(task_pred,geometry[indices],binary[indices],pos_weight)
+        task_value,task_terms=task_loss(task_pred,geometry[indices],binary[indices],pos_weight,binary_mask)
         return loss+.1*task_value,terms,predicted,task_terms,float(task_value.detach())
     with rng_scope(7,device):teacher=native.build_model(model_cfg).to(device)
     teacher.load_state_dict(initial,strict=True);teacher.encoder.crop_size=None;teacher.eval();teacher.requires_grad_(False)
@@ -164,6 +168,7 @@ def main():
             "head_gradient_weight":1.,"encoder_gradient_weight":"per-update auxiliary cap relative to native base gradients",
             "task_gradient_weight":.1 if arm=="task" else 0.,"task_head_loss_coefficient":.1,
             "task_head_initial_state_sha256":task_initial_hash,"task_label_sha256":task_manifest["label_sha256"],
+            "task_binary_loss_mask":binary_mask,"excluded_binary_targets":task_manifest['excluded_binary_targets'],
             "anchor_weight":1. if arm!="recipe" else 0.,"anchor_histories":16,
             "anchor_semantics":"Matched-noise inference-style flow velocity, not a guarantee of full decoded action equivalence"}
         atomic_json(stage/"run_config.json",config);atomic_json(checkpoint/"ft_run.json",config)
@@ -284,6 +289,7 @@ def main():
     atomic_json(out/"training_summary.json",{"status":"passed","synthetic":False,"outcomes":outcomes,
         "matched_warm_initialization_and_traces":True,"source_checkpoint_unchanged":True,"warm_head_sha256":WARM_HEAD_SHA256,"task_label_sha256":task_manifest["label_sha256"],"teacher_state_unchanged":True,
         "pretraining_evaluation_overlap":True,"generalization_claim":False,"test_evaluated":False,
+        "task_label_relative_directory":task_root.name,
         "preview_manifest":{"sha256":file_sha256(out/"preview_images.npz"),"bytes":(out/"preview_images.npz").stat().st_size}})
 
 

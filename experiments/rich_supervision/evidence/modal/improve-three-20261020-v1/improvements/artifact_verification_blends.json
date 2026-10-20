@@ -1,0 +1,1879 @@
+{
+  "agent_video_frames_match_executed_actions": 100,
+  "all_3840_training_gradient_rows_verified": false,
+  "canonical_tests": {
+    "tests.xml": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 10
+    }
+  },
+  "checked_at": "2026-10-20T17:47:28.199664+00:00",
+  "files": [
+    {
+      "bytes": 4976,
+      "sha256": "7cec8a45e0bc42e0c67ffbdeea67d2335506d1841b45374daa70300453fbdc7a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/BLEND_RESULTS.md"
+    },
+    {
+      "bytes": 4994,
+      "sha256": "ad680b60f90b186e5c396cd8f9468be81f3aade5bf993c1bb65576081e8c5021",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/IMPROVEMENT_STUDY_RUN.md"
+    },
+    {
+      "bytes": 13114,
+      "sha256": "5019ce5796074f8f45ee75f0c213c9b62edece84e0f83ddbcc0383a7b550e8ed",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/README.md"
+    },
+    {
+      "bytes": 13260,
+      "sha256": "007e484747ad3302e4a39a240730100ddebdc9774a413900d106c5f21e97b62a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/IMPLEMENTATION_STATUS.md"
+    },
+    {
+      "bytes": 15024,
+      "sha256": "bf4582f2b5923dbc48222467d2b63e83cd6965726b244cd4f6971327e4ffa8c0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/protocol.json"
+    },
+    {
+      "bytes": 6437,
+      "sha256": "87929a7ae42697519ee2dfcd8ebb8d6d8cc8ce5b66cf15dbd174d1296437c3b4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/AGENTS.md"
+    },
+    {
+      "bytes": 312121,
+      "sha256": "fcc8882352b5a2b3ae6007ce533feb6d62142fecab2e2502aeb7314f4a0bdba6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/figures/improvements_blends_inference_1.gif"
+    },
+    {
+      "bytes": 247876,
+      "sha256": "0326f27eb73cbe324ba761ba68d6ad55588f219eaf562fb76a2e4abfe700fc93",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/figures/improvements_blends_inference_11.gif"
+    },
+    {
+      "bytes": 180782,
+      "sha256": "069f7522f906ad950786427028533805e4c8419683dfe90a1d24eb385a9a9723",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/figures/improvements_blends_paired_stages.png"
+    },
+    {
+      "bytes": 207076,
+      "sha256": "f22fdc767de07519d445814c9fea2dc4dea46575c64c3b2107557065d5b56f9a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/figures/improvements_blends_results.png"
+    },
+    {
+      "bytes": 127313,
+      "sha256": "b5b8364747fc4dfafda0acf97806ad8fb21422be184fde9a26bf9d51a7cf985b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/figures/improvements_blends_variation.png"
+    },
+    {
+      "bytes": 11472,
+      "sha256": "45cbf0442615a9440b40f431d949d070d1a564235b8d343e4529616c116e5a97",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/modal_improvements.py"
+    },
+    {
+      "bytes": 2496,
+      "sha256": "b63a592d5d415895df557809d0fdff2e037533d689739d213944193840a34c50",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/lewam/rich_supervision/improvements.py"
+    },
+    {
+      "bytes": 3123,
+      "sha256": "8aa022e5b1f17d85f7f56596fc99e940a576a11182151317f7637747724f1dc3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/lewam/rich_supervision/anchoring.py"
+    },
+    {
+      "bytes": 2726,
+      "sha256": "686953d837809358d7fa69119fa8414d6e45a119f98e242c557be757383b4a6d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/lewam/rich_supervision/task_supervision.py"
+    },
+    {
+      "bytes": 2361,
+      "sha256": "5a33407f7f09fb13a86fcdac0c7287cafa1f83595b7273264a714fc846bc0a7d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/build_blends.py"
+    },
+    {
+      "bytes": 5859,
+      "sha256": "e5756a0fe40536db065f6a99af2cf06c4dafcf6b984a9db0b1c47af5084a98de",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/prepare_task_labels.py"
+    },
+    {
+      "bytes": 24643,
+      "sha256": "1602a36291cd7ee34f6f8fc86131bbcad8a73e5f4e8192d9888f03690b3babdb",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/train_improvements.py"
+    },
+    {
+      "bytes": 10534,
+      "sha256": "b0aa96fb64371f629737e5733a6bed50ee4a95d23ba45f9a26c741f54e169a8f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/analyze_improvements.py"
+    },
+    {
+      "bytes": 4325,
+      "sha256": "33104605fa1c7b662678dced5383a4bc6936ee14eca0d25d3bda326b82e4f19f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/diagnose_historical_variation.py"
+    },
+    {
+      "bytes": 24528,
+      "sha256": "44426a2f1a13e8d72793bb462b7e784540d51f1e0468873d8f66c08b019f21b2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/report_improvements.py"
+    },
+    {
+      "bytes": 7126,
+      "sha256": "fa3bc3171d2e6c01092854b157342d313bd74cc0b0430adaec140a418db95ab6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/improvements_viewer.html"
+    },
+    {
+      "bytes": 8568,
+      "sha256": "a1abf9982164bab5ddfabff7f9f3b7f61226c9d261107b64996c035c2e3cf444",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/verify_improvements_viewer.mjs"
+    },
+    {
+      "bytes": 8887,
+      "sha256": "22a04f375a7bbe399adddf8ace44e6c1d219638ef3fd229636aad08d5e536a3e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/verify_improvement_artifacts.py"
+    },
+    {
+      "bytes": 2676,
+      "sha256": "7ac2445c5dbc3d695899543caaf381e216b09e69be6e4691e5da081d9e0ed713",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/scripts/rich/serve_inference.py"
+    },
+    {
+      "bytes": 258,
+      "sha256": "ae4b88559849baf6ae355d6990f8237664fbe3e84551f8484e4175a24ad5f5b8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/tests/rich_supervision/test_improvements.py"
+    },
+    {
+      "bytes": 5601,
+      "sha256": "96086a4ffedc61c8a0cb161fac3d4e81b809d13a3d09cfd754450210bb86732a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/tests/rich_supervision/test_improvements_torch.py"
+    },
+    {
+      "bytes": 743,
+      "sha256": "63b2bb611151ea0bb53f1744c258059da3b8421a9515e807863bb0818fcb7630",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/tests/rich_supervision/test_task_supervision.py"
+    },
+    {
+      "bytes": 14510,
+      "sha256": "9f8bb9e39c89d3be1f488353a32d1e8016572942b187b2cb3059a64eb8f44717",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/local/improvements_tests.xml"
+    },
+    {
+      "bytes": 326,
+      "sha256": "0590b4584da2daba66291260954bf1e916d59da19fa62583987b15ddc7d4feb1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/automatic_training_launch.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "4f045b421c9f436065da9e0cf686fb3ec0c72e0a60beca629e67d5cc8ef6ef0a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_blend75.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "6af5bf2b173fa2034b19dddc273735ca455fa21cc6639bffac9d908dcc131bc9",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_blend50.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "fbb8df535dc4ed0ad8a23b98e3241761c10b003cb511f76addae5d0ae0fb7d91",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_frozen.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "11be0522df6cfaf4bf1c40af406b2d3903b2eea05405422ce0cc1d0596b74acb",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_prepare.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "93713bed28f316f1663f6a8a924c2a1cdba0b1ced30b1d82a00f2cbd964110b1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_labels.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "45a9cbd80ef34639fe14f7fe396ae729bca34bd760b84d74965b3356929b8aa9",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_blend25.json"
+    },
+    {
+      "bytes": 192,
+      "sha256": "880672a49239710a62cae8615ccf907f1cdd2200c1d908a9a793a280395d9358",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends_completed.json"
+    },
+    {
+      "bytes": 142,
+      "sha256": "1f6ff4e76f36b33199f803c3e737969bc16380277c7267deb22f3c0bc489f292",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/call_staged.json"
+    },
+    {
+      "bytes": 253,
+      "sha256": "c340fa911a651c8ccf549ebfa2bed4059bbe3bd34a98629a091cb795e74c9fd4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_blend50.json"
+    },
+    {
+      "bytes": 180,
+      "sha256": "63fe482f224dedc38533deb10ab7e06b93a62b4168dbd5a05be6334f23ab42a5",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/started_blend75.json"
+    },
+    {
+      "bytes": 79,
+      "sha256": "e66674ee4aff8d21b82847bc00ec885bde34ebe9a6bf74fff16c357043375161",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/labels_started.json"
+    },
+    {
+      "bytes": 444,
+      "sha256": "06728dc836b235013aa2cba4d5167d348021250744ad69df2023753a8d85e056",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/summary_frozen.json"
+    },
+    {
+      "bytes": 1952,
+      "sha256": "147c3c4889b6e37bbdc4173cfd8286753d2bb9739287e0a3f50e5fb7c21a283b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/training_tests_command.json"
+    },
+    {
+      "bytes": 2036,
+      "sha256": "8298bbbfb2043981f497b6454670e81cebde9ad66f643fb3930dab4c3d2d3ec1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/browser_validation_blends.json"
+    },
+    {
+      "bytes": 134196,
+      "sha256": "5a15c48eab227c97297cb38380c10216c537f595f313a27a20e11f10830ab653",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/comparison_blends.json"
+    },
+    {
+      "bytes": 3319,
+      "sha256": "0c240f0b0c5a6c2ffbebc3f9dd933fee9b029704bbb22af591b1b4ba986a7430",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages_blend50_command.json"
+    },
+    {
+      "bytes": 6682,
+      "sha256": "6d73c5c6aea46778e2c66649ecd37d961175ca90761ebdd6a75f60c9320182a4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluate_blend25_command.json"
+    },
+    {
+      "bytes": 443,
+      "sha256": "fb9af2126ed3f4ab43da148829a50542c463fd027ddbb7f1a4ae6f3db1b96b51",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/summary_blend75.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_prepare.json"
+    },
+    {
+      "bytes": 2864,
+      "sha256": "d7240464fd00514994000910c7cf358b24798dc4dab26f569435cdf56b1b9d60",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/training_tests.xml"
+    },
+    {
+      "bytes": 442,
+      "sha256": "6d1b71919de291000c67dbfdd85542959aafbea2eea6caed33fc3cfbc43e4e59",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/summary_blend25.json"
+    },
+    {
+      "bytes": 3114,
+      "sha256": "1bfd2617711b81935a57955a20faecfee8dd1fe3492526fe0646a01cdedee8ed",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/task_labels_command.json"
+    },
+    {
+      "bytes": 64490,
+      "sha256": "3892fb8d16509c8980f672bab4fe09ee922ff6f06b601070c67a61e30e64acae",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/report_build_blends.json"
+    },
+    {
+      "bytes": 252,
+      "sha256": "893bebe8daff4647f64f953ad74abca057a6be5a393c9681b18f10189c916c65",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_prepare.json"
+    },
+    {
+      "bytes": 180,
+      "sha256": "5342bcda9dd232bcacf9ea63b6f8a45db97cf8ba33f2bb98711abcf4c778e965",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/started_blend25.json"
+    },
+    {
+      "bytes": 441,
+      "sha256": "8ed258ef5b7a4754d54f25e92a84943ce4e7f3a370d84760f201661fce8fc10c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/summary_staged.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_blend75.json"
+    },
+    {
+      "bytes": 2124,
+      "sha256": "d1b557eb99efa1d6a9b525d40d6e87469061447300779c02877c74130c86a6f1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/build_blends_command.json"
+    },
+    {
+      "bytes": 6673,
+      "sha256": "3875888bded498a2d11210ea230bdafc07d0472e65be415738feea3d657af368",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluate_frozen_command.json"
+    },
+    {
+      "bytes": 6676,
+      "sha256": "60c2a30797a7d7bef72170cbd19c5768fa850739d0ec0c86c2b537a32fc15bee",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluate_blend75_command.json"
+    },
+    {
+      "bytes": 3317,
+      "sha256": "cfe9acfeb673be1690902eb88b87a0dbb980256c8eaff7b7c9f8ee3ff3641aa1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages_staged_command.json"
+    },
+    {
+      "bytes": 1444,
+      "sha256": "be447d8a34223d66a336b960316f4cccded9fd17abdbfffb1701bbbdf0825102",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/tests_command.json"
+    },
+    {
+      "bytes": 1808,
+      "sha256": "6c73567a114506d07d7622feb7e268cea0ac7ca7dfa2e9d9c9a1b9ba53393cda",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_total_blends.json"
+    },
+    {
+      "bytes": 29599,
+      "sha256": "b78ccf8221bdd177a6c91f843b1d05763d6d41d244719b26f64c2dda841a9dcd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/frozen_historical_variation.json"
+    },
+    {
+      "bytes": 3319,
+      "sha256": "c1f654416d28e3bb87b512405096d3d19c3f099e831072b224be00e725b1ac57",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages_blend75_command.json"
+    },
+    {
+      "bytes": 444,
+      "sha256": "882a60c3fa7136187e7433f38894758f1bd603ea162aea0b4af129be95ce1fd7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/summary_blend50.json"
+    },
+    {
+      "bytes": 6668,
+      "sha256": "511e62392e64a583aeca7bc8cabcf8c5d908551ee305193035e6695257696317",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluate_staged_command.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_staged.json"
+    },
+    {
+      "bytes": 1701,
+      "sha256": "49e334280d77db02c628bb482ed52946fe88759b9960bcc83467873c2c45bd45",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/tests.xml"
+    },
+    {
+      "bytes": 3320,
+      "sha256": "ded8abaf5b5bc31a1b6f39c86f274f4d85a6c0fae154af773120066fd3f4f0dc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages_blend25_command.json"
+    },
+    {
+      "bytes": 252,
+      "sha256": "44b3b810a0eb6a7fadff35324c352dbfcc08e8744bd2db4955615345a6e6989b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_frozen.json"
+    },
+    {
+      "bytes": 179,
+      "sha256": "b9204730e448a39c3bdbf1bfe37e69c5d2b9bc25e51b1aac1894a30bd27ba1af",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/started_staged.json"
+    },
+    {
+      "bytes": 250,
+      "sha256": "02b9c5d3e6dca5bc8c16fe1efe1003da3e93b11f884585e10dc2d809b34b0a49",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_staged.json"
+    },
+    {
+      "bytes": 1367,
+      "sha256": "532dabe8bc0053434aa34b88fc7927a4e4ee481d25ff9d5a11f843205f20af92",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/checkpoints.json"
+    },
+    {
+      "bytes": 106,
+      "sha256": "35709c520c09f4fb5dd4e6af3b38a21f37dbe3e2cd4dae253364871bcc7a0737",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/prepare_started.json"
+    },
+    {
+      "bytes": 253,
+      "sha256": "934ac2a4519f22354dcf029f8ccf61b94edd9df9ecf304d64e344aeecc821721",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_labels.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_labels.json"
+    },
+    {
+      "bytes": 180,
+      "sha256": "2f19f54af64ccc39c23f40f70d42dba68090213836e6f5dcd525917f9990e1bd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/started_blend50.json"
+    },
+    {
+      "bytes": 477,
+      "sha256": "789189a799a78872c814bd0bf2698e9ef2fea793786e39214b6d70be0b4918a5",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/shutdown_blends.json"
+    },
+    {
+      "bytes": 93,
+      "sha256": "b3e2c75f081d570bffa2555035c05c4a48d2eed33d397b7f6f4a0fdc468c7d9a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/labels_summary.json"
+    },
+    {
+      "bytes": 257,
+      "sha256": "ef2e35758344e4bca9b9a1ad790e0065775878b93b9137c232ab5db66dc9333c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_blend75.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_frozen.json"
+    },
+    {
+      "bytes": 1486,
+      "sha256": "6630bc689939cb68b5280220a0c361468b7ba615ea8b4a268e36903d73e67c7a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/prepare_summary.json"
+    },
+    {
+      "bytes": 179,
+      "sha256": "10eba1a7993c55b8793e77f7b175ad851d6b3980498c1a17cf49732ff37de298",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/started_frozen.json"
+    },
+    {
+      "bytes": 6677,
+      "sha256": "20ae1942aa82d73646b022c734e4943d992ffd5f84eca63e98ea58ed6d441acf",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluate_blend50_command.json"
+    },
+    {
+      "bytes": 3311,
+      "sha256": "50860d5ce8b09a4c62577d904367d1fb2b3ad7a8c067016a404d2a8a5d549f5c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages_frozen_command.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_blend50.json"
+    },
+    {
+      "bytes": 252,
+      "sha256": "7ba00fda87a012b8eb208bec113ce0d45b7baa99622ed1316a88dd4c8c09e5fa",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/compute_blend25.json"
+    },
+    {
+      "bytes": 568,
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/protected_blend25.json"
+    },
+    {
+      "bytes": 9395,
+      "sha256": "861a24e381ad957da9fa7fd32e8ef4247ef8c13d2392cd2d1bd6d169c5a78ba1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source_manifest.json"
+    },
+    {
+      "bytes": 6529,
+      "sha256": "32c2f104d6a2ed0d254a9cfc540dcdd8e0314860512422756096655b747a5afd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source_manifest.json"
+    },
+    {
+      "bytes": 7810,
+      "sha256": "694b3d28686d7a32c179ceb397b60546427a90f2e67542f8d98e949b752dbd12",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/modal_improvements.py"
+    },
+    {
+      "bytes": 1578,
+      "sha256": "321b98e0c5d626e44c4eb18923b349bfa7316548a988adff7d2dd39e5a7b2d37",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/matched.py"
+    },
+    {
+      "bytes": 2021,
+      "sha256": "0775a3e511ef6394cfe00eb30f770350a968334a883a5415fe3c95ebd01a4dad",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/heads.py"
+    },
+    {
+      "bytes": 3524,
+      "sha256": "822e8b71ba87d9397f31e1d3a0e189879542b99e04a7c92c64c265292f5ec5aa",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/provenance.py"
+    },
+    {
+      "bytes": 1431,
+      "sha256": "d81bc1f58de0bad5be6991a8f32d7d6cad4b5f70a3b1734afb58aeb8d18aa78f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/reproducibility.py"
+    },
+    {
+      "bytes": 1692,
+      "sha256": "c967bddbb9bc221204839737ce7afc1d0a129d2af60dd9d4794ddf97955d91be",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/finetuning.py"
+    },
+    {
+      "bytes": 1606,
+      "sha256": "62f56c2e3ae08a3b1715f29286bf64c9d36f11612e2fa5baebbd0149e569a988",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/anchoring.py"
+    },
+    {
+      "bytes": 7408,
+      "sha256": "73eeb473150d191e8809f537b739c92a934ae1caf1352af5480648cfdcc9f407",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/splits.py"
+    },
+    {
+      "bytes": 2034,
+      "sha256": "024bda56d0b813a72a1bba5b4a372fb7c72c8b7b475876082bc039a85d535e3b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/transforms.py"
+    },
+    {
+      "bytes": 10329,
+      "sha256": "a9b5d003656d957c949969e375dae2f0002d83620d5d143250297e1221317ded",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/inspection.py"
+    },
+    {
+      "bytes": 11412,
+      "sha256": "87ece454f8ee4aa87894817e44ea760d3b7cb7336ab8535d66bd9f5d3301f9e7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/profiling.py"
+    },
+    {
+      "bytes": 3446,
+      "sha256": "b7af0de0f0f6c661bfff6aa6e704430ccac44a079d0c92a26db44895efcd40bd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/baseline.py"
+    },
+    {
+      "bytes": 1231,
+      "sha256": "c6f19c4cd97515ee062eda118ee34a331937d5e6ee3e6e963a26ddeefdfe6e62",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/results.py"
+    },
+    {
+      "bytes": 11446,
+      "sha256": "9852872f116733dce6762f92cd874bbbea70d23198af330916769e74352ef402",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/audit.py"
+    },
+    {
+      "bytes": 1431,
+      "sha256": "c8cc5c06cb1c47d0c40c8dc04bcf613a332f0c084f19c369321ca54bc515c07b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/gradient_diagnostics.py"
+    },
+    {
+      "bytes": 4020,
+      "sha256": "cd7ddd19d7afe6ee0be47d714916d9404564ad2194b2fda3f41de64246225b57",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/datasets.py"
+    },
+    {
+      "bytes": 4900,
+      "sha256": "40cddeb6353f72449a5e9a105d60cd3372eae7335c5d62d492fd8441e9c7ddc8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/replay.py"
+    },
+    {
+      "bytes": 9799,
+      "sha256": "dc951b4931d0b01959ebf5d918b513fd2c9cb07649a29bf742b6ebfa2fa2e1cf",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/remote_runtime.py"
+    },
+    {
+      "bytes": 3265,
+      "sha256": "3f3c8455c13eea34892e347cda54bce60b6ad92c12cf6ce67aa4aa20136ecae3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/staged.py"
+    },
+    {
+      "bytes": 2496,
+      "sha256": "b63a592d5d415895df557809d0fdff2e037533d689739d213944193840a34c50",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/improvements.py"
+    },
+    {
+      "bytes": 80,
+      "sha256": "60be56f782476deeb9882404127977627106b64e59d78f9f8ba862170e002972",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/lewam/rich_supervision/__init__.py"
+    },
+    {
+      "bytes": 10864,
+      "sha256": "acb0fa63eb079f257af738f253363deef8bab23f509f20bc3a5a53f7772cf1c3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_baseline.py"
+    },
+    {
+      "bytes": 17525,
+      "sha256": "20acd2f3d93a05ce237bff90a897382a69339ecf1754b144026ac8c664b56bf4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/diagnose_replay.py"
+    },
+    {
+      "bytes": 26398,
+      "sha256": "626faeff32f7084b8a530fe1c4ee9d595a509d791a67db881bc07a5e54e98a5a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_matched_evaluation.py"
+    },
+    {
+      "bytes": 8225,
+      "sha256": "a89115229e7fb9fee4fced94f1917ba32470ef6bb21f862be436760e7766e3d7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_reference_seeds.py"
+    },
+    {
+      "bytes": 3933,
+      "sha256": "37c79c6ee17b66136298a61cf0fd837bae7b7af32f6878eb30336304a3f057c1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/audit_reference_pairing.py"
+    },
+    {
+      "bytes": 2361,
+      "sha256": "5a33407f7f09fb13a86fcdac0c7287cafa1f83595b7273264a714fc846bc0a7d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/build_blends.py"
+    },
+    {
+      "bytes": 5083,
+      "sha256": "bce69af7d419609c77a53702317684bfa2138e92007a875d90619885c2397a4e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/reconstruct_stages.py"
+    },
+    {
+      "bytes": 24489,
+      "sha256": "088c867e4c1bd4bcb2a7216e2a9482e29ee0c873b328b1acad51e01da96e0774",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_grounding_diagnostics.py"
+    },
+    {
+      "bytes": 19916,
+      "sha256": "870224f6dee859b35990ba1103e094f9890c3a1db7a172dce1b7dd8e1403180e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_inference.py"
+    },
+    {
+      "bytes": 3711,
+      "sha256": "9ef2c2591c967fd1eef63fefa1158b0fda7d959d43bb24e835ccafe128a4a790",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_finetuning_artifacts.py"
+    },
+    {
+      "bytes": 21808,
+      "sha256": "b6abb78737b4d02055b1f486bd05d467312efe517f514243c4492a67d587bc24",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_staged.py"
+    },
+    {
+      "bytes": 7052,
+      "sha256": "160f47ea6a93183bd4f3cfef9aa1562f2a4a57504e44cd546bf073594d64f98d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/profile_baseline.py"
+    },
+    {
+      "bytes": 18314,
+      "sha256": "daf7b8e774de381c7b0beaa3db964b5e9477303e0bea65098d0fae49d8390a8c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_full_replay.py"
+    },
+    {
+      "bytes": 11275,
+      "sha256": "b3c477dab91a6dec1f592c0a47b235aec94b4d779027fde487e16a342f36be28",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/analyze_matched_evaluation.py"
+    },
+    {
+      "bytes": 19328,
+      "sha256": "86bbc149ef2ff3693816ef720662ef371f96929812559af48ec08d8b86317e8f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/train_staged.py"
+    },
+    {
+      "bytes": 7401,
+      "sha256": "fdfdcc6fcdc3c46069e8f716b5377708da1e89b34368bb7db09d2dc1b9acbd13",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_matched_evaluation_artifacts.py"
+    },
+    {
+      "bytes": 2676,
+      "sha256": "7ac2445c5dbc3d695899543caaf381e216b09e69be6e4691e5da081d9e0ed713",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/serve_inference.py"
+    },
+    {
+      "bytes": 3465,
+      "sha256": "88b8e9f0ed7a66c6cd7a0c9c0e6622a627fc5128b45885990ec6400e90ad6dec",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/audit_recorded_replay.py"
+    },
+    {
+      "bytes": 1827,
+      "sha256": "44654835b4a59a5d63922930e39fc7c4fc82fe37cb0a3e682753f8bd78e10fb0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/inspect_data.py"
+    },
+    {
+      "bytes": 14780,
+      "sha256": "61e5be7686374ff33d71c65f5c04d81393822fc0b0d8c1a541ac6e40c418937c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_profile.py"
+    },
+    {
+      "bytes": 23154,
+      "sha256": "114f3502850026c2295d702a518854bed952e00ab91e5130ce339e7cbf3eab8e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/train_q.py"
+    },
+    {
+      "bytes": 1744,
+      "sha256": "85d2fdf4d6c61749e95111a8a6f17116a90fa6f0ee1125aa23c1334220a79691",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/audit.py"
+    },
+    {
+      "bytes": 18247,
+      "sha256": "23677236cf2ff2fa94a81afb42d7fe23b8e7bf7eda9ea03385ba559d1cb4967c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_replay.py"
+    },
+    {
+      "bytes": 12855,
+      "sha256": "eb4b8cda8dcf18258f1c9324e04fcace83d5a407ca8e56e8c32587a04b7f07ef",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/prepare_q.py"
+    },
+    {
+      "bytes": 22819,
+      "sha256": "f6595e77847b2efea5449a94ec2931ef1d197544715904c330e2e9a10dc25bd7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_finetuning.py"
+    },
+    {
+      "bytes": 4897,
+      "sha256": "a4af8f8eed910750f93532fa3fe96a5cae8e20894f8e195e31ebd5d864e6b4fd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_replay_artifacts.py"
+    },
+    {
+      "bytes": 9993,
+      "sha256": "2c62331a0c445983569b781e666e4171edd55de94a149b40272f2e4388aea72c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/analyze_full_replay.py"
+    },
+    {
+      "bytes": 3182,
+      "sha256": "bbbcc5c4e1aaaf8e19c77e8358a07ef58222ec49bdee44ac4ad1d14aef1b5f00",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_pilot_artifacts.py"
+    },
+    {
+      "bytes": 5996,
+      "sha256": "ef0b6fa19136f7935804cf9ca4581e020163c280d9086d1278f7a9fdc48481dc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/check_q.py"
+    },
+    {
+      "bytes": 5644,
+      "sha256": "ad90e7b567e0d69a0ed1b19583ad6c029bf134ba8ca8678b0a91e0cafdb12b8a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/preview_grounding_phases.py"
+    },
+    {
+      "bytes": 3972,
+      "sha256": "9c93c86322b8a5bf4d04f67802d050aa44e3dcf8819a1206965b75b4d121266b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/evaluate_q.py"
+    },
+    {
+      "bytes": 5860,
+      "sha256": "9c162a386ddb56ec323d32b9c344901f386b4a427e2490aad288f6114c630871",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_full_replay_artifacts.py"
+    },
+    {
+      "bytes": 8145,
+      "sha256": "08059bbcbdcb0577b0960776b305ae7af8f9364d573a8753b7bb771e1732b9b6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_q_pipeline.py"
+    },
+    {
+      "bytes": 14269,
+      "sha256": "26c4ab319ac0ce4fb2f65478f712e920a838d6b292a016f2da2bf1f4c5680706",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/diagnose_grounding.py"
+    },
+    {
+      "bytes": 17499,
+      "sha256": "992fe531f31e27b4700e03948f5a2d0d93ba9ec68fec1085571476bd1e96cd57",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/report_q_pilot.py"
+    },
+    {
+      "bytes": 8883,
+      "sha256": "10b482c0abe93db474bb29c0a4945489d00e0bc9019cf9bd8b714846c4c16d83",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/scripts/rich/verify_staged_artifacts.py"
+    },
+    {
+      "bytes": 4994,
+      "sha256": "ad680b60f90b186e5c396cd8f9468be81f3aade5bf993c1bb65576081e8c5021",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/experiments/rich_supervision/IMPROVEMENT_STUDY_RUN.md"
+    },
+    {
+      "bytes": 2076,
+      "sha256": "79c209c158fc70cf75bbf7d525fed760f19c5e71210a31d6970baa01fa5ca562",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/tests/rich_supervision/test_improvements_torch.py"
+    },
+    {
+      "bytes": 258,
+      "sha256": "ae4b88559849baf6ae355d6990f8237664fbe3e84551f8484e4175a24ad5f5b8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/blends/source/tests/rich_supervision/test_improvements.py"
+    },
+    {
+      "bytes": 11472,
+      "sha256": "45cbf0442615a9440b40f431d949d070d1a564235b8d343e4529616c116e5a97",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/modal_improvements.py"
+    },
+    {
+      "bytes": 1578,
+      "sha256": "321b98e0c5d626e44c4eb18923b349bfa7316548a988adff7d2dd39e5a7b2d37",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/matched.py"
+    },
+    {
+      "bytes": 2021,
+      "sha256": "0775a3e511ef6394cfe00eb30f770350a968334a883a5415fe3c95ebd01a4dad",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/heads.py"
+    },
+    {
+      "bytes": 3524,
+      "sha256": "822e8b71ba87d9397f31e1d3a0e189879542b99e04a7c92c64c265292f5ec5aa",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/provenance.py"
+    },
+    {
+      "bytes": 1431,
+      "sha256": "d81bc1f58de0bad5be6991a8f32d7d6cad4b5f70a3b1734afb58aeb8d18aa78f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/reproducibility.py"
+    },
+    {
+      "bytes": 2726,
+      "sha256": "686953d837809358d7fa69119fa8414d6e45a119f98e242c557be757383b4a6d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/task_supervision.py"
+    },
+    {
+      "bytes": 1692,
+      "sha256": "c967bddbb9bc221204839737ce7afc1d0a129d2af60dd9d4794ddf97955d91be",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/finetuning.py"
+    },
+    {
+      "bytes": 3123,
+      "sha256": "8aa022e5b1f17d85f7f56596fc99e940a576a11182151317f7637747724f1dc3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/anchoring.py"
+    },
+    {
+      "bytes": 7408,
+      "sha256": "73eeb473150d191e8809f537b739c92a934ae1caf1352af5480648cfdcc9f407",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/splits.py"
+    },
+    {
+      "bytes": 2034,
+      "sha256": "024bda56d0b813a72a1bba5b4a372fb7c72c8b7b475876082bc039a85d535e3b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/transforms.py"
+    },
+    {
+      "bytes": 10329,
+      "sha256": "a9b5d003656d957c949969e375dae2f0002d83620d5d143250297e1221317ded",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/inspection.py"
+    },
+    {
+      "bytes": 11412,
+      "sha256": "87ece454f8ee4aa87894817e44ea760d3b7cb7336ab8535d66bd9f5d3301f9e7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/profiling.py"
+    },
+    {
+      "bytes": 3446,
+      "sha256": "b7af0de0f0f6c661bfff6aa6e704430ccac44a079d0c92a26db44895efcd40bd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/baseline.py"
+    },
+    {
+      "bytes": 1231,
+      "sha256": "c6f19c4cd97515ee062eda118ee34a331937d5e6ee3e6e963a26ddeefdfe6e62",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/results.py"
+    },
+    {
+      "bytes": 11446,
+      "sha256": "9852872f116733dce6762f92cd874bbbea70d23198af330916769e74352ef402",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/audit.py"
+    },
+    {
+      "bytes": 1431,
+      "sha256": "c8cc5c06cb1c47d0c40c8dc04bcf613a332f0c084f19c369321ca54bc515c07b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/gradient_diagnostics.py"
+    },
+    {
+      "bytes": 4020,
+      "sha256": "cd7ddd19d7afe6ee0be47d714916d9404564ad2194b2fda3f41de64246225b57",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/datasets.py"
+    },
+    {
+      "bytes": 4900,
+      "sha256": "40cddeb6353f72449a5e9a105d60cd3372eae7335c5d62d492fd8441e9c7ddc8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/replay.py"
+    },
+    {
+      "bytes": 9799,
+      "sha256": "dc951b4931d0b01959ebf5d918b513fd2c9cb07649a29bf742b6ebfa2fa2e1cf",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/remote_runtime.py"
+    },
+    {
+      "bytes": 3265,
+      "sha256": "3f3c8455c13eea34892e347cda54bce60b6ad92c12cf6ce67aa4aa20136ecae3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/staged.py"
+    },
+    {
+      "bytes": 2496,
+      "sha256": "b63a592d5d415895df557809d0fdff2e037533d689739d213944193840a34c50",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/improvements.py"
+    },
+    {
+      "bytes": 80,
+      "sha256": "60be56f782476deeb9882404127977627106b64e59d78f9f8ba862170e002972",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/lewam/rich_supervision/__init__.py"
+    },
+    {
+      "bytes": 10864,
+      "sha256": "acb0fa63eb079f257af738f253363deef8bab23f509f20bc3a5a53f7772cf1c3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_baseline.py"
+    },
+    {
+      "bytes": 17525,
+      "sha256": "20acd2f3d93a05ce237bff90a897382a69339ecf1754b144026ac8c664b56bf4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/diagnose_replay.py"
+    },
+    {
+      "bytes": 26398,
+      "sha256": "626faeff32f7084b8a530fe1c4ee9d595a509d791a67db881bc07a5e54e98a5a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_matched_evaluation.py"
+    },
+    {
+      "bytes": 8225,
+      "sha256": "a89115229e7fb9fee4fced94f1917ba32470ef6bb21f862be436760e7766e3d7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_reference_seeds.py"
+    },
+    {
+      "bytes": 8887,
+      "sha256": "22a04f375a7bbe399adddf8ace44e6c1d219638ef3fd229636aad08d5e536a3e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_improvement_artifacts.py"
+    },
+    {
+      "bytes": 3933,
+      "sha256": "37c79c6ee17b66136298a61cf0fd837bae7b7af32f6878eb30336304a3f057c1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/audit_reference_pairing.py"
+    },
+    {
+      "bytes": 2361,
+      "sha256": "5a33407f7f09fb13a86fcdac0c7287cafa1f83595b7273264a714fc846bc0a7d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/build_blends.py"
+    },
+    {
+      "bytes": 5083,
+      "sha256": "bce69af7d419609c77a53702317684bfa2138e92007a875d90619885c2397a4e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/reconstruct_stages.py"
+    },
+    {
+      "bytes": 24489,
+      "sha256": "088c867e4c1bd4bcb2a7216e2a9482e29ee0c873b328b1acad51e01da96e0774",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_grounding_diagnostics.py"
+    },
+    {
+      "bytes": 19916,
+      "sha256": "870224f6dee859b35990ba1103e094f9890c3a1db7a172dce1b7dd8e1403180e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_inference.py"
+    },
+    {
+      "bytes": 3711,
+      "sha256": "9ef2c2591c967fd1eef63fefa1158b0fda7d959d43bb24e835ccafe128a4a790",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_finetuning_artifacts.py"
+    },
+    {
+      "bytes": 23654,
+      "sha256": "7e624029645de5ab546db2ead70be5049454783f1fee274d76eb9d6ad3a9aca9",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_improvements.py"
+    },
+    {
+      "bytes": 21808,
+      "sha256": "b6abb78737b4d02055b1f486bd05d467312efe517f514243c4492a67d587bc24",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_staged.py"
+    },
+    {
+      "bytes": 10534,
+      "sha256": "b0aa96fb64371f629737e5733a6bed50ee4a95d23ba45f9a26c741f54e169a8f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/analyze_improvements.py"
+    },
+    {
+      "bytes": 7052,
+      "sha256": "160f47ea6a93183bd4f3cfef9aa1562f2a4a57504e44cd546bf073594d64f98d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/profile_baseline.py"
+    },
+    {
+      "bytes": 18314,
+      "sha256": "daf7b8e774de381c7b0beaa3db964b5e9477303e0bea65098d0fae49d8390a8c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_full_replay.py"
+    },
+    {
+      "bytes": 11275,
+      "sha256": "b3c477dab91a6dec1f592c0a47b235aec94b4d779027fde487e16a342f36be28",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/analyze_matched_evaluation.py"
+    },
+    {
+      "bytes": 19328,
+      "sha256": "86bbc149ef2ff3693816ef720662ef371f96929812559af48ec08d8b86317e8f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/train_staged.py"
+    },
+    {
+      "bytes": 4325,
+      "sha256": "33104605fa1c7b662678dced5383a4bc6936ee14eca0d25d3bda326b82e4f19f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/diagnose_historical_variation.py"
+    },
+    {
+      "bytes": 7401,
+      "sha256": "fdfdcc6fcdc3c46069e8f716b5377708da1e89b34368bb7db09d2dc1b9acbd13",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_matched_evaluation_artifacts.py"
+    },
+    {
+      "bytes": 2676,
+      "sha256": "7ac2445c5dbc3d695899543caaf381e216b09e69be6e4691e5da081d9e0ed713",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/serve_inference.py"
+    },
+    {
+      "bytes": 24643,
+      "sha256": "1602a36291cd7ee34f6f8fc86131bbcad8a73e5f4e8192d9888f03690b3babdb",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/train_improvements.py"
+    },
+    {
+      "bytes": 3465,
+      "sha256": "88b8e9f0ed7a66c6cd7a0c9c0e6622a627fc5128b45885990ec6400e90ad6dec",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/audit_recorded_replay.py"
+    },
+    {
+      "bytes": 1827,
+      "sha256": "44654835b4a59a5d63922930e39fc7c4fc82fe37cb0a3e682753f8bd78e10fb0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/inspect_data.py"
+    },
+    {
+      "bytes": 14780,
+      "sha256": "61e5be7686374ff33d71c65f5c04d81393822fc0b0d8c1a541ac6e40c418937c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_profile.py"
+    },
+    {
+      "bytes": 23154,
+      "sha256": "114f3502850026c2295d702a518854bed952e00ab91e5130ce339e7cbf3eab8e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/train_q.py"
+    },
+    {
+      "bytes": 1744,
+      "sha256": "85d2fdf4d6c61749e95111a8a6f17116a90fa6f0ee1125aa23c1334220a79691",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/audit.py"
+    },
+    {
+      "bytes": 5859,
+      "sha256": "e5756a0fe40536db065f6a99af2cf06c4dafcf6b984a9db0b1c47af5084a98de",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/prepare_task_labels.py"
+    },
+    {
+      "bytes": 18247,
+      "sha256": "23677236cf2ff2fa94a81afb42d7fe23b8e7bf7eda9ea03385ba559d1cb4967c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_replay.py"
+    },
+    {
+      "bytes": 12855,
+      "sha256": "eb4b8cda8dcf18258f1c9324e04fcace83d5a407ca8e56e8c32587a04b7f07ef",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/prepare_q.py"
+    },
+    {
+      "bytes": 22819,
+      "sha256": "f6595e77847b2efea5449a94ec2931ef1d197544715904c330e2e9a10dc25bd7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_finetuning.py"
+    },
+    {
+      "bytes": 2026,
+      "sha256": "71771ef617e246e3171d94644466d52ef9da2c22cedd65da512c5a5ff2a3ff25",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/continue_improvements.py"
+    },
+    {
+      "bytes": 4897,
+      "sha256": "a4af8f8eed910750f93532fa3fe96a5cae8e20894f8e195e31ebd5d864e6b4fd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_replay_artifacts.py"
+    },
+    {
+      "bytes": 9993,
+      "sha256": "2c62331a0c445983569b781e666e4171edd55de94a149b40272f2e4388aea72c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/analyze_full_replay.py"
+    },
+    {
+      "bytes": 3182,
+      "sha256": "bbbcc5c4e1aaaf8e19c77e8358a07ef58222ec49bdee44ac4ad1d14aef1b5f00",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_pilot_artifacts.py"
+    },
+    {
+      "bytes": 5996,
+      "sha256": "ef0b6fa19136f7935804cf9ca4581e020163c280d9086d1278f7a9fdc48481dc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/check_q.py"
+    },
+    {
+      "bytes": 5644,
+      "sha256": "ad90e7b567e0d69a0ed1b19583ad6c029bf134ba8ca8678b0a91e0cafdb12b8a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/preview_grounding_phases.py"
+    },
+    {
+      "bytes": 3972,
+      "sha256": "9c93c86322b8a5bf4d04f67802d050aa44e3dcf8819a1206965b75b4d121266b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/evaluate_q.py"
+    },
+    {
+      "bytes": 5860,
+      "sha256": "9c162a386ddb56ec323d32b9c344901f386b4a427e2490aad288f6114c630871",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_full_replay_artifacts.py"
+    },
+    {
+      "bytes": 8145,
+      "sha256": "08059bbcbdcb0577b0960776b305ae7af8f9364d573a8753b7bb771e1732b9b6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_q_pipeline.py"
+    },
+    {
+      "bytes": 14269,
+      "sha256": "26c4ab319ac0ce4fb2f65478f712e920a838d6b292a016f2da2bf1f4c5680706",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/diagnose_grounding.py"
+    },
+    {
+      "bytes": 17499,
+      "sha256": "992fe531f31e27b4700e03948f5a2d0d93ba9ec68fec1085571476bd1e96cd57",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/report_q_pilot.py"
+    },
+    {
+      "bytes": 8883,
+      "sha256": "10b482c0abe93db474bb29c0a4945489d00e0bc9019cf9bd8b714846c4c16d83",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/scripts/rich/verify_staged_artifacts.py"
+    },
+    {
+      "bytes": 4994,
+      "sha256": "ad680b60f90b186e5c396cd8f9468be81f3aade5bf993c1bb65576081e8c5021",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/experiments/rich_supervision/IMPROVEMENT_STUDY_RUN.md"
+    },
+    {
+      "bytes": 2872,
+      "sha256": "595df9c77c9534c6005ae87ba6cc8ad42edc9a7e4f82c70b73f490b9ad4b5017",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_baseline.py"
+    },
+    {
+      "bytes": 1078,
+      "sha256": "8bfe40958ab33ad5cf2ce2d5d9166ffd8550cf034991c74997aed0c7bfe71bf0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_matched.py"
+    },
+    {
+      "bytes": 2535,
+      "sha256": "a741393a4721a9a49be13f8e852249e7b36668f496de0c1a6ec22e1003f77fef",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_staged.py"
+    },
+    {
+      "bytes": 3321,
+      "sha256": "c690570d6010d47742808d23433ab5242934694f9e54ecbde55526953400cc12",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_q_splits.py"
+    },
+    {
+      "bytes": 1568,
+      "sha256": "fdc84c16f16360449222528301c460e3eecb3bb407c4141ff7f3510028076b3d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_inference_server.py"
+    },
+    {
+      "bytes": 3600,
+      "sha256": "683a62334bf9a147c6b2313ca26b9217ff214b4e865f6bf051c99f5be674e3a4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_replay.py"
+    },
+    {
+      "bytes": 1179,
+      "sha256": "f950b77627d5df2dff4fdca1e90df615f02a5cc02c8aeea46477486d7bfa1722",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_gradient_diagnostics.py"
+    },
+    {
+      "bytes": 5601,
+      "sha256": "96086a4ffedc61c8a0cb161fac3d4e81b809d13a3d09cfd754450210bb86732a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_improvements_torch.py"
+    },
+    {
+      "bytes": 5145,
+      "sha256": "aca3e3b4b7e3f07c9b2a53743a48bdb881527cae86d0c506a2ecf0a4db792696",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_profiling.py"
+    },
+    {
+      "bytes": 2031,
+      "sha256": "50f070d7a7399640b371cdd4982f3b1cc52eea17316274ec8c5f7670b1ea7053",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_provenance.py"
+    },
+    {
+      "bytes": 843,
+      "sha256": "e5084eece34c8033397af7665f48fe913733a2ac92d57634851947eb3e83e169",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_results.py"
+    },
+    {
+      "bytes": 3592,
+      "sha256": "23e1ed5acd4b9bbf84b04eadb131568ee46f94f14e929b2bce49690395fae582",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_q_runtime.py"
+    },
+    {
+      "bytes": 1436,
+      "sha256": "70c39113578fd40e035c4b265f6af525a7d49f5ec4163a3caf06aa2a0d36fe9c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_finetuning.py"
+    },
+    {
+      "bytes": 3371,
+      "sha256": "645bc4407ec01cd5e5b7365c3df01d80702080463a418d8b4c1eadd8da68f918",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_audit.py"
+    },
+    {
+      "bytes": 1649,
+      "sha256": "f43faa0a99f503cd16b2deb69009a7d70e0d1a98988aba7806d241357b235960",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_full_replay_analysis.py"
+    },
+    {
+      "bytes": 258,
+      "sha256": "ae4b88559849baf6ae355d6990f8237664fbe3e84551f8484e4175a24ad5f5b8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_improvements.py"
+    },
+    {
+      "bytes": 6152,
+      "sha256": "fca7aa0de4e48160eb741dc712801b09d677ffb8c0e190dbed6514c162d7a0a1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_inspection.py"
+    },
+    {
+      "bytes": 4816,
+      "sha256": "ba7db2f4d7428f48867a673cb3e4a40e9873e1ff123922a5754d0fbba3f28dc0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_remote_runtime.py"
+    },
+    {
+      "bytes": 743,
+      "sha256": "63b2bb611151ea0bb53f1744c258059da3b8421a9515e807863bb0818fcb7630",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/training_source/source/tests/rich_supervision/test_task_supervision.py"
+    },
+    {
+      "bytes": 72786,
+      "sha256": "a29e10ba8c43d3773d9f107ba75d8db1fa7f2da5597a7acaab770903e7014557",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend50/outcome.json"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "b253ea332b601381112bfb584ec86edd97bc065d1eeae313ed5aa5ba4253da37",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_results.txt"
+    },
+    {
+      "bytes": 72778,
+      "sha256": "9825599e9e20e7a21506b6d9f9dd3233a486f765c6e47c2b51e083e2a43b9727",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/frozen/outcome.json"
+    },
+    {
+      "bytes": 1541,
+      "sha256": "d199ae9b65ac1881e93bc544c4bb60e06f11d15427afb0f93bb5d4bfd7054724",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_results.txt"
+    },
+    {
+      "bytes": 72775,
+      "sha256": "74b693592ce51baf760e093c780a2ed5a62c7e0bce2643a8ac16c9ee8318c967",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend25/outcome.json"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "0885c805e67afdda5d736a4e5e7ab1ff52ce5c09a583adae85350775fc76badc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_results.txt"
+    },
+    {
+      "bytes": 72771,
+      "sha256": "aa44f6050495a43c861f8c568410b0f2e4df85e64014cc1b9f9f27ae787f9cdd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/staged/outcome.json"
+    },
+    {
+      "bytes": 1541,
+      "sha256": "706eba72cd106aa1f37f4b335b27790f641738c962cc8f45e6ea79d4dad1a494",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_results.txt"
+    },
+    {
+      "bytes": 72777,
+      "sha256": "a7b3cc6ae969dae5b70a038f5a0e56ea5e2b7fafdcb6e6805abe1e16a8844fb0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend75/outcome.json"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "c64486c7f1eb0984e62f8d18925689d011f42c6d3d9b9f46ba2d6802025fba44",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_results.txt"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "c64486c7f1eb0984e62f8d18925689d011f42c6d3d9b9f46ba2d6802025fba44",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/lewam_policy_improve_blend75_improve-three-20261020-v1_results.txt"
+    },
+    {
+      "bytes": 1541,
+      "sha256": "706eba72cd106aa1f37f4b335b27790f641738c962cc8f45e6ea79d4dad1a494",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/lewam_policy_stage_staged_staged-dense-seed7-20261020-v1_results.txt"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "0885c805e67afdda5d736a4e5e7ab1ff52ce5c09a583adae85350775fc76badc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/lewam_policy_improve_blend25_improve-three-20261020-v1_results.txt"
+    },
+    {
+      "bytes": 1541,
+      "sha256": "d199ae9b65ac1881e93bc544c4bb60e06f11d15427afb0f93bb5d4bfd7054724",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/lewam_policy_stage_frozen_staged-dense-seed7-20261020-v1_results.txt"
+    },
+    {
+      "bytes": 1539,
+      "sha256": "b253ea332b601381112bfb584ec86edd97bc065d1eeae313ed5aa5ba4253da37",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/lewam_policy_improve_blend50_improve-three-20261020-v1_results.txt"
+    },
+    {
+      "bytes": 58,
+      "sha256": "bc8031fc6eb460d116aa7d446be907353b014dd2064528fd35ac3438e3377765",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend50/progress.json"
+    },
+    {
+      "bytes": 14040,
+      "sha256": "0af950b3a06c1dada89bae21840e75af0c327bfd8615cec1d85cda3a3e3f8797",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend50/summary.json"
+    },
+    {
+      "bytes": 58,
+      "sha256": "bc8031fc6eb460d116aa7d446be907353b014dd2064528fd35ac3438e3377765",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/frozen/progress.json"
+    },
+    {
+      "bytes": 14036,
+      "sha256": "1c4b025297300da4df3450447fb7ebdd428e0f277bea691c12210ff7dd651d04",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/frozen/summary.json"
+    },
+    {
+      "bytes": 58,
+      "sha256": "bc8031fc6eb460d116aa7d446be907353b014dd2064528fd35ac3438e3377765",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend25/progress.json"
+    },
+    {
+      "bytes": 13999,
+      "sha256": "9df6a84a24950f8991289469d16d0f59b897e403760e527ce1426446a6d6eee3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend25/summary.json"
+    },
+    {
+      "bytes": 58,
+      "sha256": "bc8031fc6eb460d116aa7d446be907353b014dd2064528fd35ac3438e3377765",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/staged/progress.json"
+    },
+    {
+      "bytes": 13992,
+      "sha256": "92b0db3a729148d5761e92429e4a255cec14f08e656b430dc9335c07b674388b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/staged/summary.json"
+    },
+    {
+      "bytes": 58,
+      "sha256": "bc8031fc6eb460d116aa7d446be907353b014dd2064528fd35ac3438e3377765",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend75/progress.json"
+    },
+    {
+      "bytes": 14014,
+      "sha256": "91de3b23621099898d1bd1124b60606b71e7ee63c857c2c3cfc9a8ce2f8ba291",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/report/experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/stages/blend75/summary.json"
+    },
+    {
+      "bytes": 7126,
+      "sha256": "fa3bc3171d2e6c01092854b157342d313bd74cc0b0430adaec140a418db95ab6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/index.html"
+    },
+    {
+      "bytes": 59972,
+      "sha256": "726635864c7b6a3ec5438d3f17a2427ac9e3a76dc7031c004d82aa4d2b795e65",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/data.js"
+    },
+    {
+      "bytes": 73547,
+      "sha256": "c3b82d7190a3832a51765a01fcaf521379b8919ee404907c70b961ad0d4e4fac",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/data.json"
+    },
+    {
+      "bytes": 63505,
+      "sha256": "0c2fa4fcdbd24e358c19622eff70d4df367c45df85a2de1409833f09d2335229",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/manifest.json"
+    },
+    {
+      "bytes": 2036,
+      "sha256": "8298bbbfb2043981f497b6454670e81cebde9ad66f643fb3930dab4c3d2d3ec1",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/browser_validation.json"
+    },
+    {
+      "bytes": 484864,
+      "sha256": "0e91989640defd0a91db829c6d42838f7526166805df68a8434875abf2b6ebed",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/viewer_desktop.png"
+    },
+    {
+      "bytes": 369230,
+      "sha256": "8025be10f99825f0394021d57fe946bd395e81d0d7bef8df237c35d51b786e05",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/viewer_mobile.png"
+    },
+    {
+      "bytes": 294731,
+      "sha256": "c9acf29e98c73e2d61baec4133a9c0e0a40ad1969084ab926fee8567eb5d5026",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_0.mp4"
+    },
+    {
+      "bytes": 452376,
+      "sha256": "516d0845c373b00b943000d1151323db2a23bf243bbaf3ec2f0b9254a9d9f8fd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_1.mp4"
+    },
+    {
+      "bytes": 296211,
+      "sha256": "4a9fdea3811508a28dcce4a480cb582909a4d05ecc52a473332c3d07de6f2a0a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_10.mp4"
+    },
+    {
+      "bytes": 286946,
+      "sha256": "b755a15db7527ce70b30ce7b3e7c9c0795e9733287ef45977110eed02afc2179",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_11.mp4"
+    },
+    {
+      "bytes": 283155,
+      "sha256": "94abc585ba911d85e9a8ab135f0c6a35e3c332e8600eb838e600f1fbdb620be6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_12.mp4"
+    },
+    {
+      "bytes": 302592,
+      "sha256": "0e66bc20fc9c17982ee5c28189d63c52a31ffaa3600419cf650ff1f8f84b5b13",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_13.mp4"
+    },
+    {
+      "bytes": 310255,
+      "sha256": "3b1a0ea9eab9454ce960c57988137da2f914bf5245972f2490cd3e6157a16d13",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_14.mp4"
+    },
+    {
+      "bytes": 496509,
+      "sha256": "a91ca4bc55cf5573226b11b822ec3cc7aae073a3718a55ef5994e2b25770015d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_15.mp4"
+    },
+    {
+      "bytes": 513758,
+      "sha256": "f5a296753b6e0f8ba69c4fa967dadf2a80ffbf0fc74d8ea1fdfde84476131ff6",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_16.mp4"
+    },
+    {
+      "bytes": 296843,
+      "sha256": "f146f71f01e5885b8b32aaa29f0f6ecd3c180d0eecb33440f6c58873071fd9af",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_17.mp4"
+    },
+    {
+      "bytes": 494970,
+      "sha256": "4d36399cab33ac86398beb0409160a60ec634d80e8801ab422e7190a0ef1f6f2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_18.mp4"
+    },
+    {
+      "bytes": 292616,
+      "sha256": "97bce362ae3ba3083a3a5522eb294910895db171d302658d492baf3f46b65fe0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_19.mp4"
+    },
+    {
+      "bytes": 322625,
+      "sha256": "ca02a25b2808135debd61cc76eed6d3817db7b6ab729a4d58bd6d1156ed39944",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_2.mp4"
+    },
+    {
+      "bytes": 345637,
+      "sha256": "34add52d0a17020d0ea6055c52e0d64a1f18f5351d421d292064d9d6be5e8d03",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_3.mp4"
+    },
+    {
+      "bytes": 566358,
+      "sha256": "4f193423063b57e6ee82b67562995b6fc1c6545be1282e7eea8ed94487fba681",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_4.mp4"
+    },
+    {
+      "bytes": 416455,
+      "sha256": "7b0be6cab231b8f4ae4d03758fb40cdd6698cea271384aa39fc73cd7b26b3330",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_5.mp4"
+    },
+    {
+      "bytes": 267909,
+      "sha256": "d04487be0cbecd4c4fc026f9781ce5005330bf0f76450fd197dd5a59ddbf5145",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_6.mp4"
+    },
+    {
+      "bytes": 427092,
+      "sha256": "b662d02b75a578376ce949f3b4969f20df166ef83c660eae8e0b2fe933140d4a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_7.mp4"
+    },
+    {
+      "bytes": 692082,
+      "sha256": "ce5c8ce52a706ddb3754548af340dca615000dd37d913911d9640536a81ad285",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_8.mp4"
+    },
+    {
+      "bytes": 433644,
+      "sha256": "20a7dfa6d83f7bb79bd9430a8089b694113cca033820efe759ce608e92a0f46e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/0/env_9.mp4"
+    },
+    {
+      "bytes": 317003,
+      "sha256": "0acc8589bb3c600a0dcf226557eabb494c48e92af4d2a0375f90bc9ae11d88e7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_0.mp4"
+    },
+    {
+      "bytes": 307119,
+      "sha256": "73b2ba6f547b1320c518528368f95f33ae21f0ef388ec15ea36e4340c726c811",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_1.mp4"
+    },
+    {
+      "bytes": 338812,
+      "sha256": "6530919b88308aab41db49dd285e3c5521546d395ac209158221e50c2c8aabbd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_10.mp4"
+    },
+    {
+      "bytes": 284626,
+      "sha256": "7e83fd68a6b2b386d1ddccd0db9711414c3da89a71bb68f8a077a242d8c168b4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_11.mp4"
+    },
+    {
+      "bytes": 268881,
+      "sha256": "a0237dd4d13b095e9156457e3c20d993096815ec62335b6d62ffcdae9b2e0043",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_12.mp4"
+    },
+    {
+      "bytes": 304008,
+      "sha256": "85d4e362e81e51f7fab6e7097c34097d6863c3dcb235630cc5104a0f3d27b66d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_13.mp4"
+    },
+    {
+      "bytes": 484245,
+      "sha256": "ed41def0b38630fc8500a8ab1b9815d8973d5984555e36839e59ac43ec4511d0",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_14.mp4"
+    },
+    {
+      "bytes": 524238,
+      "sha256": "51f0cc36a30a8d5127d0fcffe30035e255f8678b5276c871e44e9064dd613c81",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_15.mp4"
+    },
+    {
+      "bytes": 412324,
+      "sha256": "3b4f31b7f6d93c6532207d229ec890de72759685730b98bc48019da3d4773559",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_16.mp4"
+    },
+    {
+      "bytes": 397636,
+      "sha256": "599a337d6cf33230c5e2ca45c729d0c2d63338af163b501431c109e67fe7d6ab",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_17.mp4"
+    },
+    {
+      "bytes": 411798,
+      "sha256": "b584fe741b2c8cb8f0dfc629bcf51427bff6406d1b4df6080f9ad4e69e042be2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_18.mp4"
+    },
+    {
+      "bytes": 313008,
+      "sha256": "428ef9a1ff74d565dc3636363e496cd64bf5dff800e8912f0484a1459609e9cd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_19.mp4"
+    },
+    {
+      "bytes": 316214,
+      "sha256": "2ef5774f1baeb22980c91cea0628d187c354d6ca702d4889ace292e19d46ab5b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_2.mp4"
+    },
+    {
+      "bytes": 304857,
+      "sha256": "3e83bfd46f0e9d5dfdd0e54eac6e27f2fbcd40a8eced53acc62b8f093bb346f7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_3.mp4"
+    },
+    {
+      "bytes": 523417,
+      "sha256": "6ff199d25ce9e1b9fb5b7d867542aaa91c40ec032919944ffbe1cf5a4f032231",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_4.mp4"
+    },
+    {
+      "bytes": 341155,
+      "sha256": "4a5062e2b6488692f56b6e039951f07ee8e3b61e7fa224e48027142b0929928d",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_5.mp4"
+    },
+    {
+      "bytes": 524496,
+      "sha256": "b7a2495647d353b6bc449ca2ef14a2fc5bad22e4f53877044e4105275ec7ef1e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_6.mp4"
+    },
+    {
+      "bytes": 312039,
+      "sha256": "bcaa8a9789696bd440b9f72f7123cc40b8dbb80a224614c00dddca13940fc2c5",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_7.mp4"
+    },
+    {
+      "bytes": 307496,
+      "sha256": "11b1cf2f38a1a201d403145ec16b731f47d9fb5d5363f7120f268c9249414a10",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_8.mp4"
+    },
+    {
+      "bytes": 279968,
+      "sha256": "aa8fc555554b4dce970d8fcdde64b657a003cfb4ed7fef837b65dd5d0cb513fc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/1/env_9.mp4"
+    },
+    {
+      "bytes": 292512,
+      "sha256": "e056f9dd9d1d639d71f43017f321043472b2efc699c2ebc739d0931115d53eb2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_0.mp4"
+    },
+    {
+      "bytes": 400767,
+      "sha256": "4897069222883aba0eb713500233999fbd935f7f3df46330f3e85e927b1e34ba",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_1.mp4"
+    },
+    {
+      "bytes": 304462,
+      "sha256": "685262eb425eb5029d0ced99ff81181118378d258c26727b2ff67f54d6c9d024",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_10.mp4"
+    },
+    {
+      "bytes": 385310,
+      "sha256": "25a66d0368293c5aba18c799939dbe789641e467a593fbdf398064971fe062bd",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_11.mp4"
+    },
+    {
+      "bytes": 336412,
+      "sha256": "8f6086517967629a8e966e4c193c8e1198d7b3c973e545f45cf4d9f54c6ce425",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_12.mp4"
+    },
+    {
+      "bytes": 309366,
+      "sha256": "84e3fcd5f9a09cf41a319156db07be1b7a7c5ef3d4acc826a2835a8ba0d7f3e4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_13.mp4"
+    },
+    {
+      "bytes": 365579,
+      "sha256": "227fcec3ada73383d4af280ab00a0215396b77105f4d2efeeea0438c6c553e42",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_14.mp4"
+    },
+    {
+      "bytes": 463431,
+      "sha256": "487d84d4669f276d5d12346c84b0a3be32c2618d07f84da3e6c7027f6a867583",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_15.mp4"
+    },
+    {
+      "bytes": 618968,
+      "sha256": "82e8fd67d4b92e39b1a407d4e9a6fe8886928326a835939efcc0421fb7a0d93e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_16.mp4"
+    },
+    {
+      "bytes": 285005,
+      "sha256": "ec8e12997ca3eeb9694e0c1b1acf052b8a729085068c2d087ff460d2510e6916",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_17.mp4"
+    },
+    {
+      "bytes": 506298,
+      "sha256": "7212d2694a6af85245194945b155d94cf7f884bf4f833714807d400cc62d48f3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_18.mp4"
+    },
+    {
+      "bytes": 290822,
+      "sha256": "1e3f151c43cb9cb21d712a06426ca99f540b008d9589b7d6ebc0ce264de902d8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_19.mp4"
+    },
+    {
+      "bytes": 328837,
+      "sha256": "e1c1dab50c9a7ffe975264fe2afc290f08ac14fc5d56463ed7168208c0871463",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_2.mp4"
+    },
+    {
+      "bytes": 330307,
+      "sha256": "44f7bf99fcb91b8c217f3cbc2b3644689743aeed1b6690ca9463c6d95ae1d5cf",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_3.mp4"
+    },
+    {
+      "bytes": 512252,
+      "sha256": "73383dee7a06001c24057a597cb7752320d82031a681372205e62ba7e33ce4d2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_4.mp4"
+    },
+    {
+      "bytes": 378655,
+      "sha256": "9fec27ba912b4a773a0b1d27e995f302e95c5ad8dc683346b234d0359aeb255c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_5.mp4"
+    },
+    {
+      "bytes": 281892,
+      "sha256": "ab080ded60d4a54bb8e0ccd0063cfc34b0adac5bccc1e93d1b2666280534336a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_6.mp4"
+    },
+    {
+      "bytes": 327776,
+      "sha256": "cfd65b0eea21fe1f1c9d907eefa61685aa1b0744d29c84f8de5943ed05aadee4",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_7.mp4"
+    },
+    {
+      "bytes": 299296,
+      "sha256": "9a6590742015e9e729ad4d8d28408ed81f892d5155341d480668fb70b3d1d803",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_8.mp4"
+    },
+    {
+      "bytes": 297540,
+      "sha256": "bd688ac75d774f62791876a81551a6a9a0000a562a367d015d708b6685f7aa6f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/2/env_9.mp4"
+    },
+    {
+      "bytes": 617099,
+      "sha256": "2084580b3766bbbf6251dacdfd3bc09cd190780d202f30c0044e95879d4a401e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_0.mp4"
+    },
+    {
+      "bytes": 544808,
+      "sha256": "59c0038ca24027848a9d544396cfcd47c4dfe8d239bdde0f6e097b78e4fa966b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_1.mp4"
+    },
+    {
+      "bytes": 265734,
+      "sha256": "9d4753596fd226809789d1288f964ab289078facc8c5dbe3c42a1d27ab66df89",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_10.mp4"
+    },
+    {
+      "bytes": 294019,
+      "sha256": "0e50c34eb95685acb4f843697046dd7d8ef6b0cf8b0684bdf5a57b5d4b55519e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_11.mp4"
+    },
+    {
+      "bytes": 275362,
+      "sha256": "9ea7db643b10340c298a09afd701c9c01f38d88579366b66e9e1e46937df3a6f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_12.mp4"
+    },
+    {
+      "bytes": 295995,
+      "sha256": "22cf22b4e898f9e2f227d19d49e9c61cec8738ec1f6a88a805a8a52dbad9000a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_13.mp4"
+    },
+    {
+      "bytes": 293124,
+      "sha256": "f1861a3f1cd3f21a2340278ebf44e75d9a68794beb669bfde41dc917a9279ead",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_14.mp4"
+    },
+    {
+      "bytes": 370601,
+      "sha256": "58b96e5ffe59a5bf4a5ebbd5ffb30b38a1d9e24505aba35c1df19a3dd3faa30e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_15.mp4"
+    },
+    {
+      "bytes": 466007,
+      "sha256": "a0088959d79593e4f70f58214961bc3290f06694f5d806a74ac4888d527c3e56",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_16.mp4"
+    },
+    {
+      "bytes": 607904,
+      "sha256": "079047ebca3acf9c59c0bba9201a90d168b1bf14443bf06b2da59dbc315e90ef",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_17.mp4"
+    },
+    {
+      "bytes": 381867,
+      "sha256": "419e5d1da5e6d1d3ccd72bbf80279ccc96bff08615b771c22fef8207f1949a2f",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_18.mp4"
+    },
+    {
+      "bytes": 473022,
+      "sha256": "06f2b1f12bdbf30bd411b96eb7769d105a7db2ec525d238a97af9b31ff70e898",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_19.mp4"
+    },
+    {
+      "bytes": 302478,
+      "sha256": "aa0da9b872e80e342d87b93e09c7ca16a5581477aca6dffbab9834f8bcdf3506",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_2.mp4"
+    },
+    {
+      "bytes": 333268,
+      "sha256": "07f2cd1fa547ad84d7894680f145e26048d56f0bb6e0619681e26c6aa78e86fa",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_3.mp4"
+    },
+    {
+      "bytes": 599885,
+      "sha256": "12b38d7d860c9436e752792c69278bf05d721f1126779ddcf33a0d3864f88b1a",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_4.mp4"
+    },
+    {
+      "bytes": 306662,
+      "sha256": "8b48265d874544e8d10996f53623fc5f680e9ac770debcff8c046317da2c94f5",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_5.mp4"
+    },
+    {
+      "bytes": 279790,
+      "sha256": "f09d847ce0876ef6a3760296619bd822a636fb69e9bc87dbd064a95aef781736",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_6.mp4"
+    },
+    {
+      "bytes": 284310,
+      "sha256": "69ebe804d036334fa6df98d229da2eed3baf705badde69caf1e59d3a3ec684fe",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_7.mp4"
+    },
+    {
+      "bytes": 305595,
+      "sha256": "be8690f600d0e402997110ea597a88feb3630f3011791e056237c983bb64af11",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_8.mp4"
+    },
+    {
+      "bytes": 357590,
+      "sha256": "4cb61775814a4c722c3f29ad86de08ec2742002bde8455892a79f58387cd4fdc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/3/env_9.mp4"
+    },
+    {
+      "bytes": 414568,
+      "sha256": "88e29bd0fbcfa75fecc1d417c7baa51d2271f32b77cba3838b98dbe42fac68b3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_0.mp4"
+    },
+    {
+      "bytes": 291252,
+      "sha256": "1ca747e23ba53a8175be9f23cfd5c2293841ba75e6f07e06a38579a06fc913b3",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_1.mp4"
+    },
+    {
+      "bytes": 362301,
+      "sha256": "27d7117ded9401720703efd3510753a3cd4b63d44820fdea0b0aff5ce41c2b63",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_10.mp4"
+    },
+    {
+      "bytes": 407635,
+      "sha256": "a6a917b4f8c47cc1fc699a45fb4c633807648bcade5e2937f6a2bf63343d43be",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_11.mp4"
+    },
+    {
+      "bytes": 368958,
+      "sha256": "a9f3670527cb7eb73a07f4c5ba40b849502ed65c78ab3f04c2d107d0e6b91cb2",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_12.mp4"
+    },
+    {
+      "bytes": 636545,
+      "sha256": "26511bff40d78ca82b7ef124d878581f1b5d2f1c03303decf0848fabebafea73",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_13.mp4"
+    },
+    {
+      "bytes": 312369,
+      "sha256": "463087b75d200001c0b2e179a36553f45f071a1f3af39b7337863ca2ebb32624",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_14.mp4"
+    },
+    {
+      "bytes": 443195,
+      "sha256": "0fe0a76d4c6fa987ae85bb891b81da34a175278f7c168e3085dcbfb49a796579",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_15.mp4"
+    },
+    {
+      "bytes": 538394,
+      "sha256": "86faa90c923e90687d07dadf844b194c837d39b1a4b4f2e96ac91f97fd285c75",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_16.mp4"
+    },
+    {
+      "bytes": 524913,
+      "sha256": "c1c7759a8b7bb3d5651f66722e015a86ef0a26914f0e574985367820001c9f97",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_17.mp4"
+    },
+    {
+      "bytes": 375749,
+      "sha256": "23a4d10497dddfd5675628082702ae8a8932e10ce975fa892459b651a5b42091",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_18.mp4"
+    },
+    {
+      "bytes": 326079,
+      "sha256": "0ecc97c624f13562b487d0f812884f9eb0b726b60b111e30aa5b0fe325a2f08b",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_19.mp4"
+    },
+    {
+      "bytes": 335619,
+      "sha256": "60fd33463609d01c9d9a160ffd206fedc8b1f3ff27d20e6d0acfce0811cd9868",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_2.mp4"
+    },
+    {
+      "bytes": 321429,
+      "sha256": "c606797d53876d99f4113dd56676bdf202f568d3de435d82b7197f9754a96b60",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_3.mp4"
+    },
+    {
+      "bytes": 294809,
+      "sha256": "1fc7a33a667d780bc931d10a1efdeedc34a90eed7d9379e605acd7539fe68dc7",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_4.mp4"
+    },
+    {
+      "bytes": 446005,
+      "sha256": "51ca59f631340ef90191cae11d86ca74395217fc53462a4805b65a8f2c554ea8",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_5.mp4"
+    },
+    {
+      "bytes": 488222,
+      "sha256": "cc4165960188f51a3f9346e18b3750e5c3a8459993ab8e08e9dd1cfc7b5b591c",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_6.mp4"
+    },
+    {
+      "bytes": 313653,
+      "sha256": "aa54172aa44b06ab5517173fcf60694a2ec35199bb8799f7fceda0a4fe956acc",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_7.mp4"
+    },
+    {
+      "bytes": 298653,
+      "sha256": "d402bd28a6f504c7b28dba0f1a074a4793fc3690409870916f9265d9e897b20e",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_8.mp4"
+    },
+    {
+      "bytes": 397035,
+      "sha256": "dd717946271df70210e312b31901a1118bc92cdae754cd318479cc19202065a9",
+      "volume_path": "/artifacts/three_improvements/improve-three-20261020-v1/viewer_blends/agent/4/env_9.mp4"
+    }
+  ],
+  "historical_results_preserved": true,
+  "local_tests": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 4,
+    "tests": 90
+  },
+  "manual_visual_review": [
+    "results",
+    "paired stages",
+    "replay variation",
+    "recorded inference",
+    "desktop/mobile viewer"
+  ],
+  "native_video_hashes_verified": 100,
+  "phase": "blends",
+  "phase_files_sha_verified": 5,
+  "prefix": "/artifacts/three_improvements/improve-three-20261020-v1",
+  "protected_upstream_files": 54,
+  "readback_files": 368,
+  "status": "passed",
+  "test_evaluated": false,
+  "trace_and_replan_files_sha_verified": 10,
+  "volume": "lewam-rich-supervision-storage"
+}

@@ -75,7 +75,8 @@ def main():
         values=[comp['failure_categories'][a][category] for a in arms]
         st.barh(y,values,left=left,color=color,hatch=hatch,edgecolor='white',label=label)
         for i,v in enumerate(values):
-            if v:st.text(left[i]+v/2,i,str(v),ha='center',va='center',color='#172033' if category=='assembly_lost' else 'white')
+            if v:st.text(left[i]+v/2,i,str(v),ha='center',va='center',color='#172033',
+                bbox={'facecolor':'white','edgecolor':'none','alpha':.9,'pad':1})
         left+=values
     st.set(yticks=y,yticklabels=[SHORT[a] for a in arms],xlabel='Failed starts / 20',title='Reconstructed failure stages',xlim=(0,max(5,int(left.max())+1)));st.invert_yaxis()
     st.legend(loc='upper left',bbox_to_anchor=(0,-.14),fontsize=9,frameon=False)
@@ -105,7 +106,7 @@ def main():
         fig.text(.05,.025,'Measured on fixed validation histories/labels. Action drift uses the full native action decoder with identical noise.\nLower prediction losses or action drift do not establish higher simulator task success. Task labels are reconstructed training targets.',fontsize=9,color='#475569')
         save(fig,'learning')
         label=comp['task_labels'];fig,ax=plt.subplots(figsize=(12,5.8));fig.subplots_adjust(top=.8,bottom=.23,left=.08,right=.98)
-        names=['Frame contact','Tool contact','Assembled','Tool hanging','3-frame success'];x=np.arange(5)
+        names=['Frame contact','Tool contact','Assembled','Tool hanging','3-frame success\n(excluded from loss)'];x=np.arange(5)
         for offset,partition,color in [(-.19,'train','#0072b2'),(.19,'validation','#d55e00')]:
             n=2385 if partition=='train' else 299;counts=np.array(label['positive_counts'][partition]);bars=ax.bar(x+offset,100*counts/n,.36,label=f'{partition} · n={n}',color=color)
             ax.bar_label(bars,[str(int(c)) for c in counts],padding=3,fontsize=9)
@@ -135,8 +136,16 @@ def main():
     best_index=max((i for i,a in enumerate(arms) if a in (*BLENDS,*FITS)),key=lambda i:scores[i]);best_arm=arms[best_index]
     best=scores[best_index];finding=(f'The highest observed new candidate scored {best}/20 versus frozen {scores[0]}/20. '
         +('A validation gain was observed; independent confirmation is pending.' if best>scores[0] else 'No candidate exceeded frozen in this comparison.'))
+    if variation:
+        finding=f'Best new candidate: {best}/20. Fresh frozen: {scores[0]}/20; retained frozen replay: 16/20. '+(
+            'No new candidate exceeded the retained frozen score; a robust gain is not established.' if best<=16
+            else 'A higher validation score was observed; independent confirmation remains pending.')
+    intro=('Compare actual inference from the frozen policy, the previous supervised policy, and three fixed weight blends. '
+        'Action-preserving and task-supervised fits are pending.' if args.phase=='blends' else
+        'Compare actual inference from weight blending, action-preserving fine-tuning, and task-specific supervision.')
+    intro+=' All policies face the same twenty familiar validation starts. The fifty-start test remains sealed.'
     payload={'arms':arms,'models':labels,'scores':scores,'finding':finding,'rows':rows,'paired':paired,'videos':videos,'defaultRight':best_index,
-        'limitations':comp['limits'],'test_evaluated':False,'comparison_sha256':file_sha256(comp_path)}
+        'intro':intro,'phase':args.phase,'limitations':comp['limits'],'test_evaluated':False,'comparison_sha256':file_sha256(comp_path)}
     atomic_json(viewer/'data.json',payload);(viewer/'data.js').write_text('window.IMPROVEMENT_DATA='+json.dumps(payload)+';\n')
     shutil.copyfile(ROOT/'scripts/rich/improvements_viewer.html',viewer/'index.html')
     selected=[]
@@ -182,7 +191,9 @@ Action drift compares complete native action-decoder outputs on sixteen fixed va
 
 ![Task-label support](figures/improvements_all_label_coverage.png)
 
-Task targets use **2,385 training and 299 validation rows** from the existing center-crop cache. Geometry is relative to the stand/frame; translations use 0.1 m scaling, rotations use axis vectors and two rotation columns. Binary targets are bilateral-finger contact proxies, assembly, hanging, and success at three consecutive demonstration states. Every future state stays within its demonstration. Class weights use train counts only. No test labels were generated; oracle targets are never policy inputs. Existing simulator alignment is reused with the documented dataset robosuite-1.4.1 versus reconstruction-1.5.1 mismatch.'''
+Task targets use **2,385 training and 299 validation rows** from the existing center-crop cache. Geometry is relative to the stand/frame; translations use 0.1 m scaling, rotations use axis vectors and two rotation columns. The four active binary targets are bilateral-finger contacts, assembly, and hanging. Hanging has only **10 positive training rows**, so its learning evidence is limited.
+
+The first label gate stopped before any fit because three-frame persistent success had only **one** positive training row. A documented CPU-only repair reused the exact saved label bytes and excluded only this unsupported channel from loss/learning metrics in all arms. Raw persistence labels/counts remain diagnostic; its unused head output is not interpreted. No support threshold was lowered and no new simulator rollout or target value was added. Every future state stayed within its demonstration. Class weights use train counts only. No test labels were generated; oracle targets are never policy inputs. Existing simulator alignment is reused with the documented dataset robosuite-1.4.1 versus reconstruction-1.5.1 mismatch.'''
     title='IMPROVEMENT_STUDY_REPORT.md' if args.phase=='all' else 'BLEND_RESULTS.md'
     report=f'''# Three improvement experiments · {'completed comparison' if args.phase=='all' else 'blend milestone'}
 

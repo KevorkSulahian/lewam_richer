@@ -30,10 +30,10 @@ def checked_sources(output,label):
     if receipt['status']!='passed':raise ValueError('Protected native source changed')
 
 
-def cost(output,label,start):
+def cost(output,label,start,rate=.00085992):
     seconds=time.monotonic()-start
     atomic_json(output/f'compute_{label}.json',{'kind':'requested_function_resource_proxy_not_invoice',
-        'seconds':seconds,'estimated_usd':seconds*.00085992,'rate_usd_per_second':.00085992,
+        'seconds':seconds,'estimated_usd':seconds*rate,'rate_usd_per_second':rate,
         'exclusions':'Build/startup/storage/egress; RLM resources and ledgers untouched.'})
 
 
@@ -157,6 +157,7 @@ def fit_policies():
         checked_sources(out,'fit')
         result=run_logged([sys.executable,'scripts/rich/train_improvements.py','--storage',str(STORAGE),
             '--q-artifacts',str(STORAGE/'q/q-prepare-20261019-v4'),'--output',str(out/'training'),
+            '--task-labels',str(out/'task_labels_v2'),
             '--run-id',RUN_ID],root=REMOTE,output=out,name='fit',timeout=9900,commit=volume.commit)
         if result['status']!='passed':raise RuntimeError('Matched training failed')
         summary=json.loads((out/'training/training_summary.json').read_text())
@@ -176,3 +177,42 @@ def train():
     for candidate in FITS:invoke(evaluate,(candidate,),candidate,dest)
     atomic_json(dest/'training_completed.json',{'status':'passed','training_arms':FITS,
         'new_rollouts_this_stage':60,'total_new_rollouts':160,'test_evaluated':False})
+
+
+@app.function(image=image,cpu=(8,8),memory=(98304,98304),volumes={str(STORAGE):volume},
+    env={'CUBLAS_WORKSPACE_CONFIG':':4096:8'},timeout=600,startup_timeout=600,retries=0,
+    max_containers=1,single_use_containers=True,scaledown_window=2)
+def repair_labels():
+    start=time.monotonic();out=root_dir();marker=out/'label_repair_started.json'
+    if marker.exists():raise ValueError('Label repair is single-use')
+    atomic_json(marker,{'created_at':utc_now(),'gpu':False,'new_target_values':False});volume.commit()
+    try:
+        checked_sources(out,'label_repair')
+        result=run_logged([sys.executable,'-m','pytest',*TESTS,'tests/rich_supervision/test_task_supervision.py',
+            'tests/rich_supervision/test_staged.py','-q',f'--junitxml={out}/repair_tests.xml'],
+            root=REMOTE,output=out,name='repair_tests',timeout=120,commit=volume.commit)
+        if result['status']!='passed':raise RuntimeError('Masked-label tests failed')
+        result=run_logged([sys.executable,'scripts/rich/repair_task_labels.py','--storage',str(STORAGE)],
+            root=REMOTE,output=out,name='label_repair',timeout=360,commit=volume.commit)
+        if result['status']!='passed':raise RuntimeError('Recorded label repair failed')
+        manifest=json.loads((out/'task_labels_v2/manifest.json').read_text())
+        summary={'status':'passed','binary_loss_mask':manifest['binary_loss_mask'],
+            'label_sha256':manifest['label_sha256'],'target_values_changed':False,'gpu':False}
+    except Exception as exc:summary={'status':'failed','error':f'{type(exc).__name__}: {exc}'}
+    atomic_json(out/'label_repair_summary.json',summary);cost(out,'label_repair',start,rate=.00031792);volume.commit()
+    return {'summary':summary,'bundle':evidence_bundle(out)}
+
+
+@app.local_entrypoint()
+def repaired_train():
+    dest=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    if json.loads((dest/'improvements/labels_summary.json').read_text())['status']!='failed':
+        raise ValueError('Repair requires the preserved V1 support-gate failure')
+    if (dest/'call_fit.json').exists():raise ValueError('No training retry is authorized by this label-only repair')
+    snapshot(dest/'label_repair_source')
+    invoke(repair_labels,(),'label_repair',dest)
+    invoke(fit_policies,(),'fit',dest,timeout=11000)
+    for candidate in FITS:invoke(evaluate,(candidate,),candidate,dest)
+    atomic_json(dest/'training_completed.json',{'status':'passed','training_arms':FITS,
+        'new_rollouts_this_stage':60,'total_new_rollouts':160,'test_evaluated':False,
+        'repair':'Persistent target excluded from loss; V1 label values retained unchanged'})

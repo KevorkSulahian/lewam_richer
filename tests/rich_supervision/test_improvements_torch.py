@@ -93,3 +93,16 @@ def test_canonical_checkpoint_anchor_and_full_decoder_interfaces():
     loss=action_anchor(student,teacher,batch,7,device);loss.backward()
     assert loss>0 and any(p.grad is not None and p.grad.abs().sum()>0 for p in student.encoder.projector.parameters())
     assert all(p.grad is None for p in teacher.parameters())
+
+
+def test_unsupported_persistence_target_never_contributes_loss_or_gradient():
+    from lewam.rich_supervision.task_supervision import task_loss
+    prediction=torch.zeros(4,20,requires_grad=True);geometry=torch.zeros(4,15);binary=torch.zeros(4,5)
+    mask=[True,True,True,True,False]
+    first,metrics=task_loss(prediction,geometry,binary,torch.ones(5),mask)
+    changed=binary.clone();changed[:,-1]=1.
+    second,_=task_loss(prediction,geometry,changed,torch.ones(5),mask)
+    torch.testing.assert_close(first,second);first.backward()
+    assert torch.equal(prediction.grad[:,-1],torch.zeros(4))
+    assert prediction.grad[:,15:19].abs().sum()>0
+    assert metrics['active_binary_targets']==4 and 'persistent_brier' not in metrics

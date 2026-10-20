@@ -24,15 +24,15 @@ def main():
     assert file_sha256(ev/f'comparison_{args.phase}.json')==build['comparison_sha256']
     for name,digest in build['figure_sha256'].items():assert file_sha256(exp/'figures'/name)==digest
     for name,digest in build['viewer_hashes'].items():assert file_sha256(viewer/name)==digest
-    sources=['blends']+(['training_source'] if args.phase=='all' else [])
+    sources=['blends']+(['training_source','label_repair_source'] if args.phase=='all' else [])
     for snapshot in sources:
         for name,digest in json.loads((evidence/snapshot/'source_manifest.json').read_text()).items():
             assert file_sha256(evidence/snapshot/'source'/name)==digest
-    protected=['prepare',*comp['arms']]+(['labels','fit'] if args.phase=='all' else [])
+    protected=['prepare',*comp['arms']]+(['labels','label_repair','fit'] if args.phase=='all' else [])
     for label in protected:
         source=json.loads((ev/f'protected_{label}.json').read_text());assert source['status']=='passed' and source['verified_file_count']==54
     tests={}
-    for path,count in [(ev/'tests.xml',10)]+([(ev/'training_tests.xml',18)] if args.phase=='all' else []):
+    for path,count in [(ev/'tests.xml',10)]+([(ev/'training_tests.xml',18),(ev/'repair_tests.xml',19)] if args.phase=='all' else []):
         suites=ET.parse(path).getroot().findall('testsuite');row={k:sum(int(s.attrib[k]) for s in suites) for k in ['tests','errors','failures','skipped']}
         assert row['tests']==count and row['errors']==row['failures']==row['skipped']==0;tests[path.name]=row
     volume=modal.Volume.from_name('lewam-rich-supervision-storage');bulk=ROOT.parent/'artifacts/three_improvements'/RUN_ID
@@ -57,7 +57,7 @@ def main():
         assert all(t==traces[0] for t in traces)
     qa=json.loads((viewer/'browser_validation.json').read_text());assert qa['status']=='passed'
     shutil.copyfile(viewer/'browser_validation.json',ev/f'browser_validation_{args.phase}.json')
-    labels=['prepare',*comp['arms']]+(['labels','fit'] if args.phase=='all' else [])
+    labels=['prepare',*comp['arms']]+(['labels','label_repair','fit'] if args.phase=='all' else [])
     app_ids={json.loads((evidence/f'call_{label}.json').read_text())['app_id'] for label in labels}
     apps=json.loads(subprocess.check_output([sys.executable,'-m','modal','app','list','--json'],text=True))
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
@@ -68,13 +68,14 @@ def main():
     prefix=f'/artifacts/three_improvements/{RUN_ID}';files=[exp/build['report'],exp/'IMPROVEMENT_STUDY_RUN.md',exp/'README.md',exp/'IMPLEMENTATION_STATUS.md',exp/'protocol.json',ROOT/'AGENTS.md']
     files += [exp/'figures'/name for name in build['figure_sha256']]
     files += [ROOT/name for name in ['modal_improvements.py','lewam/rich_supervision/improvements.py','lewam/rich_supervision/anchoring.py','lewam/rich_supervision/task_supervision.py',
-        'scripts/rich/build_blends.py','scripts/rich/prepare_task_labels.py','scripts/rich/train_improvements.py','scripts/rich/analyze_improvements.py',
+        'scripts/rich/build_blends.py','scripts/rich/prepare_task_labels.py','scripts/rich/repair_task_labels.py','scripts/rich/train_improvements.py','scripts/rich/analyze_improvements.py',
         'scripts/rich/diagnose_historical_variation.py','scripts/rich/report_improvements.py','scripts/rich/improvements_viewer.html',
         'scripts/rich/verify_improvements_viewer.mjs','scripts/rich/verify_improvement_artifacts.py','scripts/rich/serve_inference.py',
         'tests/rich_supervision/test_improvements.py','tests/rich_supervision/test_improvements_torch.py','tests/rich_supervision/test_task_supervision.py']]
     files += [exp/'evidence/local/improvements_tests.xml']
     files += [p for p in evidence.rglob('*') if p.is_file() and p.suffix in {'.json','.py','.md','.txt','.xml'} and p.name not in {'replans.json','artifact_verification_blends.json','artifact_verification_all.json'}]
-    pairs=[(p,f'{prefix}/report/{p.relative_to(ROOT)}') for p in dict.fromkeys(files)]
+    report_prefix=f'{prefix}/report_{args.phase}'
+    pairs=[(p,f'{report_prefix}/{p.relative_to(ROOT)}') for p in dict.fromkeys(files)]
     for name in ['index.html','data.js','data.json','manifest.json','browser_validation.json','viewer_desktop.png','viewer_mobile.png']:
         pairs.append((viewer/name,f'{prefix}/viewer_{args.phase}/{name}'))
     for key,metadata in build['videos'].items():
@@ -100,7 +101,7 @@ def main():
         'local_tests':local_tests,'canonical_tests':tests,'protected_upstream_files':54,
         'all_3840_training_gradient_rows_verified':args.phase=='all','manual_visual_review':['results','paired stages','replay variation','recorded inference','desktop/mobile viewer'],
         'test_evaluated':False,'historical_results_preserved':True})
-    remote=f'{prefix}/report/{target.relative_to(ROOT)}'
+    remote=f'{report_prefix}/{target.relative_to(ROOT)}'
     with volume.batch_upload(force=True) as batch:batch.put_file(target,remote)
     verify((target,remote));print(json.dumps({'status':'passed','phase':args.phase,'readback_files':len(checked),'prefix':prefix},indent=2))
 

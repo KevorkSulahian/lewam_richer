@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/prepare_task_labels.py",
+    "--storage",
+    "/vol/lewam",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels"
+  ],
+  "elapsed_seconds": 93.939503339,
+  "log": "/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels.log",
+  "output_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: could not import mimicgen robosuite envs\nWARNING: could not import mimicgen envs\nWARNING: could not import LIBERO envs\nCreated environment with name ToolHang\nAction size is 7\nROBOMIMIC WARNING(\n    Dataset and installed environment version mismatch!\n    Dataset environment version: 1.4.1\n    Installed environment version: 1.5.1\n)\n[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]\n[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site\n{\"partition\": \"train\", \"rows\": 200}\n{\"partition\": \"train\", \"rows\": 400}\n{\"partition\": \"train\", \"rows\": 600}\n{\"partition\": \"train\", \"rows\": 800}\n{\"partition\": \"train\", \"rows\": 1000}\n{\"partition\": \"train\", \"rows\": 1200}\n{\"partition\": \"train\", \"rows\": 1400}\n{\"partition\": \"train\", \"rows\": 1600}\n{\"partition\": \"train\", \"rows\": 1800}\n{\"partition\": \"train\", \"rows\": 2000}\n{\"partition\": \"train\", \"rows\": 2200}\n{\"partition\": \"validation\", \"rows\": 200}\nTraceback (most recent call last):\n  File \"/root/lewam/scripts/rich/prepare_task_labels.py\", line 78, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/lewam/scripts/rich/prepare_task_labels.py\", line 61, in main\n    if np.any(positive<10) or np.any(train_count-positive<10):raise ValueError('Insufficient positive/negative training support')\n                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Insufficient positive/negative training support\n",
+  "returncode": 1,
+  "started_at": "2026-10-20T17:41:55.731646+00:00",
+  "status": "failed"
+}
