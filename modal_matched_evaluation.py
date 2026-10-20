@@ -109,3 +109,71 @@ def main(run_id: str = 'matched-evaluation-20261020-v1'):
         results.append(result['summary'])
     atomic_json(dest / 'completed.json', {'status': 'passed', 'summaries': results,
         'training': False, 'test_evaluated': False})
+
+
+@app.function(image=image, env={'CUBLAS_WORKSPACE_CONFIG': ':4096:8'}, gpu='L40S',
+    cpu=(8, 8), memory=(98304, 98304), volumes={str(STORAGE): volume},
+    timeout=600, startup_timeout=600, retries=0, max_containers=1,
+    single_use_containers=True, scaledown_window=2)
+def recover_stages(run_id: str):
+    validate_run_id(run_id)
+    start = time.monotonic()
+    output = STORAGE / 'results/rich_supervision/modal' / run_id / 'matched_evaluation'
+    failed = json.loads((output / 'summary_ordinary.json').read_text())
+    evaluation = json.loads((output / 'evaluation_ordinary_command.json').read_text())
+    assert failed['status'] == 'failed' and evaluation['status'] == 'passed'
+    assert not (output / 'started_staged.json').exists()
+    marker = output / 'recovery_started.json'
+    if marker.exists(): raise ValueError('Recovery is single-use')
+    atomic_json(marker, {'created_at': utc_now(), 'rollouts': 0, 'training': False,
+        'reason': 'Offline state analysis exceeded 150 seconds; remove repeated model/renderer rebuilding.',
+        'function_cap_seconds': 600, 'container_id': os.environ.get('MODAL_TASK_ID')})
+    volume.commit()
+    try:
+        protected = verify_source_snapshot(REMOTE, REMOTE / 'experiments/rich_supervision/evidence/phase0/upstream_snapshot.json')
+        atomic_json(output / 'protected_source_recovery.json', protected)
+        assert protected['status'] == 'passed'
+        paths = {'ordinary': output / 'ordinary',
+                 'frozen': STORAGE / 'results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0'}
+        for arm, path in paths.items():
+            child = run_logged([sys.executable, 'scripts/rich/reconstruct_stages.py',
+                '--trace-dir', str(path), '--output', str(output / f'recovered_stages_{arm}')],
+                root=REMOTE, output=output, name=f'recovered_stages_{arm}', timeout=240, commit=volume.commit)
+            if child['status'] != 'passed': raise RuntimeError(f'Recovery analysis failed: {arm}')
+        summary = {'status': 'passed', 'new_rollouts': 0, 'training': False, 'test_evaluated': False}
+    except Exception as exc:
+        summary = {'status': 'failed', 'error': f'{type(exc).__name__}: {exc}',
+                   'new_rollouts': 0, 'training': False, 'test_evaluated': False}
+    atomic_json(output / 'recovery_summary.json', summary)
+    elapsed = time.monotonic() - start
+    atomic_json(output / 'compute_recovery.json', {'kind': 'requested_function_resource_proxy_not_invoice',
+        'seconds': elapsed, 'usd_per_second_previously_recorded': .00085992, 'estimated_usd': elapsed*.00085992,
+        'exclusions': 'Build/startup/storage/egress; RLM resources and ledgers untouched.'})
+    volume.commit()
+    return {'summary': summary, 'bundle': evidence_bundle(output)}
+
+
+@app.local_entrypoint()
+def recover(run_id: str = 'matched-evaluation-20261020-v1'):
+    validate_run_id(run_id)
+    dest = ROOT / 'experiments/rich_supervision/evidence/modal' / run_id
+    recovery = dest / 'recovery'; recovery.mkdir(exist_ok=False)
+    hashes = {}
+    for name in ['modal_matched_evaluation.py', 'scripts/rich/reconstruct_stages.py',
+                 'scripts/rich/diagnose_replay.py', 'experiments/rich_supervision/MATCHED_EVALUATION_RUN.md']:
+        path = ROOT / name; target = recovery / 'source' / name
+        target.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(path, target)
+        hashes[name] = file_sha256(path)
+    atomic_json(recovery / 'source_manifest.json', hashes)
+    for label, function, arguments in [('recovery', recover_stages, (run_id,)), ('staged', run, (run_id, 'staged'))]:
+        call = function.spawn(*arguments)
+        atomic_json(dest / f'call_{label}.json', {'created_at': utc_now(), 'run_id': run_id,
+            'arm': label, 'app_id': app.app_id, 'call_id': call.object_id})
+        print(json.dumps({'step': label, 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
+        result = call.get(timeout=1300)
+        extract_evidence(result['bundle'], dest / 'matched_evaluation')
+        print(json.dumps(result['summary'], indent=2), flush=True)
+        if result['summary']['status'] != 'passed': raise RuntimeError('Repair/remaining evaluation failed; no retry')
+    atomic_json(dest / 'completed.json', {'status': 'passed', 'valid_new_evaluations': ['ordinary','staged'],
+        'offline_analysis_repair': True, 'original_failure_retained': True,
+        'new_rollouts': 40, 'training': False, 'test_evaluated': False})

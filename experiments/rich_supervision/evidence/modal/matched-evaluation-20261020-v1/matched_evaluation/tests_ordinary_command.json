@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_replay.py",
+    "tests/rich_supervision/test_matched.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/tests_ordinary.xml"
+  ],
+  "elapsed_seconds": 1.0029340750000002,
+  "log": "/vol/lewam/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/tests_ordinary.log",
+  "output_tail": ".......                                                                  [100%]\n7 passed in 0.09s\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T14:56:16.850592+00:00",
+  "status": "passed"
+}

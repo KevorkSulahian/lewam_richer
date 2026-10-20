@@ -23,6 +23,11 @@ def main():
     assert file_sha256(trace_path) == outcome['trace_sha256']
     from lewam.envs.robomimic_gc_env import RoboMimicGCEnv
     env = RoboMimicGCEnv(str(ROOT / 'assets/robomimic_toolhang_env_meta.json'))
+    # Build the XML-backed simulator once. No actions/controllers are executed here;
+    # all per-start poses live in the restored free-joint state. Rebuilding the
+    # entire renderer/model on every start dominated the initial time-limited job.
+    with np.load(trace_path) as trace:
+        env.set_state(trace['initial_state_0'])
     task = env.env.env
     task_file = Path(inspect.getsourcefile(type(task)))
     expected_task = outcome['source_sha256'].get('task_definition')
@@ -34,8 +39,8 @@ def main():
         image_matches = []
         records = []
         for index in range(20):
-            env.reset()
-            env.set_state(trace[f'initial_state_{index}'])
+            task.sim.set_state_from_flattened(trace[f'initial_state_{index}'])
+            task.sim.forward()
             actual_rgb = np.asarray(env.render())
             image_matches.append(array_sha256(actual_rgb) == array_sha256(trace[f'initial_rgb_{index}']))
             steps = np.flatnonzero(masks[:, index])
@@ -61,6 +66,9 @@ def main():
                 'reconstructed_final_success': final['assembled'] and final['tool_hanging'],
                 'assembled_steps': int(values[:, 2].sum()),
                 'initial_rgb_matches_saved': image_matches[-1]})
+            atomic_json(args.output / 'progress.json', {'completed_starts': index + 1,
+                'initial_rgb_matches': sum(image_matches)})
+            print(json.dumps({'completed_starts': index + 1, 'initial_rgb_match': image_matches[-1]}), flush=True)
     np.savez_compressed(args.output / 'phases.npz', phases=phases, execution_masks=masks)
     atomic_json(args.output / 'summary.json', {'status': 'passed', 'records': records,
         'phase_names': names, 'initial_rgb_matches': sum(image_matches),

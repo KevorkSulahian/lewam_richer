@@ -50,3 +50,20 @@ app shutdown and artifact readback, then commit/push the completed milestone.
 These are twenty familiar validation starts: the source P checkpoint already saw
 the demonstration pool. No unseen-generalization claim or statistically established
 gain from one training seed; no sealed-50-test access or final four-arm study.
+
+## Recorded repair before continuing unfinished work
+
+The ordinary evaluation passed (11/20, identical to its historical vector), but
+its post-rollout reconstruction exceeded the 150-second child cap. The pipeline
+stopped and did not submit staged. Preserve the failed overall invocation and
+partial analysis directory. No successful rollout will be repeated.
+
+The offline analyzer now builds its simulator/XML once and restores state directly
+for each start, avoiding repeated model/renderer rebuilding. It records progress
+per start and still compares every initial RGB hash. One new single-use 10-minute
+L40S call reconstructs the saved ordinary and frozen trajectories only, with
+240 seconds per child and no rollout. If it passes, submit the sole unfinished
+staged invocation with its original evaluation/analysis caps and unchanged evaluator.
+The maximum function-resource proxy for the original 20-minute cap, 10-minute repair,
+and remaining 20-minute cap is $2.580, within the $3 reservation (same exclusions).
+The repair and original source snapshots, receipts and costs remain distinct.
