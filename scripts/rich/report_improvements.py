@@ -172,6 +172,23 @@ def main():
         if not p.name.startswith('compute_total_')];total_cost=sum(r['estimated_usd'] for r in costs)
     atomic_json(ev/f'compute_total_{args.phase}.json',{'kind':'requested_function_resource_proxy_not_invoice','estimated_usd':total_cost,'calls':costs})
     inference='\n\n'.join(f'**Start {i+1} · {rows[i]["episode"]} · frozen versus {LABEL[best_arm]}**\n\n![Recorded simulator inference]({p.relative_to(exp)})' for i,p in zip(selected,gifs))
+    fit_inference=''
+    if args.phase=='all':
+        models=[arms.index(a) for a in ['frozen',*FITS]]
+        row=next((r for r in rows if len({r['flags'][m] for m in models})>1),rows[0]);index=row['index']
+        path=exp/f'figures/improvements_all_fits_start_{index}.gif';command=['ffmpeg','-v','error','-y'];filters=[]
+        total=max(duration(viewer/f'agent/{m}/env_{index}.mp4') for m in models)/8
+        for n,m in enumerate(models):
+            command+=['-i',str(viewer/f'agent/{m}/env_{index}.mp4')]
+            text=SHORT[arms[m]]+' | '+('success' if flags[m][index] else 'failure')
+            filters.append(f"[{n}:v]setpts=PTS/8,tpad=stop_mode=clone:stop_duration=120,trim=duration={total},fps=3,scale=160:160,pad=160:184:0:24:color=white,drawtext=text='{text}':expansion=none:x=4:y=5:fontsize=11:fontcolor=black[v{n}]")
+        filters.append('[v0][v1][v2][v3]hstack=inputs=4:shortest=1,split[a][b];[a]palettegen=max_colors=64[p];[b][p]paletteuse=dither=bayer')
+        subprocess.run(command+['-filter_complex',';'.join(filters),str(path)],check=True);figures.append(path)
+        fit_inference=f'''**All three new fits · start {index+1} · {row['episode']}**
+
+Left to right: frozen, recipe control, action-preserving, task-supervised. This is the first shared start whose outcomes differ across these four policies (or the first start if none differ), an outcome-selected diagnostic example.
+
+![Actual inference from all three new fits]({path.relative_to(exp)})'''
     training_text='''The action-preserving and task-specific training arms are pending. Their results are not included in this blend-only milestone.'''
     if args.phase=='all':
         fit_rows=[]
@@ -225,6 +242,8 @@ The local [interactive comparison](http://127.0.0.1:{4179 if args.phase=='all' e
 The previews below are **outcome-selected diagnostic examples** against the highest-scoring candidate; ties use the fixed candidate order. They are not representative estimates. Playback is 8×, sampled at 3 fps. Every clip is trimmed to its actual executed-action count; shorter attempts hold their final frame.
 
 {inference}
+
+{fit_inference}
 
 ## What we can conclude
 
