@@ -26,3 +26,18 @@ def test_hashes_cover_dtype_shape_and_every_environment():
     assert compare_hash_rows([["a", "b"], ["c", "d"]], [["a", "b"], ["c", "e"]]) == {
         "equal": False, "unequal_rows": 1, "first_unequal_step_env": [1, 1]}
     with pytest.raises(ValueError): compare_hash_rows([["a"]], [["a", "b"]])
+
+
+def test_seed_enters_base_constructor_without_leaking_into_task_signature():
+    from lewam.rich_supervision.replay import seeded_base_initializer
+    class Base:
+        def __init__(self, *, seed=None): self.seed = seed
+    class Task(Base):
+        # Mirrors ToolHang's restricted signature; Task(seed=...) is invalid.
+        def __init__(self, task="toolhang"): super().__init__()
+    counter = [0]
+    Base.__init__ = seeded_base_initializer(Base.__init__, lambda: counter[0], 71000)
+    assert Task().seed == 71000
+    counter[0] = 1
+    assert Task().seed == 71001
+    with pytest.raises(TypeError): Task(seed=71001)

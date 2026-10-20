@@ -32,3 +32,11 @@ def compare_hash_rows(a, b) -> dict:
                    for env, (x, y) in enumerate(zip(left, right)) if x != y]
     return {"equal": not differences, "unequal_rows": len(differences),
             "first_unequal_step_env": differences[0] if differences else None}
+
+
+def seeded_base_initializer(original, next_index, seed):
+    """Seed the simulator base without passing unsupported task-constructor kwargs."""
+    def initialize(self, *args, **kwargs):
+        kwargs["seed"] = int(seed) + int(next_index())
+        return original(self, *args, **kwargs)
+    return initialize

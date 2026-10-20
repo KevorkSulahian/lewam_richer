@@ -18,17 +18,17 @@ image = (base_image.add_local_file(ROOT / "modal_lewam.py", "/root/modal_lewam.p
 
 @app.function(image=image, env={"CUBLAS_WORKSPACE_CONFIG": ":4096:8"}, gpu="L40S",
     cpu=(8, 8), memory=(98304, 98304), volumes={str(STORAGE): volume},
-    timeout=1800, startup_timeout=600, retries=0, max_containers=1,
+    timeout=1200, startup_timeout=600, retries=0, max_containers=1,
     single_use_containers=True, scaledown_window=2)
 def run(run_id: str):
     import numpy as np
     from lewam.rich_supervision.replay import compare_numeric, compare_hash_rows
-    validate_run_id(run_id); start = time.monotonic(); deadline = start + 1620
+    validate_run_id(run_id); start = time.monotonic(); deadline = start + 1020
     output = STORAGE / "results/rich_supervision/modal" / run_id / "replay_diagnostic"
     output.mkdir(parents=True, exist_ok=False)
     atomic_json(output / "started.json", {"created_at": utc_now(), "steps": 32, "starts": 20,
-        "processes": 6, "training": False, "task_success_benchmark": False, "test_evaluated": False,
-        "function_cap_seconds": 1800, "shared_child_deadline_seconds": 1620})
+        "processes": 4, "continuation_of": "replay-prefix-20261020-v1", "training": False, "task_success_benchmark": False, "test_evaluated": False,
+        "function_cap_seconds": 1200, "shared_child_deadline_seconds": 1020})
     volume.commit(); completed = []; comparisons = {}
     try:
         verified = verify_source_snapshot(REMOTE, REMOTE / "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json")
@@ -37,7 +37,20 @@ def run(run_id: str):
         test = run_logged([sys.executable, "-m", "pytest", "tests/rich_supervision/test_replay.py", "-q",
             f"--junitxml={output}/tests.xml"], root=REMOTE, output=output, name="tests", timeout=60, commit=volume.commit)
         assert test["status"] == "passed"
-        for variant in ["native", "seeded", "deterministic"]:
+        # Keep valid native prefixes from V1; repair only the pre-action constructor failure.
+        previous = STORAGE / "results/rich_supervision/modal/replay-prefix-20261020-v1/replay_diagnostic"
+        old = json.loads((previous / "summary.json").read_text())
+        assert old["completed"] == ["native_0", "native_1"] and old["status"] == "failed"
+        for repeat in [0, 1]:
+            shutil.copytree(previous / f"native_{repeat}", output / f"native_{repeat}")
+            completed.append(f"native_{repeat}")
+        shutil.copyfile(previous / "native_comparison.json", output / "native_comparison.json")
+        comparisons["native"] = old["comparisons"]["native"]
+        atomic_json(output / "continuation.json", {"previous_run_id": "replay-prefix-20261020-v1",
+            "previous_error": old["error"], "native_reused_not_repeated": True,
+            "repair": "Seed MujocoEnv base constructor; ToolHang task constructor rejects seed keyword.",
+            "new_prefix_processes": 4, "previous_prefix_processes": 2, "failed_seeded_actions": 0})
+        for variant in ["seeded", "deterministic"]:
             for repeat in [0, 1]:
                 name = f"{variant}_{repeat}"
                 atomic_json(output / "progress.json", {"phase": name, "completed": completed, "updated_at": utc_now()})
@@ -91,7 +104,7 @@ def run(run_id: str):
 
 
 @app.local_entrypoint()
-def main(run_id: str = "replay-prefix-20261020-v1"):
+def main(run_id: str = "replay-prefix-20261020-v2"):
     validate_run_id(run_id)
     destination = ROOT / "experiments/rich_supervision/evidence/modal" / run_id
     destination.mkdir(parents=True, exist_ok=False)

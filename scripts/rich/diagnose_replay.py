@@ -17,7 +17,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
-from lewam.rich_supervision.replay import array_sha256
+from lewam.rich_supervision.replay import array_sha256, seeded_base_initializer
 
 FIELDS = ("initial_joint", "goal_pos", "goal_ori", "origin_pos", "origin_ori", "ref_pos", "ref_ori_mat", "joint_pos", "joint_vel")
 HIDDEN = ("qacc", "qacc_warmstart", "ctrl", "qfrc_applied", "xfrc_applied", "act")
@@ -91,11 +91,14 @@ def main():
     def factory(*a, **kw):
         index = len(created)
         if seeded:
-            kw = deepcopy(kw); kw["env_meta"]["env_kwargs"]["seed"] = seed + index
             np.random.seed(seed + index); random.seed(seed + index)
         env = original_factory(*a, **kw)
+        if seeded: assert env.env.seed == seed + index
         created.append(env)
         return env
+    if seeded:
+        from robosuite.environments.base import MujocoEnv
+        MujocoEnv.__init__ = seeded_base_initializer(MujocoEnv.__init__, lambda: len(created), seed)
     module.create_env_from_metadata = factory
     original_init = environment.__init__
     def init(self, *a, **kw):

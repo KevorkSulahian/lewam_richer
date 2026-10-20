@@ -61,3 +61,19 @@ $2 for the function, excluding image build/storage/egress. No RLM resources chan
 After completion: stop/verify GPU idle, preserve all traces, create a visual diagnosis,
 commit and push code/results. Any later full-length seeded replay or training study
 is a separate milestone; this diagnostic does not silently replace old scores.
+
+## Preserved constructor failure and bounded continuation
+
+V1 completed both native prefixes with exact numeric equality, then seeded_0 failed
+before environment construction/actions: ToolHang.__init__ rejects `seed`. The
+attempt stopped and its logs/source/partial summary remain under V1. No valid
+prefix or task failure is retried.
+
+V2 repairs seed injection at robosuite's MujocoEnv base constructor using a runtime
+sidecar, verified by a restricted-task-signature regression test and an assertion
+of every constructed simulator's actual seed. It reuses the two completed V1 native
+prefixes and executes only the four outstanding seeded/deterministic processes.
+The base intervention is disclosed; protected source files remain unchanged.
+V2 timeout 20 minutes / shared child deadline 17 minutes. Combined requested-function
+proxy is bounded by the measured completed V1 duration plus this cap (below $2);
+no extra valid trials, training, test access or full-length rollouts are introduced.
