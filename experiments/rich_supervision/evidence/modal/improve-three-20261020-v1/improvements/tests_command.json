@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_improvements.py",
+    "tests/rich_supervision/test_improvements_torch.py",
+    "tests/rich_supervision/test_replay.py",
+    "tests/rich_supervision/test_matched.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/tests.xml"
+  ],
+  "elapsed_seconds": 14.015636295,
+  "log": "/vol/lewam/results/rich_supervision/modal/improve-three-20261020-v1/improvements/tests.log",
+  "output_tail": "..........                                                               [100%]\n=============================== warnings summary ===============================\ntests/rich_supervision/test_improvements_torch.py::test_anchor_is_zero_for_identical_policies_and_only_student_gets_gradients\n  /root/lewam/tests/rich_supervision/test_improvements_torch.py:30: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n  Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)\n    state=torch.get_rng_state().clone();assert float(action_anchor(a,b,batch,99,'cpu'))==0\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n10 passed, 1 warning in 11.64s\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T17:01:14.280550+00:00",
+  "status": "passed"
+}
