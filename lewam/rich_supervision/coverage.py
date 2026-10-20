@@ -12,6 +12,15 @@ def episode_seed(episode_id, flow_seed, replan):
     return int.from_bytes(hashlib.sha256(message).digest()[:8], "little") % (2**63 - 1)
 
 
+def episode_action_noise(model, episode_ids, flow_seed, replans, device):
+    """Return identical per-identity draws regardless of batch order/other stops."""
+    import torch
+    seeds = [episode_seed(key, flow_seed, count) for key, count in zip(episode_ids, replans)]
+    noise = [model.sample_action_noise(1, device, torch.Generator(device=device).manual_seed(seed))[0]
+             for seed in seeds]
+    return torch.stack(noise), seeds
+
+
 def persistence(flags):
     """Three consecutive recorded successes, no invented labels at episode ends."""
     flags = np.asarray(flags)

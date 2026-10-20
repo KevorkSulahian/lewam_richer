@@ -1,0 +1,123 @@
+{
+  "alignment_receipt_sha256": "1c06373c3c0ef160b80013ccbc69f47e05dbb9ac77cb599eb3ede65278f9f414",
+  "binary_loss_mask": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "binary_names": [
+    "frame_finger_contact",
+    "tool_finger_contact",
+    "assembled",
+    "tool_hanging",
+    "persistent_task_success"
+  ],
+  "decoded_pixels_sha256": "847e4d105c64bf3564072e2cbb6448b44a17fb1aa32ef312d4503f25163ef688",
+  "elapsed_seconds": 92.98750993899999,
+  "excluded_binary_targets": [],
+  "full_frame_counts": {
+    "train": 56849,
+    "validation": 14490
+  },
+  "full_positive_counts": {
+    "train": [
+      24006.0,
+      14085.0,
+      23895.0,
+      280.0,
+      233.0
+    ],
+    "validation": [
+      6346.0,
+      3591.0,
+      5782.0,
+      75.0,
+      68.0
+    ]
+  },
+  "label_semantics": "Reconstructed proxies on real recorded states, not human labels or live rollout ground truth",
+  "label_sha256": "a590edba1f9f1e731e5c58e08b693bd6ff8b96813eb86d82735970d478f77e62",
+  "persistence_final_two_rows": "unknown and excluded",
+  "pos_weight_train_only": [
+    2.4943912029266357,
+    2.1692306995391846,
+    0.663453996181488,
+    20.0,
+    20.0
+  ],
+  "positive_counts": {
+    "train": [
+      3655.0,
+      4030.0,
+      7678.0,
+      280.0,
+      233.0
+    ],
+    "validation": [
+      250.0,
+      191.0,
+      513.0,
+      73.0,
+      68.0
+    ]
+  },
+  "positive_training_episodes": [
+    120,
+    120,
+    120,
+    118,
+    115
+  ],
+  "previous_manifest_sha256": "bdf4ac5385e7ac414c4559321d8eab07e3b4eb6bc9850b931ac4a009b9a1ae37",
+  "previous_sparse_counts": {
+    "train": [
+      969.0,
+      567.0,
+      988.0,
+      10.0,
+      1.0
+    ],
+    "validation": [
+      116.0,
+      58.0,
+      121.0,
+      2.0,
+      1.0
+    ]
+  },
+  "producer_sha256": "c54d3ab4584195a9b3326cef5a4e2c54521bde637cdde2d9243dfe517771efca",
+  "record_counts": {
+    "train": 12772,
+    "validation": 870
+  },
+  "record_identity_sha256": {
+    "train": "8e7eeae299b09276e694cab02cc5c386ffc7e3679481d7273d8e64bea1bed675",
+    "validation": "ed3b2b2b0877077659bb45a8248990b7530b16686b6a67fae02528eb1bf3a8f8"
+  },
+  "records_sha256": "66c660a81a1603957f183276384c38f2e3ed0c4b355a12d464c22ece5330113d",
+  "regression_names": [
+    "tip_delta_stand_x",
+    "tip_delta_stand_y",
+    "tip_delta_stand_z",
+    "frame_axis_stand_x",
+    "frame_axis_stand_y",
+    "frame_axis_stand_z",
+    "hole_delta_frame_x",
+    "hole_delta_frame_y",
+    "hole_delta_frame_z",
+    "hole_rotation_col0_x",
+    "hole_rotation_col0_y",
+    "hole_rotation_col0_z",
+    "hole_rotation_col1_x",
+    "hole_rotation_col1_y",
+    "hole_rotation_col1_z"
+  ],
+  "simulator_limitation": "Dataset metadata robosuite 1.4.1; reconstruction pinned 1.5.1",
+  "source_dataset_sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "status": "passed",
+  "task_definition_sha256": "856f8d9789f60544752a75889b3a1d94ccd3cd4fdb076b20eb3e3e982d51f6f7",
+  "test_labels_generated": false
+}

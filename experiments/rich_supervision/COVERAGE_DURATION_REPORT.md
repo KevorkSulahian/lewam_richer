@@ -1,0 +1,45 @@
+# Completion coverage and training duration
+
+**Measured: the earlier sparse label sample missed most completion supervision.**
+The complete training scan found 280 hanging-positive and 233 three-frame
+sustained-success-positive rows, across 118 and 115 of the 120 training
+demonstrations. The old sample retained only ten and one. The new 12,772-row
+training selection retains every eligible positive for those two targets, alongside
+earlier phases. All five binary targets pass the fixed training-support gate.
+
+![Measured completion-label coverage](figures/coverage_duration_labels.png)
+
+| Quantity | Earlier sample | New selection | Full trajectory scan |
+|---|---:|---:|---:|
+| Training frames | 2,385 | 12,772 | 56,849 |
+| Hanging-positive frames | 10 | 280 | 280 |
+| Sustained-success-positive frames | 1 | 233 | 233 |
+| Validation frames | 299 | 870 | 14,490 |
+
+Positive counts refer to reconstructed proxies on recorded states, not numbers of
+successful demonstrations or new independent data. Three-frame persistence is
+unknown in each demonstration's final two frames, which are excluded from selected
+labels. The scan never opened test trajectories for labels. Broader coverage does
+not establish better policy behavior.
+
+Twelve train-only early/middle/ending RGB restoration checks passed the fixed
+alignment gate, with median pixel error 2.445/255. The paired source/restored
+[image sheet](figures/coverage_duration_alignment.png) was visually inspected.
+The dataset's robosuite-1.4.1 metadata versus pinned 1.5.1 reconstruction remains a
+known limitation; these are not human-verified contact/success annotations.
+
+**Pending:** controlled frozen-policy repeats, then the fixed epoch-5/10/20
+duration comparison. No new task-performance result or checkpoint promotion yet.
+The controlled evaluator uses independently seeded episode/replan action noise and
+seeded simulator construction; its results must remain separate from historical
+native scores. All policies have pretraining exposure to this demonstration pool.
+
+Exact scope: [run contract](COVERAGE_DURATION_RUN.md).
+Audit [manifest](evidence/modal/coverage-duration-20261020-v1/coverage_duration/labels/manifest.json)
+and [alignment checks](evidence/modal/coverage-duration-20261020-v1/coverage_duration/labels/ending_alignment.json).
+The six canonical audit tests passed. The 102.03-second audit requested-function
+resource proxy was $0.0877, excluding build/startup/storage/egress; this is not an invoice.
+
+Bulky label arrays persist on Modal Volume `lewam-rich-supervision-storage`, under
+`/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/labels`.
+Label SHA-256: `a590edba1f9f1e731e5c58e08b693bd6ff8b96813eb86d82735970d478f77e62`.
