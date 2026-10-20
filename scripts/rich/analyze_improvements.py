@@ -33,6 +33,7 @@ def main():
         folder=ev/'evaluations'/arm;outcome=json.loads((folder/'outcome.json').read_text())
         expected=CHECKPOINTS[arm] if arm in CHECKPOINTS else registry['candidates'][arm]['sha256']
         assert outcome['status']=='passed' and outcome['full_trajectory'] and outcome['variant']=='native'
+        assert outcome['source_sha256']['sidecar']==file_sha256(ev.parent/'blends/source/scripts/rich/diagnose_replay.py')
         assert outcome['checkpoint_sha256']==expected and outcome['manifest_sha256']==file_sha256(manifest_path)
         assert outcome['flow_seed']==70007 and outcome['process_seed'] is None and not outcome['test_evaluated']
         flags=episode_successes((folder/'native_results.txt').read_text(),expected_count=20)

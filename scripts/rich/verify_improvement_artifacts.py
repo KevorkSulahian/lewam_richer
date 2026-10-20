@@ -34,6 +34,9 @@ def main():
             assert file_sha256(snapshot/name)==digest
         prior=json.loads((ev/'report_build_blends.json').read_text())
         assert file_sha256(snapshot/'report_improvements.py')==prior['renderer_sha256']
+        executed=json.loads((ev/'training/executed_source_hashes.json').read_text())
+        for name,digest in executed.items():
+            assert file_sha256(evidence/'label_repair_source/source'/name)==digest
     protected=['prepare',*comp['arms']]+(['labels','label_repair','fit'] if args.phase=='all' else [])
     for label in protected:
         source=json.loads((ev/f'protected_{label}.json').read_text());assert source['status']=='passed' and source['verified_file_count']==54
@@ -51,9 +54,11 @@ def main():
             if not local.exists():local.write_bytes(b''.join(volume.read_file(row['full_gradient_trace_path'].removeprefix('/vol/lewam'))))
             assert file_sha256(local)==row['full_gradient_trace_sha256']
             updates=[json.loads(line) for line in local.read_text().splitlines()];assert len(updates)==1280
+            assert [u['updates_completed'] for u in updates]==list(range(1280))
             capped=[u for u in updates if u['trainable_parameters']>0];assert len(capped)==1024
             for u in updates:
                 assert u['anchor_weight']==(0. if row['arm']=='recipe' else 1.)
+                assert u['task_metrics']['active_binary_targets']==4
                 for group in ['encoder','projector']:
                     assert u[group]['weighted_ratio']<=.100001
                     a,b=u[group]['base_norm'],u[group]['auxiliary_norm']
