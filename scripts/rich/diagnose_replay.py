@@ -50,6 +50,7 @@ def main():
     p.add_argument("--full-trajectory", action="store_true")
     p.add_argument("--arm", choices=["frozen", "ordinary", "staged"], default="frozen")
     p.add_argument("--interop-threads", type=int, choices=[4], default=None)
+    p.add_argument("--candidate", choices=["blend25", "blend50", "blend75", "recipe", "anchored", "task"])
     p.add_argument("--output", type=Path, required=True)
     args = p.parse_args(); args.output.mkdir(parents=True, exist_ok=False)
     import numpy as np
@@ -82,7 +83,13 @@ def main():
     if args.arm != "frozen" and (not args.full_trajectory or args.variant != "native"):
         raise ValueError("Matched trained checkpoints require complete native evaluation")
     from lewam.rich_supervision.matched import verify_checkpoint
-    original_policy, source, expected = verify_checkpoint(storage, args.arm)
+    if args.candidate:
+        if not args.full_trajectory or args.variant != "native" or args.interop_threads != 4:
+            raise ValueError("Study candidates require complete native evaluation with pinned inter-op")
+        from lewam.rich_supervision.improvements import verify_candidate
+        original_policy, source, expected = verify_candidate(storage, args.candidate)
+    else:
+        original_policy, source, expected = verify_checkpoint(storage, args.arm)
     from lewam.rich_supervision.finetuning import validate_finetuning_run
     validate_finetuning_run(json.loads((source / "ft_run.json").read_text()), split["sha256"], "validation")
     # The original sampler sidecar verifies source initialization bytes, repeated here.
@@ -246,7 +253,7 @@ def main():
     if args.full_trajectory: assert set(video_manifest) == {f"env_{i}.mp4" for i in range(20)}
     atomic_json(args.output / "outcome.json", {"status": "passed", "created_at": utc_now(),
         "variant": args.variant, "repeat": args.repeat, "prefix_actions": None if args.full_trajectory else 32, "world_steps": len(actions), "full_trajectory": args.full_trajectory,
-        "arm": args.arm, "policy": original_policy,
+        "arm": args.candidate or args.arm, "policy": original_policy,
         "native_budget": native_budget[0], "unique_starts": 20, "full_result": full_result, "hardware": hardware,
         "video_manifest": video_manifest, "native_video_dir": str(native_dir) if args.full_trajectory else None,
         "replans_sha256": file_sha256(args.output / "replans.json") if args.full_trajectory else None,
