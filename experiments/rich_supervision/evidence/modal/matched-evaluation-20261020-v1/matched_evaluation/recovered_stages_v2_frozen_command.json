@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/reconstruct_stages.py",
+    "--trace-dir",
+    "/vol/lewam/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/recovered_stages_v2_frozen"
+  ],
+  "elapsed_seconds": 13.514570212000002,
+  "log": "/vol/lewam/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/recovered_stages_v2_frozen.log",
+  "output_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\n[robosuite INFO] Loading controller configuration from: /usr/local/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)\nWARNING: could not import mimicgen robosuite envs\nWARNING: could not import mimicgen envs\nWARNING: could not import LIBERO envs\nCreated environment with name ToolHang\nAction size is 7\nROBOMIMIC WARNING(\n    Dataset and installed environment version mismatch!\n    Dataset environment version: 1.4.1\n    Installed environment version: 1.5.1\n)\n[robomimic-gc] task=ToolHang goal objects=['stand_joint0', 'frame_joint0', 'tool_joint0'] slices=[(10, 13), (17, 20), (24, 27)]\n[robomimic-gc] fk eef site id=3 name=gripper0_right_grip_site\n{\"completed_starts\": 1, \"initial_rgb_match\": true}\n{\"completed_starts\": 2, \"initial_rgb_match\": true}\n{\"completed_starts\": 3, \"initial_rgb_match\": true}\n{\"completed_starts\": 4, \"initial_rgb_match\": true}\n{\"completed_starts\": 5, \"initial_rgb_match\": true}\n{\"completed_starts\": 6, \"initial_rgb_match\": true}\n{\"completed_starts\": 7, \"initial_rgb_match\": true}\n{\"completed_starts\": 8, \"initial_rgb_match\": true}\n{\"completed_starts\": 9, \"initial_rgb_match\": true}\n{\"completed_starts\": 10, \"initial_rgb_match\": true}\n{\"completed_starts\": 11, \"initial_rgb_match\": true}\n{\"completed_starts\": 12, \"initial_rgb_match\": true}\n{\"completed_starts\": 13, \"initial_rgb_match\": true}\n{\"completed_starts\": 14, \"initial_rgb_match\": true}\n{\"completed_starts\": 15, \"initial_rgb_match\": true}\n{\"completed_starts\": 16, \"initial_rgb_match\": true}\n{\"completed_starts\": 17, \"initial_rgb_match\": true}\n{\"completed_starts\": 18, \"initial_rgb_match\": true}\n{\"completed_starts\": 19, \"initial_rgb_match\": true}\n{\"completed_starts\": 20, \"initial_rgb_match\": true}\n{\"status\": \"passed\", \"initial_rgb_matches\": 20, \"terminal_success_agreement\": 19}\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T15:12:46.609624+00:00",
+  "status": "passed"
+}

@@ -79,3 +79,22 @@ new absolute function-proxy envelope, including both 10-minute repair caps plus
 the two 20-minute evaluation caps, is $3.096; **actual used time** from the original
 ordinary call and cancelled repair plus the two remaining caps stays below the
 original $3 reservation. Record the cancelled-call wall-time proxy separately.
+
+## One ordinary control after final settings audit
+
+The original ordinary call used 8 Torch inter-op threads; frozen and staged used 4.
+All 400 captured initial fields matched, but the backend-thread contract did not.
+Keep its valid 11/20 outcome and complete evidence as a separate context. The fresh
+staged call completed 16/20 (historically 12/20), so historical variation also affects
+that checkpoint. Do not label that change a training gain.
+
+One additional, predeclared ordinary-only control pins inter-op threads to 4 before
+model initialization. It changes no weights, starts, flow seed, native budgets or
+success predicate. Fresh `ordinary_thread4` trace/video and stage-analysis paths;
+one 20-minute L40S call, 780-second evaluation child, 150-second cached analysis
+child, zero retries. The control's outcome will be primary regardless of score;
+the original ordinary result is retained and not overwritten. This is a settings
+compliance repair, not a favorable-result retry. No frozen/staged rerun or training.
+Actual compute already used plus this final function cap remains below the original
+$3 reservation; record all calls, including interrupted analysis. New rollouts total
+60 (two primary candidate evaluations plus the retained thread-8 ordinary context).

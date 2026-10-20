@@ -1,0 +1,52 @@
+{
+  "arm": "staged",
+  "checkpoint_sha256": "adb0deca6b44ea4bfcbb5cf9f5801bddfbb55fdcd737a5d120a25c0c417d6cfd",
+  "container_id": "ta-01M5CXZ68NZ4JTWJTF60C879SR",
+  "episode_successes": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "episodes": 20,
+  "hardware": {
+    "cpu_model": "unknown",
+    "cuda_matmul_tf32": false,
+    "cudnn_tf32": true,
+    "cudnn_version": 91002,
+    "matmul_precision": "highest",
+    "nvidia_smi": "GPU-711a5de4-fb84-7b9e-1949-4b6bdc74b9c4, NVIDIA L40S, 610.57.04",
+    "thread_environment": {
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "MKL_NUM_THREADS": "8",
+      "NUMEXPR_NUM_THREADS": null,
+      "OMP_NUM_THREADS": "8",
+      "OPENBLAS_NUM_THREADS": "8",
+      "PYTHONHASHSEED": "0"
+    },
+    "torch_interop_threads": 4,
+    "torch_threads": 8
+  },
+  "status": "passed",
+  "successes": 16,
+  "test_evaluated": false,
+  "trace_sha256": "ad5b813785689abbf9d8f88cc1a9be1eead920c839f82e2c6e61495831829efb",
+  "training": false,
+  "world_steps": 1080
+}

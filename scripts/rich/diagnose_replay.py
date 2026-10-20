@@ -49,10 +49,14 @@ def main():
     p.add_argument("--repeat", type=int, choices=[0, 1], required=True)
     p.add_argument("--full-trajectory", action="store_true")
     p.add_argument("--arm", choices=["frozen", "ordinary", "staged"], default="frozen")
+    p.add_argument("--interop-threads", type=int, choices=[4], default=None)
     p.add_argument("--output", type=Path, required=True)
     args = p.parse_args(); args.output.mkdir(parents=True, exist_ok=False)
     import numpy as np
     import torch
+    if args.interop_threads is not None:
+        torch.set_num_interop_threads(args.interop_threads)
+        assert torch.get_num_interop_threads() == args.interop_threads
     seeded = args.variant != "native"
     seed = 71000
     if seeded:
