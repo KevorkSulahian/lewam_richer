@@ -60,7 +60,7 @@ def main():
     ax.grid(axis='y', alpha=.15); ax.set_axisbelow(True)
     pairs = '\n'.join(f"{label}: +{comparisons[a]['gained']} gained, −{comparisons[a]['lost']} lost"
                       for a, label in [('ordinary', 'Ordinary'), ('staged', 'Supervised')])
-    ax.text(0, -.19, pairs, transform=ax.transAxes, fontsize=10)
+    ax.text(.02, .96, pairs, transform=ax.transAxes, fontsize=10, va='top')
     data = np.array(flags).T.astype(int)
     matrix.imshow(data, aspect='auto', cmap=ListedColormap(['#f1f5f9', '#0072b2']), vmin=0, vmax=1)
     matrix.set_xticks(range(3), ['Frozen', 'Ordinary', 'Supervised'])
@@ -115,11 +115,21 @@ def main():
             else: original.write_bytes(b''.join(volume.read_file(remote)))
         assert file_sha256(original) == expected
         crop = viewer / f'agent/{model}/{name}'; crop.parent.mkdir(parents=True, exist_ok=True)
-        if not crop.exists(): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(original),
+        executed = comp['executed'][arm][index]
+        def frame_count(path):
+            data = json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0',
+                '-show_entries','stream=nb_frames','-of','json',str(path)],text=True))
+            return int(data['streams'][0]['nb_frames'])
+        native_frames = frame_count(original)
+        assert native_frames == comp['world_steps'][arm] and executed <= native_frames
+        if not crop.exists() or frame_count(crop) != executed: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(original),
             '-vf', 'crop=224:224:16:16', '-an', '-c:v', 'libx264', '-crf', '22', '-preset', 'veryfast',
-            '-threads', '1', '-movflags', '+faststart', str(crop)], check=True)
+            '-threads', '1', '-frames:v', str(executed), '-movflags', '+faststart', str(crop)], check=True)
+        assert frame_count(crop) == executed
         return f'{model}/{index}', {'native_volume_path': remote, 'native_sha256': expected,
-                                   'agent_sha256': file_sha256(crop), 'crop_xywh': [16,16,224,224]}
+            'agent_sha256': file_sha256(crop), 'crop_xywh': [16,16,224,224],
+            'native_frames': native_frames, 'agent_frames': executed,
+            'trim': 'First N post-action frames where N is the validated executed-action count; removes native batch idle tail.'}
     with ThreadPoolExecutor(4) as pool:
         videos = dict(pool.map(retrieve_video, [(m,i) for m in range(3) for i in range(20)]))
     failed_frozen = [r['index'] for r in rows if not r['flags'][0]]
@@ -177,6 +187,11 @@ def main():
     best = max(comp['successes'][a] for a in ARMS[1:])
     conclusion = ('Neither trained checkpoint beats frozen on this fixed comparison.' if best <= scores[0] else
                   'A trained checkpoint exceeds frozen in this fixed comparison; replication is still needed.')
+    control = comp['ordinary_thread_control_numeric']
+    control_equal = all(control[key]['executed']['equal'] and control[key]['lengths_equal']
+        and control[key]['execution_masks_equal_on_shared_steps'] for key in ['actions','post_states'])
+    control_note = (f"Every executed action and post-action state matched exactly across the two ordinary controls over {control['actions']['shared_steps']:,} global steps."
+                    if control_equal else 'The two ordinary-control numeric traces differ; their complete comparison remains preserved.')
     previews = '\n\n'.join(f'**Start {i+1} · {rows[i]["episode"]}**\n\n![Actual inference]({path.relative_to(exp)})'
                              for i, path in zip(selected, gifs))
     report = f'''# Completed checkpoints: matched evaluation and failure stages
@@ -196,7 +211,8 @@ replay score is evaluation variation, not a new training improvement.
 ## What this comparison establishes
 
 The primary comparison uses the already completed ordinary and supervised staged final
-epoch-5 checkpoints. No new training occurred. Frozen is predeclared repeat 0 of
+epoch-5 checkpoints. All three originate from our completed 13-hour P training run.
+No new training occurred. Frozen is predeclared repeat 0 of
 the [completed full replay](FULL_REPLAY_REPORT.md), which scored 16/20 in each of
 two distinct-GPU runs with byte-identical traces. It is reused once as the reference,
 not selected or pooled after inspecting these results.
@@ -218,6 +234,12 @@ initialization, then evaluates the same checkpoint/start allowlist. This control
 chosen for settings compliance, before its outcome is known; no score-based selection.
 The historical source of score variation is still unresolved, and this does not
 establish a causal effect of thread count.
+
+The original thread-8 versus controlled thread-4 action and post-state comparison
+is preserved in `ordinary_thread_control_numeric` in comparison.json. This describes
+one checkpoint and two fresh runtime contexts; it does not establish general
+thread invariance or explain the earlier frozen/supervised score discrepancies.
+**{control_note}**
 
 All twenty starts, initial images/states/controllers/hidden numeric arrays, native
 budgets, flow seed 70007, dependency versions and backend/thread settings match the
@@ -252,6 +274,12 @@ reconstructed terminal success agrees with native flags on
 native task flags control success throughout. Stage observations locate incomplete
 behavior and do not prove that missing labels caused it.
 
+The supervised replay reaches frame assembly on
+**{sum(r['ever']['assembled'] for r in comp['stages']['staged']['records'])}/20** starts,
+versus **{sum(r['ever']['assembled'] for r in comp['stages']['frozen']['records'])}/20**
+for frozen. That stage count is separate from complete-task success: improved
+assembly coverage can coexist with incomplete hanging and lost successes elsewhere.
+
 ## Watch the actual inference
 
 [Open all sixty recordings](http://127.0.0.1:4178/) with three-policy playback,
@@ -260,6 +288,10 @@ unique familiar situations. The GIFs below are explicitly selected diagnostic ex
 first supervised gain, first supervised loss and first all-policy failure in manifest order, when present.
 They are not representative performance samples. Playback is accelerated 8× and
 holds shorter recordings on their last frame so longer failures remain visible. All full videos remain in the viewer.
+Native panel recordings include an inactive tail after a start terminates while
+other batch members continue. Derived agent-camera clips stop after that start's
+validated executed-action count; all 60 frame counts are checked independently with
+ffprobe. Frame zero follows action zero. Original batch recordings remain unchanged.
 
 {previews}
 

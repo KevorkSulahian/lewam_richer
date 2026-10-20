@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-20T15:39:31.743Z",
+  "url": "http://127.0.0.1:4178/",
+  "browser": "Chrome/153.0.8010.12",
+  "initial": {
+    "scores": [
+      "16/20 (80%)",
+      "11/20 (55%)",
+      "16/20 (80%)"
+    ],
+    "expected": [
+      "16/20 (80%)",
+      "11/20 (55%)",
+      "16/20 (80%)"
+    ],
+    "rows": 20,
+    "widths": [
+      224,
+      224,
+      224
+    ]
+  },
+  "playback": [
+    1.402845,
+    1.402499,
+    1.402483
+  ],
+  "seek": [
+    10,
+    10,
+    10
+  ],
+  "last": {
+    "detail": "994 action budget · used 404 / 994 / 443",
+    "sources": [
+      "http://127.0.0.1:4178/agent/0/env_19.mp4",
+      "http://127.0.0.1:4178/agent/1/env_19.mp4",
+      "http://127.0.0.1:4178/agent/2/env_19.mp4"
+    ]
+  },
+  "filtered": {
+    "actual": 14,
+    "expected": 14
+  },
+  "held": [
+    {
+      "time": 49.458928,
+      "duration": 63.866667
+    },
+    {
+      "time": 28.666667,
+      "duration": 28.666667
+    },
+    {
+      "time": 29.4,
+      "duration": 29.4
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "uncaught_exceptions": 0
+}

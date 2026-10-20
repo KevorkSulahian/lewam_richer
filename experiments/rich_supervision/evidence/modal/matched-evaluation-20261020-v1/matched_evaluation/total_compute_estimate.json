@@ -1,0 +1,43 @@
+{
+  "calls": [
+    {
+      "estimated_usd": 0.5011895142850415,
+      "exclusions": "Build/startup/storage/egress; RLM resources and ledgers untouched.",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "seconds": 582.83272198,
+      "usd_per_second_previously_recorded": 0.00085992
+    },
+    {
+      "estimated_usd": 0.43532425074938735,
+      "exclusions": "Build/startup/storage/egress; RLM resources and ledgers untouched.",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "seconds": 506.238081158,
+      "usd_per_second_previously_recorded": 0.00085992
+    },
+    {
+      "end_gpu_off_checked": "2026-10-20T15:11:29.774806+00:00",
+      "estimated_usd": 0.1382321228016,
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "rate": 0.00085992,
+      "scope": "Conservative wall-time proxy: worker start through confirmed no-container readback; cancelled analysis-only call, no completed receipt. Excludes build/startup/storage/egress.",
+      "seconds": 160.74998,
+      "start": "2026-10-20T15:08:49.024826+00:00"
+    },
+    {
+      "estimated_usd": 0.0432509588760888,
+      "exclusions": "Build/startup/storage/egress; RLM resources and ledgers untouched.",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "seconds": 50.29649139,
+      "usd_per_second_previously_recorded": 0.00085992
+    },
+    {
+      "estimated_usd": 0.3872103017682161,
+      "exclusions": "Build/startup/storage/egress; RLM resources and ledgers untouched.",
+      "kind": "requested_function_resource_proxy_not_invoice",
+      "seconds": 450.286424049,
+      "usd_per_second_previously_recorded": 0.00085992
+    }
+  ],
+  "estimated_usd": 1.5052071484803338,
+  "kind": "requested_function_resource_proxy_not_invoice"
+}

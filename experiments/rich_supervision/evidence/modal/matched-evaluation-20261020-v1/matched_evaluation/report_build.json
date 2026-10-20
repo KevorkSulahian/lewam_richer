@@ -1,0 +1,878 @@
+{
+  "comparison_sha256": "e8d88e158c1541ed5f5b515967523c766550c075ac5c9090144246c343368f2c",
+  "created_at": "2026-10-20T15:38:15.307131+00:00",
+  "figure_sha256": {
+    "matched_evaluation_results.png": "7134db2d7aedbaa030c879aadc4fec5b2946de81e906639814583549400c20d1",
+    "matched_evaluation_stages.png": "44aa325f6563367deb86f06e4d42fb6aa087b6fb929404d1432650cd97fee897",
+    "matched_frozen_failures.png": "5186e795da2e17e1abadf9a3b11e6326d39a1e74f0364f3d84214948c6b868a1",
+    "matched_inference_start_1.gif": "8f6b7e58dde3f6507ee59e194bf58c3ebff3bfcc4d702529121adbbc1f1445fd",
+    "matched_inference_start_6.gif": "34179b0a0f4d27e8e3bbdcee36ca1ef15fb4cf6c6530501365feda4b73dceece"
+  },
+  "new_rollouts": 60,
+  "preview_selection": "First supervised gain, first supervised loss and first all-policy failure in manifest order when present; diagnostic outcome-selected examples.",
+  "primary_new_rollouts": 40,
+  "renderer_sha256": "626faeff32f7084b8a530fe1c4ee9d595a509d791a67db881bc07a5e54e98a5a",
+  "report_sha256": "ea469cc8a965663f633b69896daef88abba33904e47ef4de9ba7b13ac34dd75e",
+  "run_id": "matched-evaluation-20261020-v1",
+  "selected_preview_indices": [
+    1,
+    6
+  ],
+  "status": "passed",
+  "successes": [
+    16,
+    11,
+    16
+  ],
+  "test_evaluated": false,
+  "training": false,
+  "unique_starts": 20,
+  "video_count": 60,
+  "videos": {
+    "0/0": {
+      "agent_frames": 409,
+      "agent_sha256": "f1864773b1d9514dbe12910016c37c46a3bf56aa84ed547ca1b8e74fbcd83a41",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "18ef48a6f25054a03c9862fac416afb4508d3d88d661b1a607757229c23d75fa",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/1": {
+      "agent_frames": 958,
+      "agent_sha256": "ac159d9013fddf5d97fc67ab259030449d4c59e167488184493052b7ade839ab",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "6dd32357a09e78539618140d5a1d0b0c39d5a9db8e403393eaa53e340b1c1fc7",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/10": {
+      "agent_frames": 472,
+      "agent_sha256": "9480f422fe69ef1d7e6dfc4297e6c0447ec43f2b75d00102e9eb7015863972eb",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "e3c0b037ceac74ca5ea5d9e71f9f5cc89770f50df0069862372031b39de19128",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/11": {
+      "agent_frames": 377,
+      "agent_sha256": "299f06370e0649edd651bc02c0e84a7f2dbeb43a1035df9fb75217b8c110b4c1",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "a3ab49aeb935eecbf31e93b809881c8edd1e3e492076466b8e9b5cd7fb1c9591",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/12": {
+      "agent_frames": 406,
+      "agent_sha256": "69b0553f99eab3fa8b427b1faa1d8a77abb8e9fed1f8ffb1cf0626e4f502b5ce",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "c034c0b10ed18ee0ba9a65bda496a552b4534234207b9dd25cb5def21160c2ba",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/13": {
+      "agent_frames": 417,
+      "agent_sha256": "360c8844acec6735b57f4d046a8a883299f2682739a326949abcda83d6557059",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "9a18df07834c389fb41c58dffe9d4dec5a89d5b4debe13bd77c7e488f0993426",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/14": {
+      "agent_frames": 469,
+      "agent_sha256": "ef94a5c0fadc928e53e9fd1b0a51dd0fc930ffa6bf155389a4e5089e6084bacb",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b5fdfb1239f9cf7d6218ca71bcbfe874e50f81caa38c151ca6f1e84292e7c560",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/15": {
+      "agent_frames": 600,
+      "agent_sha256": "3b489272580d0b191feabe7228b7aae772ebda592a4e1a91e2df7bbd57a87bbb",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "99902fdeb8c5c88611ed5d4431f6898df30ef85ff119b9ced538c2b1bbee93c8",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/16": {
+      "agent_frames": 928,
+      "agent_sha256": "70c869bc341a865e08f19305134ad68b4d2d22dd166c392f123e7de09c66c50b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4736e3694235968a0ac345e28fac0056c7adb44f4ae601caeda4759f76f246b2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/17": {
+      "agent_frames": 389,
+      "agent_sha256": "e50afd21b21671058fb5d6ee6af7b6af773b31cada8d6c9546832f17e7497a05",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "8077d7b3600510f27a9bdef4b3691bde76a7072fb3cd59d777294904d1d5d875",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/18": {
+      "agent_frames": 722,
+      "agent_sha256": "f75f570d48183e9f1efaa2f763f4878a19553e3b476057545d35a417c3c4660a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "8e1462888595952b211c64ae92d7d9d5cfa7df21370ee6ac8089a91865d669ec",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/19": {
+      "agent_frames": 404,
+      "agent_sha256": "910fcceb1a149a139e832e6b5fcf216dc62734c84d146257841bd8181f0d3810",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "ba3f6f5cd7c994ca95455a1e0e80c637bce3bdba1e8835f8b49a531cb170358f",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/2": {
+      "agent_frames": 500,
+      "agent_sha256": "e1785fe2a33be8fd0075fc0edfed282eea848db5c20241f94f6b120c0901b1d6",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "9ce90849f8872d8216ed9f53f21f8c217a8b3fcb1a5817625aaea497be038a5b",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/3": {
+      "agent_frames": 554,
+      "agent_sha256": "1bffdc3004778a9fa9f3e6f7117025355e28c6933c43a5c39cb8d278472644b5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "949ea5dde48743d45b4fb6ef005f4982f1e107246b595bf05c27c3b8eb501830",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "cb74f75e1a76045940f06f5f8393381a2a77f4e44f9ca88292b9760284ec4323",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "7ca5bfb0dc90b5c974769137e49539bf3430c7c45ee47d609622e8f1eeeae9d2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/5": {
+      "agent_frames": 496,
+      "agent_sha256": "7a0d3001ebff14453d451a7c0a71a03f0484bc381e3156013876fff3fb7d89dc",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "675a271e89abd08bd476b31c18b15c59cbb46647f2afb918d5630536bc229451",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/6": {
+      "agent_frames": 349,
+      "agent_sha256": "d9763f66dca0a2f0f7344da2460d0b76e33b1d7d66669849d49405cbcc5783ae",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "2c4d25dd1039f2e0669151c89fb3a22a737b053f561950df63e0be581e3b11a4",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/7": {
+      "agent_frames": 862,
+      "agent_sha256": "6678cffb3ef21e4e3dd2cc8eb258a53939c45937940358fb7ef0449eae82515f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "705ce853dd3607854c4a7ac39ca5ba14d735dd4712b4d61c5bd81544601ca812",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/8": {
+      "agent_frames": 546,
+      "agent_sha256": "26d643b646e438c6caa2e9aa3128c26bb9ae4e901513e1c145901af3c732800e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "15a1e25555b048629798683bfe5678a7afd7a74e2fbc4a7afb7e6bf3de362406",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "0/9": {
+      "agent_frames": 761,
+      "agent_sha256": "cd749f03623e5df926afbab413731272cd71dfe392ab849b8b7e34415c2e1c54",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "00bc49eaf27dfba00672e4df403f82285f118983abaa0afc007e84c12eb0c2f2",
+      "native_volume_path": "/results/rich_supervision/modal/full-replay-20261020-v1/full_replay/repeat_0/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "9163905fd0d45ebb21920d060bf46ba03f27621bb48a5855a925187b666d18e0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "6b09261348967a22b6ddf3a3b63d187912248b5e334c9fd788464eb4aec4b045",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_0.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/1": {
+      "agent_frames": 430,
+      "agent_sha256": "0979afc3aef2c4bebfac29793d553969a6d3cbe53308c7d03c333f4c7d8044a9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "484ef3e13331bdbab278261a3426c769314579287b31f9774549cc3222d3e39a",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_1.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/10": {
+      "agent_frames": 950,
+      "agent_sha256": "d4e0d24b0b6b8557b5b7968bfbcfb2443257ec43f78aa6f12ed62457ba695ba5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "583dfc36911cd8225d5a413c4f96dd4e079460093423a276348b9390bb250f9a",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_10.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/11": {
+      "agent_frames": 431,
+      "agent_sha256": "26310795e145f5f49cb537c25d415ed2a9edc9bc4f51cf5c33d062ed5da36cbb",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "fc845b1ee670013c16a7a71f72ae80c121ddc106eacad0363670cc2ec032949f",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_11.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/12": {
+      "agent_frames": 442,
+      "agent_sha256": "70f54832561cfa751096052eceadf68bbea3bd71e01e2d1fb980e84537fdecd0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "27b6710096512e6d95f8c3e5edcd2e008a02f4775afd1edfc67c5132da6fbd0a",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_12.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/13": {
+      "agent_frames": 576,
+      "agent_sha256": "b82bc783f5babc8db91ff7653d775b33128dba22a0e624fe60aea9e001877e43",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "baea4be44a472e4b75dfe8895ae36743bb61c262105f7062b1df5e35a89ec4b3",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_13.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/14": {
+      "agent_frames": 530,
+      "agent_sha256": "bcdee1a6f9211a315e1db0ea33cb5dc6d4ebb2142951ddc3a95daae9b027562b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "632cdff6c746fe35e3a80f6a0be56eeb617367bd8c35ef828304cb664b6f24a5",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_14.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/15": {
+      "agent_frames": 611,
+      "agent_sha256": "ffb21704245fa0fbb4e85d15d2aeaf6a5b4d78230d5a6eebdefa14542cd70675",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "e76fa89dc43fe122bf2d0f59347b0b476de0febbb6c13ef480fecd07af24e818",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_15.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/16": {
+      "agent_frames": 928,
+      "agent_sha256": "9fdced6f17187cc6ab9bd7837cf2a9ef7c25f6f5b9b2abfbfa8ae37fb39f6583",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "e315cf9dcc80aaaf89865ebea6c4b6cf739a5feae5bbf62edc19e33cff5bd133",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_16.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/17": {
+      "agent_frames": 1048,
+      "agent_sha256": "db69345dc5deb5c8e115eecd9cf8bfb286133e3223d4d6a58d1fc4305ddc3986",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "5686c7124d49459c9a7a11baebce7507a10aaa0330d15705a13efe89325d1639",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_17.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/18": {
+      "agent_frames": 496,
+      "agent_sha256": "78cb789ce8cb5f4713696fa7c4f86cae800a456df61a46594fdf61b66b7f619a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "9080d4de7accf40e8b4bdd464d13185763a211878164375b41936d48a43ef23f",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_18.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/19": {
+      "agent_frames": 994,
+      "agent_sha256": "0f48ab12b5b9e9434d428e7e65a25addf10797ebdfa1bf97ea3e202ca7e309e0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "baeed27b9367ebd52e5c954b798ae2af57b987ec5de53db2825120792e5486ca",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_19.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/2": {
+      "agent_frames": 968,
+      "agent_sha256": "674d217f88dc506258382be22c41287a438b48432c8a1a7f9d558d1bdb974e65",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "05a6feacd6b0e83535c1e74319ce76111230c3f5d5378ddfdd2a159625312f25",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_2.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/3": {
+      "agent_frames": 1158,
+      "agent_sha256": "b5ad9727063d1adf17a85506f5e79329e00d634d38799507ef3a73078ab1a6d6",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "7df75780131a61d9fe05848184aca5cfc2b7c29fbdb5da16da93875b02d89723",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_3.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/4": {
+      "agent_frames": 654,
+      "agent_sha256": "98a0b912a73114f5d5380c2999b6d5f332c3c9301efcd6ef652ce0635be60df1",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "c6433e55a3873623b40c401345fa230480c28669cc4e21b6a153ecef40dc656c",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_4.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/5": {
+      "agent_frames": 415,
+      "agent_sha256": "b870de7080e891406fb014c484efc60ea67cdaa957186b8a54bb7509e42b2e45",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "639e78555e3a996b9f56d9834b70c15efe898275376e181d90cf7bab0390ad05",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_5.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/6": {
+      "agent_frames": 467,
+      "agent_sha256": "6f6282ccd3df771779a93e49d5f22d855996c3f47c649ce635837bc025e4c5aa",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "4da09a167b86afc6441e1c26b1281574a8963140d202b9caf71cce9dfdbbd067",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_6.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/7": {
+      "agent_frames": 862,
+      "agent_sha256": "248cea9473189b6b2a863bf930fe112da46eb8b739c2ed4427350690d11671ba",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "b8b11c02404fdfeff1d64b20cef2554be3f2802f28de723e61110afb5ae2506b",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_7.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/8": {
+      "agent_frames": 401,
+      "agent_sha256": "02ca79ad5378f000d78c62f8ad459427bf14a9d049eb86642c089db6fd882a97",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "ecd5ac95acfb558bafd02b92743f9fe5d39379b0294245984175e903f9a120e0",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_8.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "1/9": {
+      "agent_frames": 786,
+      "agent_sha256": "c5b45e884d9ec4a1c84869ace152365fa218c46941930eb718e9834f5bb18c4d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "d6f2edc74aecd68c252055e77b475bda17c0af1238d479e89a2e2a9d81be0988",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/ordinary_thread4/native_full_output/eval/lewam_policy/stage_ordinary_staged-dense-seed7-20261020-v1/env_9.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/0": {
+      "agent_frames": 447,
+      "agent_sha256": "0acc8589bb3c600a0dcf226557eabb494c48e92af4d2a0375f90bc9ae11d88e7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4e54906fc6274bdd22fa67a9646c21d13d3201aa1a2a7fb609be28c865211d2d",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_0.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/1": {
+      "agent_frames": 441,
+      "agent_sha256": "73b2ba6f547b1320c518528368f95f33ae21f0ef388ec15ea36e4340c726c811",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "d3730466b9512a0c71be3663a4a11ffc4abadf5264704631df84a19d7a34825c",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_1.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/10": {
+      "agent_frames": 525,
+      "agent_sha256": "6530919b88308aab41db49dd285e3c5521546d395ac209158221e50c2c8aabbd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4b74c461c668b40e4b065e92df7fcffa89468ae2a0e39894101e1094ac6f8e33",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_10.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/11": {
+      "agent_frames": 358,
+      "agent_sha256": "7e83fd68a6b2b386d1ddccd0db9711414c3da89a71bb68f8a077a242d8c168b4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "9110f4fd24fcbe68e6720b6fa2d2ecba1eac7e3752f2d873c2e5f17084142e7a",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_11.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/12": {
+      "agent_frames": 340,
+      "agent_sha256": "a0237dd4d13b095e9156457e3c20d993096815ec62335b6d62ffcdae9b2e0043",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "677c7486389c79cc0805a8e9cfec330b255444096da5b3d2ad53b569cfecad1d",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_12.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/13": {
+      "agent_frames": 447,
+      "agent_sha256": "85d4e362e81e51f7fab6e7097c34097d6863c3dcb235630cc5104a0f3d27b66d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "75c94fc389febf7ecaa3741c7479689aa3036364f7211a9f399731156ab32639",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_13.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/14": {
+      "agent_frames": 860,
+      "agent_sha256": "ed41def0b38630fc8500a8ab1b9815d8973d5984555e36839e59ac43ec4511d0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "1f83f22cbcbcebcebdcfb7f2b97e6acd161181f47b216f88431faac745092720",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_14.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/15": {
+      "agent_frames": 942,
+      "agent_sha256": "51f0cc36a30a8d5127d0fcffe30035e255f8678b5276c871e44e9064dd613c81",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "e8d1492dd9b32a3abff3b3570cd2a02c3906b9fe2cd58db1cfd9c1a450dc6e35",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_15.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/16": {
+      "agent_frames": 616,
+      "agent_sha256": "3b4f31b7f6d93c6532207d229ec890de72759685730b98bc48019da3d4773559",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "111e15ecdeaffda7f285efde2181ce3ecc0ffc02394b4a0c5426fdd9aeb46e51",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_16.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/17": {
+      "agent_frames": 596,
+      "agent_sha256": "599a337d6cf33230c5e2ca45c729d0c2d63338af163b501431c109e67fe7d6ab",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "88d9849e935680a330e48c45d266257600082c29f0d4996c2c555b3f8177c9ea",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_17.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/18": {
+      "agent_frames": 684,
+      "agent_sha256": "b584fe741b2c8cb8f0dfc629bcf51427bff6406d1b4df6080f9ad4e69e042be2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b8da044d92dffd3b2d9807e9ef7eb4b76e6ec0fddd3c0240d1ca2c5c0a39be3d",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_18.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/19": {
+      "agent_frames": 443,
+      "agent_sha256": "428ef9a1ff74d565dc3636363e496cd64bf5dff800e8912f0484a1459609e9cd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "24fef09f3829dbac2da2844277adfc5d4af0aa69c63a85de11d52a4cebfb03b8",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_19.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/2": {
+      "agent_frames": 418,
+      "agent_sha256": "2ef5774f1baeb22980c91cea0628d187c354d6ca702d4889ace292e19d46ab5b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "66c1f8d3919908b4c2c2a0c818a3ce3c1f3cc23c25c4fc9cb869e42e18ff8270",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_2.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/3": {
+      "agent_frames": 421,
+      "agent_sha256": "3e83bfd46f0e9d5dfdd0e54eac6e27f2fbcd40a8eced53acc62b8f093bb346f7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "946b1b5cf75d435832674096a28916ad9dc01f88e68f1f3820bd5e5f84883374",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_3.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "6ff199d25ce9e1b9fb5b7d867542aaa91c40ec032919944ffbe1cf5a4f032231",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "d9cc78648a774f4e1f55b2c931f58e13368f35da51ebb0527fb5f719f654035a",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_4.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/5": {
+      "agent_frames": 503,
+      "agent_sha256": "4a5062e2b6488692f56b6e039951f07ee8e3b61e7fa224e48027142b0929928d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "5ab270befeaadf190d1c10890b7e8283e8c2b4eae6463452fc776f1c1f4458b5",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_5.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/6": {
+      "agent_frames": 946,
+      "agent_sha256": "b7a2495647d353b6bc449ca2ef14a2fc5bad22e4f53877044e4105275ec7ef1e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "caa4dde833d2cde7990698e4e26f9ad022bc79cb99c210c2f23e50c44e2af4f0",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_6.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/7": {
+      "agent_frames": 438,
+      "agent_sha256": "bcaa8a9789696bd440b9f72f7123cc40b8dbb80a224614c00dddca13940fc2c5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "519b63ca5f33e9565bfc7bdaf08990f5eede88937c1a927631d26ddf866a878b",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_7.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/8": {
+      "agent_frames": 410,
+      "agent_sha256": "11b1cf2f38a1a201d403145ec16b731f47d9fb5d5363f7120f268c9249414a10",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "0ecf15bd0fefe66fc7c89755affdb5060ccba14e59f34eeb8f2ecf1e3a55b5d3",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_8.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    },
+    "2/9": {
+      "agent_frames": 363,
+      "agent_sha256": "aa8fc555554b4dce970d8fcdde64b657a003cfb4ed7fef837b65dd5d0cb513fc",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "7d96c6d2d144afc34ed0662ae54e90263f3cb67ad4e2e0952f03e493d34e3759",
+      "native_volume_path": "/results/rich_supervision/modal/matched-evaluation-20261020-v1/matched_evaluation/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_9.mp4",
+      "trim": "First N post-action frames where N is the validated executed-action count; removes native batch idle tail."
+    }
+  },
+  "viewer_hashes": {
+    "data.js": "e598d84cffbf3f34f363b0066084b19972fc06dae26c07ae872ada15a1db36f8",
+    "data.json": "41c517146467c6ed125ef53db94d05119ab7632ba072cddfbf1e187a9602c6e3",
+    "index.html": "7a345390003e0094f78e2a77c794224ecca8777da966e8a52cd5081e1281f8e5"
+  }
+}

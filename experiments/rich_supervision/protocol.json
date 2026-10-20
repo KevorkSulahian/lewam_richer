@@ -1,207 +1,67 @@
 {
-  "schema_version": 1,
-  "status": "grounding_diagnostics_completed",
-  "task": "toolhang_tc",
-  "views": [
-    "pixels"
-  ],
-  "upstream": {
-    "repository": "https://github.com/MinghaoFu/lewam",
-    "revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
-    "snapshot_manifest": "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json"
-  },
-  "dataset": {
-    "id": "LeWAM/lewam-toolhang",
-    "revision": "465df45efe1b87aead4f423d3f8670833c5ddaf4",
-    "sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
-    "expected_bytes": 5030456346,
-    "verification_status": "download_sha256_size_schema_and_full_decode_verified",
-    "license": null,
-    "episodes": 200,
-    "frames": 95962,
-    "evidence": "evidence/modal/bootstrap-20261018-v2/prepare/dataset_acquisition.json"
-  },
-  "teacher": {
-    "id": "google/embeddinggemma-2",
-    "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
-    "revision_source": "existing_local_Hub_cache_ref; weights_and_image_inference_not_validated",
-    "frozen": true
-  },
-  "protocol_P": {
-    "upstream_behavior": true,
-    "first_training_seed": 42,
-    "three_seed_evaluation": {
-      "status": "passed",
-      "run_id": "p-three-seeds-20261019-v1",
-      "seeds": [
-        42,
-        0,
-        1
-      ],
-      "our_mean_percent": 78,
-      "our_sample_sd_pp": 2,
-      "authors_mean_percent": 55.333333333333336,
-      "authors_sample_sd_pp": 10.066445913694333,
-      "training_repeated": false
-    }
-  },
-  "protocol_Q": {
-    "split_seed": 20261018,
-    "proposed_episode_counts": {
-      "train": 120,
-      "validation": 30,
-      "test": 50
-    },
-    "fit_statistics_on": "train",
-    "crop_bank_size": 4,
-    "training_seeds": [
-      42,
-      0,
-      1
-    ],
-    "pilot_seed": 7,
-    "epochs": 120,
-    "batch_size": 64,
-    "primary_contrast": "D_minus_A",
-    "auxiliary_weights": null,
-    "experiment_locked": false,
-    "preparation_status": "frozen_and_verified",
-    "preparation_run_id": "q-prepare-20261019-v4",
-    "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
-    "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
-    "pilot": {
-      "status": "completed_diagnostic_no_task_success",
-      "arms": [
-        "A",
-        "B-oracle"
-      ],
-      "seed": 7,
-      "epochs_per_arm": 5,
-      "training_batches_per_epoch": 256,
-      "batch_size": 64,
-      "validation_rollouts_per_arm": 20,
-      "policy_seed": 70007,
-      "label_source": "simulator_geometry_not_human_gold",
-      "test_evaluated": false,
-      "human_gold_gate": "pending",
-      "scope": "NEXT_STAGE_EXECUTION.md",
-      "run_id": "q-pilot-seed7-20261019-v1",
-      "validation_successes": {
-        "A": 0,
-        "B-oracle": 0
-      },
-      "validation_episodes_per_arm": 20,
-      "matched_shared_init_and_traces": true,
-      "validation_action_loss": {
-        "A": 0.5694897696375847,
-        "B-oracle": 0.572397799231112
-      },
-      "oracle_validation_box_iou": 0.35633631027303636
-    }
-  },
-  "runtime": {
-    "provider": "modal",
-    "authorization_source": "User requested using the existing RLM Modal account and acquiring benchmark/simulator",
-    "app_name": "lewam-rich-supervision",
-    "volume_name": "lewam-rich-supervision-storage",
-    "initial_stages": [
-      "prepare",
-      "smoke"
-    ],
-    "setup_timeout_seconds": 2400,
-    "gpu": "L4",
-    "gpu_smoke_timeout_seconds": 1200,
-    "max_gpu_containers": 1,
-    "full_training_launched": true,
-    "launch_status": "fine_tuning_complete_all_workers_stopped",
-    "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
-    "completed_run_id": "bootstrap-20261018-v2",
-    "smoke_training_updates": 16,
-    "smoke_evaluation_episodes": 2,
-    "full_baseline_status": "completed_initial_seed42_reference",
-    "completed_profile_run_id": "profile-20261018-v3",
-    "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
-    "gpu_profile_timeout_seconds": 900,
-    "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation",
-    "baseline_run_id": "seed42-20261019-v1",
-    "baseline_timeout_seconds": 72000,
-    "baseline_detached": true,
-    "baseline_app_id": "ap-0bOVJNlpE6tY08VbomeoBx",
-    "baseline_call_id": "fc-01M58ANC0V5TMNXVGP4N89N71P",
-    "baseline_startup_verified_at": "2026-10-18T20:20:53.682916+00:00",
-    "evaluation_recovery_app_id": "ap-zzGSHgOF5BiEPlsDvkeMad",
-    "evaluation_recovery_run_id": "seed42-20261019-eval-v2",
-    "evaluation_success_rate": 0.78,
-    "evaluation_successes": 39,
-    "evaluation_episodes": 50,
-    "baseline_gate_G1": "passed_initial_seed42_reference",
-    "reference_app_id": "ap-ZNo3zwTriTIc6Fpgp9GWwh",
-    "pilot_app_id": "ap-QrSyUIYgOatsgXcj6vHwGs"
-  },
   "budget": {
-    "paid_inference": false,
+    "active_next_stage": {
+      "GPU_overlap_allowed": false,
+      "discarded_overfit_updates": 128,
+      "not_invoice_or_storage_cap": true,
+      "pilot_function_timeout_seconds": 5400,
+      "pilot_max_main_fits": 2,
+      "requested_compute_reservation_usd": 15
+    },
+    "baseline_central_requested_compute_usd": 19.537100217942527,
+    "baseline_central_worker_hours": 15.71031809507241,
+    "baseline_resource_forecast": "evidence/modal/profile-20261018-v3/resource_forecast.json",
     "cloud_jobs": true,
     "cloud_scope": "Existing completed P baseline plus authorized remaining P seed-0/1 evaluations, frozen Q pipeline and one bounded matched seed-7 A/B-oracle pilot; final four-arm study not launched",
-    "pilot_max_fits": 6,
+    "paid_inference": false,
     "pilot_max_epochs": 10,
-    "pilot_max_rollouts": 120,
-    "baseline_resource_forecast": "evidence/modal/profile-20261018-v3/resource_forecast.json",
-    "baseline_central_worker_hours": 15.71031809507241,
-    "baseline_central_requested_compute_usd": 19.537100217942527,
-    "active_next_stage": {
-      "requested_compute_reservation_usd": 15,
-      "not_invoice_or_storage_cap": true,
-      "pilot_max_main_fits": 2,
-      "discarded_overfit_updates": 128,
-      "pilot_function_timeout_seconds": 5400,
-      "GPU_overlap_allowed": false
-    }
+    "pilot_max_fits": 6,
+    "pilot_max_rollouts": 120
   },
-  "protocol_FT": {
-    "status": "completed",
-    "source_policy": "p_tc_seed42-20261019-v1",
-    "initial_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
-    "arms": [
-      "A",
-      "B-oracle"
+  "dataset": {
+    "episodes": 200,
+    "evidence": "evidence/modal/bootstrap-20261018-v2/prepare/dataset_acquisition.json",
+    "expected_bytes": 5030456346,
+    "frames": 95962,
+    "id": "LeWAM/lewam-toolhang",
+    "license": null,
+    "revision": "465df45efe1b87aead4f423d3f8670833c5ddaf4",
+    "sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+    "verification_status": "download_sha256_size_schema_and_full_decode_verified"
+  },
+  "full_replay_diagnostic": {
+    "app_id": "ap-qou1JkZ9r2fhkmaCl5V3wS",
+    "complete_replay_runs": 2,
+    "distinct_physical_gpu_uuids": true,
+    "global_steps_per_run": [
+      1080,
+      1080
     ],
-    "epochs_per_arm": 20,
-    "updates_per_arm": 5120,
-    "learning_rate": 1e-05,
-    "seed": 7,
-    "normalization_source": "unchanged_P_checkpoint",
-    "pretraining_evaluation_overlap": true,
-    "generalization_claim": false,
+    "gpu_state": "stopped",
+    "historical_13_of_20_cause": "unresolved",
+    "historical_successes_preserved": [
+      16,
+      13
+    ],
+    "large_traces_and_videos_in_git": false,
+    "native_videos": 40,
+    "native_videos_equal_to_earlier_16_of_20_per_run": [
+      20,
+      20
+    ],
+    "next_priority": "audit remaining differences in the archived staged evaluation context; preserve verified replay harness before any further training",
+    "numeric_traces_byte_identical": true,
+    "replan_hash_streams_byte_identical": true,
+    "report": "FULL_REPLAY_REPORT.md",
+    "run_id": "full-replay-20261020-v1",
+    "status": "completed_full_trace_equal_historical_cause_unresolved",
+    "successes": [
+      16,
+      16
+    ],
     "test_evaluated": false,
-    "scope": "FINE_TUNING_RUN.md",
-    "CPU_check_run_id": "ft-checks-20261019-v1",
-    "run_id": "ft-from-P-seed7-20261019-v1",
-    "app_id": "ap-fl9ofg2IA7fylESVwhmRF0",
-    "call_id": "fc-01M5AQEDYKZKEHSR6H7Y3MNEDN",
-    "primary_task_successes": {
-      "Original": 16,
-      "A": 17,
-      "B-oracle": 15
-    },
-    "episodes_per_checkpoint": 20,
-    "selected_epochs": {
-      "A": 1,
-      "B-oracle": 1
-    },
-    "final_epoch_run_id": "ft-final-epoch20-20261019-v1",
-    "final_epoch_app_id": "ap-tJkNVZK4dkmof40SR7hMe7",
-    "final_epoch_task_successes": {
-      "A": 16,
-      "B-oracle": 14
-    },
-    "evaluated_versions": 5,
-    "unique_comparison_starts": 20,
-    "total_native_rollouts": 100,
-    "observed_extra_minus_ordinary_successes": {
-      "primary": -2,
-      "fixed_final_epoch": -2
-    },
-    "original_checkpoint_unchanged": true
+    "training": false,
+    "unique_familiar_starts": 20
   },
   "grounding_diagnostics": {
     "diagnostic_apps_stopped": true,
@@ -233,105 +93,338 @@
     "status": "completed",
     "test_evaluated": false
   },
-  "staged_comparison": {
-    "status": "completed_no_task_gain",
-    "run_id": "staged-dense-seed7-20261020-v1",
-    "report": "STAGED_FINE_TUNING_REPORT.md",
-    "source": "completed P seed-42 checkpoint; identical warm box head in all conditions",
-    "successes": {
-      "frozen": 13,
-      "ordinary": 11,
-      "staged": 12
+  "matched_evaluation": {
+    "app_ids": [
+      "ap-833y3db4am27SQZOE32CJi",
+      "ap-E2vOeqMhiASLld0aR9OuI3",
+      "ap-Nw1P7VYp5xanjrIcMOvWlG",
+      "ap-oWWsk6bejzYrtQaBAvoY6a"
+    ],
+    "failure_categories": {
+      "frozen": {
+        "assembly_lost": 0,
+        "hanging_incomplete": 0,
+        "never_assembled": 4,
+        "success": 16
+      },
+      "ordinary": {
+        "assembly_lost": 0,
+        "hanging_incomplete": 4,
+        "never_assembled": 5,
+        "success": 11
+      },
+      "staged": {
+        "assembly_lost": 1,
+        "hanging_incomplete": 1,
+        "never_assembled": 2,
+        "success": 16
+      }
     },
-    "starts_per_condition": 20,
+    "frozen_reference": "full-replay-20261020-v1 repeat_0; repeat_1 corroboration only",
+    "generalization_claim": false,
+    "gpu_state": "stopped",
+    "historical_frozen_and_supervised_variation": "unresolved",
+    "historical_scores_preserved": true,
+    "matched_initial_fields_per_candidate": 400,
+    "new_rollouts": 60,
+    "next_priority": "Separately bounded supervised replay, then behavior preservation; no new run launched.",
+    "offline_analysis_repairs_preserved": true,
+    "ordinary_thread_control_executed_actions_and_states_equal": true,
+    "ordinary_thread_control_global_steps": 1360,
+    "paired_vs_frozen": {
+      "ordinary": {
+        "both_failure": 2,
+        "both_success": 9,
+        "gained": 2,
+        "gained_indices": [
+          1,
+          4
+        ],
+        "lost": 7,
+        "lost_indices": [
+          0,
+          2,
+          3,
+          9,
+          10,
+          17,
+          19
+        ],
+        "net": -5
+      },
+      "staged": {
+        "both_failure": 1,
+        "both_success": 13,
+        "gained": 3,
+        "gained_indices": [
+          1,
+          7,
+          16
+        ],
+        "lost": 3,
+        "lost_indices": [
+          6,
+          14,
+          15
+        ],
+        "net": 0
+      }
+    },
+    "pretraining_evaluation_overlap": true,
+    "primary_new_rollouts": 40,
+    "primary_runtime_backend_settings_match": true,
+    "primary_video_count": 60,
+    "report": "MATCHED_EVALUATION_REPORT.md",
+    "run_id": "matched-evaluation-20261020-v1",
+    "status": "completed_supervised_ties_frozen",
+    "successes": {
+      "frozen": 16,
+      "ordinary": 11,
+      "staged": 16
+    },
+    "test_evaluated": false,
+    "training": false,
+    "unique_familiar_starts": 20
+  },
+  "protocol_FT": {
+    "CPU_check_run_id": "ft-checks-20261019-v1",
+    "app_id": "ap-fl9ofg2IA7fylESVwhmRF0",
+    "arms": [
+      "A",
+      "B-oracle"
+    ],
+    "call_id": "fc-01M5AQEDYKZKEHSR6H7Y3MNEDN",
+    "episodes_per_checkpoint": 20,
+    "epochs_per_arm": 20,
+    "evaluated_versions": 5,
+    "final_epoch_app_id": "ap-tJkNVZK4dkmof40SR7hMe7",
+    "final_epoch_run_id": "ft-final-epoch20-20261019-v1",
+    "final_epoch_task_successes": {
+      "A": 16,
+      "B-oracle": 14
+    },
+    "generalization_claim": false,
+    "initial_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "learning_rate": 1e-05,
+    "normalization_source": "unchanged_P_checkpoint",
+    "observed_extra_minus_ordinary_successes": {
+      "fixed_final_epoch": -2,
+      "primary": -2
+    },
+    "original_checkpoint_unchanged": true,
+    "pretraining_evaluation_overlap": true,
+    "primary_task_successes": {
+      "A": 17,
+      "B-oracle": 15,
+      "Original": 16
+    },
+    "run_id": "ft-from-P-seed7-20261019-v1",
+    "scope": "FINE_TUNING_RUN.md",
+    "seed": 7,
+    "selected_epochs": {
+      "A": 1,
+      "B-oracle": 1
+    },
+    "source_policy": "p_tc_seed42-20261019-v1",
+    "status": "completed",
+    "test_evaluated": false,
+    "total_native_rollouts": 100,
+    "unique_comparison_starts": 20,
+    "updates_per_arm": 5120
+  },
+  "protocol_P": {
+    "first_training_seed": 42,
+    "three_seed_evaluation": {
+      "authors_mean_percent": 55.333333333333336,
+      "authors_sample_sd_pp": 10.066445913694333,
+      "our_mean_percent": 78,
+      "our_sample_sd_pp": 2,
+      "run_id": "p-three-seeds-20261019-v1",
+      "seeds": [
+        42,
+        0,
+        1
+      ],
+      "status": "passed",
+      "training_repeated": false
+    },
+    "upstream_behavior": true
+  },
+  "protocol_Q": {
+    "auxiliary_weights": null,
+    "batch_size": 64,
+    "crop_bank_size": 4,
+    "epochs": 120,
+    "experiment_locked": false,
+    "fit_statistics_on": "train",
+    "pilot": {
+      "arms": [
+        "A",
+        "B-oracle"
+      ],
+      "batch_size": 64,
+      "epochs_per_arm": 5,
+      "human_gold_gate": "pending",
+      "label_source": "simulator_geometry_not_human_gold",
+      "matched_shared_init_and_traces": true,
+      "oracle_validation_box_iou": 0.35633631027303636,
+      "policy_seed": 70007,
+      "run_id": "q-pilot-seed7-20261019-v1",
+      "scope": "NEXT_STAGE_EXECUTION.md",
+      "seed": 7,
+      "status": "completed_diagnostic_no_task_success",
+      "test_evaluated": false,
+      "training_batches_per_epoch": 256,
+      "validation_action_loss": {
+        "A": 0.5694897696375847,
+        "B-oracle": 0.572397799231112
+      },
+      "validation_episodes_per_arm": 20,
+      "validation_rollouts_per_arm": 20,
+      "validation_successes": {
+        "A": 0,
+        "B-oracle": 0
+      }
+    },
+    "pilot_seed": 7,
+    "preparation_run_id": "q-prepare-20261019-v4",
+    "preparation_status": "frozen_and_verified",
+    "primary_contrast": "D_minus_A",
+    "proposed_episode_counts": {
+      "test": 50,
+      "train": 120,
+      "validation": 30
+    },
+    "split_seed": 20261018,
+    "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+    "statistics_sha256": "68aab0ff80398f67978a8fbfec88e3408fbd3f787ac4ddf30e4b10a9b224d139",
+    "training_seeds": [
+      42,
+      0,
+      1
+    ]
+  },
+  "replay_diagnostic": {
+    "actions_per_start": 32,
+    "all_six_numeric_trace_files_identical": true,
+    "failed_attempt_preserved": "V1 seeded_0 constructor rejected seed before actions; no valid prefix retried",
+    "gpu_state": "stopped",
+    "historical_cause": "unresolved",
+    "historical_reference_successes": [
+      16,
+      13
+    ],
+    "initial_native_private_rng_states_equal": 0,
+    "native_prefixes_reused_from_v1": 2,
+    "new_prefixes_v2": 4,
+    "next_priority": "full-trajectory action/state tracing; no larger training yet",
+    "physical_gpu_coverage": "unknown; two containers, no GPU UUID recorded",
+    "report": "REPLAY_DIAGNOSTIC_REPORT.md",
+    "run_ids": [
+      "replay-prefix-20261020-v1",
+      "replay-prefix-20261020-v2"
+    ],
+    "seed_adapter": "runtime MujocoEnv base-constructor seed injection; restricted ToolHang task signature preserved",
+    "status": "completed_short_prefix_equal_historical_cause_unresolved",
+    "task_success_benchmark": false,
+    "test_evaluated": false,
+    "trace_sha256": "d9a440ecdd4ac316b8a4de75ffb7ffd18159fa69de0039f2a1ad7dd82608f6f1",
+    "training": false,
+    "unique_familiar_starts": 20,
+    "valid_prefix_processes": 6
+  },
+  "runtime": {
+    "app_id": "ap-rPcTeWqQF8kcGj17IYooIx",
+    "app_name": "lewam-rich-supervision",
+    "authorization_source": "User requested using the existing RLM Modal account and acquiring benchmark/simulator",
+    "baseline_app_id": "ap-0bOVJNlpE6tY08VbomeoBx",
+    "baseline_call_id": "fc-01M58ANC0V5TMNXVGP4N89N71P",
+    "baseline_detached": true,
+    "baseline_gate_G1": "passed_initial_seed42_reference",
+    "baseline_run_id": "seed42-20261019-v1",
+    "baseline_startup_verified_at": "2026-10-18T20:20:53.682916+00:00",
+    "baseline_timeout_seconds": 72000,
+    "completed_profile_run_id": "profile-20261018-v3",
+    "completed_run_id": "bootstrap-20261018-v2",
+    "evaluation_episodes": 50,
+    "evaluation_recovery_app_id": "ap-zzGSHgOF5BiEPlsDvkeMad",
+    "evaluation_recovery_run_id": "seed42-20261019-eval-v2",
+    "evaluation_success_rate": 0.78,
+    "evaluation_successes": 39,
+    "full_baseline_status": "completed_initial_seed42_reference",
+    "full_training_launched": true,
+    "gpu": "L4",
+    "gpu_profile_timeout_seconds": 900,
+    "gpu_smoke_timeout_seconds": 1200,
+    "host_memory_peak_status": "unavailable_procfs_proxy_inconsistent_with_allocation",
+    "initial_stages": [
+      "prepare",
+      "smoke"
+    ],
+    "launch_status": "fine_tuning_complete_all_workers_stopped",
+    "max_gpu_containers": 1,
+    "pilot_app_id": "ap-QrSyUIYgOatsgXcj6vHwGs",
+    "profile_app_id": "ap-ZnTbV7VUNtGzKphhEq6vys",
+    "provider": "modal",
+    "reference_app_id": "ap-ZNo3zwTriTIc6Fpgp9GWwh",
+    "setup_timeout_seconds": 2400,
+    "smoke_evaluation_episodes": 2,
+    "smoke_training_updates": 16,
+    "volume_name": "lewam-rich-supervision-storage"
+  },
+  "schema_version": 1,
+  "staged_comparison": {
+    "gpu_state": "stopped",
+    "gradient_cap": 0.1,
+    "gradient_cap_verified_updates": 1024,
+    "head_updates_per_condition": 1280,
+    "labeled_presentations_per_condition": 40960,
+    "modal_app": "ap-hLb6u7yL1P8pfQ6jGXA6GV",
     "native_rollouts": 60,
-    "training_seed": 7,
+    "next_priority": "evaluation repeatability before larger training",
     "policy_seed": 70007,
     "policy_updates": {
       "frozen": 0,
       "ordinary": 1280,
       "staged": 1024
     },
-    "head_updates_per_condition": 1280,
-    "labeled_presentations_per_condition": 40960,
-    "gradient_cap_verified_updates": 1024,
-    "gradient_cap": 0.1,
+    "pretraining_evaluation_overlap": true,
     "reference_replay": {
-      "previous_successes": 16,
+      "audit": "evidence/modal/staged-dense-seed7-20261020-v1/staged_comparison/reference_replay_audit.json",
+      "cause": "unresolved",
       "current_successes": 13,
       "identical_checkpoint": true,
-      "same_nominal_seed_and_start_manifest": true,
-      "cause": "unresolved",
-      "audit": "evidence/modal/staged-dense-seed7-20261020-v1/staged_comparison/reference_replay_audit.json"
+      "previous_successes": 16,
+      "same_nominal_seed_and_start_manifest": true
     },
-    "pretraining_evaluation_overlap": true,
-    "test_evaluated": false,
+    "report": "STAGED_FINE_TUNING_REPORT.md",
+    "run_id": "staged-dense-seed7-20261020-v1",
+    "source": "completed P seed-42 checkpoint; identical warm box head in all conditions",
     "source_policy_unchanged": true,
-    "modal_app": "ap-hLb6u7yL1P8pfQ6jGXA6GV",
-    "gpu_state": "stopped",
-    "next_priority": "evaluation repeatability before larger training"
-  },
-  "replay_diagnostic": {
-    "status": "completed_short_prefix_equal_historical_cause_unresolved",
-    "run_ids": [
-      "replay-prefix-20261020-v1",
-      "replay-prefix-20261020-v2"
-    ],
-    "report": "REPLAY_DIAGNOSTIC_REPORT.md",
-    "training": false,
+    "starts_per_condition": 20,
+    "status": "completed_no_task_gain",
+    "successes": {
+      "frozen": 13,
+      "ordinary": 11,
+      "staged": 12
+    },
     "test_evaluated": false,
-    "task_success_benchmark": false,
-    "valid_prefix_processes": 6,
-    "new_prefixes_v2": 4,
-    "native_prefixes_reused_from_v1": 2,
-    "unique_familiar_starts": 20,
-    "actions_per_start": 32,
-    "all_six_numeric_trace_files_identical": true,
-    "trace_sha256": "d9a440ecdd4ac316b8a4de75ffb7ffd18159fa69de0039f2a1ad7dd82608f6f1",
-    "initial_native_private_rng_states_equal": 0,
-    "seed_adapter": "runtime MujocoEnv base-constructor seed injection; restricted ToolHang task signature preserved",
-    "failed_attempt_preserved": "V1 seeded_0 constructor rejected seed before actions; no valid prefix retried",
-    "historical_reference_successes": [
-      16,
-      13
-    ],
-    "historical_cause": "unresolved",
-    "physical_gpu_coverage": "unknown; two containers, no GPU UUID recorded",
-    "gpu_state": "stopped",
-    "next_priority": "full-trajectory action/state tracing; no larger training yet"
+    "training_seed": 7
   },
-  "full_replay_diagnostic": {
-    "status": "completed_full_trace_equal_historical_cause_unresolved",
-    "run_id": "full-replay-20261020-v1",
-    "report": "FULL_REPLAY_REPORT.md",
-    "training": false,
-    "test_evaluated": false,
-    "unique_familiar_starts": 20,
-    "complete_replay_runs": 2,
-    "successes": [
-      16,
-      16
-    ],
-    "global_steps_per_run": [
-      1080,
-      1080
-    ],
-    "distinct_physical_gpu_uuids": true,
-    "native_videos": 40,
-    "numeric_traces_byte_identical": true,
-    "replan_hash_streams_byte_identical": true,
-    "native_videos_equal_to_earlier_16_of_20_per_run": [
-      20,
-      20
-    ],
-    "historical_successes_preserved": [
-      16,
-      13
-    ],
-    "historical_13_of_20_cause": "unresolved",
-    "app_id": "ap-qou1JkZ9r2fhkmaCl5V3wS",
-    "gpu_state": "stopped",
-    "large_traces_and_videos_in_git": false,
-    "next_priority": "audit remaining differences in the archived staged evaluation context; preserve verified replay harness before any further training"
-  }
+  "status": "matched_evaluation_completed",
+  "task": "toolhang_tc",
+  "teacher": {
+    "frozen": true,
+    "id": "google/embeddinggemma-2",
+    "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+    "revision_source": "existing_local_Hub_cache_ref; weights_and_image_inference_not_validated"
+  },
+  "upstream": {
+    "repository": "https://github.com/MinghaoFu/lewam",
+    "revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "snapshot_manifest": "experiments/rich_supervision/evidence/phase0/upstream_snapshot.json"
+  },
+  "views": [
+    "pixels"
+  ]
 }

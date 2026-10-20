@@ -8,7 +8,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
-from lewam.rich_supervision.replay import validate_execution_masks, compare_numeric
+from lewam.rich_supervision.replay import validate_execution_masks, compare_numeric, compare_trajectory
 from lewam.rich_supervision.matched import CHECKPOINTS, paired_counts
 from lewam.rich_supervision.baseline import episode_successes
 
@@ -125,6 +125,21 @@ def main():
             'changed_indices': [i for i in range(20) if previous['episode_successes'][i] != results[arm]['full_result']['episode_successes'][i]],
             'byte_identical_native_videos': sum(previous_videos[name]['sha256'] == record['sha256']
                 for name, record in results[arm]['video_manifest'].items())}
+    original_outcome = json.loads((ev / 'ordinary/outcome.json').read_text())
+    original_path = bulk / 'ordinary/traces.npz'
+    if not original_path.exists():
+        original_path.parent.mkdir(exist_ok=True)
+        original_path.write_bytes(b''.join(volume.read_file(
+            f'/results/rich_supervision/modal/{args.run_id}/matched_evaluation/ordinary/traces.npz')))
+    assert file_sha256(original_path) == original_outcome['trace_sha256']
+    with np.load(original_path) as archive:
+        original_trace = {key: archive[key].copy() for key in ['actions','post_states','execution_masks']}
+    thread_comparison = {}
+    for key in ['actions', 'post_states']:
+        values = compare_trajectory(original_trace[key], traces['ordinary'][key],
+            original_trace['execution_masks'], traces['ordinary']['execution_masks'])
+        values['executed'].pop('per_step_max_absolute_finite_difference')
+        thread_comparison[key] = values
     summary = {'status': 'passed', 'created_at': utc_now(), 'run_id': args.run_id,
         'arms': list(CHECKPOINTS), 'successes': {arm: sum(results[arm]['full_result']['episode_successes']) for arm in CHECKPOINTS},
         'episode_successes': {arm: results[arm]['full_result']['episode_successes'] for arm in CHECKPOINTS},
@@ -135,7 +150,7 @@ def main():
         'executed': {arm: traces[arm]['execution_masks'].sum(axis=0).tolist() for arm in CHECKPOINTS},
         'world_steps': {arm: len(traces[arm]['actions']) for arm in CHECKPOINTS},
         'historical_staged_study': historical, 'new_rollouts': 60, 'primary_new_rollouts': 40, 'unique_starts': 20,
-        'original_ordinary_thread8': json.loads((ev / 'ordinary/outcome.json').read_text()),
+        'original_ordinary_thread8': original_outcome, 'ordinary_thread_control_numeric': thread_comparison,
         'reference': 'Predeclared completed full replay repeat 0; repeat 1 corroborated identical traces, not pooled.',
         'pretraining_evaluation_overlap': True, 'training': False, 'test_evaluated': False,
         'limits': 'One training seed, twenty familiar starts, a reused verified reference, unresolved historical variation. Reconstruction is diagnostic; native task flags control success. No causal/generalization or significance claim.'}

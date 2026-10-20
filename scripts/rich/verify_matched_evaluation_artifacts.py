@@ -56,6 +56,7 @@ def main():
     volume = modal.Volume.from_name('lewam-rich-supervision-storage')
     prefix = f'/artifacts/matched_evaluation/{run}'
     files = [exp / 'MATCHED_EVALUATION_REPORT.md', exp / 'MATCHED_EVALUATION_RUN.md']
+    files += [exp / 'README.md', exp / 'IMPLEMENTATION_STATUS.md', exp / 'protocol.json', ROOT / 'AGENTS.md']
     files += [exp / 'figures' / name for name in build['figure_sha256']]
     files += [ROOT / name for name in ['modal_matched_evaluation.py', 'modal_thread_control.py', 'lewam/rich_supervision/matched.py',
         'tests/rich_supervision/test_matched.py', 'lewam/rich_supervision/replay.py',
@@ -67,11 +68,15 @@ def main():
     files += [p for p in evidence.rglob('*') if p.is_file() and p.suffix in {'.json','.py','.md','.txt','.xml'}
               and p.name not in {'replans.json', 'artifact_verification.json'}]
     pairs = [(p, f'{prefix}/report/{p.relative_to(ROOT)}') for p in files]
-    for name in ['index.html', 'data.js', 'data.json', 'manifest.json', 'browser_validation.json']:
+    for name in ['index.html', 'data.js', 'data.json', 'manifest.json', 'browser_validation.json',
+                 'viewer_desktop.png', 'viewer_mobile.png']:
         pairs.append((viewer / name, f'{prefix}/viewer/{name}'))
     for key, metadata in build['videos'].items():
         model, index = key.split('/'); path = viewer / f'agent/{model}/env_{index}.mp4'
         assert file_sha256(path) == metadata['agent_sha256']
+        arm = ['frozen','ordinary','staged'][int(model)]
+        assert metadata['agent_frames'] == comp['executed'][arm][int(index)]
+        assert metadata['native_frames'] == comp['world_steps'][arm]
         pairs.append((path, f'{prefix}/viewer/agent/{model}/env_{index}.mp4'))
     with volume.batch_upload(force=True) as batch:
         for local, remote in pairs: batch.put_file(local, remote)
@@ -85,7 +90,8 @@ def main():
     atomic_json(target, {'status': 'passed', 'checked_at': utc_now(), 'volume': 'lewam-rich-supervision-storage',
         'prefix': prefix, 'readback_files': len(checked), 'files': checked,
         'native_videos_sha_verified': 60, 'agent_videos_readback_verified': 60,
-        'trace_and_replan_files_sha_verified': 6, 'phase_files_sha_verified': 3,
+        'primary_trace_and_replan_files_sha_verified': 6, 'original_ordinary_trace_sha_verified': True,
+        'phase_files_sha_verified': 3, 'agent_video_frames_match_executed_actions': 60,
         'local_tests': local_tests, 'modal_tests_per_container': 7,
         'protected_upstream_files_per_container': 54,
         'manual_visual_review': ['matched outcome figure', 'reconstructed stage figure',
