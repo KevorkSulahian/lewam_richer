@@ -96,18 +96,18 @@ def snapshot(dest):
     dest.mkdir(parents=True,exist_ok=False);hashes={}
     paths=[Path(__file__),ROOT/'experiments/rich_supervision/IMPROVEMENT_STUDY_RUN.md',
         *sorted((ROOT/'scripts/rich').glob('*.py')),*sorted((ROOT/'lewam/rich_supervision').glob('*.py')),
-        ROOT/'tests/rich_supervision/test_improvements.py',ROOT/'tests/rich_supervision/test_improvements_torch.py']
+        *sorted((ROOT/'tests/rich_supervision').glob('*.py'))]
     for path in paths:
         name=path.relative_to(ROOT);target=dest/'source'/name;target.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(path,target);hashes[str(name)]=file_sha256(path)
     atomic_json(dest/'source_manifest.json',hashes)
 
 
-def invoke(function,arguments,label,dest):
+def invoke(function,arguments,label,dest,timeout=1300):
     call=function.spawn(*arguments)
     atomic_json(dest/f'call_{label}.json',{'created_at':utc_now(),'app_id':app.app_id,'call_id':call.object_id})
     print(json.dumps({'step':label,'app_id':app.app_id,'call_id':call.object_id}),flush=True)
-    result=call.get(timeout=1300);extract_evidence(result['bundle'],dest/'improvements')
+    result=call.get(timeout=timeout);extract_evidence(result['bundle'],dest/'improvements')
     print(json.dumps({k:v for k,v in result['summary'].items() if k!='registry'},indent=2),flush=True)
     if result['summary']['status']!='passed':raise RuntimeError('Stage failed; dependent calls not submitted')
 
@@ -120,3 +120,58 @@ def main():
     for candidate in ['frozen','staged',*BLENDS]:invoke(evaluate,(candidate,),candidate,dest)
     atomic_json(dest/'blends_completed.json',{'status':'passed','evaluations':['frozen','staged',*BLENDS],
         'new_rollouts':100,'training':False,'test_evaluated':False})
+
+
+@app.function(image=image,gpu='L40S',cpu=(8,8),memory=(98304,98304),volumes={str(STORAGE):volume},
+    env={'CUBLAS_WORKSPACE_CONFIG':':4096:8'},timeout=900,startup_timeout=600,retries=0,
+    max_containers=1,single_use_containers=True,scaledown_window=2)
+def label_tasks():
+    start=time.monotonic();out=root_dir();marker=out/'labels_started.json'
+    if marker.exists():raise ValueError('Task-label preparation is single-use')
+    atomic_json(marker,{'created_at':utc_now(),'test_labels':False});volume.commit()
+    try:
+        checked_sources(out,'labels')
+        result=run_logged([sys.executable,'-m','pytest',*TESTS,'tests/rich_supervision/test_task_supervision.py',
+            '-q',f'--junitxml={out}/training_tests.xml'],root=REMOTE,output=out,name='training_tests',timeout=120,commit=volume.commit)
+        if result['status']!='passed':raise RuntimeError('Training tests failed')
+        result=run_logged([sys.executable,'scripts/rich/prepare_task_labels.py','--storage',str(STORAGE),
+            '--output',str(out/'task_labels')],root=REMOTE,output=out,name='task_labels',timeout=660,commit=volume.commit)
+        if result['status']!='passed':raise RuntimeError('Task-label identity/support gate failed')
+        manifest=json.loads((out/'task_labels/manifest.json').read_text())
+        summary={'status':'passed','label_sha256':manifest['label_sha256'],
+            'positive_counts':manifest['positive_counts'],'test_labels_generated':False}
+    except Exception as exc:summary={'status':'failed','error':f'{type(exc).__name__}: {exc}'}
+    atomic_json(out/'labels_summary.json',summary);cost(out,'labels',start);volume.commit()
+    return {'summary':summary,'bundle':evidence_bundle(out)}
+
+
+@app.function(image=image,gpu='L40S',cpu=(8,8),memory=(98304,98304),volumes={str(STORAGE):volume},
+    env={'CUBLAS_WORKSPACE_CONFIG':':4096:8'},timeout=10800,startup_timeout=600,retries=0,
+    max_containers=1,single_use_containers=True,scaledown_window=2)
+def fit_policies():
+    start=time.monotonic();out=root_dir();marker=out/'fit_started.json'
+    if marker.exists():raise ValueError('Training is single-use')
+    atomic_json(marker,{'created_at':utc_now(),'arms':FITS,'test_evaluated':False});volume.commit()
+    try:
+        checked_sources(out,'fit')
+        result=run_logged([sys.executable,'scripts/rich/train_improvements.py','--storage',str(STORAGE),
+            '--q-artifacts',str(STORAGE/'q/q-prepare-20261019-v4'),'--output',str(out/'training'),
+            '--run-id',RUN_ID],root=REMOTE,output=out,name='fit',timeout=9900,commit=volume.commit)
+        if result['status']!='passed':raise RuntimeError('Matched training failed')
+        summary=json.loads((out/'training/training_summary.json').read_text())
+    except Exception as exc:summary={'status':'failed','error':f'{type(exc).__name__}: {exc}'}
+    atomic_json(out/'fit_summary.json',summary);cost(out,'fit',start);volume.commit()
+    return {'summary':summary,'bundle':evidence_bundle(out)}
+
+
+@app.local_entrypoint()
+def train():
+    dest=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    if not json.loads((dest/'blends_completed.json').read_text()).get('status')=='passed':
+        raise ValueError('Finish the five sequential blend/reference evaluations first')
+    snapshot(dest/'training_source')
+    invoke(label_tasks,(),'labels',dest)
+    invoke(fit_policies,(),'fit',dest,timeout=11000)
+    for candidate in FITS:invoke(evaluate,(candidate,),candidate,dest)
+    atomic_json(dest/'training_completed.json',{'status':'passed','training_arms':FITS,
+        'new_rollouts_this_stage':60,'total_new_rollouts':160,'test_evaluated':False})
