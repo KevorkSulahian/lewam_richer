@@ -40,3 +40,52 @@ def seeded_base_initializer(original, next_index, seed):
         kwargs["seed"] = int(seed) + int(next_index())
         return original(self, *args, **kwargs)
     return initialize
+
+
+def compare_trajectory(a, b, active_a, active_b) -> dict:
+    """Compare variable-length (step, env, feature) traces without hiding stops.
+
+    All emitted values and jointly executed values are separate comparisons.
+    Inactive values may legitimately contain NaN or unused policy proposals.
+    """
+    a, b = np.asarray(a), np.asarray(b)
+    active_a, active_b = np.asarray(active_a, bool), np.asarray(active_b, bool)
+    if a.ndim != 3 or b.ndim != 3 or a.shape[1:] != b.shape[1:] or a.dtype != b.dtype:
+        raise ValueError("Incompatible trajectory arrays")
+    if active_a.shape != a.shape[:2] or active_b.shape != b.shape[:2]:
+        raise ValueError("Execution-mask shape mismatch")
+    steps = min(len(a), len(b))
+    left, right = a[:steps], b[:steps]
+    same = (left == right) | (np.isnan(left) & np.isnan(right))
+    joint = active_a[:steps] & active_b[:steps]
+    mismatch = (~same) & joint[..., None]
+    locations = np.argwhere(mismatch)
+    finite = np.isfinite(left) & np.isfinite(right) & joint[..., None]
+    delta = np.abs(left[finite].astype(float) - right[finite].astype(float))
+    mask_diff = np.argwhere(active_a[:steps] != active_b[:steps])
+    per_step = []
+    for i in range(steps):
+        valid = finite[i]
+        values = np.abs(left[i][valid].astype(float) - right[i][valid].astype(float))
+        per_step.append(float(values.max()) if values.size else None)
+    return {"left_steps": len(a), "right_steps": len(b), "shared_steps": steps,
+        "lengths_equal": len(a) == len(b), "all_emitted": compare_numeric(left, right),
+        "executed": {"equal": not len(locations), "first_unequal_step_env_feature": locations[0].tolist() if len(locations) else None,
+            "unequal_elements": int(mismatch.sum()), "max_absolute_finite_difference": float(delta.max()) if delta.size else None,
+            "per_step_max_absolute_finite_difference": per_step},
+        "execution_masks_equal_on_shared_steps": not len(mask_diff),
+        "first_execution_mask_difference": mask_diff[0].tolist() if len(mask_diff) else None,
+        "left_executed_counts": active_a.sum(axis=0).tolist(), "right_executed_counts": active_b.sum(axis=0).tolist()}
+
+
+def validate_execution_masks(masks, terminated, truncated, budgets) -> None:
+    """Native wait-mode stops persist, even when skipped slots return false flags."""
+    masks = np.asarray(masks, bool)
+    terminated, truncated = np.asarray(terminated, bool), np.asarray(truncated, bool)
+    budgets = np.asarray(budgets)
+    if masks.ndim != 2 or not len(masks) or terminated.shape != masks.shape or truncated.shape != masks.shape:
+        raise ValueError("Invalid stop/execution trace shapes")
+    if not masks[0].all() or not np.array_equal(masks[1:], (masks & ~(terminated | truncated))[:-1]):
+        raise ValueError("Execution masks do not preserve wait-mode stops")
+    if budgets.shape != masks.shape[1:] or np.any(masks.sum(axis=0) > budgets):
+        raise ValueError("Executed steps exceed native per-start budgets")

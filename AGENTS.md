@@ -26,3 +26,5 @@
 - The user's “resume now” authorizes the bounded evaluation-repeatability diagnostic in `experiments/rich_supervision/REPLAY_DIAGNOSTIC_RUN.md`: six 32-action prefix checks, no training or full success-rate rerun. Preserve historical scores and distinguish instrumented/seeded diagnostics from the original evaluator.
 
 - Replay-prefix diagnostic completed: V1 retained a pre-action constructor error; V2 repaired base-constructor seed injection and executed only four unfinished prefixes, reusing two V1 native prefixes. All six 32-action traces on twenty familiar starts were identical; the historical 16/20 vs 13/20 cause remains unresolved. Apps ended; no new task-success result or training. See `REPLAY_DIAGNOSTIC_REPORT.md` in the experiment folder. Full-trajectory tracing is pending, not part of the completed prefix job.
+
+- The user's following “ok” authorizes `experiments/rich_supervision/FULL_REPLAY_RUN.md`: two sequential single-use full-trajectory frozen-policy trace calls, on the existing twenty familiar starts. Preserve both new diagnostic outcome vectors and all historical scores. No training, sealed-test evaluation or four-arm study.

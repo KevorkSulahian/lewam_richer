@@ -41,3 +41,33 @@ def test_seed_enters_base_constructor_without_leaking_into_task_signature():
     counter[0] = 1
     assert Task().seed == 71001
     with pytest.raises(TypeError): Task(seed=71001)
+
+
+def test_full_trace_keeps_length_and_execution_mask_differences_explicit():
+    from lewam.rich_supervision.replay import compare_trajectory
+    left = np.zeros((3, 2, 2), dtype=np.float64)
+    right = np.zeros((4, 2, 2), dtype=np.float64)
+    active_l = np.ones((3, 2), bool); active_r = np.ones((4, 2), bool)
+    active_l[0, 1] = active_r[0, 1] = False
+    right[0, 1] = 99.  # unused output is not an executed action difference
+    right[2, 0, 1] = .125
+    result = compare_trajectory(left, right, active_l, active_r)
+    assert result['shared_steps'] == 3 and not result['lengths_equal']
+    assert result['all_emitted']['first_unequal_index'] == [0, 1, 0]
+    assert result['executed']['first_unequal_step_env_feature'] == [2, 0, 1]
+    assert result['executed']['max_absolute_finite_difference'] == .125
+    active_r[1, 1] = False
+    assert compare_trajectory(left, right, active_l, active_r)['first_execution_mask_difference'] == [1, 1]
+    with pytest.raises(ValueError): compare_trajectory(left, right, active_l[:2], active_r)
+
+
+def test_wait_mode_execution_masks_never_reactivate_skipped_environments():
+    from lewam.rich_supervision.replay import validate_execution_masks
+    masks = np.array([[1,1], [0,1], [0,1]], bool)
+    term = np.array([[1,0], [0,0], [0,0]], bool)
+    trunc = np.array([[0,0], [0,0], [0,1]], bool)
+    validate_execution_masks(masks, term, trunc, [1,3])
+    # A previous-step flag alone incorrectly reactivates env 0 at index 2.
+    wrong = masks.copy(); wrong[2,0] = True
+    with pytest.raises(ValueError): validate_execution_masks(wrong, term, trunc, [3,3])
+    with pytest.raises(ValueError): validate_execution_masks(masks, term, trunc, [1,2])
