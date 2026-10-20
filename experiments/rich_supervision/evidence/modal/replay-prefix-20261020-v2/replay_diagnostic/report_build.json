@@ -1,0 +1,141 @@
+{
+  "all_six_checkpoint_manifest_and_native_sources_match": true,
+  "created_at": "2026-10-20T11:14:33.147706+00:00",
+  "cross_settings": {
+    "deterministic": {
+      "actions": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "states": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      }
+    },
+    "seeded": {
+      "actions": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "states": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      }
+    }
+  },
+  "figure_sha256": "fa1dcaaec3325b7193ee0df6c7f8b8d62df55c60638c01c3917a8d8997afed93",
+  "local_bulk_directory": "/home/hero/lewam_richer/artifacts/replay_diagnostic/replay-prefix-20261020-v2",
+  "numeric_traces_sha_verified": 6,
+  "renderer_sha256": "23677236cf2ff2fa94a81afb42d7fe23b8e7bf7eda9ea03385ba559d1cb4967c",
+  "report_sha256": "bb10670909a872272165d1425b3534d9169103ec9b1f674c729a1d9435dd8dcd",
+  "rows": [
+    {
+      "actions": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "identical_environment_counts": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "initial_private_rng_equal": 0,
+      "policy_inputs": {
+        "equal": true,
+        "first_unequal_step_env": null,
+        "unequal_rows": 0
+      },
+      "states": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "variant": "native"
+    },
+    {
+      "actions": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "identical_environment_counts": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "initial_private_rng_equal": 20,
+      "policy_inputs": {
+        "equal": true,
+        "first_unequal_step_env": null,
+        "unequal_rows": 0
+      },
+      "states": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "variant": "seeded"
+    },
+    {
+      "actions": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "identical_environment_counts": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "initial_private_rng_equal": 20,
+      "policy_inputs": {
+        "equal": true,
+        "first_unequal_step_env": null,
+        "unequal_rows": 0
+      },
+      "states": {
+        "equal": true,
+        "first_unequal_index": null,
+        "max_absolute_finite_difference": 0.0,
+        "nonfinite_pattern_equal": true,
+        "unequal_elements": 0
+      },
+      "variant": "deterministic"
+    }
+  ],
+  "status": "passed",
+  "task_success_benchmark": false,
+  "video_figure_sha256": "d99489742d1a789832d30787522668f477027c56155bdde44e402f4d76f1c7e3"
+}

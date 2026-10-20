@@ -270,5 +270,34 @@
     "modal_app": "ap-hLb6u7yL1P8pfQ6jGXA6GV",
     "gpu_state": "stopped",
     "next_priority": "evaluation repeatability before larger training"
+  },
+  "replay_diagnostic": {
+    "status": "completed_short_prefix_equal_historical_cause_unresolved",
+    "run_ids": [
+      "replay-prefix-20261020-v1",
+      "replay-prefix-20261020-v2"
+    ],
+    "report": "REPLAY_DIAGNOSTIC_REPORT.md",
+    "training": false,
+    "test_evaluated": false,
+    "task_success_benchmark": false,
+    "valid_prefix_processes": 6,
+    "new_prefixes_v2": 4,
+    "native_prefixes_reused_from_v1": 2,
+    "unique_familiar_starts": 20,
+    "actions_per_start": 32,
+    "all_six_numeric_trace_files_identical": true,
+    "trace_sha256": "d9a440ecdd4ac316b8a4de75ffb7ffd18159fa69de0039f2a1ad7dd82608f6f1",
+    "initial_native_private_rng_states_equal": 0,
+    "seed_adapter": "runtime MujocoEnv base-constructor seed injection; restricted ToolHang task signature preserved",
+    "failed_attempt_preserved": "V1 seeded_0 constructor rejected seed before actions; no valid prefix retried",
+    "historical_reference_successes": [
+      16,
+      13
+    ],
+    "historical_cause": "unresolved",
+    "physical_gpu_coverage": "unknown; two containers, no GPU UUID recorded",
+    "gpu_state": "stopped",
+    "next_priority": "full-trajectory action/state tracing; no larger training yet"
   }
 }

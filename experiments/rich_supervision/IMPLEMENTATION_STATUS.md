@@ -1,6 +1,8 @@
 # Implementation status
 
-**Latest completed experiment:** matched dense supervision and gradual visual unfreezing did not improve task success over the frozen policy: **frozen 13/20, ordinary 11/20, staged 12/20**. All three started from our trained 13-hour checkpoint and the same learned box predictor; each predictor received 40,960 labeled-example presentations. All 1,024 active staged updates passed the 10% auxiliary-gradient cap. These are twenty familiar starts and one training seed, not an unseen-data result. The unchanged reference previously scored 16/20 on the same nominal setup; its replay variation remains unexplained and limits interpretation. The Modal app stopped; the fifty test episodes remain unevaluated. See the [visual report](STAGED_FINE_TUNING_REPORT.md) and [all sixty inference recordings](http://127.0.0.1:4176/). Evaluation repeatability is the next priority before larger training.
+**Latest completed replay diagnostic:** six 32-action prefixes (two repeats per setting) produced identical numeric traces on all twenty familiar starts, under current settings, explicit simulator seeds, and deterministic GPU settings. The 16/20 versus 13/20 historical reference discrepancy is **still unexplained**; no full-task score was rerun or revised and no training occurred. An initial constructor compatibility failure was preserved and repaired before the four unfinished checks. Both apps ended. See the [visual replay report](REPLAY_DIAGNOSTIC_REPORT.md). Next priority: full-trajectory action/state tracing before larger fine-tuning.
+
+**Previous completed experiment:** matched dense supervision and gradual visual unfreezing did not improve task success over the frozen policy: **frozen 13/20, ordinary 11/20, staged 12/20**. All three started from our trained 13-hour checkpoint and the same learned box predictor; each predictor received 40,960 labeled-example presentations. All 1,024 active staged updates passed the 10% auxiliary-gradient cap. These are twenty familiar starts and one training seed, not an unseen-data result. The unchanged reference previously scored 16/20 on the same nominal setup; its replay variation remains unexplained and limits interpretation. The Modal app stopped; the fifty test episodes remain unevaluated. See the [visual report](STAGED_FINE_TUNING_REPORT.md) and [all sixty inference recordings](http://127.0.0.1:4176/). Evaluation repeatability is the next priority before larger training.
 
 **Previous completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
 
@@ -48,7 +50,8 @@ historical records, not current blockers.
 
 | Check | Result |
 |---|---|
-| Local rich-supervision tests | 74 passed; 3 Torch modules skipped locally |
+| Local rich-supervision tests | 77 passed; 3 Torch modules skipped locally |
+| Replay diagnostic tests and source integrity | 3 passed on Modal; 54 protected upstream files unchanged |
 | Staged-comparison pinned Modal Torch tests | 12 passed; all 1,024 active capped-gradient updates independently verified |
 | Pinned Modal Q tests | 10 passed, including Torch joins, gradients and optimizer/RNG replay |
 | Real-data Q native-model check | Equal disabled-mode losses/gradients; nonzero final-latent auxiliary gradient |
