@@ -22,3 +22,5 @@
 - The subsequent “let's do it” authorizes `experiments/rich_supervision/STAGED_FINE_TUNING_RUN.md`: one bounded frozen/ordinary/staged warm-head comparison, matched dense labels, ongoing gradient caps, and sixty native rollouts on twenty shared validation starts. This is separate from the final four-arm study; retain all outcomes and familiar-data limitations.
 
 - The staged warm-head comparison completed: frozen 13/20, ordinary 11/20, staged 12/20; no task gain over frozen. All sixty rollouts and hashes are retained. The identical frozen checkpoint previously scored 16/20 on the same nominal setup; investigate evaluation repeatability before larger training. This bounded run is finished and its app stopped; do not relaunch it as pending work. See `experiments/rich_supervision/STAGED_FINE_TUNING_REPORT.md`.
+
+- The user's “resume now” authorizes the bounded evaluation-repeatability diagnostic in `experiments/rich_supervision/REPLAY_DIAGNOSTIC_RUN.md`: six 32-action prefix checks, no training or full success-rate rerun. Preserve historical scores and distinguish instrumented/seeded diagnostics from the original evaluator.
