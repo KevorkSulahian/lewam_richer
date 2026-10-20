@@ -25,6 +25,11 @@ def main():
     viewer=Path(build['viewer_directory']);qa=json.loads((viewer/'browser_validation.json').read_text());assert qa['status']=='passed'
     for name,digest in build['figure_sha256'].items():assert file_sha256(exp/'figures'/name)==digest
     for name,digest in build['viewer_hashes'].items():assert file_sha256(viewer/name)==digest
+    preview_source=ev/'preview_source'
+    for name,digest in json.loads((preview_source/'source_manifest.json').read_text()).items():
+        assert file_sha256(preview_source/name)==digest
+    preview_manifest=json.loads((ev/'preview_manifest.json').read_text())
+    assert file_sha256(preview_source/'preview_coverage.py')==preview_manifest['renderer_sha256']
     sources={json.loads(path.read_text())['app_id'] for path in evidence.glob('call_*.json') if 'app_id' in json.loads(path.read_text())}
     apps=json.loads(subprocess.check_output([sys.executable,'-m','modal','app','list','--json'],text=True))
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))

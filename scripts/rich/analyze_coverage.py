@@ -17,6 +17,43 @@ def paired(a,b):
         'gained_indices':np.flatnonzero(~a&b).tolist(),'lost_indices':np.flatnonzero(a&~b).tolist()}
 
 
+def check_label_joins(arrays,manifest,episodes):
+    """Reconcile real saved rows and derive persistence separately by convolution."""
+    checks={}
+    for partition in ('train','validation'):
+        rows=arrays[partition+'_rows'];full_rows=arrays[partition+'_full_rows']
+        binary=arrays[partition+'_binary'];full_binary=arrays[partition+'_full_binary']
+        assert len(set(rows.tolist()))==len(rows) and len(set(full_rows.tolist()))==len(full_rows)
+        lookup={int(row):index for index,row in enumerate(full_rows)}
+        indices=[lookup[int(row)] for row in rows]
+        assert np.array_equal(binary,full_binary[indices])
+        assert np.array_equal(arrays[partition+'_geometry'],arrays[partition+'_full_geometry'][indices])
+        positive=np.zeros(5);excluded_by_old_cutoff=np.zeros(5)
+        for episode in (e for e in episodes if e['partition']==partition):
+            ids=[lookup[row] for row in range(episode['offset'],episode['offset']+episode['length'])]
+            flags=full_binary[ids];assert np.isfinite(flags).all()
+            eligible=episode['length']-2
+            expected=np.zeros(len(flags));success=(flags[:,2]>.5)&(flags[:,3]>.5)
+            expected[:-2]=(np.convolve(success.astype(int),np.ones(3,dtype=int),'valid')==3)
+            assert np.array_equal(flags[:,4],expected)
+            positive+=flags[:eligible].sum(0)
+            excluded_by_old_cutoff+=flags[max(0,episode['length']-5):eligible].sum(0)
+            selected=rows[arrays[partition+'_episode_ids']==episode['episode_id']]
+            assert ((selected>=episode['offset'])&(selected<episode['offset']+eligible)).all()
+        assert np.array_equal(positive,manifest['full_positive_counts'][partition])
+        assert np.array_equal(binary.sum(0),manifest['positive_counts'][partition])
+        checks[partition]={'selected_unique_rows':len(rows),'full_rows':len(full_rows),
+            'selected_targets_join_exact':True,'persistence_recomputed_per_episode':True,
+            'positive_counts':binary.sum(0).tolist(),'eligible_full_positive_counts':positive.tolist(),
+            'eligible_positives_excluded_by_old_last_five_rule':excluded_by_old_cutoff.tolist()}
+    train=arrays['train_binary'];ids=arrays['train_episode_ids'];positive=train.sum(0)
+    positive_episodes=[len(set(ids[train[:,index]>.5].tolist())) for index in range(5)]
+    supported=((positive>=25)&(len(train)-positive>=25)&(np.asarray(positive_episodes)>=5)).tolist()
+    assert supported==manifest['binary_loss_mask'] and positive_episodes==manifest['positive_training_episodes']
+    assert np.allclose(np.clip((len(train)-positive)/np.maximum(positive,1),.5,20),manifest['pos_weight_train_only'])
+    return checks
+
+
 def main():
     import modal
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--fit-only',action='store_true')
@@ -47,6 +84,8 @@ def main():
     assert definition['source_hashes_match'] and definition['official_source_sha256']==manifest['task_definition_sha256']
     remote_root=f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration'
     new_labels=np.load(retrieve(f'{remote_root}/labels/task_targets.npz',bulk/'task_targets.npz',manifest['label_sha256']))
+    assert file_sha256(ev/'labels/records.json')==manifest['records_sha256']
+    label_join_checks=check_label_joins(new_labels,manifest,json.loads((ev/'labels/episodes.json').read_text()))
     old_manifest=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/task_labels_v2/manifest.json').read_text())
     old_labels=np.load(retrieve('/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels_v2/task_targets.npz',
         bulk/'previous_task_targets.npz',old_manifest['label_sha256']))
@@ -92,6 +131,7 @@ def main():
         'full_gradient_updates_verified':len(updates),'active_policy_updates_verified':4864,
         'source_model_configuration_and_action_normalization_checks':config_checks,
         'shared_old_label_checks':shared_label_checks,'source_hashes_verified':True,
+        'label_join_checks':label_join_checks,
         'checkpoint_bytes_read_back_and_verified':True,'test_evaluated':False}
     atomic_json(ev/'fit_verification.json',fit_verification)
     if args.fit_only:
@@ -174,6 +214,7 @@ def main():
         'repeatability':repeat,'task_labels':manifest,'initial_validation':initial,'history':history,
         'checkpoint_registry':registry,'canonical_tests':tests,'full_gradient_updates_verified':len(updates),
         'shared_old_label_checks':shared_label_checks,
+        'label_join_checks':label_join_checks,
         'source_model_configuration_and_action_normalization_checks':config_checks,
         'requested_function_resource_proxy_usd_not_invoice':total_proxy,
         'resource_cost_ledger':cost_ledger,

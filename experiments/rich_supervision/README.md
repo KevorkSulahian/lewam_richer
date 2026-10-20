@@ -6,9 +6,9 @@ hanging and 233 sustained-success positives across 118/115 training demonstratio
 Two controlled frozen repeats scored 21/30 with exact numeric/noise/video equality;
 a second noise seed scored 23/30. One continuous fine-tune completed fixed epochs
 5/10/20, with all 5,120 update records and checkpoint bytes independently checked.
-Epoch 5 scored 20/30 and 19/30 versus frozen 21/30 and 23/30 at the two declared
-noise seeds. Four candidate/noise evaluations remain pending at this milestone;
-no promotion.
+Epoch 5 scored 20/30 and 19/30, and epoch 10 scored 22/30 and 21/30, versus
+frozen 21/30 and 23/30 at the two declared noise seeds. Only the two epoch-20
+evaluations remain pending at this milestone; no checkpoint was promoted.
 
 See the [current visual report](COVERAGE_DURATION_REPORT.md),
 [partial thirty-pair inference preview](http://127.0.0.1:4182/), and

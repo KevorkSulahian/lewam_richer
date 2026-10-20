@@ -46,13 +46,13 @@ def main():
         'rows':[{'index':i,'episode':r['episode_id'],'budget':r['budget'],
             'flags':[o['episode_successes'][i] for o in outcomes],'executed':[e[i] for e in executed],
             'categories':['success' if o['episode_successes'][i] else 'failure' for o in outcomes]} for i,r in enumerate(records)],
-        'defaultRight':1,'intro':f'PARTIAL PREVIEW · snapshot at {created_at}. First declared checkpoint and noise seed only; five candidate evaluations were pending at build time. No training or rollout is selected or retried based on this preview.',
-        'finding':'Measured: frozen 21/30, epoch 5 20/30. This first comparison shows no task gain. All thirty attempt pairs are available, including failures. The complete fixed comparison will include every checkpoint at both noise seeds.'}
+        'defaultRight':1,'intro':f'PARTIAL PREVIEW · snapshot at {created_at}. First declared checkpoint and noise seed only; the other five candidate/seed combinations are omitted from this preview. No training or rollout is selected or retried based on this preview.',
+        'finding':'Measured: frozen 21/30, epoch 5 20/30. This first comparison shows no task gain. All thirty attempt pairs are available, including failures. The complete fixed comparison covers every checkpoint at both noise seeds.'}
     atomic_json(preview/'data.json',data);(preview/'data.js').write_text('window.COVERAGE_DATA = '+json.dumps(data)+';\n')
     html=(ROOT/'scripts/rich/coverage_viewer.html').read_text().replace('30 validation starts and two action-noise seeds.','30 validation starts and one completed action-noise seed at preview build time.')
     (preview/'index.html').write_text(html)
-    atomic_json(preview/'manifest.json',{'scope':'partial_first_declared_pair_only','created_at':created_at,'completed_candidate_evaluations_at_build':1,
-        'pending_candidate_evaluations_at_build':5,'recordings':video_metadata,'renderer_sha256':file_sha256(Path(__file__))})
+    atomic_json(preview/'manifest.json',{'scope':'partial_first_declared_pair_only','created_at':created_at,'included_candidate_evaluations':1,
+        'omitted_candidate_evaluations':5,'recordings':video_metadata,'renderer_sha256':file_sha256(Path(__file__))})
     print(json.dumps({'status':'passed','preview':str(preview),'native_hashes_verified':60}))
 
 

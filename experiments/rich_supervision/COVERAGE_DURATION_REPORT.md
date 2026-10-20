@@ -52,14 +52,21 @@ labels, task-head loss was 0.378/0.490/0.629 at the three snapshots; geometry MA
 was 1.097/1.115/1.027 cm. These prediction diagnostics do not establish policy gain.
 Each block has 256 minibatches, rather than a full pass through the dataset.
 
-**Pending:** four of the six trained-checkpoint/noise evaluations and the full
-duration comparison. Epoch 5 scored **20/30 versus frozen 21/30** at seed 70007
-and **19/30 versus frozen 23/30** at seed 170007. The first pair rescued four frozen
-failures and lost five frozen successes. This first comparison shows no task gain; no checkpoint
-was promoted. The [partial recorded-inference preview](http://127.0.0.1:4182/)
-contains all thirty attempt pairs and passed desktop/mobile playback, filtering,
-seeking, shorter-attempt frame hold and HTTP range checks. The remaining outcomes
-are not yet known.
+**Pending:** the two epoch-20 evaluations and the full duration comparison.
+The completed candidate results are:
+
+| Checkpoint | Noise seed 70007 | Noise seed 170007 |
+|---|---:|---:|
+| Frozen P | 21/30 | 23/30 |
+| Epoch 5 | 20/30 | 19/30 |
+| Epoch 10 | 22/30 | 21/30 |
+| Epoch 20 | Pending | Pending |
+
+Epoch 10 improved on epoch 5 at both seeds but has not shown a consistent gain
+over frozen. No checkpoint was promoted. The timestamped
+[partial first-pair inference preview](http://127.0.0.1:4182/) contains all thirty
+attempt pairs from epoch 5 / noise seed 70007 and passed desktop/mobile playback
+checks. The two epoch-20 outcomes remain unknown.
 The controlled evaluator uses independently seeded episode/replan action noise and
 seeded simulator construction; its results must remain separate from historical
 native scores. All policies have pretraining exposure to this demonstration pool.
