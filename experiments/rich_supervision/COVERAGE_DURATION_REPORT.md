@@ -16,10 +16,16 @@ earlier phases. All five binary targets pass the fixed training-support gate.
 | Sustained-success-positive frames | 1 | 233 | 233 |
 | Validation frames | 299 | 870 | 14,490 |
 
-Positive counts refer to reconstructed proxies on recorded states, not numbers of
+The old sampling window stopped five frames before each demonstration ended.
+That cutoff alone excluded **235/280 eligible hanging positives (83.9%)** and
+**226/233 eligible sustained-success positives (97.0%)**, before sparse uniform
+sampling removed further examples. This explains much of the missing supervision;
+it does not establish the cause of previous rollout failures.
+
+Positive counts refer to reconstructed proxies on eligible recorded states, not numbers of
 successful demonstrations or new independent data. Three-frame persistence is
 unknown in each demonstration's final two frames, which are excluded from selected
-labels. The scan never opened test trajectories for labels. Broader coverage does
+labels and from the positive-count comparison. The scan never opened test trajectories for labels. Broader coverage does
 not establish better policy behavior.
 
 Twelve train-only early/middle/ending RGB restoration checks passed the fixed
@@ -28,8 +34,14 @@ alignment gate, with median pixel error 2.445/255. The paired source/restored
 The dataset's robosuite-1.4.1 metadata versus pinned 1.5.1 reconstruction remains a
 known limitation; these are not human-verified contact/success annotations.
 
-**Pending:** controlled frozen-policy repeats, then the fixed epoch-5/10/20
-duration comparison. No new task-performance result or checkpoint promotion yet.
+**Measured repeatability:** both frozen seed-70007 calls completed **21/30** tasks.
+Every full trace array, recorded initial field, policy input, noise/proposal record,
+and all thirty native videos matched exactly across distinct physical L40S GPUs.
+The controlled equality gate passed. These scores use the new diagnostic protocol;
+they do not replace historical native results or explain their discrepancy.
+
+**Pending:** the second noise-seed baseline and the fixed epoch-5/10/20
+duration comparison. No trained-candidate task-performance result or checkpoint promotion yet.
 The controlled evaluator uses independently seeded episode/replan action noise and
 seeded simulator construction; its results must remain separate from historical
 native scores. All policies have pretraining exposure to this demonstration pool.

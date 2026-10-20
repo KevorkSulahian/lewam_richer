@@ -1,0 +1,70 @@
+"""Verify browser artifacts, persistent byte readback and shutdown of this study only."""
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+import subprocess
+import sys
+import modal
+ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
+from lewam.rich_supervision.coverage import RUN_ID
+from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
+
+
+def main():
+    exp=ROOT/'experiments/rich_supervision';evidence=exp/'evidence/modal'/RUN_ID;ev=evidence/'coverage_duration'
+    comp=json.loads((ev/'comparison.json').read_text());build=json.loads((ev/'report_build.json').read_text())
+    assert comp['status']==build['status']=='passed'
+    assert file_sha256(ev/'comparison.json')==build['comparison_sha256']
+    assert file_sha256(ROOT/'scripts/rich/report_coverage.py')==build['renderer_sha256']
+    assert file_sha256(exp/'COVERAGE_DURATION_REPORT.md')==build['report_sha256']
+    viewer=Path(build['viewer_directory']);qa=json.loads((viewer/'browser_validation.json').read_text());assert qa['status']=='passed'
+    for name,digest in build['figure_sha256'].items():assert file_sha256(exp/'figures'/name)==digest
+    for name,digest in build['viewer_hashes'].items():assert file_sha256(viewer/name)==digest
+    sources={json.loads(path.read_text())['app_id'] for path in evidence.glob('call_*.json') if 'app_id' in json.loads(path.read_text())}
+    apps=json.loads(subprocess.check_output([sys.executable,'-m','modal','app','list','--json'],text=True))
+    containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
+    selected=[row for row in apps if row['app_id'] in sources]
+    active=[row for row in containers if row['app_id'] in sources]
+    assert {row['app_id'] for row in selected}==sources and all(row['state']=='stopped' for row in selected) and not active
+    atomic_json(ev/'shutdown.json',{'status':'passed','checked_at':utc_now(),'apps':selected,'active_containers':active,
+        'scope':'Read-only inventory of this study; RLM apps, files, volumes and ledgers untouched'})
+    for label in ['audit','repeatability','continuation_controller','fit','frozen_70007_r0','frozen_70007_r1','frozen_170007_r0',
+                  'e5_70007_r0','e5_170007_r0','e10_70007_r0','e10_170007_r0','e20_70007_r0','e20_170007_r0']:
+        protected=json.loads((ev/f'protected_{label}.json').read_text())
+        assert protected['status']=='passed' and protected['verified_file_count']==54
+    volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    prefix=f'/artifacts/coverage_duration/{RUN_ID}'
+    files=[exp/'COVERAGE_DURATION_RUN.md',exp/'COVERAGE_DURATION_REPORT.md',ROOT/'modal_coverage.py',ROOT/'AGENTS.md']
+    files+=[ROOT/'lewam/rich_supervision/coverage.py']
+    files+=[p for p in (ROOT/'scripts/rich').glob('*coverage*') if p.is_file()]
+    files+=[p for p in (ROOT/'tests/rich_supervision').glob('test_coverage*.py')]
+    files+=[exp/'figures'/name for name in build['figure_sha256']]
+    files+=[exp/'figures/coverage_duration_labels.png',exp/'figures/coverage_duration_alignment.png']
+    files+=[p for p in evidence.rglob('*') if p.is_file() and p.suffix in {'.json','.py','.md','.txt','.xml'} and p.name!='artifact_verification.json']
+    pairs=[(p,f'{prefix}/report/{p.relative_to(ROOT)}') for p in dict.fromkeys(files)]
+    for name in ['index.html','data.js','data.json','manifest.json','browser_validation.json','viewer_desktop.png','viewer_mobile.png']:
+        pairs.append((viewer/name,f'{prefix}/viewer/{name}'))
+    for key,metadata in build['videos'].items():
+        model,index=key.split('/');local=viewer/f'agent/{model}/env_{index}.mp4'
+        assert file_sha256(local)==metadata['agent_sha256']
+        pairs.append((local,f'{prefix}/viewer/agent/{model}/env_{index}.mp4'))
+    with volume.batch_upload(force=True) as batch:
+        for local,remote in pairs:batch.put_file(local,remote)
+    def verify(pair):
+        local,remote=pair;digest=hashlib.sha256();size=0
+        for chunk in volume.read_file(remote):digest.update(chunk);size+=len(chunk)
+        assert digest.hexdigest()==file_sha256(local) and size==local.stat().st_size
+        return {'volume_path':remote,'sha256':digest.hexdigest(),'bytes':size}
+    with ThreadPoolExecutor(4) as pool:verified=list(pool.map(verify,pairs))
+    atomic_json(ev/'artifact_verification.json',{'status':'passed','checked_at':utc_now(),'volume':'lewam-rich-supervision-storage',
+        'prefix':prefix,'readback_files':len(verified),'files':verified,'native_recordings_checked':240,
+        'duplicate_native_recordings_verified_exact':30,'gradient_updates_verified':5120,
+        'browser_validation':'passed','shutdown':'passed','test_evaluated':False})
+    with volume.batch_upload(force=True) as batch:
+        batch.put_file(ev/'artifact_verification.json',f'{prefix}/artifact_verification.json')
+    assert b''.join(volume.read_file(f'{prefix}/artifact_verification.json'))==(ev/'artifact_verification.json').read_bytes()
+    print(json.dumps({'status':'passed','verified_files':len(verified),'shutdown':'passed'}))
+
+
+if __name__=='__main__':main()

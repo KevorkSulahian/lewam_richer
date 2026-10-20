@@ -1,0 +1,132 @@
+"""Independently validate duration-study receipts and full numeric/gradient evidence."""
+from pathlib import Path
+import json
+import sys
+import xml.etree.ElementTree as ET
+import numpy as np
+ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
+from lewam.rich_supervision.coverage import RUN_ID,FLOW_SEEDS
+from lewam.rich_supervision.provenance import atomic_json,file_sha256
+from lewam.rich_supervision.baseline import episode_successes
+
+
+def paired(a,b):
+    a,b=np.asarray(a,bool),np.asarray(b,bool)
+    return {'gained':int((~a&b).sum()),'lost':int((a&~b).sum()),'net':int(b.sum()-a.sum()),
+        'gained_indices':np.flatnonzero(~a&b).tolist(),'lost_indices':np.flatnonzero(a&~b).tolist()}
+
+
+def main():
+    import modal
+    evidence=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    ev=evidence/'coverage_duration';bulk=ROOT.parent/'artifacts/coverage_duration'/RUN_ID
+    volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    def retrieve(remote,destination,expected=None):
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        if not destination.exists():destination.write_bytes(b''.join(volume.read_file(remote.removeprefix('/vol/lewam'))))
+        if expected is not None and file_sha256(destination)!=expected:raise ValueError(f'Persistent bytes differ: {destination}')
+        return destination
+    for snapshot in ('audit_source','repeatability_source','continue_source'):
+        for name,digest in json.loads((evidence/snapshot/'source_manifest.json').read_text()).items():
+            assert file_sha256(evidence/snapshot/'source'/name)==digest
+    repeat=json.loads((ev/'summary_repeatability.json').read_text());assert repeat['status']=='passed'
+    registry=json.loads((ev/'checkpoints.json').read_text());assert set(registry['candidates'])=={'e5','e10','e20'}
+    manifest=json.loads((ev/'labels/manifest.json').read_text())
+    remote_root=f'/results/rich_supervision/modal/{RUN_ID}/coverage_duration'
+    new_labels=np.load(retrieve(f'{remote_root}/labels/task_targets.npz',bulk/'task_targets.npz',manifest['label_sha256']))
+    old_manifest=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/improve-three-20261020-v1/improvements/task_labels_v2/manifest.json').read_text())
+    old_labels=np.load(retrieve('/results/rich_supervision/modal/improve-three-20261020-v1/improvements/task_labels_v2/task_targets.npz',
+        bulk/'previous_task_targets.npz',old_manifest['label_sha256']))
+    shared_label_checks={}
+    for partition in ('train','validation'):
+        lookup={int(row):i for i,row in enumerate(new_labels[partition+'_full_rows'])}
+        indices=[lookup[int(row)] for row in old_labels[partition+'_rows']]
+        old_geometry=old_labels[partition+'_geometry'];geometry=new_labels[partition+'_full_geometry'][indices]
+        binary=new_labels[partition+'_full_binary'][indices]
+        assert np.array_equal(binary,old_labels[partition+'_binary'])
+        assert np.allclose(geometry,old_geometry,atol=1e-6,rtol=0)
+        shared_label_checks[partition]={'rows':len(indices),'binary_labels_exact':True,
+            'geometry_max_absolute_difference':float(np.max(np.abs(geometry-old_geometry)))}
+    training=json.loads((ev/'training/training_summary.json').read_text())
+    assert training['status']=='passed' and training['short_snapshot_is_exact_training_prefix']
+    history=json.loads((ev/'training/task/history.json').read_text());assert [r['epoch'] for r in history]==list(range(1,21))
+    assert len({r['validation']['validation_trace_sha256'] for r in history})==1
+    executed=json.loads((ev/'training/executed_source_hashes.json').read_text())
+    for name,digest in executed.items():assert file_sha256(evidence/'continue_source/source'/name)==digest
+    for label,epoch in [('e5',5),('e10',10),('e20',20)]:
+        entry=registry['candidates'][label]
+        assert entry['epoch']==epoch and entry['policy_updates']==(epoch-1)*256 and entry['head_updates']==epoch*256
+        assert entry['strict_native_reload']=='passed' and not entry['forbidden_state_changes']
+        assert entry['validation']==history[epoch-1]['validation']
+        for name,metadata in entry['checkpoint_manifest'].items():
+            digest=__import__('hashlib').sha256();size=0
+            for chunk in volume.read_file(f'/checkpoints/{entry["policy"]}/{name}'):
+                digest.update(chunk);size+=len(chunk)
+            assert digest.hexdigest()==metadata['sha256'] and size==metadata['bytes']
+    gradient=retrieve(f'{remote_root}/training/task/all_gradient_updates.jsonl',bulk/'all_gradient_updates.jsonl',training['full_gradient_trace_sha256'])
+    updates=[json.loads(line) for line in gradient.read_text().splitlines()]
+    assert len(updates)==5120 and [r['updates_completed'] for r in updates]==list(range(5120))
+    assert sum(r['trainable_parameters']>0 for r in updates)==4864
+    for row in updates:
+        assert row['task_metrics']['active_binary_targets']==sum(manifest['binary_loss_mask'])
+        assert row['body_lr']==1e-6 and row['head_lr']==1e-3 and row['anchor_weight']==1.
+        for group in ('encoder','projector'):
+            item=row[group];assert item['weighted_ratio']<=.100001
+            expected=row['weight']*item['auxiliary_norm']/item['base_norm'] if item['base_norm'] else 0.
+            assert abs(expected-item['weighted_ratio'])<1e-8
+    initial=json.loads((ev/'training/task/initial_validation.json').read_text())
+    arms=('frozen','e5','e10','e20');outcomes={};traces={};videos={}
+    for arm in arms:
+        for seed in FLOW_SEEDS:
+            label=f'{arm}_{seed}_r0';folder=ev/'evaluations'/label
+            out=json.loads((folder/'outcome.json').read_text());assert out['status']=='passed' and not out['test_evaluated']
+            assert len(out['episode_ids'])==30 and len(out['videos'])==30
+            paths=list((folder/'native_output').rglob('*_results.txt'));assert len(paths)==1
+            assert episode_successes(paths[0].read_text(),expected_count=30)==out['episode_successes']
+            if arm!='frozen':assert out['checkpoint_sha256']==registry['candidates'][arm]['sha256']
+            local=retrieve(f'{remote_root}/evaluations/{label}/traces.npz',bulk/label/'traces.npz',out['trace_sha256'])
+            data=np.load(local);mask=data['execution_masks'];assert mask.shape[1]==30
+            assert np.array_equal(data['terminated'].any(0),out['episode_successes'])
+            assert np.isfinite(data['actions'][mask]).all()
+            outcomes[label]=out;traces[label]={'executed':mask.sum(0).tolist(),'world_steps':len(mask)}
+            videos[label]=out['videos']
+    # The duplicate is evidence of repeatability, not an extra baseline sample.
+    duplicate=json.loads((ev/'evaluations/frozen_70007_r1/outcome.json').read_text())
+    assert duplicate['trace_sha256']==outcomes['frozen_70007_r0']['trace_sha256']
+    originals=json.loads((ROOT/'experiments/rich_supervision/evidence/modal/q-prepare-20261019-v4/q_prepare/pilot_validation.json').read_text())
+    familiar={r['episode_id'] for r in originals['episodes']}
+    ids=outcomes['frozen_70007_r0']['episode_ids'];assert len(familiar)==20 and familiar<=set(ids)
+    results={};pairs={};duration={}
+    for seed in FLOW_SEEDS:
+        baseline=outcomes[f'frozen_{seed}_r0']
+        for arm in arms:
+            row=outcomes[f'{arm}_{seed}_r0'];assert row['initial']==baseline['initial']
+            assert row['allowlist_sha256']==baseline['allowlist_sha256'] and row['source_sha256']==baseline['source_sha256']
+            flags=np.asarray(row['episode_successes']);old=np.asarray([key in familiar for key in ids])
+            results[f'{arm}_{seed}']={'successes':int(flags.sum()),'episode_successes':flags.tolist(),
+                'previous_20_successes':int(flags[old].sum()),'additional_10_successes':int(flags[~old].sum())}
+            pairs[f'{arm}_{seed}']=paired(baseline['episode_successes'],flags)
+        duration[str(seed)]=paired(outcomes[f'e5_{seed}_r0']['episode_successes'],outcomes[f'e20_{seed}_r0']['episode_successes'])
+    tests={}
+    for name in ('audit_tests','evaluation_tests','fit_tests'):
+        suites=ET.parse(ev/f'{name}.xml').getroot().findall('testsuite')
+        tests[name]={key:sum(int(s.attrib[key]) for s in suites) for key in ('tests','failures','errors','skipped')}
+        assert tests[name]['failures']==tests[name]['errors']==tests[name]['skipped']==0
+    costs=[json.loads(path.read_text()) for path in sorted(ev.glob('compute_*.json'))]
+    comparison={'status':'passed','run_id':RUN_ID,'protocol':'controlled_episode_noise_v1',
+        'arms':list(arms),'flow_seeds':list(FLOW_SEEDS),'episode_ids':ids,'results':results,
+        'paired_vs_frozen':pairs,'duration_e20_vs_e5':duration,'trace_summaries':traces,
+        'repeatability':repeat,'task_labels':manifest,'initial_validation':initial,'history':history,
+        'checkpoint_registry':registry,'canonical_tests':tests,'full_gradient_updates_verified':len(updates),
+        'shared_old_label_checks':shared_label_checks,
+        'requested_function_resource_proxy_usd_not_invoice':sum(r['estimated_usd'] for r in costs),
+        'rollouts':270,'unique_starts':30,'training_seeds':[7],'test_evaluated':False,
+        'pretraining_overlap':True,'historical_native_discrepancy_resolved':False,
+        'repeated_seed_outcomes_not_independent_training_replications':True,
+        'analyzer_sha256':file_sha256(Path(__file__))}
+    atomic_json(ev/'comparison.json',comparison)
+    print(json.dumps({'status':'passed','scores':{key:value['successes'] for key,value in results.items()},
+        'duration_e20_vs_e5':duration,'verified_updates':len(updates)}))
+
+
+if __name__=='__main__':main()
