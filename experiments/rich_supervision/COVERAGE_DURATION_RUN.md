@@ -65,3 +65,21 @@ Record data/label/checkpoint/source hashes, all learning/gradient curves, native
 recordings and independent persistent-artifact verification. Keep bulky arrays,
 models and videos on the project Volume; commit concise receipts and scientific
 figures. Verify workers stop and publish the final visual report and commit link.
+
+## Recorded orchestration continuation
+
+Both frozen seed-70007 calls completed successfully at 21/30. Their complete trace
+NPZ SHA-256, noise/proposal JSON SHA-256, initial fields and all thirty video files
+match exactly across two physical L40S GPUs. Before the CPU comparison call could
+be submitted, Modal returned `ConflictError: The app is stopped or disabled`.
+No comparison-call receipt or remote start marker was created; no fit began.
+Preserve these two valid evaluations and their original source snapshots. Resume
+only the CPU equality check, the declared second flow seed, the one duration fit,
+and its six declared evaluations. No scored call is repeated.
+
+A detached remote controller (1 CPU, 2 GiB, max four hours, no retry) keeps this
+sequential continuation alive if the local client disconnects. It has no GPU and
+submits only one child at a time. At the retained CPU/RAM resource proxy its bound
+is $0.249; the unchanged $15 reservation covers this and the original $12.65 child
+bound. Preserve controller call receipts/cost separately. All training and scored
+stage markers remain single-use. This repairs orchestration, not evaluation data.

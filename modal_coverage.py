@@ -158,6 +158,36 @@ def check_repeatability():
     return {'summary': summary, 'bundle': evidence_bundle(root)}
 
 
+@app.function(image=image, gpu='L40S', cpu=(8, 8), memory=(98304, 98304),
+    volumes={str(STORAGE): volume}, env={'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '7'},
+    timeout=2700, startup_timeout=600, retries=0, max_containers=1,
+    single_use_containers=True, scaledown_window=2)
+def fit():
+    start = time.monotonic()
+    root = begin('fit')
+    try:
+        for name in ('audit', 'repeatability', 'frozen_170007_r0'):
+            if json.loads((root / f'summary_{name}.json').read_text())['status'] != 'passed':
+                raise ValueError(f'Required {name} gate has not passed')
+        tests = run_logged([sys.executable, '-m', 'pytest',
+            'tests/rich_supervision/test_coverage.py', 'tests/rich_supervision/test_coverage_torch.py',
+            'tests/rich_supervision/test_task_supervision.py', 'tests/rich_supervision/test_staged.py',
+            'tests/rich_supervision/test_improvements_torch.py', '-q', f'--junitxml={root}/fit_tests.xml'],
+            root=REMOTE, output=root, name='fit_tests', timeout=120, commit=volume.commit)
+        if tests['status'] != 'passed':
+            raise RuntimeError('Canonical training checks failed')
+        result = run_logged([sys.executable, 'scripts/rich/train_coverage.py', '--storage', str(STORAGE),
+            '--q-artifacts', str(STORAGE / 'q/q-prepare-20261019-v4'), '--output', str(root / 'training'),
+            '--task-labels', str(root / 'labels'), '--run-id', RUN_ID], root=REMOTE, output=root,
+            name='fit', timeout=2520, commit=volume.commit)
+        if result['status'] != 'passed':
+            raise RuntimeError('Duration fit failed; no automatic retry')
+        summary = json.loads((root / 'training/training_summary.json').read_text())
+    except Exception as exc:
+        summary = {'status': 'failed', 'error': f'{type(exc).__name__}: {exc}'}
+    return finish(root, 'fit', start, summary)
+
+
 def invoke(function, arguments, label, destination, timeout=1250):
     call = function.spawn(*arguments)
     atomic_json(destination / f'call_{label}.json', {'created_at': utc_now(), 'app_id': app.app_id,
@@ -170,17 +200,68 @@ def invoke(function, arguments, label, destination, timeout=1250):
         raise RuntimeError('Stage failed; dependent work stopped')
 
 
+@app.function(image=image, cpu=(1, 1), memory=(2048, 2048), volumes={str(STORAGE): volume},
+    timeout=14400, retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
+def continue_study():
+    """Keep sequential work alive in a remote controller across local disconnects."""
+    start = time.monotonic()
+    root = begin('continuation_controller')
+    calls = []
+    try:
+        # Preserve the completed scored calls; resume only unfinished work.
+        for label in ('frozen_70007_r0', 'frozen_70007_r1'):
+            if json.loads((root / f'summary_{label}.json').read_text())['status'] != 'passed':
+                raise ValueError('Both original frozen repeats must already exist')
+        steps = [(check_repeatability, (), 'repeatability'),
+            (evaluate, ('frozen', 170007, 0), 'frozen_170007_r0'), (fit, (), 'fit')]
+        steps += [(evaluate, (snapshot, seed, 0), f'{snapshot}_{seed}_r0')
+            for snapshot in ('e5', 'e10', 'e20') for seed in (70007, 170007)]
+        for function, arguments, label in steps:
+            call = function.spawn(*arguments)
+            calls.append({'stage': label, 'call_id': call.object_id, 'created_at': utc_now()})
+            atomic_json(root / 'controller_calls.json', calls)
+            volume.commit()
+            result = call.get(timeout=2800 if label == 'fit' else 1250)
+            print(json.dumps({'stage': label, 'summary': result['summary']}), flush=True)
+            if result['summary']['status'] != 'passed':
+                raise RuntimeError(f'{label} failed; remaining calls not submitted')
+            # No child writes while controller reloads between sequential stages.
+            volume.reload()
+        summary = {'status': 'passed', 'rollouts': 270, 'test_evaluated': False,
+            'training_seeds': [7], 'executed_stages': [r['stage'] for r in calls]}
+    except Exception as exc:
+        summary = {'status': 'failed', 'error': f'{type(exc).__name__}: {exc}',
+            'executed_stages': [r['stage'] for r in calls]}
+    atomic_json(root / 'summary_continuation_controller.json', summary)
+    seconds = time.monotonic()-start
+    atomic_json(root / 'compute_controller.json', {'kind': 'requested_function_resource_proxy_not_invoice',
+        'seconds': seconds, 'rate_usd_per_second': .00001723, 'estimated_usd': seconds*.00001723,
+        'resources': '1 CPU, 2 GiB; GPU child resources recorded separately',
+        'exclusions': 'Build/startup/storage/egress; no RLM resources'})
+    volume.commit()
+    return {'summary': summary, 'bundle': evidence_bundle(root)}
+
+
 @app.local_entrypoint()
 def main(stage: str = 'audit'):
-    if stage not in ('audit', 'repeatability'):
+    if stage not in ('audit', 'repeatability', 'duration', 'continue'):
         raise ValueError('Unknown stage')
     destination = ROOT / 'experiments/rich_supervision/evidence/modal' / RUN_ID
     destination.mkdir(parents=True, exist_ok=True)
     source_snapshot(destination / f'{stage}_source')
     if stage == 'audit':
         invoke(audit, (), 'audit', destination)
-    else:
+    elif stage == 'repeatability':
         invoke(evaluate, ('frozen', 70007, 0), 'frozen_70007_r0', destination)
         invoke(evaluate, ('frozen', 70007, 1), 'frozen_70007_r1', destination)
         invoke(check_repeatability, (), 'repeatability', destination, timeout=200)
         invoke(evaluate, ('frozen', 170007, 0), 'frozen_170007_r0', destination)
+    elif stage == 'duration':
+        invoke(fit, (), 'fit', destination, timeout=2750)
+        for snapshot in ('e5', 'e10', 'e20'):
+            for seed in (70007, 170007):
+                invoke(evaluate, (snapshot, seed, 0), f'{snapshot}_{seed}_r0', destination)
+        atomic_json(destination / 'duration_completed.json', {'status': 'passed',
+            'rollouts': 270, 'test_evaluated': False, 'training_seeds': [7]})
+    else:
+        invoke(continue_study, (), 'continuation_controller', destination, timeout=14500)

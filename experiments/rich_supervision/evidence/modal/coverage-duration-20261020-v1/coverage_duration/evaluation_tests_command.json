@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_coverage.py",
+    "tests/rich_supervision/test_coverage_torch.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluation_tests.xml"
+  ],
+  "elapsed_seconds": 4.509759693,
+  "log": "/vol/lewam/results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/evaluation_tests.log",
+  "output_tail": "......                                                                   [100%]\n6 passed in 2.91s\n",
+  "returncode": 0,
+  "started_at": "2026-10-20T20:04:48.418798+00:00",
+  "status": "passed"
+}
