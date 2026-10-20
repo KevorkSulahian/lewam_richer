@@ -49,6 +49,7 @@ def main():
     y=np.arange(len(arms));ax.barh(y,scores,color=[COLOR[a] for a in arms],height=.6)
     for i,score in enumerate(scores):ax.text(score+.25,i,f'{score}/20 · {score*5}%',va='center',fontsize=10)
     ax.axvline(scores[0],color='#475569',ls='--',lw=1,alpha=.7)
+    ax.axvline(16,color='#475569',ls=':',lw=1,alpha=.55)
     ax.set(yticks=y,yticklabels=labels,xlim=(0,23),xticks=range(0,21,5),xlabel='Native complete-task successes / 20')
     ax.invert_yaxis();ax.grid(axis='x',alpha=.15);ax.set_axisbelow(True)
     data=np.asarray(flags,dtype=int).T;matrix.imshow(data,aspect='auto',cmap=ListedColormap(['#e8edf3','#0072b2']),vmin=0,vmax=1)
@@ -59,7 +60,7 @@ def main():
         for j in range(len(arms)):matrix.text(j,i,'S' if data[i,j] else 'F',ha='center',va='center',color='white' if data[i,j] else '#475569',fontsize=8)
     fig.suptitle('Three routes to improving LeWAM' if args.phase=='all' else 'Does blending preserve useful behavior?',x=.05,ha='left',fontsize=20,fontweight='bold')
     fig.text(.05,.9,f'Measured · {len(arms)*20} native rollouts on 20 familiar starts · fresh frozen and previous-supervised endpoints',fontsize=11)
-    fig.text(.05,.035,'Single fit seed; repeatedly used validation starts, with original-P pretraining exposure. Dashed line is the fresh frozen score.\nExploratory comparison; no unseen-generalization or statistical-significance claim. Historical evaluation variation is retained.',fontsize=10,color='#475569')
+    fig.text(.05,.035,'Single fit seed; familiar starts, with original-P pretraining exposure. Dashed: fresh frozen; dotted: retained frozen 16/20.\nExploratory comparison; no unseen-generalization or statistical-significance claim. Historical evaluation variation is retained.',fontsize=10,color='#475569')
     save(fig,'results')
     fig,(ax,st)=plt.subplots(1,2,figsize=(15,8));fig.subplots_adjust(top=.83,bottom=.23,left=.22,right=.98,wspace=.62)
     gained=[0 if a=='frozen' else paired[a]['gained'] for a in arms];lost=[0 if a=='frozen' else paired[a]['lost'] for a in arms]
@@ -107,9 +108,9 @@ def main():
         names=['Frame contact','Tool contact','Assembled','Tool hanging','3-frame success'];x=np.arange(5)
         for offset,partition,color in [(-.19,'train','#0072b2'),(.19,'validation','#d55e00')]:
             n=2385 if partition=='train' else 299;counts=np.array(label['positive_counts'][partition]);bars=ax.bar(x+offset,100*counts/n,.36,label=f'{partition} · n={n}',color=color)
-            ax.bar_label(bars,[f'{int(c)}/{n}' for c in counts],padding=3,fontsize=9)
+            ax.bar_label(bars,[str(int(c)) for c in counts],padding=3,fontsize=9)
         ax.set(xticks=x,xticklabels=names,ylabel='Positive reconstructed labels / %',ylim=(0,112));ax.legend(frameon=False)
-        fig.suptitle('Task-label coverage before training',x=.06,ha='left',fontsize=19,fontweight='bold');fig.text(.06,.025,'Class weights use the training partition only. Test labels were never generated. Contact and persistence are state-reconstruction proxies.',fontsize=9,color='#475569')
+        fig.suptitle('Task-label coverage before training',x=.06,ha='left',fontsize=19,fontweight='bold');fig.text(.06,.025,'Bar labels are positive counts; partition sizes are in the legend. Class weights use training counts only.\nTest labels were never generated. Contact and persistence are state-reconstruction proxies.',fontsize=9,color='#475569')
         save(fig,'label_coverage')
     rows=[{'index':i,'episode':r['episode_id'],'budget':2*r['goal_offset'],'flags':[v[i] for v in flags],
         'executed':[comp['executed'][a][i] for a in arms],'categories':[comp['stages'][a]['records'][i]['failure_category'] for a in arms]} for i,r in enumerate(comp['episodes'])]
@@ -155,7 +156,9 @@ def main():
         subprocess.run(command+['-filter_complex',';'.join(filters),str(path)],check=True);gifs.append(path);figures.append(path)
     def table_row(a):
         p=paired.get(a);change='Reference' if p is None else f"+{p['gained']} gained / −{p['lost']} lost"
-        return f"| {LABEL[a]} | {comp['successes'][a]}/20 ({comp['successes'][a]*5}%) | {change} |"
+        sensitivity=comp.get('secondary_paired_vs_retained_16_frozen',{}).get(a)
+        context=f"{sensitivity['net']:+d}" if sensitivity else 'Unavailable'
+        return f"| {LABEL[a]} | {comp['successes'][a]}/20 ({comp['successes'][a]*5}%) | {change} | {context} |"
     table='\n'.join(map(table_row,arms));costs=[json.loads(p.read_text()) for p in sorted(ev.glob('compute_*.json'))];total_cost=sum(r['estimated_usd'] for r in costs)
     atomic_json(ev/f'compute_total_{args.phase}.json',{'kind':'requested_function_resource_proxy_not_invoice','estimated_usd':total_cost,'calls':costs})
     inference='\n\n'.join(f'**Start {i+1} · {rows[i]["episode"]} · frozen versus {LABEL[best_arm]}**\n\n![Recorded simulator inference]({p.relative_to(exp)})' for i,p in zip(selected,gifs))
@@ -184,9 +187,11 @@ Task targets use **2,385 training and 299 validation rows** from the existing ce
 
 **{finding}** These are exploratory measurements on repeatedly used familiar validation starts.
 
-| Policy | Native complete-task success | Paired change versus fresh frozen |
-|---|---:|---|
+| Policy | Native complete-task success | Paired change versus fresh frozen | Net vs retained 16/20 context |
+|---|---:|---|---:|
 {table}
+
+The last column is a post-hoc sensitivity check against the retained frozen replay, not an additional run or a replacement primary reference.
 
 ![Measured outcomes on every shared start](figures/improvements_{args.phase}_results.png)
 

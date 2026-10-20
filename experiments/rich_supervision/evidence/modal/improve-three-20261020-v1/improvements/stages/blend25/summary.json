@@ -1,0 +1,559 @@
+{
+  "initial_rgb_matches": 20,
+  "methods": "Saved float64 post-action qpos/qvel/time restored without stepping; sim.forward recomputes geometry/contacts. Bilateral finger contact is a grasp proxy. Native scores remain authoritative.",
+  "phase_names": [
+    "frame_grasp",
+    "tool_grasp",
+    "assembled",
+    "tool_hanging"
+  ],
+  "phase_sha256": "5da7e8f069a9b01906d5f65194615cc3b4aacf4e529392d185a59e96f5c7e29f",
+  "records": [
+    {
+      "assembled_steps": 187,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 398,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 211,
+        "frame_grasp": 62,
+        "tool_grasp": 270,
+        "tool_hanging": 397
+      },
+      "index": 0,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 217,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 634,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 417,
+        "frame_grasp": 49,
+        "tool_grasp": 497,
+        "tool_hanging": 633
+      },
+      "index": 1,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 199,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 463,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 264,
+        "frame_grasp": 60,
+        "tool_grasp": 328,
+        "tool_hanging": 462
+      },
+      "index": 2,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 222,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 446,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 224,
+        "frame_grasp": 74,
+        "tool_grasp": 302,
+        "tool_hanging": 445
+      },
+      "index": 3,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 0,
+      "ever": {
+        "assembled": false,
+        "frame_grasp": true,
+        "tool_grasp": false,
+        "tool_hanging": false
+      },
+      "executed": 1080,
+      "failure_category": "never_assembled",
+      "final": {
+        "assembled": false,
+        "frame_grasp": true,
+        "tool_grasp": false,
+        "tool_hanging": false
+      },
+      "first_action_index": {
+        "assembled": null,
+        "frame_grasp": 75,
+        "tool_grasp": null,
+        "tool_hanging": null
+      },
+      "index": 4,
+      "initial_rgb_matches_saved": true,
+      "native_success": false,
+      "reconstructed_final_success": false
+    },
+    {
+      "assembled_steps": 350,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 621,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 271,
+        "frame_grasp": 64,
+        "tool_grasp": 327,
+        "tool_hanging": 620
+      },
+      "index": 5,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 180,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 380,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 200,
+        "frame_grasp": 59,
+        "tool_grasp": 265,
+        "tool_hanging": 379
+      },
+      "index": 6,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 245,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 493,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 248,
+        "frame_grasp": 51,
+        "tool_grasp": 301,
+        "tool_hanging": 492
+      },
+      "index": 7,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 138,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 400,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 262,
+        "frame_grasp": 71,
+        "tool_grasp": 312,
+        "tool_hanging": 399
+      },
+      "index": 8,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 189,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 427,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 238,
+        "frame_grasp": 50,
+        "tool_grasp": 299,
+        "tool_hanging": 426
+      },
+      "index": 9,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 207,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 441,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 234,
+        "frame_grasp": 44,
+        "tool_grasp": 281,
+        "tool_hanging": 440
+      },
+      "index": 10,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 0,
+      "ever": {
+        "assembled": false,
+        "frame_grasp": true,
+        "tool_grasp": false,
+        "tool_hanging": false
+      },
+      "executed": 806,
+      "failure_category": "never_assembled",
+      "final": {
+        "assembled": false,
+        "frame_grasp": true,
+        "tool_grasp": false,
+        "tool_hanging": false
+      },
+      "first_action_index": {
+        "assembled": null,
+        "frame_grasp": 67,
+        "tool_grasp": null,
+        "tool_hanging": null
+      },
+      "index": 11,
+      "initial_rgb_matches_saved": true,
+      "native_success": false,
+      "reconstructed_final_success": false
+    },
+    {
+      "assembled_steps": 175,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 485,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 310,
+        "frame_grasp": 53,
+        "tool_grasp": 370,
+        "tool_hanging": 462
+      },
+      "index": 12,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 188,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 433,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 245,
+        "frame_grasp": 58,
+        "tool_grasp": 310,
+        "tool_hanging": 432
+      },
+      "index": 13,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 340,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 557,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 217,
+        "frame_grasp": 60,
+        "tool_grasp": 278,
+        "tool_hanging": 556
+      },
+      "index": 14,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 288,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 754,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 466,
+        "frame_grasp": 50,
+        "tool_grasp": 526,
+        "tool_hanging": 753
+      },
+      "index": 15,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 407,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": false
+      },
+      "executed": 928,
+      "failure_category": "hanging_incomplete",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": false
+      },
+      "first_action_index": {
+        "assembled": 521,
+        "frame_grasp": 70,
+        "tool_grasp": 540,
+        "tool_hanging": null
+      },
+      "index": 16,
+      "initial_rgb_matches_saved": true,
+      "native_success": false,
+      "reconstructed_final_success": false
+    },
+    {
+      "assembled_steps": 174,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 383,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 209,
+        "frame_grasp": 79,
+        "tool_grasp": 267,
+        "tool_hanging": 382
+      },
+      "index": 17,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    },
+    {
+      "assembled_steps": 415,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": false
+      },
+      "executed": 840,
+      "failure_category": "hanging_incomplete",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": true,
+        "tool_hanging": false
+      },
+      "first_action_index": {
+        "assembled": 425,
+        "frame_grasp": 72,
+        "tool_grasp": 468,
+        "tool_hanging": null
+      },
+      "index": 18,
+      "initial_rgb_matches_saved": true,
+      "native_success": false,
+      "reconstructed_final_success": false
+    },
+    {
+      "assembled_steps": 180,
+      "ever": {
+        "assembled": true,
+        "frame_grasp": true,
+        "tool_grasp": true,
+        "tool_hanging": true
+      },
+      "executed": 408,
+      "failure_category": "success",
+      "final": {
+        "assembled": true,
+        "frame_grasp": false,
+        "tool_grasp": false,
+        "tool_hanging": true
+      },
+      "first_action_index": {
+        "assembled": 228,
+        "frame_grasp": 50,
+        "tool_grasp": 281,
+        "tool_hanging": 407
+      },
+      "index": 19,
+      "initial_rgb_matches_saved": true,
+      "native_success": true,
+      "reconstructed_final_success": true
+    }
+  ],
+  "status": "passed",
+  "task_definition_sha256": "856f8d9789f60544752a75889b3a1d94ccd3cd4fdb076b20eb3e3e982d51f6f7",
+  "terminal_success_agreement": 20,
+  "test_evaluated": false,
+  "trace_sha256": "1693fd6a0a752e6a854ffdfac3cd9c27f80cd753ccc0195a105b90215766274b",
+  "training": false
+}

@@ -99,6 +99,10 @@ def main():
         variation=json.loads(variation_path.read_text())
         assert variation['fresh_trace_sha256']==provenance['frozen']['trace_sha256']
         summary['frozen_historical_variation']=variation
+        historical=json.loads((exp/'evidence/modal/full-replay-20261020-v1/full_replay/repeat_0/outcome.json').read_text())
+        historical_flags=historical['full_result']['episode_successes']
+        summary['secondary_paired_vs_retained_16_frozen']={a:paired_counts(historical_flags,flags[a]) for a in arms}
+        summary['secondary_context_rule']='Post-hoc sensitivity context only; does not replace the fixed fresh reference or add rollouts.'
     if args.phase=='all':
         training=json.loads((ev/'training/training_summary.json').read_text())
         assert training['status']=='passed' and training['matched_warm_initialization_and_traces'] and training['teacher_state_unchanged']
