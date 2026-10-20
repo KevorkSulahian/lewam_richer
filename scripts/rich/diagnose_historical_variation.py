@@ -36,6 +36,8 @@ def main():
     delta=np.abs(a['post_states'][:length]-b['post_states'][:length]);summary['post_state_max_difference_per_step']=delta.max((1,2)).tolist()
     summary['identical_action_prefix_steps']=summary['actions']['executed']['first_unequal_step_env_feature'][0] if not summary['actions']['executed']['equal'] else length
     summary['post_state_max_difference_step_0']=float(delta[0].max());summary['step_0_state_differing_starts']=np.flatnonzero(delta[0].max(1)>0).tolist()
+    input_differences=np.argwhere(a['policy_input_hashes'][:length]!=b['policy_input_hashes'][:length])
+    summary['first_policy_input_difference_step_env']=input_differences[0].tolist() if len(input_differences) else None
     old=evidence/'staged-dense-seed7-20261020-v1/staged_comparison/frozen'
     historical=json.loads((old/'evaluation_outcome.json').read_text());videos=json.loads((old/'video_manifest.json').read_text())
     summary['historical_13_flags_equal']=historical['episode_successes']==fresh_out['full_result']['episode_successes']
