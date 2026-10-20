@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-20T18:29:58.841Z",
+  "url": "http://127.0.0.1:4179/",
+  "browser": "Chrome/153.0.8010.12",
+  "initial": {
+    "models": 8,
+    "scoreRows": 8,
+    "scores": [
+      "13/20 (65%)",
+      "16/20 (80%)",
+      "16/20 (80%)",
+      "14/20 (70%)",
+      "15/20 (75%)",
+      "15/20 (75%)",
+      "15/20 (75%)",
+      "12/20 (60%)"
+    ],
+    "expected": [
+      "13/20 (65%)",
+      "16/20 (80%)",
+      "16/20 (80%)",
+      "14/20 (70%)",
+      "15/20 (75%)",
+      "15/20 (75%)",
+      "15/20 (75%)",
+      "12/20 (60%)"
+    ],
+    "widths": [
+      224,
+      224
+    ]
+  },
+  "playback": [
+    4.3929,
+    4.392796
+  ],
+  "seek": [
+    10,
+    10
+  ],
+  "policies": [
+    {
+      "source": "http://127.0.0.1:4179/agent/0/env_0.mp4",
+      "name": "Frozen P",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/1/env_0.mp4",
+      "name": "Previous supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/2/env_0.mp4",
+      "name": "Blend · 25% supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/3/env_0.mp4",
+      "name": "Blend · 50% supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/4/env_0.mp4",
+      "name": "Blend · 75% supervised",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/5/env_0.mp4",
+      "name": "Matched recipe control",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/6/env_0.mp4",
+      "name": "Action-preserving fit",
+      "width": 224
+    },
+    {
+      "source": "http://127.0.0.1:4179/agent/7/env_0.mp4",
+      "name": "Action + task supervision",
+      "width": 224
+    }
+  ],
+  "filters": [
+    {
+      "mode": "different",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "mode": "gained",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "mode": "lost",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "mode": "failure",
+      "actual": 3,
+      "expected": 3
+    }
+  ],
+  "empty": {
+    "count": 0,
+    "sources": [
+      null,
+      null
+    ],
+    "detail": "No starts match this filter."
+  },
+  "held": [
+    {
+      "time": 54.304762,
+      "duration": 63.866667
+    },
+    {
+      "time": 42.266667,
+      "duration": 42.266667
+    }
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100,
+    "range": "bytes 100-199/294731"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "desktopFrames": [
+    {
+      "mean": 160.65006510416666,
+      "range": 236
+    },
+    {
+      "mean": 160.67805989583334,
+      "range": 235
+    }
+  ],
+  "mobileFrames": [
+    {
+      "mean": 161.65104166666666,
+      "range": 236
+    },
+    {
+      "mean": 161.64388020833334,
+      "range": 235
+    }
+  ],
+  "uncaught_exceptions": 0
+}

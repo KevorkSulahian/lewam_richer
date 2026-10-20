@@ -411,7 +411,7 @@
     "test_evaluated": false,
     "training_seed": 7
   },
-  "status": "improvement_fits_completed_native_evaluations_running",
+  "status": "three_improvements_completed_no_robust_task_gain",
   "task": "toolhang_tc",
   "teacher": {
     "frozen": true,
@@ -421,6 +421,7 @@
   },
   "three_improvements": {
     "action_teacher": "Frozen original P, SHA-256 f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+    "artifact_verification": "evidence/modal/improve-three-20261020-v1/improvements/artifact_verification_all.json",
     "binary_loss_mask": [
       true,
       true,
@@ -443,6 +444,7 @@
       "blend75": 15
     },
     "canonical_training_tests_passed": 18,
+    "checkpoint_promotion": false,
     "completed_fits": [
       "recipe",
       "anchored",
@@ -454,7 +456,10 @@
       "task": 0.008426180109381676
     },
     "evaluation_variation_cause": "unresolved",
+    "failed_label_app": "ap-hipGeuUuopZESn6pWvHaZn",
+    "final_four_arm_study_launched": false,
     "fresh_frozen_successes": 13,
+    "gpu_state": "stopped",
     "head_updates_per_fit": 1280,
     "label_binary_training_positive_counts": [
       969,
@@ -465,6 +470,18 @@
     ],
     "label_repair": "Keep unchanged labels; mask only unsupported persistent-success loss in all arms",
     "max_requested_function_resource_proxy_usd": 19.09,
+    "native_successes": {
+      "anchored": 15,
+      "blend25": 16,
+      "blend50": 14,
+      "blend75": 15,
+      "frozen": 13,
+      "recipe": 15,
+      "staged": 16,
+      "task": 12
+    },
+    "new_rollouts_completed": 160,
+    "next_priority": "Evaluation repeatability and late hanging/release-label coverage; no automatic new run",
     "planned_rollouts": 160,
     "policy_fits_started": 3,
     "policy_updates_per_fit": 1024,
@@ -472,22 +489,28 @@
     "repair_app": "ap-ZYvj4CYqHqprR9P8Tx79By",
     "repair_gpu": false,
     "repair_tests_passed": 19,
+    "report": "IMPROVEMENT_STUDY_REPORT.md",
     "reservation_usd": 20,
+    "resource_proxy_excludes": "Build/startup/storage/egress; not an invoice",
+    "resource_proxy_usd": 3.7151107532793484,
     "run_id": "improve-three-20261020-v1",
     "scope": "IMPROVEMENT_STUDY_RUN.md",
-    "status": "fits_completed_native_evaluations_running",
+    "source_checkpoint_unchanged": true,
+    "status": "completed_no_robust_task_gain",
+    "teacher_unchanged": true,
     "test_evaluated": false,
-    "trained_policy_successes_so_far": {
+    "trained_policy_successes": {
       "anchored": 15,
-      "recipe": 15
+      "recipe": 15,
+      "task": 12
     },
-    "training_app": "ap-hipGeuUuopZESn6pWvHaZn",
+    "training_app": "ap-ZYvj4CYqHqprR9P8Tx79By",
     "training_arms": [
       "recipe",
       "anchored",
       "task"
     ],
-    "training_policy_results": "pending",
+    "training_policy_results": "completed",
     "unique_starts": 20
   },
   "upstream": {

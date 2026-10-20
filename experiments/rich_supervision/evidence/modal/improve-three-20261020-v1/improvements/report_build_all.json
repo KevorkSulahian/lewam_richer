@@ -1,0 +1,2269 @@
+{
+  "comparison_sha256": "73276dd99aa45ebabecc95ed7f6cac9b900057f1dead30b5dad52f5c54ca7328",
+  "figure_sha256": {
+    "improvements_all_fits_start_1.gif": "f46a3ad8cef725a2ee9327e53aebab3f73ba667ddd8ea88c56c583e67fc8ec6f",
+    "improvements_all_inference_1.gif": "fcc8882352b5a2b3ae6007ce533feb6d62142fecab2e2502aeb7314f4a0bdba6",
+    "improvements_all_inference_11.gif": "0326f27eb73cbe324ba761ba68d6ad55588f219eaf562fb76a2e4abfe700fc93",
+    "improvements_all_label_coverage.png": "44c2396130a2b2b81c69d02641dad90f088e72ab7159b17b358c3bec02006ae0",
+    "improvements_all_learning.png": "b35f5ef386a0b60db684f3d3aa8f92fe192ffbfaa06aec754413138778d8d893",
+    "improvements_all_paired_stages.png": "cea344e7ce6e84d8eb5d915b53823e056e3c9dff98926df6ccf6b8c1a54c7277",
+    "improvements_all_results.png": "d6e7e0a11593af3b05e55f08c98bd86c319865421e8045d000a82cc764649826",
+    "improvements_all_variation.png": "b5b8364747fc4dfafda0acf97806ad8fb21422be184fde9a26bf9d51a7cf985b"
+  },
+  "phase": "all",
+  "renderer_sha256": "7ac9a23d40201a501e29f8c45857b740d4b3ea337a0c2b48e541f0daf8999c6a",
+  "report": "IMPROVEMENT_STUDY_REPORT.md",
+  "report_sha256": "8148d3035da1556da1edd7a2e3c64c0139364ecfeb27beae6e5e01348fc237c2",
+  "status": "passed",
+  "test_evaluated": false,
+  "video_count": 160,
+  "videos": {
+    "0/0": {
+      "agent_frames": 409,
+      "agent_sha256": "c9acf29e98c73e2d61baec4133a9c0e0a40ad1969084ab926fee8567eb5d5026",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4e2f537e9f0cd317d2caa7de0d6c5ae216419218f04f32f086d831308858e473",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/1": {
+      "agent_frames": 958,
+      "agent_sha256": "516d0845c373b00b943000d1151323db2a23bf243bbaf3ec2f0b9254a9d9f8fd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "cee27b969d8fdfe9431554bf71e5ee69f4cbd161a35a6ee2cd7e766e34f8fea3",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/10": {
+      "agent_frames": 414,
+      "agent_sha256": "4a9fdea3811508a28dcce4a480cb582909a4d05ecc52a473332c3d07de6f2a0a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "3067eb6a7de30ec6a9f0f3ea1d0c0b00f94e4ea487b5c39237f2d9645a68c883",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/11": {
+      "agent_frames": 365,
+      "agent_sha256": "b755a15db7527ce70b30ce7b3e7c9c0795e9733287ef45977110eed02afc2179",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "639c00e42fefd342595ec66a480208977cafe3724ef2e64a5695e28e175c2f8f",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/12": {
+      "agent_frames": 367,
+      "agent_sha256": "94abc585ba911d85e9a8ab135f0c6a35e3c332e8600eb838e600f1fbdb620be6",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "050660d64f421bf73f044d0ae4a11dc3c3f08afb52689a587f0860bfa4e3f2e4",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/13": {
+      "agent_frames": 434,
+      "agent_sha256": "0e66bc20fc9c17982ee5c28189d63c52a31ffaa3600419cf650ff1f8f84b5b13",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "468bb0f24d39018948490555d5df7feff2f1e025710ee8bbf3e5e82d39f0de86",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/14": {
+      "agent_frames": 444,
+      "agent_sha256": "3b1a0ea9eab9454ce960c57988137da2f914bf5245972f2490cd3e6157a16d13",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "6a2d89be88eebff167ef4bebdeaf034fe3aef156cce41ac022634355eba35197",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/15": {
+      "agent_frames": 942,
+      "agent_sha256": "a91ca4bc55cf5573226b11b822ec3cc7aae073a3718a55ef5994e2b25770015d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "0c81fb39804ff9da0915c4b30205d9415524aa0816a6882d1a07560712c91ac3",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/16": {
+      "agent_frames": 928,
+      "agent_sha256": "f5a296753b6e0f8ba69c4fa967dadf2a80ffbf0fc74d8ea1fdfde84476131ff6",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "903e12d96f1667215ec891cce98bef66d84118bb9d2c032ca895f45024e10e67",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/17": {
+      "agent_frames": 402,
+      "agent_sha256": "f146f71f01e5885b8b32aaa29f0f6ecd3c180d0eecb33440f6c58873071fd9af",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "9576555574700d17d2deeec638b09532c63b500340a34dc906d14e721e8df012",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/18": {
+      "agent_frames": 840,
+      "agent_sha256": "4d36399cab33ac86398beb0409160a60ec634d80e8801ab422e7190a0ef1f6f2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "a3038c8fb525db8cc9961ffcea610877677a12b0a0752b2653e28e6b69b55369",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/19": {
+      "agent_frames": 409,
+      "agent_sha256": "97bce362ae3ba3083a3a5522eb294910895db171d302658d492baf3f46b65fe0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "37d843f39b35be5dd426dc03503acd833238adb6a673b7a464e1aa8ab8a142c2",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/2": {
+      "agent_frames": 446,
+      "agent_sha256": "ca02a25b2808135debd61cc76eed6d3817db7b6ab729a4d58bd6d1156ed39944",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "a966d90365dccd647f1dbd8554f44c8a3a81fc8ee598a4e9e827bdc5d03293c9",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/3": {
+      "agent_frames": 477,
+      "agent_sha256": "34add52d0a17020d0ea6055c52e0d64a1f18f5351d421d292064d9d6be5e8d03",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "01d638c4394a065099ca4c3bde3bfc6e9319b7230496ab16d53dc4e5528692fa",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "4f193423063b57e6ee82b67562995b6fc1c6545be1282e7eea8ed94487fba681",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "c0aa415b870ae845ace0bd8116a4364f0109d1ae0b89b31fe07a26b1b9e8aed9",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/5": {
+      "agent_frames": 644,
+      "agent_sha256": "7b0be6cab231b8f4ae4d03758fb40cdd6698cea271384aa39fc73cd7b26b3330",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "eeda1295950a869422a49491af0b035a5befb3f1e8da3f5820cc60781f122d95",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/6": {
+      "agent_frames": 354,
+      "agent_sha256": "d04487be0cbecd4c4fc026f9781ce5005330bf0f76450fd197dd5a59ddbf5145",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "36f64d89c276b06493582b0a6aba8f4b2381cb5e288d594a9c202a211159271b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/7": {
+      "agent_frames": 862,
+      "agent_sha256": "b662d02b75a578376ce949f3b4969f20df166ef83c660eae8e0b2fe933140d4a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b267949c4550e4c92155e05d85324fd6c070fc9b43df6aa412aa8e4f257ad779",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/8": {
+      "agent_frames": 886,
+      "agent_sha256": "ce5c8ce52a706ddb3754548af340dca615000dd37d913911d9640536a81ad285",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "8b0f1c92cb8d533db5becd1a2b7d2d9c91615acf6fb7b2eb60c3e2c8a3393e55",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "0/9": {
+      "agent_frames": 783,
+      "agent_sha256": "20a7dfa6d83f7bb79bd9430a8089b694113cca033820efe759ce608e92a0f46e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "a51aca245f7d6779c5cf03b8c9f90b237a14532dcfd1399f6df217a9fac29741",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/frozen/native_full_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/0": {
+      "agent_frames": 447,
+      "agent_sha256": "0acc8589bb3c600a0dcf226557eabb494c48e92af4d2a0375f90bc9ae11d88e7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4e54906fc6274bdd22fa67a9646c21d13d3201aa1a2a7fb609be28c865211d2d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/1": {
+      "agent_frames": 441,
+      "agent_sha256": "73b2ba6f547b1320c518528368f95f33ae21f0ef388ec15ea36e4340c726c811",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "d3730466b9512a0c71be3663a4a11ffc4abadf5264704631df84a19d7a34825c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/10": {
+      "agent_frames": 525,
+      "agent_sha256": "6530919b88308aab41db49dd285e3c5521546d395ac209158221e50c2c8aabbd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4b74c461c668b40e4b065e92df7fcffa89468ae2a0e39894101e1094ac6f8e33",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/11": {
+      "agent_frames": 358,
+      "agent_sha256": "7e83fd68a6b2b386d1ddccd0db9711414c3da89a71bb68f8a077a242d8c168b4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "9110f4fd24fcbe68e6720b6fa2d2ecba1eac7e3752f2d873c2e5f17084142e7a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/12": {
+      "agent_frames": 340,
+      "agent_sha256": "a0237dd4d13b095e9156457e3c20d993096815ec62335b6d62ffcdae9b2e0043",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "677c7486389c79cc0805a8e9cfec330b255444096da5b3d2ad53b569cfecad1d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/13": {
+      "agent_frames": 447,
+      "agent_sha256": "85d4e362e81e51f7fab6e7097c34097d6863c3dcb235630cc5104a0f3d27b66d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "75c94fc389febf7ecaa3741c7479689aa3036364f7211a9f399731156ab32639",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/14": {
+      "agent_frames": 860,
+      "agent_sha256": "ed41def0b38630fc8500a8ab1b9815d8973d5984555e36839e59ac43ec4511d0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "1f83f22cbcbcebcebdcfb7f2b97e6acd161181f47b216f88431faac745092720",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/15": {
+      "agent_frames": 942,
+      "agent_sha256": "51f0cc36a30a8d5127d0fcffe30035e255f8678b5276c871e44e9064dd613c81",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "e8d1492dd9b32a3abff3b3570cd2a02c3906b9fe2cd58db1cfd9c1a450dc6e35",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/16": {
+      "agent_frames": 616,
+      "agent_sha256": "3b4f31b7f6d93c6532207d229ec890de72759685730b98bc48019da3d4773559",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "111e15ecdeaffda7f285efde2181ce3ecc0ffc02394b4a0c5426fdd9aeb46e51",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/17": {
+      "agent_frames": 596,
+      "agent_sha256": "599a337d6cf33230c5e2ca45c729d0c2d63338af163b501431c109e67fe7d6ab",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "88d9849e935680a330e48c45d266257600082c29f0d4996c2c555b3f8177c9ea",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/18": {
+      "agent_frames": 684,
+      "agent_sha256": "b584fe741b2c8cb8f0dfc629bcf51427bff6406d1b4df6080f9ad4e69e042be2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b8da044d92dffd3b2d9807e9ef7eb4b76e6ec0fddd3c0240d1ca2c5c0a39be3d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/19": {
+      "agent_frames": 443,
+      "agent_sha256": "428ef9a1ff74d565dc3636363e496cd64bf5dff800e8912f0484a1459609e9cd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "24fef09f3829dbac2da2844277adfc5d4af0aa69c63a85de11d52a4cebfb03b8",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/2": {
+      "agent_frames": 418,
+      "agent_sha256": "2ef5774f1baeb22980c91cea0628d187c354d6ca702d4889ace292e19d46ab5b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "66c1f8d3919908b4c2c2a0c818a3ce3c1f3cc23c25c4fc9cb869e42e18ff8270",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/3": {
+      "agent_frames": 421,
+      "agent_sha256": "3e83bfd46f0e9d5dfdd0e54eac6e27f2fbcd40a8eced53acc62b8f093bb346f7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "946b1b5cf75d435832674096a28916ad9dc01f88e68f1f3820bd5e5f84883374",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "6ff199d25ce9e1b9fb5b7d867542aaa91c40ec032919944ffbe1cf5a4f032231",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "d9cc78648a774f4e1f55b2c931f58e13368f35da51ebb0527fb5f719f654035a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/5": {
+      "agent_frames": 503,
+      "agent_sha256": "4a5062e2b6488692f56b6e039951f07ee8e3b61e7fa224e48027142b0929928d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "5ab270befeaadf190d1c10890b7e8283e8c2b4eae6463452fc776f1c1f4458b5",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/6": {
+      "agent_frames": 946,
+      "agent_sha256": "b7a2495647d353b6bc449ca2ef14a2fc5bad22e4f53877044e4105275ec7ef1e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "caa4dde833d2cde7990698e4e26f9ad022bc79cb99c210c2f23e50c44e2af4f0",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/7": {
+      "agent_frames": 438,
+      "agent_sha256": "bcaa8a9789696bd440b9f72f7123cc40b8dbb80a224614c00dddca13940fc2c5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "519b63ca5f33e9565bfc7bdaf08990f5eede88937c1a927631d26ddf866a878b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/8": {
+      "agent_frames": 410,
+      "agent_sha256": "11b1cf2f38a1a201d403145ec16b731f47d9fb5d5363f7120f268c9249414a10",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "0ecf15bd0fefe66fc7c89755affdb5060ccba14e59f34eeb8f2ecf1e3a55b5d3",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "1/9": {
+      "agent_frames": 363,
+      "agent_sha256": "aa8fc555554b4dce970d8fcdde64b657a003cfb4ed7fef837b65dd5d0cb513fc",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "7d96c6d2d144afc34ed0662ae54e90263f3cb67ad4e2e0952f03e493d34e3759",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/staged/native_full_output/eval/lewam_policy/stage_staged_staged-dense-seed7-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/0": {
+      "agent_frames": 398,
+      "agent_sha256": "e056f9dd9d1d639d71f43017f321043472b2efc699c2ebc739d0931115d53eb2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "eb06d5e7da4268bfc5fde9f0a6809cd3a517fcd4ede806d4e97859b5afa274ad",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/1": {
+      "agent_frames": 634,
+      "agent_sha256": "4897069222883aba0eb713500233999fbd935f7f3df46330f3e85e927b1e34ba",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "28e5fc42634bb742ae0efe6805878cd7f903f032276a1b9485dc8d81a968ddaa",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/10": {
+      "agent_frames": 441,
+      "agent_sha256": "685262eb425eb5029d0ced99ff81181118378d258c26727b2ff67f54d6c9d024",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "0b660888a4a257337918cf97465db1ce7c5bc6143fabaa01f18355a67d719fcd",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/11": {
+      "agent_frames": 806,
+      "agent_sha256": "25a66d0368293c5aba18c799939dbe789641e467a593fbdf398064971fe062bd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "cb6fb60569790aaee2ba6ea5d849ca3654cdb0c971448a3c0fe61db9eeaec723",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/12": {
+      "agent_frames": 485,
+      "agent_sha256": "8f6086517967629a8e966e4c193c8e1198d7b3c973e545f45cf4d9f54c6ce425",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b734aafee3787811d8d02135b7836e66c53c2db5b58b1f2bc790fe893a031f17",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/13": {
+      "agent_frames": 433,
+      "agent_sha256": "84e3fcd5f9a09cf41a319156db07be1b7a7c5ef3d4acc826a2835a8ba0d7f3e4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "a7ed11759b196151f0ffb482c0827b02a2bcd5fc3b75461435d743e1bf83d08d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/14": {
+      "agent_frames": 557,
+      "agent_sha256": "227fcec3ada73383d4af280ab00a0215396b77105f4d2efeeea0438c6c553e42",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "bf27251a01e9674276c6538e15aed76ce184531ca4ba3c1a2a4d638fa3620d00",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/15": {
+      "agent_frames": 754,
+      "agent_sha256": "487d84d4669f276d5d12346c84b0a3be32c2618d07f84da3e6c7027f6a867583",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "f17670f83f05252e0726f2a96b636cde5443189548a89446ef0449fe4e34b0ed",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/16": {
+      "agent_frames": 928,
+      "agent_sha256": "82e8fd67d4b92e39b1a407d4e9a6fe8886928326a835939efcc0421fb7a0d93e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "3993962cdcef958fe55ade0da2b36a39ed4662768e649e561afbe560d9523cb0",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/17": {
+      "agent_frames": 383,
+      "agent_sha256": "ec8e12997ca3eeb9694e0c1b1acf052b8a729085068c2d087ff460d2510e6916",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "1a4555bf5f9d340daf90b8579705fa90af1f04fc0a7b71728ca95bea4575c6d5",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/18": {
+      "agent_frames": 840,
+      "agent_sha256": "7212d2694a6af85245194945b155d94cf7f884bf4f833714807d400cc62d48f3",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "c09bf5a4f108e50a742c1e9bd2230699faf2c13e53c866816d99ea85db828457",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/19": {
+      "agent_frames": 408,
+      "agent_sha256": "1e3f151c43cb9cb21d712a06426ca99f540b008d9589b7d6ebc0ce264de902d8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "f4f297da278f78cc98c3f680ab1ef73390353618be961db81fb03dfcc375ede2",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/2": {
+      "agent_frames": 463,
+      "agent_sha256": "e1c1dab50c9a7ffe975264fe2afc290f08ac14fc5d56463ed7168208c0871463",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "4c856758b72e90bb34a443ce3abe01c78e2cddd6bc4c5ed64ce78727a35538cd",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/3": {
+      "agent_frames": 446,
+      "agent_sha256": "44f7bf99fcb91b8c217f3cbc2b3644689743aeed1b6690ca9463c6d95ae1d5cf",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "844fc8a59eadfc34f7e83f429f29fb02c9e8f36098ef99333b9204a7d289c7d7",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "73383dee7a06001c24057a597cb7752320d82031a681372205e62ba7e33ce4d2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b7225894961562b339d5a6c71b0116bb88780f266abfd2a0694cbe170bf9cea9",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/5": {
+      "agent_frames": 621,
+      "agent_sha256": "9fec27ba912b4a773a0b1d27e995f302e95c5ad8dc683346b234d0359aeb255c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "69b96ddbdf6f5f94b12f0306d3bfe6b426a43a243180f827cd1b36cfd08b812b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/6": {
+      "agent_frames": 380,
+      "agent_sha256": "ab080ded60d4a54bb8e0ccd0063cfc34b0adac5bccc1e93d1b2666280534336a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "b3f6052afe8736a9e65e7deca51c2a9cfbfe963ee503d2bc9e94fd3973acb830",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/7": {
+      "agent_frames": 493,
+      "agent_sha256": "cfd65b0eea21fe1f1c9d907eefa61685aa1b0744d29c84f8de5943ed05aadee4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "74c2527b128b7cac070203baae9b8aef6cd60402a0aa73a0ec30a7cdae90b9fa",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/8": {
+      "agent_frames": 400,
+      "agent_sha256": "9a6590742015e9e729ad4d8d28408ed81f892d5155341d480668fb70b3d1d803",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "cef01b15a611ddde545f2e4e01da23bc7a1fb91b8b2f425e0db6dabc91d224ea",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "2/9": {
+      "agent_frames": 427,
+      "agent_sha256": "bd688ac75d774f62791876a81551a6a9a0000a562a367d015d708b6685f7aa6f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "bd86048117922cf1aac87e6e15f1dc49be02ff8c722a581f968dfcc9f4843e6c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend25/native_full_output/eval/lewam_policy/improve_blend25_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/0": {
+      "agent_frames": 1360,
+      "agent_sha256": "2084580b3766bbbf6251dacdfd3bc09cd190780d202f30c0044e95879d4a401e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "d2ca552953d1ddbed68ab5ba66c1aa11be0576060a822a5b9d143c51fa87e8ac",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/1": {
+      "agent_frames": 958,
+      "agent_sha256": "59c0038ca24027848a9d544396cfcd47c4dfe8d239bdde0f6e097b78e4fa966b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "5df54321ac6292d2e32f1503b8d6b065e8525d62ab29733b17b8e3428f563053",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/10": {
+      "agent_frames": 362,
+      "agent_sha256": "9d4753596fd226809789d1288f964ab289078facc8c5dbe3c42a1d27ab66df89",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "4dd026d916b1a94dfdac4466fbab78f722ec30eec9f9d65b5f6878e258320d85",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/11": {
+      "agent_frames": 401,
+      "agent_sha256": "0e50c34eb95685acb4f843697046dd7d8ef6b0cf8b0684bdf5a57b5d4b55519e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "d54da7299424f129c2fb7feadf479583b9769dfa192a4f51fa998093c36dad5e",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/12": {
+      "agent_frames": 361,
+      "agent_sha256": "9ea7db643b10340c298a09afd701c9c01f38d88579366b66e9e1e46937df3a6f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "3c3fc83ff3af7a85098bfd504fec740cb3290cb60e5269c3ea20b327d89f5305",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/13": {
+      "agent_frames": 412,
+      "agent_sha256": "22cf22b4e898f9e2f227d19d49e9c61cec8738ec1f6a88a805a8a52dbad9000a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "9125e697acb4c8f78e312821380d643f6a31fa4580ad02f021d8a7d83ca523d4",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/14": {
+      "agent_frames": 400,
+      "agent_sha256": "f1861a3f1cd3f21a2340278ebf44e75d9a68794beb669bfde41dc917a9279ead",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "62890fe674e94ca2892ae58c19c04938232a0b67d801976b7166a29a672d1066",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/15": {
+      "agent_frames": 528,
+      "agent_sha256": "58b96e5ffe59a5bf4a5ebbd5ffb30b38a1d9e24505aba35c1df19a3dd3faa30e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "de744f5bbaa360316eae354e572a32e2481bc9fde5e983c2ccf446e8294e7aa3",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/16": {
+      "agent_frames": 928,
+      "agent_sha256": "a0088959d79593e4f70f58214961bc3290f06694f5d806a74ac4888d527c3e56",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "f8d9250d5f9054e399d20d7c25adb939a62966a1c0284740219d57acd6b427e8",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/17": {
+      "agent_frames": 1048,
+      "agent_sha256": "079047ebca3acf9c59c0bba9201a90d168b1bf14443bf06b2da59dbc315e90ef",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "0308726335c293c3fcc1ad15f1c825289668ad6c968fab4b2b33ef023365e226",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/18": {
+      "agent_frames": 598,
+      "agent_sha256": "419e5d1da5e6d1d3ccd72bbf80279ccc96bff08615b771c22fef8207f1949a2f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "9a677e471f1284c7cfdafe4a360f2e650023c06978c1b738f9620e452688f847",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/19": {
+      "agent_frames": 801,
+      "agent_sha256": "06f2b1f12bdbf30bd411b96eb7769d105a7db2ec525d238a97af9b31ff70e898",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "09b55ddd3e62f5a485228e32468592e7ea639ca994a68632c54ad316b25b413a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/2": {
+      "agent_frames": 404,
+      "agent_sha256": "aa0da9b872e80e342d87b93e09c7ca16a5581477aca6dffbab9834f8bcdf3506",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "e5ea3a047eace1c6310e3bdfeafc312c8e4cb04bbbebdb8f7f7b374c450dc870",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/3": {
+      "agent_frames": 484,
+      "agent_sha256": "07f2cd1fa547ad84d7894680f145e26048d56f0bb6e0619681e26c6aa78e86fa",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "81c103f779b5c352f2067f317ac356c4f6f881aa3bf61905e82d9e9fb458de68",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "12b38d7d860c9436e752792c69278bf05d721f1126779ddcf33a0d3864f88b1a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "bd459eeb0176ce28deb75f91ebc7f7f62b4ba7cbf7ac82e69dfbae4369051f1e",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/5": {
+      "agent_frames": 426,
+      "agent_sha256": "8b48265d874544e8d10996f53623fc5f680e9ac770debcff8c046317da2c94f5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "ff61d9776cd684d19e9565df7847bda90a08b862ba1b8b8b2951948431e70a8a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/6": {
+      "agent_frames": 370,
+      "agent_sha256": "f09d847ce0876ef6a3760296619bd822a636fb69e9bc87dbd064a95aef781736",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "f25c0be66348ab66baa1dc35eafe04bb8149efd0566a819a21b1a02faec45036",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/7": {
+      "agent_frames": 364,
+      "agent_sha256": "69ebe804d036334fa6df98d229da2eed3baf705badde69caf1e59d3a3ec684fe",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "5fc92ec86bf92deb50d0a0fece9cc49f8648795835d6cd3253e1b3c8222031a8",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/8": {
+      "agent_frames": 407,
+      "agent_sha256": "be8690f600d0e402997110ea597a88feb3630f3011791e056237c983bb64af11",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "f17f9ef10196abcb7e6f3f753b12825b320b3cc5426dfdc137fc91c68b657c7c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "3/9": {
+      "agent_frames": 786,
+      "agent_sha256": "4cb61775814a4c722c3f29ad86de08ec2742002bde8455892a79f58387cd4fdc",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1360,
+      "native_sha256": "807d131195f773aaa35b8c51f45cee762efaa7c86c17d4b3d939cf908da68fae",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend50/native_full_output/eval/lewam_policy/improve_blend50_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/0": {
+      "agent_frames": 704,
+      "agent_sha256": "88e29bd0fbcfa75fecc1d417c7baa51d2271f32b77cba3838b98dbe42fac68b3",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "c8d67a42c212dfef13b7f356732f9981c2ffa55746eb4eea23ae504d226756dc",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/1": {
+      "agent_frames": 399,
+      "agent_sha256": "1ca747e23ba53a8175be9f23cfd5c2293841ba75e6f07e06a38579a06fc913b3",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "bfcf70a24dc60762c7ebf5927511b4efa44ff94a39ac9c4a35437e516fce384f",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/10": {
+      "agent_frames": 597,
+      "agent_sha256": "27d7117ded9401720703efd3510753a3cd4b63d44820fdea0b0aff5ce41c2b63",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "74ae0e7bf17ce922b07514a32f047a9f26d1d1ee3eceb57b655a44b46e4891ec",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/11": {
+      "agent_frames": 678,
+      "agent_sha256": "a6a917b4f8c47cc1fc699a45fb4c633807648bcade5e2937f6a2bf63343d43be",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "f229239a2ad47f7dce4e8d79fbbd66a8e42811208aff246438fc163c4cce0cbb",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/12": {
+      "agent_frames": 580,
+      "agent_sha256": "a9f3670527cb7eb73a07f4c5ba40b849502ed65c78ab3f04c2d107d0e6b91cb2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "ce73818101b28e14cb1fd43d72c1a020a9d641333d0de0efd94b21ee8a9a57d3",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/13": {
+      "agent_frames": 1132,
+      "agent_sha256": "26511bff40d78ca82b7ef124d878581f1b5d2f1c03303decf0848fabebafea73",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "a583115605633906f78de84f417ad4dd5febc3c53396ee29bb42259757cea84d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/14": {
+      "agent_frames": 451,
+      "agent_sha256": "463087b75d200001c0b2e179a36553f45f071a1f3af39b7337863ca2ebb32624",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "bab5081d2a1c04e14df850372bc2c680178792f61c68034167912dcdb0475893",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/15": {
+      "agent_frames": 942,
+      "agent_sha256": "0fe0a76d4c6fa987ae85bb891b81da34a175278f7c168e3085dcbfb49a796579",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "a05fd01abe859dd884bbcfca5c777b8382cfa15876193676c6a9584aa6544b7e",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/16": {
+      "agent_frames": 928,
+      "agent_sha256": "86faa90c923e90687d07dadf844b194c837d39b1a4b4f2e96ac91f97fd285c75",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "1e1033ee1d37378807a99786a12e4fa3de52c3b4038e59ad45d933d614691160",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/17": {
+      "agent_frames": 1048,
+      "agent_sha256": "c1c7759a8b7bb3d5651f66722e015a86ef0a26914f0e574985367820001c9f97",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "cc51bdc62cea23c08baf66b6655ef4fc9e1530c71803aa9c2d0a4eaa04c87e44",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/18": {
+      "agent_frames": 528,
+      "agent_sha256": "23a4d10497dddfd5675628082702ae8a8932e10ce975fa892459b651a5b42091",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "5b27704c9dab5b2274699fa365799ef45b32062ac942a833729d22ed880d205d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/19": {
+      "agent_frames": 487,
+      "agent_sha256": "0ecc97c624f13562b487d0f812884f9eb0b726b60b111e30aa5b0fe325a2f08b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "0de3f35a197785a4d4664a02f7b9a168fa8159312cde8191fe687f3cb7c08c90",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/2": {
+      "agent_frames": 475,
+      "agent_sha256": "60fd33463609d01c9d9a160ffd206fedc8b1f3ff27d20e6d0acfce0811cd9868",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "6842d1ddb627050d8ea9f9b33ecd15184b2b8c433354c1ca567df14c23dd7222",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/3": {
+      "agent_frames": 431,
+      "agent_sha256": "c606797d53876d99f4113dd56676bdf202f568d3de435d82b7197f9754a96b60",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "6b4eebdee30ce22d18efcc41a2c1d63be88b240662495086b75dffd17b0afc21",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/4": {
+      "agent_frames": 404,
+      "agent_sha256": "1fc7a33a667d780bc931d10a1efdeedc34a90eed7d9379e605acd7539fe68dc7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "a19bcb623ae86ad6b022bd5dab8d2d22066ca29308f8c4ba39209cc3d01f1353",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/5": {
+      "agent_frames": 718,
+      "agent_sha256": "51ca59f631340ef90191cae11d86ca74395217fc53462a4805b65a8f2c554ea8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "756bed03d54b65f24da41bd2ac59b4bbab56b04e8812d54d631ac6c6dc211e24",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/6": {
+      "agent_frames": 946,
+      "agent_sha256": "cc4165960188f51a3f9346e18b3750e5c3a8459993ab8e08e9dd1cfc7b5b591c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "7ba8688e06f2e77b6bb2d6b2715489024712d3cf6f8e29f19f1616b64ad6dee2",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/7": {
+      "agent_frames": 437,
+      "agent_sha256": "aa54172aa44b06ab5517173fcf60694a2ec35199bb8799f7fceda0a4fe956acc",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "e0398df5e6aa524cd349aed6fa202778ff77b529b3233f71c2748579cb92d548",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/8": {
+      "agent_frames": 388,
+      "agent_sha256": "d402bd28a6f504c7b28dba0f1a074a4793fc3690409870916f9265d9e897b20e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "7a7457fe18de23a9b3a6e25a6ace2b96a7cd26bdd9f3925ae2a6df79fcde9eaf",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "4/9": {
+      "agent_frames": 685,
+      "agent_sha256": "dd717946271df70210e312b31901a1118bc92cdae754cd318479cc19202065a9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "11927342e1143b9ddcf46852f628f9c15116dfb0a902b00a018f2f0025d86eec",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/blend75/native_full_output/eval/lewam_policy/improve_blend75_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/0": {
+      "agent_frames": 510,
+      "agent_sha256": "48d12d6ccefe94bfef78c053ab2ff9334e05cb184aefd0dc558c7039bae30f71",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "e1eddc81238947ed648131f8fe387824709ddd28a86f32025efdb7d2685b9b56",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/1": {
+      "agent_frames": 958,
+      "agent_sha256": "5e263f47bd86591ce14fe4392935afdc4aaf4af285c5c49ab5072574feadd487",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "fc3a2b2d5d27d54c7f914e97c169de9dfe326e9ff5183a60b251da0f57bf650c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/10": {
+      "agent_frames": 950,
+      "agent_sha256": "89d404cb5525502e2ddc5c018491099440a499dc5d6ae144866139379de79fe3",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "8f087c64688512eb3b31679335d179365183008b6c580c6b02517db62f59b67e",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/11": {
+      "agent_frames": 358,
+      "agent_sha256": "f02052782ae2085d5ec1c3e266218df152cf094965b8b31fc9818c504cc462d9",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "079df751d90f1bff7dd01d9a3a1c768875f5bdfd1ea4efcb5ffa3c352d3b4c50",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/12": {
+      "agent_frames": 597,
+      "agent_sha256": "e841171abf4cb2949774d3a6ee92d3e73ec289b6670ae8cdd32d8cf4a3bdfc8b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "30d7c52834b10c859ebbbb09376da2cd623be574964ede5a074e2b2dd53bbf24",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/13": {
+      "agent_frames": 648,
+      "agent_sha256": "74142cc201df74ae615e3c8dfecb065a274ff882b2dd224a5aa0d60092536112",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "468deb0a54fd6f5aae20916f0b9890fbea043b49d42f91e84734eb125100ce32",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/14": {
+      "agent_frames": 860,
+      "agent_sha256": "805d0274684b82a2b3d6eaad248a3beaf590bf42ffbe2e805890b21b2336a2ec",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "1b7e8485238fc70a34e5dc0020dd14ec012e5b7e2ac1a92612564cc53f544bde",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/15": {
+      "agent_frames": 478,
+      "agent_sha256": "09cf9568922cfd29d8608de61c26290fca5b2825508d12d1fa9068fcd98882e8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "f406e0dc8e5c67b97fcb5d4a2a89593f9723deb719e3a0fed1575cc755056914",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/16": {
+      "agent_frames": 928,
+      "agent_sha256": "7c47fe79c1f0d735e1989678f5340a7312f6c20907843fbbe21756bac28a6add",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "46b2730407405404677ef88e292f699b673b0a524cc20140d3e22b6c43153ebc",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/17": {
+      "agent_frames": 396,
+      "agent_sha256": "0c47cf535b6bb15c4f3ec509543eefea12510ab21361140884a5391e1da61c3f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "505cc3bfe19c57fd44900c6650a0171e811bc7961cc87cfe4554240a91e275ed",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/18": {
+      "agent_frames": 577,
+      "agent_sha256": "971cdc80d1fb404f93ed2772e2452e75b127cd320f7b4cc45cc1fd94c07ab246",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "da44c1be558a5542e09462e2e5caf9f42db3381652a9131786725612ee51af02",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/19": {
+      "agent_frames": 433,
+      "agent_sha256": "841e72c2295e9957fa11ac19c7f26a53fc65b8b2851f2ce744b81934f73db2b7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "90f114ac0612840c87923f7d699c73042b62735e713fdae1145cae00160d5f4b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/2": {
+      "agent_frames": 465,
+      "agent_sha256": "4e5dd538c723eb473fede0461faa7cec4d9ca1d051f92fea46c28cabdb6241af",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "f853fee7ddbdfc8efea4d28decf8da0365d4f59f3fdc6158d35b792bcbce67ee",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/3": {
+      "agent_frames": 825,
+      "agent_sha256": "5b251551a7a0878207c18afd644dd37b96d90b13be63aaaf2f1e55efa94b242e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "8d39d8e51b95fd951627d028504aa482170ab78d5a4ffb1b2728b7a24d0d72e1",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/4": {
+      "agent_frames": 1080,
+      "agent_sha256": "eac8eda66fcb1cdb6760434ca20a42b273b16fe88195ec6a0c9838751efdf58e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "24c25b687f166809667a103b73c44b3a5de4f800cba20825ea10eb7921b904e5",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/5": {
+      "agent_frames": 403,
+      "agent_sha256": "f2b20e28543423bd5b2d701a8e2b397098f0fd33b93be47129bbaddae39e7602",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "0516fe5a2818f9d86c3b2a635c02ad3403fd0dd459b78e348803917ee2de720e",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/6": {
+      "agent_frames": 369,
+      "agent_sha256": "d756eb65f973e8798a10db3dbe6a10f810828ce03f878e3321e5093ce2431889",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "257013a2f1b40168d0a97352c4f2a77751b6454b08c7404e5caa4eac35145472",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/7": {
+      "agent_frames": 460,
+      "agent_sha256": "7f0ea63d4c36659bf05cd0841d6b135f4cb789ea1c10c779d53916c3f20a3b4c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "ef3d332dbaac051729930559cf02ecd4ad66c4afe648f6a1f22a0ba96650b131",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/8": {
+      "agent_frames": 429,
+      "agent_sha256": "de7fe589575895c9eda1eed7501fb93fddd2a7f3dc0a86831c4ec83813b7bfc2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "7ffebf13edd0fa872b33e7890fa2c7a509c8ee7e1dab5de427f844d35c472fbe",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "5/9": {
+      "agent_frames": 501,
+      "agent_sha256": "5cc225ce4a795b47e7b34f159172dcc76f3fe81e13680960258bdbcbe2d90978",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1080,
+      "native_sha256": "57ab162d3e3831870e678e4c698a8f922eae1cf3e67be8ce4b22068cf0ee9f0f",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/recipe/native_full_output/eval/lewam_policy/improve_recipe_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/0": {
+      "agent_frames": 535,
+      "agent_sha256": "1507f0f3b89f5e7ee598c70068ed098a0670109b5f3406b156884177991fbc3c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "8c0a16feb932953d863f21dd58c8dca9360d3eafc575e2316585463c74a38ef6",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/1": {
+      "agent_frames": 472,
+      "agent_sha256": "3627cfcdb8c524e7d34771b44e972aa9230e74e0c83044a4720654b68ada2aa5",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "0375b860f0136759523925d65effa16a265a86be6bb7fdabf32a7c1f55c7aa74",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/10": {
+      "agent_frames": 950,
+      "agent_sha256": "b3fc43af5fe5d83bed26c70274c7361082b9b49f326f5723722a7b63c0c33229",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "a71848456e6cc6ef7d5b0d90651d44e11ee6d6e70a46b97d9593668102c218fe",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/11": {
+      "agent_frames": 621,
+      "agent_sha256": "44daac40f049ceac5c05579592c79bb9cd420c0fb25126c1af1712f48b4aa6a8",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "366fe8928ac831260c13dd4953657475d5324c78906349e2db337f66fcf9fd95",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/12": {
+      "agent_frames": 615,
+      "agent_sha256": "249e3c41d8239ef3a2ad9ae238de227261d165bc3989732285b0823dcddbb270",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "780e8eb197fb76ac574dd6bf779d0855807eef5f190524298c6075c4fb733a48",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/13": {
+      "agent_frames": 415,
+      "agent_sha256": "f0520395aa034ca8a04bcd6dfaf946d40ab5c0900fc8757be306e2f46e373e38",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "962627ba905914ffdf43ff173123a7f479d2f2ba7a9bc15926e78c0434303af5",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/14": {
+      "agent_frames": 516,
+      "agent_sha256": "85903367075b76942c289384605671a844b74e7e93638aa2f7bccdc00ec8e93b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "0370a957714f5c4b505801f4a184bda78658611a5f5caeaeda788ab5a4842ba6",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/15": {
+      "agent_frames": 942,
+      "agent_sha256": "db14c0687d87a5e06923006fe593346c765167566e0dff82760302a8e67c14a4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "a5ca9cf231d1d3551194f63737077c0b9a2d72b93c1d0f80507c73cd252b8542",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/16": {
+      "agent_frames": 928,
+      "agent_sha256": "14445795efb5836eacc459ca072353c5ffa3ada71d20bbe3e15c21a429289440",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "29b5b42232f22e2115cc5c33515d917282287ca07aecd7dad3e86927891559b4",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/17": {
+      "agent_frames": 1048,
+      "agent_sha256": "9fedd8be9f2d229474a944083264ed2c22c14b03dd4a701635be46f36a530704",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "c801251c9fcff5e9782974cd0038f43e0349112a86804963a8c56f82c084438b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/18": {
+      "agent_frames": 840,
+      "agent_sha256": "456881aad64dbd9c91fed51955c4f5b53aaa4e2df1ec4a816ad2997daf5d4df4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "571429ba3a7cd14d00f38546f1c66a3dbbb3164ce98830e69c40a119a9336f6f",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/19": {
+      "agent_frames": 456,
+      "agent_sha256": "a6b9137f2173e01a03c5c5cd88d07ffbd05a682435754431bb11d68046364490",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "86e61b88b3503c26c1a3befcab480a78db9682f1362403df2c175c17bd49ce70",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/2": {
+      "agent_frames": 446,
+      "agent_sha256": "2aa69fdcc06fa35c3626c7ea413d602c996c18011c033c0715d35e938f3e036a",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "92090bc06a30bbce65b7dfec50dd1415fd8ad06fc4ddb9800229211212176bdd",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/3": {
+      "agent_frames": 459,
+      "agent_sha256": "4f44deab2fdd70d55ea35ca3bc98390f8dd47d9bc9cdebaf473c409459163f2b",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "8d53c7057c6db6c052d5c666ccdb1f2b78b13ae576995a75a5005a510919128a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/4": {
+      "agent_frames": 451,
+      "agent_sha256": "5bf0f64a7e6ccce115dfb6dd89eefad05d29b1c35b7630568a8df042058af7cd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "f39e3fa08ab235d34d71e58f01c2f1eb448f5e895833c53d5b76f8100ea03b97",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/5": {
+      "agent_frames": 422,
+      "agent_sha256": "a884cd92d0cf2168f121507be934214d2633a19d275887d9f0682a7eb806eba2",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "3ae93be64c6a7b15b013459b34d845d4df2afc78468074f28d9879400074dd4c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/6": {
+      "agent_frames": 375,
+      "agent_sha256": "9c5d8ede0aaf90bed839b6c98088254c809e8e1011f09cbfb27d291088227baf",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "45363c2f13e58cc6086aba75569e04620be32197ba6ee678f680bd3bd32f27b7",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/7": {
+      "agent_frames": 348,
+      "agent_sha256": "1e976a99cd0e2b048ab118cc5e410db0511ecd2ffda52a12378c767b29cdfbf7",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "8492ff44e8bceafb2c2d1990fa7b11cbd96be69bdd4fcbba44b3066e83e004a4",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/8": {
+      "agent_frames": 392,
+      "agent_sha256": "31b750caa19867cd02a8da2ec78c1031aef12b8d299fa431eea6e96682ddc415",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "c685bf6a55b3939ce6c9712793d2afc3968cc09cad489e72132c301100914ffe",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "6/9": {
+      "agent_frames": 713,
+      "agent_sha256": "2483fd740da0ef2793cc994c66a70a06bb9597d986008b9b6654d33e1b2c0fe4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1048,
+      "native_sha256": "bf5fa89a68da3562b44b84f7795fb9b4f5c8be85f47de1329d28dc12f813c68c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/anchored/native_full_output/eval/lewam_policy/improve_anchored_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/0": {
+      "agent_frames": 501,
+      "agent_sha256": "291b2c145664ebe2ef8dcf4e650b3eaf3b612d383f758756d6673b005555f623",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "a9b87c7b0e1486a1d6a9f5cc40a056683e899ea6b17b8fda9d61bca769f66314",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_0.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/1": {
+      "agent_frames": 958,
+      "agent_sha256": "88369e4e78582de2ab0632e8a811021c11552a9a2514c1f06c43370f0ab30989",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "b8bdfbd976b6747da3ff246043a5a13ca478105b4e5ce7200d25953442951401",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_1.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/10": {
+      "agent_frames": 675,
+      "agent_sha256": "927ec9042a72a4703973c7b6f7234a04ea02a506f564bc8650bcea4c43349057",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "2eed4ab4ad627c5f9b0e92649e2ec5ff8983d69db368ac9624238abba13629a1",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_10.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/11": {
+      "agent_frames": 537,
+      "agent_sha256": "faba9b4801ae9a49b51c17e34c50583f89754bd041959626ccc86a7429906f62",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "3075dd444fbcc6bc42bd7e5394cebb541b251165ce230dcf9217a14222d00bd0",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_11.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/12": {
+      "agent_frames": 776,
+      "agent_sha256": "1ceba634a016ce7e0cba3312d44f3fa567c00c48da6b9c01f5af867ca125fed1",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "b1a695e8e4d7b2973147f475650fcffa011462460ff1e0fdb12c08d812b7b80b",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_12.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/13": {
+      "agent_frames": 1132,
+      "agent_sha256": "3899f27374c153338af1963078e113f636a0e017f12c897692a5f5a420e8141d",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "5317caced9cd0bc9674868f7dbd30275c523e135d78d431068057f1d2e7846c0",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_13.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/14": {
+      "agent_frames": 443,
+      "agent_sha256": "6eca7e99928e682faf1c445b20494216b94fca9a342ab346ab17304aa510e236",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "e0260f7dcf246eae268da939407dc6519a99ec74bf006d2428bbdacb2719a7af",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_14.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/15": {
+      "agent_frames": 942,
+      "agent_sha256": "f2c901fbbe025d92347d4e69c4d053e63db37e2e53ecfa18e1a14f4e1514167f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "9b0027aee6682f60e478462cd284dd8653328cd7c809802db6038b85a0b52d38",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_15.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/16": {
+      "agent_frames": 928,
+      "agent_sha256": "e38d739639780e44d2e0e4251d68a191292a1e976dd1a0853c6b6d1e52d3b6fd",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "3d0322facf8f24c3b4f7ca38fda70ee632f517b639b8ff430442895399967f8a",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_16.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/17": {
+      "agent_frames": 1048,
+      "agent_sha256": "bb99687e98ef3512388be65c2922a6943ddef6df1be686b9e9c8c9fb92688aed",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "4ad370386b43d73144d8164c7ef80f96652841472376d2b702e9386598230cd6",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_17.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/18": {
+      "agent_frames": 620,
+      "agent_sha256": "1d6232a9b57a11d4725c9d17537f70b424c1e689104eca91d34ecc7d253c4a31",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "9f6867cde2d09f5f1794c568511d2f8283ca3d9fd1ddb87c4de6b477abda219d",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_18.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/19": {
+      "agent_frames": 410,
+      "agent_sha256": "b28dca53023dc5ca21de6a9d799cc56602102226f3ba3a831a24e24a4d454eb4",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "93e5f8861975b3904b6fb28721a98aa5e7b2409543947527fcb296f0edb61edc",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_19.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/2": {
+      "agent_frames": 500,
+      "agent_sha256": "3fae539e7e66f7f7374d616b98184b4b8c23934b87f7b8be956940ec9420ddac",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "c9a7ceb9fca85de56645247a444ada903152798378a294113db7f27c56a5f120",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_2.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/3": {
+      "agent_frames": 741,
+      "agent_sha256": "6f0902a4911373ee7daf811427eeb4256c356d2b703964cf5306c9f507c1bd2c",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "27e04d88264586f1983f4fa143e25396ee3e08344f0299cc6b06e05cffbca7cd",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_3.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/4": {
+      "agent_frames": 423,
+      "agent_sha256": "bc56d7c297dd4ef0588dc1c07dfc6420b3b9ed1c4b96705c1af6d37f80560038",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "dfc9d2c436591f4d2592808312af0991214bd17920f3bacf07cbee1e0807b03c",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_4.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/5": {
+      "agent_frames": 421,
+      "agent_sha256": "1e62a014717a4de4b9dc8bdd9693826e4d8a377ceb69e6b6450c0619455b5b97",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "8b558ce59a18a96d75f329ec7ea8d34642d974546ae2c148e87608badc31125f",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_5.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/6": {
+      "agent_frames": 946,
+      "agent_sha256": "6d311c51bba9def2427f3f9172344e2a49ca23c23701b4807d624740bd0e530e",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "20ca304415d12f2c1b83e4dd88cf6c1dcffe9e165ebe215d9050221ef50297e7",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_6.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/7": {
+      "agent_frames": 403,
+      "agent_sha256": "374f929b4da5353d6860a801b4e23fc29daa0317e84ee617ce870d9e2f2a22b3",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "881eea4a7802a453dcfbc5af4975f86869a7ed10c5f40a5e23bc9d8353169e87",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_7.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/8": {
+      "agent_frames": 381,
+      "agent_sha256": "80f21099eae17792ac31ac79c5cb2e6010f100d62c98273d88c584d30ee6dbb0",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "77314936ae7b7b0238698abe416ac2ce41913b15a1fc1f18f38cf10c209c4146",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_8.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    },
+    "7/9": {
+      "agent_frames": 786,
+      "agent_sha256": "8ae409f228c310f41e05af36a107c6092bcd757fac990a339ac47839e783320f",
+      "crop_xywh": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "native_frames": 1132,
+      "native_sha256": "b5c3d781876549f133a8af621d05cd733cd11795029b906d0e9639c9fa80e433",
+      "native_volume_path": "/results/rich_supervision/modal/improve-three-20261020-v1/improvements/evaluations/task/native_full_output/eval/lewam_policy/improve_task_improve-three-20261020-v1/env_9.mp4",
+      "trim": "Only executed post-action frames; removes native batch idle tail."
+    }
+  },
+  "viewer_directory": "/home/hero/lewam_richer/artifacts/improvement_all_viewer",
+  "viewer_hashes": {
+    "data.js": "0e61c8146d7d8e3752bd8775a05e4902fa2b5a6f5fb5132e751f9a996c532f5d",
+    "data.json": "429ec42bf5942973685fab70f679c3d7e315006689401d7f01649d075738a320",
+    "index.html": "fa3bc3171d2e6c01092854b157342d313bd74cc0b0430adaec140a418db95ab6",
+    "manifest.json": "575fca132c7fe41b69d42ae03f9e39cee93d3b9e25050e64334d29f44c90efed"
+  }
+}
