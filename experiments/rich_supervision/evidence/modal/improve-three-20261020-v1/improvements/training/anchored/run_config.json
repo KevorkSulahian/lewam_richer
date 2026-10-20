@@ -1,0 +1,50 @@
+{
+  "action_batch_size": 64,
+  "anchor_histories": 16,
+  "anchor_semantics": "Matched-noise inference-style flow velocity, not a guarantee of full decoded action equivalence",
+  "anchor_weight": 1.0,
+  "arm": "anchored",
+  "auxiliary_batch_size": 32,
+  "auxiliary_cap": 0.1,
+  "auxiliary_sampling": "matched dense train-only, center crop",
+  "batchnorm_statistics": "frozen for all arms",
+  "body_learning_rate": 1e-06,
+  "checkpoint_rule": "fixed_final_epoch_5",
+  "encoder_gradient_weight": "per-update auxiliary cap relative to native base gradients",
+  "epochs": 5,
+  "excluded_binary_targets": {
+    "persistent_task_success": {
+      "loss_weight": 0,
+      "positive_train_rows": 1,
+      "reason": "Only one positive training row; requires at least ten positives and ten negatives"
+    }
+  },
+  "fit_partition": "train",
+  "head_gradient_weight": 1.0,
+  "head_learning_rate": 0.001,
+  "initial_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+  "initial_head_file_sha256": "9ed23d1dbe4bdf732dcdb029a54ef29f770d564b8c5d5eb6b70f43ef098f26f9",
+  "initial_head_state_sha256": "d7ae9a3fd624c5adbd57047084bd9a19ca5538d7ca95200135fcb3dff7022680",
+  "initial_shared_state_sha256": "1b14b85a187f61bfdec37e2d3547f4292ebf74bebfb11a0eec9b587eb20c3d3c",
+  "normalization_source": "unchanged_P_checkpoint",
+  "policy_seed": 70007,
+  "pretraining_evaluation_overlap": true,
+  "protocol": "FT_from_P",
+  "seed": 7,
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "steps_per_epoch": 256,
+  "task_binary_loss_mask": [
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "task_gradient_weight": 0.0,
+  "task_head_initial_state_sha256": "2bdec484bdd0f5f738cad80f0e17a9f24d2c59a253c2a0e3e7573f047d71ac6c",
+  "task_head_loss_coefficient": 0.1,
+  "task_label_sha256": "12e7077e9a3b0b42104ec260e6010f0013a1baa06aff6851fccd1b83bb534403",
+  "test_evaluated": false,
+  "train_label_count": 2385,
+  "validation_label_count": 299
+}

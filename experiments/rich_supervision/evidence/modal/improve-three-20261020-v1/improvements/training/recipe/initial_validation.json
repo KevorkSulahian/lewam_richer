@@ -1,0 +1,31 @@
+{
+  "action_examples": 2048,
+  "action_loss": 0.2782850470393896,
+  "anchor_velocity_mse": 8.979932615105039e-14,
+  "box_examples": 299,
+  "box_iou": 0.7112653235527983,
+  "box_loss": 0.30173528180473225,
+  "decoded_action_drift": {
+    "histories": 16,
+    "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+    "normalized_rms": 1.4168865902774996e-07,
+    "raw_action_rms_per_dimension": [
+      3.705251572228008e-08,
+      5.600692887242076e-08,
+      5.301878758245948e-08,
+      7.638440990831441e-09,
+      1.1765492580195769e-08,
+      1.8625813780204226e-08,
+      5.2614780088333646e-08
+    ],
+    "valid_actions": 160
+  },
+  "task_loss": 1.1566203318312016,
+  "task_metrics": {
+    "active_binary_targets": 4.0,
+    "binary_accuracy": 0.510869563223925,
+    "scaled_geometry_mae": 0.6049757542020102,
+    "translation_mae_cm": 8.028802632488135
+  },
+  "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+}

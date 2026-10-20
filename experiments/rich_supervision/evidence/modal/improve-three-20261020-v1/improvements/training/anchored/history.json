@@ -1,0 +1,299 @@
+[
+  {
+    "action_presentations": 16384,
+    "body_lr": 1e-06,
+    "data_crop_trace_sha256": "4b4e168c62097ca42c3f3f0179499f351b283eeb7b05bf84bfe03dc31a897add",
+    "dense_label_trace_sha256": "a6f63b2caab6755438674fe4108b070de64a517cf00624df1f0cb941757b2a57",
+    "elapsed_seconds": 19.443277894000005,
+    "epoch": 1,
+    "head_lr": 0.001,
+    "labeled_presentations": 8192,
+    "train_action_loss": 0.2939083513338119,
+    "train_anchor_velocity_mse": 0.0,
+    "train_box_iou": 0.7300338672939688,
+    "train_combined_auxiliary_loss": 0.30272576317656785,
+    "train_task_loss": 0.2253624722652603,
+    "trainable_parameter_names": [],
+    "validation": {
+      "action_examples": 2048,
+      "action_loss": 0.27828504517674446,
+      "anchor_velocity_mse": 0.0,
+      "box_examples": 299,
+      "box_iou": 0.710528009511954,
+      "box_loss": 0.3034665935090354,
+      "decoded_action_drift": {
+        "histories": 16,
+        "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+        "normalized_rms": 0.0,
+        "raw_action_rms_per_dimension": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "valid_actions": 160
+      },
+      "task_loss": 0.09716119188628468,
+      "task_metrics": {
+        "active_binary_targets": 4.0,
+        "binary_accuracy": 0.971571904759742,
+        "scaled_geometry_mae": 0.12556724414777595,
+        "translation_mae_cm": 1.6449413889626596
+      },
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  },
+  {
+    "action_presentations": 16384,
+    "body_lr": 1e-06,
+    "data_crop_trace_sha256": "0bf528f276e13631f50f391b973bbfcf6f5275ff9467727355eb4b4e7f4b9096",
+    "dense_label_trace_sha256": "5b20bdfa1a82ce6d0c222eae1218c59ff81188a05130f5061dcb052c7f08310b",
+    "elapsed_seconds": 24.802435348000017,
+    "epoch": 2,
+    "head_lr": 0.001,
+    "labeled_presentations": 8192,
+    "train_action_loss": 0.29541633708868176,
+    "train_anchor_velocity_mse": 1.3187443760220852e-05,
+    "train_box_iou": 0.742580336285755,
+    "train_combined_auxiliary_loss": 0.27365956554422155,
+    "train_task_loss": 0.06780681750387885,
+    "trainable_parameter_names": [
+      "encoder.projector.net.0.weight",
+      "encoder.projector.net.0.bias",
+      "encoder.projector.net.1.weight",
+      "encoder.projector.net.1.bias",
+      "encoder.projector.net.3.weight",
+      "encoder.projector.net.3.bias"
+    ],
+    "validation": {
+      "action_examples": 2048,
+      "action_loss": 0.2781611862592399,
+      "anchor_velocity_mse": 2.4293467049574247e-05,
+      "box_examples": 299,
+      "box_iou": 0.7070475148915447,
+      "box_loss": 0.3072850724626146,
+      "decoded_action_drift": {
+        "histories": 16,
+        "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+        "normalized_rms": 0.0032888685818761587,
+        "raw_action_rms_per_dimension": [
+          0.000906897708773613,
+          0.0008273595594801009,
+          0.0011981462594121695,
+          0.00025414853007532656,
+          0.00026627472834661603,
+          0.0003286331193521619,
+          0.00012084500485798344
+        ],
+        "valid_actions": 160
+      },
+      "task_loss": 0.09801051638596832,
+      "task_metrics": {
+        "active_binary_targets": 4.0,
+        "binary_accuracy": 0.9724080247623864,
+        "scaled_geometry_mae": 0.11112358605482905,
+        "translation_mae_cm": 1.4442830889121345
+      },
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  },
+  {
+    "action_presentations": 16384,
+    "body_lr": 8.535533905932737e-07,
+    "data_crop_trace_sha256": "d519d1d1fba5fcde3bc372fd387d7e967184e73159ce52131a9af5f4aa56b96d",
+    "dense_label_trace_sha256": "125ddd91a057fc06702d1ba9168a18cfa197f6fb04471d4568b0b09b89f0de1b",
+    "elapsed_seconds": 24.47621816900002,
+    "epoch": 3,
+    "head_lr": 0.0008535533905932737,
+    "labeled_presentations": 8192,
+    "train_action_loss": 0.2941904899198562,
+    "train_anchor_velocity_mse": 4.203993706042297e-05,
+    "train_box_iou": 0.756243038456887,
+    "train_combined_auxiliary_loss": 0.25744172639679164,
+    "train_task_loss": 0.053621586826920975,
+    "trainable_parameter_names": [
+      "encoder.projector.net.0.weight",
+      "encoder.projector.net.0.bias",
+      "encoder.projector.net.1.weight",
+      "encoder.projector.net.1.bias",
+      "encoder.projector.net.3.weight",
+      "encoder.projector.net.3.bias"
+    ],
+    "validation": {
+      "action_examples": 2048,
+      "action_loss": 0.27809611335396767,
+      "anchor_velocity_mse": 4.9446157390775625e-05,
+      "box_examples": 299,
+      "box_iou": 0.719159566439115,
+      "box_loss": 0.2929023978303507,
+      "decoded_action_drift": {
+        "histories": 16,
+        "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+        "normalized_rms": 0.004642858635634184,
+        "raw_action_rms_per_dimension": [
+          0.0015129552921280265,
+          0.0013639844255521894,
+          0.0015291214222088456,
+          0.0002892445190809667,
+          0.0004133310867473483,
+          0.0004718603449873626,
+          0.00015298204380087554
+        ],
+        "valid_actions": 160
+      },
+      "task_loss": 0.08348937556895125,
+      "task_metrics": {
+        "active_binary_targets": 4.0,
+        "binary_accuracy": 0.9790969887704754,
+        "scaled_geometry_mae": 0.10417057386907845,
+        "translation_mae_cm": 1.379970223907643
+      },
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  },
+  {
+    "action_presentations": 16384,
+    "body_lr": 5e-07,
+    "data_crop_trace_sha256": "0f32fca333b9e2e011d26a303cc76874ad3b4f04d247180cffbf7db991430a8b",
+    "dense_label_trace_sha256": "6a14d3a05bc15efbecd90ec536ce00954165c2053a3838ae172d7cb90b73bbc3",
+    "elapsed_seconds": 24.886264581999995,
+    "epoch": 4,
+    "head_lr": 0.0005,
+    "labeled_presentations": 8192,
+    "train_action_loss": 0.29149635578505695,
+    "train_anchor_velocity_mse": 0.00013632096747073774,
+    "train_box_iou": 0.7755498848855495,
+    "train_combined_auxiliary_loss": 0.23666411021258682,
+    "train_task_loss": 0.0493381266205688,
+    "trainable_parameter_names": [
+      "encoder.trunk.7.0.conv1.weight",
+      "encoder.trunk.7.0.bn1.weight",
+      "encoder.trunk.7.0.bn1.bias",
+      "encoder.trunk.7.0.conv2.weight",
+      "encoder.trunk.7.0.bn2.weight",
+      "encoder.trunk.7.0.bn2.bias",
+      "encoder.trunk.7.0.downsample.0.weight",
+      "encoder.trunk.7.0.downsample.1.weight",
+      "encoder.trunk.7.0.downsample.1.bias",
+      "encoder.trunk.7.1.conv1.weight",
+      "encoder.trunk.7.1.bn1.weight",
+      "encoder.trunk.7.1.bn1.bias",
+      "encoder.trunk.7.1.conv2.weight",
+      "encoder.trunk.7.1.bn2.weight",
+      "encoder.trunk.7.1.bn2.bias",
+      "encoder.kp_conv.weight",
+      "encoder.kp_conv.bias",
+      "encoder.projector.net.0.weight",
+      "encoder.projector.net.0.bias",
+      "encoder.projector.net.1.weight",
+      "encoder.projector.net.1.bias",
+      "encoder.projector.net.3.weight",
+      "encoder.projector.net.3.bias"
+    ],
+    "validation": {
+      "action_examples": 2048,
+      "action_loss": 0.2779663782566786,
+      "anchor_velocity_mse": 0.0001687026597210206,
+      "box_examples": 299,
+      "box_iou": 0.7376399570484226,
+      "box_loss": 0.27389486978285293,
+      "decoded_action_drift": {
+        "histories": 16,
+        "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+        "normalized_rms": 0.008820893242955208,
+        "raw_action_rms_per_dimension": [
+          0.0025340355932712555,
+          0.0033902637660503387,
+          0.0031901623588055372,
+          0.0005039518582634628,
+          0.0007620916003361344,
+          0.000997380935586989,
+          0.00028859596932306886
+        ],
+        "valid_actions": 160
+      },
+      "task_loss": 0.09654343606636277,
+      "task_metrics": {
+        "active_binary_targets": 4.0,
+        "binary_accuracy": 0.9774247471704132,
+        "scaled_geometry_mae": 0.09876311597816123,
+        "translation_mae_cm": 1.3095428587800284
+      },
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  },
+  {
+    "action_presentations": 16384,
+    "body_lr": 1.4644660940672627e-07,
+    "data_crop_trace_sha256": "4ce3ce50332f8a786816f2ec8d8dd2aa5c72abf2790c6fe5ac64e42f379f7de4",
+    "dense_label_trace_sha256": "dd3bf1ac5d7ab0f48833aec6d15c923eb7d760087fa4ee3a6b38f886f1f35f44",
+    "elapsed_seconds": 24.80597281500002,
+    "epoch": 5,
+    "head_lr": 0.00014644660940672628,
+    "labeled_presentations": 8192,
+    "train_action_loss": 0.29402517183916643,
+    "train_anchor_velocity_mse": 0.00017831457077477353,
+    "train_box_iou": 0.7959731481969357,
+    "train_combined_auxiliary_loss": 0.21434360113926232,
+    "train_task_loss": 0.04333447969474946,
+    "trainable_parameter_names": [
+      "encoder.trunk.7.0.conv1.weight",
+      "encoder.trunk.7.0.bn1.weight",
+      "encoder.trunk.7.0.bn1.bias",
+      "encoder.trunk.7.0.conv2.weight",
+      "encoder.trunk.7.0.bn2.weight",
+      "encoder.trunk.7.0.bn2.bias",
+      "encoder.trunk.7.0.downsample.0.weight",
+      "encoder.trunk.7.0.downsample.1.weight",
+      "encoder.trunk.7.0.downsample.1.bias",
+      "encoder.trunk.7.1.conv1.weight",
+      "encoder.trunk.7.1.bn1.weight",
+      "encoder.trunk.7.1.bn1.bias",
+      "encoder.trunk.7.1.conv2.weight",
+      "encoder.trunk.7.1.bn2.weight",
+      "encoder.trunk.7.1.bn2.bias",
+      "encoder.kp_conv.weight",
+      "encoder.kp_conv.bias",
+      "encoder.projector.net.0.weight",
+      "encoder.projector.net.0.bias",
+      "encoder.projector.net.1.weight",
+      "encoder.projector.net.1.bias",
+      "encoder.projector.net.3.weight",
+      "encoder.projector.net.3.bias"
+    ],
+    "validation": {
+      "action_examples": 2048,
+      "action_loss": 0.2779436223208904,
+      "anchor_velocity_mse": 0.00016448211681563407,
+      "box_examples": 299,
+      "box_iou": 0.7526661945027252,
+      "box_loss": 0.25805099587576047,
+      "decoded_action_drift": {
+        "histories": 16,
+        "method": "Full native predict_actions ODE; shared noise, fixed validation histories; no simulator steps.",
+        "normalized_rms": 0.008409859612584114,
+        "raw_action_rms_per_dimension": [
+          0.0023764364887028933,
+          0.0032524829730391502,
+          0.0031818882562220097,
+          0.0004619619867298752,
+          0.0007656051311641932,
+          0.000926623004488647,
+          0.00028137650224380195
+        ],
+        "valid_actions": 160
+      },
+      "task_loss": 0.09428446258988268,
+      "task_metrics": {
+        "active_binary_targets": 4.0,
+        "binary_accuracy": 0.9774247471704132,
+        "scaled_geometry_mae": 0.09339075413435996,
+        "translation_mae_cm": 1.258867354596339
+      },
+      "validation_trace_sha256": "b31b5fd07ac976b8f9bcbd0f4d17c5f809f95bc438357dc74c89978190be5acb"
+    }
+  }
+]

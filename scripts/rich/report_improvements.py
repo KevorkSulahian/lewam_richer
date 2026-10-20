@@ -177,6 +177,9 @@ def main():
         fit_rows=[]
         for arm in FITS:
             v=fits[arm]['history'][-1]['validation'];fit_rows.append(f"| {LABEL[arm]} | {v['decoded_action_drift']['normalized_rms']:.5f} | {v['task_metrics']['translation_mae_cm']:.2f} | {v['box_iou']:.3f} |")
+        reference_drift=fits['recipe']['history'][-1]['validation']['decoded_action_drift']['normalized_rms']
+        anchored_drift=fits['anchored']['history'][-1]['validation']['decoded_action_drift']['normalized_rms']
+        drift_reduction=100*(1-anchored_drift/reference_drift)
         training_text=f'''All three new fits started from the completed **13-hour P checkpoint**, with the same learned tool-box head, seed-7 batches/crops/noise, preserved action normalization and fixed five-epoch endpoint. They did not start from scratch or continue the old supervised endpoint. Each completed **1,024 policy updates and 1,280 head updates**. All frozen buffers and forbidden parameters stayed exact; strict native reload passed for each checkpoint.
 
 Recipe is the matched supervised control. Anchored adds a weight-1 frozen-P flow-velocity penalty on 16 training histories per update. Task adds a coefficient-0.1 geometry/contact/assembly/hanging head; the other arms learn the same head on detached features. The auxiliary encoder-gradient contribution stays within 10% of the native base gradient before the independent anchor term and gradient clipping. This bounds raw auxiliary gradients, not Adam displacement.
@@ -186,6 +189,8 @@ Recipe is the matched supervised control. Anchored adds a weight-1 frozen-P flow
 {chr(10).join(fit_rows)}
 
 ![Measured validation learning](figures/improvements_all_learning.png)
+
+Action anchoring reduced measured full-decoder drift by **{drift_reduction:.1f}%** versus the matched recipe. Translation errors for the anchored and task-supervised fits both round to **1.26 cm**; extra task gradients did not yield a clear improvement in that diagnostic.
 
 Action drift compares complete native action-decoder outputs on sixteen fixed validation histories with identical noise. It is distinct from the training flow-velocity surrogate. Prediction losses and smaller drift are mechanism checks, not task-success substitutes.
 
@@ -224,6 +229,8 @@ The previews below are **outcome-selected diagnostic examples** against the high
 ## What we can conclude
 
 The table measures native full-task completion on the same twenty starts, with policy seed 70007, matching per-start budgets, initial images/states, source code, action units and backend settings. The independent audit checks numeric traces, termination masks, reconstructed stages and native text scores. Contacts are reconstructed proxies; native task flags determine success.
+
+The native policy shares a flow-noise generator across starts. Different stopping/replanning behavior can change later noise assignment; paired gains/losses describe the observed attempts, without isolating a per-start causal effect.
 
 The original P checkpoint had already seen the full demonstration pool. The fifty-start test remains sealed, but this source model is not an unseen-data baseline. These twenty starts have also been inspected repeatedly; selecting a winner here needs independent confirmation before a performance claim. One fit seed and twenty starts do not establish statistical significance. Historical frozen 13/20 versus 16/20, and previous-supervised 12/20 versus 16/20, remain retained and unexplained. Current endpoint repeats do not establish global determinism.
 
