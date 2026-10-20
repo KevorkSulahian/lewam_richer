@@ -32,7 +32,7 @@ def main():
     for label in protected:
         source=json.loads((ev/f'protected_{label}.json').read_text());assert source['status']=='passed' and source['verified_file_count']==54
     tests={}
-    for path,count in [(ev/'tests.xml',10)]+([(ev/'training_tests.xml',14)] if args.phase=='all' else []):
+    for path,count in [(ev/'tests.xml',10)]+([(ev/'training_tests.xml',18)] if args.phase=='all' else []):
         suites=ET.parse(path).getroot().findall('testsuite');row={k:sum(int(s.attrib[k]) for s in suites) for k in ['tests','errors','failures','skipped']}
         assert row['tests']==count and row['errors']==row['failures']==row['skipped']==0;tests[path.name]=row
     volume=modal.Volume.from_name('lewam-rich-supervision-storage');bulk=ROOT.parent/'artifacts/three_improvements'/RUN_ID

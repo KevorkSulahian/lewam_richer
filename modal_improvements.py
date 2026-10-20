@@ -132,6 +132,7 @@ def label_tasks():
     try:
         checked_sources(out,'labels')
         result=run_logged([sys.executable,'-m','pytest',*TESTS,'tests/rich_supervision/test_task_supervision.py',
+            'tests/rich_supervision/test_staged.py',
             '-q',f'--junitxml={out}/training_tests.xml'],root=REMOTE,output=out,name='training_tests',timeout=120,commit=volume.commit)
         if result['status']!='passed':raise RuntimeError('Training tests failed')
         result=run_logged([sys.executable,'scripts/rich/prepare_task_labels.py','--storage',str(STORAGE),
