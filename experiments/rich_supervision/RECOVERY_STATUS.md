@@ -1,8 +1,10 @@
-# Recovery pilot — paused by user
+# Recovery pilot — resumed
 
-The user explicitly requested stopping to continue later on 2026-10-21.
-Do not submit work until the user resumes. No new training or recovery expert
-rollout has started. The completed coverage-duration experiment is unchanged.
+The user explicitly resumed with "continue" after the recorded pause.
+No new training or recovery expert rollout has started. The completed
+coverage-duration experiment is unchanged. Offline attempt `audit_v2` adds
+per-record image-error and terminal-success diagnostics while retaining the
+original exact verification gate and all original failed receipts.
 
 ## Saved work
 

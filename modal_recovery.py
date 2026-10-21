@@ -36,44 +36,45 @@ def snapshot(destination):
 
 
 @app.function(image=image, gpu='L40S', cpu=(8, 8), memory=(98304, 98304),
-              volumes={str(STORAGE): volume}, timeout=1200, startup_timeout=600,
+              volumes={str(STORAGE): volume}, timeout=360, startup_timeout=600,
               retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
-def audit():
+def audit(attempt: str = 'audit_v2'):
+    if attempt not in ('audit_v2', 'audit_v3'): raise ValueError('Undeclared offline audit attempt')
     start = time.monotonic(); out = root(); out.mkdir(parents=True, exist_ok=True)
-    with (out/'started_audit.json').open('x') as handle:
+    with (out/f'started_{attempt}.json').open('x') as handle:
         json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
     volume.commit()
     protected = verify_source_snapshot(REMOTE, REMOTE/'experiments/rich_supervision/evidence/phase0/upstream_snapshot.json')
-    atomic_json(out/'protected_audit.json', protected)
+    atomic_json(out/f'protected_{attempt}.json', protected)
     try:
         assert protected['status'] == 'passed'
         check = run_logged([sys.executable, '-m', 'pytest', 'tests/rich_supervision/test_recovery.py',
-                            '-q', f'--junitxml={out}/audit_tests.xml'], root=REMOTE, output=out,
-                           name='audit_tests', timeout=90, commit=volume.commit)
+                            '-q', f'--junitxml={out}/{attempt}_tests.xml'], root=REMOTE, output=out,
+                           name=f'{attempt}_tests', timeout=45, commit=volume.commit)
         assert check['status'] == 'passed'
         result = run_logged([sys.executable, 'scripts/rich/audit_recovery_failures.py', '--storage', str(STORAGE),
-                             '--output', str(out/'failure_audit')], root=REMOTE, output=out,
-                            name='failure_audit', timeout=1080, commit=volume.commit)
+                             '--output', str(out/attempt)], root=REMOTE, output=out,
+                            name=attempt, timeout=270, commit=volume.commit)
         if result['status'] != 'passed': raise RuntimeError('Failure audit did not pass')
-        summary = json.loads((out/'failure_audit/summary.json').read_text())
+        summary = json.loads((out/attempt/'summary.json').read_text())
     except Exception as exc:
         summary = {'status': 'failed', 'error': f'{type(exc).__name__}: {exc}'}
     seconds = time.monotonic()-start
-    atomic_json(out/'summary_audit.json', summary)
-    atomic_json(out/'compute_audit.json', {'seconds': seconds, 'retained_rate_usd_per_second': .00085992,
+    atomic_json(out/f'summary_{attempt}.json', summary)
+    atomic_json(out/f'compute_{attempt}.json', {'seconds': seconds, 'retained_rate_usd_per_second': .00085992,
         'resource_proxy_usd_not_invoice': seconds*.00085992, 'exclusions': 'Build/startup/storage/egress'})
     volume.commit()
     return {'summary': summary, 'bundle': evidence_bundle(out)}
 
 
 @app.local_entrypoint()
-def main():
+def main(attempt: str = 'audit_v2'):
     destination = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
-    snapshot(destination/'audit_source')
-    call = audit.spawn()
-    atomic_json(destination/'call_audit.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
-    print(json.dumps({'stage': 'audit', 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
-    result = call.get(timeout=1250)
+    snapshot(destination/f'{attempt}_source')
+    call = audit.spawn(attempt)
+    atomic_json(destination/f'call_{attempt}.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
+    print(json.dumps({'stage': attempt, 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
+    result = call.get(timeout=400)
     extract_evidence(result['bundle'], destination/'recovery')
     print(json.dumps({'status': result['summary']['status'], 'stage': 'audit',
         'failure_counts': result['summary'].get('failure_counts'),

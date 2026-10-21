@@ -36,7 +36,9 @@ def main():
             phases = np.zeros((*masks.shape, 4), bool); records = []
             for i, episode_id in enumerate(outcome['episode_ids']):
                 task.sim.set_state_from_flattened(trace[f'initial_{i}_state']); task.sim.forward()
-                initial_match = array_sha256(env.render()) == array_sha256(trace[f'initial_{i}_rgb'])
+                restored = np.asarray(env.render()); saved = trace[f'initial_{i}_rgb']
+                initial_match = array_sha256(restored) == array_sha256(saved)
+                image_error = np.abs(restored.astype(float)-saved.astype(float))
                 steps = np.flatnonzero(masks[:, i])
                 for step in steps:
                     task.sim.set_state_from_flattened(post[step, i]); task.sim.forward()
@@ -52,11 +54,20 @@ def main():
                     'first': {name: int(steps[np.flatnonzero(values[:, j])[0]]) if values[:, j].any() else None
                               for j, name in enumerate(PHASE_NAMES)},
                     'initial_rgb_matches': initial_match,
+                    'initial_rgb_mae_255': float(image_error.mean()),
+                    'initial_rgb_max_error_255': float(image_error.max()),
+                    'initial_rgb_shape_dtype': [str(restored.shape), str(restored.dtype), str(saved.shape), str(saved.dtype)],
                     'terminal_success_agrees': bool(values[-1, 2] and values[-1, 3]) == success}
                 records.append(row)
+                atomic_json(args.output/f'records_{seed}.json', records)
                 atomic_json(args.output/'progress.json', {'seed': seed, 'completed': len(records)})
-                print(json.dumps({'seed': seed, 'episode': episode_id, 'category': row['category']}), flush=True)
-            assert all(r['initial_rgb_matches'] and r['terminal_success_agrees'] for r in records)
+                if not initial_match:
+                    from PIL import Image
+                    if not (args.output/f'initial_mismatch_{seed}.png').exists():
+                        Image.fromarray(np.concatenate([saved, restored], axis=1)).save(args.output/f'initial_mismatch_{seed}.png')
+                print(json.dumps({'seed': seed, 'episode': episode_id, 'category': row['category'],
+                                  'rgb_mae': row['initial_rgb_mae_255'],
+                                  'terminal_success_agrees': row['terminal_success_agrees']}), flush=True)
             target = args.output/f'phases_{seed}.npz'
             np.savez_compressed(target, phases=phases, execution_masks=masks)
             summaries[str(seed)] = {'records': records, 'trace_sha256': outcome['trace_sha256'],
@@ -65,13 +76,15 @@ def main():
             all_records.extend(records)
     totals = {key: sum(r['category'] == key for r in all_records) for key in FAILURE_NAMES}
     target = max(FAILURE_NAMES, key=lambda key: totals[key])
-    atomic_json(args.output/'summary.json', {'status': 'passed', 'source_run': REFERENCE_RUN,
+    passed = all(r['initial_rgb_matches'] and r['terminal_success_agrees'] for r in all_records)
+    atomic_json(args.output/'summary.json', {'status': 'passed' if passed else 'failed', 'source_run': REFERENCE_RUN,
         'seeds': summaries, 'failure_counts': totals, 'target_category': target, 'unique_starts': 30,
         'recordings': 60, 'new_rollouts': 0, 'training': False, 'test_evaluated': False,
         'method': 'Stored float64 states restored without stepping; grasp/contact stages are reconstructed proxies; native outcomes authoritative.',
         'selection': 'Highest failure count across the two declared frozen seeds; ties follow fixed failure-name order.',
         'task_definition_sha256': file_sha256(Path(inspect.getsourcefile(type(task))))})
     env.close()
+    if not passed: raise RuntimeError('Restoration verification failed; inspect saved per-record diagnostics')
 
 
 if __name__ == '__main__': main()
