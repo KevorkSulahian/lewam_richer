@@ -1,5 +1,29 @@
 # Implementation status
 
+**Completed recovery diagnosis and expert feasibility:** the failure audit passes
+all sixty starting-image and native-outcome checks. Of sixteen failed frozen
+recordings, nine never insert the frame, six fail to hang the tool, and one never
+grasps it. These are thirty familiar starts reused at two noise seeds.
+
+All **64 expert attempts** completed on eight training demonstrations. Initial
+hand-path tracking qualifies on **2/8**, versus a required four. The corrected
+object expert completes **4/8 disturbed attempts**, but only **1/8** also has a
+successful matched control and meets the full quality gate. The intermediate
+object version and its release-order bug are preserved. **No recovery-data
+collection, new fine-tuning or new learned-policy evaluation was launched.**
+The recovery-learning hypothesis remains untested; the automated expert is the
+current missing capability. No further ML job is queued, and frozen P is unchanged.
+
+See the [visual recovery report](RECOVERY_REPORT.md),
+[all 64 recorded expert attempts](http://127.0.0.1:4183/),
+[bounded scope and repairs](RECOVERY_RUN.md), and
+[artifact/shutdown receipt](evidence/modal/recovery-20261021-v1/recovery/artifact_verification.json).
+The exact 469-action replay and native Euler contact-cache proof repaired the
+offline audit without changing live scoring or thresholds. All raw traces, videos
+and failed checks are retained on the LeWAM Modal Volume. Resource proxy: **$0.732**,
+not an invoice; build/startup/storage/egress excluded. The test split remains
+untouched, and RLM resources are unchanged.
+
 **Completed coverage/duration study:** all three requested steps are complete. The
 label audit repaired a sampling cutoff that missed 97.0% of eligible sustained-success
 positives. The new selection retains 280 hanging and 233 sustained-success positives

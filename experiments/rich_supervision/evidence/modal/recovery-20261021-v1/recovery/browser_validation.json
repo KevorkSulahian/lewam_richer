@@ -1,0 +1,131 @@
+{
+  "binding": {
+    "expected": [
+      "1/8",
+      "0/8",
+      "3/8",
+      "2/8",
+      "0/8",
+      "1/8",
+      "2/8",
+      "4/8"
+    ],
+    "findingMatches": true,
+    "scores": [
+      "1/8",
+      "0/8",
+      "3/8",
+      "2/8",
+      "0/8",
+      "1/8",
+      "2/8",
+      "4/8"
+    ],
+    "sourceMatches": true
+  },
+  "checked_at": "2026-10-21T10:35:20.367Z",
+  "desktop": [
+    {
+      "mean": 159.32389322916666,
+      "range": 239
+    },
+    {
+      "mean": 159.31868489583334,
+      "range": 239
+    }
+  ],
+  "episodes": [
+    "episode_00001 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00003 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00004 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00005 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00007 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00008 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00010 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00011 \u00b7 same source starting state; control and disturbed attempts are labeled separately."
+  ],
+  "methods": [
+    {
+      "expected": "clips/expert/episode_00001_raw_control.mp4",
+      "label": "Recorded actions \u00b7 control",
+      "source": "clips/expert/episode_00001_raw_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert/episode_00001_raw_disturbed.mp4",
+      "label": "Recorded actions \u00b7 disturbed",
+      "source": "clips/expert/episode_00001_raw_disturbed.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert/episode_00001_tracking_control.mp4",
+      "label": "Hand-path tracking \u00b7 control",
+      "source": "clips/expert/episode_00001_tracking_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert/episode_00001_tracking_disturbed.mp4",
+      "label": "Hand-path tracking \u00b7 disturbed",
+      "source": "clips/expert/episode_00001_tracking_disturbed.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert_repair/episode_00001_object_control.mp4",
+      "label": "Object v1 \u00b7 guard bug \u00b7 control",
+      "source": "clips/expert_repair/episode_00001_object_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert_repair/episode_00001_object_disturbed.mp4",
+      "label": "Object v1 \u00b7 guard bug \u00b7 disturbed",
+      "source": "clips/expert_repair/episode_00001_object_disturbed.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert_release/episode_00001_object_control.mp4",
+      "label": "Object v2 \u00b7 release fix \u00b7 control",
+      "source": "clips/expert_release/episode_00001_object_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/expert_release/episode_00001_object_disturbed.mp4",
+      "label": "Object v2 \u00b7 release fix \u00b7 disturbed",
+      "source": "clips/expert_release/episode_00001_object_disturbed.mp4",
+      "width": 224
+    }
+  ],
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "mobileFrames": [
+    {
+      "mean": 159.1162109375,
+      "range": 238
+    },
+    {
+      "mean": 159.10872395833334,
+      "range": 238
+    }
+  ],
+  "playback": [
+    3.409168,
+    3.4079
+  ],
+  "range": {
+    "bytes": 100,
+    "status": 206
+  },
+  "rates": [
+    2,
+    2
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4183/"
+}

@@ -1,50 +1,48 @@
-# Recovery pilot — resumed
+# Recovery pilot — stopped at the failed expert gate
 
-The user explicitly resumed with "continue" after the recorded pause.
-The failure audit now passes all sixty starting-image and terminal-success
-checks. Nine of sixteen failed recordings never insert the frame; six fail to
-hang the tool and one never grasps it. Frame insertion is the fixed recovery target.
-The same thirty familiar starts are reused at two flow seeds. No new policy
-training/evaluation has started; expert feasibility is the next gated stage.
+The user resumed the pilot with "continue" after the earlier explicit pause.
+The bounded diagnosis and expert feasibility checks are complete. No recovery-data
+collection, new model training or new learned-policy evaluation started. No more
+ML work is queued; do not relaunch completed checks as unfinished work.
 
-## Saved work
+## Measured outcome
 
-- Scope and gates: `RECOVERY_RUN.md`.
-- Executable failure-audit code and three passing local contract tests committed
-  and pushed as `9941102f52f56d933a1a70fd8fcb89f521c63eee`.
-- Modal app `ap-d46hSMeaAt3ltxzs2TXLcT`, call
-  `fc-01M5DRWSK5S051MBV5YDF4JPV0`; its audit finished with a failed guard.
-  The three canonical tests passed. The audit reconstructed the first thirty
-  existing frozen recordings, then stopped at the combined initial-image /
-  terminal-success agreement assertion. Which part failed is not yet isolated.
-- Original command, log, source snapshot and failure receipt are preserved in
-  `evidence/modal/recovery-20261021-v1/`. The simulator child took 20.02 seconds.
-  These were offline reconstructions, not new scored policy rollouts.
-- Persistent files: Modal Volume `lewam-rich-supervision-storage`,
-  `/results/rich_supervision/modal/recovery-20261021-v1/recovery/`.
-- Study-only shutdown check: `evidence/modal/recovery-20261021-v1/shutdown_pause.json`.
+- Native-cache audit: 60/60 exact initial images and 60/60 terminal flags on thirty
+  familiar starts, reused at two noise seeds. Failures: frame insertion 9, hanging
+  6, tool grasp 1. No historical score was changed.
+- All 64 expert attempts are retained on eight training demonstrations. Raw action
+  control/disturbed: 1/8 and 0/8. Hand tracking: 3/8 and 2/8, with two eligible
+  paired recoveries. Object v1: 0/8 and 1/8, with zero eligible pairs. Object v2
+  after release repair: 2/8 and 4/8, but only one eligible paired recovery.
+- The predeclared gate needs four distinct training demonstrations with successful
+  matching controls, >=5mm actual disturbance, bounded finite actions, no success
+  during intervention, and three consecutive live task-success flags. No version
+  passed; no threshold was lowered or cross-version successes pooled.
+- Latest canonical expert tests: eight passed without skips. Local suite: 96 passed,
+  six optional dependency modules skipped (Torch/SciPy unavailable locally).
+- Exact initial failure evidence, float-sensitive stored replay, contact-cache proof,
+  release-order repair, rejected CLI argument and browser-harness repair remain
+  preserved. None is a scored learned-model retry.
 
-## Current result and next stage
+## Resume guidance
 
-The first full stored-action replay reproduced all 469 states exactly. A normal
-forward refresh changed terminal success without changing packed coordinates.
-The second stored stream diverged by 1.11e-16 at step zero and is retained as a
-failed diagnostic, not a new score. A separate proof recovered the original native
-Euler contact cache with maximum geometry error 4.44e-16, identical contact pairs,
-exactly unchanged packed state and both original terminal flags. `audit_v3` then
-reconstructed every active state and passed **60/60 exact initial images and
-60/60 terminal-success flags**. No threshold or historical evaluator was changed.
-See `recovery/cache_proof/summary.json` and `recovery/audit_v3/summary.json`.
+A new verified source of corrective actions is required before conditional fitting.
+This may be a stronger recovery controller or expert/human corrections; no such
+capability is assumed available. These negative generator checks do not establish
+that learning from good recovery examples would fail. The original P source already
+saw the demonstration pool, and these are disturbed demonstration continuations,
+not actual learner-visited failures or an unseen-generalization result.
 
-Expert feasibility now uses eight fixed training demonstrations, four cases each:
-raw control, disturbed raw, tracking control, disturbed tracking. It requires at
-least four distinct corrected demonstrations with successful matched controls,
-at least 5mm executed disturbance and three consecutive native successes. Its
-math/coordinate-frame tests must pass on the canonical runtime before execution.
-The expert is privileged and training-only. These are local disturbances of
-training demonstrations, not actual learner failures. No fitting or recovery-set
-collection may start before this gate passes. Preserve all attempts and controls.
+Read `RECOVERY_REPORT.md`, `RECOVERY_RUN.md` and the actual `comparison.json` before
+proposing further work. The original frozen checkpoint and all earlier results are
+unchanged. The sealed test and final four-arm study remain untouched.
 
-Latest execution metadata and study-only shutdown receipts live under this run's
-evidence directory. The old pause shutdown receipt refers only to the earlier
-stopped app, not subsequently resumed work. RLM resources remain unchanged.
+## Durable evidence
+
+Git: `evidence/modal/recovery-20261021-v1/`, including executed source snapshots.
+Raw traces/videos: Modal Volume `lewam-rich-supervision-storage`,
+`/results/rich_supervision/modal/recovery-20261021-v1/recovery/`.
+Final report/viewer archive and shutdown are recorded in
+`recovery/artifact_verification.json` and `recovery/shutdown.json` when verified.
+The old `shutdown_pause.json` refers only to the earlier pause. RLM resources and
+budget ledgers remain unchanged.

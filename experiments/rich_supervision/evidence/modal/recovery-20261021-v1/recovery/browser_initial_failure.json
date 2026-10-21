@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "scope": "Browser verification harness screenshot step",
+  "error": "No painted frame at mobile capture",
+  "cause": "Harness requested the same paused-video timestamp as the preceding desktop capture; no new frame callback fired",
+  "repair": "Alternate timestamp on each capture; actual source, navigation, playback and seeking checks had completed. No product/recording or ML result changed."
+}
