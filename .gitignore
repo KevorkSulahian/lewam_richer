@@ -50,3 +50,8 @@ experiments/rich_supervision/evidence/modal/coverage-duration-*/coverage_duratio
 # Full repeated-pass identities/gradient streams stay on the dedicated Volume.
 experiments/rich_supervision/evidence/modal/recovery-location-*/recovery_location/prepared/row_identities.json
 experiments/rich_supervision/evidence/modal/recovery-location-*/recovery_location/*/gradients.json
+
+# Full new-study streams stay outside Git on the project Volume.
+experiments/rich_supervision/evidence/modal/preserve-expand-*/fits/*/gradients.json
+experiments/rich_supervision/evidence/modal/preserve-expand-*/prepared/row_identities.json
+experiments/rich_supervision/evidence/modal/preserve-expand-*/sources/*/*_noise.json

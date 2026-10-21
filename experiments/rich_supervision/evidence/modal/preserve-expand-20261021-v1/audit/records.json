@@ -1,0 +1,1351 @@
+[
+  {
+    "common_steps": 478,
+    "direction": "lost",
+    "episode_id": "episode_00000",
+    "first_eef_separation_over_1cm": 73,
+    "first_five_step_raw_action_rms_over_005": 70,
+    "index": 0,
+    "maximum_eef_separation_m": 0.4657194731125797,
+    "maximum_raw_action_rms": 0.8900172710418701,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 75,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1450196,
+          "sha256": "66fd03f9691c1469a8a02d142ec514ac34b5f70e1a74a7f4bec32c1058f944a2"
+        },
+        "steps": 1360,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 304,
+          "frame_grasp": 70,
+          "tool_grasp": 357,
+          "tool_hanging": 477
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 990791,
+          "sha256": "f70978e1ca74f9fb3e88e8026c4134c04e345610a456216f22aa55e0b1e1105c"
+        },
+        "steps": 478,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 528,
+    "direction": "lost",
+    "episode_id": "episode_00034",
+    "first_eef_separation_over_1cm": 72,
+    "first_five_step_raw_action_rms_over_005": 63,
+    "index": 4,
+    "maximum_eef_separation_m": 0.2844472316415081,
+    "maximum_raw_action_rms": 0.987622857093811,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 61,
+          "tool_grasp": 1099,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1507565,
+          "sha256": "3a959e8636712f1ca3bf42e22d99327899e962fcea6ce13aaea4b0c71a115db3"
+        },
+        "steps": 1146,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 346,
+          "frame_grasp": 61,
+          "tool_grasp": 403,
+          "tool_hanging": 527
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 911221,
+          "sha256": "eab81539fff88a44b70ba19eef46791ea4db3f0e60f1be4e3f7a6ca91517fedf"
+        },
+        "steps": 528,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 469,
+    "direction": "lost",
+    "episode_id": "episode_00052",
+    "first_eef_separation_over_1cm": 61,
+    "first_five_step_raw_action_rms_over_005": 59,
+    "index": 7,
+    "maximum_eef_separation_m": 0.2637633157436968,
+    "maximum_raw_action_rms": 0.966570258140564,
+    "pair": {
+      "combined": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 229,
+          "frame_grasp": 59,
+          "tool_grasp": 281,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1276212,
+          "sha256": "45f1f63095d811dfdbc64b4a76ed44d96d116021b197a1e968c11e80c081d089"
+        },
+        "steps": 1152,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 201,
+          "frame_grasp": 62,
+          "tool_grasp": 258,
+          "tool_hanging": 468
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 882194,
+          "sha256": "ffa04bded183477961358b26e5ea5d3b07b28fbf32ed0c9b3bddf8ea79d0cffb"
+        },
+        "steps": 469,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 414,
+    "direction": "lost",
+    "episode_id": "episode_00061",
+    "first_eef_separation_over_1cm": 13,
+    "first_five_step_raw_action_rms_over_005": 71,
+    "index": 8,
+    "maximum_eef_separation_m": 0.20404973719991815,
+    "maximum_raw_action_rms": 0.8774551153182983,
+    "pair": {
+      "combined": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 255,
+          "frame_grasp": 73,
+          "tool_grasp": 319,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1156247,
+          "sha256": "25d9b2ca6007d75332aad66bfc59f393b95c230f376fd29229e77b50101d21a7"
+        },
+        "steps": 1080,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 247,
+          "frame_grasp": 70,
+          "tool_grasp": 307,
+          "tool_hanging": 413
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 813514,
+          "sha256": "717766fb097ea7b46f3317c9012bf41b0146231ab4736a405b0111074d962527"
+        },
+        "steps": 414,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 633,
+    "direction": "gained",
+    "episode_id": "episode_00063",
+    "first_eef_separation_over_1cm": 11,
+    "first_five_step_raw_action_rms_over_005": 171,
+    "index": 9,
+    "maximum_eef_separation_m": 0.41158034895393986,
+    "maximum_raw_action_rms": 0.8860020041465759,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 451,
+          "frame_grasp": 61,
+          "tool_grasp": 510,
+          "tool_hanging": 632
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 1000484,
+          "sha256": "182ee4e72d6934c30d2f5eb6dfde7855bacbb5699bd30d276cb578bac6320c9a"
+        },
+        "steps": 633,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 61,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1001107,
+          "sha256": "904fe6cb343c3227e616faef187384da157b1ca4f0ccb0153243cf038c4ba8aa"
+        },
+        "steps": 988,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 490,
+    "direction": "lost",
+    "episode_id": "episode_00073",
+    "first_eef_separation_over_1cm": 62,
+    "first_five_step_raw_action_rms_over_005": 60,
+    "index": 12,
+    "maximum_eef_separation_m": 0.3788041348875819,
+    "maximum_raw_action_rms": 0.9447965621948242,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 59,
+          "tool_grasp": 487,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1048423,
+          "sha256": "d086e96311c18a52f188dbd1c3e5c48cc9ff5d1808bf0905dbb0817561e56593"
+        },
+        "steps": 862,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 255,
+          "frame_grasp": 59,
+          "tool_grasp": 314,
+          "tool_hanging": 489
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 844464,
+          "sha256": "1a842582af1a9ce9152cdf5399ca629a78f73870c9289876dabb8e3bb6e6f73b"
+        },
+        "steps": 490,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 585,
+    "direction": "lost",
+    "episode_id": "episode_00118",
+    "first_eef_separation_over_1cm": 72,
+    "first_five_step_raw_action_rms_over_005": 66,
+    "index": 17,
+    "maximum_eef_separation_m": 0.43748961016608495,
+    "maximum_raw_action_rms": 0.892532467842102,
+    "pair": {
+      "combined": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 198,
+          "frame_grasp": 71,
+          "tool_grasp": 295,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1006376,
+          "sha256": "3be08905aee6f26169cc2128e744313f2b55634b03d5c816da9e445f2c2609ee"
+        },
+        "steps": 806,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 447,
+          "frame_grasp": 68,
+          "tool_grasp": 503,
+          "tool_hanging": 584
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 837414,
+          "sha256": "461a06da1bcf8782d9185cd924fe9d5986df465caf28c10d6e35fc7535544755"
+        },
+        "steps": 585,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 377,
+    "direction": "gained",
+    "episode_id": "episode_00128",
+    "first_eef_separation_over_1cm": 211,
+    "first_five_step_raw_action_rms_over_005": 215,
+    "index": 19,
+    "maximum_eef_separation_m": 0.12574907182921818,
+    "maximum_raw_action_rms": 0.8654723763465881,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 214,
+          "frame_grasp": 58,
+          "tool_grasp": 268,
+          "tool_hanging": 376
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 890771,
+          "sha256": "826e5c55abf20de191ad710e180966d908c797aa9edb21d1698bedc645d1b41d"
+        },
+        "steps": 377,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 217,
+          "frame_grasp": 58,
+          "tool_grasp": 270,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1254473,
+          "sha256": "1bc792ca5f318c49c78194cf3baa5199ff5bac0dd2d31b73e72a529fa767263f"
+        },
+        "steps": 1132,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 497,
+    "direction": "gained",
+    "episode_id": "episode_00132",
+    "first_eef_separation_over_1cm": 59,
+    "first_five_step_raw_action_rms_over_005": 263,
+    "index": 20,
+    "maximum_eef_separation_m": 0.4177088634667036,
+    "maximum_raw_action_rms": 0.8673281073570251,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 303,
+          "frame_grasp": 55,
+          "tool_grasp": 369,
+          "tool_hanging": 496
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 871249,
+          "sha256": "cf6a6c9e9bc9f9657659ab35e5d66d23b90f9b1408cf889a6b830036292e0146"
+        },
+        "steps": 497,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 55,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 892126,
+          "sha256": "6d8a5704a16fef3a59976833e27c582be55bf0ab6791ea78106b4728f887fce7"
+        },
+        "steps": 860,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 418,
+    "direction": "gained",
+    "episode_id": "episode_00155",
+    "first_eef_separation_over_1cm": 58,
+    "first_five_step_raw_action_rms_over_005": 55,
+    "index": 23,
+    "maximum_eef_separation_m": 0.4009222075316175,
+    "maximum_raw_action_rms": 0.9262380003929138,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 194,
+          "frame_grasp": 54,
+          "tool_grasp": 232,
+          "tool_hanging": 417
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 839011,
+          "sha256": "54eebcea76a177ef5fa3e0090cb83a0f66dfbfb7b0a011add4110a283f4df578"
+        },
+        "steps": 418,
+        "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 55,
+          "tool_grasp": 334,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 985177,
+          "sha256": "a0b20d59e2d19ec7e93fd7a413b3db6b3c4d620d58c3c70f2cbe1c9885af30cb"
+        },
+        "steps": 942,
+        "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 70007
+  },
+  {
+    "common_steps": 376,
+    "direction": "lost",
+    "episode_id": "episode_00033",
+    "first_eef_separation_over_1cm": 57,
+    "first_five_step_raw_action_rms_over_005": 53,
+    "index": 3,
+    "maximum_eef_separation_m": 0.408169561542579,
+    "maximum_raw_action_rms": 1.0815194845199585,
+    "pair": {
+      "combined": {
+        "category": "assembly_lost",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 305,
+          "frame_grasp": 50,
+          "tool_grasp": 354,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 938427,
+          "sha256": "13190b3c54a393d82012d700fe8c20f4a2753f697f3bef32825f06dfc9a7a18b"
+        },
+        "steps": 794,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 207,
+          "frame_grasp": 51,
+          "tool_grasp": 265,
+          "tool_hanging": 375
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 779664,
+          "sha256": "9bb6dc77224bc7fc85b33d235a9102abef0c782e454ab7fb7fe821b451351136"
+        },
+        "steps": 376,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 476,
+    "direction": "lost",
+    "episode_id": "episode_00042",
+    "first_eef_separation_over_1cm": 68,
+    "first_five_step_raw_action_rms_over_005": 65,
+    "index": 6,
+    "maximum_eef_separation_m": 0.40257879971904326,
+    "maximum_raw_action_rms": 0.8806495070457458,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 62,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1343311,
+          "sha256": "144902cc9f44b33ebef8c036619ec7b20f763240388336d0af3ffe4bb21cb64c"
+        },
+        "steps": 1158,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 263,
+          "frame_grasp": 62,
+          "tool_grasp": 349,
+          "tool_hanging": 475
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 926955,
+          "sha256": "d396ec6648972288513beb784337985711d96675208366102448da0f95dbfb79"
+        },
+        "steps": 476,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 356,
+    "direction": "lost",
+    "episode_id": "episode_00052",
+    "first_eef_separation_over_1cm": 65,
+    "first_five_step_raw_action_rms_over_005": 132,
+    "index": 7,
+    "maximum_eef_separation_m": 0.41961732330148754,
+    "maximum_raw_action_rms": 0.8989287614822388,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 54,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1500585,
+          "sha256": "00ed6387a229834864a68472c43562f36336f4637598ac11ab9c00e5a1ed121c"
+        },
+        "steps": 1152,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 170,
+          "frame_grasp": 54,
+          "tool_grasp": 227,
+          "tool_hanging": 355
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 840635,
+          "sha256": "02fa04d793fdc2c4f58c57231bfb8a4c0bf493e272d41270117a6582075744df"
+        },
+        "steps": 356,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 471,
+    "direction": "gained",
+    "episode_id": "episode_00065",
+    "first_eef_separation_over_1cm": 89,
+    "first_five_step_raw_action_rms_over_005": 85,
+    "index": 10,
+    "maximum_eef_separation_m": 0.4203357261759241,
+    "maximum_raw_action_rms": 0.897201418876648,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 293,
+          "frame_grasp": 68,
+          "tool_grasp": 353,
+          "tool_hanging": 470
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 810629,
+          "sha256": "5f99576614e0b327ea94d6fc2b5c0ef95d12e5e26e1e6798e2b6b162bd9631f6"
+        },
+        "steps": 471,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "never_tool_grasp",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 757,
+          "frame_grasp": 67,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 888992,
+          "sha256": "1221958f499b95a0d443638bfcd7e9f1c86360392787f3d773b260d7ea18cd14"
+        },
+        "steps": 796,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 407,
+    "direction": "lost",
+    "episode_id": "episode_00098",
+    "first_eef_separation_over_1cm": 20,
+    "first_five_step_raw_action_rms_over_005": 55,
+    "index": 14,
+    "maximum_eef_separation_m": 0.4221028090189699,
+    "maximum_raw_action_rms": 0.8656994104385376,
+    "pair": {
+      "combined": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 53,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 847571,
+          "sha256": "bebccedf562199502a0ae80625fb07e11350b0f10f66b43b3a63ad304b17340a"
+        },
+        "steps": 786,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 237,
+          "frame_grasp": 56,
+          "tool_grasp": 297,
+          "tool_hanging": 406
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 783800,
+          "sha256": "9dc2c5252ab5f688f6d98c2c1652540c34f6434a55225d14f512302dd491d61d"
+        },
+        "steps": 407,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 436,
+    "direction": "gained",
+    "episode_id": "episode_00112",
+    "first_eef_separation_over_1cm": 82,
+    "first_five_step_raw_action_rms_over_005": 141,
+    "index": 16,
+    "maximum_eef_separation_m": 0.2539439941067734,
+    "maximum_raw_action_rms": 0.932723343372345,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 208,
+          "frame_grasp": 51,
+          "tool_grasp": 276,
+          "tool_hanging": 435
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 833949,
+          "sha256": "6a63a4d7c59df8feb54519b51341e64fce5588ddb03d0e9962f2f6af62b430a9"
+        },
+        "steps": 436,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 243,
+          "frame_grasp": 51,
+          "tool_grasp": 250,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1083330,
+          "sha256": "8093ade321bff35d403a16b537f50506d6684f0f52af4f613b6882f7a0c0e826"
+        },
+        "steps": 970,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 446,
+    "direction": "gained",
+    "episode_id": "episode_00159",
+    "first_eef_separation_over_1cm": 71,
+    "first_five_step_raw_action_rms_over_005": 66,
+    "index": 25,
+    "maximum_eef_separation_m": 0.4166079454822183,
+    "maximum_raw_action_rms": 0.811790943145752,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 249,
+          "frame_grasp": 71,
+          "tool_grasp": 342,
+          "tool_hanging": 445
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 843684,
+          "sha256": "326b3088ebc3dda5d741521136a6b9273901dcaa2b76f56254a49c71f4934094"
+        },
+        "steps": 446,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "frame_not_inserted",
+        "ever": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": false,
+          "frame_grasp": true,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": null,
+          "frame_grasp": 65,
+          "tool_grasp": null,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 953217,
+          "sha256": "ed7886ac5189119e5673de3703729e7e598f3cfe1f30bf84a9d4a9870715bb78"
+        },
+        "steps": 928,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 861,
+    "direction": "gained",
+    "episode_id": "episode_00160",
+    "first_eef_separation_over_1cm": 14,
+    "first_five_step_raw_action_rms_over_005": 48,
+    "index": 26,
+    "maximum_eef_separation_m": 0.37167750369851893,
+    "maximum_raw_action_rms": 1.170354962348938,
+    "pair": {
+      "combined": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 642,
+          "frame_grasp": 45,
+          "tool_grasp": 766,
+          "tool_hanging": 860
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 956635,
+          "sha256": "0628e4e2a4f3b8ce6c898e3d6a9ca6619abe0897624303070bdf4949017e7629"
+        },
+        "steps": 861,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 793,
+          "frame_grasp": 44,
+          "tool_grasp": 808,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 961421,
+          "sha256": "46acd9403fbecfdfdaf7fa59ecd1e98a005d1dd0af6e86c6f54c7bc06f73b3a7"
+        },
+        "steps": 894,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  },
+  {
+    "common_steps": 400,
+    "direction": "lost",
+    "episode_id": "episode_00193",
+    "first_eef_separation_over_1cm": 204,
+    "first_five_step_raw_action_rms_over_005": 211,
+    "index": 29,
+    "maximum_eef_separation_m": 0.24311353213338346,
+    "maximum_raw_action_rms": 0.8998748064041138,
+    "pair": {
+      "combined": {
+        "category": "hanging_incomplete",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": false
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": false
+        },
+        "first": {
+          "assembled": 267,
+          "frame_grasp": 56,
+          "tool_grasp": 319,
+          "tool_hanging": null
+        },
+        "native_success": false,
+        "native_video": {
+          "bytes": 1144255,
+          "sha256": "3d17de5b23d675c93946290d9083c23bd3c1d1a48353b7dc59f5c9fd5d0a180b"
+        },
+        "steps": 994,
+        "trace_sha256": "38bdda28a22c605e66d79a19e9fd01381d10f3785d036cb8dc549190bbcb0406",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_170007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+      },
+      "frozen": {
+        "category": "success",
+        "ever": {
+          "assembled": true,
+          "frame_grasp": true,
+          "tool_grasp": true,
+          "tool_hanging": true
+        },
+        "final": {
+          "assembled": true,
+          "frame_grasp": false,
+          "tool_grasp": false,
+          "tool_hanging": true
+        },
+        "first": {
+          "assembled": 242,
+          "frame_grasp": 56,
+          "tool_grasp": 308,
+          "tool_hanging": 399
+        },
+        "native_success": true,
+        "native_video": {
+          "bytes": 815685,
+          "sha256": "1fa55295560dc5fe05e0cfecce10c7744192fbfff16b160f6d97f5d3f027064b"
+        },
+        "steps": 400,
+        "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174",
+        "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_170007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+      }
+    },
+    "seed": 170007
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "contact_sheets": {
+    "gained": {
+      "case": {
+        "common_steps": 633,
+        "direction": "gained",
+        "episode_id": "episode_00063",
+        "first_eef_separation_over_1cm": 11,
+        "first_five_step_raw_action_rms_over_005": 171,
+        "index": 9,
+        "maximum_eef_separation_m": 0.41158034895393986,
+        "maximum_raw_action_rms": 0.8860020041465759,
+        "pair": {
+          "combined": {
+            "category": "success",
+            "ever": {
+              "assembled": true,
+              "frame_grasp": true,
+              "tool_grasp": true,
+              "tool_hanging": true
+            },
+            "final": {
+              "assembled": true,
+              "frame_grasp": false,
+              "tool_grasp": false,
+              "tool_hanging": true
+            },
+            "first": {
+              "assembled": 451,
+              "frame_grasp": 61,
+              "tool_grasp": 510,
+              "tool_hanging": 632
+            },
+            "native_success": true,
+            "native_video": {
+              "bytes": 1000484,
+              "sha256": "182ee4e72d6934c30d2f5eb6dfde7855bacbb5699bd30d276cb578bac6320c9a"
+            },
+            "steps": 633,
+            "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+            "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+          },
+          "frozen": {
+            "category": "frame_not_inserted",
+            "ever": {
+              "assembled": false,
+              "frame_grasp": true,
+              "tool_grasp": false,
+              "tool_hanging": false
+            },
+            "final": {
+              "assembled": false,
+              "frame_grasp": true,
+              "tool_grasp": false,
+              "tool_hanging": false
+            },
+            "first": {
+              "assembled": null,
+              "frame_grasp": 61,
+              "tool_grasp": null,
+              "tool_hanging": null
+            },
+            "native_success": false,
+            "native_video": {
+              "bytes": 1001107,
+              "sha256": "904fe6cb343c3227e616faef187384da157b1ca4f0ccb0153243cf038c4ba8aa"
+            },
+            "steps": 988,
+            "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+            "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+          }
+        },
+        "seed": 70007
+      },
+      "file": "preservation_audit_gained.png",
+      "frame_indices": [
+        0,
+        11,
+        632
+      ],
+      "sha256": "03a2e7b8ada0225970a3b48bc30a24c601be16d7880191cdf9edb0a9bb039330"
+    },
+    "lost": {
+      "case": {
+        "common_steps": 478,
+        "direction": "lost",
+        "episode_id": "episode_00000",
+        "first_eef_separation_over_1cm": 73,
+        "first_five_step_raw_action_rms_over_005": 70,
+        "index": 0,
+        "maximum_eef_separation_m": 0.4657194731125797,
+        "maximum_raw_action_rms": 0.8900172710418701,
+        "pair": {
+          "combined": {
+            "category": "frame_not_inserted",
+            "ever": {
+              "assembled": false,
+              "frame_grasp": true,
+              "tool_grasp": false,
+              "tool_hanging": false
+            },
+            "final": {
+              "assembled": false,
+              "frame_grasp": false,
+              "tool_grasp": false,
+              "tool_hanging": false
+            },
+            "first": {
+              "assembled": null,
+              "frame_grasp": 75,
+              "tool_grasp": null,
+              "tool_hanging": null
+            },
+            "native_success": false,
+            "native_video": {
+              "bytes": 1450196,
+              "sha256": "66fd03f9691c1469a8a02d142ec514ac34b5f70e1a74a7f4bec32c1058f944a2"
+            },
+            "steps": 1360,
+            "trace_sha256": "b6ed87072f9d2b0d92e3fe8ad54cd11ff3bfb8cc07aafaccce4289a493d24bd5",
+            "video_dir": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/evaluations/combined_70007/native_output/eval/lewam_policy/recovery_location_combined_recovery-location-fullpass-20261021-v2"
+          },
+          "frozen": {
+            "category": "success",
+            "ever": {
+              "assembled": true,
+              "frame_grasp": true,
+              "tool_grasp": true,
+              "tool_hanging": true
+            },
+            "final": {
+              "assembled": true,
+              "frame_grasp": false,
+              "tool_grasp": false,
+              "tool_hanging": true
+            },
+            "first": {
+              "assembled": 304,
+              "frame_grasp": 70,
+              "tool_grasp": 357,
+              "tool_hanging": 477
+            },
+            "native_success": true,
+            "native_video": {
+              "bytes": 990791,
+              "sha256": "f70978e1ca74f9fb3e88e8026c4134c04e345610a456216f22aa55e0b1e1105c"
+            },
+            "steps": 478,
+            "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165",
+            "video_dir": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/evaluations/frozen_70007/native_output/eval/lewam_policy/stage_frozen_staged-dense-seed7-20261020-v1"
+          }
+        },
+        "seed": 70007
+      },
+      "file": "preservation_audit_lost.png",
+      "frame_indices": [
+        0,
+        73,
+        477
+      ],
+      "sha256": "2340213035cdeb3442d5cc1fd58ce63d58d3c2152b21c6290ab053d5b2009463"
+    }
+  },
+  "figure_sha256": "62b243c034f6f5e941e436ca46400cc9cd65717710da84a356855c323c777255",
+  "renderer_sha256": "36df3e3303f227d5da1af271fa76f92a5ac3876c41a14292e18299e2cb344ae0",
+  "report_sha256": "03130c1a127f9352dfd380144aa822ae07f873b25f04032d0f658ffaafcd85c6",
+  "source_summary_sha256": "711823e610c2dfbe73cd72e3dfff4c61cde49c24bb125a1289c20673cfd3e669",
+  "status": "passed"
+}

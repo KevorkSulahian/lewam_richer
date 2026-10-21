@@ -61,3 +61,26 @@ def canonical_fit_label(regime,arm,seed):
 
 def fit_labels():
     return [canonical_fit_label('preserve',a,7) for a in ARMS]+[canonical_fit_label('expanded',a,s) for s in FIT_SEEDS for a in ARMS]
+
+
+def pipeline_stages():
+    rows=[]
+    def add(label,kind,limit,**fields):rows.append(dict(label=label,kind=kind,limit_seconds=limit,**fields))
+    def pair(regime,seed):
+        for arm in ARMS:add(canonical_fit_label(regime,arm,seed),'fit',1700,regime=regime,arm=arm,seed=seed)
+        add(f'verify_{regime}_s{seed}','weights',480,regime=regime,seed=seed)
+        for arm in ARMS:
+            for noise in FLOW_SEEDS:add(f'{canonical_fit_label(regime,arm,seed)}_n{noise}','evaluation',1140,fit_label=canonical_fit_label(regime,arm,seed),flow_seed=noise)
+    pair('preserve',7)
+    for shard in (0,1):add(f'collect_{shard}','collection',2260,shard=shard)
+    add('verify_sources','sources',480)
+    add('prepare_expanded','preparation',1380)
+    for seed in FIT_SEEDS:pair('expanded',seed)
+    return rows
+
+
+def reserved_resource_proxy():
+    gpu=sum(r['limit_seconds']+90 for r in pipeline_stages() if r['kind'] not in ('weights','sources'))
+    cpu=sum(r['limit_seconds']+90 for r in pipeline_stages() if r['kind'] in ('weights','sources'))
+    return dict(gpu_stage_seconds=gpu,resource_proxy_usd_not_invoice=(gpu+2400)*.00085992+cpu*(4*.0000131+8*.00000222)+43200*(.0000131+2*.00000222),
+        exclusions='Build/startup/storage/egress; retained proxy, not current-price invoice')

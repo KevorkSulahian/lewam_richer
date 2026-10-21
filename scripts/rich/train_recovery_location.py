@@ -207,7 +207,7 @@ def preparation(storage,out):
         warm_head_state_sha256=state_hash(head.state_dict()),test_labels_generated=False,source_sha256=file_sha256(Path(__file__))))
 
 
-def fitting(storage,prepared,out,arm):
+def fitting(storage,prepared,out,arm,*,run_id=RUN_ID,fit_seed=7,anchor_weight=1.,expected_preparation_run_id=None,policy_name=None):
     import torch
     import torch.nn.functional as F
     from lewam.eval.loaders import load_lewam
@@ -215,7 +215,7 @@ def fitting(storage,prepared,out,arm):
     from lewam.rich_supervision.transforms import stable_seed
     from lewam.rich_supervision.staged import add_auxiliary_gradients
     tick=time.monotonic();out.mkdir(parents=True,exist_ok=False)
-    prep=json.loads((prepared/'summary.json').read_text());assert prep['status']=='passed' and prep['run_id']==RUN_ID
+    prep=json.loads((prepared/'summary.json').read_text());assert prep['status']=='passed' and prep['run_id']==(expected_preparation_run_id or run_id)
     for name,digest in prep['files'].items():assert file_sha256(prepared/name)==digest
     # Frozen prefix is kept on CPU; only selected minibatches occupy GPU memory.
     prefix=np.load(prepared/'frozen_trunk.npy',mmap_mode='r');teacher_features=torch.from_numpy(np.load(prepared/'teacher_features.npy')).cuda()
@@ -261,14 +261,14 @@ def fitting(storage,prepared,out,arm):
     atomic_json(out/'history.json',history);exposures=np.zeros(len(windows['current']),np.int16);gradients=[];orders=[];step=0
     initial_buffers={n:b.detach().cpu().clone() for n,b in model.named_buffers()};nonzero_aux=0;pass_checkpoints=[]
     for epoch in range(PASSES):
-        order=pass_order(len(exposures),epoch);orders.append(hashlib.sha256(order.astype('<i8').tobytes()).hexdigest());loss_sum=0.
+        order=pass_order(len(exposures),epoch,seed=fit_seed);orders.append(hashlib.sha256(order.astype('<i8').tobytes()).hexdigest());loss_sum=0.
         for start in range(0,len(order),BATCH_SIZE):
             selected=order[start:start+BATCH_SIZE];model.train();model.encoder.eval();head.train();optimizer.zero_grad(set_to_none=True);head_optimizer.zero_grad(set_to_none=True)
             z,tz,pad,act,valid,label=batch_at(windows,selected);count=len(z)
-            with rng_scope(stable_seed(7,step,'fullpass-flow'),'cuda'):base,_=model.loss(z,pad,act,valid,z.new_zeros((count,1,192)),z.new_zeros((count,1)))
-            with rng_scope(stable_seed(7,step,'fullpass-anchor'),'cuda'):anchor=location_anchor(model,teacher,z,tz,pad,act,valid)
+            with rng_scope(stable_seed(fit_seed,step,'fullpass-flow'),'cuda'):base,_=model.loss(z,pad,act,valid,z.new_zeros((count,1,192)),z.new_zeros((count,1)))
+            with rng_scope(stable_seed(fit_seed,step,'fullpass-anchor'),'cuda'):anchor=location_anchor(model,teacher,z,tz,pad,act,valid)
             aux=F.smooth_l1_loss(head(z[:,-1] if arm=='combined' else z[:,-1].detach()),label)
-            loss=base+anchor;loss.backward(retain_graph=arm=='combined')
+            loss=base+anchor_weight*anchor;loss.backward(retain_graph=arm=='combined')
             if arm=='combined':
                 caps=add_auxiliary_gradients(aux,model.encoder.named_parameters(),head.parameters(),cap=.1)
                 if caps['weight']>0 and caps['encoder']['auxiliary_norm']>0:nonzero_aux+=1
@@ -294,12 +294,12 @@ def fitting(storage,prepared,out,arm):
         pass_checkpoints.append(dict(completed_passes=epoch+1,path=f'resume_pass{epoch+1}.pt',sha256=file_sha256(out/f'resume_pass{epoch+1}.pt'),model_sha256=file_sha256(out/f'model_pass{epoch+1}.pt') if epoch+1 in (1,5,10) else None))
         atomic_json(out/'pass_checkpoints.json',pass_checkpoints)
         print(json.dumps(dict(arm=arm,**metrics)),flush=True)
-    assert step==9160 and (arm!='combined' or nonzero_aux==step)
+    assert step==((len(exposures)+BATCH_SIZE-1)//BATCH_SIZE)*PASSES and (arm!='combined' or nonzero_aux==step)
     final={n:p.detach().cpu() for n,p in model.state_dict().items()}
     assert all(torch.equal(v,final[n]) for n,v in initial.items() if not trainable(n))
     assert any(not torch.equal(v,final[n]) for n,v in initial.items() if n.startswith('encoder.trunk.7.'))
     assert any(not torch.equal(v,final[n]) for n,v in initial.items() if not n.startswith('encoder.'))
-    policy=f'recovery_location_{arm}_{RUN_ID}';checkpoint=storage/'checkpoints'/policy;checkpoint.mkdir(exist_ok=False)
+    policy=policy_name or f'recovery_location_{arm}_{run_id}';checkpoint=storage/'checkpoints'/policy;checkpoint.mkdir(exist_ok=False)
     atomic_torch_save(final,checkpoint/'lewam_best.pt');atomic_torch_save(head.state_dict(),checkpoint/'location_head.pt')
     (checkpoint/'lewam_config.json').write_bytes((storage/'checkpoints'/SOURCE_POLICY/'lewam_config.json').read_bytes())
     atomic_json(checkpoint/'ft_run.json',dict(protocol='FT_from_P',arm=arm,fit_partition='train',split_sha256=prep['split_sha256'],initial_checkpoint_sha256=SOURCE_SHA256,
@@ -308,7 +308,7 @@ def fitting(storage,prepared,out,arm):
     episode_counts={e['identity']:dict(partition=e['partition'],action_rows=e['frame_count']-1,presentations=(e['frame_count']-1)*PASSES) for e in episodes if e['partition']!='validation'}
     atomic_json(out/'coverage.json',dict(**check_coverage(exposures,PASSES),episodes=episode_counts,order_hashes=orders))
     np.save(out/'exposures.npy',exposures)
-    entry=dict(status='passed',run_id=RUN_ID,arm=arm,policy=policy,sha256=file_sha256(checkpoint/'lewam_best.pt'),config_sha256=file_sha256(checkpoint/'lewam_config.json'),
+    entry=dict(status='passed',run_id=run_id,fit_seed=fit_seed,anchor_weight=anchor_weight,arm=arm,policy=policy,sha256=file_sha256(checkpoint/'lewam_best.pt'),config_sha256=file_sha256(checkpoint/'lewam_config.json'),
         initial_checkpoint_sha256=SOURCE_SHA256,initial_head_state_sha256=head_initial_hash,updates=step,passes=PASSES,nonzero_auxiliary_policy_updates=nonzero_aux,
         coverage=check_coverage(exposures,PASSES),trainable_names=names,order_hashes=orders,seconds=time.monotonic()-tick,
         preparation_summary_sha256=file_sha256(prepared/'summary.json'),source_sha256=file_sha256(Path(__file__)),test_evaluated=False)

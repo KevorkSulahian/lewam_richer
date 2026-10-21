@@ -27,3 +27,26 @@ def test_changed_cases_do_not_count_unchanged_or_pool_episode_identities():
         o[f'frozen_{seed}']=dict(episode_ids=['a','b','c'],episode_successes=[True,False,True])
         o[f'combined_{seed}']=dict(episode_ids=['a','b','c'],episode_successes=[False,True,True])
     rows=changed_cases(o);assert len(rows)==4 and [r['direction'] for r in rows]==['lost','gained','lost','gained']
+
+
+def test_bounded_pipeline_has_no_duplicate_fit_or_evaluation_and_stays_under_reservation():
+    from lewam.rich_supervision.preservation_study import pipeline_stages,reserved_resource_proxy
+    rows=pipeline_stages();assert len({r['label'] for r in rows})==len(rows)
+    assert sum(r['kind']=='fit' for r in rows)==8 and sum(r['kind']=='evaluation' for r in rows)==16
+    assert sum(r['kind']=='collection' for r in rows)==2
+    assert [r['seed'] for r in rows if r['kind']=='fit' and r['regime']=='expanded']==[0,0,1,1,7,7]
+    assert reserved_resource_proxy()['resource_proxy_usd_not_invoice']<40
+
+
+def test_expanded_gate_counts_distinct_eligible_demonstrations_and_never_relaxes_twenty():
+    from lewam.rich_supervision.preservation_study import expanded_gate
+    records=[]
+    for i in range(20):
+        common=dict(episode_id=f'train{i}',flow_seed=70007,start_step=100,start_state_sha256=f'state{i}',native_success=True,
+            finite_actions=True,max_action_absolute=.5,control_success=True,disturbance_eef_displacement_m=.01,
+            success_before_correction=False,persistent_success=True)
+        records.extend([dict(common,perturbed=False),dict(common,perturbed=True)])
+    assert expanded_gate(records)['passed']
+    gate=expanded_gate(records[:-2]);assert not gate['passed'] and len(gate['successful_training_demos'])==19
+    records[-1]['disturbance_eef_displacement_m']=.004
+    assert not expanded_gate(records)['passed']
