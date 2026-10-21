@@ -61,3 +61,15 @@ Raw arrays, datasets, checkpoints and videos remain outside Git; commit small
 receipts, useful scientific figures and representative recorded attempts. Verify
 persistent readback and project-only worker shutdown. Commit and verify GitHub
 pushes at executable and completed milestones. RLM resources remain untouched.
+
+## Resumed offline verification diagnosis
+
+`audit_v2` preserved all sixty per-record checks: every initial RGB is byte exact,
+but two native successes reconstruct as not hanging at their final packed state
+(seed 70007 episode_00052; seed 170007 episode_00193). No policy score is revised.
+Before dependent fitting, replay only those two stored action streams with their
+original initialization and compare every packed post-state exactly. At the end,
+compare native task flags/contact arrays before and after a pure `sim.forward()`.
+This bounded diagnostic runs no policy inference and records all mismatches; it
+does not silently weaken the original agreement requirement. All offline attempts
+retain separate markers, sources and outputs within the total audit budget.

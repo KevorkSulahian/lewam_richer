@@ -39,7 +39,7 @@ def snapshot(destination):
               volumes={str(STORAGE): volume}, timeout=360, startup_timeout=600,
               retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
 def audit(attempt: str = 'audit_v2'):
-    if attempt not in ('audit_v2', 'audit_v3'): raise ValueError('Undeclared offline audit attempt')
+    if attempt not in ('audit_v2', 'audit_v3', 'terminal'): raise ValueError('Undeclared offline audit attempt')
     start = time.monotonic(); out = root(); out.mkdir(parents=True, exist_ok=True)
     with (out/f'started_{attempt}.json').open('x') as handle:
         json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
@@ -52,7 +52,8 @@ def audit(attempt: str = 'audit_v2'):
                             '-q', f'--junitxml={out}/{attempt}_tests.xml'], root=REMOTE, output=out,
                            name=f'{attempt}_tests', timeout=45, commit=volume.commit)
         assert check['status'] == 'passed'
-        result = run_logged([sys.executable, 'scripts/rich/audit_recovery_failures.py', '--storage', str(STORAGE),
+        script = 'diagnose_recovery_terminal.py' if attempt == 'terminal' else 'audit_recovery_failures.py'
+        result = run_logged([sys.executable, f'scripts/rich/{script}', '--storage', str(STORAGE),
                              '--output', str(out/attempt)], root=REMOTE, output=out,
                             name=attempt, timeout=270, commit=volume.commit)
         if result['status'] != 'passed': raise RuntimeError('Failure audit did not pass')

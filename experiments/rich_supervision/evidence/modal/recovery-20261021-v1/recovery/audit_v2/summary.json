@@ -1,0 +1,2210 @@
+{
+  "failure_counts": {
+    "assembly_lost": 0,
+    "frame_not_inserted": 9,
+    "hanging_incomplete": 6,
+    "never_frame_grasp": 0,
+    "never_tool_grasp": 1
+  },
+  "method": "Stored float64 states restored without stepping; grasp/contact stages are reconstructed proxies; native outcomes authoritative.",
+  "new_rollouts": 0,
+  "recordings": 60,
+  "seeds": {
+    "170007": {
+      "counts": {
+        "assembly_lost": 0,
+        "frame_not_inserted": 4,
+        "hanging_incomplete": 2,
+        "never_frame_grasp": 0,
+        "never_tool_grasp": 1,
+        "success": 23
+      },
+      "phases_sha256": "8d06724b730ef7a6a20765560c6edf327fbb32c1a95703c2cd29ea66da88fe0c",
+      "records": [
+        {
+          "category": "success",
+          "episode_id": "episode_00000",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 495,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 322,
+            "frame_grasp": 82,
+            "tool_grasp": 370,
+            "tool_hanging": 494
+          },
+          "flow_seed": 170007,
+          "index": 0,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00002",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 552,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 352,
+            "frame_grasp": 47,
+            "tool_grasp": 405,
+            "tool_hanging": 551
+          },
+          "flow_seed": 170007,
+          "index": 1,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00025",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 378,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 240,
+            "frame_grasp": 52,
+            "tool_grasp": 303,
+            "tool_hanging": 377
+          },
+          "flow_seed": 170007,
+          "index": 2,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00033",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 376,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 207,
+            "frame_grasp": 51,
+            "tool_grasp": 265,
+            "tool_hanging": 375
+          },
+          "flow_seed": 170007,
+          "index": 3,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00034",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 1146,
+          "final": {
+            "assembled": false,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 61,
+            "tool_grasp": 749,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 4,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00039",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 440,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 307,
+            "frame_grasp": 51,
+            "tool_grasp": 358,
+            "tool_hanging": 439
+          },
+          "flow_seed": 170007,
+          "index": 5,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00042",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 476,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 263,
+            "frame_grasp": 62,
+            "tool_grasp": 349,
+            "tool_hanging": 475
+          },
+          "flow_seed": 170007,
+          "index": 6,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00052",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 356,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 170,
+            "frame_grasp": 54,
+            "tool_grasp": 226,
+            "tool_hanging": 355
+          },
+          "flow_seed": 170007,
+          "index": 7,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00061",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 670,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 217,
+            "frame_grasp": 85,
+            "tool_grasp": 291,
+            "tool_hanging": 669
+          },
+          "flow_seed": 170007,
+          "index": 8,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00063",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 398,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 236,
+            "frame_grasp": 59,
+            "tool_grasp": 292,
+            "tool_hanging": 397
+          },
+          "flow_seed": 170007,
+          "index": 9,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "never_tool_grasp",
+          "episode_id": "episode_00065",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 796,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 757,
+            "frame_grasp": 67,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 10,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00067",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 417,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 231,
+            "frame_grasp": 52,
+            "tool_grasp": 290,
+            "tool_hanging": 415
+          },
+          "flow_seed": 170007,
+          "index": 11,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00073",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 494,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 270,
+            "frame_grasp": 53,
+            "tool_grasp": 322,
+            "tool_hanging": 493
+          },
+          "flow_seed": 170007,
+          "index": 12,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00089",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 355,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 213,
+            "frame_grasp": 68,
+            "tool_grasp": 263,
+            "tool_hanging": 335
+          },
+          "flow_seed": 170007,
+          "index": 13,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00098",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 407,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 237,
+            "frame_grasp": 56,
+            "tool_grasp": 297,
+            "tool_hanging": 405
+          },
+          "flow_seed": 170007,
+          "index": 14,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00108",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 950,
+          "final": {
+            "assembled": false,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 44,
+            "tool_grasp": 290,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 15,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00112",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 970,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 243,
+            "frame_grasp": 51,
+            "tool_grasp": 250,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 16,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00118",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 490,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 338,
+            "frame_grasp": 47,
+            "tool_grasp": 391,
+            "tool_hanging": 489
+          },
+          "flow_seed": 170007,
+          "index": 17,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00120",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 381,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 225,
+            "frame_grasp": 53,
+            "tool_grasp": 296,
+            "tool_hanging": 380
+          },
+          "flow_seed": 170007,
+          "index": 18,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00128",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 362,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 215,
+            "frame_grasp": 63,
+            "tool_grasp": 291,
+            "tool_hanging": 361
+          },
+          "flow_seed": 170007,
+          "index": 19,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00132",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 518,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 223,
+            "frame_grasp": 58,
+            "tool_grasp": 283,
+            "tool_hanging": 517
+          },
+          "flow_seed": 170007,
+          "index": 20,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00143",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 346,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 208,
+            "frame_grasp": 55,
+            "tool_grasp": 265,
+            "tool_hanging": 345
+          },
+          "flow_seed": 170007,
+          "index": 21,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00148",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 374,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 198,
+            "frame_grasp": 46,
+            "tool_grasp": 266,
+            "tool_hanging": 373
+          },
+          "flow_seed": 170007,
+          "index": 22,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00155",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 500,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 266,
+            "frame_grasp": 59,
+            "tool_grasp": 324,
+            "tool_hanging": 407
+          },
+          "flow_seed": 170007,
+          "index": 23,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00157",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 445,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 245,
+            "frame_grasp": 58,
+            "tool_grasp": 315,
+            "tool_hanging": 444
+          },
+          "flow_seed": 170007,
+          "index": 24,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00159",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 928,
+          "final": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 65,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 25,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00160",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 894,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 793,
+            "frame_grasp": 44,
+            "tool_grasp": 808,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 26,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00175",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 687,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 233,
+            "frame_grasp": 73,
+            "tool_grasp": 283,
+            "tool_hanging": 686
+          },
+          "flow_seed": 170007,
+          "index": 27,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00190",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 840,
+          "final": {
+            "assembled": false,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 63,
+            "tool_grasp": 522,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 28,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00193",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 400,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 242,
+            "frame_grasp": 56,
+            "tool_grasp": 308,
+            "tool_hanging": null
+          },
+          "flow_seed": 170007,
+          "index": 29,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": false
+        }
+      ],
+      "trace_sha256": "f84beafe69d139fae44dfb4760a5d273909b90c2ddb4af0370f68db631915174"
+    },
+    "70007": {
+      "counts": {
+        "assembly_lost": 0,
+        "frame_not_inserted": 5,
+        "hanging_incomplete": 4,
+        "never_frame_grasp": 0,
+        "never_tool_grasp": 0,
+        "success": 21
+      },
+      "phases_sha256": "a58b5f428bd057c5fa2465533256151386482df11735c536ba698fad7517d0d7",
+      "records": [
+        {
+          "category": "success",
+          "episode_id": "episode_00000",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 478,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 304,
+            "frame_grasp": 70,
+            "tool_grasp": 357,
+            "tool_hanging": 477
+          },
+          "flow_seed": 70007,
+          "index": 0,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00002",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 399,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 222,
+            "frame_grasp": 59,
+            "tool_grasp": 282,
+            "tool_hanging": 397
+          },
+          "flow_seed": 70007,
+          "index": 1,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00025",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 368,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 199,
+            "frame_grasp": 50,
+            "tool_grasp": 265,
+            "tool_hanging": 367
+          },
+          "flow_seed": 70007,
+          "index": 2,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00033",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 531,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 349,
+            "frame_grasp": 59,
+            "tool_grasp": 404,
+            "tool_hanging": 530
+          },
+          "flow_seed": 70007,
+          "index": 3,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00034",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 528,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 346,
+            "frame_grasp": 61,
+            "tool_grasp": 403,
+            "tool_hanging": 527
+          },
+          "flow_seed": 70007,
+          "index": 4,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00039",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 375,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 196,
+            "frame_grasp": 59,
+            "tool_grasp": 252,
+            "tool_hanging": 373
+          },
+          "flow_seed": 70007,
+          "index": 5,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00042",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 1158,
+          "final": {
+            "assembled": false,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 71,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 6,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00052",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 469,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 201,
+            "frame_grasp": 62,
+            "tool_grasp": 258,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 7,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": false
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00061",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 414,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 247,
+            "frame_grasp": 70,
+            "tool_grasp": 307,
+            "tool_hanging": 413
+          },
+          "flow_seed": 70007,
+          "index": 8,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00063",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 988,
+          "final": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 61,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 9,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00065",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 510,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 323,
+            "frame_grasp": 77,
+            "tool_grasp": 383,
+            "tool_hanging": 509
+          },
+          "flow_seed": 70007,
+          "index": 10,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00067",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 603,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 297,
+            "frame_grasp": 48,
+            "tool_grasp": 383,
+            "tool_hanging": 602
+          },
+          "flow_seed": 70007,
+          "index": 11,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00073",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 490,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 255,
+            "frame_grasp": 59,
+            "tool_grasp": 314,
+            "tool_hanging": 489
+          },
+          "flow_seed": 70007,
+          "index": 12,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00089",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 484,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 316,
+            "frame_grasp": 67,
+            "tool_grasp": 337,
+            "tool_hanging": 483
+          },
+          "flow_seed": 70007,
+          "index": 13,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00098",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 786,
+          "final": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 59,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 14,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00108",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 950,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 189,
+            "frame_grasp": 51,
+            "tool_grasp": 261,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 15,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00112",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 417,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 280,
+            "frame_grasp": 53,
+            "tool_grasp": 335,
+            "tool_hanging": 416
+          },
+          "flow_seed": 70007,
+          "index": 16,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00118",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 585,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 447,
+            "frame_grasp": 68,
+            "tool_grasp": 503,
+            "tool_hanging": 584
+          },
+          "flow_seed": 70007,
+          "index": 17,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00120",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 425,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 286,
+            "frame_grasp": 55,
+            "tool_grasp": 306,
+            "tool_hanging": 424
+          },
+          "flow_seed": 70007,
+          "index": 18,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00128",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 1132,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 217,
+            "frame_grasp": 58,
+            "tool_grasp": 270,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 19,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00132",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "executed": 860,
+          "final": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 55,
+            "tool_grasp": null,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 20,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00143",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 437,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 274,
+            "frame_grasp": 60,
+            "tool_grasp": 329,
+            "tool_hanging": 436
+          },
+          "flow_seed": 70007,
+          "index": 21,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00148",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 370,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 165,
+            "frame_grasp": 45,
+            "tool_grasp": 241,
+            "tool_hanging": 369
+          },
+          "flow_seed": 70007,
+          "index": 22,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "frame_not_inserted",
+          "episode_id": "episode_00155",
+          "ever": {
+            "assembled": false,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 942,
+          "final": {
+            "assembled": false,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": null,
+            "frame_grasp": 55,
+            "tool_grasp": 334,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 23,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00157",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 652,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 372,
+            "frame_grasp": 66,
+            "tool_grasp": 508,
+            "tool_hanging": 651
+          },
+          "flow_seed": 70007,
+          "index": 24,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00159",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 574,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 239,
+            "frame_grasp": 69,
+            "tool_grasp": 284,
+            "tool_hanging": 573
+          },
+          "flow_seed": 70007,
+          "index": 25,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00160",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 894,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 777,
+            "frame_grasp": 47,
+            "tool_grasp": 838,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 26,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "hanging_incomplete",
+          "episode_id": "episode_00175",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": false
+          },
+          "executed": 1048,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": false
+          },
+          "first": {
+            "assembled": 259,
+            "frame_grasp": 71,
+            "tool_grasp": 309,
+            "tool_hanging": null
+          },
+          "flow_seed": 70007,
+          "index": 27,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": false,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00190",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 363,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 197,
+            "frame_grasp": 74,
+            "tool_grasp": 254,
+            "tool_hanging": 362
+          },
+          "flow_seed": 70007,
+          "index": 28,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        },
+        {
+          "category": "success",
+          "episode_id": "episode_00193",
+          "ever": {
+            "assembled": true,
+            "frame_grasp": true,
+            "tool_grasp": true,
+            "tool_hanging": true
+          },
+          "executed": 646,
+          "final": {
+            "assembled": true,
+            "frame_grasp": false,
+            "tool_grasp": false,
+            "tool_hanging": true
+          },
+          "first": {
+            "assembled": 465,
+            "frame_grasp": 57,
+            "tool_grasp": 516,
+            "tool_hanging": 645
+          },
+          "flow_seed": 70007,
+          "index": 29,
+          "initial_rgb_mae_255": 0.0,
+          "initial_rgb_matches": true,
+          "initial_rgb_max_error_255": 0.0,
+          "initial_rgb_shape_dtype": [
+            "(224, 224, 3)",
+            "uint8",
+            "(224, 224, 3)",
+            "uint8"
+          ],
+          "native_success": true,
+          "terminal_success_agrees": true
+        }
+      ],
+      "trace_sha256": "10e0ad26fa4455d851e7e060548468cfb6c72150796ffeffaecea1200eef5165"
+    }
+  },
+  "selection": "Highest failure count across the two declared frozen seeds; ties follow fixed failure-name order.",
+  "source_run": "coverage-duration-20261020-v1",
+  "status": "failed",
+  "target_category": "frame_not_inserted",
+  "task_definition_sha256": "856f8d9789f60544752a75889b3a1d94ccd3cd4fdb076b20eb3e3e982d51f6f7",
+  "test_evaluated": false,
+  "training": false,
+  "unique_starts": 30
+}
