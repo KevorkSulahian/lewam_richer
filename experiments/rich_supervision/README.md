@@ -1,5 +1,13 @@
 # Rich-supervision experiment workspace
 
+**New verified recovery source:** the frozen policy generates seven qualifying
+disturbed continuations across five TRAIN demonstrations, passing the minimum-four
+gate. All32 attempts are retained (controls14/16, disturbed7/16), with1,894 eligible
+post-disturbance actions. This is success-filtered self-imitation, not a new model
+score. See [the visual source report](SELF_RECOVERY_REPORT.md), [all32 recordings](http://127.0.0.1:4184/)
+and [current matched-comparison status](SELF_RECOVERY_STATUS.md). The conditional
+ordinary-versus-recovery fit is locked before launch; no sealed test or final study.
+
 **Completed recovery diagnosis and expert feasibility:** the failure audit passes
 all sixty starting-image and native-outcome checks. Of sixteen failed frozen
 recordings, nine never insert the frame, six fail to hang the tool, and one never

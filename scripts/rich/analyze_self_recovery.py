@@ -75,6 +75,7 @@ def main():
         a = json.loads(Path(files[row['label']]['noise']).read_text())
         b = json.loads(Path(files[control['label']]['noise']).read_text())
         assert [r['seed'] for r in a[:min(len(a),len(b))]] == [r['seed'] for r in b[:min(len(a),len(b))]]
+        assert [r['noise_sha256'] for r in a[:min(len(a),len(b))]] == [r['noise_sha256'] for r in b[:min(len(a),len(b))]]
     gate = paired_gate(records); assert gate == summary['recovery_gate']
     assert (summary['status'] == 'passed') == gate['passed']
     compute = json.loads((ev/'compute.json').read_text())
