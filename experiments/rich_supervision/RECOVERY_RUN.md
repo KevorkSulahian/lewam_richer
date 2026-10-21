@@ -102,3 +102,25 @@ original demonstration initial arm posture as the fixed nullspace reference.
 The expert gate additionally requires a displacement of at least 5mm, no success
 during the disturbance, and three consecutive live native-success observations.
 This stronger teacher-quality requirement does not alter benchmark scoring.
+
+## Recorded expert feasibility and one bounded repair
+
+The initial 32-case expert check completed: raw controls 1/8, disturbed raw 0/8,
+hand-path tracking controls 3/8, disturbed tracking 2/8. Only episode_00001 and
+episode_00005 satisfy the correction gate; required four. Preserve the failed
+gate and all videos; no training starts from these two isolated successes.
+
+Use the already reserved repair/collection window for one fixed object-relative
+expert, on the same eight training IDs, sixteen cases (undisturbed and disturbed).
+Retarget the recorded held frame relative to the actual stand; retarget the held
+tool relative to the actual frame. Use the actual object-to-hand transform to
+account for grasp drift. Approach/regrasp poses are retargeted relative to the
+actual object. Advance the recorded reference every two executed actions, pause
+when an expected grasp is missing or frame assembly has not occurred before its
+release, and permit twelve final neutral/open-gripper actions. Contact intervals
+use the range from first to last source contact. On actual task success, hold
+position/open gripper while checking the same three-consecutive-success gate.
+No live state resets, environment changes, extra training IDs, threshold relaxation,
+or model-score retry. Bound the repair child to 810 seconds, reserving the other
+half of the original 30-minute window for conditional collection. Actual failures
+and controls remain evidence; an expert that still fails cannot label training.

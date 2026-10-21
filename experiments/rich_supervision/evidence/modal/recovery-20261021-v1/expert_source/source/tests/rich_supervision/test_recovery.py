@@ -1,0 +1,43 @@
+import numpy as np
+import pytest
+from lewam.rich_supervision.recovery import failure_category, require_training_episode, expert_gate
+
+
+def test_failure_stages_do_not_mistake_ever_assembly_for_completion():
+    flags = np.zeros((3, 4), bool)
+    assert failure_category(flags, False) == 'never_frame_grasp'
+    flags[0, 0] = True
+    assert failure_category(flags, False) == 'frame_not_inserted'
+    flags[1, 2] = True
+    assert failure_category(flags, False) == 'assembly_lost'
+    flags[-1, 2] = True
+    assert failure_category(flags, False) == 'never_tool_grasp'
+    flags[1, 1] = True
+    assert failure_category(flags, False) == 'hanging_incomplete'
+    assert failure_category(flags, True) == 'success'
+
+
+def test_recovery_training_rejects_both_heldout_partitions():
+    split = {'partitions': {'train': ['a'], 'validation': ['b'], 'test': ['c']},
+             'episodes': [{'episode_id': x} for x in 'abc']}
+    assert require_training_episode(split, 'a') == {'episode_id': 'a'}
+    for key in ['b', 'c', 'missing']:
+        with pytest.raises(ValueError, match='training episodes only'):
+            require_training_episode(split, key)
+
+
+def test_expert_gate_needs_distinct_valid_successful_corrections_and_controls():
+    def row(key, **kw):
+        return dict(episode_id=key, perturbed=True, native_success=True, finite_actions=True,
+                    max_action_absolute=.5, control_success=True, disturbance_eef_displacement_m=.01,
+                    success_before_correction=False, persistent_success=True, **kw)
+    records = [row('a')] * 20
+    assert not expert_gate(records)['passed']
+    records += [row(x) for x in 'bcd']
+    assert expert_gate(records)['passed']
+    for name, value in [('perturbed', False), ('finite_actions', False), ('native_success', False),
+                        ('control_success', False), ('max_action_absolute', 1.1),
+                        ('disturbance_eef_displacement_m', .001), ('success_before_correction', True),
+                        ('persistent_success', False)]:
+        changed = [dict(r, **{name: value}) for r in records]
+        assert not expert_gate(changed)['passed']

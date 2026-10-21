@@ -41,3 +41,14 @@ def test_expert_gate_needs_distinct_valid_successful_corrections_and_controls():
                         ('persistent_success', False)]:
         changed = [dict(r, **{name: value}) for r in records]
         assert not expert_gate(changed)['passed']
+
+
+def test_object_retargeting_preserves_relative_pose_under_changed_reference():
+    from scripts.rich.validate_recovery_expert import pose, object_target
+    demo_reference = pose([1, 2, 3], np.eye(3)); demo_target = pose([1.1, 2, 3], np.eye(3))
+    rotation = np.array([[0, -1, 0], [1, 0, 0], [0, 0, 1]])
+    actual_reference = pose([4, 5, 6], rotation)
+    target = object_target(actual_reference, demo_reference, demo_target)
+    np.testing.assert_allclose(np.linalg.inv(actual_reference)@target,
+                               np.linalg.inv(demo_reference)@demo_target)
+    np.testing.assert_allclose(target[:3, 3], [4, 5.1, 6])
