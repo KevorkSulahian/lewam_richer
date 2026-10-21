@@ -46,3 +46,7 @@ experiments/rich_supervision/evidence/modal/**/noise_trace.json
 # Full row identities and per-frame label indices persist on the project Volume.
 experiments/rich_supervision/evidence/modal/coverage-duration-*/coverage_duration/labels/records.json
 experiments/rich_supervision/evidence/modal/coverage-duration-*/coverage_duration/labels/episodes.json
+
+# Full repeated-pass identities/gradient streams stay on the dedicated Volume.
+experiments/rich_supervision/evidence/modal/recovery-location-*/recovery_location/prepared/row_identities.json
+experiments/rich_supervision/evidence/modal/recovery-location-*/recovery_location/*/gradients.json
