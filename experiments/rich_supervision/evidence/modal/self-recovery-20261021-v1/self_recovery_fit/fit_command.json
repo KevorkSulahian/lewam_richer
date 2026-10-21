@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/train_self_recovery.py",
+    "--storage",
+    "/vol/lewam",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/training",
+    "--manifest",
+    "/root/lewam/experiments/rich_supervision/SELF_RECOVERY_FIT.json"
+  ],
+  "elapsed_seconds": 244.86925439300003,
+  "log": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/fit.log",
+  "output_tail": "/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.\n  from stable_worldmodel.envs import ale  # noqa: F401\n{\"arm\": \"ordinary\", \"updates\": 256, \"action_loss\": 0.28510581888258457, \"decoded_action_normalized_rms\": 0.01909138448536396}\n{\"arm\": \"ordinary\", \"updates\": 512, \"action_loss\": 0.2857039123773575, \"decoded_action_normalized_rms\": 0.02147313952445984}\n{\"arm\": \"ordinary\", \"updates\": 768, \"action_loss\": 0.2864275574684143, \"decoded_action_normalized_rms\": 0.027262093499302864}\n{\"arm\": \"ordinary\", \"updates\": 1024, \"action_loss\": 0.28614734672009945, \"decoded_action_normalized_rms\": 0.027251489460468292}\n{\"arm\": \"ordinary\", \"updates\": 1280, \"action_loss\": 0.2862350828945637, \"decoded_action_normalized_rms\": 0.028192708268761635}\n{\"arm\": \"recovery\", \"updates\": 256, \"action_loss\": 0.2858606409281492, \"decoded_action_normalized_rms\": 0.02418086864054203}\n{\"arm\": \"recovery\", \"updates\": 512, \"action_loss\": 0.28694284334778786, \"decoded_action_normalized_rms\": 0.026836896315217018}\n{\"arm\": \"recovery\", \"updates\": 768, \"action_loss\": 0.28776559978723526, \"decoded_action_normalized_rms\": 0.031011808663606644}\n{\"arm\": \"recovery\", \"updates\": 1024, \"action_loss\": 0.28728901222348213, \"decoded_action_normalized_rms\": 0.031102465465664864}\n{\"arm\": \"recovery\", \"updates\": 1280, \"action_loss\": 0.28749439120292664, \"decoded_action_normalized_rms\": 0.03406437486410141}\n",
+  "returncode": 0,
+  "started_at": "2026-10-21T11:47:14.560262+00:00",
+  "status": "passed"
+}

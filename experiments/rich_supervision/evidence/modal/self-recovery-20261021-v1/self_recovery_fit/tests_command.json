@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_self_recovery.py",
+    "tests/rich_supervision/test_self_recovery_policy.py",
+    "tests/rich_supervision/test_recovery_fitting.py",
+    "tests/rich_supervision/test_recovery_fitting_torch.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/tests.xml"
+  ],
+  "elapsed_seconds": 22.025727961,
+  "log": "/vol/lewam/results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_fit/tests.log",
+  "output_tail": "........                                                                 [100%]\n=============================== warnings summary ===============================\ntests/rich_supervision/test_self_recovery_policy.py::test_native_adapter_uses_correct_images_history_chunks_units_and_reset\n  /usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.\n    from stable_worldmodel.envs import ale  # noqa: F401\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n8 passed, 1 warning in 18.68s\n",
+  "returncode": 0,
+  "started_at": "2026-10-21T11:46:51.578819+00:00",
+  "status": "passed"
+}

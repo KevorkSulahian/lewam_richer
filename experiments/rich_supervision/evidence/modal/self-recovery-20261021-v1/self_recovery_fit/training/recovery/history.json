@@ -1,0 +1,42 @@
+[
+  {
+    "block": 1,
+    "updates": 256,
+    "validation": {
+      "action_loss": 0.2858606409281492,
+      "decoded_action_normalized_rms": 0.02418086864054203
+    }
+  },
+  {
+    "block": 2,
+    "updates": 512,
+    "validation": {
+      "action_loss": 0.28694284334778786,
+      "decoded_action_normalized_rms": 0.026836896315217018
+    }
+  },
+  {
+    "block": 3,
+    "updates": 768,
+    "validation": {
+      "action_loss": 0.28776559978723526,
+      "decoded_action_normalized_rms": 0.031011808663606644
+    }
+  },
+  {
+    "block": 4,
+    "updates": 1024,
+    "validation": {
+      "action_loss": 0.28728901222348213,
+      "decoded_action_normalized_rms": 0.031102465465664864
+    }
+  },
+  {
+    "block": 5,
+    "updates": 1280,
+    "validation": {
+      "action_loss": 0.28749439120292664,
+      "decoded_action_normalized_rms": 0.03406437486410141
+    }
+  }
+]
