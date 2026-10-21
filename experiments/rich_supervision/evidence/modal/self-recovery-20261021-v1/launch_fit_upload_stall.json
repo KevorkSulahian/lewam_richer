@@ -3,5 +3,7 @@
   "status": "stopped_before_function_submission",
   "active_containers_observed": 0,
   "call_receipt_created": false,
-  "error": "Persistent upload stall: TCP send queue120400 bytes,111 retransmissions; no Created objects/function submission. Stop exact own app and use minimal runtime metadata mount."
+  "error": "Persistent upload stall: TCP send queue120400 bytes,111 retransmissions; no Created objects/function submission. Stop exact own app and use minimal runtime metadata mount.",
+  "eventual_outcome": "Created objects completed after app had stopped; controller.spawn rejected with ConflictError: The app is stopped or disabled. No controller/fit call submitted.",
+  "source_snapshot": "fit_pre_submission_source/"
 }

@@ -2,9 +2,9 @@
 
 **New verified recovery source:** the frozen policy generates seven qualifying
 disturbed continuations across five TRAIN demonstrations, passing the minimum-four
-gate. All32 attempts are retained (controls14/16, disturbed7/16), with1,894 eligible
+gate. All 32 attempts are retained (controls14/16, disturbed7/16), with 1,894 eligible
 post-disturbance actions. This is success-filtered self-imitation, not a new model
-score. See [the visual source report](SELF_RECOVERY_REPORT.md), [all32 recordings](http://127.0.0.1:4184/)
+score. See [the visual source report](SELF_RECOVERY_REPORT.md), [all 32 recordings](http://127.0.0.1:4184/)
 and [current matched-comparison status](SELF_RECOVERY_STATUS.md). The conditional
 ordinary-versus-recovery fit is locked before launch; no sealed test or final study.
 
@@ -89,9 +89,9 @@ The subsequent improvement proposal was authorized in `IMPROVEMENT_STUDY_RUN.md`
 
 **Previous completed experiment:** matched dense supervision and gradual visual unfreezing did not improve task success over the frozen policy: **frozen 13/20, ordinary 11/20, staged 12/20**. All three started from our trained 13-hour checkpoint and the same learned box predictor; each predictor received 40,960 labeled-example presentations. All 1,024 active staged updates passed the 10% auxiliary-gradient cap. These are twenty familiar starts and one training seed, not an unseen-data result. The unchanged reference previously scored 16/20 on the same nominal setup; its replay variation remains unexplained and limits interpretation. The Modal app stopped; the fifty test episodes remain unevaluated. See the [visual report](STAGED_FINE_TUNING_REPORT.md) and [all sixty inference recordings](http://127.0.0.1:4176/). Evaluation repeatability is the next priority before larger training.
 
-- [Final integrity and gradient checks](evidence/modal/staged-dense-seed7-20261020-v1/milestone_validation.json)
-- [Desktop/mobile playback checks](evidence/modal/staged-dense-seed7-20261020-v1/browser_validation.json) and [persistent artifact readback](evidence/modal/staged-dense-seed7-20261020-v1/artifact_verification.json)
-- [No active project GPU](evidence/modal/staged-dense-seed7-20261020-v1/shutdown.json) and [approximately $1.13 requested-compute proxy](evidence/modal/staged-dense-seed7-20261020-v1/staged_comparison/compute_estimate.json), not an invoice
+- [Final integrity and gradient checks](evidence/modal/staged-dense-seed 7-20261020-v1/milestone_validation.json)
+- [Desktop/mobile playback checks](evidence/modal/staged-dense-seed 7-20261020-v1/browser_validation.json) and [persistent artifact readback](evidence/modal/staged-dense-seed 7-20261020-v1/artifact_verification.json)
+- [No active project GPU](evidence/modal/staged-dense-seed 7-20261020-v1/shutdown.json) and [approximately $1.13 requested-compute proxy](evidence/modal/staged-dense-seed 7-20261020-v1/staged_comparison/compute_estimate.json), not an invoice
 
 **Previous completed diagnostics:** the old box-predictor learning rate limited learning. With the policy frozen, validation box IoU improved from **0.120 to 0.711** across 299 labels. In matched short joint fits, changing only the head rate improved all-label IoU from **0.069 to 0.593**. Action prediction did not improve over the original model, and no new robot-success evaluation was run. The faster head also produced larger auxiliary gradients; a better box predictor is not yet a better robot policy. Both diagnostic apps stopped. See the [visual diagnostic report](GROUNDING_DIAGNOSTIC_REPORT.md).
 
@@ -102,11 +102,11 @@ The subsequent improvement proposal was authorized in `IMPROVEMENT_STUDY_RUN.md`
 **Previous completed experiment:** we fine-tuned two copies of our trained checkpoint for 5,120 updates each. The unchanged model scored **16/20**. Action-loss-selected epoch-1 checkpoints scored **17/20 ordinary** versus **15/20 extra tool supervision**. Fixed final epoch-20 checkpoints scored **16/20 ordinary** versus **14/20 extra supervision**. Extra supervision did not improve task success in this experiment. All twenty starts were in the source model's pretraining pool; this is not an unseen-data generalization test. Both GPU workers stopped.
 
 - [Fine-tuning charts and actual inference](FINE_TUNING_REPORT.md)
-- [Integrity and source-weight validation](evidence/modal/ft-from-P-seed7-20261019-v1/milestone_validation.json)
-- [Selected-view browser checks](evidence/modal/ft-from-P-seed7-20261019-v1/browser_validation_selected.json), [final-view checks](evidence/modal/ft-from-P-seed7-20261019-v1/browser_validation_final.json), and [112-file persistent readback](evidence/modal/ft-from-P-seed7-20261019-v1/artifact_verification.json)
-- [Requested-compute estimate](evidence/modal/ft-from-P-seed7-20261019-v1/compute_estimate.json) (measured app windows, not an invoice)
+- [Integrity and source-weight validation](evidence/modal/ft-from-P-seed 7-20261019-v1/milestone_validation.json)
+- [Selected-view browser checks](evidence/modal/ft-from-P-seed 7-20261019-v1/browser_validation_selected.json), [final-view checks](evidence/modal/ft-from-P-seed 7-20261019-v1/browser_validation_final.json), and [112-file persistent readback](evidence/modal/ft-from-P-seed 7-20261019-v1/artifact_verification.json)
+- [Requested-compute estimate](evidence/modal/ft-from-P-seed 7-20261019-v1/compute_estimate.json) (measured app windows, not an invoice)
 - [All 100 inference recordings: selected and final-checkpoint views](http://127.0.0.1:4175/)
-- [Primary fine-tuning evidence](evidence/modal/ft-from-P-seed7-20261019-v1/fine_tuning/summary.json)
+- [Primary fine-tuning evidence](evidence/modal/ft-from-P-seed 7-20261019-v1/fine_tuning/summary.json)
 - [Fixed final-epoch diagnostic](evidence/modal/ft-final-epoch20-20261019-v1/final_epoch_diagnostic/summary.json)
 
 The previous three authorized next steps are complete: the P checkpoint comparison across three evaluation seeds,
@@ -132,7 +132,7 @@ Both GPU workers stopped; artifacts persist on the project Modal Volume.
 - [Released TC checkpoint comparison and inference videos](INFERENCE_COMPARISON.md)
 - [Completed three-seed reference comparison](THREE_SEED_REFERENCE.md)
 - [Q pilot learning curves and paired inference](Q_PILOT_REPORT.md)
-- [Inference browser checks](evidence/modal/q-pilot-seed7-20261019-v1/browser_validation.json) and [47-file persistent readback](evidence/modal/q-pilot-seed7-20261019-v1/artifact_verification.json)
+- [Inference browser checks](evidence/modal/q-pilot-seed 7-20261019-v1/browser_validation.json) and [47-file persistent readback](evidence/modal/q-pilot-seed 7-20261019-v1/artifact_verification.json)
 - [Requested-compute estimate from measured run windows](evidence/modal/next_stage_compute_estimate.json) (estimate, not invoice)
 - [Held-out Q pipeline and validated simulator tool targets](Q_PIPELINE_REPORT.md)
 - [Current three-seed reference and bounded pilot scope](NEXT_STAGE_EXECUTION.md)

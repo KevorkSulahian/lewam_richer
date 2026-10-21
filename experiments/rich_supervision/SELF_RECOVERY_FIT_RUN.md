@@ -7,14 +7,14 @@ trace hashes are frozen in `SELF_RECOVERY_FIT.json` before launch. Do not silent
 replace this manifest or any failed fit/output marker.
 
 Two copies of the original P checkpoint, seed 7, 1,280 updates each (five blocks
-of 256 updates; not full dataset passes), batch64, AdamW LR1e-5, decay1e-4, gradient
-clip1. Train all non-encoder parameters, including the native action decoder;
+of 256 updates; not full dataset passes), batch 64, AdamW LR 1e-5, decay1e-4, gradient
+clip 1. Train all non-encoder parameters, including the native action decoder;
 freeze the complete visual encoder and its buffers. This tests corrected action
 targets with an adaptable action generator, unlike earlier frozen-decoder auxiliary
 pilots. Both arms use identical trainable parameters and update counts.
 
 The ordinary arm samples 64 ordinary examples per update. The recovery arm uses
-the same first48 ordinary examples plus16 success-filtered recovery examples.
+the same first 48 ordinary examples plus16 success-filtered recovery examples.
 Sample demonstrations uniformly, then real action rows uniformly; recovery traces
 are sampled uniformly. All ordinary120 and recovery source IDs must be TRAIN.
 Match all ordinary sampling and flow/dropout random streams between arms; the
@@ -24,8 +24,8 @@ validation success or best-checkpoint selection. Save only the fixed final endpo
 Keep P action mean/std and exact native model-config bytes. Cache visual latents
 from the frozen native encoder using its native center crop and ImageNet transform,
 identically for both arms. Verify the decoded image cache against its persistent
-source SHA. Fit native flow action loss only, plus coefficient1 same-noise native
-inference-style velocity preservation on the identical first16 ordinary histories.
+source SHA. Fit native flow action loss only, plus coefficient 1 same-noise native
+inference-style velocity preservation on the identical first 16 ordinary histories.
 Use no box/stage predictor or dynamics/representation loss. Shared ordinary anchor
 inputs prevent recovery examples from changing the preservation comparison.
 
@@ -45,7 +45,7 @@ all gradient records, shared ordinary input traces, initial state hashes, strict
 native reloads and exact normalization/config bytes.
 
 Evaluate fresh frozen P, fixed ordinary and fixed recovery endpoints once each at
-flow seeds70007/170007 on the same30 familiar validation starts:180 native rollouts.
+flow seeds70007/170007 on the same 30 familiar validation starts:180 native rollouts.
 Reuse the controlled episode-noise-isolated protocol verbatim except checkpoint
 allowlist/output paths. Retain full state/action/noise/input traces and videos.
 Compare paired gained/lost outcomes within each seed; do not pool60 repeated
@@ -69,16 +69,16 @@ verify persistent artifact readback/project-only worker shutdown and push milest
 The first app `ap-EH3QsGAF3BEQGqYbLL3bA8` stopped during function/image startup
 after repeated Modal heartbeat timeouts; no fit call or update started. Preserve
 its initialization error and original wrapper source. Use a detached app with a
-single1CPU/2GiB remote controller to sequence the identical seven declared GPU
-stages. Controller timeout3h, no retries, single-use marker, stop on child failure;
+single 1CPU/2GiB remote controller to sequence the identical seven declared GPU
+stages. Controller timeout 3h, no retries, single-use marker, stop on child failure;
 maximum GPU resource reservation is unchanged and controller proxy adds <=$0.19.
 Run `modal run --detach modal_self_recovery_fit.py`, then synchronize retained
 receipts from the Volume. This repairs orchestration before fitting, not a result retry.
 
 The detached pre-submission app `ap-mukSTem24NghLBIOb28tnr` also stalled while
-uploading the accumulated88MiB report/evidence mount. Exact app state and zero
+uploading the accumulated 88MiB report/evidence mount. Exact app state and zero
 containers were checked; no fit call receipt exists. Its TCP connection retained
-120400 unsent bytes and111 retransmissions. Stop only this app and retain its
+120400 unsent bytes and 111 retransmissions. Stop only this app and retain its
 wrapper/error receipt. An opt-in `LEWAM_RUNTIME_MINIMAL=1` mount includes only the
 four required contracts/protected-source metadata files; default benchmark images
 are unchanged. Native code, image build/dependency versions, model/data bytes,

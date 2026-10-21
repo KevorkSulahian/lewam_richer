@@ -13,12 +13,16 @@ This is frozen-P success-filtered self-imitation, not a stronger independent exp
 or evidence that a new model improves. Original P saw this demo pool in pretraining.
 
 The conditional matched comparison is locked in `SELF_RECOVERY_FIT.json` and
-`SELF_RECOVERY_FIT_RUN.md`. No fit has started at this saved milestone. Execute
-`modal_self_recovery_fit.py` only once; it stops on any failed fit/evaluation stage.
-Both fixed final endpoints and fresh frozen P use the same30 validation starts at
+`SELF_RECOVERY_FIT_RUN.md`. Its detached controller is RUNNING on app
+`ap-RyJudzXUde9EKXNwJVdbjx`, call `fc-01M5F4HWZHWW59VRY65VSVFPXB`;
+fit call `fc-01M5F4J1NN550SV2YGXQYH34VZ` was submitted and canonical tests passed.
+Do not duplicate its single-use fit/controller markers. The CLI's local-entrypoint
+completion is not remote-job completion. Synchronize stage receipts from the
+Volume and inspect `controller_summary.json`; failures stop dependent stages.
+Both fixed final endpoints and fresh frozen P use the same 30 validation starts at
 both declared flow seeds. No sealed test, endpoint selection or final study.
 
-Visual source report: `SELF_RECOVERY_REPORT.md`; all32 attempts in the local
+Visual source report: `SELF_RECOVERY_REPORT.md`; all 32 attempts in the local
 player on port4184. Raw RGB/state/action arrays remain outside Git on the dedicated
 LeWAM Modal Volume; independent SHA/local paths are in `self_recovery_v2/comparison.json`.
 Do not alter RLM resources. Commit/push milestones and verify artifact readback and

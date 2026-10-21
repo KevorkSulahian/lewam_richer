@@ -1,0 +1,50 @@
+{
+  "accepted_traces": [
+    [
+      "episode_00001_70007_disturbed",
+      "10c2dcc35bb5520d6737e1f486ddc815423ab5076b2092782371a53a82b144ec"
+    ],
+    [
+      "episode_00001_170007_disturbed",
+      "d3ce679dbaf528a25a83bdfd172a246eb87d4b8b010d240226ed498a694a79a8"
+    ],
+    [
+      "episode_00003_70007_disturbed",
+      "b359fda86a9066195f7b92a2dd68b952ea7ee023e476f988c63bcf79556068ce"
+    ],
+    [
+      "episode_00003_170007_disturbed",
+      "6068f52d580ecb8590ea6f69fd294ea9152bcca59acd98f22e01da8bf42d1d11"
+    ],
+    [
+      "episode_00005_170007_disturbed",
+      "80837a4347c9f89c65494a4d4d862e7bedb12582b59b8a16727d0b499f7b3b14"
+    ],
+    [
+      "episode_00007_170007_disturbed",
+      "81716fe42cb123a52849c574103aaa6806dfd71c47e35a7454adf99630dd6c9d"
+    ],
+    [
+      "episode_00008_70007_disturbed",
+      "ded0211e07c525e7fdc7692f50be8921ef6f773b5009697859df3991d81f57f6"
+    ]
+  ],
+  "anchor_weight": 1.0,
+  "batch_size": 64,
+  "checkpoint_rule": "fixed_final_1280",
+  "evaluation_episodes": 30,
+  "evaluation_seeds": [
+    70007,
+    170007
+  ],
+  "fit_seed": 7,
+  "frozen_encoder": true,
+  "learning_rate": 1e-05,
+  "recovery_batch": 16,
+  "run_id": "self-recovery-20261021-v1",
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "test_evaluated": false,
+  "updates": 1280,
+  "verification_relative_path": "results/rich_supervision/modal/self-recovery-20261021-v1/self_recovery_v2/comparison.json",
+  "verification_sha256": "cc71c66c2af57d2c61929d4370b1ec282f7d6a5a2f1244709a824637fc6106bc"
+}
