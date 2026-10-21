@@ -73,3 +73,32 @@ compare native task flags/contact arrays before and after a pure `sim.forward()`
 This bounded diagnostic runs no policy inference and records all mismatches; it
 does not silently weaken the original agreement requirement. All offline attempts
 retain separate markers, sources and outputs within the total audit budget.
+
+One stored-action stream reproduced every state exactly and established that
+`sim.forward()` changes native success at unchanged packed coordinates. The second
+stream diverged from step zero by 1.11e-16 even in a fresh worker; retain both failed
+combined/exact-replay gates. This does not resolve historical evaluation variation.
+The primary MuJoCo 3.8.1 integration source shows Euler position integration uses
+the updated velocity; robosuite lite_physics checks geometry cached before that
+last position update. The new cache proof must (a) reproduce the first full action
+stream exactly, (b) recover its cached geometry within 1e-12 with identical contact
+pairs and unchanged packed state by reversing only the final 2ms position update,
+and (c) recover the other original native terminal flag from its original packed
+state. `audit_v3` then applies the verified offline reconstruction to all active
+states and still requires every initial RGB and all sixty native terminal flags
+to match. No evaluator, live physics, historical score, or agreement threshold is
+changed. Primary source:
+https://github.com/google-deepmind/mujoco/blob/3.8.1/src/engine/engine_forward.c
+
+The demonstration-guided expert's four fixed cases per training episode are raw
+continuation, disturbed raw continuation, undisturbed pose tracking, and disturbed
+pose tracking. Eight sorted training IDs, no score selection. Targeted frame
+insertion starts sixty recorded steps before first assembly; targeted tool grasp
+starts twelve before first tool contact. Disturbance is four bounded translational
+OSC commands of magnitude .25 on alternating axes/signs, with recorded gripper
+command. Pose tracking composes recorded action with privileged end-effector pose
+feedback in the actual controller frame; action bounds remain [-1,1]. Restore
+original demonstration initial arm posture as the fixed nullspace reference.
+The expert gate additionally requires a displacement of at least 5mm, no success
+during the disturbance, and three consecutive live native-success observations.
+This stronger teacher-quality requirement does not alter benchmark scoring.

@@ -34,6 +34,26 @@ def expert_gate(records, minimum=4):
     """Require verified success on genuine perturbed states across demonstrations."""
     successful = {r['episode_id'] for r in records
                   if r['perturbed'] and r['native_success'] and r['finite_actions']
-                  and r['max_action_absolute'] <= 1.000001 and r['control_success']}
+                  and r['max_action_absolute'] <= 1.000001 and r['control_success']
+                  and r['disturbance_eef_displacement_m'] >= .005
+                  and not r['success_before_correction'] and r['persistent_success']}
     return {'passed': len(successful) >= minimum, 'successful_training_demos': sorted(successful),
             'required_distinct_training_demos': minimum}
+
+
+def restore_native_contact_state(task, state):
+    """Restore Euler step1 geometry alongside the exact post-step2 packed state.
+
+    Native lite_physics caches geometry before final Euler position integration.
+    This is for offline diagnostics only; never call inside a live policy rollout.
+    """
+    import mujoco
+    model = task.sim.model._model; data = task.sim.data._data
+    if not task.lite_physics or int(model.opt.integrator) != int(mujoco.mjtIntegrator.mjINT_EULER):
+        raise ValueError('Unverified simulator integration mode')
+    task.sim.set_state_from_flattened(state)
+    qpos = data.qpos.copy()
+    mujoco.mj_integratePos(model, data.qpos, data.qvel, -model.opt.timestep)
+    task.sim.forward()
+    # Match native cache semantics without changing the recorded generalized state.
+    data.qpos[:] = qpos

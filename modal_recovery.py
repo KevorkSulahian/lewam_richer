@@ -39,7 +39,7 @@ def snapshot(destination):
               volumes={str(STORAGE): volume}, timeout=360, startup_timeout=600,
               retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
 def audit(attempt: str = 'audit_v2'):
-    if attempt not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2'): raise ValueError('Undeclared offline audit attempt')
+    if attempt not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof'): raise ValueError('Undeclared offline audit attempt')
     start = time.monotonic(); out = root(); out.mkdir(parents=True, exist_ok=True)
     with (out/f'started_{attempt}.json').open('x') as handle:
         json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
@@ -53,7 +53,11 @@ def audit(attempt: str = 'audit_v2'):
                            name=f'{attempt}_tests', timeout=45, commit=volume.commit)
         assert check['status'] == 'passed'
         script = 'diagnose_recovery_terminal.py' if attempt.startswith('terminal') else 'audit_recovery_failures.py'
+        if attempt == 'cache_proof': script = 'verify_recovery_cache.py'
         extra = ['--flow-seed', '170007'] if attempt == 'terminal2' else []
+        if attempt == 'audit_v3':
+            assert json.loads((out/'cache_proof/summary.json').read_text())['status'] == 'passed'
+            extra = ['--native-cache']
         result = run_logged([sys.executable, f'scripts/rich/{script}', '--storage', str(STORAGE),
                              '--output', str(out/attempt), *extra], root=REMOTE, output=out,
                             name=attempt, timeout=270, commit=volume.commit)
@@ -72,13 +76,16 @@ def audit(attempt: str = 'audit_v2'):
 @app.local_entrypoint()
 def main(attempt: str = 'audit_v2'):
     destination = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
-    snapshot(destination/f'{attempt}_source')
-    call = audit.spawn(attempt)
-    atomic_json(destination/f'call_{attempt}.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
-    print(json.dumps({'stage': attempt, 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
-    result = call.get(timeout=400)
-    extract_evidence(result['bundle'], destination/'recovery')
-    print(json.dumps({'status': result['summary']['status'], 'stage': 'audit',
-        'failure_counts': result['summary'].get('failure_counts'),
-        'target_category': result['summary'].get('target_category')}), flush=True)
-    if result['summary']['status'] != 'passed': raise RuntimeError('Audit failed; dependent work stopped')
+    for label in (['cache_proof', 'audit_v3'] if attempt == 'cache_proof' else [attempt]):
+        if label not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof'):
+            raise ValueError('Undeclared audit stage')
+        snapshot(destination/f'{label}_source')
+        call = audit.spawn(label)
+        atomic_json(destination/f'call_{label}.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
+        print(json.dumps({'stage': label, 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
+        result = call.get(timeout=400)
+        extract_evidence(result['bundle'], destination/'recovery')
+        print(json.dumps({'status': result['summary']['status'], 'stage': label,
+            'failure_counts': result['summary'].get('failure_counts'),
+            'target_category': result['summary'].get('target_category')}), flush=True)
+        if result['summary']['status'] != 'passed': raise RuntimeError('Audit failed; dependent work stopped')

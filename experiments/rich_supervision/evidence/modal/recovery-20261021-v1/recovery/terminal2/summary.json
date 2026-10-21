@@ -1,0 +1,152 @@
+{
+  "meaning": "Only exact full stored-action replay followed by a pure forward refresh can establish the observed cache mismatch.",
+  "new_policy_evaluations": 0,
+  "records": [
+    {
+      "contacts_after": [
+        {
+          "distance": -5.502018627938799e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.384201042853485e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.432668428645586e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.314850843560272e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -9.505358928439336e-06,
+          "geom1": "stand_base",
+          "geom2": "frame_tip_cone_0"
+        },
+        {
+          "distance": -5.28175375237002e-06,
+          "geom1": "stand_base",
+          "geom2": "frame_tip_cone_0"
+        },
+        {
+          "distance": -2.6915237608234028e-05,
+          "geom1": "stand_wall0",
+          "geom2": "frame_vertical_frame"
+        },
+        {
+          "distance": -7.606429364160575e-05,
+          "geom1": "stand_wall3",
+          "geom2": "frame_vertical_frame"
+        },
+        {
+          "distance": -0.000534737970221329,
+          "geom1": "frame_horizontal_frame",
+          "geom2": "tool_hole1_hc_0"
+        },
+        {
+          "distance": -0.0013566880376791074,
+          "geom1": "frame_hook_frame",
+          "geom2": "tool_hole1_hc_1"
+        }
+      ],
+      "contacts_before": [
+        {
+          "distance": -5.505964113673104e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.385367997376296e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.434548394949544e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -5.313952278652736e-05,
+          "geom1": "table_collision",
+          "geom2": "stand_base"
+        },
+        {
+          "distance": -9.491236176053332e-06,
+          "geom1": "stand_base",
+          "geom2": "frame_tip_cone_0"
+        },
+        {
+          "distance": -5.302595184600959e-06,
+          "geom1": "stand_base",
+          "geom2": "frame_tip_cone_0"
+        },
+        {
+          "distance": -2.5097812360895065e-05,
+          "geom1": "stand_wall0",
+          "geom2": "frame_vertical_frame"
+        },
+        {
+          "distance": -7.737624858190147e-05,
+          "geom1": "stand_wall3",
+          "geom2": "frame_vertical_frame"
+        },
+        {
+          "distance": -0.0005321743830311202,
+          "geom1": "frame_horizontal_frame",
+          "geom2": "tool_hole1_hc_0"
+        },
+        {
+          "distance": -0.0013716660189869337,
+          "geom1": "frame_hook_frame",
+          "geom2": "tool_hole1_hc_1"
+        }
+      ],
+      "episode_id": "episode_00193",
+      "executed": 400,
+      "first_packed_state_difference": 0,
+      "first_packed_state_difference_magnitude": 1.1102230246251565e-16,
+      "flow_seed": 170007,
+      "geometry_change_by_forward": {
+        "geom_xpos": 0.0003322575030575564,
+        "site_xpos": 0.0003151999833090613
+      },
+      "index": 29,
+      "initial_fields_equal": {
+        "controller_robot0.right.goal_ori": true,
+        "controller_robot0.right.goal_pos": true,
+        "controller_robot0.right.initial_joint": true,
+        "controller_robot0.right.joint_pos": true,
+        "controller_robot0.right.joint_vel": true,
+        "controller_robot0.right.origin_ori": true,
+        "controller_robot0.right.origin_pos": true,
+        "controller_robot0.right.ref_ori_mat": true,
+        "controller_robot0.right.ref_pos": true,
+        "controller_robot0.right_gripper.initial_joint": true,
+        "controller_robot0.right_gripper.joint_pos": true,
+        "controller_robot0.right_gripper.joint_vel": true,
+        "hidden_act": true,
+        "hidden_ctrl": true,
+        "hidden_qacc": true,
+        "hidden_qacc_warmstart": true,
+        "hidden_qfrc_applied": true,
+        "hidden_xfrc_applied": true,
+        "rgb": true,
+        "state": true
+      },
+      "max_packed_state_difference": 4.122487983602953,
+      "native_after_forward": false,
+      "native_before_forward": false,
+      "original_native_success": true,
+      "packed_state_unchanged_by_forward": true
+    }
+  ],
+  "status": "failed",
+  "test_evaluated": false,
+  "training": false
+}

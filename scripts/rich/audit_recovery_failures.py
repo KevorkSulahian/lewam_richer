@@ -10,12 +10,14 @@ sys.path.insert(0, str(ROOT))
 from lewam.rich_supervision.recovery import REFERENCE_RUN, PHASE_NAMES, FAILURE_NAMES, failure_category
 from lewam.rich_supervision.provenance import atomic_json, file_sha256
 from lewam.rich_supervision.replay import array_sha256, seeded_base_initializer
+from lewam.rich_supervision.recovery import restore_native_contact_state
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--storage', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--native-cache', action='store_true')
     args = p.parse_args(); args.output.mkdir(parents=True, exist_ok=False)
     from robosuite.environments.base import MujocoEnv
     MujocoEnv.__init__ = seeded_base_initializer(MujocoEnv.__init__, lambda: 0, 71000)
@@ -41,7 +43,9 @@ def main():
                 image_error = np.abs(restored.astype(float)-saved.astype(float))
                 steps = np.flatnonzero(masks[:, i])
                 for step in steps:
-                    task.sim.set_state_from_flattened(post[step, i]); task.sim.forward()
+                    if args.native_cache: restore_native_contact_state(task, post[step, i])
+                    else:
+                        task.sim.set_state_from_flattened(post[step, i]); task.sim.forward()
                     phases[step, i] = [task._check_grasp(task.robots[0].gripper, task.frame.contact_geoms),
                         task._check_grasp(task.robots[0].gripper, task.tool.contact_geoms),
                         task._check_frame_assembled(), task._check_tool_on_frame()]
@@ -80,7 +84,8 @@ def main():
     atomic_json(args.output/'summary.json', {'status': 'passed' if passed else 'failed', 'source_run': REFERENCE_RUN,
         'seeds': summaries, 'failure_counts': totals, 'target_category': target, 'unique_starts': 30,
         'recordings': 60, 'new_rollouts': 0, 'training': False, 'test_evaluated': False,
-        'method': 'Stored float64 states restored without stepping; grasp/contact stages are reconstructed proxies; native outcomes authoritative.',
+        'method': 'Native pre-integration Euler cache reconstruction, no live stepping' if args.native_cache else 'Ordinary forward of packed state',
+        'native_cache': args.native_cache,
         'selection': 'Highest failure count across the two declared frozen seeds; ties follow fixed failure-name order.',
         'task_definition_sha256': file_sha256(Path(inspect.getsourcefile(type(task))))})
     env.close()
