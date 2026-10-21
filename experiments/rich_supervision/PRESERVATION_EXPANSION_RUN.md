@@ -79,3 +79,12 @@ agent video crops (224:224:16:16) trimmed to execution masks, desktop/mobile pla
 checks, persistent upload/readback, exact project-only shutdown and commit/push.
 Keep datasets/checkpoints/cache/full traces/noise/video/gradient streams outside Git,
 record their persistent Volume paths. RLM resources/ledgers remain untouched.
+
+## Offline audit engineering continuation
+
+The initial audit was explicitly interrupted before its deadline because a lazy
+NPZ lookup decompressed the full post-state array for each timestep. Completed
+case records, call/source and interruption hashes are preserved. The continuation
+loads each post-state array once and skips completed cases; native reconstruction
+and thresholds are unchanged. No fit/scored rollout was attempted. One additional
+<=1,200s offline audit function remains within the<$40 proxy reservation.

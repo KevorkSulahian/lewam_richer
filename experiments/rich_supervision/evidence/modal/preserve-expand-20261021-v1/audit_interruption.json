@@ -1,0 +1,9 @@
+{
+  "status": "engineering_interruption",
+  "at": "2026-10-21T18:40:14.256866+00:00",
+  "call_id": "fc-01M5FVX2QKYB7HHV3HMXSC952B",
+  "app_id": "ap-EihwF3WJ7247Pz8AoV7q86",
+  "completed_cases": 4,
+  "partial_records_sha256": "5c39c8395b4411dcf8dfe80f5fbf42c381bee96dbf08f46c849956e2506d05fa",
+  "reason": "Avoid repeated NPZ post-state decompression per simulator timestep. Continue only unfinished offline audit cases using eager per-archive arrays. No training/scored rollout."
+}

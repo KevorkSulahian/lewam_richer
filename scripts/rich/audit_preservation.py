@@ -17,8 +17,8 @@ def main():
     torch.set_num_threads(8);torch.set_num_interop_threads(4)
     from robosuite.environments.base import MujocoEnv
     from lewam.envs.robomimic_gc_env import RoboMimicGCEnv
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True);p.add_argument('--output',type=Path,required=True);args=p.parse_args()
-    out=args.output;out.mkdir(parents=True,exist_ok=False);locations={}
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--resume',action='store_true');args=p.parse_args()
+    out=args.output;out.mkdir(parents=True,exist_ok=args.resume);locations={}
     for seed in (70007,170007):
         for arm in ('frozen','combined'):
             run,stage=(RECOVERY_RUN,'self_recovery_fit') if arm=='frozen' else (LOCATION_RUN,'recovery_location')
@@ -27,11 +27,18 @@ def main():
     assert len(cases)==19 and sum(r['direction']=='lost' for r in cases)==11
     box=[0];MujocoEnv.__init__=seeded_base_initializer(MujocoEnv.__init__,lambda:box[0],71000)
     env=RoboMimicGCEnv(str(ROOT/'assets/robomimic_toolhang_env_meta.json'));records=[]
+    if args.resume:
+        receipt=json.loads((out.parent/'audit_interruption.json').read_text())
+        assert file_sha256(out.parent/'audit_partial_records.json')==receipt['partial_records_sha256']
+        records=json.loads((out.parent/'audit_partial_records.json').read_text())
+        assert len(records)==receipt['completed_cases']
+        assert all(any(all(r[k]==c[k] for k in ('seed','index','episode_id','direction')) for c in cases) for r in records)
     for seed in (70007,170007):
         paths={arm:locations[f'{arm}_{seed}'] for arm in ('frozen','combined')}
         archives={arm:np.load(path/'traces.npz') for arm,path in paths.items()}
+        post={arm:trace['post_states'] for arm,trace in archives.items()}
         for arm,path in paths.items():assert file_sha256(path/'traces.npz')==outcomes[f'{arm}_{seed}']['trace_sha256']
-        for case in [r for r in cases if r['seed']==seed]:
+        for case in [r for r in cases if r['seed']==seed and (r['seed'],r['index']) not in {(x['seed'],x['index']) for x in records}]:
             i=case['index'];pair={};trajectories={}
             for arm,trace in archives.items():
                 env.set_state(trace[f'initial_{i}_state']);task=env.env.env
@@ -39,7 +46,7 @@ def main():
                 assert array_sha256(np.asarray(env.render()))==array_sha256(trace[f'initial_{i}_rgb'])
                 steps=np.flatnonzero(trace['execution_masks'][:,i]);flags=[];eef=[]
                 for step in steps:
-                    restore_native_contact_state(task,trace['post_states'][step,i])
+                    restore_native_contact_state(task,post[arm][step,i])
                     flags.append([task._check_grasp(task.robots[0].gripper,task.frame.contact_geoms),task._check_grasp(task.robots[0].gripper,task.tool.contact_geoms),task._check_frame_assembled(),task._check_tool_on_frame()])
                     eef.append(task.sim.data.site_xpos[env._eef_site].copy())
                 flags=np.asarray(flags,bool);native=outcomes[f'{arm}_{seed}']['episode_successes'][i]
