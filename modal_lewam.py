@@ -73,7 +73,7 @@ if os.environ.get("LEWAM_RUNTIME_MINIMAL") == "1":
     # Runtime jobs need fixed contracts and the protected-source manifest, not
     # accumulated report figures, browser screenshots or historical receipts.
     for relative in ["evidence/phase0/upstream_snapshot.json", "SELF_RECOVERY_FIT.json",
-                     "SELF_RECOVERY_FIT_RUN.md", "SELF_RECOVERY_RUN.md", "RECOVERY_LOCATION_RUN.md"]:
+                     "SELF_RECOVERY_FIT_RUN.md", "SELF_RECOVERY_RUN.md", "RECOVERY_LOCATION_RUN.md", "PRESERVATION_EXPANSION_RUN.md"]:
         image = image.add_local_file(ROOT / "experiments/rich_supervision" / relative,
                                      str(REMOTE / "experiments/rich_supervision" / relative))
 
