@@ -41,3 +41,9 @@ def test_native_adapter_uses_correct_images_history_chunks_units_and_reset():
     repeat.set_env(proxy)
     np.testing.assert_array_equal(repeat.get_action({'pixels': image}), actions[0])
     assert repeat_trace[0] == traces[0]
+    # Native offscreen render returns a vertically flipped, negative-stride view.
+    rendered = image[:, :, ::-1]
+    assert any(s < 0 for s in rendered.strides)
+    repeat_trace = []; repeat = make_policy(model, config, 'training_episode', 70007, repeat_trace)
+    repeat.set_env(proxy)
+    np.testing.assert_array_equal(repeat.get_action({'pixels': np.ascontiguousarray(rendered)}), actions[0])

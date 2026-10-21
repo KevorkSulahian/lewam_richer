@@ -69,3 +69,13 @@ submission: adding an image environment layer after the base image's local mount
 is invalid in Modal. No GPU attempt or rollout ran. Preserve its receipt. Set
 the deterministic CUBLAS environment in the function before child creation,
 with the same fixed plan and original single-use run marker still unused.
+
+The first worker passed all five canonical tests, then failed before its first
+policy action: native rendering returns a vertically flipped NumPy view with a
+negative stride, which Torch cannot wrap. No attempt outcome exists. Preserve
+`self_recovery/`, its source snapshot, app and 53.62s receipt. Copy live rendered
+frames into contiguous arrays (identical pixels), and add the corresponding
+regression assertion. One corrected `self_recovery_v2/` worker uses new single-use
+markers and the same 32-case plan. Its function is bounded to 1740s and child to
+1590s, keeping combined retained function time below the original 1800s reservation.
+This repairs data transport before inference, not an outcome-based rollout retry.

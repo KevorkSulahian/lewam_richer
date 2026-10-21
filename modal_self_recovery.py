@@ -19,11 +19,11 @@ image = (base_image
 
 
 @app.function(image=image, gpu='L40S', cpu=(8, 8), memory=(98304, 98304),
-    volumes={str(STORAGE): volume}, timeout=1800, startup_timeout=600, retries=0,
+    volumes={str(STORAGE): volume}, timeout=1740, startup_timeout=600, retries=0,
     max_containers=1, single_use_containers=True, scaledown_window=2)
 def feasibility():
     os.environ['CUBLAS_WORKSPACE_CONFIG'] = ':4096:8'
-    start = time.monotonic(); out = STORAGE/'results/rich_supervision/modal'/RUN_ID/'self_recovery'
+    start = time.monotonic(); out = STORAGE/'results/rich_supervision/modal'/RUN_ID/'self_recovery_v2'
     out.mkdir(parents=True, exist_ok=True)
     with (out/'started.json').open('x') as handle:
         json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
@@ -37,7 +37,7 @@ def feasibility():
         assert tests['status'] == 'passed'
         result = run_logged([sys.executable, 'scripts/rich/collect_self_recovery.py', '--storage', str(STORAGE),
             '--output', str(out/'feasibility')], root=REMOTE, output=out, name='feasibility',
-            timeout=1650, commit=volume.commit)
+            timeout=1590, commit=volume.commit)
         assert result['status'] == 'passed'
         summary = json.loads((out/'feasibility/summary.json').read_text())
     except Exception as exc:
@@ -53,7 +53,7 @@ def feasibility():
 @app.local_entrypoint()
 def main():
     destination = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
-    snapshot = destination/'feasibility_source'; snapshot.mkdir(parents=True, exist_ok=False)
+    snapshot = destination/'feasibility_v2_source'; snapshot.mkdir(parents=True, exist_ok=False)
     paths = [Path(__file__), ROOT/'experiments/rich_supervision/SELF_RECOVERY_RUN.md',
         *sorted((ROOT/'scripts/rich').glob('*.py')), *sorted((ROOT/'lewam/rich_supervision').glob('*.py')),
         *sorted((ROOT/'tests/rich_supervision').glob('*.py'))]
@@ -63,8 +63,8 @@ def main():
         shutil.copyfile(path, target); hashes[str(path.relative_to(ROOT))] = file_sha256(path)
     atomic_json(snapshot/'source_manifest.json', hashes)
     call = feasibility.spawn()
-    atomic_json(destination/'call.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
+    atomic_json(destination/'call_v2.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
     print(json.dumps({'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
-    result = call.get(timeout=1850); extract_evidence(result['bundle'], destination/'self_recovery')
+    result = call.get(timeout=1790); extract_evidence(result['bundle'], destination/'self_recovery_v2')
     print(json.dumps({'status': result['summary']['status'], 'gate': result['summary'].get('recovery_gate')}), flush=True)
     if result['summary']['status'] == 'failed': raise RuntimeError('Feasibility execution failed; inspect retained evidence')

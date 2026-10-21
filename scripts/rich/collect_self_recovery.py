@@ -59,7 +59,7 @@ def main():
                 frames, states, actions, raw_actions, flags, interventions = [], [], [], [], [], []
                 initial_position = task.sim.data.site_xpos[env._eef_site].copy()
                 writer = VideoWriter(args.output/f"{case['label']}.mp4")
-                frame = env.render(); writer.append_data(frame)
+                frame = np.ascontiguousarray(env.render()); writer.append_data(frame)
                 initial_rgb_sha = array_sha256(frame)
                 def execute(raw, intervention):
                     nonlocal frame
@@ -70,7 +70,7 @@ def main():
                     actions.append(executed); raw_actions.append(raw); interventions.append(intervention)
                     # Same native task/physics; do not stop at the first transient success.
                     env.step(executed)
-                    flags.append(bool(env.env.is_success()['task'])); frame = env.render()
+                    flags.append(bool(env.env.is_success()['task'])); frame = np.ascontiguousarray(env.render())
                     if len(flags)%4 == 0 or flags[-1]: writer.append_data(frame)
                 if case['perturbed']:
                     pulse = np.zeros(7); index = case['index']
