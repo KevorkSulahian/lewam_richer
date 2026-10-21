@@ -19,6 +19,8 @@ def contacts(task):
 
 
 def main():
+    import torch
+    torch.set_num_threads(8); torch.set_num_interop_threads(4)
     from robosuite.environments.base import MujocoEnv
     from lewam.envs.robomimic_gc_env import RoboMimicGCEnv
     p = argparse.ArgumentParser(description=__doc__)
