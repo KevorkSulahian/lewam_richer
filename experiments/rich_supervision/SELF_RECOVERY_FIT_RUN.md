@@ -74,3 +74,13 @@ stages. Controller timeout3h, no retries, single-use marker, stop on child failu
 maximum GPU resource reservation is unchanged and controller proxy adds <=$0.19.
 Run `modal run --detach modal_self_recovery_fit.py`, then synchronize retained
 receipts from the Volume. This repairs orchestration before fitting, not a result retry.
+
+The detached pre-submission app `ap-mukSTem24NghLBIOb28tnr` also stalled while
+uploading the accumulated88MiB report/evidence mount. Exact app state and zero
+containers were checked; no fit call receipt exists. Its TCP connection retained
+120400 unsent bytes and111 retransmissions. Stop only this app and retain its
+wrapper/error receipt. An opt-in `LEWAM_RUNTIME_MINIMAL=1` mount includes only the
+four required contracts/protected-source metadata files; default benchmark images
+are unchanged. Native code, image build/dependency versions, model/data bytes,
+quality gates and compute reservations are unchanged. The same untouched fit
+markers remain single-use. This removes report media from GPU startup uploads.

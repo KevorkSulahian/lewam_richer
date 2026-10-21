@@ -66,8 +66,16 @@ image = (
           "PYTHONUNBUFFERED": "1"})
     .add_local_dir(ROOT / "lewam/rich_supervision", str(REMOTE / "lewam/rich_supervision"))
     .add_local_dir(ROOT / "scripts/rich", str(REMOTE / "scripts/rich"))
-    .add_local_dir(ROOT / "experiments/rich_supervision", str(REMOTE / "experiments/rich_supervision"))
+    .add_local_dir(ROOT / "experiments/rich_supervision", str(REMOTE / "experiments/rich_supervision"),
+                   ignore=["**"] if os.environ.get("LEWAM_RUNTIME_MINIMAL") == "1" else [])
 )
+if os.environ.get("LEWAM_RUNTIME_MINIMAL") == "1":
+    # Runtime jobs need fixed contracts and the protected-source manifest, not
+    # accumulated report figures, browser screenshots or historical receipts.
+    for relative in ["evidence/phase0/upstream_snapshot.json", "SELF_RECOVERY_FIT.json",
+                     "SELF_RECOVERY_FIT_RUN.md", "SELF_RECOVERY_RUN.md"]:
+        image = image.add_local_file(ROOT / "experiments/rich_supervision" / relative,
+                                     str(REMOTE / "experiments/rich_supervision" / relative))
 
 
 def _start(run_id: str, stage: str) -> Path:

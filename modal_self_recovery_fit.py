@@ -6,6 +6,7 @@ import shutil
 import sys
 import time
 import modal
+os.environ['LEWAM_RUNTIME_MINIMAL']='1'
 from modal_lewam import image as base_image,volume,STORAGE,REMOTE
 from lewam.rich_supervision.self_recovery import RUN_ID,FLOW_SEEDS
 from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now,verify_source_snapshot
