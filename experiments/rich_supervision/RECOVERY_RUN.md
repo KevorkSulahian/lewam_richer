@@ -124,3 +124,15 @@ No live state resets, environment changes, extra training IDs, threshold relaxat
 or model-score retry. Bound the repair child to 810 seconds, reserving the other
 half of the original 30-minute window for conditional collection. Actual failures
 and controls remain evidence; an expert that still fails cannot label training.
+
+The first object-relative implementation had an invalid ordering guard: all eight
+source training demonstrations end frame finger contact 3–33 recorded steps before
+first assembly, but the guard required assembly before allowing release. Preserve
+its full sixteen-case failed gate. Correct the guard to allow the recorded opening
+command once object placement is within 1cm and .15rad of the reference placement
+pose, without requiring post-release assembly. Keep frame/tool transforms, speed,
+IDs, disturbances and the teacher quality gate unchanged. This is a code repair,
+not a learned-model score retry. A new `expert_release` marker/output retains both
+versions. Bound the corrective child to 450 seconds and require previous repair
+runtime +450s +810s collection reserve +60s overhead <= the existing 1800s shared
+window. No further expert search is queued if this corrected version fails.

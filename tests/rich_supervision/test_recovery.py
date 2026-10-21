@@ -52,3 +52,11 @@ def test_object_retargeting_preserves_relative_pose_under_changed_reference():
     np.testing.assert_allclose(np.linalg.inv(actual_reference)@target,
                                np.linalg.inv(demo_reference)@demo_target)
     np.testing.assert_allclose(target[:3, 3], [4, 5.1, 6])
+
+
+def test_release_checks_placement_pose_without_requiring_post_release_assembly():
+    from scripts.rich.validate_recovery_expert import pose, placement_ready
+    reference = pose([0, 0, 1], np.eye(3))
+    assert placement_ready(pose([.005, 0, 1], np.eye(3)), reference)
+    assert not placement_ready(pose([.02, 0, 1], np.eye(3)), reference)
+    assert not placement_ready(pose([0, 0, 1], np.diag([-1, -1, 1])), reference)

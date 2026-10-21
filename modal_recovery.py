@@ -77,7 +77,7 @@ def audit(attempt: str = 'audit_v2'):
               volumes={str(STORAGE): volume}, timeout=1800, startup_timeout=600,
               retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
 def expert(attempt: str = 'expert'):
-    if attempt not in ('expert', 'expert_repair'): raise ValueError('Undeclared expert attempt')
+    if attempt not in ('expert', 'expert_repair', 'expert_release'): raise ValueError('Undeclared expert attempt')
     start = time.monotonic(); out = root()
     with (out/f'started_{attempt}.json').open('x') as handle:
         json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
@@ -87,14 +87,18 @@ def expert(attempt: str = 'expert'):
     try:
         assert protected['status'] == 'passed'
         assert json.loads((out/'audit_v3/summary.json').read_text())['status'] == 'passed'
+        if attempt == 'expert_release':
+            used = json.loads((out/'compute_expert_repair.json').read_text())['seconds']
+            if used+450+810+60 > 1800: raise RuntimeError('Shared repair/collection time reservation exhausted')
         check = run_logged([sys.executable, '-m', 'pytest', 'tests/rich_supervision/test_recovery.py',
             'tests/rich_supervision/test_recovery_expert.py', '-q', f'--junitxml={out}/{attempt}_tests.xml'],
             root=REMOTE, output=out, name=f'{attempt}_tests', timeout=60, commit=volume.commit)
         assert check['status'] == 'passed'
         result = run_logged([sys.executable, 'scripts/rich/validate_recovery_expert.py',
             '--storage', str(STORAGE), '--audit', str(out/'audit_v3'), '--output', str(out/attempt),
-            *(['--repair'] if attempt == 'expert_repair' else [])],
-            root=REMOTE, output=out, name=attempt, timeout=810 if attempt == 'expert_repair' else 1650, commit=volume.commit)
+            *(['--repair'] if attempt != 'expert' else [])],
+            root=REMOTE, output=out, name=attempt,
+            timeout=450 if attempt == 'expert_release' else 810 if attempt == 'expert_repair' else 1650, commit=volume.commit)
         if result['status'] != 'passed': raise RuntimeError('Expert validation did not complete')
         summary = json.loads((out/attempt/'summary.json').read_text())
     except Exception as exc:
@@ -111,7 +115,7 @@ def expert(attempt: str = 'expert'):
 def main(attempt: str = 'audit_v2'):
     destination = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     for label in (['cache_proof', 'audit_v3'] if attempt == 'cache_proof' else [attempt]):
-        if label not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof', 'expert', 'expert_repair'):
+        if label not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof', 'expert', 'expert_repair', 'expert_release'):
             raise ValueError('Undeclared audit stage')
         snapshot(destination/f'{label}_source')
         call = expert.spawn(label) if label.startswith('expert') else audit.spawn(label)

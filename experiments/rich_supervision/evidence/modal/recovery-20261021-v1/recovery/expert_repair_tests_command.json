@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "tests/rich_supervision/test_recovery.py",
+    "tests/rich_supervision/test_recovery_expert.py",
+    "-q",
+    "--junitxml=/vol/lewam/results/rich_supervision/modal/recovery-20261021-v1/recovery/expert_repair_tests.xml"
+  ],
+  "elapsed_seconds": 2.0035536119999997,
+  "log": "/vol/lewam/results/rich_supervision/modal/recovery-20261021-v1/recovery/expert_repair_tests.log",
+  "output_tail": ".......                                                                  [100%]\n7 passed in 0.51s\n",
+  "returncode": 0,
+  "started_at": "2026-10-21T10:19:53.968464+00:00",
+  "status": "passed"
+}

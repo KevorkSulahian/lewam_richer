@@ -61,6 +61,12 @@ def object_target(actual_reference, demo_reference, demo_target):
     return actual_reference@np.linalg.inv(demo_reference)@demo_target
 
 
+def placement_ready(actual, reference):
+    position = np.linalg.norm(actual[:3, 3]-reference[:3, 3])
+    angle = np.arccos(np.clip((np.trace(reference[:3, :3]@actual[:3, :3].T)-1)/2, -1, 1))
+    return bool(position < .01 and angle < .15)
+
+
 def object_action(task, step, reference_positions, reference_rotations, reference_objects, phase_sets,
                   raw, ctrl, site):
     if task._check_success():
@@ -77,13 +83,16 @@ def object_action(task, step, reference_positions, reference_rotations, referenc
     waiting = False; gripper = float(raw[6])
     if frame_phase or tool_phase:
         key, base = ('frame', 'stand') if frame_phase else ('tool', 'frame')
-        if grasp(key):
-            desired_object = object_target(actual[base], reference_objects[step][base], reference_objects[next_step][key])
+        desired_object = object_target(actual[base], reference_objects[step][base], reference_objects[next_step][key])
+        # The source releases before gravity completes insertion: proximity to
+        # its placement pose, rather than completed assembly, permits release.
+        if gripper < 0 and placement_ready(actual[key], desired_object):
+            target = object_target(actual[base], reference_objects[step][base], demo_eef)
+        elif grasp(key):
             target = object_target(desired_object, actual[key], actual_eef)
+            if gripper < 0: waiting = True; gripper = 1.
         else:
             target = object_target(actual[key], reference_objects[step][key], demo_eef)
-            waiting = True; gripper = 1.
-        if frame_phase and next_step not in phase_sets['frame_finger_contact'] and not task._check_frame_assembled():
             waiting = True; gripper = 1.
     else:
         base = 'tool' if step < min(phase_sets['tool_finger_contact']) else 'frame'
