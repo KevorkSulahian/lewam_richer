@@ -2,6 +2,8 @@
 
 - On 2026-10-21 the user paused the recovery pilot, then explicitly said "continue", resuming its existing authorized scope. Read `experiments/rich_supervision/RECOVERY_STATUS.md` for the saved point. Preserve the first offline audit failure; diagnose restoration checks before any dependent recovery collection or fit.
 
+- Recovery audit now passes 60/60 exact initial images and terminal outcomes with verified native Euler contact-cache reconstruction. Ordinary forward checks had two success mismatches because native geometry precedes the final 2ms position update. Keep failed audits/replays and the exact 469-state/cache proof. Failure counts: frame insertion 9, hanging 6, tool grasp 1; target frame insertion. Eight training-only demonstration expert checks are next; no model fitting or new policy evaluation has started. See `RECOVERY_STATUS.md` and the verified audit receipts.
+
 - The user's 2026-10-21 "ok let's do that" authorizes the new bounded recovery-data pilot in `experiments/rich_supervision/RECOVERY_RUN.md`: diagnose existing controlled failures, verify actual successful training-only recovery actions, then a gated equal-update ordinary-versus-recovery comparison. Do not train on validation/test corrections or unverified expert actions. Keep the completed coverage study unchanged; preserve every expert control and failed attempt. An invalid expert gate stops dependent fitting and must be reported honestly. No sealed test or final four-arm study.
 
 - Commit completed changes and push them to the project's GitHub remote at each completed milestone. Verify the push succeeded and include the commit or repository link in the handoff. Do not force-push or rewrite shared history without explicit authorization.

@@ -73,17 +73,49 @@ def audit(attempt: str = 'audit_v2'):
     return {'summary': summary, 'bundle': evidence_bundle(out)}
 
 
+@app.function(image=image, gpu='L40S', cpu=(8, 8), memory=(98304, 98304),
+              volumes={str(STORAGE): volume}, timeout=1800, startup_timeout=600,
+              retries=0, max_containers=1, single_use_containers=True, scaledown_window=2)
+def expert():
+    start = time.monotonic(); out = root()
+    with (out/'started_expert.json').open('x') as handle:
+        json.dump({'created_at': utc_now(), 'container_id': os.environ.get('MODAL_TASK_ID')}, handle)
+    volume.commit()
+    protected = verify_source_snapshot(REMOTE, REMOTE/'experiments/rich_supervision/evidence/phase0/upstream_snapshot.json')
+    atomic_json(out/'protected_expert.json', protected)
+    try:
+        assert protected['status'] == 'passed'
+        assert json.loads((out/'audit_v3/summary.json').read_text())['status'] == 'passed'
+        check = run_logged([sys.executable, '-m', 'pytest', 'tests/rich_supervision/test_recovery.py',
+            'tests/rich_supervision/test_recovery_expert.py', '-q', f'--junitxml={out}/expert_tests.xml'],
+            root=REMOTE, output=out, name='expert_tests', timeout=90, commit=volume.commit)
+        assert check['status'] == 'passed'
+        result = run_logged([sys.executable, 'scripts/rich/validate_recovery_expert.py',
+            '--storage', str(STORAGE), '--audit', str(out/'audit_v3'), '--output', str(out/'expert')],
+            root=REMOTE, output=out, name='expert', timeout=1650, commit=volume.commit)
+        if result['status'] != 'passed': raise RuntimeError('Expert validation did not complete')
+        summary = json.loads((out/'expert/summary.json').read_text())
+    except Exception as exc:
+        summary = {'status': 'failed', 'error': f'{type(exc).__name__}: {exc}'}
+    seconds = time.monotonic()-start
+    atomic_json(out/'summary_expert.json', summary)
+    atomic_json(out/'compute_expert.json', {'seconds': seconds, 'retained_rate_usd_per_second': .00085992,
+        'resource_proxy_usd_not_invoice': seconds*.00085992, 'exclusions': 'Build/startup/storage/egress'})
+    volume.commit()
+    return {'summary': summary, 'bundle': evidence_bundle(out)}
+
+
 @app.local_entrypoint()
 def main(attempt: str = 'audit_v2'):
     destination = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     for label in (['cache_proof', 'audit_v3'] if attempt == 'cache_proof' else [attempt]):
-        if label not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof'):
+        if label not in ('audit_v2', 'audit_v3', 'terminal', 'terminal2', 'cache_proof', 'expert'):
             raise ValueError('Undeclared audit stage')
         snapshot(destination/f'{label}_source')
-        call = audit.spawn(label)
+        call = expert.spawn() if label == 'expert' else audit.spawn(label)
         atomic_json(destination/f'call_{label}.json', {'created_at': utc_now(), 'app_id': app.app_id, 'call_id': call.object_id})
         print(json.dumps({'stage': label, 'app_id': app.app_id, 'call_id': call.object_id}), flush=True)
-        result = call.get(timeout=400)
+        result = call.get(timeout=1850 if label == 'expert' else 400)
         extract_evidence(result['bundle'], destination/'recovery')
         print(json.dumps({'status': result['summary']['status'], 'stage': label,
             'failure_counts': result['summary'].get('failure_counts'),

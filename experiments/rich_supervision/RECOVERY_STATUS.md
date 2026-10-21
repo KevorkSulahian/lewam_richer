@@ -1,10 +1,11 @@
 # Recovery pilot — resumed
 
 The user explicitly resumed with "continue" after the recorded pause.
-No new training or recovery expert rollout has started. The completed
-coverage-duration experiment is unchanged. Offline attempt `audit_v2` adds
-per-record image-error and terminal-success diagnostics while retaining the
-original exact verification gate and all original failed receipts.
+The failure audit now passes all sixty starting-image and terminal-success
+checks. Nine of sixteen failed recordings never insert the frame; six fail to
+hang the tool and one never grasps it. Frame insertion is the fixed recovery target.
+The same thirty familiar starts are reused at two flow seeds. No new policy
+training/evaluation has started; expert feasibility is the next gated stage.
 
 ## Saved work
 
@@ -23,17 +24,27 @@ original exact verification gate and all original failed receipts.
   `/results/rich_supervision/modal/recovery-20261021-v1/recovery/`.
 - Study-only shutdown check: `evidence/modal/recovery-20261021-v1/shutdown_pause.json`.
 
-## Resume point
+## Current result and next stage
 
-Inspect `recovery/failure_audit_command.json` and the saved source. The assertion
-currently occurs before per-record diagnostic details are written. Preserve that
-failure, add individual image-error and terminal-flag diagnostics before the guard,
-then investigate the mismatch without rerunning any historical policy evaluation
-or silently lowering the gate. A new output directory / attempt marker must retain
-the original failed offline audit. No repair has been implemented yet.
+The first full stored-action replay reproduced all 469 states exactly. A normal
+forward refresh changed terminal success without changing packed coordinates.
+The second stored stream diverged by 1.11e-16 at step zero and is retained as a
+failed diagnostic, not a new score. A separate proof recovered the original native
+Euler contact cache with maximum geometry error 4.44e-16, identical contact pairs,
+exactly unchanged packed state and both original terminal flags. `audit_v3` then
+reconstructed every active state and passed **60/60 exact initial images and
+60/60 terminal-success flags**. No threshold or historical evaluator was changed.
+See `recovery/cache_proof/summary.json` and `recovery/audit_v3/summary.json`.
 
-After a valid audit, implement and validate a training-only recovery expert under
-the declared bound. Actual successful executed corrections in at least four
-training demonstrations are required before data collection or fitting. The
-expert implementation and conditional training/evaluation are still pending.
-RLM resources have not been changed.
+Expert feasibility now uses eight fixed training demonstrations, four cases each:
+raw control, disturbed raw, tracking control, disturbed tracking. It requires at
+least four distinct corrected demonstrations with successful matched controls,
+at least 5mm executed disturbance and three consecutive native successes. Its
+math/coordinate-frame tests must pass on the canonical runtime before execution.
+The expert is privileged and training-only. These are local disturbances of
+training demonstrations, not actual learner failures. No fitting or recovery-set
+collection may start before this gate passes. Preserve all attempts and controls.
+
+Latest execution metadata and study-only shutdown receipts live under this run's
+evidence directory. The old pause shutdown receipt refers only to the earlier
+stopped app, not subsequently resumed work. RLM resources remain unchanged.

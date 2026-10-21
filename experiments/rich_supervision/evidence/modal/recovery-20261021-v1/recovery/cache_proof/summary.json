@@ -1,0 +1,32 @@
+{
+  "exact_replay_proof": {
+    "cached_geometry_max_errors": {
+      "geom_xmat": 4.440892098500626e-16,
+      "geom_xpos": 2.220446049250313e-16,
+      "site_xmat": 4.440892098500626e-16,
+      "site_xpos": 2.220446049250313e-16
+    },
+    "contact_pairs_equal": true,
+    "executed": 469,
+    "full_action_replay_max_state_error": 0.0,
+    "integrator": 0,
+    "native_success": true,
+    "ordinary_forward_success": false,
+    "packed_state_exact_after_reconstruction": true,
+    "recovered_cached_success": true,
+    "timestep": 0.002
+  },
+  "helper_sha256": "6b2edcd1104bd9099bd6357d44adb3226b2040b6f9c12c4a17d94f71e6a2e9e9",
+  "new_policy_evaluations": 0,
+  "primary_source": "https://github.com/google-deepmind/mujoco/blob/3.8.1/src/engine/engine_forward.c",
+  "scope": "Inverse one semi-implicit Euler position update recovers native step1 geometry; ordinary qpos-forward reports a different time within the last 2ms step.",
+  "second_original_terminal": {
+    "native_success": true,
+    "packed_state_exact": true,
+    "reconstructed_cached_success": true
+  },
+  "source_sha256": "49d15d9d6b88cca87e98882e17bc788b481d19f9f4cd2b46defe0272484bedd4",
+  "status": "passed",
+  "test_evaluated": false,
+  "training": false
+}
