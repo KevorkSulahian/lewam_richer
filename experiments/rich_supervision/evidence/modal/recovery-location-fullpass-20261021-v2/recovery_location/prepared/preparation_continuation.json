@@ -1,0 +1,17 @@
+{
+  "parent_controller_sha256": "81979d9adcdc380958395e10b62c4c677090296bafc1c1c9079ef8a09dbda5d0",
+  "parent_resource_proxy_usd_not_invoice": 0.13427441986914698,
+  "parent_run": "recovery-location-fullpass-20261021-v1",
+  "reason": "Four-image native check versus 128-image cached-prefix batches changed floating-point rounding. Check identical 128-image batches; tolerances unchanged. No fits or scored rollouts ran.",
+  "source_cache_hashes": {
+    "alignment.json": "2502aa1950855a4103e4997d538fdb4ab57034170d03cce7de606ae17624cf99",
+    "episodes.json": "7375d8ffe4d1e692204900f0e97b0f4662fa7e3d5f922cbcef04cc42d3d62152",
+    "frozen_trunk.npy": "a933db2016f414643302036edabc69199b2c4b64a4b526b7fdc9be6cd7bc1691",
+    "row_identities.json": "ad4ea3a785aa69d6f6cd25fcebd24f529b2217a993085dc0c5d276be41edfd4e",
+    "targets.npz": "6373fc3791a1b7d12073bc7d06ce1372c7a08a4ea691fcdf06177fe858a2c739",
+    "teacher_features.npy": "1b210fb7f9df076cb8102e5eeb34f86680143adffedf13b39221bef93421d408",
+    "validation_windows.npz": "e0c6915b654839398a806fa90a0b09ba25703f107ed7d891d502febb0be962dc",
+    "windows.npz": "32bc60a0daebcd1033b640303ef81aa0ff3d888202e29159440adccf5fed9cee"
+  },
+  "status": "passed"
+}

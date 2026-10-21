@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/train_recovery_location.py",
+    "--stage",
+    "prepare",
+    "--storage",
+    "/vol/lewam",
+    "--output",
+    "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/prepared"
+  ],
+  "elapsed_seconds": 103.962113297,
+  "log": "/vol/lewam/results/rich_supervision/modal/recovery-location-fullpass-20261021-v2/recovery_location/prepare.log",
+  "output_tail": "/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install 'stable-worldmodel[env]' or pip install ale-py.\n  from stable_worldmodel.envs import ale  # noqa: F401\n15:49:58 | INFO  | __init__.py | generated new fontManager\n/root/lewam/scripts/rich/train_recovery_location.py:179: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)\n  errors.append(dict(iteration=iteration,output_max_error=float((full-cached).abs().max()),gradient_max_error=max(float((a-b).abs().max()) for a,b in zip(g1,g2))))\n{\"stage\": \"warm_head\", \"pass_number\": 1, \"examples\": 58623, \"loss\": 0.014655610744163054}\n{\"stage\": \"warm_head\", \"pass_number\": 2, \"examples\": 58623, \"loss\": 0.004592044923087287}\n{\"stage\": \"warm_head\", \"pass_number\": 3, \"examples\": 58623, \"loss\": 0.003885368793034374}\n{\"stage\": \"warm_head\", \"pass_number\": 4, \"examples\": 58623, \"loss\": 0.003499823250241098}\n{\"stage\": \"warm_head\", \"pass_number\": 5, \"examples\": 58623, \"loss\": 0.0032488559174815267}\n",
+  "returncode": 0,
+  "started_at": "2026-10-21T15:49:48.871652+00:00",
+  "status": "passed"
+}

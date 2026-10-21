@@ -1,0 +1,60 @@
+{
+  "decoded_pixels_sha256": "847e4d105c64bf3564072e2cbb6448b44a17fb1aa32ef312d4503f25163ef688",
+  "files": {
+    "episodes.json": "7375d8ffe4d1e692204900f0e97b0f4662fa7e3d5f922cbcef04cc42d3d62152",
+    "frozen_trunk.npy": "a933db2016f414643302036edabc69199b2c4b64a4b526b7fdc9be6cd7bc1691",
+    "row_identities.json": "ad4ea3a785aa69d6f6cd25fcebd24f529b2217a993085dc0c5d276be41edfd4e",
+    "targets.npz": "6373fc3791a1b7d12073bc7d06ce1372c7a08a4ea691fcdf06177fe858a2c739",
+    "teacher_features.npy": "1b210fb7f9df076cb8102e5eeb34f86680143adffedf13b39221bef93421d408",
+    "validation_windows.npz": "e0c6915b654839398a806fa90a0b09ba25703f107ed7d891d502febb0be962dc",
+    "warm_head.pt": "0a7d5916e8d198cc056f370d98c1c99ad5180fdc65f6c45e4a754d7de2a9cdb0",
+    "windows.npz": "32bc60a0daebcd1033b640303ef81aa0ff3d888202e29159440adccf5fed9cee"
+  },
+  "maximum_recovery_rgb_mae": 0.0,
+  "ordinary_action_rows": 56729,
+  "ordinary_episodes": 120,
+  "ordinary_labels_sha256": "a590edba1f9f1e731e5c58e08b693bd6ff8b96813eb86d82735970d478f77e62",
+  "recovery_action_rows": 1894,
+  "recovery_episodes": 7,
+  "recovery_trace_hashes": [
+    [
+      "episode_00001_70007_disturbed",
+      "10c2dcc35bb5520d6737e1f486ddc815423ab5076b2092782371a53a82b144ec"
+    ],
+    [
+      "episode_00001_170007_disturbed",
+      "d3ce679dbaf528a25a83bdfd172a246eb87d4b8b010d240226ed498a694a79a8"
+    ],
+    [
+      "episode_00003_70007_disturbed",
+      "b359fda86a9066195f7b92a2dd68b952ea7ee023e476f988c63bcf79556068ce"
+    ],
+    [
+      "episode_00003_170007_disturbed",
+      "6068f52d580ecb8590ea6f69fd294ea9152bcca59acd98f22e01da8bf42d1d11"
+    ],
+    [
+      "episode_00005_170007_disturbed",
+      "80837a4347c9f89c65494a4d4d862e7bedb12582b59b8a16727d0b499f7b3b14"
+    ],
+    [
+      "episode_00007_170007_disturbed",
+      "81716fe42cb123a52849c574103aaa6806dfd71c47e35a7454adf99630dd6c9d"
+    ],
+    [
+      "episode_00008_70007_disturbed",
+      "ded0211e07c525e7fdc7692f50be8921ef6f773b5009697859df3991d81f57f6"
+    ]
+  ],
+  "run_id": "recovery-location-fullpass-20261021-v2",
+  "seconds": 79.39629789899999,
+  "source_checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0",
+  "source_config_sha256": "4c1f832f928364ce6a7e0a78a8165ad51e02920c6b999e517909e45bdc8653ac",
+  "source_sha256": "4e25eb18771ec3dbb4eb9c968dd6b3e488bae61bc5ec23d088f5a818c36e9f69",
+  "split_sha256": "80e191299d271c2cc6d1763e6199fbfab566afacb5bf8469a834fa95d5fbdc9e",
+  "status": "passed",
+  "test_labels_generated": false,
+  "train_action_rows": 58623,
+  "validation_action_rows": 14460,
+  "warm_head_state_sha256": "34f8a22cd221583b273f7ee34f0fdb18e0fe7dc9cb0814586eb950193e01b383"
+}
