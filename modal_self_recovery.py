@@ -13,7 +13,7 @@ from lewam.rich_supervision.remote_runtime import run_logged, evidence_bundle, e
 ROOT = Path(__file__).resolve().parent
 if not (ROOT/'pyproject.toml').exists(): ROOT = REMOTE
 app = modal.App('lewam-self-recovery-pilot')
-image = (base_image.env({'CUBLAS_WORKSPACE_CONFIG': ':4096:8'})
+image = (base_image
     .add_local_file(ROOT/'modal_lewam.py', '/root/modal_lewam.py')
     .add_local_dir(ROOT/'tests/rich_supervision', str(REMOTE/'tests/rich_supervision')))
 
@@ -22,6 +22,7 @@ image = (base_image.env({'CUBLAS_WORKSPACE_CONFIG': ':4096:8'})
     volumes={str(STORAGE): volume}, timeout=1800, startup_timeout=600, retries=0,
     max_containers=1, single_use_containers=True, scaledown_window=2)
 def feasibility():
+    os.environ['CUBLAS_WORKSPACE_CONFIG'] = ':4096:8'
     start = time.monotonic(); out = STORAGE/'results/rich_supervision/modal'/RUN_ID/'self_recovery'
     out.mkdir(parents=True, exist_ok=True)
     with (out/'started.json').open('x') as handle:

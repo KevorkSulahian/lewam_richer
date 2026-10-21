@@ -61,3 +61,11 @@ untouched. No fitting is executable in this feasibility job.
 
 Commit/push the executable milestone before launch, verify artifact readback and
 project-only worker shutdown, and provide charts and representative real recordings.
+
+## Pre-launch engineering repair
+
+The first app (`ap-rjb8cK06uhjayDydm2Wjq4`) was rejected before function
+submission: adding an image environment layer after the base image's local mounts
+is invalid in Modal. No GPU attempt or rollout ran. Preserve its receipt. Set
+the deterministic CUBLAS environment in the function before child creation,
+with the same fixed plan and original single-use run marker still unused.
