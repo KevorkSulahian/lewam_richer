@@ -1,0 +1,137 @@
+{
+  "binding": {
+    "expected": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30"
+    ],
+    "findingMatches": true,
+    "scores": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30"
+    ],
+    "sourceMatches": true
+  },
+  "checked_at": "2026-10-21T17:14:32.376Z",
+  "desktop": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 161.67252604166666,
+      "range": 236
+    }
+  ],
+  "episodes": [
+    "episode_00000 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00002 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00025 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00033 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00034 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00039 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00042 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00052 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00061 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00063 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00065 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00067 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00073 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00089 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00098 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00108 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00112 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00118 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00120 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00128 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00132 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00143 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00148 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00155 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00157 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00159 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00160 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00175 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00190 \u00b7 same validation starting state; policy and noise seed labeled separately.",
+    "episode_00193 \u00b7 same validation starting state; policy and noise seed labeled separately."
+  ],
+  "methods": [
+    {
+      "expected": "agent/frozen_70007/env_0.mp4",
+      "label": "Frozen P (reused) \u00b7 70007",
+      "source": "agent/frozen_70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/recovery_70007/env_0.mp4",
+      "label": "Recovery \u00b7 ten passes \u00b7 70007",
+      "source": "agent/recovery_70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/combined_70007/env_0.mp4",
+      "label": "Recovery + location \u00b7 ten passes \u00b7 70007",
+      "source": "agent/combined_70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/frozen_170007/env_0.mp4",
+      "label": "Frozen P (reused) \u00b7 170007",
+      "source": "agent/frozen_170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/recovery_170007/env_0.mp4",
+      "label": "Recovery \u00b7 ten passes \u00b7 170007",
+      "source": "agent/recovery_170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/combined_170007/env_0.mp4",
+      "label": "Recovery + location \u00b7 ten passes \u00b7 170007",
+      "source": "agent/combined_170007/env_0.mp4",
+      "width": 224
+    }
+  ],
+  "mobile": {
+    "scrollWidth": 411,
+    "stacked": true,
+    "width": 411
+  },
+  "mobileFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 160.826171875,
+      "range": 236
+    }
+  ],
+  "playback": [
+    3.414064,
+    3.413256
+  ],
+  "range": {
+    "bytes": 100,
+    "status": 206
+  },
+  "rates": [
+    2,
+    2
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4186/"
+}
