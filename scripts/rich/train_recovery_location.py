@@ -23,7 +23,7 @@ def configure():
     random.seed(7);np.random.seed(7);torch.manual_seed(7);torch.cuda.manual_seed_all(7)
 
 
-def preparation(storage,out):
+def build_cache(storage,out):
     import h5py
     import hdf5plugin
     import torch
@@ -120,18 +120,64 @@ def preparation(storage,out):
     np.savez(out/'windows.npz',**{k:v for k,v in windows.items() if k!='identities'})
     np.savez(out/'validation_windows.npz',**{k:v for k,v in val_windows.items() if k!='identities'})
     atomic_json(out/'row_identities.json',windows['identities'])
+
+
+def preparation(storage,out):
+    import shutil
+    import torch
+    from lewam.eval.loaders import load_lewam
+    from lewam.rich_supervision.reproducibility import rng_scope,atomic_torch_save,state_hash
+    from lewam.rich_supervision.splits import validate_split
+    from scripts.train_lewam import _IMG_MEAN,_IMG_STD
+    tick=time.monotonic()
+    # Explicit engineering continuation: the earlier run stopped before any fit.
+    # Reuse its complete immutable cache, never rerun or erase its failed check.
+    parent_run='recovery-location-fullpass-20261021-v1'
+    parent=storage/'results/rich_supervision/modal'/parent_run/'recovery_location'
+    failed=json.loads((parent/'controller_summary.json').read_text())
+    assert failed['status']=='failed' and [r['stage'] for r in failed['calls']]==['prepare']
+    assert json.loads((parent/'protected_prepare.json').read_text())['status']=='passed'
+    assert json.loads((parent/'tests_command.json').read_text())['status']=='passed'
+    failure=json.loads((parent/'prepare_command.json').read_text())
+    assert failure['status']=='failed' and 'Tensor-likes are not close' in failure['output_tail']
+    out.mkdir(parents=True,exist_ok=False);copied={}
+    for name in ['frozen_trunk.npy','teacher_features.npy','targets.npz','episodes.json','windows.npz','validation_windows.npz','row_identities.json','alignment.json']:
+        origin=parent/'prepared'/name;destination=out/name
+        digest=file_sha256(origin);shutil.copyfile(origin,destination);assert file_sha256(destination)==digest;copied[name]=digest
+    shutil.copytree(parent/'prepared/alignment',out/'alignment')
+    parent_cost=sum(json.loads(p.read_text())['resource_proxy_usd_not_invoice'] for p in parent.glob('compute_*.json'))
+    atomic_json(out/'preparation_continuation.json',dict(status='passed',parent_run=parent_run,parent_controller_sha256=file_sha256(parent/'controller_summary.json'),
+        source_cache_hashes=copied,parent_resource_proxy_usd_not_invoice=parent_cost,
+        reason='Four-image native check versus 128-image cached-prefix batches changed floating-point rounding. Check identical 128-image batches; tolerances unchanged. No fits or scored rollouts ran.'))
+    source=storage/'checkpoints'/SOURCE_POLICY;assert file_sha256(source/'lewam_best.pt')==SOURCE_SHA256
+    policy,config=load_lewam(SOURCE_POLICY);policy=policy.cuda().eval().requires_grad_(False)
+    prefix=np.load(out/'frozen_trunk.npy',mmap_mode='r');original=np.load(out/'teacher_features.npy')
+    cursor=len(prefix);assert cursor==73240 and prefix.dtype==np.float32 and original.shape==(cursor,192)
+    windows=dict(np.load(out/'windows.npz'));val_windows=dict(np.load(out/'validation_windows.npz'))
+    geometry=[np.load(out/'targets.npz')['geometry']];episodes=json.loads((out/'episodes.json').read_text())
+    alignment=json.loads((out/'alignment.json').read_text());assert len(alignment)==21 and max(r['rgb_mean_absolute_error'] for r in alignment)<=1
+    split=json.loads((storage/'q/q-prepare-20261019-v4/split.json').read_text());validate_split(split)
+    assert file_sha256(storage/'datasets/toolhang.h5')==split['dataset_sha256']
+    fingerprint=json.loads((storage/'decomp/toolhang/source_fingerprint.json').read_text())
+    assert file_sha256(storage/'decomp/toolhang/pixels.npy')==fingerprint['decoded_sha256']
+    labels=storage/'results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/labels'
+    label_manifest=json.loads((labels/'manifest.json').read_text());assert file_sha256(labels/'task_targets.npz')==label_manifest['label_sha256']
+    manifest=json.loads((ROOT/'experiments/rich_supervision/SELF_RECOVERY_FIT.json').read_text())
+    inventory={e['episode_id']:e for e in split['episodes']};first=inventory[split['partitions']['train'][0]]
+    assert first['length']>=128
+    pixels=np.load(storage/'decomp/toolhang/pixels.npy',mmap_mode='r');all_images=np.array(pixels[first['offset']:first['offset']+128],copy=True)
     # Native encoder and prefix-cache equivalence: outputs, trainable gradients, one optimizer update.
     for name,param in policy.named_parameters():param.requires_grad_(trainable(name))
-    policy.eval();sample=torch.from_numpy(all_images[:4].copy()).cuda().float()/255
+    policy.eval();sample=torch.from_numpy(all_images[:128].copy()).cuda().float()/255
     sample=(sample-_IMG_MEAN.cuda())/_IMG_STD.cuda();params=[p for n,p in policy.encoder.named_parameters() if p.requires_grad]
     optimizer=torch.optim.SGD(params,lr=1e-6);errors=[]
     for iteration in range(2):
-        full=policy.encode(sample);cached=tail_encode(policy.encoder,torch.from_numpy(np.array(prefix[:4])).cuda())
+        full=policy.encode(sample);cached=tail_encode(policy.encoder,torch.from_numpy(np.array(prefix[:128])).cuda())
         torch.testing.assert_close(full,cached,rtol=1e-5,atol=1e-6)
         g1=torch.autograd.grad(full.square().mean(),params);g2=torch.autograd.grad(cached.square().mean(),params)
         for a,b in zip(g1,g2):torch.testing.assert_close(a,b,rtol=2e-4,atol=2e-6)
         errors.append(dict(iteration=iteration,output_max_error=float((full-cached).abs().max()),gradient_max_error=max(float((a-b).abs().max()) for a,b in zip(g1,g2))))
-        optimizer.zero_grad();tail_encode(policy.encoder,torch.from_numpy(np.array(prefix[:4])).cuda()).square().mean().backward();optimizer.step()
+        optimizer.zero_grad();tail_encode(policy.encoder,torch.from_numpy(np.array(prefix[:128])).cuda()).square().mean().backward();optimizer.step()
     policy.load_state_dict(torch.load(source/'lewam_best.pt',map_location='cuda',weights_only=True));policy.eval()
     z=torch.from_numpy(original[:4]).cuda()[:,None].repeat(1,2,1);pad=torch.zeros(4,2,dtype=torch.bool,device='cuda')
     act=torch.zeros(4,10,7,device='cuda');valid=torch.ones(4,10,device='cuda')

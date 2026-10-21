@@ -2,7 +2,7 @@
 import numpy as np
 from .recovery_fitting import temporal_rows
 
-RUN_ID='recovery-location-fullpass-20261021-v1'
+RUN_ID='recovery-location-fullpass-20261021-v2'
 REFERENCE_RUN='self-recovery-20261021-v1'
 FLOW_SEEDS=(70007,170007)
 ARMS=('recovery','combined')

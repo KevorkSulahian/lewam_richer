@@ -81,8 +81,8 @@ def main():
         pairs[f'combined_vs_recovery_{seed}']=paired(outcomes[f'recovery_{seed}']['episode_successes'],outcomes[f'combined_{seed}']['episode_successes'])
     costs=[json.loads(p.read_text())['resource_proxy_usd_not_invoice'] for p in fit.glob('compute_*.json')]
     atomic_json(fit/'comparison.json',dict(status='passed',outcomes=outcomes,pairs=pairs,matched_noise=matched,videos=videos,traces=traces,canonical_tests=tests,
-        checkpoint_and_data_cpu_verification=True,resource_proxy_usd_not_invoice=sum(costs)+runtime['resource_proxy_usd_not_invoice'],
-        new_native_rollouts=120,reused_frozen_rollouts=60,recorded_native_rollouts=180,unique_validation_starts=30,test_evaluated=False,
+        checkpoint_and_data_cpu_verification=True,resource_proxy_usd_not_invoice=sum(costs)+runtime['resource_proxy_usd_not_invoice']+json.loads((fit/'prepared/preparation_continuation.json').read_text())['parent_resource_proxy_usd_not_invoice'],
+        parent_preparation_resource_proxy_usd_not_invoice=json.loads((fit/'prepared/preparation_continuation.json').read_text())['parent_resource_proxy_usd_not_invoice'],new_native_rollouts=120,reused_frozen_rollouts=60,recorded_native_rollouts=180,unique_validation_starts=30,test_evaluated=False,
         analyzer_sha256=file_sha256(Path(__file__))))
     print(json.dumps(dict(status='passed',scores={k:r['successes'] for k,r in outcomes.items()})),flush=True)
 

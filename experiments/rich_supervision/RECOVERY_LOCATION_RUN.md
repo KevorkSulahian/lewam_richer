@@ -2,7 +2,7 @@
 
 The user authorized combining recovery examples and location supervision, then
 explicitly required enough training and repeated exposure to the whole dataset.
-New run: `recovery-location-fullpass-20261021-v1`. Earlier pilots remain immutable.
+New run: `recovery-location-fullpass-20261021-v2`. Earlier pilots remain immutable.
 
 ## Question and fixed comparison
 
@@ -96,3 +96,15 @@ per-pass checkpoints to permit an evidence-preserving recovery from interruption
 do not silently restart completed fits. Commit/push the executable milestone before
 launch, verify startup, and provide automated small-receipt progress plus visual
 reports/inference, source/checkpoint hashes, readback and project-only shutdown.
+
+## Preserved preparation-only engineering failure
+
+Run `recovery-location-fullpass-20261021-v1` stopped at the strict encoder-gradient
+parity gate, before either fit or any scored rollout. It compared four-image native
+execution with early features cached in128-image batches; different GPU reduction
+rounding exceeded the fixed gradient tolerance (largest shown error1.28e-5).
+The corrected v2 checks both paths with the SAME128-image batch, before and after
+an update, without loosening tolerances. It reuses the complete immutable v1 cache
+with byte hashes and preserves its failed logs/source/cost receipts. All21 recovery
+RGB reconstructions were pixel-exact and nine remote canonical tests passed.
+This is a preparation repair, not a scored retry or completed-fit rerun.

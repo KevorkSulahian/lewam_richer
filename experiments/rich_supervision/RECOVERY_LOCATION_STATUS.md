@@ -1,6 +1,6 @@
-# Recovery plus location: pending launch
+# Recovery plus location: preparation repair pending launch
 
-The authorized bounded run is `recovery-location-fullpass-20261021-v1`.
+The authorized bounded run is `recovery-location-fullpass-20261021-v2`.
 Executable contract: [ten full passes](RECOVERY_LOCATION_RUN.md).
 Each arm must see all58,623 eligible ordinary/recovery action-start examples ten
 complete times:586,230 presentations,9,160 updates, all120 TRAIN demonstrations.
@@ -21,3 +21,5 @@ stops only exact pilot apps and commits/pushes. Its state lives outside Git at
 Inspect call IDs/started markers before any recovery; never duplicate a completed fit.
 The worker stops on gate errors or concurrent guarded edits. User stop requests
 supersede background work. RLM resources remain separate.
+
+The first preparation-only attempt v1 stopped on a batch-size-sensitive gradient parity comparison before any fit. All21 RGB checks and nine tests passed. Its cache is reused with exact byte hashes; v2 compares both paths at128 images with unchanged tolerances. Failure source/receipts remain in the v1 evidence folder.

@@ -57,6 +57,8 @@ asyncio.run(main())
     files=[ROOT/'AGENTS.md',ROOT/'modal_recovery_location.py',exp/'RECOVERY_LOCATION_RUN.md',exp/'RECOVERY_LOCATION_REPORT.md',exp/'RECOVERY_LOCATION_STATUS.md',
         ROOT/'lewam/rich_supervision/recovery_location.py',*list((ROOT/'scripts/rich').glob('*recovery_location*')),*list((ROOT/'tests/rich_supervision').glob('test_recovery_location*')),
         *list((exp/'figures').glob('recovery_location*'))]
+    parent=exp/'evidence/modal/recovery-location-fullpass-20261021-v1'
+    files += [p for p in parent.rglob('*') if p.is_file() and p.suffix in {'.json','.xml','.txt','.py','.md','.mjs','.html'} and p.name not in {'row_identities.json','gradients.json'}]
     files += [p for p in ev.rglob('*') if p.is_file() and p.suffix in {'.json','.xml','.txt','.py','.md','.mjs','.html'} and p.name not in {'artifact_verification.json','gradients.json','row_identities.json'}]
     pairs.extend((p,f'/artifacts/recovery_location/{RUN_ID}/report/{p.relative_to(ROOT)}') for p in dict.fromkeys(files) if p.is_file())
     volume=modal.Volume.from_name('lewam-rich-supervision-storage')

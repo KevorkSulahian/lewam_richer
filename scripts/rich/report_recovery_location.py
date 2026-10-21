@@ -143,7 +143,7 @@ start at noise70007, irrespective of outcome.
 
 ## Verification and limits
 
-Native cached-tail outputs and gradients agree with the full encoder before and
+The first preparation-only parity check failed because it mixed batch4 native and batch128 cached computations. Its source/error/cost are preserved; no fit ran. The corrected check uses the same128-image batch in both paths with unchanged tolerances. Native cached-tail outputs and gradients agree with the full encoder before and
 after an update. Only immutable early blocks are cached; trainable blocks recompute
 each update. All21 fixed recovery RGB reconstruction checks passed the preset
 MAE<=1/255-scale gate. Ordinary location labels remain simulator-version reconstructed
