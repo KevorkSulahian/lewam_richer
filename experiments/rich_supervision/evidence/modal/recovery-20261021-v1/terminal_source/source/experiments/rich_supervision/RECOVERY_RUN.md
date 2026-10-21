@@ -1,0 +1,75 @@
+# Targeted recovery data: bounded pilot
+
+The user accepted the proposed failure diagnosis, validated recovery-data collection
+and equal-update comparison on 2026-10-21 ("ok let's do that"). Keep the completed
+coverage-duration experiment unchanged. New run: `recovery-20261021-v1`.
+
+## Gates and data boundaries
+
+1. Reconstruct grasp/assembly/hanging stages from the sixty existing frozen
+   controlled recordings (thirty familiar starts, two flow seeds), without live
+   actions or new policy rollouts. Check source/trace hashes, restored initial
+   RGB and native terminal-success agreement. Pick the most frequent exclusive
+   failure category, with fixed category order breaking ties. Counts describe
+   repeated familiar validation recordings, not sixty independent demos.
+2. Use training episodes only to develop a demonstration-guided recovery expert.
+   Validate ordinary demonstration continuation in the unchanged pinned runtime,
+   then execute bounded action disturbances and attempt recovery. Correctness
+   requires actual native simulator success after executed bounded finite actions;
+   a restored successful state, proxy label, or frozen-policy opinion is insufficient.
+   No teleport or state restoration after the correction attempt begins.
+   Retain every control, failed expert attempt and successful attempt. A feasibility
+   gate requires successful disturbed recoveries and successful matched undisturbed
+   controls in at least four distinct training demonstrations. An expert that fails
+   this gate cannot supply training labels. Record the dataset 1.4.1/runtime 1.5.1
+   limitation and actual controller settings; do not change historical evaluators.
+3. If the expert gate passes, collect a small training-only recovery set, validate
+   image/action alignment, action units, temporal histories, episode boundaries,
+   successful continuations and episode-level train/validation separation. Label
+   demonstration-local disturbance recovery separately from recovery of actual
+   learner failures; no claim that these distributions are interchangeable.
+4. Only after those gates, run two matched P-initialized fine-tunes: ordinary
+   examples versus ordinary plus verified recovery examples. Freeze a concrete
+   dataset/config/update manifest before either fit; equal updates, same trainable
+   parameters, learning rates, seeds and original action normalization. A new
+   auxiliary-predictor experiment is not a substitute for corrected action targets.
+   Compare both fixed endpoints and frozen P on the same declared starts and both
+   controlled flow seeds. Preserve all outcomes; no success-based retries or model
+   selection. Commit the executable manifest before launching these dependent fits.
+
+No validation/test trajectory is used as recovery training data. Existing validation
+results can guide diagnosis; report that exposure. The original P source saw the
+demonstration pool during pretraining. No unseen-generalization claim, sealed-test
+access or final four-arm study. Keep the original frozen reference unchanged.
+
+## Bounds and evidence
+
+Use only the separate LeWAM Modal Volume. One L40S at a time, at most 8 CPU / 96 GiB.
+Failure audit: 20 minutes. Initial expert feasibility: 30 minutes, at most eight
+training demonstrations and 48 bounded continuation attempts. A further bounded
+expert repair/collection may use 30 minutes, retaining earlier evidence. Do not
+retry scored model evaluations. Conditional fits: at most two 30-minute fits;
+conditional evaluation: six calls of at most 20 minutes, thirty familiar starts
+per call. A controller may use at most 1 CPU / 2 GiB for six hours, no GPU.
+At retained resource-proxy rates this is below a $15 requested-function reservation;
+not an invoice or an account-wide cap; build/startup/storage/egress excluded.
+Fail closed at an invalid expert/data gate; explain the missing capability and
+deliver the completed diagnosis/feasibility evidence instead of training on guesses.
+
+Keep executed source, data/checkpoint/action/trace hashes and failed controls.
+Raw arrays, datasets, checkpoints and videos remain outside Git; commit small
+receipts, useful scientific figures and representative recorded attempts. Verify
+persistent readback and project-only worker shutdown. Commit and verify GitHub
+pushes at executable and completed milestones. RLM resources remain untouched.
+
+## Resumed offline verification diagnosis
+
+`audit_v2` preserved all sixty per-record checks: every initial RGB is byte exact,
+but two native successes reconstruct as not hanging at their final packed state
+(seed 70007 episode_00052; seed 170007 episode_00193). No policy score is revised.
+Before dependent fitting, replay only those two stored action streams with their
+original initialization and compare every packed post-state exactly. At the end,
+compare native task flags/contact arrays before and after a pure `sim.forward()`.
+This bounded diagnostic runs no policy inference and records all mismatches; it
+does not silently weaken the original agreement requirement. All offline attempts
+retain separate markers, sources and outputs within the total audit budget.
