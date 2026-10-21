@@ -1,39 +1,23 @@
-# Success-filtered recovery: verified source, matched comparison ready
+# Matched recovery-learning pilot complete
 
-Run `self-recovery-20261021-v1`. All 32 fixed TRAIN control/disturbed attempts
-completed. Controls14/16; disturbed7/16; five distinct demonstrations qualify,
-exceeding the unchanged four-demo gate. Seven accepted disturbed trajectories
-contain 1,894 real post-disturbance actions. Every trace, video and noise artifact
-was read back and checked; five canonical tests passed, protected54 native files
-unchanged. Initial frame-transport and image-layer errors precede any policy action
-and remain separate preserved evidence. The earlier scripted-expert failure remains
-complete and unchanged.
+Run `self-recovery-20261021-v1` completed the fixed 32 TRAIN source attempts, both equal-update
+fine-tunes and all six controlled evaluations. Measured: frozen: 21/30 and 23/30; ordinary: 25/30 and 16/30; recovery: 20/30 and 23/30.
+Five distinct TRAIN demos qualify; seven accepted traces supply 1,894 actual
+post-disturbance actions. This is success-filtered self-imitation, not an independent
+stronger expert or an unseen-generalization study. Frozen P remains the reference
+pending independent replicas. No checkpoint is automatically promoted.
 
-This is frozen-P success-filtered self-imitation, not a stronger independent expert
-or evidence that a new model improves. Original P saw this demo pool in pretraining.
+All 2,560 gradient records, exact frozen encoder/config/normalization, cached action
+targets and strict native reloads passed independent checks. All 180 full native
+inference recordings and 32 source attempts are hash-verified. Eight canonical fit
+tests passed without skips; local suite102 passed with8 optional-dependency skips.
+Desktop/mobile browser checks cover both players. Final persistent readback and
+exact project-only app shutdown are recorded in `self_recovery_fit/artifact_verification.json`
+and `shutdown.json` after completion verification. RLM resources remain untouched.
 
-The conditional matched comparison is locked in `SELF_RECOVERY_FIT.json` and
-`SELF_RECOVERY_FIT_RUN.md`. Its detached controller is RUNNING on app
-`ap-RyJudzXUde9EKXNwJVdbjx`, call `fc-01M5F4HWZHWW59VRY65VSVFPXB`;
-fit call `fc-01M5F4J1NN550SV2YGXQYH34VZ` was submitted and canonical tests passed.
-Both fits have now reached exactly1,280 updates and strict native reloads passed.
-A separate CPU app `ap-Gc7aYeIu7uXzGsEmPTrt0a` independently verified encoder
-tensors, config/normalization, all cached action targets and all2,560 gradient records.
-The six evaluation calls are now running sequentially. The local completion worker
-`scripts/rich/finish_self_recovery.py` will validate their complete results, build
-the visual report and all180-recording player, check browser/readback/shutdown and
-commit/push the completed milestone. Live state/PID and final commit are under
-`/home/hero/lewam_richer/artifacts/self_recovery_fit/automation_status.json` and
-`automation_started.json`. This worker submits no ML and stops on validation or
-concurrent-edit failures. Do not duplicate it; inspect its receipt before manual work.
-Do not duplicate its single-use fit/controller markers. The CLI's local-entrypoint
-completion is not remote-job completion. Synchronize stage receipts from the
-Volume and inspect `controller_summary.json`; failures stop dependent stages.
-Both fixed final endpoints and fresh frozen P use the same 30 validation starts at
-both declared flow seeds. No sealed test, endpoint selection or final study.
-
-Visual source report: `SELF_RECOVERY_REPORT.md`; all 32 attempts in the local
-player on port4184. Raw RGB/state/action arrays remain outside Git on the dedicated
-LeWAM Modal Volume; independent SHA/local paths are in `self_recovery_v2/comparison.json`.
-Do not alter RLM resources. Commit/push milestones and verify artifact readback and
-project-only shutdown before handoff.
+No more ML work is queued. Do not relaunch completed stages or old failed teachers.
+The sealed test and final four-arm study remain untouched. Initial pre-inference
+image/frame errors and pre-submission connection/upload failures remain preserved.
+Read `SELF_RECOVERY_FIT_REPORT.md`, the fixed manifest and comparison receipts.
+Reports/recordings persist on the dedicated LeWAM Volume; full paths and hashes
+are in the final artifact receipt. Local players: source4184, learned comparison4185.

@@ -1,5 +1,16 @@
 # Implementation status
 
+**Completed matched recovery-learning pilot:** frozen: 21/30 and 23/30; ordinary: 25/30 and 16/30; recovery: 20/30 and 23/30 at the two declared action-noise seeds.
+Both copies started from P and received 1,280 equal updates. The recovery source
+passed on five TRAIN demos (seven traces, 1,894 post-disturbance actions).
+All 180 native inference recordings and 32 source attempts are retained; one fit
+seed, thirty familiar validation starts reused twice, original P pretraining overlap.
+Keep frozen P as the reference pending independent replicas. See the
+[visual comparison](SELF_RECOVERY_FIT_REPORT.md), [all 180 recordings](http://127.0.0.1:4185/),
+[source report](SELF_RECOVERY_REPORT.md) and [completion status](SELF_RECOVERY_STATUS.md).
+No sealed test or final four-arm study; no ML work remains queued in this run.
+
+
 **Completed recovery diagnosis and expert feasibility:** the failure audit passes
 all sixty starting-image and native-outcome checks. Of sixteen failed frozen
 recordings, nine never insert the frame, six fail to hang the tool, and one never

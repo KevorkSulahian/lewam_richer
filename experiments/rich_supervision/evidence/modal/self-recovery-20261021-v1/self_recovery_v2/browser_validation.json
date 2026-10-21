@@ -1,0 +1,99 @@
+{
+  "binding": {
+    "expected": [
+      "6/8",
+      "3/8",
+      "8/8",
+      "4/8"
+    ],
+    "findingMatches": true,
+    "scores": [
+      "6/8",
+      "3/8",
+      "8/8",
+      "4/8"
+    ],
+    "sourceMatches": true
+  },
+  "checked_at": "2026-10-21T11:31:42.599Z",
+  "desktop": [
+    {
+      "mean": 159.3056640625,
+      "range": 241
+    },
+    {
+      "mean": 159.31477864583334,
+      "range": 240
+    }
+  ],
+  "episodes": [
+    "episode_00001 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00003 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00004 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00005 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00007 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00008 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00010 \u00b7 same source starting state; control and disturbed attempts are labeled separately.",
+    "episode_00011 \u00b7 same source starting state; control and disturbed attempts are labeled separately."
+  ],
+  "methods": [
+    {
+      "expected": "clips/episode_00001_70007_control.mp4",
+      "label": "70007 \u00b7 control",
+      "source": "clips/episode_00001_70007_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/episode_00001_70007_disturbed.mp4",
+      "label": "70007 \u00b7 disturbed",
+      "source": "clips/episode_00001_70007_disturbed.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/episode_00001_170007_control.mp4",
+      "label": "170007 \u00b7 control",
+      "source": "clips/episode_00001_170007_control.mp4",
+      "width": 224
+    },
+    {
+      "expected": "clips/episode_00001_170007_disturbed.mp4",
+      "label": "170007 \u00b7 disturbed",
+      "source": "clips/episode_00001_170007_disturbed.mp4",
+      "width": 224
+    }
+  ],
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "mobileFrames": [
+    {
+      "mean": 159.01920572916666,
+      "range": 240
+    },
+    {
+      "mean": 159.09407552083334,
+      "range": 238
+    }
+  ],
+  "playback": [
+    3.420552,
+    3.418272
+  ],
+  "range": {
+    "bytes": 100,
+    "status": 206
+  },
+  "rates": [
+    2,
+    2
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4184/"
+}

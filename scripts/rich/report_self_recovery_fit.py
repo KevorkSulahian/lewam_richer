@@ -1,7 +1,9 @@
 """Measured paired-fit report, scientific figures and all 180 inference recordings."""
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 import json
 import shutil
+import subprocess
 import sys
 import numpy as np
 import matplotlib
@@ -11,6 +13,7 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from lewam.rich_supervision.self_recovery import RUN_ID,FLOW_SEEDS
 from lewam.rich_supervision.provenance import atomic_json,file_sha256
 from scripts.rich.report_coverage import inference_gif
+from scripts.rich.report_improvements import frame_count
 
 
 def main():
@@ -28,10 +31,10 @@ def main():
     x=np.arange(3)
     for j,(seed,color) in enumerate(zip(FLOW_SEEDS,['#42657e','#c47a20'])):
         values=[outcomes[f'{arm}_{seed}']['successes'] for arm in arms]
-        bars=ax.bar(x+(j-.5)*.32,values,.29,color=color,label=f'Noise seed{seed}');ax.bar_label(bars,labels=[f'{v}/30' for v in values],padding=4)
+        bars=ax.bar(x+(j-.5)*.32,values,.29,color=color,label=f'Action seed {seed}');ax.bar_label(bars,labels=[f'{v}/30' for v in values],padding=4)
     ax.set_xticks(x,names);ax.set_ylim(0,33);ax.set_yticks(range(0,31,5));ax.set_ylabel('Native successful attempts /30');ax.legend(frameon=False)
     ax.grid(axis='y',alpha=.15);ax.set_axisbelow(True);fig.suptitle('Matched recovery action learning · measured',fontsize=17)
-    fig.text(.04,.06,'180 rollouts: the same 30 familiar starts reused across three policies and two noise seeds.\nTwo P-initialized fits,1,280 equal updates each; fixed endpoints, one fit seed.\nOriginal P saw this pool during pretraining. No unseen-generalization or independent60-demo claim.',fontsize=10)
+    fig.text(.04,.06,'180 rollouts: the same 30 familiar starts reused across three policies and two noise seeds.\nTwo P-initialized fits, 1,280 equal updates each; fixed endpoints, one fit seed.\nOriginal P saw this pool during pretraining. No unseen-generalization or independent 60-demo claim.',fontsize=10)
     figure=exp/'figures/self_recovery_fit_scores.png';fig.savefig(figure,dpi=160);plt.close(fig)
     histories={arm:json.loads((ev/'training'/arm/'history.json').read_text()) for arm in arms[1:]}
     fig,axes=plt.subplots(1,2,figsize=(11,4.8));fig.subplots_adjust(bottom=.2,top=.8,wspace=.3)
@@ -49,6 +52,23 @@ def main():
     for seed in FLOW_SEEDS:
         for arm,name in zip(arms,names):methods.append(dict(name=f'{name} · {seed}',arm=arm,flow_seed=seed,successes=outcomes[f'{arm}_{seed}']['successes']))
     ids=outcomes['frozen_70007']['episode_ids'];rows=[];videos={}
+    # Native videos are 736x288 composites: agent, dataset and goal panels.
+    # Preserve their verified originals; display only the actual agent panel,
+    # trimmed to the recorded execution mask (no inactive-environment tail).
+    def crop_agent(pair):
+        label,index=pair;name=f'env_{index}.mp4';record=comp['videos'][f'{label}/{name}']
+        original=Path(record['local']);assert file_sha256(original)==record['sha256']
+        relative=f'agent/{label}/{name}';target=viewer/relative;target.parent.mkdir(parents=True,exist_ok=True)
+        executed=comp['traces'][label]['executed_steps'][index]
+        if not target.exists():
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(original),'-vf','crop=224:224:16:16',
+                '-an','-c:v','libx264','-crf','22','-preset','veryfast','-threads','1',
+                '-frames:v',str(executed),'-movflags','+faststart',str(target)],check=True)
+        assert frame_count(target)==executed
+        return (label,index),(relative,dict(sha256=file_sha256(target),source=record['remote'],
+            native_sha256=record['sha256'],frames=executed,derivation='agent crop224:224:16:16; trim to executed steps; x264crf22'))
+    with ThreadPoolExecutor(4) as pool:
+        cropped=dict(pool.map(crop_agent,[(f"{m['arm']}_{m['flow_seed']}",i) for m in methods for i in range(30)]))
     for index,episode in enumerate(ids):
         attempts=[]
         for m in methods:
@@ -56,9 +76,8 @@ def main():
             # Native filenames contain the vector-environment index, not the source episode ID.
             name=f'env_{index}.mp4'
             if name not in source['videos']:raise ValueError(f'Missing native vector-environment video: {name}')
-            record=comp['videos'][f'{label}/{name}'];relative=f'clips/{label}/{name}'
-            target=viewer/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(record['local'],target)
-            assert file_sha256(target)==record['sha256'];videos[relative]=dict(sha256=record['sha256'],source=record['remote'])
+            record=comp['videos'][f'{label}/{name}'];relative,metadata=cropped[(label,index)]
+            videos[relative]=metadata
             attempts.append(dict(video=relative,success=source['episode_successes'][index],source_sha256=record['sha256']))
         rows.append(dict(episode=episode,attempts=attempts))
     data=dict(methods=methods,rows=rows,finding=finding)
@@ -77,7 +96,7 @@ def main():
 
 ![Matched native task scores](figures/self_recovery_fit_scores.png)
 
-| Policy | Noise70007 | Noise170007 |
+| Policy | Action seed 70007 | Action seed 170007 |
 |---|---:|---:|
 {table}
 
@@ -85,7 +104,7 @@ def main():
 |---|---:|---:|---:|
 {paired_table}
 
-These are180 rollouts on the same 30 familiar starts, not180 independent examples.
+These are 180 rollouts on the same 30 familiar starts, not 180 independent examples.
 Each comparison matches starting state, image, controller values, constructor seed,
 budget and per-episode action-noise draws. No endpoint was picked after evaluation.
 All results, including any worse seed, are retained. Both new fits start from the
@@ -119,8 +138,10 @@ One fit seed and two action-noise seeds cannot establish a robust general gain.
 ## Watch the inference
 
 The [paired player](http://127.0.0.1:4185/) contains all 180 real native recordings.
-Select any of30 starts and six policy/noise combinations. The example below is
+Select any of 30 starts and six policy/noise combinations. The example below is
 the first fixed validation start at the first noise seed, regardless of outcome.
+The player shows the actual agent panel cropped from the native composite recording,
+trimmed at each attempt's last executed step. Full originals and their hashes are retained.
 
 ![First fixed validation start](figures/self_recovery_fit_first_demo.gif)
 
@@ -141,7 +162,7 @@ unseen-generalization evidence. The sealed 50-episode test and final four-arm st
 remain untouched. Historical uncontrolled-evaluator variation stays separate.
 
 The initial image-build/frame-transport errors and the fitting app's pre-submission
-connection failure remain preserved. No failed scored rollout or fit was rerun.
+connection failure remain preserved. Automatic completion later stopped because the GIF helper expected a square agent video while native recordings contain three panels. The report now crops the actual agent panel and trims inactive tails; the original failure and all full recordings are retained. No failed scored rollout or fit was rerun.
 The detached controller sequences bounded single-use jobs on the dedicated LeWAM
 Volume. Checkpoints, cached latents, full traces and videos stay outside Git at
 `/results/rich_supervision/modal/{RUN_ID}/self_recovery_fit/` and the checkpoint
