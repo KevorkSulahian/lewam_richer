@@ -69,10 +69,34 @@ def main():
         target=snapshot/'source'/path.relative_to(ROOT);target.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(path,target);hashes[str(path.relative_to(ROOT))]=file_sha256(path)
     atomic_json(snapshot/'source_manifest.json',hashes)
+    call=controller.spawn()
+    atomic_json(ev/'call_fit_controller.json',dict(created_at=utc_now(),app_id=app.app_id,call_id=call.object_id))
+    print(json.dumps(dict(status='controller_submitted',app_id=app.app_id,call_id=call.object_id)),flush=True)
+
+
+@app.function(image=image,cpu=(1,1),memory=(2048,2048),volumes={str(STORAGE):volume},
+    timeout=10800,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def controller():
+    tick=time.monotonic();root=STORAGE/'results/rich_supervision/modal'/RUN_ID/'self_recovery_fit'
+    root.mkdir(parents=True,exist_ok=True)
+    with (root/'started_controller.json').open('x') as handle:json.dump(dict(created_at=utc_now()),handle)
+    volume.commit();calls=[];status='running'
     for label in ['fit',*[f'{arm}_{seed}' for arm in ('frozen','ordinary','recovery') for seed in FLOW_SEEDS]]:
         call=stage.spawn(label)
-        atomic_json(ev/f'call_fit_{label}.json',dict(created_at=utc_now(),app_id=app.app_id,call_id=call.object_id))
-        print(json.dumps(dict(stage=label,app_id=app.app_id,call_id=call.object_id)),flush=True)
-        result=call.get(timeout=1850);extract_evidence(result['bundle'],ev/'self_recovery_fit')
+        calls.append(dict(stage=label,created_at=utc_now(),call_id=call.object_id))
+        atomic_json(root/'controller_calls.json',calls);volume.commit()
+        try:result=call.get(timeout=1850)
+        except Exception as exc:
+            status='failed';calls[-1]['error']=f'{type(exc).__name__}: {exc}';break
         print(json.dumps(dict(stage=label,status=result['summary']['status'],successes=result['summary'].get('successes'))),flush=True)
-        if result['summary']['status']!='passed':raise RuntimeError('Dependent work stopped after failed stage')
+        calls[-1]['status']=result['summary']['status']
+        # Child owns its evidence; reload before publishing controller receipts.
+        volume.reload()
+        if result['summary']['status']!='passed':status='failed';break
+    else:status='passed'
+    seconds=time.monotonic()-tick
+    atomic_json(root/'controller_calls.json',calls)
+    atomic_json(root/'controller_summary.json',dict(status=status,calls=calls,seconds=seconds))
+    atomic_json(root/'compute_controller.json',dict(seconds=seconds,resource_proxy_usd_not_invoice=seconds*(.0000131+2*.00000222),
+        exclusions='Build/startup/storage/egress'))
+    volume.commit();return dict(status=status)

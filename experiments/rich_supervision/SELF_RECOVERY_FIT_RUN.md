@@ -63,3 +63,14 @@ correction set and one training seed limit conclusions. Original P pretraining
 saw the demonstration pool, and prior validation analysis guided the stage choice.
 Report measured results with actual recordings, retain all failures/source hashes,
 verify persistent artifact readback/project-only worker shutdown and push milestones.
+
+## Pre-submission connection repair
+
+The first app `ap-EH3QsGAF3BEQGqYbLL3bA8` stopped during function/image startup
+after repeated Modal heartbeat timeouts; no fit call or update started. Preserve
+its initialization error and original wrapper source. Use a detached app with a
+single1CPU/2GiB remote controller to sequence the identical seven declared GPU
+stages. Controller timeout3h, no retries, single-use marker, stop on child failure;
+maximum GPU resource reservation is unchanged and controller proxy adds <=$0.19.
+Run `modal run --detach modal_self_recovery_fit.py`, then synchronize retained
+receipts from the Volume. This repairs orchestration before fitting, not a result retry.
