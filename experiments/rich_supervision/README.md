@@ -1,5 +1,7 @@
 # Rich-supervision experiment workspace
 
+**Active preservation / broader-recovery / replica study:** the [visual regression audit](PRESERVATION_AUDIT_REPORT.md) found insertion6, hanging4 and assembly-loss1 among11 lost successes. The stronger-preservation control has completed its first full pass with exact coverage. The fixed sequence includes a matched location-supervision fit,160 new TRAIN source attempts and, if the minimum20-source gate passes, both arms at training seeds0,1,7 with ten complete passes each. New task-success results are pending. See [live status](PRESERVATION_EXPANSION_STATUS.md) and [frozen contract](PRESERVATION_EXPANSION_RUN.md). Old pilots below remain complete and are not relaunched.
+
 **Completed matched recovery-learning pilot:** frozen: 21/30 and 23/30; ordinary: 25/30 and 16/30; recovery: 20/30 and 23/30 at the two declared action-noise seeds.
 Both copies started from P and received 1,280 equal updates. The recovery source
 passed on five TRAIN demos (seven traces, 1,894 post-disturbance actions).

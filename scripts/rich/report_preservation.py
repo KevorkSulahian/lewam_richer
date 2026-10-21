@@ -33,7 +33,9 @@ def main():
     outcomes=comp['outcomes'];expanded=comp['controller_status']=='passed'
     within=comp['combined_vs_recovery'];nets=[r['net'] for key,r in within.items() if key.startswith('expanded')]
     finding=('Expanded-data location supervision beats its matched recovery-only control in every declared training/noise combination.' if nets and all(n>0 for n in nets)
-        else 'Expanded-data location supervision has mixed or tied paired results across the declared training/noise combinations.' if nets
+        else 'Expanded-data location supervision underperforms its matched recovery-only control in every declared training/noise combination.' if nets and all(n<0 for n in nets)
+        else 'Expanded-data location supervision ties its matched control in every declared training/noise combination.' if nets and all(n==0 for n in nets)
+        else 'Expanded-data location supervision does not show a positive paired gain in every declared training/noise combination.' if nets
         else 'The broader recovery source did not pass its coverage gate; only the independent preservation comparison was trained and evaluated.')
     if expanded:
         best_over_frozen=[comp['pairs_vs_frozen'][f'expanded_combined_s{s}_n{n}']['net'] for s in (0,1,7) for n in FLOW_SEEDS]
