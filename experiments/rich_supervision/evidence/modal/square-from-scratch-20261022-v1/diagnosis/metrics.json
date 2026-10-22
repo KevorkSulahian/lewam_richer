@@ -1,0 +1,2917 @@
+{
+  "analysis": "Offline post-study diagnosis; no new training, policy inference or checkpoint promotion.",
+  "created_at": "2026-10-22T20:19:52.746545+00:00",
+  "input_hashes": {
+    "configs/train/base.yaml": "aca6b2678ca75892f34f81388cba176bfd41b926635cf950b1613fbe51c29a62",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/comparison.json": "305c449d373c7f0e6872d7f13f063db594fbe8568542eb48e4970cc412377cf2",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/fits/location/history.json": "fc18b7edabc15b51293fe445c90e3562c350cea9260701bf6a5bc73646f9f8c8",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/fits/vanilla/history.json": "a4cf6dd45e54caa8954c8c6133851593c0e4c3b862e77ddc21291d11dd90372e",
+    "lewam/models/module.py": "72e2cede7ee62138fe36f605f18e077d6dcc04417aaca9c3c2da31ce4b64de3d",
+    "lewam/rich_supervision/datasets.py": "cd7ddd19d7afe6ee0be47d714916d9404564ad2194b2fda3f41de64246225b57",
+    "lewam/rich_supervision/square_training.py": "a25032b3666b9479091e1a7546c81eb032769c214ad3edb2731762297fba305b",
+    "scripts/train_lewam.py": "6eea738b65998cf82a20f1dc377b8a538c5d84bf22e1b4aa2f826a704770377c"
+  },
+  "learning": {
+    "location": {
+      "final": {
+        "learning_rate": 2.0390358590538504e-08,
+        "pass_number": 120,
+        "seconds": 61.52048807600022,
+        "training": {
+          "act": 0.3401210642249537,
+          "geometry_loss": 0.01230174291909296,
+          "reg": 1.7009849697108597,
+          "state": 0.016961111586727418,
+          "translation_mae_cm": 0.5776190187725672,
+          "zstd": 0.9546401658907481
+        },
+        "training_rows": 17180,
+        "updates": 32280,
+        "validation": {
+          "act": 1.0371829743265835,
+          "geometry_loss": 0.027822308182071445,
+          "reg": 28.04055441854212,
+          "state": 0.03740507449980206,
+          "translation_mae_cm": 0.6171790917567349,
+          "zstd": 0.5952536959447188
+        },
+        "validation_rows": 4390
+      },
+      "final_validation_action_above_minimum_pct": 42.41572700633154,
+      "first": {
+        "learning_rate": 1e-05,
+        "pass_number": 1,
+        "seconds": 62.090739974,
+        "training": {
+          "act": 1.9943813898788203,
+          "geometry_loss": 0.30612898631340135,
+          "reg": 11.927834456846794,
+          "state": 0.2405345165236865,
+          "translation_mae_cm": 3.948635912399492,
+          "zstd": 0.46850990666221826
+        },
+        "training_rows": 17180,
+        "updates": 269,
+        "validation": {
+          "act": 1.899801027150252,
+          "geometry_loss": 0.24756566266399851,
+          "reg": 26.540691151542923,
+          "state": 0.1644690867233385,
+          "translation_mae_cm": 3.07336925088952,
+          "zstd": 0.3318986173914342
+        },
+        "validation_rows": 4390
+      },
+      "offline_action_minimum": {
+        "loss": 0.7282783974276045,
+        "pass_number": 21
+      },
+      "training_action_reduction_since_pass1_pct": 82.94603700420512,
+      "windows": {
+        "106_120": {
+          "training": 0.34129187439549186,
+          "validation": 1.0348457704137108
+        },
+        "16_30": {
+          "training": 0.5729187163124261,
+          "validation": 0.7443541686826342
+        },
+        "51_65": {
+          "training": 0.4282751932572523,
+          "validation": 0.8357250993905325
+        }
+      }
+    },
+    "vanilla": {
+      "final": {
+        "learning_rate": 2.0390358590538504e-08,
+        "pass_number": 120,
+        "seconds": 60.79085413800021,
+        "training": {
+          "act": 0.3414514179140919,
+          "geometry_loss": 0.03006996087495745,
+          "reg": 1.6779364764065903,
+          "state": 0.017198376713604673,
+          "translation_mae_cm": 0.7163165388617998,
+          "zstd": 0.9525326686355093
+        },
+        "training_rows": 17180,
+        "updates": 32280,
+        "validation": {
+          "act": 1.03200058089845,
+          "geometry_loss": 0.046753551712543924,
+          "reg": 26.702186640085554,
+          "state": 0.03872602533438754,
+          "translation_mae_cm": 0.7302953257885229,
+          "zstd": 0.6072985338594484
+        },
+        "validation_rows": 4390
+      },
+      "final_validation_action_above_minimum_pct": 44.108819887812075,
+      "first": {
+        "learning_rate": 1e-05,
+        "pass_number": 1,
+        "seconds": 62.264717846,
+        "training": {
+          "act": 1.9943382841327832,
+          "geometry_loss": 0.3199186620182153,
+          "reg": 11.94313554530649,
+          "state": 0.2454642340003126,
+          "translation_mae_cm": 4.099879088099261,
+          "zstd": 0.4663716025069373
+        },
+        "training_rows": 17180,
+        "updates": 269,
+        "validation": {
+          "act": 1.900335329811774,
+          "geometry_loss": 0.26428314198258257,
+          "reg": 26.01719961839819,
+          "state": 0.17136730374535014,
+          "translation_mae_cm": 3.26334006164503,
+          "zstd": 0.3176726309815952
+        },
+        "validation_rows": 4390
+      },
+      "offline_action_minimum": {
+        "loss": 0.716125898263449,
+        "pass_number": 28
+      },
+      "training_action_reduction_since_pass1_pct": 82.87896187769526,
+      "windows": {
+        "106_120": {
+          "training": 0.3427636999437686,
+          "validation": 1.02719423790818
+        },
+        "16_30": {
+          "training": 0.5736148937719018,
+          "validation": 0.7384790357605652
+        },
+        "51_65": {
+          "training": 0.42867208605132734,
+          "validation": 0.8279378907247845
+        }
+      }
+    }
+  },
+  "limits": [
+    "Only one matched training initialization; flow seeds reuse the same demonstrations.",
+    "No earlier checkpoint has a scored rollout; an offline loss minimum is not a demonstrated better policy.",
+    "Geometry errors are measured on expert-source frames, not on the model-generated rollout states.",
+    "No auxiliary/native gradient dot products were recorded; harmful gradient alignment is unmeasured.",
+    "Validation SIGReg is batch-distribution dependent; ordered validation and shuffled training batches are not directly comparable."
+  ],
+  "measured_test_recordings": 200,
+  "motion_counts": {
+    "location_test_170007": {
+      "failed_never_raised_4cm": 10,
+      "failed_raised_and_near_peg_xy": 2,
+      "failed_raised_never_near_peg_xy": 2,
+      "success": 36
+    },
+    "location_test_70007": {
+      "failed_never_raised_4cm": 9,
+      "failed_raised_and_near_peg_xy": 3,
+      "failed_raised_never_near_peg_xy": 2,
+      "success": 36
+    },
+    "vanilla_test_170007": {
+      "failed_never_raised_4cm": 7,
+      "failed_raised_and_near_peg_xy": 3,
+      "failed_raised_never_near_peg_xy": 1,
+      "success": 39
+    },
+    "vanilla_test_70007": {
+      "failed_never_raised_4cm": 4,
+      "failed_raised_and_near_peg_xy": 3,
+      "failed_raised_never_near_peg_xy": 0,
+      "success": 43
+    }
+  },
+  "motion_definition": "Free-joint nut world position from original per-episode XML/state layout. Raise is measured above the saved initial height; peg proximity is horizontal only. Post-hoc2/4/6cm raise and3cm peg thresholds are descriptive proxies, never native grasp/insertion success labels.",
+  "numeric_trace_hashes": {
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_100.npz": "64b59abc618cb616d034e7cd61a8561b12541ff75017cd8d4fbe0a8584d62a6e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_104.npz": "2c963670479f70e371caa991d2bb231c897b0d935d6bcf37eadaf4d5231e8f84",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_112.npz": "dfa101dd5dd3b83878112c5ece8c05ef9cbcfe07488c91b48fbae3179186d3a1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_114.npz": "23e93f75e9db4c3347e5e346533e08cec4ea5558c24b9ed200c191426e68641b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_115.npz": "2adececf759ef51fefcb40e767162223e752467f1afb17ea1908c3e6c2da7baf",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_119.npz": "8a69cc5c2ffdd9efd435d64a85f816452e6ad903817b982752257288cb1a2f6f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_126.npz": "14ab269cc0fa154661fdd708abd67963820627b12c8bfb4fc688cee59e319632",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_129.npz": "27a4681c5fb52211a297b877a3805d45f8410556e4c7d36acae9ef1452d9bcb1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_139.npz": "baf45e5286a3c5450c9645ceca89270cc84942f2a7ecc00395d525e15beb2215",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_143.npz": "2ec8325fbe08448a26de019634735fe3e845d9c1d6df7cade1de25ed4194e11a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_147.npz": "f0415bbcc88dcfddaebe6b7213325a57553cfe99b2dcc8f7fa67e85428cbf699",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_148.npz": "f353327787664dcd69f054b63b85c9e86e1a5cbe1adabfbfed3810d8d7d76a58",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_153.npz": "71cd488dfc67742e223347ef1e130bad61f5550f85270b87f8230d3b7d4f1317",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_154.npz": "ce079bfcacffd435b61132e61857e9eed97460b0b329056419577ceb851541a7",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_159.npz": "7db3645d47713c6c7e9bf1f2b91be2a158f1068cc2e69ad0b37e507a0fb959a1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_161.npz": "74ffa93b494f2b4e799438734b1701117b46f342783c472013d51df9e6983f32",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_173.npz": "8ea38a6b31385a55a6332652642b455435f3b1558bce586d42e69a0b140ee82a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_176.npz": "8a56373a2a7601b147293a1a77a718fb1d845687ae240d8a8aded716e8d67c50",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_182.npz": "403b3ce564115758473636bb4bf0d3401d4c7551be90065d3019f89e31033d98",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_184.npz": "b526a2d6ead07d56bc4c871489e7eddbecf1a9c07809d694e0b8c2a6144f62fa",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_187.npz": "89e10dcddf03c7c2d1547152f059fa5b51443f7b809b59e1cbd4d72b7358ba01",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_189.npz": "f97d33d2dcee908dfeb4058db2f27fb67129f055190b11e6b2e080b28c4b3d4c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_190.npz": "a3ecba197c291cb74ea2b9816475b7df9ebbb2704913a2a9d4ccf08cadd5691e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_191.npz": "872096e4d01af4d8646786cad168b4065f70ca59b9458f080866f75321306c28",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_192.npz": "5bb15f40b6a1740184f1239056ddf914bd9e0ddfce22710d8999f07cfd52206c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_197.npz": "bf0eb9a7455f1491e1f0356a743b97d4e4770654109664a1dcd218eb8e65182a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_2.npz": "ca11a23d8f9389233f34dfbe18ad9a4c4dea1c34cac9b3bf5188b20b962e5fff",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_20.npz": "9a7148a7c07be06fb74526089dca161ad92e9289ab7e343f2c5a0860cd322de4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_32.npz": "e6e4711563087abe94c7bc305747770cd5b3448c4741e794c605d1d5394639e4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_35.npz": "ebce8a7500f5b64567a69d589a88cf60be04df621a9be5e75329c49eb0392acd",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_37.npz": "5854d5efb8caaf04f5eeece12df1b4e5391286b04ccf1c68cf96df31486dc66c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_41.npz": "351897fc4fb38c5d88fe3df97bf45d457ad873f0fd732a34bb1b6812a4f5fe65",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_48.npz": "b96ced0012af5b9d358ac5a4b3dd4ee91197e5dcfe67eb0b39f490271204a58e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_52.npz": "5fa297cf9204b28e277d36a44030353f8457e891c3b674e128fdac7e67d5111d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_53.npz": "3f3a26c3f25fec5b47867abae7cce22c5bbf43cfcc8230dfa2e63f39e53a2ca3",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_54.npz": "01efd08cbe37449800303962b2b96844c59010fc9ae5458c18b236a2cd3b6cb4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_60.npz": "0a6b2127d47e41c35f30ad0af0e4204ca27abe9cfa6c4b0753fffec21c394cd3",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_64.npz": "53cd0f7c3d782f82ed49976880db8e172a6b97c3aee01f227f2662f314fa4fff",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_69.npz": "999063bc97c599fbd9fccd81b5a4321bf02696d782bdc8528f16973d22e0abee",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_73.npz": "e1b2663e18e0f57c858c8071d48c7ef8acf7a4e5b7d7bf1677fdbc0d153ec2c9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_75.npz": "5a72ef8e76e7345f67dec77512f7c95991ddbd35222ae108502f19fba5173abf",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_77.npz": "78a7ea3001fe15af97ec423b153c89d35cd9584d084e9076e5fd3da14809ce63",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_78.npz": "c7a5a4be12265ae50aa778512d8945154c56ef47c5c3b36b446b36ca94a68104",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_80.npz": "7b357858005a551a3edbce0b2829099d06e679192b9c3121b0bce85749cb8044",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_81.npz": "7ba2fd75794612d1d551c81606e1ede079009763bb77f2556b20d1ddfb332b89",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_83.npz": "9dd88ca24a91b9fd37c005dd5e441fdc867bf8d4eb6166de86cec4acd016202e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_85.npz": "c94123ddf770e91bf9c3a28237a77a9f7609e453fbc5cf4bf8d9ae5202192916",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_87.npz": "547add29364b6e6c4ac40372e3b35326dc387e2ba233e8c559aa94b743eb9731",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_95.npz": "464ceea9b434d0032ea2b90b7fd667c18045081dada14ddfa70c0706fbbb65d2",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_170007/demo_97.npz": "2c0933ce2622bb0625c7c36479a60ef6f56047af5381178770f2c9bbdffedb29",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_100.npz": "029bcf44602cf5e592f1dadf78a2d5fa4a4181ffbfe1936085eafc164e82fc99",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_104.npz": "88f247f06138bf98ce743fff2ddbe0908bfc8e0109f693ade530da90b6dd3205",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_112.npz": "71d7f9098fc64c53c501f67e7d1a067679619df28457ddc67c926b525e1bc805",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_114.npz": "85bc2fb46eb0862959359862f69b5d42f620e94798a8079b930147e76fc29cfd",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_115.npz": "ed7d2546823806125b45900b3e4c0cea0fb27c7d5a7ca7062f1fac20902b829f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_119.npz": "ab3ab69d55115b5607356012d8f840890d87f0a34eeec36b2e8190027a57e3b3",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_126.npz": "3e4fb0c436d88359fa9520600f7b907ebc1fbba3c3a03f44997690d576ab3698",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_129.npz": "8ff8a6dd57fc3a2559d5109a8e2124b53de7bb0625f4b7fbef9579800a5aebd9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_139.npz": "8dc846632634fd8bbc734108fb061eaa062d586c2f15f453fe0ceae52c541017",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_143.npz": "50e4869e47ab00c861cb34de88dbc098b145812c2da45ce4f33e60879abf411f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_147.npz": "3159a25da1614a4ac503418cd2585ef05b8b7dd5b385ce4366cb78883c7b63e4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_148.npz": "932d798ba15266692f88d56fb6e884580e01bb12f2b97024a67737177d10d03e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_153.npz": "2d0ac114ce22b20ab1bea17d39a570a7d4581b3cf23e5db1c245025c00685382",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_154.npz": "81ad5cbf88a813b3978d6e6528ac89d6e02840ee8f78297cb6a0e3c0434121ac",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_159.npz": "660722be27baf236f92ad45af1ad5c5b26dc145bb013aa03632b5e0d02249bd4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_161.npz": "96426a5c4e78a681137957a36996a4ccd715d1fa716525cfc03d591d228f0e84",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_173.npz": "2ef3958ceefd6c8e66c94aaa336818ef09cffc3b7f018cf2cf5879fe859f9488",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_176.npz": "8b2dfe0b64fe68e7ff3591ef4747a1c150dc30683c696ad42bc6d775b5c4d351",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_182.npz": "53b7f289732450ca3b7d7b9e689cad99545ccf5a67031973cb96c08d9e47521d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_184.npz": "c3c5bc18ebe4ac2bcbfe9d56c686e1770c017078dfd50672a2f954a9f82fc768",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_187.npz": "b797fdc25db287d981f8507dcfbb7da28fdd9709ed42404ca3330a039661efd5",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_189.npz": "575b68d3e3af264922d38bb0b809ff83738ccb8a1e0f69e029ba3f53002a6504",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_190.npz": "8f16b64ea7cc6d789250b64a9e5f5e2b04658fbf730b1c1f7e10c11a7a79a597",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_191.npz": "155a831834ed5605bf76224c55134afdae35b734f9afa0ff2cd4bd3fea2270e1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_192.npz": "20d217b36b0dbac730e3cc8c27a49bff05887764621ea09c1055813bca4bacad",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_197.npz": "51a8bfa1fa575dd215c08fa010587f98a64e70af3151d613effe6bb7dc611c22",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_2.npz": "167305937e73090ed6d351cad46987a47ae6834df0259ad1fc6a4788cc4f546b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_20.npz": "7afd41333ac49b4cbbf7a6ce4a468494cfe5c78bcd5df07dd1ec6eca981e7827",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_32.npz": "6be296e9188aa5cc9c99e98fc3fb0aa8d0b1fb5acf4e1ba7a121fd6ceeecc6ff",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_35.npz": "108f93708252b6fa2afa65b8feb755a2b59706a1decb0d039194ce3534631f5a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_37.npz": "8302733eb5d0da1d69f4472c7ef4725663e53992ffc76cc088fbfaad45f58013",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_41.npz": "1525b460b750f3b5aa76c9c73e6c8c5099b21f05523b10495a425f512c1cf7bb",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_48.npz": "82dc9350e977a6aea739befacefd937eb38dd89541d8e58f7f9cd2258ecfb109",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_52.npz": "f61f51e3cff5e265494cbae7fefb49992b67b6b163428112937628ad8d66d861",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_53.npz": "f44723f209e9fca117293dd3ece26da95ea44ff351fab455048cfeee2086e7be",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_54.npz": "c56fd8a1d1ad5b546c1e15b9f2e39ecb1425d94852e9cbd69bad1b38c2635572",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_60.npz": "919ec9142c4a1ede5a108a3b0433c6179dc2961f3150ee3a042103328699823c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_64.npz": "2844af3f4a297baf2701ba1f5a5566369f3325ea5a92dd92eae7a9e7d3308fdc",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_69.npz": "33c3af584ec8bc60dccd9259f8e4951689c849fcce26c77b0a7128768be89597",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_73.npz": "7a41cf46a6d77d4b275a53036e3d0d79c372ce1136e90bcd242ad9ae72435a82",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_75.npz": "f202a7709ce77e5a4fd70aa1f0c234c43d34e1de16356033c03c9c38b0c0b6c8",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_77.npz": "e0e9420377dab877a5edbdff72fb000f801a46085b985fc577ae9b5269786432",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_78.npz": "61b669c130c93ff9f2aaffba441f99dcce90fd697370dde3484f0f9b5d523c4c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_80.npz": "b89591f0336edab7f259a3993ee1984fcfa98e1a8499d222f1a8515015d104bc",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_81.npz": "65b12b90c500e0b57aff32bb2abf7d3cd3a478fbe405c68237503cea31214236",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_83.npz": "1267a1b54649d3edeb4f985c2c14f840dabdfa15ef95fffbf7734ed4729a261d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_85.npz": "fe499bb73668a2ea4b2453ca16924a70ff81fe7e6891f0144f74feb607472b3b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_87.npz": "095018b1d6e08f25a48874e39ff5326a5b447a45b2a33218c0f0614b390fe629",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_95.npz": "9522a0f204252c259e59e5bc46970acb428a83f731f43c5c62b852da08f71486",
+    "/home/hero/lewam_richer/artifacts/square/numeric/location_test_70007/demo_97.npz": "ff8689267cf04398be98e24abf6a3f1813d13bd00ef123e92435a38fc2321af0",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_100.npz": "d9d6d957adbfe667a3c142fdc1c0e6a5d0538ab546cf40b7928168759016abed",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_104.npz": "9a4aa41a5c6c312eec1fd6623244b96fe75c797afacc741ab5a43e9147509983",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_112.npz": "dc27d8049e0b24a4aa3d0bfead001d534a5f73e3770de3025e1897a539c693f9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_114.npz": "12d69a5689bab861bc66d1b631fa39cbde949d73c5f78d24b15b837673d8559f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_115.npz": "55e579676b411b2cf62e4e4ee82724064acb1d848b6753d86b6ee3c2ba4d2b09",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_119.npz": "dece12a44ccce7deca75659c8031d507ed3ca58af4e369a54d1ee46c5c9e3e03",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_126.npz": "ae75e1b418bcb8576b52c42e821c70ae5f76b84d8d8e5c78b2834359a4c03852",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_129.npz": "d2626cd9f78da2e2a7259e55d4a6430c7aabd0cebb1485596bde49c72f1ac079",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_139.npz": "e72a04aaabf9c11fe25ab1e445aaa07e30ce406b6af971116caa2c946db8cfe0",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_143.npz": "1c100e0283be73d859bf65b936f47b8e953c626f2cf47ef02d0eb42a398fe1fe",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_147.npz": "b32e42d8d6c5f3af11f92ed19b78a41c733cccbfb103ce7ea8dd1932ae389ab2",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_148.npz": "7ff878a8445391b0bac06659c855a0938d8ba462eacc4e4fb6ebf348f2e0af9b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_153.npz": "5bba083c2ba98e4639dfe9bd57fc15a1cd9afddc650e8e17edb8095721008559",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_154.npz": "242195275eb964cbdd14d340a3610027358e80cca2afd2751d4aaabd0bf20a96",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_159.npz": "70e81ec03f4262484e94049ad2f08640045fe328cae673f20357d4efb85451c2",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_161.npz": "8bcd93d78f10586b784b2189955d132141f3183ac41ce51db6f42b7dc55555c5",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_173.npz": "5c46e6ae7be31d2e1ef77aad21fe10bcad31a0e7fbb892dc957a2f00222111a5",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_176.npz": "6787c54057aedf7c67422175acc06443f759ddcc6a1e230b955bd35fc012bf86",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_182.npz": "e916f5346ecf24432e3c03611bd89eb8ed704f6a43cc12b3177cef93840d6115",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_184.npz": "341296f2ba8d4b4f5c9fd73216716699d5b90f8ed91bf3e7ac6c725d407cae1a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_187.npz": "32032ccc34488a85aa988d6833b160ef9ed66efc5c3bc8c778bede478f6d4515",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_189.npz": "1a03756d3d60f0cfa2a8bfda409385bfb8c7c0c585b5cde4a93e9265d761a85f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_190.npz": "97057b92d256cf2c0acb2e4f4c94b5e1cd529561af9878212196cb80f55895f1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_191.npz": "5674e6746a0a2f629637dc2cd5c08e4ae2cf4367c850713bde491fdd2dcd2f0a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_192.npz": "a8c43b7e5019e8d030452974345c49b8f16cc32d7d66104a5b10b9faab283c94",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_197.npz": "af07227471122b412f73089ba58818b2426cb7075d9c607acc3818213e33091b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_2.npz": "39706dc69c061d77172ee79af0641fd4c300e89c208b832d8326d11511ac7823",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_20.npz": "7b3b5278ae9410ea58d97a0bfc25f664638ecc9fea3cbecae5477bba895da77c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_32.npz": "d26826c2ebad01075fa870a345eb7b40bf1dfa187716d568469e8c95580670f7",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_35.npz": "bb1f303acf18ff72c0a26eda3bddca99685a0dd8b03f7f2c1fed90c9a2d3aad9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_37.npz": "39a2dc388b9cee42f861a422b749f24f434093d6bcb69e33017faecc686bf3cc",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_41.npz": "c92b8b5326e84fa202c11600c699f6eae19757cc6999fb7da31d3676ee3a60a9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_48.npz": "32592437ddb8300caff282e2e03465b78e4913b312efcdf0089c372b0c7e6daa",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_52.npz": "7343a2018930d8506e3cb85e255dd5856797feea7b14a3bc0d87bd3b42520730",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_53.npz": "25e926b2b628330c1106161bbc7d41944c701dbf4c4f7277b11e27d65b07efc9",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_54.npz": "dd6479c5c1630158e9b6989a2b2992dd78c7e7b30a52bb547388675ab2cf9ea0",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_60.npz": "1a89c81d21d578a96cf82abb7b761910fab9146b74a8e10a79a5030f455b0f0a",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_64.npz": "cd7d1bb4ef08c1db4644956557d00715971a86df106b801893d3fdb638e17674",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_69.npz": "2d2177a3a1c2bc174bb4315c1c3f5875ab5ebe8e93956affb0cb9a77489235b7",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_73.npz": "20e2071417c52e9eb7c28b74cc5c9261eeee23f679d131d23d86f9eabb316420",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_75.npz": "c449939dcf10196f0525ed251f64a0574ec73e97f5da95edf35d54885f837a0d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_77.npz": "4de671ab3231130a6dd52b827ab162d0014387950cdb6e490247654fe6661cc5",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_78.npz": "48d61573364de5fca0965350d54b8e7f429ea6483ffc19017e8376cb40a98a08",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_80.npz": "989016435c8da394e0509433b20b1804ee903ca4720fc1fac3c1c06bb9bf78e6",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_81.npz": "19056667785b38a2255f07f45161b1d707d71c93674b0deb830118555c90f3aa",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_83.npz": "d185b03d9a3a363afc87af7f004d14cc2ff8eb1d3b998b0f273d7631e2ebf1c4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_85.npz": "eb9b7ab92e15380196ebd76bb5ede131c8c0928f96a09e847feedb203e55d379",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_87.npz": "fea03180bb8a322ce6f4792fd7df8e335db295fb0e63b8c14bcf07f64a219771",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_95.npz": "93436e7fc3f33a31e25ee81852246a23515f330c2cd40a8024e950b9e57fbde6",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_170007/demo_97.npz": "98ee22e1a83044299ada80a618a08d84a9f2aef4f6c67acb7b20528071cd5ac3",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_100.npz": "a58565680478a92cdc521246214cb2d2b20c061607772fd3bbf12421c204b2a4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_104.npz": "095c7b3ed02fa7b509a1061cac877f29b8160dee694e463ca9db2af2aa78c3b2",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_112.npz": "2461fdb1beea879b0a1a7243ed27c79c8565304b0201aa2a665dc372f0a03809",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_114.npz": "19d9d0fb9e37dcbb09df4faf1c013d668d41085f0ad0bd50cf785c181051a068",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_115.npz": "73f2b5602649dc5e20376e24287e9e5846bd1096e53200b0741c5b2b53855781",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_119.npz": "f7fc594df404bcb9d212508637f5ec769314e1e4f9e3985502694f2c0a271255",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_126.npz": "0ec61e3e71264b8de0e68b1bd76da5c07ebfd3e01673508b6c50246454575d90",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_129.npz": "45da2614208bdd1f0e1ccc56852b61b0f4d32342cd4af519a5064398165c9eb6",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_139.npz": "2a202c42e11a82ce2770f0f7451b1c91a96086f30261654487c073db2b4ce66f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_143.npz": "9e62446c4138b1dff9710c46ef938851cb1ad4950a06850fe86b6fd3c82a61b6",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_147.npz": "b0dcc874674e1cf0c041e56220944d901624cb412ce2387ce9f81437e6cbf020",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_148.npz": "7e49fb9705a3c3609f10c2dd978fd7d29c59e046feb7df3eadea606a0edf69b6",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_153.npz": "844d3a13246642a63006b5455bb3066186d9e5a4ebf0eb59dd9228257e422675",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_154.npz": "7e61fd66f731c50a7e7f2a413c27c77bf2a69834419b464bd2cf41884fa6c218",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_159.npz": "cb840bc0faabae89714888f79b4e61fb1a77fdd77fccbf14b1509018ab46bb78",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_161.npz": "08c76668203441aecc48101ee212d6f9fcdf7f3584288e0d5af598ffc450fa96",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_173.npz": "1c4e45defc13b15c6fdf356d408eb45c6e90ae66fe4a0a016bad129017ed594c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_176.npz": "91d6f0e54e662d7fea83dd62697d8ea0aac6c650c41b7e49494d44ed10d3df08",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_182.npz": "fed95a259233ec13d2e58d77ad5764382f6a58ac7cba915e475bdfaf7e96646f",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_184.npz": "e817c31902e6871d2e0b18829851c99f17845d1beef97e3aade853aa6ea41dfe",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_187.npz": "1d5e773c20932fd7b759a360f6bf474a959dcdc454fc69c9839e67951463b5cf",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_189.npz": "b5da6fe1efd0c5b41468b94397c52cc5c36a5cd8ddac68187dcada0290793d39",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_190.npz": "bb74487a5847c55885399aa3b7aa388b61a540d2f629c15d1c500302dd00d19b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_191.npz": "593d09f791cee5204aa18402eb66edef841d047cd2d1480a6c3b44999c7f021c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_192.npz": "57fa5bda95e757da3ca959aa5c8bfd43e5f118b67afbd911a36e1111305d0ff0",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_197.npz": "cb37d54178522baf697f49e26d402a8bfd37fe094120236f83ea046509ebada4",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_2.npz": "2577ec5a12d7d055fc1cbbacdf936f9a0e881f9e0bf0fdc9541cdd778e5ba518",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_20.npz": "1a2ee9ba773ef975eebfccc82f4c390cb7889d96bbb2cea495418b84d974a435",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_32.npz": "e6fd6478dcc5210a12869769db829fe6cf6786e9a93e0c561288c0adb8a56527",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_35.npz": "72baa92f38a224ea4a830a5a7825d638cabdb5e4fc0511a54c7af5cc0a6b438e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_37.npz": "1982c3292eb85b8e0ba3b5071ff5aacbfd7229f9ca22b1b23ea3b6f37d289437",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_41.npz": "44dc279fbdaee40e5d81e018c6f4e32fcc10ef2d30960846206c98cfbc0d6a78",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_48.npz": "4a38900f9e754bfa867e588a754a5b8d74eaeba1207f68c0af6be1cf3f01599d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_52.npz": "30117441737c7db4102e4b05bb6ece5165c03036b13d0e71a9513e2b4026877c",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_53.npz": "9e3a6dd752914f89fa9f0847da99205df6a51f82368cd1be1ef3ae7560013a6d",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_54.npz": "0e8056ca1e096d5ae70e1eb3a58b9b8d6166ed5a6abda9dd9ce4ac1d4ec60eed",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_60.npz": "6539f51cae138ee3fb182b00ed0bfb8736c4a76e9bb5c81eb2ee809c3486f1e1",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_64.npz": "d444aff8fb6e345fcdd626172c1513ffc337fa9226fc4d3ee8b7161c0bd7bf4b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_69.npz": "83f71be90343c4266db4bf5b5d16fc25fec695768337586b836985615b62c50b",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_73.npz": "b91718552fc4e7d0a7e73346082dfb3f9f953a4614a80adf4e4d3f9aa31b2746",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_75.npz": "8d8537c1c594066a76f07d52fc35fb0e9ed9394f66d45acb11a5c9cf1a894457",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_77.npz": "2e094a2b0d91df4387622f75cde887d08b3642ff36f15438c3b5ca2e4e419f84",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_78.npz": "c7cf9dc7304eddb7c3a59476dcb5a857433b72d769bd825ca6fb9f1cd2b31bbb",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_80.npz": "93e16a182d1b06675e718ce68416aa24b1fc80e8ba831385bf7b61479a209cb2",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_81.npz": "459dbf09f1914024723fc3be13ad9bdc2f9758769d3362ede033e4907042a35e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_83.npz": "d80c47e5905ccc410f3097b6c619ae529a8bc9d3248c54f5f088cf4c9b8e3ba5",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_85.npz": "0adefed2c46bd148cd74fc1884aed2c2a9fc2feb02802e106cc31057734f2b96",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_87.npz": "1364a20798e4d45dad2b0876ea0c89dc9d784f12ae5770dd7ccd5d61d2ca3c5e",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_95.npz": "05e334df00796d98feda9c81ce27d3ac2dcd9d37a22ad662cfec3a1038c0c0b3",
+    "/home/hero/lewam_richer/artifacts/square/numeric/vanilla_test_70007/demo_97.npz": "7aeaa75a3c46f9dfa3ea7b46644ed173c949235db90556943442c7a7e2670189"
+  },
+  "paired_test": {
+    "170007": {
+      "gained": [
+        "demo_139",
+        "demo_173",
+        "demo_69"
+      ],
+      "lost": [
+        "demo_153",
+        "demo_189",
+        "demo_191",
+        "demo_41",
+        "demo_73",
+        "demo_81"
+      ],
+      "lost_never_within_3cm_peg_xy": [
+        "demo_153",
+        "demo_189",
+        "demo_191",
+        "demo_41",
+        "demo_73"
+      ],
+      "lost_no_raise_at_threshold_cm": {
+        "2": [
+          "demo_153",
+          "demo_191",
+          "demo_41",
+          "demo_73"
+        ],
+        "4": [
+          "demo_153",
+          "demo_191",
+          "demo_41",
+          "demo_73"
+        ],
+        "6": [
+          "demo_153",
+          "demo_189",
+          "demo_191",
+          "demo_41",
+          "demo_73"
+        ]
+      },
+      "net": -3
+    },
+    "70007": {
+      "gained": [
+        "demo_126",
+        "demo_139",
+        "demo_48"
+      ],
+      "lost": [
+        "demo_100",
+        "demo_104",
+        "demo_153",
+        "demo_161",
+        "demo_190",
+        "demo_191",
+        "demo_2",
+        "demo_37",
+        "demo_41",
+        "demo_73"
+      ],
+      "lost_never_within_3cm_peg_xy": [
+        "demo_100",
+        "demo_104",
+        "demo_153",
+        "demo_161",
+        "demo_190",
+        "demo_191",
+        "demo_41",
+        "demo_73"
+      ],
+      "lost_no_raise_at_threshold_cm": {
+        "2": [
+          "demo_100",
+          "demo_104",
+          "demo_153",
+          "demo_190",
+          "demo_73"
+        ],
+        "4": [
+          "demo_100",
+          "demo_104",
+          "demo_153",
+          "demo_161",
+          "demo_190",
+          "demo_41",
+          "demo_73"
+        ],
+        "6": [
+          "demo_100",
+          "demo_104",
+          "demo_153",
+          "demo_161",
+          "demo_190",
+          "demo_41",
+          "demo_73"
+        ]
+      },
+      "net": -7
+    }
+  },
+  "run_id": "square-from-scratch-20261022-v1",
+  "source_dataset": {
+    "path": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+    "sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596"
+  },
+  "status": "passed",
+  "test_motion": {
+    "location_test_170007": {
+      "demo_100": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 32.653372752998756,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_104": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.482691257349563,
+        "min_horizontal_distance_to_peg_cm": 0.043452992779556616,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 125,
+        "success": true
+      },
+      "demo_112": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.942976099373661,
+        "min_horizontal_distance_to_peg_cm": 0.467612353355148,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 227,
+        "success": true
+      },
+      "demo_114": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.095848362831896,
+        "min_horizontal_distance_to_peg_cm": 0.09503921665382682,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 185,
+        "success": true
+      },
+      "demo_115": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.370224760553038,
+        "min_horizontal_distance_to_peg_cm": 0.05510742590714909,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 140,
+        "success": true
+      },
+      "demo_119": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.409877708690498,
+        "min_horizontal_distance_to_peg_cm": 0.35938391992095753,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 128,
+        "success": true
+      },
+      "demo_126": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 15.649411340908726,
+        "min_horizontal_distance_to_peg_cm": 0.09081518555600601,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 116,
+        "success": true
+      },
+      "demo_129": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.45073232844629,
+        "min_horizontal_distance_to_peg_cm": 0.4545715821562232,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 130,
+        "success": true
+      },
+      "demo_139": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.849059132230186,
+        "min_horizontal_distance_to_peg_cm": 0.4441470084739868,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 205,
+        "success": true
+      },
+      "demo_143": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.411631800868747,
+        "min_horizontal_distance_to_peg_cm": 0.07086854983323178,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 110,
+        "success": true
+      },
+      "demo_147": {
+        "category": "failed_raised_never_near_peg_xy",
+        "max_height_above_saved_initial_cm": 7.021010076176859,
+        "min_horizontal_distance_to_peg_cm": 7.221187475162232,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_148": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.114164398508265,
+        "min_horizontal_distance_to_peg_cm": 0.2794603170523365,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 205,
+        "success": true
+      },
+      "demo_153": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 30.254073135718322,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_154": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.608515449468957,
+        "min_horizontal_distance_to_peg_cm": 0.28649321195959027,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 165,
+        "success": true
+      },
+      "demo_159": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 33.64729052990668,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_161": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.336593709259423,
+        "min_horizontal_distance_to_peg_cm": 0.10275941114509646,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 134,
+        "success": true
+      },
+      "demo_173": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.866283167063349,
+        "min_horizontal_distance_to_peg_cm": 0.1483266948699504,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 152,
+        "success": true
+      },
+      "demo_176": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.587132336925574,
+        "min_horizontal_distance_to_peg_cm": 0.19183640550607772,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 110,
+        "success": true
+      },
+      "demo_182": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.579502615173032,
+        "min_horizontal_distance_to_peg_cm": 0.019334878089725924,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 138,
+        "success": true
+      },
+      "demo_184": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.843590558311357,
+        "min_horizontal_distance_to_peg_cm": 0.13241377150022396,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 173,
+        "success": true
+      },
+      "demo_187": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.351720048111458,
+        "min_horizontal_distance_to_peg_cm": 0.30085435392331766,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 107,
+        "success": true
+      },
+      "demo_189": {
+        "category": "failed_raised_never_near_peg_xy",
+        "max_height_above_saved_initial_cm": 5.820104142722871,
+        "min_horizontal_distance_to_peg_cm": 17.985782964195185,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_190": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.79898957229536,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_191": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 30.4791871692711,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_192": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.017403215716168,
+        "min_horizontal_distance_to_peg_cm": 0.02957483381429317,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 137,
+        "success": true
+      },
+      "demo_197": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.202114999910837,
+        "min_horizontal_distance_to_peg_cm": 0.10836552329754753,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 148,
+        "success": true
+      },
+      "demo_2": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.228333809910518,
+        "min_horizontal_distance_to_peg_cm": 0.32846100923650173,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_20": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.512815070270264,
+        "min_horizontal_distance_to_peg_cm": 0.1590105499464005,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 125,
+        "success": true
+      },
+      "demo_32": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.321883936227193,
+        "min_horizontal_distance_to_peg_cm": 0.3348456460482566,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 115,
+        "success": true
+      },
+      "demo_35": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.232194238051587,
+        "min_horizontal_distance_to_peg_cm": 0.3634142409537011,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 315,
+        "success": true
+      },
+      "demo_37": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 15.684290067473261,
+        "min_horizontal_distance_to_peg_cm": 0.06363057533298627,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 148,
+        "success": true
+      },
+      "demo_41": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 33.03675643312727,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_48": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.166153071133955,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_52": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.1958339830475,
+        "min_horizontal_distance_to_peg_cm": 0.19260611245674072,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 123,
+        "success": true
+      },
+      "demo_53": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.717941497670047,
+        "min_horizontal_distance_to_peg_cm": 0.42867393671383897,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 124,
+        "success": true
+      },
+      "demo_54": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.591195554093225,
+        "min_horizontal_distance_to_peg_cm": 0.09436180230475,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 134,
+        "success": true
+      },
+      "demo_60": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.085534782805441,
+        "min_horizontal_distance_to_peg_cm": 0.47328013609146075,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 124,
+        "success": true
+      },
+      "demo_64": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.771589039668628,
+        "min_horizontal_distance_to_peg_cm": 0.09806508371149004,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 182,
+        "success": true
+      },
+      "demo_69": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 15.391458197853892,
+        "min_horizontal_distance_to_peg_cm": 0.16155206575065317,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 207,
+        "success": true
+      },
+      "demo_73": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 27.919574170751805,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_75": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.28635202327789,
+        "min_horizontal_distance_to_peg_cm": 0.034380506138569404,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 106,
+        "success": true
+      },
+      "demo_77": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 34.78897495048295,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_78": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 9.193487065829142,
+        "min_horizontal_distance_to_peg_cm": 0.29579982995417037,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_80": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 32.43767480009169,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_81": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 11.043765055777921,
+        "min_horizontal_distance_to_peg_cm": 0.39943240952467807,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_83": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.799160859596423,
+        "min_horizontal_distance_to_peg_cm": 0.16844798422262358,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 208,
+        "success": true
+      },
+      "demo_85": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.181030146298756,
+        "min_horizontal_distance_to_peg_cm": 0.2305852685432987,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 131,
+        "success": true
+      },
+      "demo_87": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.032620281792628,
+        "min_horizontal_distance_to_peg_cm": 0.24260898433992717,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_95": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.27530974153911,
+        "min_horizontal_distance_to_peg_cm": 0.11771188335237366,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 177,
+        "success": true
+      },
+      "demo_97": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.694945972624303,
+        "min_horizontal_distance_to_peg_cm": 0.28793137448812955,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 179,
+        "success": true
+      }
+    },
+    "location_test_70007": {
+      "demo_100": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 33.241222523533935,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_104": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 28.145434584928942,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_112": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.323549161746284,
+        "min_horizontal_distance_to_peg_cm": 0.01565987903041502,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 240,
+        "success": true
+      },
+      "demo_114": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.470423760484993,
+        "min_horizontal_distance_to_peg_cm": 0.27639922853453147,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 163,
+        "success": true
+      },
+      "demo_115": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.046662367259474,
+        "min_horizontal_distance_to_peg_cm": 0.14617433047301787,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 150,
+        "success": true
+      },
+      "demo_119": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.183965912454042,
+        "min_horizontal_distance_to_peg_cm": 0.07034152422664723,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 131,
+        "success": true
+      },
+      "demo_126": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.68723564585298,
+        "min_horizontal_distance_to_peg_cm": 0.18407510515170508,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_129": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.145857200016927,
+        "min_horizontal_distance_to_peg_cm": 0.14872680311523717,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 112,
+        "success": true
+      },
+      "demo_139": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.660004808769385,
+        "min_horizontal_distance_to_peg_cm": 0.37732412170963003,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 279,
+        "success": true
+      },
+      "demo_143": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.236493094003883,
+        "min_horizontal_distance_to_peg_cm": 0.6066120475966578,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 163,
+        "success": true
+      },
+      "demo_147": {
+        "category": "failed_raised_never_near_peg_xy",
+        "max_height_above_saved_initial_cm": 10.044544778151609,
+        "min_horizontal_distance_to_peg_cm": 16.06309405101316,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_148": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.664681817803702,
+        "min_horizontal_distance_to_peg_cm": 0.02067423821372855,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 249,
+        "success": true
+      },
+      "demo_153": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 19.447959286476404,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_154": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.03505993760142,
+        "min_horizontal_distance_to_peg_cm": 0.37359945740815537,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 189,
+        "success": true
+      },
+      "demo_159": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.055959770640925,
+        "min_horizontal_distance_to_peg_cm": 0.07027289320617783,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 138,
+        "success": true
+      },
+      "demo_161": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 3.7049411477292793,
+        "min_horizontal_distance_to_peg_cm": 23.821535158937422,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_173": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.594675572102584,
+        "min_horizontal_distance_to_peg_cm": 0.06094940570660918,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 148,
+        "success": true
+      },
+      "demo_176": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.863092072498725,
+        "min_horizontal_distance_to_peg_cm": 0.13338875465275002,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 111,
+        "success": true
+      },
+      "demo_182": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.522805294000468,
+        "min_horizontal_distance_to_peg_cm": 0.17841015698736887,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 125,
+        "success": true
+      },
+      "demo_184": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.658710126903815,
+        "min_horizontal_distance_to_peg_cm": 0.13936833704367024,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 197,
+        "success": true
+      },
+      "demo_187": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.33710738838668,
+        "min_horizontal_distance_to_peg_cm": 0.2869208099125117,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 115,
+        "success": true
+      },
+      "demo_189": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.627147990701724,
+        "min_horizontal_distance_to_peg_cm": 0.141186921997238,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 152,
+        "success": true
+      },
+      "demo_190": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 31.466857993096557,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_191": {
+        "category": "failed_raised_never_near_peg_xy",
+        "max_height_above_saved_initial_cm": 8.275648756026044,
+        "min_horizontal_distance_to_peg_cm": 13.977740880755663,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_192": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.94998806176538,
+        "min_horizontal_distance_to_peg_cm": 0.4271546399682418,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 133,
+        "success": true
+      },
+      "demo_197": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.212047243553368,
+        "min_horizontal_distance_to_peg_cm": 0.1790398616883457,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 137,
+        "success": true
+      },
+      "demo_2": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 14.728787231429086,
+        "min_horizontal_distance_to_peg_cm": 4.266833512933082e-05,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_20": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.946256820223141,
+        "min_horizontal_distance_to_peg_cm": 0.14669241314938053,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 128,
+        "success": true
+      },
+      "demo_32": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.105524726318247,
+        "min_horizontal_distance_to_peg_cm": 0.6297894449314011,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 106,
+        "success": true
+      },
+      "demo_35": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.122074850674368,
+        "min_horizontal_distance_to_peg_cm": 0.07082211703360801,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 211,
+        "success": true
+      },
+      "demo_37": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 12.156815482367012,
+        "min_horizontal_distance_to_peg_cm": 0.8181992660509847,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_41": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 2.5080531938441286,
+        "min_horizontal_distance_to_peg_cm": 23.716537069663254,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_48": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.939593298025073,
+        "min_horizontal_distance_to_peg_cm": 0.08229202617388244,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 245,
+        "success": true
+      },
+      "demo_52": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 8.392194572189272,
+        "min_horizontal_distance_to_peg_cm": 1.4209067328047258,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_53": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.851682320033817,
+        "min_horizontal_distance_to_peg_cm": 0.15017922692549004,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_54": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.89040475866271,
+        "min_horizontal_distance_to_peg_cm": 0.18037564145907004,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 166,
+        "success": true
+      },
+      "demo_60": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.143984419037736,
+        "min_horizontal_distance_to_peg_cm": 0.43688491070548363,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 124,
+        "success": true
+      },
+      "demo_64": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.6304252680563,
+        "min_horizontal_distance_to_peg_cm": 0.23789319642763734,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 213,
+        "success": true
+      },
+      "demo_69": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.236819703071456,
+        "min_horizontal_distance_to_peg_cm": 0.15071699926725377,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 115,
+        "success": true
+      },
+      "demo_73": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 30.881915542630317,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_75": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.584334705484023,
+        "min_horizontal_distance_to_peg_cm": 0.12333711108769713,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 115,
+        "success": true
+      },
+      "demo_77": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.5694421656646,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_78": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.966954543288065,
+        "min_horizontal_distance_to_peg_cm": 0.2259021405224841,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 145,
+        "success": true
+      },
+      "demo_80": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 33.47209179910603,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_81": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.513169209436471,
+        "min_horizontal_distance_to_peg_cm": 0.25082386968381176,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 134,
+        "success": true
+      },
+      "demo_83": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.85384851265665,
+        "min_horizontal_distance_to_peg_cm": 0.04134531775825401,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 167,
+        "success": true
+      },
+      "demo_85": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.023720492643342,
+        "min_horizontal_distance_to_peg_cm": 0.28546564118734097,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 135,
+        "success": true
+      },
+      "demo_87": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.606184779003991,
+        "min_horizontal_distance_to_peg_cm": 0.130846781014056,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 114,
+        "success": true
+      },
+      "demo_95": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.414920998298163,
+        "min_horizontal_distance_to_peg_cm": 0.4499946344074992,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 158,
+        "success": true
+      },
+      "demo_97": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.521232536026247,
+        "min_horizontal_distance_to_peg_cm": 0.26013020670591347,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 142,
+        "success": true
+      }
+    },
+    "vanilla_test_170007": {
+      "demo_100": {
+        "category": "failed_raised_never_near_peg_xy",
+        "max_height_above_saved_initial_cm": 12.945991400894064,
+        "min_horizontal_distance_to_peg_cm": 15.467448405955613,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_104": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.479112346050211,
+        "min_horizontal_distance_to_peg_cm": 0.38826459266744484,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 114,
+        "success": true
+      },
+      "demo_112": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.653910860223323,
+        "min_horizontal_distance_to_peg_cm": 0.11803172551291925,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 191,
+        "success": true
+      },
+      "demo_114": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.667563467235045,
+        "min_horizontal_distance_to_peg_cm": 0.053901374682343434,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 162,
+        "success": true
+      },
+      "demo_115": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.549595901061704,
+        "min_horizontal_distance_to_peg_cm": 0.04842173378764076,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 135,
+        "success": true
+      },
+      "demo_119": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.711756595063793,
+        "min_horizontal_distance_to_peg_cm": 0.5332373205376799,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 127,
+        "success": true
+      },
+      "demo_126": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.935623710522494,
+        "min_horizontal_distance_to_peg_cm": 0.09626783985296808,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 119,
+        "success": true
+      },
+      "demo_129": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.797057321625168,
+        "min_horizontal_distance_to_peg_cm": 0.18792485973654813,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 132,
+        "success": true
+      },
+      "demo_139": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 34.9247314580254,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_143": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.618802003984873,
+        "min_horizontal_distance_to_peg_cm": 0.12335158521131734,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 111,
+        "success": true
+      },
+      "demo_147": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 34.077924000468464,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_148": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.529352198947077,
+        "min_horizontal_distance_to_peg_cm": 0.1828184560377012,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 185,
+        "success": true
+      },
+      "demo_153": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.95645537809179,
+        "min_horizontal_distance_to_peg_cm": 0.39671168622201153,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 130,
+        "success": true
+      },
+      "demo_154": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.611389383867865,
+        "min_horizontal_distance_to_peg_cm": 0.1324221270362299,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 132,
+        "success": true
+      },
+      "demo_159": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 13.182978251460941,
+        "min_horizontal_distance_to_peg_cm": 1.6216550165965755,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_161": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.25682110700136,
+        "min_horizontal_distance_to_peg_cm": 0.07004267373643243,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 152,
+        "success": true
+      },
+      "demo_173": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 8.857799873780547,
+        "min_horizontal_distance_to_peg_cm": 0.40972143797657656,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_176": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.784566404962227,
+        "min_horizontal_distance_to_peg_cm": 0.3574127214354621,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 137,
+        "success": true
+      },
+      "demo_182": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.364511366750417,
+        "min_horizontal_distance_to_peg_cm": 0.206395668045405,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 125,
+        "success": true
+      },
+      "demo_184": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.919227195073844,
+        "min_horizontal_distance_to_peg_cm": 0.10824182125468744,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 143,
+        "success": true
+      },
+      "demo_187": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.314859618139906,
+        "min_horizontal_distance_to_peg_cm": 0.21375232081123802,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 105,
+        "success": true
+      },
+      "demo_189": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.848597237693756,
+        "min_horizontal_distance_to_peg_cm": 0.06390326661089739,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 141,
+        "success": true
+      },
+      "demo_190": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.3510070344458,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_191": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.63049934012409,
+        "min_horizontal_distance_to_peg_cm": 0.21712305877907645,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 166,
+        "success": true
+      },
+      "demo_192": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.414689818297752,
+        "min_horizontal_distance_to_peg_cm": 0.259779424093099,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 151,
+        "success": true
+      },
+      "demo_197": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.366882497480654,
+        "min_horizontal_distance_to_peg_cm": 0.08887049128844599,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 134,
+        "success": true
+      },
+      "demo_2": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.654132415431983,
+        "min_horizontal_distance_to_peg_cm": 0.5953508756762358,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 114,
+        "success": true
+      },
+      "demo_20": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.00151145953413,
+        "min_horizontal_distance_to_peg_cm": 0.12157305475770806,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 156,
+        "success": true
+      },
+      "demo_32": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.276443017681158,
+        "min_horizontal_distance_to_peg_cm": 0.055467001351037874,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 118,
+        "success": true
+      },
+      "demo_35": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.82125067673091,
+        "min_horizontal_distance_to_peg_cm": 0.05437558706989581,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 143,
+        "success": true
+      },
+      "demo_37": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.522867546686246,
+        "min_horizontal_distance_to_peg_cm": 0.5376359921739711,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 127,
+        "success": true
+      },
+      "demo_41": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.158525714509537,
+        "min_horizontal_distance_to_peg_cm": 0.053850285623424254,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 132,
+        "success": true
+      },
+      "demo_48": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 32.67330500928971,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_52": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.759289760943325,
+        "min_horizontal_distance_to_peg_cm": 0.13693721828838884,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 155,
+        "success": true
+      },
+      "demo_53": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.304271503932927,
+        "min_horizontal_distance_to_peg_cm": 0.48253720763318286,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 142,
+        "success": true
+      },
+      "demo_54": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.25201681276481,
+        "min_horizontal_distance_to_peg_cm": 0.03135493108122527,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 205,
+        "success": true
+      },
+      "demo_60": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.14029206755013,
+        "min_horizontal_distance_to_peg_cm": 0.311322731641418,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 131,
+        "success": true
+      },
+      "demo_64": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.095285865414384,
+        "min_horizontal_distance_to_peg_cm": 0.05465338351231633,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 219,
+        "success": true
+      },
+      "demo_69": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 36.23263701677962,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_73": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.68816980638149,
+        "min_horizontal_distance_to_peg_cm": 0.42135494223241854,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 143,
+        "success": true
+      },
+      "demo_75": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.842897642773876,
+        "min_horizontal_distance_to_peg_cm": 0.09076590588256717,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 112,
+        "success": true
+      },
+      "demo_77": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 34.65500058379461,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_78": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 11.103132960163487,
+        "min_horizontal_distance_to_peg_cm": 0.49515475738357784,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_80": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 31.909106840746958,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_81": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.899497557802384,
+        "min_horizontal_distance_to_peg_cm": 0.029118511630154147,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 129,
+        "success": true
+      },
+      "demo_83": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.703466998770327,
+        "min_horizontal_distance_to_peg_cm": 0.00910601912885759,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 169,
+        "success": true
+      },
+      "demo_85": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.082520104055602,
+        "min_horizontal_distance_to_peg_cm": 0.3021086411603284,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 235,
+        "success": true
+      },
+      "demo_87": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.68612992012329,
+        "min_horizontal_distance_to_peg_cm": 0.07822743106116163,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 108,
+        "success": true
+      },
+      "demo_95": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.459040890153961,
+        "min_horizontal_distance_to_peg_cm": 0.04365843266246677,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 359,
+        "success": true
+      },
+      "demo_97": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.797651458456459,
+        "min_horizontal_distance_to_peg_cm": 0.6310115513209,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 158,
+        "success": true
+      }
+    },
+    "vanilla_test_70007": {
+      "demo_100": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.882572359969389,
+        "min_horizontal_distance_to_peg_cm": 0.5980231243470511,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 177,
+        "success": true
+      },
+      "demo_104": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.629980998020736,
+        "min_horizontal_distance_to_peg_cm": 0.10623266962576307,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 107,
+        "success": true
+      },
+      "demo_112": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.09346405547006,
+        "min_horizontal_distance_to_peg_cm": 0.2764629646036536,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 158,
+        "success": true
+      },
+      "demo_114": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.826026578277437,
+        "min_horizontal_distance_to_peg_cm": 0.01780322143302158,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 394,
+        "success": true
+      },
+      "demo_115": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.343080622789158,
+        "min_horizontal_distance_to_peg_cm": 0.07938341233438213,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 196,
+        "success": true
+      },
+      "demo_119": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.926651549345724,
+        "min_horizontal_distance_to_peg_cm": 0.16589413706346276,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 119,
+        "success": true
+      },
+      "demo_126": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 13.693189361667779,
+        "min_horizontal_distance_to_peg_cm": 0.9148655399795418,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_129": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.41055584051045,
+        "min_horizontal_distance_to_peg_cm": 0.1884687452339947,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 118,
+        "success": true
+      },
+      "demo_139": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 34.9247314580254,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_143": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.797547888766946,
+        "min_horizontal_distance_to_peg_cm": 0.1883579206310615,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 239,
+        "success": true
+      },
+      "demo_147": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 11.687879463211736,
+        "min_horizontal_distance_to_peg_cm": 0.5109243369294342,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_148": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.961122673194634,
+        "min_horizontal_distance_to_peg_cm": 0.42375137127436513,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 221,
+        "success": true
+      },
+      "demo_153": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.718973807069021,
+        "min_horizontal_distance_to_peg_cm": 0.2913842613346397,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 139,
+        "success": true
+      },
+      "demo_154": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.357242486477691,
+        "min_horizontal_distance_to_peg_cm": 0.17703030116239563,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 159,
+        "success": true
+      },
+      "demo_159": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.823313609653596,
+        "min_horizontal_distance_to_peg_cm": 0.042698946290895094,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 399,
+        "success": true
+      },
+      "demo_161": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.728239097869142,
+        "min_horizontal_distance_to_peg_cm": 0.1841175221238246,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 165,
+        "success": true
+      },
+      "demo_173": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 7.840300885877705,
+        "min_horizontal_distance_to_peg_cm": 0.337071751559456,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 142,
+        "success": true
+      },
+      "demo_176": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.317271512645931,
+        "min_horizontal_distance_to_peg_cm": 0.2014662723292407,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 114,
+        "success": true
+      },
+      "demo_182": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.61487124139958,
+        "min_horizontal_distance_to_peg_cm": 0.2515004499119584,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 122,
+        "success": true
+      },
+      "demo_184": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.657176493500575,
+        "min_horizontal_distance_to_peg_cm": 0.1127700865091668,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 204,
+        "success": true
+      },
+      "demo_187": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.569664744249287,
+        "min_horizontal_distance_to_peg_cm": 0.240516605353905,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_189": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.688415154179086,
+        "min_horizontal_distance_to_peg_cm": 0.09016945167967304,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 144,
+        "success": true
+      },
+      "demo_190": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.37780451406899,
+        "min_horizontal_distance_to_peg_cm": 0.05193669601553029,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 130,
+        "success": true
+      },
+      "demo_191": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.826189695106416,
+        "min_horizontal_distance_to_peg_cm": 0.11699708293619919,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 177,
+        "success": true
+      },
+      "demo_192": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.059528952797015,
+        "min_horizontal_distance_to_peg_cm": 0.15433111225125526,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 183,
+        "success": true
+      },
+      "demo_197": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 8.50212106152658,
+        "min_horizontal_distance_to_peg_cm": 0.0344703421335564,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 135,
+        "success": true
+      },
+      "demo_2": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.285922579229213,
+        "min_horizontal_distance_to_peg_cm": 0.43085240103556505,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 133,
+        "success": true
+      },
+      "demo_20": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.634813013412803,
+        "min_horizontal_distance_to_peg_cm": 0.3525754895538325,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 164,
+        "success": true
+      },
+      "demo_32": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.482372993223741,
+        "min_horizontal_distance_to_peg_cm": 0.5297953156453917,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 115,
+        "success": true
+      },
+      "demo_35": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.451390080155688,
+        "min_horizontal_distance_to_peg_cm": 0.04025099401293485,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 140,
+        "success": true
+      },
+      "demo_37": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.03612322926141,
+        "min_horizontal_distance_to_peg_cm": 0.004210887007033335,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 129,
+        "success": true
+      },
+      "demo_41": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.938884029852758,
+        "min_horizontal_distance_to_peg_cm": 0.0648546592699835,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 129,
+        "success": true
+      },
+      "demo_48": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.166153071133955,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_52": {
+        "category": "failed_raised_and_near_peg_xy",
+        "max_height_above_saved_initial_cm": 10.121694923461488,
+        "min_horizontal_distance_to_peg_cm": 1.4158699099916803,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_53": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.116944775567205,
+        "min_horizontal_distance_to_peg_cm": 0.3326110259384218,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 144,
+        "success": true
+      },
+      "demo_54": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.60747017909566,
+        "min_horizontal_distance_to_peg_cm": 0.0656213396447433,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 182,
+        "success": true
+      },
+      "demo_60": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.359822857934233,
+        "min_horizontal_distance_to_peg_cm": 0.44545029900811817,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 125,
+        "success": true
+      },
+      "demo_64": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.72566486629182,
+        "min_horizontal_distance_to_peg_cm": 0.3353670583895123,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 241,
+        "success": true
+      },
+      "demo_69": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.560509531010036,
+        "min_horizontal_distance_to_peg_cm": 0.09295882924272644,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 154,
+        "success": true
+      },
+      "demo_73": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.452662540923333,
+        "min_horizontal_distance_to_peg_cm": 0.404689226356864,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 122,
+        "success": true
+      },
+      "demo_75": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 12.977155298637156,
+        "min_horizontal_distance_to_peg_cm": 0.17742582813390229,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_77": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.95778660309189,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_78": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.774497743734768,
+        "min_horizontal_distance_to_peg_cm": 0.09823638602839432,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 171,
+        "success": true
+      },
+      "demo_80": {
+        "category": "failed_never_raised_4cm",
+        "max_height_above_saved_initial_cm": 0.0,
+        "min_horizontal_distance_to_peg_cm": 35.00360108891051,
+        "raised_threshold_cm": {
+          "2": false,
+          "4": false,
+          "6": false
+        },
+        "steps": 400,
+        "success": false
+      },
+      "demo_81": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 13.853598953487378,
+        "min_horizontal_distance_to_peg_cm": 0.19082707563194606,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 122,
+        "success": true
+      },
+      "demo_83": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 10.47176231764081,
+        "min_horizontal_distance_to_peg_cm": 0.3007729615594359,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 148,
+        "success": true
+      },
+      "demo_85": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.210232552821775,
+        "min_horizontal_distance_to_peg_cm": 0.16962236673823577,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 149,
+        "success": true
+      },
+      "demo_87": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 11.496364263038517,
+        "min_horizontal_distance_to_peg_cm": 0.1518400144906405,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 116,
+        "success": true
+      },
+      "demo_95": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 14.7397893647352,
+        "min_horizontal_distance_to_peg_cm": 0.3429830984441863,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 117,
+        "success": true
+      },
+      "demo_97": {
+        "category": "success",
+        "max_height_above_saved_initial_cm": 9.813897356425283,
+        "min_horizontal_distance_to_peg_cm": 0.23695359415068123,
+        "raised_threshold_cm": {
+          "2": true,
+          "4": true,
+          "6": true
+        },
+        "steps": 142,
+        "success": true
+      }
+    }
+  },
+  "training_seeds": [
+    42
+  ],
+  "translation_mae_reduction_pct": 15.489108315139877,
+  "unique_test_demonstrations": 50
+}
