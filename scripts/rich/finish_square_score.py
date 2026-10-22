@@ -67,8 +67,9 @@ def main():
 
 def finalize(v,passed,outcome):
     state('new_app_shutdown')
-    app_id=read(EV/'call_study.json')['app_id']
-    query='''import asyncio,sys
+    app_ids=[read(EV/'call_study.json')['app_id']]
+    if (EV/'call_resume.json').exists():app_ids.append(read(EV/'call_resume.json')['app_id'])
+    query="""import asyncio,sys
 from modal.client import _Client
 from modal_proto import api_pb2
 async def main():
@@ -76,14 +77,17 @@ async def main():
  response=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=sys.argv[1]))
  print(api_pb2.AppState.Name(response.lifecycle.app_state))
 asyncio.run(main())
-'''
-    lifecycle_state=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
-    if lifecycle_state!='APP_STATE_STOPPED':
-        run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+"""
+    states={}
+    for app_id in app_ids:
         lifecycle_state=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
+        if lifecycle_state!='APP_STATE_STOPPED':
+            run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+            lifecycle_state=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
+        assert lifecycle_state=='APP_STATE_STOPPED';states[app_id]=lifecycle_state
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
-    own=[r for r in containers if r['app_id']==app_id];assert lifecycle_state=='APP_STATE_STOPPED' and not own
-    atomic_json(EV/'shutdown.json',dict(status='passed',app_id=app_id,state=lifecycle_state,active_project_containers=own,scope='Exact new Square checkpoint-feedback app only; other projects untouched'))
+    own=[r for r in containers if r['app_id'] in app_ids];assert not own
+    atomic_json(EV/'shutdown.json',dict(status='passed',apps=states,active_project_containers=own,scope='Exact original and continuation Square apps only; teacher and other projects untouched'))
     state('archiving_and_readback');build=read(EV/'report_build.json')
     assert build['report_sha256']==file_sha256(EXP/'SQUARE_SCORE_REPORT.md')
     files=[ROOT/'AGENTS.md',ROOT/'modal_square_score.py',*EXP.glob('SQUARE_SCORE*'),*EV.rglob('*'),
