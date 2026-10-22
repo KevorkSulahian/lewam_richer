@@ -123,8 +123,9 @@ def smoke(storage):
             precision='bfloat16', dimension=768))
     def encode(items):
         with torch.inference_mode():
-            return teacher.encode(items, batch_size=4, show_progress_bar=False,
-                normalize_embeddings=True, convert_to_tensor=True).float().cpu().numpy()
+            encoded = teacher.encode(items, batch_size=4, show_progress_bar=False,
+                normalize_embeddings=True, convert_to_tensor=True).float()
+            return torch.nn.functional.normalize(encoded, dim=-1, eps=1e-12).cpu().numpy()
     encode(inputs[:4])  # warm-up is excluded from throughput; still billed
     torch.cuda.synchronize()
     tick = time.monotonic()
