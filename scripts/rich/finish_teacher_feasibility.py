@@ -21,6 +21,7 @@ def run(*args):subprocess.run(list(map(str,args)),cwd=ROOT,check=True)
 def stop_app():
     app_ids=[read(EV/'call_study.json')['app_id']]
     if (EV/'call_resume.json').exists():app_ids.append(read(EV/'call_resume.json')['app_id'])
+    if (EV/'local_supervisor_pre_gpu_failure.json').exists():app_ids.append(read(EV/'local_supervisor_pre_gpu_failure.json')['app_id'])
     query="""import asyncio,sys
 from modal.client import _Client
 from modal_proto import api_pb2

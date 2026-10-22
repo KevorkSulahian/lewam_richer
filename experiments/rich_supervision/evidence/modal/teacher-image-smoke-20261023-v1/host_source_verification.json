@@ -1,0 +1,22 @@
+{
+  "adaptation_origin": "Existing project artifact exclusions committed before this milestone; original manifest unchanged",
+  "local_gitignore_sha256": "b10af8fda47d9d3350c7d07deaaa0dbba19d5d1ffbe9b9c7d824ae8eda0ea5a5",
+  "original_check": {
+    "acquisition": "GitHub connector; terminal git clone failed DNS",
+    "errors": [
+      "Source content changed: .gitignore"
+    ],
+    "excluded": [
+      "robot/**",
+      "assets/lewam_teaser.gif"
+    ],
+    "manifest_sha256": "77abf8584e3bb8e65dafa43fbcc54fce22b27646c39007a6f149a9365d994fa0",
+    "scope": "All simulator code/config/docs/tests; robot/ and teaser GIF intentionally omitted. Verified source snapshot, not a git clone.",
+    "status": "failed",
+    "upstream_revision": "f57659fb26858082975794d37a8f3d380ddc1fa7",
+    "upstream_tree_sha": "0558bfe2833c01f365ba713215052b3b437763c8",
+    "verified_file_count": null
+  },
+  "runtime_source_unchanged": true,
+  "status": "passed_with_disclosed_checkout_ignorefile_adaptation"
+}
