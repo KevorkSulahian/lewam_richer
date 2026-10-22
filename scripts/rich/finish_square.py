@@ -1,5 +1,7 @@
 """Bounded local completion worker, with source guards and no ML submissions."""
 from pathlib import Path
+import argparse
+import hashlib
 import json
 import os
 import subprocess
@@ -19,10 +21,31 @@ def run(*args):
     return subprocess.run(list(map(str,args)),cwd=ROOT,check=True)
 
 
-def main():
+def main(resume_after_network_error=False):
     import modal
+    import aiohttp
     ART.mkdir(parents=True,exist_ok=True)
-    with (ART/'automation_started.json').open('x') as f:json.dump(dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD')),f)
+    if resume_after_network_error:
+        prior=json.loads((ART/'automation_status.json').read_text())
+        start=json.loads((ART/'automation_started.json').read_text())
+        guard=json.loads((ART/'automation_guard.json').read_text())
+        assert prior['phase']=='failed' and prior['error'].startswith('ClientConnectorError:')
+        try:os.kill(start['pid'],0)
+        except ProcessLookupError:pass
+        else:raise RuntimeError('Original worker is still alive; do not duplicate it')
+        run('git','merge-base','--is-ancestor',guard['git_head'],'HEAD')
+        original=subprocess.check_output(['git','show',guard['git_head']+':scripts/rich/finish_square.py'],cwd=ROOT)
+        assert hashlib.sha256(original).hexdigest()==guard['hashes'][str(Path(__file__).resolve())]
+        for name,digest in guard['hashes'].items():
+            if Path(name)!=Path(__file__).resolve():assert file_sha256(Path(name))==digest,name
+        receipt=dict(resumed_at=utc_now(),reason='Explicit local continuation after preserved aiohttp network failure; no ML submissions.',
+                     original_start=start,original_guard=guard,original_failure=prior,new_git_head=git('rev-parse','HEAD'))
+        with (ART/'automation_network_resume.json').open('x') as f:json.dump(receipt,f,indent=2)
+        for name in ('automation_started','automation_guard'):
+            with (ART/(name+'_initial.json')).open('x') as f:f.write((ART/(name+'.json')).read_text())
+        atomic_json(ART/'automation_started.json',dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD'),continuation='automation_network_resume.json'))
+    else:
+        with (ART/'automation_started.json').open('x') as f:json.dump(dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD')),f)
     head=git('rev-parse','HEAD');guarded=[ROOT/'AGENTS.md',EXP/'README.md',EXP/'SQUARE_RUN.md',EXP/'SQUARE_STATUS.md',ROOT/'modal_square.py',
         *list((ROOT/'scripts/rich').glob('*square*')),*list((ROOT/'lewam/rich_supervision').glob('square*'))]
     hashes={str(p):file_sha256(p) for p in guarded}
@@ -38,9 +61,9 @@ def main():
                 calls=json.loads(b''.join(v.read_file(prefix+'/controller_calls.json')))
                 state('waiting_for_bounded_compute',active_stage=calls[-1]['label'] if calls else None)
             except FileNotFoundError:state('waiting_for_controller_startup')
-            except (TimeoutError,modal.exception.ConnectionError) as exc:state('waiting_after_transport_error',error=str(exc))
+            except (TimeoutError,OSError,modal.exception.ConnectionError,aiohttp.ClientError) as exc:state('waiting_after_transport_error',error=str(exc))
             time.sleep(30);continue
-        except (TimeoutError,modal.exception.ConnectionError) as exc:
+        except (TimeoutError,OSError,modal.exception.ConnectionError,aiohttp.ClientError) as exc:
             state('waiting_after_transport_error',error=str(exc));time.sleep(30);continue
         break
     if git('rev-parse','HEAD')!=head:raise RuntimeError('Concurrent HEAD change; preserve work and stop automatic publication')
@@ -103,5 +126,8 @@ def main():
 
 
 if __name__=='__main__':
-    try:main()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--resume-after-network-error',action='store_true',help='Explicit one-time local continuation; validates and preserves the failed worker guard.')
+    args=parser.parse_args()
+    try:main(args.resume_after_network_error)
     except Exception as exc:state('failed',error=f'{type(exc).__name__}: {exc}');raise

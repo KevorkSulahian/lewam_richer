@@ -1,0 +1,34 @@
+{
+  "all_source_frame_target_identities_verified": 22320,
+  "arms": {
+    "location": {
+      "active_auxiliary_updates": 32280,
+      "checkpoint_sha256": "516cf1da87b4c5655744bcdf675cb2561cc36d9b09d604953cdc8b7f0972ee0d",
+      "exact_target_row_order": true,
+      "examples": 17180,
+      "initial_head_sha256": "4db03e8cafbe05f6ce17b59f0d0435587491006f5082f814badc5d1a84abedf6",
+      "initial_model_sha256": "3c2644838a51cfd4915a4892aeb9c779ff6a5ebcb600cc92816120d3d82d3e6f",
+      "passes": 120,
+      "policy": "square_location_square-from-scratch-20261022-v1",
+      "updates": 32280
+    },
+    "vanilla": {
+      "active_auxiliary_updates": 0,
+      "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+      "exact_target_row_order": true,
+      "examples": 17180,
+      "initial_head_sha256": "4db03e8cafbe05f6ce17b59f0d0435587491006f5082f814badc5d1a84abedf6",
+      "initial_model_sha256": "3c2644838a51cfd4915a4892aeb9c779ff6a5ebcb600cc92816120d3d82d3e6f",
+      "passes": 120,
+      "policy": "square_vanilla_square-from-scratch-20261022-v1",
+      "updates": 32280
+    }
+  },
+  "checked_at": "2026-10-22T15:27:46.884616+00:00",
+  "independent_geometry_checks": 450,
+  "independent_geometry_max_error": 0.0,
+  "source_sha256": "f2efcca371ba5740021173a297b4a0fea48ef220302e600489698427e23260e8",
+  "split_sha256": "57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2",
+  "status": "passed",
+  "test_labels_generated": false
+}

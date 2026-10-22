@@ -1,0 +1,44 @@
+{
+  "all_original_guarded_files_and_head_unchanged": true,
+  "original_guard": {
+    "git_head": "8ed1c3e1decd2f0077ea79dd998ec5adda71d7dd",
+    "hashes": {
+      "/home/hero/lewam_richer/lewam/AGENTS.md": "4a34da5dd04f0b0c6a0f93b6b6bd8134e33bf910b7efc69e2e1c282637b6f6db",
+      "/home/hero/lewam_richer/lewam/experiments/rich_supervision/README.md": "5beb85fc8089aac65cd4536c6da30c2d76e876ff79fdd26f6b000b81a39e8bba",
+      "/home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_RUN.md": "4c2ec1fb752cfdcc7b457e14b25de81a20d63892fe01b1db561798f5ec799fc3",
+      "/home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_STATUS.md": "3c65a4272aeb3062bbf1c1addafc9d4e9c7e908cfda23f893710920a58e56f3a",
+      "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square.py": "c5f014f798cb42d0e7a28927bfa76bd25bc2202720e71242b683f490a887de5f",
+      "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square_policy.py": "e2cf35c222fa0bb463fdd62c7c37f63d2baff135ba5d08559ef83b6ec996a1a4",
+      "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+      "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square_training.py": "a25032b3666b9479091e1a7546c81eb032769c214ad3edb2731762297fba305b",
+      "/home/hero/lewam_richer/lewam/modal_square.py": "352efdba638b5da82c237fb3ce33e63543e5c601a825d8cb343aff936f2973c0",
+      "/home/hero/lewam_richer/lewam/scripts/rich/complete_square.py": "dab6453b5f99395700df774e59ff875e8a2d560e1e868511151940a98df81e9e",
+      "/home/hero/lewam_richer/lewam/scripts/rich/diagnose_square.py": "a299df2dad819aa6c75e77ce19efa0058006409f44ab47daf257bb19286ec2b4",
+      "/home/hero/lewam_richer/lewam/scripts/rich/evaluate_square.py": "a79be9989e66dd0e08bc6bb0a2024fb20ba65346061813a2b281b7991e62dc3c",
+      "/home/hero/lewam_richer/lewam/scripts/rich/finish_square.py": "ea8eaaf77a06b93b828c69f3c1598cd12bafaf4ab62e9c720e3d0701fe9f891e",
+      "/home/hero/lewam_richer/lewam/scripts/rich/preflight_square.py": "5c8a95615b670612add7edebc9f0441196a4dc822137d4407db4bced91357f48",
+      "/home/hero/lewam_richer/lewam/scripts/rich/prepare_square.py": "03eaf47ee35cf280ae152917881b789aaff5aefa5140ede91decceb1f6f16c3f",
+      "/home/hero/lewam_richer/lewam/scripts/rich/smoke_square_policy.py": "5ba2358b63f958e51ee34d4202c8c20b7a0ca75a6b1bf7e496a1f34a17b603b7",
+      "/home/hero/lewam_richer/lewam/scripts/rich/square_viewer.html": "b5375ada7f6e628dfd1a768090958cecf7770d09b176a6a84ef3b7b08323af33",
+      "/home/hero/lewam_richer/lewam/scripts/rich/train_square.py": "f8a7174c2316d4c5c5bffb8c1453a56c88b5ea9321f27678e17f23512d299840",
+      "/home/hero/lewam_richer/lewam/scripts/rich/verify_square.py": "f2efcca371ba5740021173a297b4a0fea48ef220302e600489698427e23260e8",
+      "/home/hero/lewam_richer/lewam/scripts/rich/verify_square_viewer.mjs": "b7314a63c50bb96d00a28a5e4ad7c4e7f4238fb3b21af9faf9850730b96c3283"
+    }
+  },
+  "original_log_location": "/home/hero/lewam_richer/artifacts/square/automation.log",
+  "original_log_sha256": "c3bca663cd919a71c64be65aeaec2d317a651e9699b414ab1821c8de1d82cfe8",
+  "original_start": {
+    "created_at": "2026-10-22T11:14:53.112252+00:00",
+    "git_head": "8ed1c3e1decd2f0077ea79dd998ec5adda71d7dd",
+    "pid": 102568
+  },
+  "original_status": {
+    "error": "ClientConnectorError: Cannot connect to host clobber.modal-storage.com:443 ssl:default [Network is unreachable]",
+    "phase": "failed",
+    "run_id": "square-from-scratch-20261022-v1",
+    "updated_at": "2026-10-22T15:08:04.448701+00:00"
+  },
+  "recorded_at": "2026-10-22T15:41:41.471808+00:00",
+  "repair": "Catch aiohttp transport errors in the bounded read-only waiting loop, preserve original guard/start/failure and explicitly resume only the local no-ML completion worker. No training or scored rollout is resubmitted.",
+  "status": "preserved_unscored_local_failure"
+}
