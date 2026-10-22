@@ -1,0 +1,67 @@
+{
+  "action_statistics_sha256": "4278052731527b9f6b7b7bbf27f2e4e3e9d5dfe5168cd87f778b3f51617c7400",
+  "data_quality_sha256": "adfe87bf273942c8af9d17de930e801f8dd53f4cd7f1c0a1c0eaad3e9c4721d8",
+  "files": {
+    "action_statistics.json": {
+      "bytes": 747,
+      "sha256": "6d5321802fd7000d794f2798e467a251ff40f76d7cf4a9bea66e3ad09489d6c6"
+    },
+    "crop_bank.npy": {
+      "bytes": 241360,
+      "sha256": "084013df47045bca6c2d7e38bbb0f0398dbe8134b039e6db672e33b608711db0"
+    },
+    "env_meta.json": {
+      "bytes": 1494,
+      "sha256": "149dba9527ef8b1a693990f755e079b1724f3a154a2fe32dc03f4583c918a0ca"
+    },
+    "geometry.npy": {
+      "bytes": 1447520,
+      "sha256": "56b465a51ea06cc5132c5258b99498b7049d0656ec1c7d42c60919d135579e57"
+    },
+    "label_identities.jsonl": {
+      "bytes": 6769384,
+      "sha256": "0708a078dc2c5765a356ab7ebb7b4a6656cd74f92e2f36366f8be2f374c0cd1c"
+    },
+    "pixels.npy": {
+      "bytes": 4539021440,
+      "sha256": "2dc145b32f83b0db09796735cbc1b169f57cd8336206b8d33f053cf3a55d58af"
+    },
+    "split.json": {
+      "bytes": 108128,
+      "sha256": "7388d1e815df81371f52fcf6986fcfdebe33173542f1beed70caca858aa4ea78"
+    },
+    "square.h5": {
+      "bytes": 11707496,
+      "sha256": "6de70961850bbd2fbd082e2a684809c6c6a66ca4df4dba93de47a4d5351a9e30"
+    }
+  },
+  "geometry_dimensions": 12,
+  "prepared": "/vol/lewam/square/square-from-scratch-20261022-v1/prepared_v2",
+  "run_id": "square-from-scratch-20261022-v1",
+  "seconds": 332.36304207300003,
+  "source_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+  "source_sha256s": {
+    "lewam/rich_supervision/square.py": "81398c6905d00e4f0239a088673c13d620fe2bee087d6221d4bda78d696ef023",
+    "lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+    "scripts/rich/prepare_square.py": "03eaf47ee35cf280ae152917881b789aaff5aefa5140ede91decceb1f6f16c3f"
+  },
+  "split_sha256": "57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2",
+  "status": "passed",
+  "target_names": [
+    "eef_to_nut_x",
+    "eef_to_nut_y",
+    "eef_to_nut_z",
+    "peg_to_nut_x",
+    "peg_to_nut_y",
+    "peg_to_nut_z",
+    "nut_rotation_col0_x",
+    "nut_rotation_col0_y",
+    "nut_rotation_col0_z",
+    "nut_rotation_col1_x",
+    "nut_rotation_col1_y",
+    "nut_rotation_col1_z"
+  ],
+  "test_images_or_geometry_used_for_training": false,
+  "train_eligible_rows": 17180,
+  "validation_eligible_rows": 4390
+}

@@ -1,13 +1,9 @@
 # Square specialist study
 
-Status: preparation implemented; cloud preparation not yet submitted.
+Status: preparation_v2 passed; discarded native-gradient/profile preflight is next.
 
-Measured source:200 demonstrations /30,154 action steps, immutable source SHA256
-`3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596`.
-Original raw file has been downloaded, hashed, uploaded to the dedicated project
-Volume and independently read back. It is stored at
-`lewam-rich-supervision-storage:/datasets/square/ph/demo_v15.hdf5`.
+Measured:200 source demonstrations;120/30/50 whole-episode split;17,180 eligible TRAIN action starts;22,320 TRAIN/validation frames rendered. All twelve expert controls were checked; successes=12/12 (required10). Original split and initial RGB hashes match the preserved first preparation exactly. Native architecture/source protection passed.
 
-Pending: simulator/action-replay and dense-target gates; full-training profiling,
-paired120-pass training, independent verification and matched inference. No Square
-training or task-success improvement has been measured. See [fixed contract](SQUARE_RUN.md).
+Original import failure, original live/restored RGB gate failure and separate diagnosis remain preserved; v2 keeps the shadow renderer alive without relaxing thresholds. No model has trained yet. Each planned fit has120 full passes /32,280 optimizer updates /2,061,600 presentations.
+
+See [fixed contract](SQUARE_RUN.md); source/cache on dedicated Volume under `/square/square-from-scratch-20261022-v1/prepared_v2/`.
