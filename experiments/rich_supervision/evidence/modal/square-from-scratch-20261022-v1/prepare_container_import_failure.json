@@ -1,0 +1,13 @@
+{
+  "app_id": "ap-x8JO5LnDKHODemkBDR3Jai",
+  "call_id": "fc-01M5HJAWP595NYN963W7JS2QWF",
+  "cost_classification": "Container startup/import; no requested stage runtime recorded, excluded from runtime proxy, invoice cost unknown.",
+  "error": "Container import could not find modal_lewam.py; wrapper omitted this runtime mount.",
+  "original_log_sha256": "59ae3610c4e3d7a2c1fc1191f4c4bb8bf3b60beb9511953b100cc3a91fa205d0",
+  "recorded_at": "2026-10-22T10:28:04.439662+00:00",
+  "repair": "Add shared runtime mount; retain initial source/call/log, fixed preparation has a separate source snapshot.",
+  "started_preparation_exists": false,
+  "status": "failed_before_stage_entry",
+  "stop_cli_note": "Initial noninteractive stop required --yes; exact app then stopped with existing task authorization.",
+  "training_submitted": false
+}

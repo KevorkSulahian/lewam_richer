@@ -1,0 +1,110 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-x8JO5LnDKHODemkBDR3Jai
+[modal-client] 2026-10-22T14:25:57+0400 Mount of '/home/hero/lewam_richer/lewam/experiments/rich_supervision' is empty.
+✓ Created objects.
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/modal_square.py
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_RUN.md
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/RECOVERY_LOCATION
+│   _RUN.md
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/PRESERVATION_EXPA
+│   NSION_RUN.md
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/SELF_RECOVERY_FIT
+│   _RUN.md
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/SELF_RECOVERY_RUN
+│   .md
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/evidence/phase0/u
+│   pstream_snapshot.json
+├── 🔨 Created mount 
+│   /home/hero/lewam_richer/lewam/experiments/rich_supervision/SELF_RECOVERY_FIT
+│   .json
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/experiments/rich_supervision
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/tests/rich_supervision
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/lewam/rich_supervision
+├── 🔨 Created mount /home/hero/lewam_richer/lewam/scripts/rich
+└── 🔨 Created function prepare.
+{"created_at": "2026-10-22T10:26:00.322535+00:00", "phase": "prepare", "app_id": "ap-x8JO5LnDKHODemkBDR3Jai", "call_id": "fc-01M5HJAWP595NYN963W7JS2QWF"}
+Traceback (most recent call last):
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_lewam'")
+  File "/pkg/modal/_runtime/task_lifecycle_manager.py", line 84, in handle_task_lifecycle_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 362, in hydrate_function
+    service = get_function_service(function_def, _client)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_container_entrypoint.py", line 340, in get_function_service
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 509, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/root/modal_square.py", line 10, in <module>
+    from modal_lewam import image,volume,STORAGE,REMOTE,ROOT
+ModuleNotFoundError: No module named 'modal_lewam'
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/task_lifecycle_manager.py", line 84, in handle_task_lifecycle_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 362, in hydrate_function
+    service = get_function_service(function_def, _client)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_container_entrypoint.py", line 340, in get_function_service
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 509, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/root/modal_square.py", line 10, in <module>
+    from modal_lewam import image,volume,STORAGE,REMOTE,ROOT
+ModuleNotFoundError: No module named 'modal_lewam'
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_lewam'")
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/task_lifecycle_manager.py", line 84, in handle_task_lifecycle_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 362, in hydrate_function
+    service = get_function_service(function_def, _client)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_container_entrypoint.py", line 340, in get_function_service
+    service = import_single_function_service(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/user_code_imports.py", line 509, in import_single_function_service
+    module = importlib.import_module(function_def.module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/root/modal_square.py", line 10, in <module>
+    from modal_lewam import image,volume,STORAGE,REMOTE,ROOT
+ModuleNotFoundError: No module named 'modal_lewam'
+Runner failed with exception: ModuleNotFoundError("No module named 'modal_lewam'")
+[modal-client] 2026-10-22T14:26:10+0400 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/kevork-ysulahian/main/ap-x8JO5LnDKHODemkBDR3Jai
