@@ -115,10 +115,7 @@ def controller():
 
 def resume_local():
     """Retain completed CPU preparation and supervise the one GPU call locally."""
-    import asyncio
     from datetime import datetime
-    from modal.client import _Client
-    from modal_proto import api_pb2
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     artifact=ROOT.parent/'artifacts/teacher'
     prefix=f'/results/rich_supervision/modal/{RUN_ID}'
@@ -138,13 +135,19 @@ def resume_local():
     # The old CPU controller is still only waiting. Stop it before taking
     # ownership so two supervisors can never submit the same image smoke.
     modal.FunctionCall.from_id(original['call_id']).cancel(terminate_containers=True)
-    async def lifecycle():
-        client=await _Client.from_env()
-        response=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=original['app_id']))
-        return api_pb2.AppState.Name(response.lifecycle.app_state)
-    if asyncio.run(lifecycle())!='APP_STATE_STOPPED':
-        subprocess.run([sys.executable,'-m','modal','app','stop',original['app_id'],'--yes'],check=True)
-    assert asyncio.run(lifecycle())=='APP_STATE_STOPPED'
+    query="""import asyncio,sys
+from modal.client import _Client
+from modal_proto import api_pb2
+async def main():
+ client=await _Client.from_env()
+ response=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=sys.argv[1]))
+ print(api_pb2.AppState.Name(response.lifecycle.app_state))
+asyncio.run(main())
+"""
+    def lifecycle():return subprocess.check_output([sys.executable,'-c',query,original['app_id']],text=True,timeout=30).strip()
+    if lifecycle()!='APP_STATE_STOPPED':
+        subprocess.run([sys.executable,'-m','modal','app','stop',original['app_id'],'--yes'],check=True,timeout=30)
+    assert lifecycle()=='APP_STATE_STOPPED'
     assert not exists_remote('started_smoke.json')
     source=ev/'resume_source/source';source.mkdir(parents=True,exist_ok=False)
     paths=[Path(__file__),ROOT/'scripts/rich/teacher_feasibility.py',ROOT/'lewam/rich_supervision/teacher_feasibility.py',
