@@ -1,5 +1,12 @@
 # Rich-supervision experiment workspace
 
+**New Square specialist study:** one vanilla versus relative-location pair will
+train from identical fresh weights for120 complete TRAIN passes, with whole-episode
+holdout and fixed-endpoint native task-completion inference. Source download/hash/
+Volume readback passed; simulator, expert-replay, label and full-training profiling
+gates precede fitting. No measured Square model result yet. See
+[Square status](SQUARE_STATUS.md) and [fixed contract](SQUARE_RUN.md).
+
 **Completed preservation / broader-recovery / replica study:** all eight fits and
 480 new native evaluation rollouts finished. Every fit completed ten full dataset
 passes. Increasing preservation weight from 1 to 5 on the original data brought

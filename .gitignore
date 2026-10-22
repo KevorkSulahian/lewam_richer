@@ -28,6 +28,11 @@ venv/
 .vscode
 # ── media (re-downloadable / regenerable) ──
 *.mp4
+
+# Square source images, checkpoints and per-frame/step streams stay on the project Volume.
+experiments/rich_supervision/evidence/modal/square-*/**/label_identities.jsonl
+experiments/rich_supervision/evidence/modal/square-*/**/gradients.jsonl
+experiments/rich_supervision/evidence/modal/square-*/**/noise_trace.json
 docs/proposal/papers/
 
 # Overleaf paper clone (its own git repo; managed via git.overleaf.com, not this repo)
