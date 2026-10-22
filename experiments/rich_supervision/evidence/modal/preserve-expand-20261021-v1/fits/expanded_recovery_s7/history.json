@@ -1,0 +1,290 @@
+[
+  {
+    "pass_number": 0,
+    "train": {
+      "action_loss": 0.31405315548181534,
+      "anchor_loss": 9.688627802600588e-14,
+      "decoded_action_normalized_rms": 1.88998811267993e-07,
+      "scaled_geometry_mae": 0.04794735461473465,
+      "translation_mae_cm": 0.6421016156673431
+    },
+    "updates": 0,
+    "validation": {
+      "action_loss": 0.30529074370861053,
+      "anchor_loss": 9.377284664507978e-14,
+      "decoded_action_normalized_rms": 1.6124070612022479e-07,
+      "scaled_geometry_mae": 0.060493070632219315,
+      "translation_mae_cm": 0.8506502956151962
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.298310117412235,
+    "coverage": {
+      "completed_passes": 1,
+      "examples": 72268,
+      "maximum_exposure": 1,
+      "minimum_exposure": 1,
+      "total_presentations": 72268
+    },
+    "order_sha256": "0569ef24b6e9d989ca77e0a7deb3f80442860c74b00df3e0d945cb9df9bcf2ae",
+    "pass_number": 1,
+    "train": {
+      "action_loss": 0.31192129850387573,
+      "anchor_loss": 0.0008910522519727238,
+      "decoded_action_normalized_rms": 0.01713203452527523,
+      "scaled_geometry_mae": 0.05022445693612099,
+      "translation_mae_cm": 0.6918489187955856
+    },
+    "updates": 1130,
+    "validation": {
+      "action_loss": 0.306626807898283,
+      "anchor_loss": 0.0004923458109260537,
+      "decoded_action_normalized_rms": 0.014876563102006912,
+      "scaled_geometry_mae": 0.06254634261131287,
+      "translation_mae_cm": 0.9195397794246674
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.29808373413986194,
+    "coverage": {
+      "completed_passes": 2,
+      "examples": 72268,
+      "maximum_exposure": 2,
+      "minimum_exposure": 2,
+      "total_presentations": 144536
+    },
+    "order_sha256": "f3346c857407e88af9c994d4c5fdb67e2ea0f152e11eadc0c5d42442729c99e3",
+    "pass_number": 2,
+    "train": {
+      "action_loss": 0.3113349489867687,
+      "anchor_loss": 0.0009622382240195293,
+      "decoded_action_normalized_rms": 0.018490053713321686,
+      "scaled_geometry_mae": 0.04823995381593704,
+      "translation_mae_cm": 0.6571964174509048
+    },
+    "updates": 2260,
+    "validation": {
+      "action_loss": 0.30663567036390305,
+      "anchor_loss": 0.0005946492419752758,
+      "decoded_action_normalized_rms": 0.01670769229531288,
+      "scaled_geometry_mae": 0.06046513095498085,
+      "translation_mae_cm": 0.9011757373809814
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2961930394380511,
+    "coverage": {
+      "completed_passes": 3,
+      "examples": 72268,
+      "maximum_exposure": 3,
+      "minimum_exposure": 3,
+      "total_presentations": 216804
+    },
+    "order_sha256": "02c0e4e4fe554755845c91d046a16a666086029464ff28dc486dde3dcf7d00f4",
+    "pass_number": 3,
+    "train": {
+      "action_loss": 0.3107136897742748,
+      "anchor_loss": 0.0009725155832711607,
+      "decoded_action_normalized_rms": 0.01979854516685009,
+      "scaled_geometry_mae": 0.04772544279694557,
+      "translation_mae_cm": 0.6322778761386871
+    },
+    "updates": 3390,
+    "validation": {
+      "action_loss": 0.3072025701403618,
+      "anchor_loss": 0.0006446848419727758,
+      "decoded_action_normalized_rms": 0.01365284901112318,
+      "scaled_geometry_mae": 0.06056883558630943,
+      "translation_mae_cm": 0.8672159910202026
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2960711557533782,
+    "coverage": {
+      "completed_passes": 4,
+      "examples": 72268,
+      "maximum_exposure": 4,
+      "minimum_exposure": 4,
+      "total_presentations": 289072
+    },
+    "order_sha256": "d4d3dc90aeefd51a3904ffa6883c16fd99258d98d51205f66805f728b3d2ff89",
+    "pass_number": 4,
+    "train": {
+      "action_loss": 0.31011461839079857,
+      "anchor_loss": 0.000670893208734924,
+      "decoded_action_normalized_rms": 0.021776236593723297,
+      "scaled_geometry_mae": 0.046822551637887955,
+      "translation_mae_cm": 0.6277765333652496
+    },
+    "updates": 4520,
+    "validation": {
+      "action_loss": 0.3071007467806339,
+      "anchor_loss": 0.000679448690789286,
+      "decoded_action_normalized_rms": 0.015281294472515583,
+      "scaled_geometry_mae": 0.0579659529030323,
+      "translation_mae_cm": 0.8389997482299805
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.29713066328790555,
+    "coverage": {
+      "completed_passes": 5,
+      "examples": 72268,
+      "maximum_exposure": 5,
+      "minimum_exposure": 5,
+      "total_presentations": 361340
+    },
+    "order_sha256": "6a3bb6204716eddc7ad44ed9d28b645ba9da67b7a8542aa1f39eaf44c314e619",
+    "pass_number": 5,
+    "train": {
+      "action_loss": 0.3101283758878708,
+      "anchor_loss": 0.0008777064467722084,
+      "decoded_action_normalized_rms": 0.019066454842686653,
+      "scaled_geometry_mae": 0.04398014023900032,
+      "translation_mae_cm": 0.598510317504406
+    },
+    "updates": 5650,
+    "validation": {
+      "action_loss": 0.30779335275292397,
+      "anchor_loss": 0.0007064087512844708,
+      "decoded_action_normalized_rms": 0.015281007625162601,
+      "scaled_geometry_mae": 0.056033503264188766,
+      "translation_mae_cm": 0.8010505884885788
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2962030147011017,
+    "coverage": {
+      "completed_passes": 6,
+      "examples": 72268,
+      "maximum_exposure": 6,
+      "minimum_exposure": 6,
+      "total_presentations": 433608
+    },
+    "order_sha256": "7195fbef79bec3c9938cbb10966cb762d16cfb9b1c4fad81d7062d9ec36e313b",
+    "pass_number": 6,
+    "train": {
+      "action_loss": 0.30936550348997116,
+      "anchor_loss": 0.0010140838676306885,
+      "decoded_action_normalized_rms": 0.020077647641301155,
+      "scaled_geometry_mae": 0.04659345746040344,
+      "translation_mae_cm": 0.626898854970932
+    },
+    "updates": 6780,
+    "validation": {
+      "action_loss": 0.3072798401117325,
+      "anchor_loss": 0.0007515510442317463,
+      "decoded_action_normalized_rms": 0.019715381786227226,
+      "scaled_geometry_mae": 0.0579630546271801,
+      "translation_mae_cm": 0.8343329280614853
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2960356104094829,
+    "coverage": {
+      "completed_passes": 7,
+      "examples": 72268,
+      "maximum_exposure": 7,
+      "minimum_exposure": 7,
+      "total_presentations": 505876
+    },
+    "order_sha256": "082e8fc85ede774f788246aa3b77154a6b4dca83532600ee8eb5ea1b06c16b40",
+    "pass_number": 7,
+    "train": {
+      "action_loss": 0.3091547526419163,
+      "anchor_loss": 0.0009489099174970761,
+      "decoded_action_normalized_rms": 0.022205039858818054,
+      "scaled_geometry_mae": 0.04561450704932213,
+      "translation_mae_cm": 0.6188483536243439
+    },
+    "updates": 7910,
+    "validation": {
+      "action_loss": 0.3076708000153303,
+      "anchor_loss": 0.0007221254782052711,
+      "decoded_action_normalized_rms": 0.018813887611031532,
+      "scaled_geometry_mae": 0.05897403880953789,
+      "translation_mae_cm": 0.8670789003372192
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2946413577942366,
+    "coverage": {
+      "completed_passes": 8,
+      "examples": 72268,
+      "maximum_exposure": 8,
+      "minimum_exposure": 8,
+      "total_presentations": 578144
+    },
+    "order_sha256": "514db91c20bb3f55c63e07d2dea7ee6f8946e1c73b6c6228b836853bc6a0a01b",
+    "pass_number": 8,
+    "train": {
+      "action_loss": 0.3087393268942833,
+      "anchor_loss": 0.000992808178125415,
+      "decoded_action_normalized_rms": 0.02211015112698078,
+      "scaled_geometry_mae": 0.0448894239962101,
+      "translation_mae_cm": 0.6152599677443504
+    },
+    "updates": 9040,
+    "validation": {
+      "action_loss": 0.30791472643613815,
+      "anchor_loss": 0.0008152539521688595,
+      "decoded_action_normalized_rms": 0.018849261105060577,
+      "scaled_geometry_mae": 0.05695098638534546,
+      "translation_mae_cm": 0.8359810709953308
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.29473461366032316,
+    "coverage": {
+      "completed_passes": 9,
+      "examples": 72268,
+      "maximum_exposure": 9,
+      "minimum_exposure": 9,
+      "total_presentations": 650412
+    },
+    "order_sha256": "57ec159f7a628a083291aa1828f61c0e7ba8bf83f962ce7d7b23d5a69d7804c6",
+    "pass_number": 9,
+    "train": {
+      "action_loss": 0.3083418570458889,
+      "anchor_loss": 0.0012883507952210493,
+      "decoded_action_normalized_rms": 0.023165835067629814,
+      "scaled_geometry_mae": 0.0445401594042778,
+      "translation_mae_cm": 0.5767824873328209
+    },
+    "updates": 10170,
+    "validation": {
+      "action_loss": 0.30839890241622925,
+      "anchor_loss": 0.0008627581555629149,
+      "decoded_action_normalized_rms": 0.01962336339056492,
+      "scaled_geometry_mae": 0.05738329142332077,
+      "translation_mae_cm": 0.8313534408807755
+    }
+  },
+  {
+    "complete_pass_training_action_loss": 0.2937336692068687,
+    "coverage": {
+      "completed_passes": 10,
+      "examples": 72268,
+      "maximum_exposure": 10,
+      "minimum_exposure": 10,
+      "total_presentations": 722680
+    },
+    "order_sha256": "0fe2250182e778f1cc8acb193f9984e73d59221d8e167d8cab08e3d2d69bbf99",
+    "pass_number": 10,
+    "train": {
+      "action_loss": 0.30835553631186485,
+      "anchor_loss": 0.0007947237681946717,
+      "decoded_action_normalized_rms": 0.019750986248254776,
+      "scaled_geometry_mae": 0.043332524597644806,
+      "translation_mae_cm": 0.5807464942336082
+    },
+    "updates": 11300,
+    "validation": {
+      "action_loss": 0.3080892972648144,
+      "anchor_loss": 0.0009332472836831585,
+      "decoded_action_normalized_rms": 0.01929635927081108,
+      "scaled_geometry_mae": 0.05703558400273323,
+      "translation_mae_cm": 0.8438178151845932
+    }
+  }
+]

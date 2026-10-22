@@ -1,0 +1,265 @@
+{
+  "binding": {
+    "expected": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30",
+      "20/30",
+      "23/30",
+      "21/30",
+      "23/30",
+      "20/30",
+      "20/30",
+      "15/30",
+      "20/30",
+      "22/30",
+      "21/30",
+      "18/30",
+      "20/30",
+      "17/30",
+      "24/30",
+      "24/30",
+      "19/30"
+    ],
+    "findingMatches": true,
+    "scores": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30",
+      "20/30",
+      "23/30",
+      "21/30",
+      "23/30",
+      "20/30",
+      "20/30",
+      "15/30",
+      "20/30",
+      "22/30",
+      "21/30",
+      "18/30",
+      "20/30",
+      "17/30",
+      "24/30",
+      "24/30",
+      "19/30"
+    ],
+    "sourceMatches": true
+  },
+  "checked_at": "2026-10-22T08:37:32.892Z",
+  "desktop": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 161.68489583333334,
+      "range": 236
+    }
+  ],
+  "episodes": [
+    "episode_00000 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00002 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00025 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00033 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00034 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00039 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00042 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00052 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00061 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00063 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00065 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00067 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00073 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00089 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00098 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00108 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00112 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00118 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00120 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00128 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00132 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00143 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00148 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00155 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00157 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00159 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00160 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00175 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00190 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00193 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison."
+  ],
+  "methods": [
+    {
+      "expected": "agent/frozen_n70007/env_0.mp4",
+      "label": "Frozen P \u00b7 reused \u00b7 noise70007",
+      "source": "agent/frozen_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/previous_recovery_s7_n70007/env_0.mp4",
+      "label": "Previous weight1 \u00b7 recovery only \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/previous_recovery_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/previous_combined_s7_n70007/env_0.mp4",
+      "label": "Previous weight1 \u00b7 recovery + location \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/previous_combined_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/frozen_n170007/env_0.mp4",
+      "label": "Frozen P \u00b7 reused \u00b7 noise170007",
+      "source": "agent/frozen_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/previous_recovery_s7_n170007/env_0.mp4",
+      "label": "Previous weight1 \u00b7 recovery only \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/previous_recovery_s7_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/previous_combined_s7_n170007/env_0.mp4",
+      "label": "Previous weight1 \u00b7 recovery + location \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/previous_combined_s7_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/preserve_recovery_s7_n70007/env_0.mp4",
+      "label": "Same data \u00b7 weight5 \u00b7 recovery only \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/preserve_recovery_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/preserve_recovery_s7_n170007/env_0.mp4",
+      "label": "Same data \u00b7 weight5 \u00b7 recovery only \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/preserve_recovery_s7_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/preserve_combined_s7_n70007/env_0.mp4",
+      "label": "Same data \u00b7 weight5 \u00b7 recovery + location \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/preserve_combined_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/preserve_combined_s7_n170007/env_0.mp4",
+      "label": "Same data \u00b7 weight5 \u00b7 recovery + location \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/preserve_combined_s7_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s0_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train0 \u00b7 noise70007",
+      "source": "agent/expanded_recovery_s0_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s0_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train0 \u00b7 noise170007",
+      "source": "agent/expanded_recovery_s0_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s0_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train0 \u00b7 noise70007",
+      "source": "agent/expanded_combined_s0_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s0_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train0 \u00b7 noise170007",
+      "source": "agent/expanded_combined_s0_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s1_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train1 \u00b7 noise70007",
+      "source": "agent/expanded_recovery_s1_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s1_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train1 \u00b7 noise170007",
+      "source": "agent/expanded_recovery_s1_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s1_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train1 \u00b7 noise70007",
+      "source": "agent/expanded_combined_s1_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s1_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train1 \u00b7 noise170007",
+      "source": "agent/expanded_combined_s1_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s7_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/expanded_recovery_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_recovery_s7_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery only \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/expanded_recovery_s7_n170007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s7_n70007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train7 \u00b7 noise70007",
+      "source": "agent/expanded_combined_s7_n70007/env_0.mp4",
+      "width": 224
+    },
+    {
+      "expected": "agent/expanded_combined_s7_n170007/env_0.mp4",
+      "label": "Broader data \u00b7 weight5 \u00b7 recovery + location \u00b7 train7 \u00b7 noise170007",
+      "source": "agent/expanded_combined_s7_n170007/env_0.mp4",
+      "width": 224
+    }
+  ],
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "mobileFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 160.802734375,
+      "range": 236
+    }
+  ],
+  "playback": [
+    3.39484,
+    3.394088
+  ],
+  "range": {
+    "bytes": 100,
+    "status": 206
+  },
+  "rates": [
+    2,
+    2
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4187/"
+}

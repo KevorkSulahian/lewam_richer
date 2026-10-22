@@ -1,0 +1,48 @@
+{
+  "archive_checker_interrupted": [
+    40333
+  ],
+  "browser_verifier_sha256": "e4716470108797f4b81a91ad1a1881a57487efab257472d42db36f8ac9c73a23",
+  "completion_parent_terminated": 15642,
+  "created_at": "2026-10-22T08:36:13.285328+00:00",
+  "final_mobile_width_native": 390,
+  "final_mobile_width_sources": 390,
+  "initial_qa_readback": [
+    {
+      "bytes": 9718,
+      "sha256": "c8f04d4e245fefc198f68bef68d59ae377354ca2d4dba439c8569277e9e7777a",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/native_browser_validation.json"
+    },
+    {
+      "bytes": 492599,
+      "sha256": "ce706792449d80cf40a149fbf2f5b8e3c3fc7c6497c9d07c07f99e116d56d2f3",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/native_viewer_mobile.png"
+    },
+    {
+      "bytes": 609481,
+      "sha256": "fdf1de50722fbc53e0ad1bb86cf774373963f6e2d318980ee30109b9abb0654c",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/native_viewer_desktop.png"
+    },
+    {
+      "bytes": 334909,
+      "sha256": "00f911f10bce444c05e17007b775556c21474de66eaa5beebd52c3bc9cc2c32b",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/sources_viewer_mobile.png"
+    },
+    {
+      "bytes": 451665,
+      "sha256": "05b6c1dd8462c44db8368bfe3f09bd572e93c0d8c8f1a3c45e37e0cd70de0ba4",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/sources_viewer_desktop.png"
+    },
+    {
+      "bytes": 5658,
+      "sha256": "a5ec85096e2bc3b43a3e74f0c245c65d0505b241c814832b8bf1bf89e8885c5e",
+      "volume_path": "/artifacts/preservation/preserve-expand-20261021-v1/initial_viewer_qa/sources_browser_validation.json"
+    }
+  ],
+  "original_qa_location": "/home/hero/lewam_richer/artifacts/preservation/viewer_initial_qa",
+  "original_template_sha256": "44ef6d3c2ff66c652108c813d64ba0ae2d3c08a6e496d5069df98a0177cfec42",
+  "reason": "Visual review found native viewer mobile innerWidth623 at requested390. Initial QA accepted a scaled viewport; enforce exact width and repair dropdown containment. Also distinguish TRAIN source attempts and matched/mismatched noise seeds. Revalidate UI, rearchive and read back; no ML calls or numeric outcome changes.",
+  "status": "passed",
+  "template_sha256": "9b0d5d586e773d248e955f3f0cafcdccafadb930e84cdce8af8ed2e0ed4f9e35",
+  "verified_at": "2026-10-22T08:37:57.487695+00:00"
+}

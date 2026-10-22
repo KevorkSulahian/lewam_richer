@@ -1,6 +1,33 @@
 # Rich-supervision experiment workspace
 
-**Active preservation / broader-recovery / replica study:** the [visual regression audit](PRESERVATION_AUDIT_REPORT.md) found insertion6, hanging4 and assembly-loss1 among11 lost successes. The stronger-preservation control has completed its first full pass with exact coverage. The fixed sequence includes a matched location-supervision fit,160 new TRAIN source attempts and, if the minimum20-source gate passes, both arms at training seeds0,1,7 with ten complete passes each. New task-success results are pending. See [live status](PRESERVATION_EXPANSION_STATUS.md) and [frozen contract](PRESERVATION_EXPANSION_RUN.md). Old pilots below remain complete and are not relaunched.
+**Completed preservation / broader-recovery / replica study:** all eight fits and
+480 new native evaluation rollouts finished. Every fit completed ten full dataset
+passes. Increasing preservation weight from 1 to 5 on the original data brought
+recovery + location to **21/30 and 23/30**, matching frozen P's scores.
+
+The expanded source passed its fixed gate: 55 verified recovery traces across
+36 TRAIN demonstrations, with 15,539 recovery actions. Each expanded fit saw all
+72,268 eligible action starts exactly ten times, across 11,300 updates.
+
+| Training seed | Expanded recovery only | Expanded recovery + location |
+|---|---:|---:|
+| 0 | 20/30 · 20/30 | 15/30 · 20/30 |
+| 1 | 22/30 · 21/30 | 18/30 · 20/30 |
+| 7 | 17/30 · 24/30 | 24/30 · 19/30 |
+
+Each pair lists action-noise seeds 70007 and 170007. Frozen P scores **21/30 ·
+23/30** on the same 30 familiar starts. **Broader recovery data and location
+supervision did not establish a consistent gain over frozen.** These starts were
+in P's pretraining pool; repeated noise/training seeds are not new demonstrations.
+No checkpoint was promoted, and no further ML work is queued.
+
+See the [visual report](PRESERVATION_EXPANSION_REPORT.md),
+[all 660 evaluation recordings](http://127.0.0.1:4187/),
+[all 160 new TRAIN source attempts](http://127.0.0.1:4187/sources/),
+[completion status](PRESERVATION_EXPANSION_STATUS.md),
+[fixed contract](PRESERVATION_EXPANSION_RUN.md), and
+[artifact/shutdown verification](evidence/modal/preserve-expand-20261021-v1/artifact_verification.json).
+Old pilots remain complete. Sealed TEST and the final four-arm study remain untouched.
 
 **Completed matched recovery-learning pilot:** frozen: 21/30 and 23/30; ordinary: 25/30 and 16/30; recovery: 20/30 and 23/30 at the two declared action-noise seeds.
 Both copies started from P and received 1,280 equal updates. The recovery source

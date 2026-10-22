@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-22T08:34:15.342Z",
+  "url": "http://127.0.0.1:4187/sources/",
+  "binding": {
+    "sourceMatches": true,
+    "findingMatches": true,
+    "scores": [
+      "31/40",
+      "29/40",
+      "33/40",
+      "33/40"
+    ],
+    "expected": [
+      "31/40",
+      "29/40",
+      "33/40",
+      "33/40"
+    ]
+  },
+  "methods": [
+    {
+      "label": "Control · noise70007",
+      "width": 224,
+      "source": "clips/episode_00013_70007_control.mp4",
+      "expected": "clips/episode_00013_70007_control.mp4"
+    },
+    {
+      "label": "Disturbed · noise70007",
+      "width": 224,
+      "source": "clips/episode_00013_70007_disturbed.mp4",
+      "expected": "clips/episode_00013_70007_disturbed.mp4"
+    },
+    {
+      "label": "Control · noise170007",
+      "width": 224,
+      "source": "clips/episode_00013_170007_control.mp4",
+      "expected": "clips/episode_00013_170007_control.mp4"
+    },
+    {
+      "label": "Disturbed · noise170007",
+      "width": 224,
+      "source": "clips/episode_00013_170007_disturbed.mp4",
+      "expected": "clips/episode_00013_170007_disturbed.mp4"
+    }
+  ],
+  "episodes": [
+    "episode_00013 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00014 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00019 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00021 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00022 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00031 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00044 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00047 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00048 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00056 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00057 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00058 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00059 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00068 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00074 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00077 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00082 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00084 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00087 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00097 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00099 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00102 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00115 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00122 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00126 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00127 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00131 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00135 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00136 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00144 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00163 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00166 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00168 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00169 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00172 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00176 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00177 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00183 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00186 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00195 · same validation starting state; policy and noise seed labeled separately."
+  ],
+  "playback": [
+    3.409164,
+    3.409036
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "rates": [
+    2,
+    2
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100
+  },
+  "desktop": [
+    {
+      "mean": 160.03743489583334,
+      "range": 240
+    },
+    {
+      "mean": 160.013671875,
+      "range": 240
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "mobileFrames": [
+    {
+      "mean": 159.89388020833334,
+      "range": 240
+    },
+    {
+      "mean": 159.29459635416666,
+      "range": 242
+    }
+  ],
+  "uncaught_exceptions": 0
+}

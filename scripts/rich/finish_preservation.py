@@ -1,5 +1,6 @@
 """Bounded local completion worker: no ML submissions or silent failed-stage retries."""
 from pathlib import Path
+import argparse
 import json
 import os
 import subprocess
@@ -21,10 +22,30 @@ def run(*args):
 
 def main():
     import modal
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--resume',action='store_true',help='Resume local completion after verifying the preserved original guard and absent worker.')
+    args=parser.parse_args()
     ART.mkdir(parents=True,exist_ok=True)
-    with (ART/'automation_started.json').open('x') as f:json.dump(dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD')),f)
+    if args.resume:
+        original=json.loads((ART/'automation_started.json').read_text())
+        try:os.kill(original['pid'],0)
+        except ProcessLookupError:pass
+        else:raise RuntimeError('Original completion worker is still alive')
+        previous=json.loads((ART/'automation_guard.json').read_text())
+        verified=json.loads((ART/'resume_preedit_verification.json').read_text())
+        assert verified['status']=='passed' and verified['guard_sha256']==file_sha256(ART/'automation_guard.json')
+        assert git('rev-parse','HEAD')==previous['git_head']==verified['git_head']
+        for name,digest in previous['hashes'].items():
+            candidate=ART/'finish_preservation_original.py' if Path(name)==Path(__file__).resolve() else Path(name)
+            assert file_sha256(candidate)==digest,f'Changed original guarded source: {name}'
+        assert verified['worker_sha256']==file_sha256(ART/'finish_preservation_original.py')
+        assert not (ART/'AUTOMATION_STOP').exists(),'Local stop sentinel remains set'
+        with (ART/'automation_resume_started.json').open('x') as f:json.dump(dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD')),f)
+        atomic_json(EV/'local_completion_resume.json',dict(**verified,resumed_at=utc_now(),resume_worker_sha256=file_sha256(Path(__file__)),scope='Local synchronization, verification, visual reporting, archival, shutdown and publication only; no ML submissions.'))
+    else:
+        with (ART/'automation_started.json').open('x') as f:json.dump(dict(pid=os.getpid(),created_at=utc_now(),git_head=git('rev-parse','HEAD')),f)
     head=git('rev-parse','HEAD');guarded=[ROOT/'AGENTS.md',EXP/'PRESERVATION_EXPANSION_RUN.md',EXP/'PRESERVATION_EXPANSION_STATUS.md',ROOT/'scripts/rich/train_recovery_location.py',ROOT/'modal_preservation_study.py',*list((ROOT/'scripts/rich').glob('*preservation*'))]
-    hashes={str(p):file_sha256(p) for p in guarded};atomic_json(ART/'automation_guard.json',dict(git_head=head,hashes=hashes))
+    hashes={str(p):file_sha256(p) for p in guarded};atomic_json(ART/('automation_resume_guard.json' if args.resume else 'automation_guard.json'),dict(git_head=head,hashes=hashes))
     v=modal.Volume.from_name('lewam-rich-supervision-storage');remote=f'/results/rich_supervision/modal/{RUN_ID}';deadline=time.monotonic()+43200
     while True:
         if (ART/'AUTOMATION_STOP').exists():state('stopped_by_local_sentinel');return
@@ -69,7 +90,7 @@ def main():
     p.write_text(text.replace(anchor,anchor+'\n- Preservation/expansion study `'+RUN_ID+'`: '+status+'. Read `PRESERVATION_EXPANSION_REPORT.md` and status for all outcomes and any failed source gate. No more ML calls queued; do not rerun completed stages. Every executed fit has10 complete data passes; preserve all training/noise seeds and references. Final native/source viewers4187 and artifact/readback/shutdown receipts retained. No sealed TEST/final four-arm or RLM changes.\n',1))
     state('persistent_readback_and_project_only_shutdown');run(sys.executable,'scripts/rich/verify_preservation_artifacts.py')
     if git('diff','--cached','--name-only'):raise RuntimeError('Preserve unrelated staged work')
-    paths=['AGENTS.md','experiments/rich_supervision/PRESERVATION_EXPANSION_STATUS.md','experiments/rich_supervision/PRESERVATION_EXPANSION_REPORT.md',f'experiments/rich_supervision/evidence/modal/{RUN_ID}',*['experiments/rich_supervision/figures/'+name for name in json.loads((EV/'report_build.json').read_text())['figure_sha256']]]
+    paths=['AGENTS.md','scripts/rich/finish_preservation.py','experiments/rich_supervision/PRESERVATION_EXPANSION_STATUS.md','experiments/rich_supervision/PRESERVATION_EXPANSION_REPORT.md',f'experiments/rich_supervision/evidence/modal/{RUN_ID}',*['experiments/rich_supervision/figures/'+name for name in json.loads((EV/'report_build.json').read_text())['figure_sha256']]]
     run('git','add',*paths);run('git','diff','--cached','--check','--','.',f':!experiments/rich_supervision/evidence/modal/{RUN_ID}/*_source/source/**')
     run('git','commit','-m','Complete preservation and recovery expansion study with verified replicas and inference')
     run('git','push','origin','HEAD:main');commit=git('rev-parse','HEAD');assert git('ls-remote','origin','refs/heads/main').split()[0]==commit

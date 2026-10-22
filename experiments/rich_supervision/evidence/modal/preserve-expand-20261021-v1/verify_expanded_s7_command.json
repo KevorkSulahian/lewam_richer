@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/verify_preservation.py",
+    "--storage",
+    "/vol/lewam",
+    "--stage",
+    "weights",
+    "--regime",
+    "expanded",
+    "--seed",
+    "7"
+  ],
+  "elapsed_seconds": 50.069454566,
+  "log": "/vol/lewam/results/rich_supervision/modal/preserve-expand-20261021-v1/verify_expanded_s7.log",
+  "output_tail": "{\"status\": \"passed\"}\n",
+  "returncode": 0,
+  "started_at": "2026-10-22T00:13:29.877025+00:00",
+  "status": "passed"
+}

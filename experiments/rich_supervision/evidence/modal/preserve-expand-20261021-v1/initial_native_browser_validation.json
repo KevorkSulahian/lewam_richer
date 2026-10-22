@@ -1,0 +1,265 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-22T08:33:59.777Z",
+  "url": "http://127.0.0.1:4187/",
+  "binding": {
+    "sourceMatches": true,
+    "findingMatches": true,
+    "scores": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30",
+      "20/30",
+      "23/30",
+      "21/30",
+      "23/30",
+      "20/30",
+      "20/30",
+      "15/30",
+      "20/30",
+      "22/30",
+      "21/30",
+      "18/30",
+      "20/30",
+      "17/30",
+      "24/30",
+      "24/30",
+      "19/30"
+    ],
+    "expected": [
+      "21/30",
+      "18/30",
+      "19/30",
+      "23/30",
+      "19/30",
+      "22/30",
+      "20/30",
+      "23/30",
+      "21/30",
+      "23/30",
+      "20/30",
+      "20/30",
+      "15/30",
+      "20/30",
+      "22/30",
+      "21/30",
+      "18/30",
+      "20/30",
+      "17/30",
+      "24/30",
+      "24/30",
+      "19/30"
+    ]
+  },
+  "methods": [
+    {
+      "label": "Frozen P · reused · noise70007",
+      "width": 224,
+      "source": "agent/frozen_n70007/env_0.mp4",
+      "expected": "agent/frozen_n70007/env_0.mp4"
+    },
+    {
+      "label": "Previous weight1 · recovery only · train7 · noise70007",
+      "width": 224,
+      "source": "agent/previous_recovery_s7_n70007/env_0.mp4",
+      "expected": "agent/previous_recovery_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Previous weight1 · recovery + location · train7 · noise70007",
+      "width": 224,
+      "source": "agent/previous_combined_s7_n70007/env_0.mp4",
+      "expected": "agent/previous_combined_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Frozen P · reused · noise170007",
+      "width": 224,
+      "source": "agent/frozen_n170007/env_0.mp4",
+      "expected": "agent/frozen_n170007/env_0.mp4"
+    },
+    {
+      "label": "Previous weight1 · recovery only · train7 · noise170007",
+      "width": 224,
+      "source": "agent/previous_recovery_s7_n170007/env_0.mp4",
+      "expected": "agent/previous_recovery_s7_n170007/env_0.mp4"
+    },
+    {
+      "label": "Previous weight1 · recovery + location · train7 · noise170007",
+      "width": 224,
+      "source": "agent/previous_combined_s7_n170007/env_0.mp4",
+      "expected": "agent/previous_combined_s7_n170007/env_0.mp4"
+    },
+    {
+      "label": "Same data · weight5 · recovery only · train7 · noise70007",
+      "width": 224,
+      "source": "agent/preserve_recovery_s7_n70007/env_0.mp4",
+      "expected": "agent/preserve_recovery_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Same data · weight5 · recovery only · train7 · noise170007",
+      "width": 224,
+      "source": "agent/preserve_recovery_s7_n170007/env_0.mp4",
+      "expected": "agent/preserve_recovery_s7_n170007/env_0.mp4"
+    },
+    {
+      "label": "Same data · weight5 · recovery + location · train7 · noise70007",
+      "width": 224,
+      "source": "agent/preserve_combined_s7_n70007/env_0.mp4",
+      "expected": "agent/preserve_combined_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Same data · weight5 · recovery + location · train7 · noise170007",
+      "width": 224,
+      "source": "agent/preserve_combined_s7_n170007/env_0.mp4",
+      "expected": "agent/preserve_combined_s7_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train0 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s0_n70007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s0_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train0 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s0_n170007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s0_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train0 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_combined_s0_n70007/env_0.mp4",
+      "expected": "agent/expanded_combined_s0_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train0 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_combined_s0_n170007/env_0.mp4",
+      "expected": "agent/expanded_combined_s0_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train1 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s1_n70007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s1_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train1 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s1_n170007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s1_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train1 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_combined_s1_n70007/env_0.mp4",
+      "expected": "agent/expanded_combined_s1_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train1 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_combined_s1_n170007/env_0.mp4",
+      "expected": "agent/expanded_combined_s1_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train7 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s7_n70007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery only · train7 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_recovery_s7_n170007/env_0.mp4",
+      "expected": "agent/expanded_recovery_s7_n170007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train7 · noise70007",
+      "width": 224,
+      "source": "agent/expanded_combined_s7_n70007/env_0.mp4",
+      "expected": "agent/expanded_combined_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Broader data · weight5 · recovery + location · train7 · noise170007",
+      "width": 224,
+      "source": "agent/expanded_combined_s7_n170007/env_0.mp4",
+      "expected": "agent/expanded_combined_s7_n170007/env_0.mp4"
+    }
+  ],
+  "episodes": [
+    "episode_00000 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00002 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00025 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00033 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00034 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00039 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00042 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00052 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00061 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00063 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00065 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00067 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00073 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00089 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00098 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00108 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00112 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00118 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00120 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00128 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00132 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00143 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00148 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00155 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00157 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00159 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00160 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00175 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00190 · same validation starting state; policy and noise seed labeled separately.",
+    "episode_00193 · same validation starting state; policy and noise seed labeled separately."
+  ],
+  "playback": [
+    3.390208,
+    3.39012
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "rates": [
+    2,
+    2
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100
+  },
+  "desktop": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 161.68489583333334,
+      "range": 236
+    }
+  ],
+  "mobile": {
+    "width": 623,
+    "scrollWidth": 623,
+    "stacked": true
+  },
+  "mobileFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 160.802734375,
+      "range": 236
+    }
+  ],
+  "uncaught_exceptions": 0
+}

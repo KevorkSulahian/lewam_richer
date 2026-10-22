@@ -39,7 +39,7 @@ async function capture(name,width,mobile){
 }
 const desktop=await capture('viewer_desktop.png',1280,false);
 await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await delay(200);
-const mobile=await evaluate("({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,stacked:document.getElementById('video1').getBoundingClientRect().top>=document.getElementById('video0').getBoundingClientRect().bottom})");if(mobile.scrollWidth>mobile.width||!mobile.stacked)throw Error('Mobile overflow/layout failed');
+const mobile=await evaluate("({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,stacked:document.getElementById('video1').getBoundingClientRect().top>=document.getElementById('video0').getBoundingClientRect().bottom})");if(mobile.width!==390||mobile.scrollWidth>mobile.width||!mobile.stacked)throw Error('Mobile overflow/layout failed');
 const mobileFrames=await capture('viewer_mobile.png',390,true);
 if(errors.length||await evaluate("document.getElementById('error').textContent"))throw Error('Browser exception');
 const receipt={status:'passed',checked_at:new Date().toISOString(),url,binding,methods,episodes,playback,seeking,rates,range,desktop,mobile,mobileFrames,uncaught_exceptions:errors.length};await writeFile(output+'/browser_validation.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({status:'passed',methods:methods.length,episodes:episodes.length,mobile}));ws.close();
