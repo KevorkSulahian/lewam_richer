@@ -1,5 +1,7 @@
 # Rich-supervision experiment workspace
 
+**Current implementation audit:** the original Tool Hang A/B/C/D plan is incomplete. See [learning curves, next experiments and scope audit](PROGRESS_AND_NEXT_STEPS.md) and [master implementation status](IMPLEMENTATION_STATUS.md). No new ML run was launched for this audit.
+
 **Latest Square outcome:** complete_first_training_pair. See [visual report](SQUARE_REPORT.md) and [final status](SQUARE_STATUS.md). No further ML work is queued in this first pair.
 
 **Running Square specialist study:** vanilla has completed its first full TRAIN

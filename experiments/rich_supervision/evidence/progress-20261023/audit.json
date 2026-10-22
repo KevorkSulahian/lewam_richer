@@ -1,0 +1,291 @@
+{
+  "checkpoint_selection_revision": "Proposed for future runs only: use declared validation policy success rather than offline action loss alone. Original protocols/results stay unchanged.",
+  "curves": {
+    "location": {
+      "change_pass110_to120_pct": {
+        "training": -0.7710158476356921,
+        "validation": 0.3247644949325057
+      },
+      "last_learning_rate": 2.0390358590538504e-08,
+      "last_rate_fraction_of_peak": 0.00020390358590538504,
+      "pass110": {
+        "learning_rate": 2.4471741852423237e-06,
+        "pass_number": 110,
+        "seconds": 62.880137873999956,
+        "training": {
+          "act": 0.34276382765614527,
+          "geometry_loss": 0.012378730264094433,
+          "reg": 1.7052657784211067,
+          "state": 0.017232185143357243,
+          "translation_mae_cm": 0.5792201728981782,
+          "zstd": 0.9544150912858832
+        },
+        "training_rows": 17180,
+        "updates": 29590,
+        "validation": {
+          "act": 1.0338254762401884,
+          "geometry_loss": 0.02790125412590683,
+          "reg": 28.171765406093726,
+          "state": 0.037140725357861074,
+          "translation_mae_cm": 0.6239946798542366,
+          "zstd": 0.5920710092932325
+        },
+        "validation_rows": 4390
+      },
+      "pass120": {
+        "learning_rate": 2.0390358590538504e-08,
+        "pass_number": 120,
+        "seconds": 61.52048807600022,
+        "training": {
+          "act": 0.3401210642249537,
+          "geometry_loss": 0.01230174291909296,
+          "reg": 1.7009849697108597,
+          "state": 0.016961111586727418,
+          "translation_mae_cm": 0.5776190187725672,
+          "zstd": 0.9546401658907481
+        },
+        "training_rows": 17180,
+        "updates": 32280,
+        "validation": {
+          "act": 1.0371829743265835,
+          "geometry_loss": 0.027822308182071445,
+          "reg": 28.04055441854212,
+          "state": 0.03740507449980206,
+          "translation_mae_cm": 0.6171790917567349,
+          "zstd": 0.5952536959447188
+        },
+        "validation_rows": 4390
+      },
+      "pass30": {
+        "learning_rate": 9.281745151257946e-05,
+        "pass_number": 30,
+        "seconds": 61.90349106200006,
+        "training": {
+          "act": 0.533151887279173,
+          "geometry_loss": 0.03345793871874721,
+          "reg": 2.0070777312146633,
+          "state": 0.029010053302515926,
+          "translation_mae_cm": 0.8450224550486444,
+          "zstd": 0.9399367981101359
+        },
+        "training_rows": 17180,
+        "updates": 8070,
+        "validation": {
+          "act": 0.7428442001885868,
+          "geometry_loss": 0.04117902856583204,
+          "reg": 28.332727579103786,
+          "state": 0.029133620698658373,
+          "translation_mae_cm": 0.8420154955365392,
+          "zstd": 0.571366373240812
+        },
+        "validation_rows": 4390
+      },
+      "peak_learning_rate": 0.0001,
+      "windows": {
+        "101_110": {
+          "training": 0.34441675425130913,
+          "validation": 1.026018288184407
+        },
+        "111_120": {
+          "training": 0.3400109832618511,
+          "validation": 1.0374221620255561
+        }
+      }
+    },
+    "vanilla": {
+      "change_pass110_to120_pct": {
+        "training": -0.8344729572659526,
+        "validation": 0.5817202671247745
+      },
+      "last_learning_rate": 2.0390358590538504e-08,
+      "last_rate_fraction_of_peak": 0.00020390358590538504,
+      "pass110": {
+        "learning_rate": 2.4471741852423237e-06,
+        "pass_number": 110,
+        "seconds": 60.85358705900035,
+        "training": {
+          "act": 0.34432471454212915,
+          "geometry_loss": 0.03035833098046369,
+          "reg": 1.6818676253553042,
+          "state": 0.017442384144080947,
+          "translation_mae_cm": 0.7211275432558082,
+          "zstd": 0.9525552595452741
+        },
+        "training_rows": 17180,
+        "updates": 29590,
+        "validation": {
+          "act": 1.0260319451264748,
+          "geometry_loss": 0.04705139843912494,
+          "reg": 26.82648444208306,
+          "state": 0.03830363230614293,
+          "translation_mae_cm": 0.7312783459731821,
+          "zstd": 0.6043528696534846
+        },
+        "validation_rows": 4390
+      },
+      "pass120": {
+        "learning_rate": 2.0390358590538504e-08,
+        "pass_number": 120,
+        "seconds": 60.79085413800021,
+        "training": {
+          "act": 0.3414514179140919,
+          "geometry_loss": 0.03006996087495745,
+          "reg": 1.6779364764065903,
+          "state": 0.017198376713604673,
+          "translation_mae_cm": 0.7163165388617998,
+          "zstd": 0.9525326686355093
+        },
+        "training_rows": 17180,
+        "updates": 32280,
+        "validation": {
+          "act": 1.03200058089845,
+          "geometry_loss": 0.046753551712543924,
+          "reg": 26.702186640085554,
+          "state": 0.03872602533438754,
+          "translation_mae_cm": 0.7302953257885229,
+          "zstd": 0.6072985338594484
+        },
+        "validation_rows": 4390
+      },
+      "pass30": {
+        "learning_rate": 9.281745151257946e-05,
+        "pass_number": 30,
+        "seconds": 62.31370096400019,
+        "training": {
+          "act": 0.533102336335099,
+          "geometry_loss": 0.05008875993237645,
+          "reg": 2.1284640313027485,
+          "state": 0.03087381907457939,
+          "translation_mae_cm": 0.9889707544838036,
+          "zstd": 0.9423720149971693
+        },
+        "training_rows": 17180,
+        "updates": 8070,
+        "validation": {
+          "act": 0.7526525748346281,
+          "geometry_loss": 0.0603368469057838,
+          "reg": 27.679509425760674,
+          "state": 0.03274955169758113,
+          "translation_mae_cm": 0.9553556470773215,
+          "zstd": 0.6084737880490635
+        },
+        "validation_rows": 4390
+      },
+      "peak_learning_rate": 0.0001,
+      "windows": {
+        "101_110": {
+          "training": 0.3456165331869242,
+          "validation": 1.0174391339851674
+        },
+        "111_120": {
+          "training": 0.34154537295712306,
+          "validation": 1.0306726481431165
+        }
+      }
+    }
+  },
+  "external_primary_sources": [
+    {
+      "url": "https://proceedings.mlr.press/v15/ross11a.html",
+      "use": "Motivation for verified expert corrections at policy-visited training states; not evidence that an available expert exists."
+    },
+    {
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "use": "Official image-embedding capability; no local inference or distillation completion claim."
+    }
+  ],
+  "implementation_components": [
+    {
+      "evidence": "BOOTSTRAP_REPORT.md",
+      "item": "Pinned simulator/data/source infrastructure",
+      "limit": "Project-specific Modal runtime, immutable inputs and native-source checks.",
+      "phase": "G0",
+      "status": "Completed"
+    },
+    {
+      "evidence": "THREE_SEED_REFERENCE.md",
+      "item": "Original P baseline and author-checkpoint reference",
+      "limit": "Three evaluation seeds are not three independent P training runs.",
+      "phase": "G1",
+      "status": "Completed"
+    },
+    {
+      "evidence": "Q_PIPELINE_REPORT.md",
+      "item": "Q grouped split, train-only stats, crop bank and allowlists",
+      "limit": "Core human-gold quality gate is separate.",
+      "phase": "G2 engineering",
+      "status": "Implemented and validated"
+    },
+    {
+      "evidence": "GROUNDING_DIAGNOSTIC_REPORT.md",
+      "item": "Grounding/oracle heads, masks, matched RNG and pilot checks",
+      "limit": "B-oracle is not the human-reviewed B arm; no blanket claim that every final-study acceptance test is closed.",
+      "phase": "G3 partial",
+      "status": "Implemented for pilots"
+    },
+    {
+      "evidence": "Q_PIPELINE_REPORT.md",
+      "item": "Human-reviewed Tool Hang labels and gold quality gate",
+      "limit": "Simulator targets and old Physical AI review receipts do not constitute new Tool Hang human gold.",
+      "phase": "G2 incomplete",
+      "status": "Pending"
+    },
+    {
+      "evidence": "evidence/phase0/teacher_cache_metadata.json",
+      "item": "EmbeddingGemma image teacher, exact-crop cache and C/D pilots",
+      "limit": "A cached revision/config was inventoried; complete weights, image inference, cache validation and distillation were not demonstrated.",
+      "phase": "G4 pending",
+      "status": "Not implemented / not run"
+    },
+    {
+      "evidence": "IMPLEMENTATION_PLAN.md",
+      "item": "Final A/B/C/D \u00d7 three training seeds",
+      "limit": "No completed twelve-fit core study. P-initialized recovery replicas and the two Square specialists are different experiments.",
+      "phase": "G5 pending",
+      "status": "Not run"
+    },
+    {
+      "evidence": "GROUNDING_DIAGNOSTIC_REPORT.md",
+      "item": "Matched final-latent / future-state physical probes",
+      "limit": "Current-image geometry/box readouts exist; matched future-latent5/10/20-action physical probes with persistence/readout floors are unfinished.",
+      "phase": "G5 pending",
+      "status": "Partial diagnostics; core suite pending"
+    },
+    {
+      "evidence": "SQUARE_EARLY_REPORT.md",
+      "item": "Per-study evidence, visual reports, archives and shutdown",
+      "limit": "Per-study reports do not substitute for the unexecuted full-study FINAL_REPORT.md.",
+      "phase": "G6 partial",
+      "status": "Completed for executed milestones"
+    },
+    {
+      "evidence": "PRESERVATION_EXPANSION_REPORT.md",
+      "item": "Recovery/preservation and separate Square extensions",
+      "limit": "Useful extra research; it does not close the original teacher or four-arm milestones.",
+      "phase": "Additional scope",
+      "status": "Completed bounded studies"
+    }
+  ],
+  "input_hashes": {
+    "configs/train/base.yaml": "aca6b2678ca75892f34f81388cba176bfd41b926635cf950b1613fbe51c29a62",
+    "experiments/rich_supervision/IMPLEMENTATION_PLAN.md": "6a8d86b673d5ac1d920cc845dc88ce6f742c4979b2983b170a84ab379e4923bb",
+    "experiments/rich_supervision/PRESERVATION_EXPANSION_REPORT.md": "ddc15cc9753dc6b9cc19d469cad15f9b18771a6248324b00b499cb54e8a48a27",
+    "experiments/rich_supervision/Q_PIPELINE_REPORT.md": "f17d26de62b62085747cb0f9d5486b9785f556657adfafe509c5ff6d3767b1b9",
+    "experiments/rich_supervision/THREE_SEED_REFERENCE.md": "b706c3d15e24bb4bedc2bc04837211e2e3677f59a578bd10868d57269139d526",
+    "experiments/rich_supervision/evidence/modal/square-early-stop-20261023-v1/comparison.json": "9e7d34d1bcc68a78ee0ac326f69864cf696f8fa1c1b1a1eff0cdf85b79b3583d",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/fits/location/history.json": "fc18b7edabc15b51293fe445c90e3562c350cea9260701bf6a5bc73646f9f8c8",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/fits/vanilla/history.json": "a4cf6dd45e54caa8954c8c6133851593c0e4c3b862e77ddc21291d11dd90372e",
+    "experiments/rich_supervision/evidence/phase0/teacher_cache_metadata.json": "11b6549822b6227db142d7e6b65e2a3cc3e3022115e040c2c91f3c3fed9b26d1",
+    "lewam/rich_supervision/heads.py": "0775a3e511ef6394cfe00eb30f770350a968334a883a5415fe3c95ebd01a4dad",
+    "lewam/rich_supervision/transforms.py": "024bda56d0b813a72a1bba5b4a372fb7c72c8b7b475876082bc039a85d535e3b",
+    "scripts/train_lewam.py": "6eea738b65998cf82a20f1dc377b8a538c5d84bf22e1b4aa2f826a704770377c"
+  },
+  "local_review_date": "2026-10-23 Asia/Yerevan",
+  "new_ml_submitted": false,
+  "original_plan_complete": false,
+  "plan_sha256": "6a8d86b673d5ac1d920cc845dc88ce6f742c4979b2983b170a84ab379e4923bb",
+  "reviewed_at": "2026-10-22T21:24:34.604643+00:00",
+  "status": "passed",
+  "teacher_inventory_scope": "Cache/config availability only. Weights integrity, complete model availability, dependency compatibility, and image inference not checked.",
+  "workspace_plan_copy_identical": true
+}

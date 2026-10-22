@@ -1,5 +1,45 @@
 # Implementation status
 
+## Current scope audit — 2026-10-23
+
+**The original implementation/research plan is not complete.** See the
+[source-backed progress audit and recommendations](PROGRESS_AND_NEXT_STEPS.md).
+The canonical809-line [implementation plan](IMPLEMENTATION_PLAN.md) is unchanged
+and matches the workspace copy. Historical milestone notes below are preserved;
+some describe an earlier state that later studies superseded.
+
+| Original plan component | Current state |
+|---|---|
+| G0 pinned environment, simulator, immutable data/source | Completed on the separate LeWAM Modal runtime |
+| G1 original P baseline and reference evaluations | Completed; evaluation seeds are not independent training replicas |
+| G2 split/statistics/crops/allowlists | Engineering implemented and validated; human-gold quality gate pending |
+| G3 grounding/RNG/checkpoint/pilot infrastructure | Implemented for oracle/engineering pilots; core human-reviewed B remains unfinished |
+| G4 semantic image teacher, aligned cache, C/D pilots | Not implemented/run; cached teacher metadata is not inference evidence |
+| G5 full Tool Hang A/B/C/D × seeds42/0/1 | Not run; later P-initialized recovery replicas and Square fits do not substitute |
+| G5 matched final-latent and future-state physical probes | Partial supporting diagnostics only; full common-space suite pending |
+| G6 artifact-backed reporting | Completed for executed milestones; original complete four-arm FINAL_REPORT remains pending |
+
+Latest additional studies: the [Tool Hang preservation/expansion study](PRESERVATION_EXPANSION_REPORT.md)
+completed eight bounded fits and480 new rollouts without consistent superiority.
+The separate [Square study](SQUARE_REPORT.md) completed two fresh120-full-pass fits
+and320 rollouts; vanilla TEST43/50 and39/50, location36/50 and36/50. The
+[early-checkpoint validation](SQUARE_EARLY_REPORT.md) completed120 new pass30
+rollouts against reused pass120 references: vanilla14/17 versus24/24 out30,
+location12/12 versus21/23. Earlier stopping did not improve task completion.
+All these jobs have ended; exact shutdown/archive/readback receipts are retained.
+No additional ML job is launched by this scope audit.
+
+The Square action losses are nearly flat late in training, while the learning rate
+has decayed to2.04e-8. Lower offline validation loss at pass30 did not imply better
+control. The original plan's default best-validation-action checkpoint rule needs
+an explicit prospective revision before any final study; original run locks and
+results are unchanged. For current score recommendations and remaining acceptance
+work, use the new audit rather than interpreting old milestone summaries as a
+completed original A/B/C/D experiment. Tool Hang Q TEST remains sealed; Square's
+original TEST outcomes have already been viewed and are not a new selection set.
+
+## Historical milestone record
+
 **Completed matched recovery-learning pilot:** frozen: 21/30 and 23/30; ordinary: 25/30 and 16/30; recovery: 20/30 and 23/30 at the two declared action-noise seeds.
 Both copies started from P and received 1,280 equal updates. The recovery source
 passed on five TRAIN demos (seven traces, 1,894 post-disturbance actions).
