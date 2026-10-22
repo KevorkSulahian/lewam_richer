@@ -1,5 +1,7 @@
 # Rich-supervision experiment workspace
 
+**Latest Square outcome:** complete_first_training_pair. See [visual report](SQUARE_REPORT.md) and [final status](SQUARE_STATUS.md). No further ML work is queued in this first pair.
+
 **Running Square specialist study:** vanilla has completed its first full TRAIN
 pass and begun pass2 after all data, gradient and native-policy gates passed. One
 matched fresh-seed42 vanilla versus relative-location pair will each receive120

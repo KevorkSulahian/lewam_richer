@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/preflight_square.py",
+    "--storage",
+    "/vol/lewam"
+  ],
+  "elapsed_seconds": 41.397010363,
+  "log": "/vol/lewam/results/rich_supervision/modal/square-from-scratch-20261022-v1/preflight.log",
+  "output_tail": "10:50:56 | INFO  | __init__.py | generated new fontManager\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n{\"status\": \"passed\", \"run_id\": \"square-from-scratch-20261022-v1\", \"discarded_weights\": true, \"initial_model_sha256\": \"3c2644838a51cfd4915a4892aeb9c779ff6a5ebcb600cc92816120d3d82d3e6f\", \"initial_head_sha256\": \"4db03e8cafbe05f6ce17b59f0d0435587491006f5082f814badc5d1a84abedf6\", \"disabled_native_gradient_max_difference\": 0.0, \"disabled_native_loss_exact\": true, \"disabled_native_buffers_exact\": true, \"disabled_native_optimizer_update_exact\": true, \"real_sampler_action_crop_checks\": true, \"profile_updates\": 64, \"mean_update_seconds\": 0.2150979691607138, \"p90_update_seconds\": 0.21598982049999904, \"projected_full120_pass_seconds_per_fit\": 10197.632742344402, \"projected_pair_total_resource_proxy_usd_not_invoice\": 36.8540966955936, \"gpu\": \"NVIDIA L40S\", \"peak_cuda_allocated_bytes\": 5024913408, \"train_rows\": 17180, \"validation_rows\": 4390, \"train_updates_per_fit\": 32280, \"split_sha256\": \"57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2\", \"preparation_sha256\": \"62227016182fee4e5d8136f4019c5bba79e2671f5e47607fdcb2f492afbbd374\", \"seconds\": 37.801858753, \"source_sha256\": \"5c8a95615b670612add7edebc9f0441196a4dc822137d4407db4bced91357f48\"}\n",
+  "returncode": 0,
+  "started_at": "2026-10-22T10:50:52.637110+00:00",
+  "status": "passed"
+}

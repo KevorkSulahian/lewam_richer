@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "vanilla",
+    "location"
+  ],
+  "batch_size": 64,
+  "fit_seed": 42,
+  "flow_seeds": [
+    70007,
+    170007
+  ],
+  "limits_seconds": {
+    "controller": 86400,
+    "cpu_verification": 600,
+    "evaluation_each": 1800,
+    "fit_each": 28800,
+    "preflight": 900,
+    "preparation": 5400
+  },
+  "passes": 120,
+  "resource_proxy_bound_usd_not_invoice": 80,
+  "run_id": "square-from-scratch-20261022-v1",
+  "selection": "fixed pass120 endpoint; pass30/60/90 are learning diagnostics, never rollout-selected",
+  "split_counts": {
+    "test": 50,
+    "train": 120,
+    "validation": 30
+  },
+  "test_access": "Square-only final inference after both fits and independent weight/data checks pass"
+}

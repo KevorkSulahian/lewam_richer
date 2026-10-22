@@ -1,0 +1,2882 @@
+[
+  {
+    "learning_rate": 1e-05,
+    "pass_number": 1,
+    "seconds": 62.090739974,
+    "training": {
+      "act": 1.9943813898788203,
+      "geometry_loss": 0.30612898631340135,
+      "reg": 11.927834456846794,
+      "state": 0.2405345165236865,
+      "translation_mae_cm": 3.948635912399492,
+      "zstd": 0.46850990666221826
+    },
+    "training_rows": 17180,
+    "updates": 269,
+    "validation": {
+      "act": 1.899801027150252,
+      "geometry_loss": 0.24756566266399851,
+      "reg": 26.540691151542923,
+      "state": 0.1644690867233385,
+      "translation_mae_cm": 3.07336925088952,
+      "zstd": 0.3318986173914342
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2e-05,
+    "pass_number": 2,
+    "seconds": 61.71278334700001,
+    "training": {
+      "act": 1.4069851582486084,
+      "geometry_loss": 0.21697412188380644,
+      "reg": 7.693370431904465,
+      "state": 0.09623406445987011,
+      "translation_mae_cm": 2.5455049111901396,
+      "zstd": 0.6695287517535395
+    },
+    "training_rows": 17180,
+    "updates": 538,
+    "validation": {
+      "act": 1.2707056869950002,
+      "geometry_loss": 0.2114923932829316,
+      "reg": 30.300705871929612,
+      "state": 0.0723076934542227,
+      "translation_mae_cm": 2.509561855795715,
+      "zstd": 0.43366983030882406
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3e-05,
+    "pass_number": 3,
+    "seconds": 61.896224354,
+    "training": {
+      "act": 1.1030436033003543,
+      "geometry_loss": 0.16553892971681078,
+      "reg": 6.239210625272136,
+      "state": 0.06968003018597646,
+      "translation_mae_cm": 2.083552556348763,
+      "zstd": 0.7692598249637483
+    },
+    "training_rows": 17180,
+    "updates": 807,
+    "validation": {
+      "act": 1.1582172303645106,
+      "geometry_loss": 0.17655188541749073,
+      "reg": 32.48774345241538,
+      "state": 0.08636037622470247,
+      "translation_mae_cm": 2.418469697033354,
+      "zstd": 0.4941453140933313
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4e-05,
+    "pass_number": 4,
+    "seconds": 61.67686585499999,
+    "training": {
+      "act": 0.9898281094359019,
+      "geometry_loss": 0.1328424966932037,
+      "reg": 5.622514657008357,
+      "state": 0.06315584705927875,
+      "translation_mae_cm": 1.7277956838449582,
+      "zstd": 0.8065483390244117
+    },
+    "training_rows": 17180,
+    "updates": 1076,
+    "validation": {
+      "act": 1.0084684478394805,
+      "geometry_loss": 0.13006769449944378,
+      "reg": 30.903621944696866,
+      "state": 0.049815051530854845,
+      "translation_mae_cm": 1.6154677748408568,
+      "zstd": 0.49037847216145597
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5e-05,
+    "pass_number": 5,
+    "seconds": 61.598792273000015,
+    "training": {
+      "act": 0.8945581378842399,
+      "geometry_loss": 0.11384570099699622,
+      "reg": 4.964344527363361,
+      "state": 0.06050647419635575,
+      "translation_mae_cm": 1.5089813900007774,
+      "zstd": 0.8270282198164322
+    },
+    "training_rows": 17180,
+    "updates": 1345,
+    "validation": {
+      "act": 1.0782841236553322,
+      "geometry_loss": 0.16254514503316075,
+      "reg": 34.323465101376755,
+      "state": 0.0781416747625705,
+      "translation_mae_cm": 2.2136155337027374,
+      "zstd": 0.5331768080150892
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6e-05,
+    "pass_number": 6,
+    "seconds": 61.850490003999994,
+    "training": {
+      "act": 0.8266327567511305,
+      "geometry_loss": 0.10413239658468677,
+      "reg": 4.217353386595863,
+      "state": 0.05923287940403497,
+      "translation_mae_cm": 1.428964191945801,
+      "zstd": 0.8462862551836806
+    },
+    "training_rows": 17180,
+    "updates": 1614,
+    "validation": {
+      "act": 0.8808673174886335,
+      "geometry_loss": 0.10230155339409387,
+      "reg": 28.832161860368245,
+      "state": 0.05165863479052698,
+      "translation_mae_cm": 1.2779512813055978,
+      "zstd": 0.5472786083172557
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7e-05,
+    "pass_number": 7,
+    "seconds": 62.18157873400003,
+    "training": {
+      "act": 0.7814539654568549,
+      "geometry_loss": 0.09408170257167017,
+      "reg": 3.7174620200924324,
+      "state": 0.05551731163620671,
+      "translation_mae_cm": 1.3153159143067072,
+      "zstd": 0.8658813157930918
+    },
+    "training_rows": 17180,
+    "updates": 1883,
+    "validation": {
+      "act": 0.8511903799204729,
+      "geometry_loss": 0.10539997017057719,
+      "reg": 27.745628595026314,
+      "state": 0.051082284892813766,
+      "translation_mae_cm": 1.4924079564003303,
+      "zstd": 0.5630539226165393
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8e-05,
+    "pass_number": 8,
+    "seconds": 62.11938727299997,
+    "training": {
+      "act": 0.7497589066641989,
+      "geometry_loss": 0.08795117858333276,
+      "reg": 3.4823199479765887,
+      "state": 0.05241532453679511,
+      "translation_mae_cm": 1.2728392620580715,
+      "zstd": 0.8779694741208006
+    },
+    "training_rows": 17180,
+    "updates": 2152,
+    "validation": {
+      "act": 0.8673524479116557,
+      "geometry_loss": 0.11702031151376716,
+      "reg": 28.87058840775544,
+      "state": 0.05174620129456552,
+      "translation_mae_cm": 2.0128172643499656,
+      "zstd": 0.510310361434224
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9e-05,
+    "pass_number": 9,
+    "seconds": 63.20222313199997,
+    "training": {
+      "act": 0.7254692986069792,
+      "geometry_loss": 0.08187039797047936,
+      "reg": 3.2434631450906206,
+      "state": 0.04861588388317123,
+      "translation_mae_cm": 1.2188630333046697,
+      "zstd": 0.8874754041121087
+    },
+    "training_rows": 17180,
+    "updates": 2421,
+    "validation": {
+      "act": 0.8097940229337688,
+      "geometry_loss": 0.11165537540556901,
+      "reg": 29.592376949683953,
+      "state": 0.04510969324779945,
+      "translation_mae_cm": 1.2679776908800107,
+      "zstd": 0.5383588237615815
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 0.0001,
+    "pass_number": 10,
+    "seconds": 62.395749451999905,
+    "training": {
+      "act": 0.7023353202795399,
+      "geometry_loss": 0.07709321477325748,
+      "reg": 3.026162756946506,
+      "state": 0.046494303415589064,
+      "translation_mae_cm": 1.2000543756521067,
+      "zstd": 0.8965194027831862
+    },
+    "training_rows": 17180,
+    "updates": 2690,
+    "validation": {
+      "act": 0.777669134009672,
+      "geometry_loss": 0.08287108215696448,
+      "reg": 29.511685125051162,
+      "state": 0.039997833656626576,
+      "translation_mae_cm": 1.0439415801494702,
+      "zstd": 0.5761513179961533
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 0.0001,
+    "pass_number": 11,
+    "seconds": 62.384334014000046,
+    "training": {
+      "act": 0.686098831218946,
+      "geometry_loss": 0.07173544049991579,
+      "reg": 2.8523277589411618,
+      "state": 0.04398908372599809,
+      "translation_mae_cm": 1.149125746992331,
+      "zstd": 0.9048867295312937
+    },
+    "training_rows": 17180,
+    "updates": 2959,
+    "validation": {
+      "act": 0.7675034211273889,
+      "geometry_loss": 0.0863877044859128,
+      "reg": 30.442492864343734,
+      "state": 0.041339754495676395,
+      "translation_mae_cm": 1.102504554567413,
+      "zstd": 0.5672443189219082
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.997960964140947e-05,
+    "pass_number": 12,
+    "seconds": 63.224574359999906,
+    "training": {
+      "act": 0.6707832529186786,
+      "geometry_loss": 0.06746481875254749,
+      "reg": 2.7212068160559997,
+      "state": 0.041135915703594476,
+      "translation_mae_cm": 1.1214334207724637,
+      "zstd": 0.910230194620259
+    },
+    "training_rows": 17180,
+    "updates": 3228,
+    "validation": {
+      "act": 0.7987929046018248,
+      "geometry_loss": 0.08330805222917527,
+      "reg": 30.404290674161803,
+      "state": 0.036458022831376974,
+      "translation_mae_cm": 1.1921506466721619,
+      "zstd": 0.5585896535451972
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.991845519630678e-05,
+    "pass_number": 13,
+    "seconds": 63.10628683900006,
+    "training": {
+      "act": 0.6581293702264326,
+      "geometry_loss": 0.06376080905738893,
+      "reg": 2.604748756116705,
+      "state": 0.039464736094088994,
+      "translation_mae_cm": 1.0879966753499195,
+      "zstd": 0.9146946692772044
+    },
+    "training_rows": 17180,
+    "updates": 3497,
+    "validation": {
+      "act": 0.7584986030105034,
+      "geometry_loss": 0.07252108069107038,
+      "reg": 30.152937848692876,
+      "state": 0.03653969669752757,
+      "translation_mae_cm": 1.0455516492587287,
+      "zstd": 0.5744933979250576
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.981658654313457e-05,
+    "pass_number": 14,
+    "seconds": 63.11469478499998,
+    "training": {
+      "act": 0.6405416723180289,
+      "geometry_loss": 0.05972175243743224,
+      "reg": 2.5224998469680235,
+      "state": 0.03767236372471133,
+      "translation_mae_cm": 1.058923474394817,
+      "zstd": 0.9187132989985562
+    },
+    "training_rows": 17180,
+    "updates": 3766,
+    "validation": {
+      "act": 0.7545917390962397,
+      "geometry_loss": 0.07830549064421165,
+      "reg": 29.00416045047699,
+      "state": 0.03611032306672772,
+      "translation_mae_cm": 1.154527384830227,
+      "zstd": 0.5649807329058376
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.967408676742751e-05,
+    "pass_number": 15,
+    "seconds": 62.32360235800002,
+    "training": {
+      "act": 0.6345817128909759,
+      "geometry_loss": 0.05768257853107763,
+      "reg": 2.473782827274069,
+      "state": 0.03677692803119475,
+      "translation_mae_cm": 1.0618111909441954,
+      "zstd": 0.9209413776020232
+    },
+    "training_rows": 17180,
+    "updates": 4035,
+    "validation": {
+      "act": 0.7457800526825333,
+      "geometry_loss": 0.06848423780707943,
+      "reg": 29.201123778532196,
+      "state": 0.03761529065074573,
+      "translation_mae_cm": 0.9965932824922585,
+      "zstd": 0.5872175524337959
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.949107209404665e-05,
+    "pass_number": 16,
+    "seconds": 62.104499096999916,
+    "training": {
+      "act": 0.6212907255320388,
+      "geometry_loss": 0.05437086825546341,
+      "reg": 2.4301001158249114,
+      "state": 0.03525164101589406,
+      "translation_mae_cm": 1.0150486843723356,
+      "zstd": 0.9230177061382911
+    },
+    "training_rows": 17180,
+    "updates": 4304,
+    "validation": {
+      "act": 0.7553810611672717,
+      "geometry_loss": 0.0640334963560919,
+      "reg": 28.582710387766497,
+      "state": 0.033480754448843436,
+      "translation_mae_cm": 1.0390535056047938,
+      "zstd": 0.5531609688098447
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.926769179238466e-05,
+    "pass_number": 17,
+    "seconds": 62.11641297899985,
+    "training": {
+      "act": 0.6128221456746422,
+      "geometry_loss": 0.052324241474357554,
+      "reg": 2.3882086052189604,
+      "state": 0.0346386470481736,
+      "translation_mae_cm": 0.9925530637864878,
+      "zstd": 0.924907820493989
+    },
+    "training_rows": 17180,
+    "updates": 4573,
+    "validation": {
+      "act": 0.7503274639538046,
+      "geometry_loss": 0.06954568871604555,
+      "reg": 29.45788367842759,
+      "state": 0.03182630980798894,
+      "translation_mae_cm": 0.9754825720143481,
+      "zstd": 0.5888793351981526
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.900412805461967e-05,
+    "pass_number": 18,
+    "seconds": 62.088458272000025,
+    "training": {
+      "act": 0.6040141352397044,
+      "geometry_loss": 0.049962058659898806,
+      "reg": 2.3333922013137336,
+      "state": 0.03341371722701542,
+      "translation_mae_cm": 0.9743716292109285,
+      "zstd": 0.9277578804628952
+    },
+    "training_rows": 17180,
+    "updates": 4842,
+    "validation": {
+      "act": 0.7592552635827206,
+      "geometry_loss": 0.0688299782387488,
+      "reg": 30.106062877368274,
+      "state": 0.03432212517446157,
+      "translation_mae_cm": 1.0367512103161671,
+      "zstd": 0.5935377843423422
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.870059584711668e-05,
+    "pass_number": 19,
+    "seconds": 62.38074045600001,
+    "training": {
+      "act": 0.5975448178745398,
+      "geometry_loss": 0.04814066867733307,
+      "reg": 2.2975976970614878,
+      "state": 0.033367976796085816,
+      "translation_mae_cm": 0.9738547875696622,
+      "zstd": 0.9284556679314867
+    },
+    "training_rows": 17180,
+    "updates": 5111,
+    "validation": {
+      "act": 0.7399235467432843,
+      "geometry_loss": 0.05905682738861896,
+      "reg": 28.35624465421012,
+      "state": 0.030312426440876002,
+      "translation_mae_cm": 0.9720255745434815,
+      "zstd": 0.5735150274220252
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.835734273509786e-05,
+    "pass_number": 20,
+    "seconds": 61.78325666800015,
+    "training": {
+      "act": 0.590863435149054,
+      "geometry_loss": 0.04613089642386636,
+      "reg": 2.247626108340529,
+      "state": 0.03248231440296828,
+      "translation_mae_cm": 0.9469949853746383,
+      "zstd": 0.9306724151715688
+    },
+    "training_rows": 17180,
+    "updates": 5380,
+    "validation": {
+      "act": 0.7485204413159833,
+      "geometry_loss": 0.06009703182990839,
+      "reg": 28.775327332307647,
+      "state": 0.030806003017075242,
+      "translation_mae_cm": 0.9968191019698536,
+      "zstd": 0.570446222002251
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.797464868072488e-05,
+    "pass_number": 21,
+    "seconds": 61.76569963099996,
+    "training": {
+      "act": 0.589526567622863,
+      "geometry_loss": 0.04503791970618251,
+      "reg": 2.2064153127537063,
+      "state": 0.03255556171653712,
+      "translation_mae_cm": 0.9475232772138815,
+      "zstd": 0.9317367702202136
+    },
+    "training_rows": 17180,
+    "updates": 5649,
+    "validation": {
+      "act": 0.7282783974276045,
+      "geometry_loss": 0.054675129641500855,
+      "reg": 29.181789971701377,
+      "state": 0.030768520327323117,
+      "translation_mae_cm": 0.9106160546048355,
+      "zstd": 0.564000429053513
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.755282581475769e-05,
+    "pass_number": 22,
+    "seconds": 61.823137222000014,
+    "training": {
+      "act": 0.5776678816680997,
+      "geometry_loss": 0.04351476258722951,
+      "reg": 2.170834056739896,
+      "state": 0.03171458731950787,
+      "translation_mae_cm": 0.9269752618320052,
+      "zstd": 0.9331362642425874
+    },
+    "training_rows": 17180,
+    "updates": 5918,
+    "validation": {
+      "act": 0.7519547824164458,
+      "geometry_loss": 0.057826467258919344,
+      "reg": 29.83033632265408,
+      "state": 0.03563643067498142,
+      "translation_mae_cm": 0.9750400753458431,
+      "zstd": 0.5783407758743182
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.709221818197624e-05,
+    "pass_number": 23,
+    "seconds": 61.76339347999988,
+    "training": {
+      "act": 0.5679679517557236,
+      "geometry_loss": 0.040785161118707225,
+      "reg": 2.141609628403145,
+      "state": 0.03129921456987561,
+      "translation_mae_cm": 0.9142637987457415,
+      "zstd": 0.9348162446782531
+    },
+    "training_rows": 17180,
+    "updates": 6187,
+    "validation": {
+      "act": 0.7598620187177202,
+      "geometry_loss": 0.04713393756801555,
+      "reg": 28.602286702462372,
+      "state": 0.030941473560276225,
+      "translation_mae_cm": 0.8982900383464296,
+      "zstd": 0.5724084715365277
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.659320146057262e-05,
+    "pass_number": 24,
+    "seconds": 61.856517937000035,
+    "training": {
+      "act": 0.5650459344090072,
+      "geometry_loss": 0.03971216374004262,
+      "reg": 2.117737292382992,
+      "state": 0.030860719367497458,
+      "translation_mae_cm": 0.899601144583872,
+      "zstd": 0.9357171153161801
+    },
+    "training_rows": 17180,
+    "updates": 6456,
+    "validation": {
+      "act": 0.732853347076642,
+      "geometry_loss": 0.05196309426888518,
+      "reg": 29.04001991602174,
+      "state": 0.03301474740537804,
+      "translation_mae_cm": 0.8748531868354606,
+      "zstd": 0.5935760679712057
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.60561826557425e-05,
+    "pass_number": 25,
+    "seconds": 61.602206948,
+    "training": {
+      "act": 0.557432344351159,
+      "geometry_loss": 0.03802378817924382,
+      "reg": 2.097505585556119,
+      "state": 0.030610116531289637,
+      "translation_mae_cm": 0.8816142265920173,
+      "zstd": 0.9349902804988643
+    },
+    "training_rows": 17180,
+    "updates": 6725,
+    "validation": {
+      "act": 0.7509789800318064,
+      "geometry_loss": 0.04973694386558951,
+      "reg": 28.672221871552,
+      "state": 0.03424178498684681,
+      "translation_mae_cm": 0.9246201086492365,
+      "zstd": 0.5775020675670042
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.548159976772592e-05,
+    "pass_number": 26,
+    "seconds": 61.9985156969999,
+    "training": {
+      "act": 0.5523517011624692,
+      "geometry_loss": 0.03731969430504911,
+      "reg": 2.0711740107419745,
+      "state": 0.030214508673191347,
+      "translation_mae_cm": 0.8799929765071525,
+      "zstd": 0.936949646556197
+    },
+    "training_rows": 17180,
+    "updates": 6994,
+    "validation": {
+      "act": 0.7313833836270899,
+      "geometry_loss": 0.05029887669721877,
+      "reg": 29.269218278854474,
+      "state": 0.029014963581988372,
+      "translation_mae_cm": 0.8296110999000371,
+      "zstd": 0.5810038792109435
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.486992143456792e-05,
+    "pass_number": 27,
+    "seconds": 61.94836991600005,
+    "training": {
+      "act": 0.5491359859878442,
+      "geometry_loss": 0.03596986339138051,
+      "reg": 2.055260645052607,
+      "state": 0.029719983654506548,
+      "translation_mae_cm": 0.8698157398539733,
+      "zstd": 0.9380289994379695
+    },
+    "training_rows": 17180,
+    "updates": 7263,
+    "validation": {
+      "act": 0.7435301863794175,
+      "geometry_loss": 0.0446085178719702,
+      "reg": 28.901825317000473,
+      "state": 0.030318667651376856,
+      "translation_mae_cm": 0.8540721767007082,
+      "zstd": 0.5925613816615389
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.422164654989072e-05,
+    "pass_number": 28,
+    "seconds": 61.610045293999974,
+    "training": {
+      "act": 0.5406486143055562,
+      "geometry_loss": 0.03579483893770417,
+      "reg": 2.038505572434493,
+      "state": 0.029667107004572542,
+      "translation_mae_cm": 0.8720704778005414,
+      "zstd": 0.938843967695314
+    },
+    "training_rows": 17180,
+    "updates": 7532,
+    "validation": {
+      "act": 0.731452625216004,
+      "geometry_loss": 0.044034133829464944,
+      "reg": 29.008102444798638,
+      "state": 0.03152322774001976,
+      "translation_mae_cm": 0.8970667082044149,
+      "zstd": 0.5788230651603473
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.353730385598887e-05,
+    "pass_number": 29,
+    "seconds": 61.831345720999934,
+    "training": {
+      "act": 0.5343166166745187,
+      "geometry_loss": 0.03453015617774723,
+      "reg": 2.026541113936721,
+      "state": 0.029463455891963072,
+      "translation_mae_cm": 0.8464966167948438,
+      "zstd": 0.9384764660778645
+    },
+    "training_rows": 17180,
+    "updates": 7801,
+    "validation": {
+      "act": 0.7387668323951322,
+      "geometry_loss": 0.04411557080024739,
+      "reg": 28.677916417741017,
+      "state": 0.03271907960363835,
+      "translation_mae_cm": 0.9248677939855428,
+      "zstd": 0.5901463959646116
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.281745151257946e-05,
+    "pass_number": 30,
+    "seconds": 61.90349106200006,
+    "training": {
+      "act": 0.533151887279173,
+      "geometry_loss": 0.03345793871874721,
+      "reg": 2.0070777312146633,
+      "state": 0.029010053302515926,
+      "translation_mae_cm": 0.8450224550486444,
+      "zstd": 0.9399367981101359
+    },
+    "training_rows": 17180,
+    "updates": 8070,
+    "validation": {
+      "act": 0.7428442001885868,
+      "geometry_loss": 0.04117902856583204,
+      "reg": 28.332727579103786,
+      "state": 0.029133620698658373,
+      "translation_mae_cm": 0.8420154955365392,
+      "zstd": 0.571366373240812
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.206267664155907e-05,
+    "pass_number": 31,
+    "seconds": 61.68805044100009,
+    "training": {
+      "act": 0.5259909858387202,
+      "geometry_loss": 0.03252832703075531,
+      "reg": 1.9937143636943297,
+      "state": 0.028869517058637145,
+      "translation_mae_cm": 0.8488649106102023,
+      "zstd": 0.9412406716690908
+    },
+    "training_rows": 17180,
+    "updates": 8339,
+    "validation": {
+      "act": 0.7520899445701026,
+      "geometry_loss": 0.042293748659228136,
+      "reg": 28.533677973997076,
+      "state": 0.031237546901869882,
+      "translation_mae_cm": 0.9182928170932453,
+      "zstd": 0.584817323109012
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.12735948481387e-05,
+    "pass_number": 32,
+    "seconds": 61.863662191,
+    "training": {
+      "act": 0.5205122774915728,
+      "geometry_loss": 0.03125491432923654,
+      "reg": 1.990810840843165,
+      "state": 0.028555964681995345,
+      "translation_mae_cm": 0.8205877616741327,
+      "zstd": 0.9405480945623795
+    },
+    "training_rows": 17180,
+    "updates": 8608,
+    "validation": {
+      "act": 0.7820731777265023,
+      "geometry_loss": 0.042908369257604884,
+      "reg": 29.531313579446362,
+      "state": 0.034555700458671075,
+      "translation_mae_cm": 0.8423098840651045,
+      "zstd": 0.6035195707731746
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.045084971874738e-05,
+    "pass_number": 33,
+    "seconds": 61.92240909700013,
+    "training": {
+      "act": 0.5174277016530908,
+      "geometry_loss": 0.03093891804896911,
+      "reg": 1.9696277859602318,
+      "state": 0.028032620850521137,
+      "translation_mae_cm": 0.8098652696928684,
+      "zstd": 0.9417963381696219
+    },
+    "training_rows": 17180,
+    "updates": 8877,
+    "validation": {
+      "act": 0.7643685104092053,
+      "geometry_loss": 0.039383870805772804,
+      "reg": 28.570545209567477,
+      "state": 0.030264897149794464,
+      "translation_mae_cm": 0.8491320876671947,
+      "zstd": 0.5766093548039369
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.959511229611376e-05,
+    "pass_number": 34,
+    "seconds": 61.87371638400009,
+    "training": {
+      "act": 0.5079333431090687,
+      "geometry_loss": 0.029928729053894633,
+      "reg": 1.963251267156723,
+      "state": 0.02730188714004229,
+      "translation_mae_cm": 0.798213497255262,
+      "zstd": 0.942624272581307
+    },
+    "training_rows": 17180,
+    "updates": 9146,
+    "validation": {
+      "act": 0.754706715777143,
+      "geometry_loss": 0.046119814936351665,
+      "reg": 28.900973046722065,
+      "state": 0.031086124836176565,
+      "translation_mae_cm": 0.8175297769503604,
+      "zstd": 0.5845801730362321
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.870708053195413e-05,
+    "pass_number": 35,
+    "seconds": 61.744729045999975,
+    "training": {
+      "act": 0.5031119312479554,
+      "geometry_loss": 0.029226595024568515,
+      "reg": 1.9490600581774196,
+      "state": 0.027348112023508175,
+      "translation_mae_cm": 0.7976230234428112,
+      "zstd": 0.9422047144597845
+    },
+    "training_rows": 17180,
+    "updates": 9415,
+    "validation": {
+      "act": 0.7547306976448702,
+      "geometry_loss": 0.03683143171114775,
+      "reg": 29.211309514664844,
+      "state": 0.030807798023172284,
+      "translation_mae_cm": 0.801326628748947,
+      "zstd": 0.5814152530901524
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.778747871771292e-05,
+    "pass_number": 36,
+    "seconds": 61.68614475000004,
+    "training": {
+      "act": 0.5010537616726406,
+      "geometry_loss": 0.02853185387417171,
+      "reg": 1.9444939003556931,
+      "state": 0.027166775254938182,
+      "translation_mae_cm": 0.7850143511164869,
+      "zstd": 0.9428396095774365
+    },
+    "training_rows": 17180,
+    "updates": 9684,
+    "validation": {
+      "act": 0.762202682419084,
+      "geometry_loss": 0.040919934011198124,
+      "reg": 29.01197307995077,
+      "state": 0.031338655668605706,
+      "translation_mae_cm": 0.8107765361259358,
+      "zstd": 0.598283921205916
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.683705689382024e-05,
+    "pass_number": 37,
+    "seconds": 61.8247417929997,
+    "training": {
+      "act": 0.4972348588656491,
+      "geometry_loss": 0.02862857846723169,
+      "reg": 1.9353798405532925,
+      "state": 0.027026994309547477,
+      "translation_mae_cm": 0.7948987044229219,
+      "zstd": 0.9429452916102027
+    },
+    "training_rows": 17180,
+    "updates": 9953,
+    "validation": {
+      "act": 0.7613767592401873,
+      "geometry_loss": 0.037612590861585256,
+      "reg": 28.55590582393568,
+      "state": 0.029567109769664212,
+      "translation_mae_cm": 0.794483437692929,
+      "zstd": 0.5824562671380054
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.585659023794818e-05,
+    "pass_number": 38,
+    "seconds": 61.82114837200015,
+    "training": {
+      "act": 0.49384840865629237,
+      "geometry_loss": 0.027793531526613013,
+      "reg": 1.9170380553488682,
+      "state": 0.02667813433661658,
+      "translation_mae_cm": 0.790055722032909,
+      "zstd": 0.9437904705684871
+    },
+    "training_rows": 17180,
+    "updates": 10222,
+    "validation": {
+      "act": 0.7395660227143411,
+      "geometry_loss": 0.037690078455250464,
+      "reg": 28.819880988223133,
+      "state": 0.03038583735432603,
+      "translation_mae_cm": 0.7642664957562448,
+      "zstd": 0.5857536340085684
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.484687843276469e-05,
+    "pass_number": 39,
+    "seconds": 61.78289540500009,
+    "training": {
+      "act": 0.4888768607856786,
+      "geometry_loss": 0.026643556377246577,
+      "reg": 1.912870877668938,
+      "state": 0.026663187248968413,
+      "translation_mae_cm": 0.7629010732154491,
+      "zstd": 0.9432607853926103
+    },
+    "training_rows": 17180,
+    "updates": 10491,
+    "validation": {
+      "act": 0.7780739512150271,
+      "geometry_loss": 0.038689133770984506,
+      "reg": 28.884647352005736,
+      "state": 0.03279514418817327,
+      "translation_mae_cm": 0.8100470947377503,
+      "zstd": 0.5877063605807094
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.380874501370097e-05,
+    "pass_number": 40,
+    "seconds": 62.015381286999855,
+    "training": {
+      "act": 0.4830952474762869,
+      "geometry_loss": 0.02632014305873994,
+      "reg": 1.902092175128435,
+      "state": 0.026243943663810547,
+      "translation_mae_cm": 0.7720189091247508,
+      "zstd": 0.9445504256954571
+    },
+    "training_rows": 17180,
+    "updates": 10760,
+    "validation": {
+      "act": 0.7738745427620438,
+      "geometry_loss": 0.03486649154903949,
+      "reg": 29.301591472582285,
+      "state": 0.03102700536421464,
+      "translation_mae_cm": 0.7679386132466766,
+      "zstd": 0.5883083162112225
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.274303669726426e-05,
+    "pass_number": 41,
+    "seconds": 61.87969206800017,
+    "training": {
+      "act": 0.48409026168000574,
+      "geometry_loss": 0.02560467772853666,
+      "reg": 1.8949528924244803,
+      "state": 0.02618491746858196,
+      "translation_mae_cm": 0.7614217233324773,
+      "zstd": 0.9454938453484469
+    },
+    "training_rows": 17180,
+    "updates": 11029,
+    "validation": {
+      "act": 0.7554686245994308,
+      "geometry_loss": 0.03367768549752806,
+      "reg": 28.524443502578215,
+      "state": 0.03049237049250505,
+      "translation_mae_cm": 0.7353246839280009,
+      "zstd": 0.5827787677356485
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.165062269044353e-05,
+    "pass_number": 42,
+    "seconds": 61.7504035650004,
+    "training": {
+      "act": 0.4766628780936751,
+      "geometry_loss": 0.02564050342293502,
+      "reg": 1.8824557795652272,
+      "state": 0.025773228167602847,
+      "translation_mae_cm": 0.7504976467252193,
+      "zstd": 0.9454352915772737
+    },
+    "training_rows": 17180,
+    "updates": 11298,
+    "validation": {
+      "act": 0.7674625600389033,
+      "geometry_loss": 0.03622361991834532,
+      "reg": 28.69211521192129,
+      "state": 0.03092077258202101,
+      "translation_mae_cm": 0.7561183073186657,
+      "zstd": 0.5847584650293841
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.053239398177191e-05,
+    "pass_number": 43,
+    "seconds": 61.86091902199996,
+    "training": {
+      "act": 0.47668998131790874,
+      "geometry_loss": 0.025362264162864065,
+      "reg": 1.8852668955384366,
+      "state": 0.02581574958819588,
+      "translation_mae_cm": 0.7550355334602495,
+      "zstd": 0.9459400347142336
+    },
+    "training_rows": 17180,
+    "updates": 11567,
+    "validation": {
+      "act": 0.7724775975820415,
+      "geometry_loss": 0.03391737680720984,
+      "reg": 28.64132506385751,
+      "state": 0.030336352880696228,
+      "translation_mae_cm": 0.7608743218836589,
+      "zstd": 0.5823439575952386
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.938926261462366e-05,
+    "pass_number": 44,
+    "seconds": 61.75382495199983,
+    "training": {
+      "act": 0.47014119368354435,
+      "geometry_loss": 0.024472087856742084,
+      "reg": 1.8706779546870898,
+      "state": 0.02562559176544302,
+      "translation_mae_cm": 0.7404959500876794,
+      "zstd": 0.9461050810719536
+    },
+    "training_rows": 17180,
+    "updates": 11836,
+    "validation": {
+      "act": 0.7907908133873907,
+      "geometry_loss": 0.03450612976875555,
+      "reg": 28.30006036519461,
+      "state": 0.031901520831777726,
+      "translation_mae_cm": 0.7723067948989282,
+      "zstd": 0.5895881650659652
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.822216094333847e-05,
+    "pass_number": 45,
+    "seconds": 61.87754024600008,
+    "training": {
+      "act": 0.46548029930960727,
+      "geometry_loss": 0.024031207569993,
+      "reg": 1.8562866694158393,
+      "state": 0.02519002028928508,
+      "translation_mae_cm": 0.7405325403486891,
+      "zstd": 0.9465898478544633
+    },
+    "training_rows": 17180,
+    "updates": 12105,
+    "validation": {
+      "act": 0.7949725458996714,
+      "geometry_loss": 0.03928670415014097,
+      "reg": 28.95508023307644,
+      "state": 0.03268555746602578,
+      "translation_mae_cm": 0.7795357915969536,
+      "zstd": 0.5846110559270159
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.703204087277988e-05,
+    "pass_number": 46,
+    "seconds": 61.83929732300021,
+    "training": {
+      "act": 0.4633592262812072,
+      "geometry_loss": 0.024487370847614875,
+      "reg": 1.8628170932962953,
+      "state": 0.02534203973183532,
+      "translation_mae_cm": 0.7484659551706803,
+      "zstd": 0.9456897266530047
+    },
+    "training_rows": 17180,
+    "updates": 12374,
+    "validation": {
+      "act": 0.7795568476505323,
+      "geometry_loss": 0.03298374224191103,
+      "reg": 28.092609667940945,
+      "state": 0.031512269596643494,
+      "translation_mae_cm": 0.7196831730001336,
+      "zstd": 0.5761597137652117
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.58198730819481e-05,
+    "pass_number": 47,
+    "seconds": 61.80332472700002,
+    "training": {
+      "act": 0.45730470765872105,
+      "geometry_loss": 0.02380858723798439,
+      "reg": 1.8503308565430647,
+      "state": 0.025194897522609918,
+      "translation_mae_cm": 0.7335619914656607,
+      "zstd": 0.9461837414673793
+    },
+    "training_rows": 17180,
+    "updates": 12643,
+    "validation": {
+      "act": 0.7825119695793795,
+      "geometry_loss": 0.03687165226439409,
+      "reg": 28.204602101180438,
+      "state": 0.03249697030473136,
+      "translation_mae_cm": 0.719439312476232,
+      "zstd": 0.5820846442481108
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.45866462322802e-05,
+    "pass_number": 48,
+    "seconds": 61.73115137600007,
+    "training": {
+      "act": 0.4579873657337584,
+      "geometry_loss": 0.023113503698281277,
+      "reg": 1.8462955064074125,
+      "state": 0.024932083834452733,
+      "translation_mae_cm": 0.7224722917476827,
+      "zstd": 0.9468840060605992
+    },
+    "training_rows": 17180,
+    "updates": 12912,
+    "validation": {
+      "act": 0.7772277767402979,
+      "geometry_loss": 0.03162286540701272,
+      "reg": 28.38804024368321,
+      "state": 0.03147051851848535,
+      "translation_mae_cm": 0.718972506922307,
+      "zstd": 0.5833576927967115
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.333336616128369e-05,
+    "pass_number": 49,
+    "seconds": 61.78926349199992,
+    "training": {
+      "act": 0.4527326335174241,
+      "geometry_loss": 0.022809178992776295,
+      "reg": 1.843818862640816,
+      "state": 0.024786255192944,
+      "translation_mae_cm": 0.7275203734601613,
+      "zstd": 0.946910570303414
+    },
+    "training_rows": 17180,
+    "updates": 13181,
+    "validation": {
+      "act": 0.8031655195905298,
+      "geometry_loss": 0.033949592497394945,
+      "reg": 28.99280939210792,
+      "state": 0.034038892423984404,
+      "translation_mae_cm": 0.7494327507420933,
+      "zstd": 0.5983356160020502
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.206105506216106e-05,
+    "pass_number": 50,
+    "seconds": 61.66204527899981,
+    "training": {
+      "act": 0.4491832049817229,
+      "geometry_loss": 0.02217840292123477,
+      "reg": 1.834129553041025,
+      "state": 0.02461922308202395,
+      "translation_mae_cm": 0.7152189027270838,
+      "zstd": 0.9461392254990388
+    },
+    "training_rows": 17180,
+    "updates": 13450,
+    "validation": {
+      "act": 0.8108564420821727,
+      "geometry_loss": 0.033713158987174,
+      "reg": 28.625307793063293,
+      "state": 0.033127373036056555,
+      "translation_mae_cm": 0.7147396252339956,
+      "zstd": 0.5884552579534352
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.077075065009433e-05,
+    "pass_number": 51,
+    "seconds": 61.98841296899991,
+    "training": {
+      "act": 0.4469652276932846,
+      "geometry_loss": 0.022176270239809757,
+      "reg": 1.8289653738663554,
+      "state": 0.02428675231602958,
+      "translation_mae_cm": 0.7191835623646504,
+      "zstd": 0.9483683728921954
+    },
+    "training_rows": 17180,
+    "updates": 13719,
+    "validation": {
+      "act": 0.8156605278440923,
+      "geometry_loss": 0.03360845411370311,
+      "reg": 28.722659460775944,
+      "state": 0.03334185393158016,
+      "translation_mae_cm": 0.6989098711613914,
+      "zstd": 0.5886203522291161
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.946350531586959e-05,
+    "pass_number": 52,
+    "seconds": 61.886555642000076,
+    "training": {
+      "act": 0.44580396902297514,
+      "geometry_loss": 0.021600782181699005,
+      "reg": 1.8148739994057954,
+      "state": 0.02417990947890337,
+      "translation_mae_cm": 0.7042967395052505,
+      "zstd": 0.948088465081105
+    },
+    "training_rows": 17180,
+    "updates": 13988,
+    "validation": {
+      "act": 0.8041574027380802,
+      "geometry_loss": 0.031162309691581475,
+      "reg": 28.796843164222388,
+      "state": 0.03307332922460549,
+      "translation_mae_cm": 0.716598404041048,
+      "zstd": 0.5927990815362517
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.814038526753205e-05,
+    "pass_number": 53,
+    "seconds": 61.74919410199982,
+    "training": {
+      "act": 0.44401456749064544,
+      "geometry_loss": 0.02128663117822793,
+      "reg": 1.816064305910548,
+      "state": 0.02411755743903803,
+      "translation_mae_cm": 0.7027315751013018,
+      "zstd": 0.9482835312244917
+    },
+    "training_rows": 17180,
+    "updates": 14257,
+    "validation": {
+      "act": 0.8118859959626252,
+      "geometry_loss": 0.03159435633612385,
+      "reg": 28.515628244665056,
+      "state": 0.0325260663918455,
+      "translation_mae_cm": 0.7135350428742265,
+      "zstd": 0.5885514752061057
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.680246966077151e-05,
+    "pass_number": 54,
+    "seconds": 61.576547608000055,
+    "training": {
+      "act": 0.4387343240214449,
+      "geometry_loss": 0.021199928924042353,
+      "reg": 1.8085391245287983,
+      "state": 0.023733551675351867,
+      "translation_mae_cm": 0.7098140015556316,
+      "zstd": 0.9477469000189074
+    },
+    "training_rows": 17180,
+    "updates": 14526,
+    "validation": {
+      "act": 0.8027342026760474,
+      "geometry_loss": 0.036975083729264946,
+      "reg": 28.894585354398757,
+      "state": 0.03255078232845033,
+      "translation_mae_cm": 0.7215369422166928,
+      "zstd": 0.5935229539328121
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.545084971874738e-05,
+    "pass_number": 55,
+    "seconds": 61.88085937699998,
+    "training": {
+      "act": 0.4386169811413646,
+      "geometry_loss": 0.02089912077331779,
+      "reg": 1.808141899830526,
+      "state": 0.02347921550586143,
+      "translation_mae_cm": 0.7033779542888835,
+      "zstd": 0.9478995424904563
+    },
+    "training_rows": 17180,
+    "updates": 14795,
+    "validation": {
+      "act": 0.8306357628663743,
+      "geometry_loss": 0.03205653599766772,
+      "reg": 28.34758102399613,
+      "state": 0.03219766562851252,
+      "translation_mae_cm": 0.6918617494421287,
+      "zstd": 0.5882669237860243
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.408662784207149e-05,
+    "pass_number": 56,
+    "seconds": 62.21249140100008,
+    "training": {
+      "act": 0.4336667322238194,
+      "geometry_loss": 0.020078415128730924,
+      "reg": 1.801487959777379,
+      "state": 0.02324035918520063,
+      "translation_mae_cm": 0.6896967605467587,
+      "zstd": 0.9486429057520954
+    },
+    "training_rows": 17180,
+    "updates": 15064,
+    "validation": {
+      "act": 0.816170743874917,
+      "geometry_loss": 0.030801239170999625,
+      "reg": 28.939264162797862,
+      "state": 0.03331167393094586,
+      "translation_mae_cm": 0.6747531269025694,
+      "zstd": 0.5891531044910058
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.271091670967436e-05,
+    "pass_number": 57,
+    "seconds": 62.15155037400018,
+    "training": {
+      "act": 0.426907229028009,
+      "geometry_loss": 0.01997486359165489,
+      "reg": 1.8009204155074843,
+      "state": 0.023007325298121422,
+      "translation_mae_cm": 0.6898008362065927,
+      "zstd": 0.9494088638092503
+    },
+    "training_rows": 17180,
+    "updates": 15333,
+    "validation": {
+      "act": 0.8280788398277786,
+      "geometry_loss": 0.03277862422499203,
+      "reg": 28.748003609033816,
+      "state": 0.03288829061192097,
+      "translation_mae_cm": 0.7552212238617259,
+      "zstd": 0.5898902994625118
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.132483837128823e-05,
+    "pass_number": 58,
+    "seconds": 62.00487330399983,
+    "training": {
+      "act": 0.42808060435116363,
+      "geometry_loss": 0.019775508797800167,
+      "reg": 1.8004440053933157,
+      "state": 0.023107290742387595,
+      "translation_mae_cm": 0.6880499911391554,
+      "zstd": 0.9486541047640258
+    },
+    "training_rows": 17180,
+    "updates": 15602,
+    "validation": {
+      "act": 0.8227902086557722,
+      "geometry_loss": 0.029422923868229287,
+      "reg": 28.99634980395063,
+      "state": 0.03298661406735353,
+      "translation_mae_cm": 0.7088188392731758,
+      "zstd": 0.5934977418605178
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.992952333228728e-05,
+    "pass_number": 59,
+    "seconds": 61.769287306000024,
+    "training": {
+      "act": 0.42576532875978074,
+      "geometry_loss": 0.019886241505427744,
+      "reg": 1.791933450820976,
+      "state": 0.02267038284717464,
+      "translation_mae_cm": 0.683935267718485,
+      "zstd": 0.9488570454928317
+    },
+    "training_rows": 17180,
+    "updates": 15871,
+    "validation": {
+      "act": 0.8436644487880629,
+      "geometry_loss": 0.03330027830526063,
+      "reg": 28.41720168997867,
+      "state": 0.03204809719344478,
+      "translation_mae_cm": 0.6862453654035078,
+      "zstd": 0.5757503360849306
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.85261096316312e-05,
+    "pass_number": 60,
+    "seconds": 61.83613305699964,
+    "training": {
+      "act": 0.42208262427999477,
+      "geometry_loss": 0.01936254235498425,
+      "reg": 1.7875217045838396,
+      "state": 0.022495186602104807,
+      "translation_mae_cm": 0.6719205868847851,
+      "zstd": 0.9497519668516929
+    },
+    "training_rows": 17180,
+    "updates": 16140,
+    "validation": {
+      "act": 0.8598671528635916,
+      "geometry_loss": 0.030297579819120145,
+      "reg": 28.195518696987005,
+      "state": 0.03287817874163865,
+      "translation_mae_cm": 0.6772052913496869,
+      "zstd": 0.5887059137326981
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.7115741913664264e-05,
+    "pass_number": 61,
+    "seconds": 61.75448899699995,
+    "training": {
+      "act": 0.4192277186755113,
+      "geometry_loss": 0.019047307041370688,
+      "reg": 1.7852806424928072,
+      "state": 0.022495481905736664,
+      "translation_mae_cm": 0.6713188368311028,
+      "zstd": 0.9502506366153535
+    },
+    "training_rows": 17180,
+    "updates": 16409,
+    "validation": {
+      "act": 0.850694922162623,
+      "geometry_loss": 0.030487167493255644,
+      "reg": 28.51903947817166,
+      "state": 0.033815122702941805,
+      "translation_mae_cm": 0.6816274894736623,
+      "zstd": 0.5897923951947336
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.569957049452703e-05,
+    "pass_number": 62,
+    "seconds": 61.75571633000027,
+    "training": {
+      "act": 0.4173044509951533,
+      "geometry_loss": 0.0188811272174571,
+      "reg": 1.7752895067123928,
+      "state": 0.02226298080716061,
+      "translation_mae_cm": 0.6738252233327893,
+      "zstd": 0.9504047617645841
+    },
+    "training_rows": 17180,
+    "updates": 16678,
+    "validation": {
+      "act": 0.8487911682194078,
+      "geometry_loss": 0.03076322770641442,
+      "reg": 28.31953889590461,
+      "state": 0.033272088592307715,
+      "translation_mae_cm": 0.7045298906081359,
+      "zstd": 0.5883936225553308
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.427875042394199e-05,
+    "pass_number": 63,
+    "seconds": 62.04190064700015,
+    "training": {
+      "act": 0.41249648557414276,
+      "geometry_loss": 0.01901874372451561,
+      "reg": 1.7761045989390718,
+      "state": 0.02222756918723564,
+      "translation_mae_cm": 0.6769026439632609,
+      "zstd": 0.9493577913854953
+    },
+    "training_rows": 17180,
+    "updates": 16947,
+    "validation": {
+      "act": 0.8665428719379364,
+      "geometry_loss": 0.029472113045988974,
+      "reg": 28.415609073856153,
+      "state": 0.03313903043509073,
+      "translation_mae_cm": 0.7022019942759924,
+      "zstd": 0.5931111838660099
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.2854440543138406e-05,
+    "pass_number": 64,
+    "seconds": 61.82191101299986,
+    "training": {
+      "act": 0.41196117125651055,
+      "geometry_loss": 0.01840799208578672,
+      "reg": 1.77350055466431,
+      "state": 0.02203511018457804,
+      "translation_mae_cm": 0.6660982143129542,
+      "zstd": 0.9502101052903741
+    },
+    "training_rows": 17180,
+    "updates": 17216,
+    "validation": {
+      "act": 0.8588714683789056,
+      "geometry_loss": 0.03098687200652168,
+      "reg": 28.33943167666911,
+      "state": 0.03318448229979274,
+      "translation_mae_cm": 0.6777076559281295,
+      "zstd": 0.5894749938083944
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.142780253968481e-05,
+    "pass_number": 65,
+    "seconds": 63.16414410800007,
+    "training": {
+      "act": 0.41250048434498426,
+      "geometry_loss": 0.018322186598096722,
+      "reg": 1.7617545641620445,
+      "state": 0.02172458781508406,
+      "translation_mae_cm": 0.6616633045937046,
+      "zstd": 0.9507762355771137
+    },
+    "training_rows": 17180,
+    "updates": 17485,
+    "validation": {
+      "act": 0.8753307740617722,
+      "geometry_loss": 0.031172328696910775,
+      "reg": 28.251925278578913,
+      "state": 0.03355709696718935,
+      "translation_mae_cm": 0.6751051173292966,
+      "zstd": 0.585035316466199
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5e-05,
+    "pass_number": 66,
+    "seconds": 63.036259401999814,
+    "training": {
+      "act": 0.4063962909894994,
+      "geometry_loss": 0.01800761021873171,
+      "reg": 1.7720973022047937,
+      "state": 0.021704538011700088,
+      "translation_mae_cm": 0.660955380002195,
+      "zstd": 0.9513630860620661
+    },
+    "training_rows": 17180,
+    "updates": 17754,
+    "validation": {
+      "act": 0.8705208106573188,
+      "geometry_loss": 0.029989359948724714,
+      "reg": 28.40863922918576,
+      "state": 0.034295367069355716,
+      "translation_mae_cm": 0.6582846586891622,
+      "zstd": 0.586738277201229
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.85721974603152e-05,
+    "pass_number": 67,
+    "seconds": 63.28811308399963,
+    "training": {
+      "act": 0.4034397391973191,
+      "geometry_loss": 0.01753593366831645,
+      "reg": 1.7660661125349637,
+      "state": 0.021370187541415724,
+      "translation_mae_cm": 0.6509895503208718,
+      "zstd": 0.9501517926022948
+    },
+    "training_rows": 17180,
+    "updates": 18023,
+    "validation": {
+      "act": 0.8853416670970873,
+      "geometry_loss": 0.028934312204497277,
+      "reg": 28.22095033823765,
+      "state": 0.034294892105874275,
+      "translation_mae_cm": 0.6630842406854272,
+      "zstd": 0.5914338246700704
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.71455594568616e-05,
+    "pass_number": 68,
+    "seconds": 63.14526348099935,
+    "training": {
+      "act": 0.40301100006619767,
+      "geometry_loss": 0.017464878500739547,
+      "reg": 1.75363280137565,
+      "state": 0.021109800512996765,
+      "translation_mae_cm": 0.6562899778032192,
+      "zstd": 0.9515099487843142
+    },
+    "training_rows": 17180,
+    "updates": 18292,
+    "validation": {
+      "act": 0.8777680731580034,
+      "geometry_loss": 0.02866532714498613,
+      "reg": 28.4291872385151,
+      "state": 0.03539009633090067,
+      "translation_mae_cm": 0.6629713775764022,
+      "zstd": 0.5935965648951997
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.5721249576058027e-05,
+    "pass_number": 69,
+    "seconds": 63.22494767199987,
+    "training": {
+      "act": 0.3987822566237799,
+      "geometry_loss": 0.01724167091162643,
+      "reg": 1.7579260359265614,
+      "state": 0.02118797047677362,
+      "translation_mae_cm": 0.6540991075172136,
+      "zstd": 0.9512987669743814
+    },
+    "training_rows": 17180,
+    "updates": 18561,
+    "validation": {
+      "act": 0.8705962522697883,
+      "geometry_loss": 0.02848738372868992,
+      "reg": 28.43138042701947,
+      "state": 0.03361544743655483,
+      "translation_mae_cm": 0.6515189648896523,
+      "zstd": 0.5898812803429189
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.4300429505472976e-05,
+    "pass_number": 70,
+    "seconds": 63.57845929799987,
+    "training": {
+      "act": 0.39688844633602016,
+      "geometry_loss": 0.016837640152214152,
+      "reg": 1.7524647936415756,
+      "state": 0.020939573282603614,
+      "translation_mae_cm": 0.6522268275269529,
+      "zstd": 0.9519698979829604
+    },
+    "training_rows": 17180,
+    "updates": 18830,
+    "validation": {
+      "act": 0.895398998477736,
+      "geometry_loss": 0.02910856921353074,
+      "reg": 28.16727757725466,
+      "state": 0.033756673804448245,
+      "translation_mae_cm": 0.6497496007379475,
+      "zstd": 0.5851020479663901
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.288425808633575e-05,
+    "pass_number": 71,
+    "seconds": 63.20783395299986,
+    "training": {
+      "act": 0.39158889693625454,
+      "geometry_loss": 0.01690610131407124,
+      "reg": 1.7520831863594277,
+      "state": 0.020700144976793816,
+      "translation_mae_cm": 0.6421393830680459,
+      "zstd": 0.9515215528996638
+    },
+    "training_rows": 17180,
+    "updates": 19099,
+    "validation": {
+      "act": 0.9031320399195295,
+      "geometry_loss": 0.03033187390731516,
+      "reg": 28.369693073107605,
+      "state": 0.03498660742998938,
+      "translation_mae_cm": 0.6797426307323582,
+      "zstd": 0.5881345158150093
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.147389036836881e-05,
+    "pass_number": 72,
+    "seconds": 63.06854087100055,
+    "training": {
+      "act": 0.39053607940396273,
+      "geometry_loss": 0.01670258062890578,
+      "reg": 1.7477371307413014,
+      "state": 0.02079858205761496,
+      "translation_mae_cm": 0.6473834910825745,
+      "zstd": 0.9518805651781307
+    },
+    "training_rows": 17180,
+    "updates": 19368,
+    "validation": {
+      "act": 0.8873595408806768,
+      "geometry_loss": 0.028496649870670195,
+      "reg": 28.86705709122851,
+      "state": 0.03455601829297179,
+      "translation_mae_cm": 0.674905340600937,
+      "zstd": 0.5960768454981827
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.007047666771274e-05,
+    "pass_number": 73,
+    "seconds": 62.75152510299995,
+    "training": {
+      "act": 0.39148835393408266,
+      "geometry_loss": 0.016459828789093304,
+      "reg": 1.751075252595686,
+      "state": 0.02065636590383383,
+      "translation_mae_cm": 0.6417787667793223,
+      "zstd": 0.9523002590788952
+    },
+    "training_rows": 17180,
+    "updates": 19637,
+    "validation": {
+      "act": 0.9028097319440038,
+      "geometry_loss": 0.029284416094150792,
+      "reg": 28.409900973761,
+      "state": 0.034703999762858234,
+      "translation_mae_cm": 0.6475854267563527,
+      "zstd": 0.5924662834419476
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.8675161628711776e-05,
+    "pass_number": 74,
+    "seconds": 62.685774552999646,
+    "training": {
+      "act": 0.39112873236985923,
+      "geometry_loss": 0.016129972563668375,
+      "reg": 1.7502962379155809,
+      "state": 0.020449605806621186,
+      "translation_mae_cm": 0.64047588793099,
+      "zstd": 0.9520936120652764
+    },
+    "training_rows": 17180,
+    "updates": 19906,
+    "validation": {
+      "act": 0.9047279322065905,
+      "geometry_loss": 0.0300513140840248,
+      "reg": 28.45885839179871,
+      "state": 0.034612977440237724,
+      "translation_mae_cm": 0.6564453917986168,
+      "zstd": 0.5895759889096497
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.728908329032567e-05,
+    "pass_number": 75,
+    "seconds": 62.742609011999775,
+    "training": {
+      "act": 0.3886914047983944,
+      "geometry_loss": 0.015906491055564218,
+      "reg": 1.740114673163755,
+      "state": 0.020211071286857892,
+      "translation_mae_cm": 0.631940491315372,
+      "zstd": 0.9514872677528816
+    },
+    "training_rows": 17180,
+    "updates": 20175,
+    "validation": {
+      "act": 0.9069220104087187,
+      "geometry_loss": 0.029442537255194846,
+      "reg": 28.66278351890199,
+      "state": 0.03517440112821062,
+      "translation_mae_cm": 0.6630311042817144,
+      "zstd": 0.5968190249793893
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.591337215792852e-05,
+    "pass_number": 76,
+    "seconds": 62.451769880999564,
+    "training": {
+      "act": 0.3825965326934255,
+      "geometry_loss": 0.01584814323461479,
+      "reg": 1.7363773685672925,
+      "state": 0.020253056383174567,
+      "translation_mae_cm": 0.6324773721908663,
+      "zstd": 0.9527131345552393
+    },
+    "training_rows": 17180,
+    "updates": 20444,
+    "validation": {
+      "act": 0.9114803594445856,
+      "geometry_loss": 0.02889058937176485,
+      "reg": 28.23926738226332,
+      "state": 0.034901486471261414,
+      "translation_mae_cm": 0.6513004526665651,
+      "zstd": 0.5916457627520203
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.4549150281252636e-05,
+    "pass_number": 77,
+    "seconds": 62.150469578999946,
+    "training": {
+      "act": 0.37961355287481935,
+      "geometry_loss": 0.015905767134732293,
+      "reg": 1.7340593511761275,
+      "state": 0.020029301978691075,
+      "translation_mae_cm": 0.6301648714281488,
+      "zstd": 0.952424360862017
+    },
+    "training_rows": 17180,
+    "updates": 20713,
+    "validation": {
+      "act": 0.9222207625525959,
+      "geometry_loss": 0.030044236663805325,
+      "reg": 28.22549514770508,
+      "state": 0.034769096200042544,
+      "translation_mae_cm": 0.6505335870120411,
+      "zstd": 0.5944588016676197
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.3197530339228487e-05,
+    "pass_number": 78,
+    "seconds": 61.628338043999975,
+    "training": {
+      "act": 0.3779212458863664,
+      "geometry_loss": 0.015523584138892583,
+      "reg": 1.730427702772187,
+      "state": 0.019831937517671563,
+      "translation_mae_cm": 0.6254329967623679,
+      "zstd": 0.9533152506570738
+    },
+    "training_rows": 17180,
+    "updates": 20982,
+    "validation": {
+      "act": 0.9203636301948703,
+      "geometry_loss": 0.027919145500401973,
+      "reg": 28.29379541140754,
+      "state": 0.03535476628869161,
+      "translation_mae_cm": 0.6473753461465749,
+      "zstd": 0.5928485129172818
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.1859614732467954e-05,
+    "pass_number": 79,
+    "seconds": 61.60155172800023,
+    "training": {
+      "act": 0.37887010830384055,
+      "geometry_loss": 0.01558207206870402,
+      "reg": 1.7342089447347888,
+      "state": 0.019766173510008835,
+      "translation_mae_cm": 0.6310102233578634,
+      "zstd": 0.9522944777891716
+    },
+    "training_rows": 17180,
+    "updates": 21251,
+    "validation": {
+      "act": 0.9350191621954186,
+      "geometry_loss": 0.02848551313059748,
+      "reg": 28.340309309905102,
+      "state": 0.03466503641192625,
+      "translation_mae_cm": 0.6500507657647404,
+      "zstd": 0.5892482599799345
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.053649468413043e-05,
+    "pass_number": 80,
+    "seconds": 61.45216847000029,
+    "training": {
+      "act": 0.3758734610569213,
+      "geometry_loss": 0.01519847816513359,
+      "reg": 1.7309728649914333,
+      "state": 0.01953378461856434,
+      "translation_mae_cm": 0.6188065166280489,
+      "zstd": 0.9522281166838268
+    },
+    "training_rows": 17180,
+    "updates": 21520,
+    "validation": {
+      "act": 0.9313071101564481,
+      "geometry_loss": 0.029662155098619112,
+      "reg": 28.43738990557764,
+      "state": 0.03616348680507621,
+      "translation_mae_cm": 0.6804630812893967,
+      "zstd": 0.6001762200189342
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.9229249349905684e-05,
+    "pass_number": 81,
+    "seconds": 61.80472033300066,
+    "training": {
+      "act": 0.3737365207100359,
+      "geometry_loss": 0.015359389172201246,
+      "reg": 1.7261338514276934,
+      "state": 0.01958613573542088,
+      "translation_mae_cm": 0.6230415061237649,
+      "zstd": 0.9529751854808839
+    },
+    "training_rows": 17180,
+    "updates": 21789,
+    "validation": {
+      "act": 0.9389367515242453,
+      "geometry_loss": 0.029589879872587113,
+      "reg": 28.32048745122749,
+      "state": 0.03574067361669823,
+      "translation_mae_cm": 0.6459961344651318,
+      "zstd": 0.5980878929478161
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.7938944937838923e-05,
+    "pass_number": 82,
+    "seconds": 61.514289773999735,
+    "training": {
+      "act": 0.3728413980900894,
+      "geometry_loss": 0.01513970821436681,
+      "reg": 1.7271895726706845,
+      "state": 0.01955029902170923,
+      "translation_mae_cm": 0.6246405252547148,
+      "zstd": 0.9532219903016673
+    },
+    "training_rows": 17180,
+    "updates": 22058,
+    "validation": {
+      "act": 0.9399878392186958,
+      "geometry_loss": 0.02812401191893634,
+      "reg": 28.233859708260294,
+      "state": 0.035342836588756914,
+      "translation_mae_cm": 0.6371178122614946,
+      "zstd": 0.5906441951395439
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.6666633838716314e-05,
+    "pass_number": 83,
+    "seconds": 61.549329403999764,
+    "training": {
+      "act": 0.368852476926566,
+      "geometry_loss": 0.014982064745288095,
+      "reg": 1.7228155670121608,
+      "state": 0.019324031115289478,
+      "translation_mae_cm": 0.6233252878620683,
+      "zstd": 0.9526269634749753
+    },
+    "training_rows": 17180,
+    "updates": 22327,
+    "validation": {
+      "act": 0.9432038296328047,
+      "geometry_loss": 0.029154728904604098,
+      "reg": 27.919659021503563,
+      "state": 0.03477788732677766,
+      "translation_mae_cm": 0.6351934742343724,
+      "zstd": 0.5863616875065215
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.5413353767719805e-05,
+    "pass_number": 84,
+    "seconds": 61.71470719699937,
+    "training": {
+      "act": 0.3678835964452679,
+      "geometry_loss": 0.014479255123330634,
+      "reg": 1.7209977748369032,
+      "state": 0.019082059837418053,
+      "translation_mae_cm": 0.6144776937483493,
+      "zstd": 0.9537109996997714
+    },
+    "training_rows": 17180,
+    "updates": 22596,
+    "validation": {
+      "act": 0.9535064709213709,
+      "geometry_loss": 0.028216062205289924,
+      "reg": 28.051497396412636,
+      "state": 0.035711531402174056,
+      "translation_mae_cm": 0.639105071001824,
+      "zstd": 0.590496838242155
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.418012691805191e-05,
+    "pass_number": 85,
+    "seconds": 61.63045149700065,
+    "training": {
+      "act": 0.3667446840142482,
+      "geometry_loss": 0.014275816853599443,
+      "reg": 1.7229460261337137,
+      "state": 0.018965311226574865,
+      "translation_mae_cm": 0.61358784284872,
+      "zstd": 0.9535453353688659
+    },
+    "training_rows": 17180,
+    "updates": 22865,
+    "validation": {
+      "act": 0.9596316041055736,
+      "geometry_loss": 0.02825755667034749,
+      "reg": 27.95747010007263,
+      "state": 0.03573312481233091,
+      "translation_mae_cm": 0.6381897664287367,
+      "zstd": 0.5922249707382741
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.296795912722014e-05,
+    "pass_number": 86,
+    "seconds": 61.68556133700076,
+    "training": {
+      "act": 0.3671354502127251,
+      "geometry_loss": 0.014385962565196407,
+      "reg": 1.725702561321858,
+      "state": 0.0189143014726976,
+      "translation_mae_cm": 0.6139702194991572,
+      "zstd": 0.953376913931095
+    },
+    "training_rows": 17180,
+    "updates": 23134,
+    "validation": {
+      "act": 0.9615100278398171,
+      "geometry_loss": 0.0286437482074548,
+      "reg": 28.249386009268445,
+      "state": 0.03576679355836132,
+      "translation_mae_cm": 0.6259454869090288,
+      "zstd": 0.593076160366823
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.1777839056661554e-05,
+    "pass_number": 87,
+    "seconds": 61.45672992300024,
+    "training": {
+      "act": 0.3667025450846924,
+      "geometry_loss": 0.014273113840637995,
+      "reg": 1.7233730789668624,
+      "state": 0.018868323063371623,
+      "translation_mae_cm": 0.6141244196815457,
+      "zstd": 0.953299081894516
+    },
+    "training_rows": 17180,
+    "updates": 23403,
+    "validation": {
+      "act": 0.9583339570595083,
+      "geometry_loss": 0.027715788762974033,
+      "reg": 28.121507219736017,
+      "state": 0.03564142469732528,
+      "translation_mae_cm": 0.6325080456012745,
+      "zstd": 0.5933952413142949
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.061073738537635e-05,
+    "pass_number": 88,
+    "seconds": 61.672596190999684,
+    "training": {
+      "act": 0.3594123424834228,
+      "geometry_loss": 0.01406802902728909,
+      "reg": 1.720160377733366,
+      "state": 0.018815422856939545,
+      "translation_mae_cm": 0.609253115023945,
+      "zstd": 0.9532732285914793
+    },
+    "training_rows": 17180,
+    "updates": 23672,
+    "validation": {
+      "act": 0.9697178054236062,
+      "geometry_loss": 0.028351696103743378,
+      "reg": 28.035409935188728,
+      "state": 0.03617118567330148,
+      "translation_mae_cm": 0.6367126203275759,
+      "zstd": 0.5955889791725437
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.946760601822809e-05,
+    "pass_number": 89,
+    "seconds": 61.54294202899928,
+    "training": {
+      "act": 0.36119772588554444,
+      "geometry_loss": 0.01394681431726055,
+      "reg": 1.711999524597239,
+      "state": 0.018685369000567408,
+      "translation_mae_cm": 0.6053248738416832,
+      "zstd": 0.9538845875626809
+    },
+    "training_rows": 17180,
+    "updates": 23941,
+    "validation": {
+      "act": 0.9887185781040061,
+      "geometry_loss": 0.027774977101042764,
+      "reg": 28.018809469305573,
+      "state": 0.036271696877167275,
+      "translation_mae_cm": 0.6345889887736436,
+      "zstd": 0.5916646191905462
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.8349377309556486e-05,
+    "pass_number": 90,
+    "seconds": 61.369763366999905,
+    "training": {
+      "act": 0.3569904447018198,
+      "geometry_loss": 0.01379304739632519,
+      "reg": 1.7148850970828908,
+      "state": 0.018545257484885117,
+      "translation_mae_cm": 0.6003265995814164,
+      "zstd": 0.9540393241070757
+    },
+    "training_rows": 17180,
+    "updates": 24210,
+    "validation": {
+      "act": 0.9841673905322655,
+      "geometry_loss": 0.028363303281791118,
+      "reg": 28.04546383833831,
+      "state": 0.03660258189318935,
+      "translation_mae_cm": 0.6310166705374294,
+      "zstd": 0.5922131359305631
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.725696330273575e-05,
+    "pass_number": 91,
+    "seconds": 61.748423443999854,
+    "training": {
+      "act": 0.35499693817254135,
+      "geometry_loss": 0.013700998471713733,
+      "reg": 1.7075099448524893,
+      "state": 0.018318026508524477,
+      "translation_mae_cm": 0.5989189159224836,
+      "zstd": 0.9548612082795574
+    },
+    "training_rows": 17180,
+    "updates": 24479,
+    "validation": {
+      "act": 0.9846147768589794,
+      "geometry_loss": 0.028582289881138704,
+      "reg": 28.265665639994626,
+      "state": 0.03646881845281173,
+      "translation_mae_cm": 0.6353319364012238,
+      "zstd": 0.5917651259681902
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.619125498629904e-05,
+    "pass_number": 92,
+    "seconds": 61.71522832000028,
+    "training": {
+      "act": 0.35499179099574774,
+      "geometry_loss": 0.013902248106506568,
+      "reg": 1.71156874738278,
+      "state": 0.01830755724496836,
+      "translation_mae_cm": 0.6073265308308241,
+      "zstd": 0.9536130801901412
+    },
+    "training_rows": 17180,
+    "updates": 24748,
+    "validation": {
+      "act": 0.9903299130719995,
+      "geometry_loss": 0.028270944472665396,
+      "reg": 28.242221083239162,
+      "state": 0.03663919050594397,
+      "translation_mae_cm": 0.6313830665683964,
+      "zstd": 0.5974455667248076
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.5153121567235335e-05,
+    "pass_number": 93,
+    "seconds": 61.61039617500046,
+    "training": {
+      "act": 0.35530053001066303,
+      "geometry_loss": 0.01341351078556497,
+      "reg": 1.7079661569995015,
+      "state": 0.018231351378268635,
+      "translation_mae_cm": 0.5940409067831717,
+      "zstd": 0.9544697758898885
+    },
+    "training_rows": 17180,
+    "updates": 25017,
+    "validation": {
+      "act": 0.9944802139777529,
+      "geometry_loss": 0.028434912807781224,
+      "reg": 27.974635917124825,
+      "state": 0.0364546544357693,
+      "translation_mae_cm": 0.642779959395426,
+      "zstd": 0.5935450260758671
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.414340976205183e-05,
+    "pass_number": 94,
+    "seconds": 61.56548601800023,
+    "training": {
+      "act": 0.3535991251746212,
+      "geometry_loss": 0.013453358505029617,
+      "reg": 1.7130506054208776,
+      "state": 0.018109591698167764,
+      "translation_mae_cm": 0.600946372233947,
+      "zstd": 0.9544034069297755
+    },
+    "training_rows": 17180,
+    "updates": 25286,
+    "validation": {
+      "act": 1.0008362297588167,
+      "geometry_loss": 0.02770309884415129,
+      "reg": 28.2120114372097,
+      "state": 0.036717880754848276,
+      "translation_mae_cm": 0.6269271711994956,
+      "zstd": 0.5953168213231689
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.3162943106179749e-05,
+    "pass_number": 95,
+    "seconds": 61.65948439699969,
+    "training": {
+      "act": 0.3556441180017691,
+      "geometry_loss": 0.01311587032550844,
+      "reg": 1.712510282141227,
+      "state": 0.018013723696797775,
+      "translation_mae_cm": 0.5962420427722898,
+      "zstd": 0.9540942824899942
+    },
+    "training_rows": 17180,
+    "updates": 25555,
+    "validation": {
+      "act": 1.0036953533972044,
+      "geometry_loss": 0.028732384490125,
+      "reg": 28.115765723226282,
+      "state": 0.03655106636413409,
+      "translation_mae_cm": 0.6248177126016052,
+      "zstd": 0.5935061304335714
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.2212521282287092e-05,
+    "pass_number": 96,
+    "seconds": 61.2749506199998,
+    "training": {
+      "act": 0.34783334888873474,
+      "geometry_loss": 0.013206719802703375,
+      "reg": 1.7078915476937788,
+      "state": 0.017864489347627334,
+      "translation_mae_cm": 0.5966383145213543,
+      "zstd": 0.9548310318981255
+    },
+    "training_rows": 17180,
+    "updates": 25824,
+    "validation": {
+      "act": 1.0006551467747786,
+      "geometry_loss": 0.027659863944680924,
+      "reg": 27.891341987557727,
+      "state": 0.036043481202902176,
+      "translation_mae_cm": 0.6230748073115164,
+      "zstd": 0.5936509680503593
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.1292919468045877e-05,
+    "pass_number": 97,
+    "seconds": 61.36501167999995,
+    "training": {
+      "act": 0.35056494531309507,
+      "geometry_loss": 0.013293504646011088,
+      "reg": 1.7147039110086018,
+      "state": 0.01803889073197306,
+      "translation_mae_cm": 0.5998287095804292,
+      "zstd": 0.9539902640027411
+    },
+    "training_rows": 17180,
+    "updates": 26093,
+    "validation": {
+      "act": 1.0014519260250083,
+      "geometry_loss": 0.028449424651529904,
+      "reg": 28.052133064878287,
+      "state": 0.03661840078431544,
+      "translation_mae_cm": 0.6306897023679998,
+      "zstd": 0.5927545133918728
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.0404887703886251e-05,
+    "pass_number": 98,
+    "seconds": 62.10783920599988,
+    "training": {
+      "act": 0.3502628596961429,
+      "geometry_loss": 0.013225066228807666,
+      "reg": 1.7183122805583186,
+      "state": 0.018029753977001337,
+      "translation_mae_cm": 0.5999230647218935,
+      "zstd": 0.9537737651809408
+    },
+    "training_rows": 17180,
+    "updates": 26362,
+    "validation": {
+      "act": 0.9993878723005499,
+      "geometry_loss": 0.028342677403351713,
+      "reg": 28.07216652368359,
+      "state": 0.03630983978849337,
+      "translation_mae_cm": 0.6334735141358506,
+      "zstd": 0.588729679503039
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.549150281252633e-06,
+    "pass_number": 99,
+    "seconds": 61.38627454099969,
+    "training": {
+      "act": 0.3502042619327172,
+      "geometry_loss": 0.013204254884797564,
+      "reg": 1.708386383234275,
+      "state": 0.017757424515291477,
+      "translation_mae_cm": 0.5979550893703633,
+      "zstd": 0.9538628014197034
+    },
+    "training_rows": 17180,
+    "updates": 26631,
+    "validation": {
+      "act": 1.0110292788790136,
+      "geometry_loss": 0.028097041272017297,
+      "reg": 28.23087261434568,
+      "state": 0.037524116266697036,
+      "translation_mae_cm": 0.633849724906588,
+      "zstd": 0.5980826087041433
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.7264051518613e-06,
+    "pass_number": 100,
+    "seconds": 61.44589303799967,
+    "training": {
+      "act": 0.34836087777117775,
+      "geometry_loss": 0.012919062394236796,
+      "reg": 1.701160777739235,
+      "state": 0.01768962796192022,
+      "translation_mae_cm": 0.5925024785491724,
+      "zstd": 0.9541645201593117
+    },
+    "training_rows": 17180,
+    "updates": 26900,
+    "validation": {
+      "act": 1.0136559272409844,
+      "geometry_loss": 0.02768609859982764,
+      "reg": 27.91929565116865,
+      "state": 0.037239069647764564,
+      "translation_mae_cm": 0.6212236607502425,
+      "zstd": 0.5941758348349829
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.937323358440935e-06,
+    "pass_number": 101,
+    "seconds": 62.030932120000216,
+    "training": {
+      "act": 0.34716352656639776,
+      "geometry_loss": 0.01281978123288979,
+      "reg": 1.705250878120329,
+      "state": 0.01754802480704293,
+      "translation_mae_cm": 0.585235307290196,
+      "zstd": 0.9546509509175426
+    },
+    "training_rows": 17180,
+    "updates": 27169,
+    "validation": {
+      "act": 1.0210226056787581,
+      "geometry_loss": 0.02770768814722335,
+      "reg": 28.003562485818712,
+      "state": 0.03725432510528043,
+      "translation_mae_cm": 0.6245917871526542,
+      "zstd": 0.5943712542974867
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.182548487420554e-06,
+    "pass_number": 102,
+    "seconds": 62.42232924900054,
+    "training": {
+      "act": 0.34702395791224744,
+      "geometry_loss": 0.012990574452839574,
+      "reg": 1.7102396855393167,
+      "state": 0.017555419049454513,
+      "translation_mae_cm": 0.5923936843559823,
+      "zstd": 0.9545552266074282
+    },
+    "training_rows": 17180,
+    "updates": 27438,
+    "validation": {
+      "act": 1.018018064955101,
+      "geometry_loss": 0.02802619815619497,
+      "reg": 28.159033206600807,
+      "state": 0.037325111720583705,
+      "translation_mae_cm": 0.6206815166903791,
+      "zstd": 0.5933550159045938
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 6.462696144011149e-06,
+    "pass_number": 103,
+    "seconds": 62.80010039900026,
+    "training": {
+      "act": 0.3466104413494381,
+      "geometry_loss": 0.012793614898783364,
+      "reg": 1.7140036906574325,
+      "state": 0.01753326854055988,
+      "translation_mae_cm": 0.5868641036249289,
+      "zstd": 0.9542992857476746
+    },
+    "training_rows": 17180,
+    "updates": 27707,
+    "validation": {
+      "act": 1.0187828913364976,
+      "geometry_loss": 0.027144535954252463,
+      "reg": 27.822640221319872,
+      "state": 0.036567409426516984,
+      "translation_mae_cm": 0.6183116862333988,
+      "zstd": 0.5900054963411666
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.778353450109286e-06,
+    "pass_number": 104,
+    "seconds": 62.398695760999544,
+    "training": {
+      "act": 0.34109503300697896,
+      "geometry_loss": 0.012556657878133416,
+      "reg": 1.7023591911140503,
+      "state": 0.01739751820965335,
+      "translation_mae_cm": 0.581998025874875,
+      "zstd": 0.954351053040852
+    },
+    "training_rows": 17180,
+    "updates": 27976,
+    "validation": {
+      "act": 1.0306842658405695,
+      "geometry_loss": 0.02770862683382284,
+      "reg": 27.989040359114732,
+      "state": 0.03703017782309604,
+      "translation_mae_cm": 0.6221036483323655,
+      "zstd": 0.5896232358958564
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.13007856543209e-06,
+    "pass_number": 105,
+    "seconds": 62.91064069599997,
+    "training": {
+      "act": 0.34300630036416235,
+      "geometry_loss": 0.012684674279566972,
+      "reg": 1.697583252864611,
+      "state": 0.01742119473015957,
+      "translation_mae_cm": 0.5866559332928364,
+      "zstd": 0.9547409339611689
+    },
+    "training_rows": 17180,
+    "updates": 28245,
+    "validation": {
+      "act": 1.0232101180830415,
+      "geometry_loss": 0.028347752503796154,
+      "reg": 27.855471052721583,
+      "state": 0.036746959892315856,
+      "translation_mae_cm": 0.6176622494851538,
+      "zstd": 0.5906830400703709
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 4.5184002322740785e-06,
+    "pass_number": 106,
+    "seconds": 62.76487696499953,
+    "training": {
+      "act": 0.3429946422368739,
+      "geometry_loss": 0.012605631313307322,
+      "reg": 1.7090381354197635,
+      "state": 0.01743633147021181,
+      "translation_mae_cm": 0.586811143874567,
+      "zstd": 0.9543918579782124
+    },
+    "training_rows": 17180,
+    "updates": 28514,
+    "validation": {
+      "act": 1.0236042310545277,
+      "geometry_loss": 0.027937107292218197,
+      "reg": 28.17114448460468,
+      "state": 0.03702594548769312,
+      "translation_mae_cm": 0.6179503325992401,
+      "zstd": 0.5939965835736389
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.9438173442575e-06,
+    "pass_number": 107,
+    "seconds": 62.80097035600011,
+    "training": {
+      "act": 0.3450469170862915,
+      "geometry_loss": 0.012720339802962242,
+      "reg": 1.7088787950930968,
+      "state": 0.017386245030619214,
+      "translation_mae_cm": 0.5872810184608654,
+      "zstd": 0.9544998693660474
+    },
+    "training_rows": 17180,
+    "updates": 28783,
+    "validation": {
+      "act": 1.0266214885581326,
+      "geometry_loss": 0.027393780234598625,
+      "reg": 27.91790820580137,
+      "state": 0.037102345470551204,
+      "translation_mae_cm": 0.6237339487549656,
+      "zstd": 0.5922841960857018
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.406798539427386e-06,
+    "pass_number": 108,
+    "seconds": 62.951278004000415,
+    "training": {
+      "act": 0.3441341898840992,
+      "geometry_loss": 0.012733172270988696,
+      "reg": 1.7165450033125693,
+      "state": 0.01730790495768415,
+      "translation_mae_cm": 0.5915574439485776,
+      "zstd": 0.9537140520126911
+    },
+    "training_rows": 17180,
+    "updates": 29052,
+    "validation": {
+      "act": 1.0308777247583132,
+      "geometry_loss": 0.02749900367611633,
+      "reg": 28.103985825975283,
+      "state": 0.03712988644498899,
+      "translation_mae_cm": 0.6197469224453244,
+      "zstd": 0.5915503543167288
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.9077818180237693e-06,
+    "pass_number": 109,
+    "seconds": 63.11047957399933,
+    "training": {
+      "act": 0.34432870645045677,
+      "geometry_loss": 0.012529374948324368,
+      "reg": 1.704700244430613,
+      "state": 0.017366516171619557,
+      "translation_mae_cm": 0.5872230425008657,
+      "zstd": 0.954648764405456
+    },
+    "training_rows": 17180,
+    "updates": 29321,
+    "validation": {
+      "act": 1.0335360153389412,
+      "geometry_loss": 0.02763308704340648,
+      "reg": 27.871321220658636,
+      "state": 0.03702141854547151,
+      "translation_mae_cm": 0.6189415056538473,
+      "zstd": 0.5911420221073481
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.4471741852423237e-06,
+    "pass_number": 110,
+    "seconds": 62.880137873999956,
+    "training": {
+      "act": 0.34276382765614527,
+      "geometry_loss": 0.012378730264094433,
+      "reg": 1.7052657784211067,
+      "state": 0.017232185143357243,
+      "translation_mae_cm": 0.5792201728981782,
+      "zstd": 0.9544150912858832
+    },
+    "training_rows": 17180,
+    "updates": 29590,
+    "validation": {
+      "act": 1.0338254762401884,
+      "geometry_loss": 0.02790125412590683,
+      "reg": 28.171765406093726,
+      "state": 0.037140725357861074,
+      "translation_mae_cm": 0.6239946798542366,
+      "zstd": 0.5920710092932325
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.0253513192751373e-06,
+    "pass_number": 111,
+    "seconds": 62.82793679600036,
+    "training": {
+      "act": 0.3387749406247811,
+      "geometry_loss": 0.01237879421202004,
+      "reg": 1.7035713539689745,
+      "state": 0.017142651916608406,
+      "translation_mae_cm": 0.5768790597202337,
+      "zstd": 0.9544434010635572
+    },
+    "training_rows": 17180,
+    "updates": 29859,
+    "validation": {
+      "act": 1.0345396915166416,
+      "geometry_loss": 0.02752126177734693,
+      "reg": 28.10044643254378,
+      "state": 0.03723555234067804,
+      "translation_mae_cm": 0.6207609105354561,
+      "zstd": 0.5931576813543576
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.6426572649021476e-06,
+    "pass_number": 112,
+    "seconds": 61.4473522570006,
+    "training": {
+      "act": 0.33885869415036735,
+      "geometry_loss": 0.01230544608619771,
+      "reg": 1.7091098281918082,
+      "state": 0.01713275921046387,
+      "translation_mae_cm": 0.5792612658251983,
+      "zstd": 0.9545996032715954
+    },
+    "training_rows": 17180,
+    "updates": 30128,
+    "validation": {
+      "act": 1.0373991059279388,
+      "geometry_loss": 0.027435295529884194,
+      "reg": 28.084730962523025,
+      "state": 0.0375759831220251,
+      "translation_mae_cm": 0.6181646704096729,
+      "zstd": 0.5965879999152077
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.2994041528833266e-06,
+    "pass_number": 113,
+    "seconds": 61.28101619999961,
+    "training": {
+      "act": 0.34167688955250386,
+      "geometry_loss": 0.012448521629973326,
+      "reg": 1.7017068001110978,
+      "state": 0.017090064646270695,
+      "translation_mae_cm": 0.5852213937255778,
+      "zstd": 0.9543564729973657
+    },
+    "training_rows": 17180,
+    "updates": 30397,
+    "validation": {
+      "act": 1.0365983792480955,
+      "geometry_loss": 0.027685246787167626,
+      "reg": 28.018504894838788,
+      "state": 0.037182628726565484,
+      "translation_mae_cm": 0.6200062449775415,
+      "zstd": 0.5928788224901317
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 9.958719453803278e-07,
+    "pass_number": 114,
+    "seconds": 61.290889077999964,
+    "training": {
+      "act": 0.3412852623340553,
+      "geometry_loss": 0.01220331606655723,
+      "reg": 1.6965247623856603,
+      "state": 0.017035143442963693,
+      "translation_mae_cm": 0.5767498222787943,
+      "zstd": 0.9547955715337094
+    },
+    "training_rows": 17180,
+    "updates": 30666,
+    "validation": {
+      "act": 1.0344539256736738,
+      "geometry_loss": 0.027990533519273195,
+      "reg": 27.97511292981124,
+      "state": 0.03711732912613482,
+      "translation_mae_cm": 0.6190154246968941,
+      "zstd": 0.5916642036552038
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 7.323082076153509e-07,
+    "pass_number": 115,
+    "seconds": 61.41030222599966,
+    "training": {
+      "act": 0.33676993813586875,
+      "geometry_loss": 0.01254424380292472,
+      "reg": 1.7074504383784372,
+      "state": 0.017159828148582763,
+      "translation_mae_cm": 0.5864408250737662,
+      "zstd": 0.9542395594650153
+    },
+    "training_rows": 17180,
+    "updates": 30935,
+    "validation": {
+      "act": 1.0375745344270606,
+      "geometry_loss": 0.02768959185884998,
+      "reg": 27.97532943777723,
+      "state": 0.037441250943241466,
+      "translation_mae_cm": 0.6168211317517219,
+      "zstd": 0.5958395758223697
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 5.089279059533658e-07,
+    "pass_number": 116,
+    "seconds": 61.49065944299946,
+    "training": {
+      "act": 0.34216359780886674,
+      "geometry_loss": 0.012251901842124664,
+      "reg": 1.7000192946410706,
+      "state": 0.016991868248692907,
+      "translation_mae_cm": 0.5793499443875203,
+      "zstd": 0.9547643137477746
+    },
+    "training_rows": 17180,
+    "updates": 31204,
+    "validation": {
+      "act": 1.0393393402490638,
+      "geometry_loss": 0.02778686374884124,
+      "reg": 28.1046305523918,
+      "state": 0.03762906406728173,
+      "translation_mae_cm": 0.6198503992823642,
+      "zstd": 0.5960590125895306
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 3.2591323257248893e-07,
+    "pass_number": 117,
+    "seconds": 61.37051067500033,
+    "training": {
+      "act": 0.3374881189069315,
+      "geometry_loss": 0.012038873091374759,
+      "reg": 1.6981863606933665,
+      "state": 0.01698605554813695,
+      "translation_mae_cm": 0.5742543298096263,
+      "zstd": 0.9549621829192769
+    },
+    "training_rows": 17180,
+    "updates": 31473,
+    "validation": {
+      "act": 1.0406490475821875,
+      "geometry_loss": 0.028167551002361235,
+      "reg": 27.971523481295158,
+      "state": 0.03685469551007677,
+      "translation_mae_cm": 0.6247941967532684,
+      "zstd": 0.5890825049616482
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 1.8341345686543332e-07,
+    "pass_number": 118,
+    "seconds": 61.44727626800068,
+    "training": {
+      "act": 0.34222161237657833,
+      "geometry_loss": 0.012446942300090134,
+      "reg": 1.7054893471448052,
+      "state": 0.017034731292283993,
+      "translation_mae_cm": 0.5841359689710304,
+      "zstd": 0.9546383698133706
+    },
+    "training_rows": 17180,
+    "updates": 31742,
+    "validation": {
+      "act": 1.038913864318222,
+      "geometry_loss": 0.027775779825577974,
+      "reg": 28.12670695971791,
+      "state": 0.03741337603683624,
+      "translation_mae_cm": 0.6186647955370655,
+      "zstd": 0.5938002589623315
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 8.15448036932176e-08,
+    "pass_number": 119,
+    "seconds": 61.32657822599958,
+    "training": {
+      "act": 0.3407497145036047,
+      "geometry_loss": 0.01216448097857316,
+      "reg": 1.7089156535229666,
+      "state": 0.01699411142639148,
+      "translation_mae_cm": 0.5797226608181166,
+      "zstd": 0.9545696467542815
+    },
+    "training_rows": 17180,
+    "updates": 32011,
+    "validation": {
+      "act": 1.0375707569860924,
+      "geometry_loss": 0.027790581121837087,
+      "reg": 28.004589462280272,
+      "state": 0.03699634954129645,
+      "translation_mae_cm": 0.6227014531001687,
+      "zstd": 0.5891407816176534
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2.0390358590538504e-08,
+    "pass_number": 120,
+    "seconds": 61.52048807600022,
+    "training": {
+      "act": 0.3401210642249537,
+      "geometry_loss": 0.01230174291909296,
+      "reg": 1.7009849697108597,
+      "state": 0.016961111586727418,
+      "translation_mae_cm": 0.5776190187725672,
+      "zstd": 0.9546401658907481
+    },
+    "training_rows": 17180,
+    "updates": 32280,
+    "validation": {
+      "act": 1.0371829743265835,
+      "geometry_loss": 0.027822308182071445,
+      "reg": 28.04055441854212,
+      "state": 0.03740507449980206,
+      "translation_mae_cm": 0.6171790917567349,
+      "zstd": 0.5952536959447188
+    },
+    "validation_rows": 4390
+  }
+]
