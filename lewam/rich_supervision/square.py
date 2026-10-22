@@ -31,7 +31,7 @@ def output_root(storage):
 
 
 def prepared_root(storage):
-    return Path(storage) / 'square' / RUN_ID
+    return Path(storage) / 'square' / RUN_ID / 'prepared_v2'
 
 
 def policy_name(arm):

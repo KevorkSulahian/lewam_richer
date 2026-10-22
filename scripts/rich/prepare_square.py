@@ -18,7 +18,7 @@ def main():
     from PIL import Image,ImageDraw
     from lewam.rich_supervision.square_runtime import SquareRuntime
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True);args=p.parse_args()
-    start=time.monotonic();storage=args.storage;out=output_root(storage)/'preparation';out.mkdir(parents=True,exist_ok=False)
+    start=time.monotonic();storage=args.storage;out=output_root(storage)/'preparation_v2';out.mkdir(parents=True,exist_ok=False)
     prepared=prepared_root(storage);prepared.mkdir(parents=True,exist_ok=False)
     source=storage/'datasets/square/ph/demo_v15.hdf5';assert file_sha256(source)==DATASET_SHA256
     atomic_json(out/'protocol.json',primary_protocol())
@@ -37,6 +37,8 @@ def main():
                 model_xml_sha256=hashlib.sha256(xml.encode()).hexdigest()))
             offset+=len(actions);all_actions.append(actions);all_states.append(states)
         split=grouped_split(inventory,DATASET_SHA256,seed=SPLIT_SEED)
+        original=storage/'square'/RUN_ID/'split.json'
+        assert split==json.loads(original.read_text()),'Engineering continuation must preserve the original split and RGB fingerprints'
         actions=np.concatenate(all_actions).astype(np.float32);states=np.concatenate(all_states)
         stats=train_action_statistics(actions,split)
         atomic_json(prepared/'split.json',split);atomic_json(prepared/'action_statistics.json',stats)
@@ -67,6 +69,9 @@ def main():
             atomic_json(out/'progress.json',dict(phase='rendering_train_validation',episode=key,completed_frames=len(label_ids),updated_at=utc_now()))
         # Recorded expert controls are TRAIN-only and run without mid-trajectory restoration.
         by_id={e['episode_id']:e for e in inventory}
+        # Keep the secondary EGL renderer alive for the entire comparison. Closing
+        # one renderer mid-continuation can invalidate another live GL context.
+        shadow=SquareRuntime(metadata,seed=81001)
         for key in split['partitions']['train'][:12]:
             episode=by_id[key];group=h['data'][key];recorded=np.asarray(group['states']);native_actions=np.asarray(group['actions'])
             runtime.reset(group.attrs['model_file'],recorded[0]);hits=[];live_checks=[]
@@ -74,13 +79,14 @@ def main():
                 image,success=runtime.step(action);hits.append(success)
                 if step in {0,len(native_actions)//2}:
                     # Restore in a separate simulator; do not disturb the live expert continuation.
-                    shadow=SquareRuntime(metadata,seed=81001);live=runtime.state()
+                    live=runtime.state()
                     restored=shadow.reset(group.attrs['model_file'],live,seed=81001)
-                    error=float(np.abs(image.astype(float)-restored).mean());live_checks.append(error);shadow.close()
+                    error=float(np.abs(image.astype(float)-restored).mean());live_checks.append(error)
+                    atomic_json(out/'live_restoration_checks.json',dict(episode_id=key,step=step,rgb_mae=error,threshold=5.))
             assert all(v<5. for v in live_checks),'Live/restored observations diverge materially'
             replays.append(dict(episode_id=key,success=any(hits),steps=len(hits),live_restored_rgb_mae=live_checks))
             atomic_json(out/'expert_replay.json',dict(status='running',records=replays))
-        runtime.close()
+        runtime.close();shadow.close()
         successes=sum(r['success'] for r in replays)
         quality_receipt=dict(status='passed' if successes>=10 else 'failed',source_env_version=metadata.get('env_version'),
             runtime={name:importlib.metadata.version(name) for name in ('robosuite','mujoco','robomimic','torch')},

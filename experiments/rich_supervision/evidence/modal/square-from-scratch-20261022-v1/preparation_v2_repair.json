@@ -1,0 +1,10 @@
+{
+  "diagnosis_sha256": "85790b7c47f3f13bf621dafd75a81aaed7b62e4c678ee7e8a62e22187630db52",
+  "new_prepared_path": "/square/square-from-scratch-20261022-v1/prepared_v2/",
+  "original_prepared_path": "/square/square-from-scratch-20261022-v1/",
+  "original_split_and_initial_rgb_must_match": true,
+  "reason": "Six persistent-shadow checks reconstruct live RGB within0.69/255 and inverse-Euler RGB exactly. First preparation created/closed an extra EGL renderer during an ongoing live continuation. Keep a single shadow renderer alive across all expert replays; original thresholds remain unchanged. Renderer lifecycle is the inferred source of the original large RGB mismatch.",
+  "recorded_at": "2026-10-22T10:41:25.650645+00:00",
+  "scored_fits_or_rollouts_retried": false,
+  "status": "pre_fit_engineering_continuation"
+}

@@ -93,3 +93,18 @@ checkpoint hashes; keep datasets/checkpoints/full streams/videos out of Git.
 Commit/push executable milestones before launch. Completion automation submits no
 extra ML work, builds/validates reports and players, archives/readbacks artifacts,
 stops only exact Square apps, commits/pushes and records a verified GitHub receipt.
+
+## Preserved preparation continuation
+
+The first container failed before stage entry on a missing shared-module mount.
+The fixed preparation rendered22,320 TRAIN/validation frames but stopped before
+fitting on a live/restored RGB gate. A separate unscored two-episode/six-state
+diagnosis measured forward-restoration error0.17–0.69/255 and pixel-exact inverse-
+Euler reconstruction at unchanged packed states. Keep one persistent shadow EGL
+renderer alive during all twelve expert controls; the first preparation repeatedly
+created/closed that renderer during live continuations. Renderer lifecycle is the
+inferred source of the original large discrepancy. V2 writes a separate
+`/square/<run>/prepared_v2/` cache, retains all failed artifacts and must reproduce
+the original split and initial RGB fingerprints exactly. All original source,
+RGB<5/255 and10/12 expert-success gates remain unchanged; no fit or scored rollout
+was retried. Extra unscored setup remains inside the total resource-proxy bound.
