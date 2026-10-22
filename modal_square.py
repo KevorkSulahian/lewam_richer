@@ -14,6 +14,7 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now,ve
 from lewam.rich_supervision.remote_runtime import run_logged
 
 app=modal.App('lewam-square-specialist')
+image=image.add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py')
 image=image.add_local_file(ROOT/'experiments/rich_supervision/SQUARE_RUN.md',str(REMOTE/'experiments/rich_supervision/SQUARE_RUN.md'))
 image=image.add_local_dir(ROOT/'tests/rich_supervision',str(REMOTE/'tests/rich_supervision'))
 
@@ -42,8 +43,8 @@ def prepare():return execute('preparation','scripts/rich/prepare_square.py',[],5
 
 @app.local_entrypoint()
 def main(phase:str='prepare'):
-    if phase!='prepare':raise ValueError('Only the committed preparation milestone is executable')
-    ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID;snapshot=ev/'prepare_source';snapshot.mkdir(parents=True,exist_ok=False)
+    if phase not in ('prepare','prepare_fixed'):raise ValueError('Only the committed preparation milestone is executable')
+    ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID;snapshot=ev/f'{phase}_source';snapshot.mkdir(parents=True,exist_ok=False)
     paths=[Path(__file__),ROOT/'modal_lewam.py',ROOT/'experiments/rich_supervision/SQUARE_RUN.md',
            *sorted((ROOT/'scripts/rich').glob('*square*')),*sorted((ROOT/'lewam/rich_supervision').glob('square*')),
            ROOT/'tests/rich_supervision/test_square.py']
@@ -53,4 +54,4 @@ def main(phase:str='prepare'):
         files[str(path.relative_to(ROOT))]=file_sha256(path)
     atomic_json(snapshot/'source_manifest.json',dict(files=files,git_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True,cwd=ROOT).strip()))
     call=prepare.spawn();receipt=dict(created_at=utc_now(),phase=phase,app_id=app.app_id,call_id=call.object_id)
-    atomic_json(ev/'call_prepare.json',receipt);print(json.dumps(receipt),flush=True)
+    atomic_json(ev/f'call_{phase}.json',receipt);print(json.dumps(receipt),flush=True)
