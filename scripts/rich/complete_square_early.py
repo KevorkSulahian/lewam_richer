@@ -111,10 +111,13 @@ def report():
     gif=EXP/'figures/square_early_first_validation.gif'
     inference_gif(VIEWER/rows[0]['attempts'][0]['video'],VIEWER/rows[0]['attempts'][1]['video'],gif,'Vanilla pass30 - new','Vanilla pass120 - reused')
     table='\n'.join(f"| {key} | {v['early']}/30 | {v['final']}/30 | {v['paired']['gained']} | {v['paired']['lost']} | {v['paired']['net']:+d} |" for key,v in d['comparisons'].items())
+    conclusion=('Stopping at pass30 reduced task completion in all four matched comparisons. The lower offline validation action loss did not identify the better controller. This refines the original diagnosis: late offline-loss overfitting is visible, but it does not establish that task-completion performance deteriorated. Pass120 controls the task better than pass30 here; retain it as the reference. Future checkpoint selection should include declared validation task rollouts, with an independent final evaluation reserved for confirmation.'
+                if all(d['comparisons'][key]['paired']['net']<0 for key in keys) else
+                'The paired comparisons above determine whether stopping earlier helps each arm/noise setting. Lower offline validation loss alone is insufficient to choose a controller; no TEST claim or automatic checkpoint promotion follows.')
     losses='\n'.join(f"| {arm} | {read(OLD/'fits'/arm/'history.json')[29]['validation']['act']:.3f} | {read(OLD/'fits'/arm/'history.json')[119]['validation']['act']:.3f} |" for arm in ('vanilla','location'))
     report_path=EXP/'SQUARE_EARLY_REPORT.md'
     report_path.write_text('# Square: stopping before late offline overfitting\n\nAll120 declared new pass30 validation recordings completed;120 pass120 reference recordings are reused. No training or TEST rerun occurred.\n\n'
-        '![Task completion](figures/square_early_success.png)\n\n| Arm/noise | Pass30, new | Pass120, reused | Gained | Lost | Net |\n|---|---:|---:|---:|---:|---:|\n'+table+'\n\n'
+        '**Finding:** '+conclusion+'\n\n![Task completion](figures/square_early_success.png)\n\n| Arm/noise | Pass30, new | Pass120, reused | Gained | Lost | Net |\n|---|---:|---:|---:|---:|---:|\n'+table+'\n\n'
         '| Offline validation action loss, lower is better | Pass30 | Pass120 |\n|---|---:|---:|\n'+losses+'\n\n'
         'The audit strictly reloaded both retained pass30 models and reproduced all4,390 native validation decision points to1e-5 tolerance. Both weights already received30 complete TRAIN passes /8,070 updates; no optimizer ran in this continuation. Pass30 is the earliest retained snapshot; exact pass21/28 minimum checkpoints are unavailable. Those lower offline losses alone do not prove better closed-loop control; the table reports the actual task result.\n\n'
         '[Watch all matched validation inference](http://127.0.0.1:4189/)\n\n![First fixed validation case](figures/square_early_first_validation.gif)\n\n'

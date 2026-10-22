@@ -1,0 +1,35 @@
+{
+  "expected_worker_modified_files": [
+    "/home/hero/lewam_richer/lewam/AGENTS.md",
+    "/home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_EARLY_STATUS.md"
+  ],
+  "failure": {
+    "error": "CalledProcessError: Command '['/home/hero/RLM_test/.venv/bin/python', '-m', 'modal', 'app', 'stop', 'ap-mjTNgQ6BPkdji6eqMwLvrv', '--yes']' returned non-zero exit status 1.",
+    "phase": "failed",
+    "updated_at": "2026-10-22T20:59:42.141035+00:00"
+  },
+  "log_location": "/home/hero/lewam_richer/artifacts/square_early/automation.log",
+  "log_sha256": "89699151b55608a44ec61e2af6ed22eaf0ef0657450fee17d1f06cc10a2380e8",
+  "original_guard": {
+    "files": {
+      "/home/hero/lewam_richer/lewam/AGENTS.md": "131bb77cc4dd3d667f2660cfe6df6fcd03b57c6a9547e7f6165780652944d8ab",
+      "/home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_EARLY_RUN.md": "c687ee18f070bd97e0decfb444b9c548daf317a5e815d7f5d7b367ddbdee2489",
+      "/home/hero/lewam_richer/lewam/experiments/rich_supervision/SQUARE_EARLY_STATUS.md": "451d6744f9c317171502bc9970caeaaecdaa3bf3d2d6a68539b35205e522c433",
+      "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square_early.py": "f0f3bd8e4691df3754b6fd1e85e04611f948f5cff30c43569d87ad7467d28ae0",
+      "/home/hero/lewam_richer/lewam/modal_square_early.py": "9dbbde98157d462a4d2b6d6db983603f4389d5cea011a2e728196441e881a873",
+      "/home/hero/lewam_richer/lewam/scripts/rich/audit_square_early.py": "e40afca23dd1343fd17b9111b67676850fa84b5608d65a7ef2746be16c9bafb4",
+      "/home/hero/lewam_richer/lewam/scripts/rich/complete_square_early.py": "1c919b3f69a3a225be3588cfae864ee9482e0a1d5d8e6d7658567ceaadbf75fa",
+      "/home/hero/lewam_richer/lewam/scripts/rich/evaluate_square_early.py": "97b2b36dc0e380fa84eea285859268eceef6224b904574b925624e8be363aba2",
+      "/home/hero/lewam_richer/lewam/scripts/rich/finish_square_early.py": "042a249c28cbab353f2787862331a3839360967c29a1602444d0fb34b675cac3"
+    },
+    "git_head": "317267fda6866e569f8b1b91a7faa5d3cc9d9295"
+  },
+  "original_start": {
+    "created_at": "2026-10-22T20:36:58.254937+00:00",
+    "git_head": "317267fda6866e569f8b1b91a7faa5d3cc9d9295",
+    "pid": 131400
+  },
+  "recorded_at": "2026-10-22T21:12:31.664143+00:00",
+  "repair": "Query exact app lifecycle before stop; treat already-stopped as successful only after lifecycle/container verification. Continue local archival/publication only; no ML is resubmitted.",
+  "status": "preserved_local_finalization_failure"
+}

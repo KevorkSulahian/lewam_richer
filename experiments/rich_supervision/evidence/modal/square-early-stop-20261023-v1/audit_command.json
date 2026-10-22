@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/audit_square_early.py",
+    "--storage",
+    "/vol/lewam"
+  ],
+  "elapsed_seconds": 40.840231568,
+  "log": "/vol/lewam/results/rich_supervision/modal/square-early-stop-20261023-v1/audit.log",
+  "output_tail": "20:34:19 | INFO  | __init__.py | generated new fontManager\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n{\"status\": \"passed\", \"losses\": {\"vanilla\": {\"act\": 0.7526525748346281, \"state\": 0.03274955169758113, \"reg\": 27.679509425760674, \"zstd\": 0.6084737880490635}, \"location\": {\"act\": 0.7428442001885868, \"state\": 0.029133620698658373, \"reg\": 28.332727579103786, \"zstd\": 0.571366373240812}}}\n",
+  "returncode": 0,
+  "started_at": "2026-10-22T20:34:13.543962+00:00",
+  "status": "passed"
+}

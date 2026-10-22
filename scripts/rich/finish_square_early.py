@@ -62,8 +62,12 @@ def main():
         atomic_json(EV/'report_build.json',dict(status='gated',figures={},report_sha256=file_sha256(EXP/'SQUARE_EARLY_REPORT.md')))
     (EXP/'SQUARE_EARLY_STATUS.md').write_text('# Square early-endpoint validation\n\nStatus: '+outcome+'.\n\nSee [visual report](SQUARE_EARLY_REPORT.md). No further ML calls are queued. No new fit, TEST rerun or checkpoint promotion.\n')
     p=ROOT/'AGENTS.md';s=p.read_text();anchor='# Project collaboration preferences\n';p.write_text(s.replace(anchor,anchor+f'\n- Early-endpoint trial `{RUN_ID}`: {outcome}. Read `SQUARE_EARLY_REPORT.md` and status. No more ML calls queued; never duplicate completed or scored stages. Original pass120 study is unchanged; no new fit, additional seeds, TEST rerun or RLM changes.\n',1))
+    finalize(v,passed,outcome)
+
+
+def finalize(v,passed,outcome):
     state('new_app_shutdown')
-    app_id=read(EV/'call_study.json')['app_id'];run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+    app_id=read(EV/'call_study.json')['app_id']
     query='''import asyncio,sys
 from modal.client import _Client
 from modal_proto import api_pb2
@@ -74,6 +78,9 @@ async def main():
 asyncio.run(main())
 '''
     lifecycle_state=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
+    if lifecycle_state!='APP_STATE_STOPPED':
+        run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+        lifecycle_state=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
     own=[r for r in containers if r['app_id']==app_id];assert lifecycle_state=='APP_STATE_STOPPED' and not own
     atomic_json(EV/'shutdown.json',dict(status='passed',app_id=app_id,state=lifecycle_state,active_project_containers=own,scope='Exact new Square early app only; other projects untouched'))
@@ -98,7 +105,7 @@ asyncio.run(main())
     with v.batch_upload(force=True) as batch:batch.put_file(EV/'artifact_verification.json',archive+'/artifact_verification.json')
     assert b''.join(v.read_file(archive+'/artifact_verification.json'))==(EV/'artifact_verification.json').read_bytes()
     assert not git('diff','--cached','--name-only'),'Preserve unrelated staged work'
-    run('git','add','AGENTS.md','experiments/rich_supervision/SQUARE_EARLY_STATUS.md','experiments/rich_supervision/SQUARE_EARLY_REPORT.md',str(EV.relative_to(ROOT)),
+    run('git','add','scripts/rich/finish_square_early.py','scripts/rich/complete_square_early.py','AGENTS.md','experiments/rich_supervision/SQUARE_EARLY_STATUS.md','experiments/rich_supervision/SQUARE_EARLY_REPORT.md',str(EV.relative_to(ROOT)),
         *['experiments/rich_supervision/figures/'+name for name in build['figures']])
     run('git','diff','--cached','--check');run('git','commit','-m','Complete Square early-endpoint validation with matched inference and shutdown')
     run('git','push','origin','HEAD:main');commit=git('rev-parse','HEAD');assert git('ls-remote','origin','refs/heads/main').split()[0]==commit
@@ -108,6 +115,25 @@ asyncio.run(main())
     assert b''.join(v.read_file(archive+'/completion.json'))==(ART/'completion.json').read_bytes()
     state(outcome,**receipt)
 
+def finalize_only():
+    import modal
+    import os
+    previous=read(ART/'automation_status.json');started=read(ART/'automation_started.json')
+    assert previous['phase']=='failed' and previous['error'].startswith('CalledProcessError:')
+    assert 'modal' in previous['error'] and 'stop' in previous['error']
+    try:os.kill(started['pid'],0)
+    except ProcessLookupError:pass
+    else:raise RuntimeError('Completion worker is still alive')
+    assert read(EV/'finalizer_already_stopped_failure.json')['status']=='preserved_local_finalization_failure'
+    assert read(EV/'controller_summary.json')['status']=='passed'
+    assert read(EV/'comparison.json')['status']=='passed' and read(EV/'report_build.json')['status']=='passed'
+    assert read(EV/'browser_validation.json')['status']=='passed'
+    atomic_json(ART/'finalization_continuation.json',dict(started_at=utc_now(),pid=os.getpid(),previous_failure=previous,no_ml_submitted=True))
+    finalize(modal.Volume.from_name('lewam-rich-supervision-storage'),True,'complete_validation_only')
+
 if __name__=='__main__':
-    try:main()
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--finalize-only',action='store_true')
+    args=parser.parse_args()
+    try:finalize_only() if args.finalize_only else main()
     except Exception as exc:state('failed',error=f'{type(exc).__name__}: {exc}');raise
