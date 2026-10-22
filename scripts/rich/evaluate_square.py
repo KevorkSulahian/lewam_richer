@@ -17,9 +17,7 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
 def main():
     import h5py,torch
     from lewam.models.lewam import build_model
-    from lewam.eval.policy import LeWAMPolicy
-    from lewam.train.utils import _IMG_MEAN,_IMG_STD
-    from lewam.rich_supervision.coverage import episode_action_noise
+    from lewam.rich_supervision.square_policy import make_policy,policy_pixels
     from lewam.rich_supervision.square_runtime import SquareRuntime
     from lewam.rich_supervision.replay import array_sha256
     from scripts.rich.diagnose_replay import controller_values,HIDDEN
@@ -45,16 +43,7 @@ def main():
     config=json.loads((checkpoint/'lewam_config.json').read_text());assert config['goal_type']=='none'
     model=build_model(config).cuda().eval();model.load_state_dict(torch.load(checkpoint/'lewam_best.pt',map_location='cuda',weights_only=True),strict=True)
     noise=[]
-    class Policy(LeWAMPolicy):
-        def _prepare_info(self,info):return info # Pixels are explicitly normalized below, exactly as native training/evaluation.
-        def _propose(self,info,replan,history,pad):
-            assert replan==[0]
-            draw,seeds=episode_action_noise(self.model,[self.episode_id],a.flow_seed,[self.replans],self.device)
-            result=self.model.predict_actions(history,pad,action_noise=draw)
-            noise.append(dict(episode_id=self.episode_id,replan=self.replans,seed=seeds[0],noise_sha256=array_sha256(draw.cpu().numpy()),proposal_sha256=array_sha256(result.cpu().numpy())))
-            self.replans+=1
-            return result[:,:5]
-    policy=Policy(model,config,5,7,num_exec_actions=5)
+    policy=make_policy(model,config,a.flow_seed,noise)
     dummy=SimpleNamespace(num_envs=1,action_space=SimpleNamespace(shape=(1,7)))
     rows=[];tick=time.monotonic();videos={};inventory={r['episode_id']:r for r in split['episodes']}
     with h5py.File(a.storage/'datasets/square/ph/demo_v15.hdf5','r') as source:
@@ -66,7 +55,7 @@ def main():
             assert array_hash(image)==episode['initial_rgb_sha256'],'Held-out initialization RGB differs from frozen source fingerprint'
             initial=dict(state=array_sha256(runtime.state()),rgb=array_hash(image),controller={k:array_sha256(v) for k,v in controller_values(runtime).items()},
                          hidden={k:array_sha256(np.asarray(getattr(runtime.env.env.sim.data,k))) for k in HIDDEN if hasattr(runtime.env.env.sim.data,k)},
-                         source_state_sha256=episode['initial_state_sha256'],source_xml_sha256=episode['model_xml_sha256'],constructor_seed=constructor_seed)
+                         source_state_sha256=episode['initial_state_sha256'],source_xml_sha256=episode['model_xml_sha256'],constructor_seed=81000,reset_seed=constructor_seed)
             policy.set_env(dummy);policy.episode_id=key;policy.replans=0
             filename=f'{key}.mp4';video=out/filename
             writer=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','224x224','-r','20','-i','pipe:0',
@@ -74,8 +63,7 @@ def main():
             actions=[];raw_actions=[];states=[];post=[];flags=[];inputs=[];writer.stdin.write(image.tobytes())
             try:
                 for step in range(400):
-                    pixels=torch.from_numpy(image.copy()).permute(2,0,1).unsqueeze(0).float()/255
-                    pixels=(pixels-_IMG_MEAN)/_IMG_STD
+                    pixels=policy_pixels(image)
                     action=np.asarray(policy.get_action(dict(pixels=pixels,terminated=np.zeros(1,bool))))[0]
                     assert np.isfinite(action).all();raw_actions.append(action.copy());action=np.clip(action,-1,1)
                     states.append(runtime.state());inputs.append(array_hash(image));actions.append(action)
@@ -95,7 +83,7 @@ def main():
         successes=sum(r['success'] for r in rows),episode_successes=[r['success'] for r in rows],records=rows,videos=videos,
         checkpoint_sha256=expected,config_sha256=file_sha256(checkpoint/'lewam_config.json'),split_sha256=split['sha256'],
         noise_sha256=file_sha256(out/'noise_trace.json'),test_evaluated=a.partition=='test',seconds=time.monotonic()-tick,
-        source_sha256={str(p.relative_to(ROOT)):file_sha256(p) for p in [Path(__file__),ROOT/'lewam/eval/policy.py',ROOT/'lewam/rich_supervision/square_runtime.py']})
+        source_sha256={str(p.relative_to(ROOT)):file_sha256(p) for p in [Path(__file__),ROOT/'lewam/eval/policy.py',ROOT/'lewam/rich_supervision/square_policy.py',ROOT/'lewam/rich_supervision/square_runtime.py']})
     atomic_json(out/'outcome.json',result);print(json.dumps(dict(status='passed',successes=result['successes'],episodes=len(rows))),flush=True)
 
 

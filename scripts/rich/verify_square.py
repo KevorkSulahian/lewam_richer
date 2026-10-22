@@ -13,6 +13,7 @@ from lewam.rich_supervision.splits import validate_split,train_action_statistics
 
 def main():
     import h5py,torch
+    torch.set_num_threads(4);torch.set_num_interop_threads(2)
     from lewam.models.lewam import build_model
     from lewam.rich_supervision.reproducibility import rng_scope,state_hash
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True);a=p.parse_args()

@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-22T11:02:49.548Z",
+  "url": "http://127.0.0.1:4189/",
+  "binding": {
+    "sourceMatches": true,
+    "findingMatches": true,
+    "scores": [
+      "2/2",
+      "1/2",
+      "2/2",
+      "2/2"
+    ],
+    "expected": [
+      "2/2",
+      "1/2",
+      "2/2",
+      "2/2"
+    ]
+  },
+  "methods": [
+    {
+      "label": "Archived recording fixture 0",
+      "width": 224,
+      "source": "agent/frozen_n70007/env_0.mp4",
+      "expected": "agent/frozen_n70007/env_0.mp4"
+    },
+    {
+      "label": "Archived recording fixture 1",
+      "width": 224,
+      "source": "agent/previous_combined_s7_n70007/env_0.mp4",
+      "expected": "agent/previous_combined_s7_n70007/env_0.mp4"
+    },
+    {
+      "label": "Archived recording fixture 2",
+      "width": 224,
+      "source": "agent/frozen_n170007/env_0.mp4",
+      "expected": "agent/frozen_n170007/env_0.mp4"
+    },
+    {
+      "label": "Archived recording fixture 3",
+      "width": 224,
+      "source": "agent/previous_combined_s7_n170007/env_0.mp4",
+      "expected": "agent/previous_combined_s7_n170007/env_0.mp4"
+    }
+  ],
+  "episodes": [
+    "episode_00000 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison.",
+    "episode_00002 \u00b7 same validation starting state. Different noise seeds selected; choose the same seed for a matched comparison."
+  ],
+  "playback": [
+    3.42006,
+    3.4186
+  ],
+  "seeking": [
+    2,
+    2
+  ],
+  "rates": [
+    2,
+    2
+  ],
+  "range": {
+    "status": 206,
+    "bytes": 100
+  },
+  "desktop": [
+    {
+      "mean": 162.06315104166666,
+      "range": 235
+    },
+    {
+      "mean": 161.67252604166666,
+      "range": 236
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true
+  },
+  "mobileFrames": [
+    {
+      "mean": 161.25325520833334,
+      "range": 235
+    },
+    {
+      "mean": 160.826171875,
+      "range": 236
+    }
+  ],
+  "uncaught_exceptions": 0,
+  "scope": "UI/playback fixture using eight archived Tool Hang clips; no Square science result.",
+  "real_square_browser_validation": "pending after the planned fits and320 rollouts"
+}

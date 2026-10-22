@@ -71,5 +71,5 @@ def primary_protocol():
                 selection='fixed pass120 endpoint; pass30/60/90 are learning diagnostics, never rollout-selected',
                 test_access='Square-only final inference after both fits and independent weight/data checks pass',
                 resource_proxy_bound_usd_not_invoice=80,
-                limits_seconds=dict(preparation=5400, preflight=900, fit_each=28800,
+                limits_seconds=dict(preparation=5400, preflight=900, policy_smoke=300, fit_each=28800,
                                     evaluation_each=1800, cpu_verification=600, controller=86400))

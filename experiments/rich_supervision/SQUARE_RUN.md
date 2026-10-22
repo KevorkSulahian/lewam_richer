@@ -108,3 +108,17 @@ inferred source of the original large discrepancy. V2 writes a separate
 the original split and initial RGB fingerprints exactly. All original source,
 RGB<5/255 and10/12 expert-success gates remain unchanged; no fit or scored rollout
 was retried. Extra unscored setup remains inside the total resource-proxy bound.
+
+## Final pre-fit implementation lock
+
+A separate discarded32-step native-policy adapter check on two TRAIN starts runs
+before the primary fits, bounded to300s and counted in the same total reservation.
+Both native and head gradients are clipped separately at1, so the diagnostic head
+cannot change vanilla’s clipping factor; real-data preflight verifies the actual
+vanilla optimizer update byte for byte. If a final batch has one sample, undefined
+unbiased latent-std logging uses population std0; native objectives are unchanged.
+Primary inference goes through the original LeWAMPolicy with only explicit native
+pixel normalization and isolated episode noise. The geometry head is never loaded.
+All320 scored rollouts remain fixed; no additional full fit or training seed is
+queued. Preflight projected10,198 seconds per fit with30% timing margin and a
+conservative total resource proxy$36.854, not an invoice, inside the<$80 bound.

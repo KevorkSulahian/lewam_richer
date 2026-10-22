@@ -67,6 +67,7 @@ def preflight():
               timeout=29000,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
 def gpu_stage(label):
     parts=label.split('_')
+    if label=='policy_smoke':return execute(label,'scripts/rich/smoke_square_policy.py',[],300)
     if parts[0]=='fit' and len(parts)==2 and parts[1] in ('vanilla','location'):
         return execute(label,'scripts/rich/train_square.py',['--arm',parts[1]],28800)
     if parts[0]=='eval' and len(parts)==4 and parts[1] in ('vanilla','location') and parts[2] in ('validation','test') and parts[3] in ('70007','170007'):
@@ -87,13 +88,14 @@ def controller():
     pre=json.loads((root/'preflight/summary.json').read_text());assert pre['status']=='passed'
     assert pre['projected_full120_pass_seconds_per_fit']<28800 and pre['projected_pair_total_resource_proxy_usd_not_invoice']<80
     with (root/'started_controller.json').open('x') as f:json.dump(dict(created_at=utc_now(),protocol=primary_protocol()),f)
-    stages=[('fit_vanilla',28800),('fit_location',28800),('weights',600)]
+    stages=[('policy_smoke',300),('fit_vanilla',28800),('fit_location',28800),('weights',600)]
     stages += [(f'eval_{arm}_{partition}_{noise}',1800) for partition in ('validation','test') for noise in (70007,170007) for arm in ('vanilla','location')]
     calls=[];status='running';volume.commit()
     for label,limit in stages:
         remaining=deadline-time.monotonic()
         spent=sum(json.loads(p.read_text())['resource_proxy_usd_not_invoice'] for p in root.glob('compute_*.json'))
-        if remaining<limit+180 or spent>78:status='reservation_bound';break
+        rate=(4*.0000131+16*.00000222) if label=='weights' else .00085992
+        if remaining<limit+180 or spent+limit*rate>79:status='reservation_bound';break
         call=weights.spawn() if label=='weights' else gpu_stage.spawn(label)
         calls.append(dict(label=label,call_id=call.object_id,created_at=utc_now()))
         atomic_json(root/'controller_calls.json',calls);volume.commit()
