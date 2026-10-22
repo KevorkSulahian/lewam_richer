@@ -113,8 +113,83 @@ def controller():
     volume.commit()
     return dict(status=status, error=error)
 
+def resume_local():
+    """Retain completed CPU preparation and supervise the one GPU call locally."""
+    import asyncio
+    from datetime import datetime
+    from modal.client import _Client
+    from modal_proto import api_pb2
+    ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    artifact=ROOT.parent/'artifacts/teacher'
+    prefix=f'/results/rich_supervision/modal/{RUN_ID}'
+    original=json.loads((ev/'call_study.json').read_text())
+    def read_remote(name):return json.loads(b''.join(volume.read_file(prefix+'/'+name)))
+    def exists_remote(name):
+        try:read_remote(name);return True
+        except FileNotFoundError:return False
+    def write_remote(name,value):
+        path=artifact/'supervisor_receipts'/name;atomic_json(path,value)
+        with volume.batch_upload(force=True) as batch:batch.put_file(path,prefix+'/'+name)
+    assert read_remote('stage_prepare.json')['status']=='passed'
+    assert read_remote('prepared.json')['status']=='passed'
+    calls=read_remote('calls.json');assert len(calls)==1 and calls[0]['stage']=='prepare'
+    assert modal.FunctionCall.from_id(calls[0]['call_id']).get(timeout=1)['status']=='passed'
+    assert not exists_remote('started_smoke.json') and not exists_remote('controller_summary.json')
+    # The old CPU controller is still only waiting. Stop it before taking
+    # ownership so two supervisors can never submit the same image smoke.
+    modal.FunctionCall.from_id(original['call_id']).cancel(terminate_containers=True)
+    async def lifecycle():
+        client=await _Client.from_env()
+        response=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=original['app_id']))
+        return api_pb2.AppState.Name(response.lifecycle.app_state)
+    if asyncio.run(lifecycle())!='APP_STATE_STOPPED':
+        subprocess.run([sys.executable,'-m','modal','app','stop',original['app_id'],'--yes'],check=True)
+    assert asyncio.run(lifecycle())=='APP_STATE_STOPPED'
+    assert not exists_remote('started_smoke.json')
+    source=ev/'resume_source/source';source.mkdir(parents=True,exist_ok=False)
+    paths=[Path(__file__),ROOT/'scripts/rich/teacher_feasibility.py',ROOT/'lewam/rich_supervision/teacher_feasibility.py',
+           ROOT/'lewam/rich_supervision/teacher_cache.py',ROOT/'experiments/rich_supervision/TEACHER_FEASIBILITY_RUN.md']
+    original_manifest=json.loads((ev/'launch_source/manifest.json').read_text())['files']
+    for path in paths:
+        name=str(path.relative_to(ROOT))
+        if path!=Path(__file__):assert file_sha256(path)==original_manifest[name]
+        target=source/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(path,target)
+    atomic_json(ev/'resume_source/manifest.json',dict(git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
+        files={str(p.relative_to(ROOT)):file_sha256(p) for p in paths}))
+    receipt=dict(created_at=utc_now(),app_id=app.app_id,local_supervisor_pid=__import__('os').getpid(),
+        original_app_id=original['app_id'],original_controller_cancelled=True,completed_cpu_preparation_retained=True,
+        reason='Avoid waiting CPU-controller preemption after observed Square controller preemption; no ML retry',gpu_smokes_submitted=0)
+    atomic_json(ev/'call_resume.json',receipt);write_remote('controller_resume.json',receipt)
+    deadline=datetime.fromisoformat(original['created_at']).timestamp()+39000
+    tick=time.monotonic();status='failed';error=None
+    try:
+        while True:
+            assert time.time()<deadline-2000, 'Bounded prerequisite wait expired'
+            try:score=json.loads(b''.join(volume.read_file(f'/results/rich_supervision/modal/{SCORE_RUN_ID}/controller_summary.json')))
+            except FileNotFoundError:
+                progress=dict(phase='waiting_for_square_scoring_gpu_to_finish',updated_at=utc_now(),local_supervisor=True)
+                atomic_json(artifact/'supervisor_status.json',progress);time.sleep(30);continue
+            assert score['status']=='passed', 'Square scoring prerequisite failed'
+            break
+        assert not exists_remote('started_smoke.json')
+        call=smoke.spawn();calls.append(dict(stage='smoke',call_id=call.object_id));write_remote('calls.json',calls)
+        atomic_json(artifact/'supervisor_status.json',dict(phase='image_smoke_running',call_id=call.object_id,updated_at=utc_now()))
+        try:result=call.get(timeout=1860)
+        except Exception:
+            call.cancel(terminate_containers=True);raise
+        assert result['status']=='passed',result
+        status='technical_smoke_passed_semantic_quality_pending'
+    except Exception as exc:error=f'{type(exc).__name__}: {exc}'
+    write_remote('controller_summary.json',dict(status=status,error=error,calls=calls,seconds=time.monotonic()-tick,
+        policy_updates=0,test_access=False,semantic_quality_gate='pending_human_gold',full_cache=False,cd_fits=False,
+        no_extra_ml_queued=True,local_supervisor=True,resource_proxy_controller_usd_not_invoice=0.,
+        cancelled_remote_controller_seconds_incomplete_not_invoice=True))
+    atomic_json(artifact/'supervisor_status.json',dict(phase=status,error=error,updated_at=utc_now()))
+    print(json.dumps(dict(status=status,error=error)),flush=True)
+
 @app.local_entrypoint()
-def main():
+def main(resume:bool=False):
+    if resume:return resume_local()
     ev = ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     checked = verify_source_snapshot(ROOT, ROOT/'experiments/rich_supervision/evidence/phase0/upstream_snapshot.json')
     # The local checkout has long-standing project artifact exclusions in its

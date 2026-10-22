@@ -19,8 +19,9 @@ def state(phase,**fields):atomic_json(ART/'automation_status.json',dict(phase=ph
 def run(*args):subprocess.run(list(map(str,args)),cwd=ROOT,check=True)
 
 def stop_app():
-    app_id=read(EV/'call_study.json')['app_id']
-    query='''import asyncio,sys
+    app_ids=[read(EV/'call_study.json')['app_id']]
+    if (EV/'call_resume.json').exists():app_ids.append(read(EV/'call_resume.json')['app_id'])
+    query="""import asyncio,sys
 from modal.client import _Client
 from modal_proto import api_pb2
 async def main():
@@ -28,16 +29,18 @@ async def main():
  r=await client.stub.AppGetLifecycle(api_pb2.AppGetLifecycleRequest(app_id=sys.argv[1]))
  print(api_pb2.AppState.Name(r.lifecycle.app_state))
 asyncio.run(main())
-'''
-    lifecycle=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
-    if lifecycle!='APP_STATE_STOPPED':
-        run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+"""
+    states={}
+    for app_id in app_ids:
         lifecycle=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
+        if lifecycle!='APP_STATE_STOPPED':
+            run(sys.executable,'-m','modal','app','stop',app_id,'--yes')
+            lifecycle=subprocess.check_output([sys.executable,'-c',query,app_id],text=True).strip()
+        assert lifecycle=='APP_STATE_STOPPED';states[app_id]=lifecycle
     containers=json.loads(subprocess.check_output([sys.executable,'-m','modal','container','list','--json'],text=True))
-    own=[r for r in containers if r['app_id']==app_id]
-    assert lifecycle=='APP_STATE_STOPPED' and not own
-    atomic_json(EV/'shutdown.json',dict(status='passed',app_id=app_id,state=lifecycle,active_project_containers=own,
-        scope='Exact isolated teacher app only; scoring, viewers and RLM untouched'))
+    own=[r for r in containers if r['app_id'] in app_ids];assert not own
+    atomic_json(EV/'shutdown.json',dict(status='passed',apps=states,active_project_containers=own,
+        scope='Exact isolated teacher apps only; scoring, viewers and RLM untouched'))
 
 def reconcile(v,summary):
     import numpy as np
@@ -110,7 +113,7 @@ def report(passed):
             f"| Measured check | Result |\n|---|---:|\n| Exact Q image crops |96 (48 TRAIN /48 validation)|\n| Embedding dimension |768|\n| Same-runtime repeat maximum component error |{smoke['repeated_max_absolute_error']:.8g}|\n"
             f"| Vector norm range |{smoke['norm_min']:.6f}–{smoke['norm_max']:.6f}|\n| Warmed image throughput |{smoke['images_per_second']:.2f}/s|\n| Peak allocated GPU memory |{smoke['peak_gpu_allocated_bytes']/2**30:.3f} GiB|\n| Policy updates / TEST access |0 / no|\n\n"
             "![Actual validation inputs](figures/teacher_smoke_inputs.png)\n\n![Measured image similarity](figures/teacher_smoke_similarity.png)\n\n"
-            "The frozen teacher uses image+text modules in BF16, with audio disabled, exact whole-observation Q crops and no box-conditioned selection. All source/crop/model/runtime identities and separate TRAIN/validation shards passed numeric/checksum readback. Repeated inference is checked only within this pinned runtime; no cross-hardware identity is claimed. Two unreviewed phrases test the text API; they are not a semantic evaluation.\n\n"
+            "The completed CPU preparation was retained when its waiting controller was moved to local supervision after the observed Square controller preemption. Only one image GPU smoke was submitted; no completed ML stage was retried.\n\nThe frozen teacher uses image+text modules in BF16, with audio disabled, exact whole-observation Q crops and no box-conditioned selection. All source/crop/model/runtime identities and separate TRAIN/validation shards passed numeric/checksum readback. Repeated inference is checked only within this pinned runtime; no cross-hardware identity is claimed. Two unreviewed phrases test the text API; they are not a semantic evaluation.\n\n"
             "The matrix does not show whether the embeddings capture the tool's task-critical position or orientation. Reviewed retrieval against challenging alternatives, verified pose-sensitivity probes, complete cache extraction, native student projection-head integration, C/D pilots and the full12-fit study remain unimplemented or gated. Improved embeddings or cosine alignment alone would not establish improved task completion.\n")
     else:
         text='# Semantic teacher feasibility stopped at a gate\n\nNo technical success or semantic/control improvement is claimed. All logs and failed receipts are preserved; no automatic retry, replacement teacher, cache expansion or policy fit.\n\n```json\n'+json.dumps(read(EV/'controller_summary.json'),indent=2)+'\n```\n'
