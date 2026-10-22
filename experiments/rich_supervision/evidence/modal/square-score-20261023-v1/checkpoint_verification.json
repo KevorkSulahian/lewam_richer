@@ -1,0 +1,110 @@
+{
+  "checkpoints": {
+    "location_p120": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 1.0371829743265835,
+        "reg": 28.04055441854212,
+        "state": 0.03740507449980206,
+        "zstd": 0.5952536959447188
+      },
+      "path": "/vol/lewam/checkpoints/square_location_square-from-scratch-20261022-v1/lewam_best.pt",
+      "sha256": "516cf1da87b4c5655744bcdf675cb2561cc36d9b09d604953cdc8b7f0972ee0d",
+      "state_sha256": "e847d0dfe96b0c044f10541e00fd8dc31aa7482f7c3beec492d219a17ca61d48",
+      "validation_rows": 4390
+    },
+    "location_p60": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 0.8598671528635916,
+        "reg": 28.195518696987005,
+        "state": 0.03287817874163865,
+        "zstd": 0.5887059137326981
+      },
+      "path": "/vol/lewam/checkpoints/square_location_square-from-scratch-20261022-v1/pass_60.pt",
+      "sha256": "7614d8557421b9eae58520f3d20de1d477b522c5c9466a02f706fb7e791430cd",
+      "state_sha256": "aa589ae214ff0969b24e80ead836b2321ce45e880a1e8f41d1334307bd21d373",
+      "validation_rows": 4390
+    },
+    "location_p90": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 0.9841673905322655,
+        "reg": 28.04546383833831,
+        "state": 0.03660258189318935,
+        "zstd": 0.5922131359305631
+      },
+      "path": "/vol/lewam/checkpoints/square_location_square-from-scratch-20261022-v1/pass_90.pt",
+      "sha256": "cb8356cbf7cfd44df7af87d804caa418b2c001fd27f42d602d2cf272dfa9ecd9",
+      "state_sha256": "e7419d84ff4152d5846140b84bd0ed50bf693701c5a8851c174f1c021ec4947b",
+      "validation_rows": 4390
+    },
+    "vanilla_p120": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 1.03200058089845,
+        "reg": 26.702186640085554,
+        "state": 0.03872602533438754,
+        "zstd": 0.6072985338594484
+      },
+      "path": "/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt",
+      "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+      "state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3",
+      "validation_rows": 4390
+    },
+    "vanilla_p60": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 0.8412006399897617,
+        "reg": 27.045732605918936,
+        "state": 0.03492302101504287,
+        "zstd": 0.6042401797814901
+      },
+      "path": "/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/pass_60.pt",
+      "sha256": "7627909cdde1af1a85bd62489061a8f4e8b14b907120916f9dec0107175dc9f3",
+      "state_sha256": "4a1275cbe9584697e7de945e4aa71600efe0b490e148896e3075bf0d11d54aeb",
+      "validation_rows": 4390
+    },
+    "vanilla_p90": {
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "losses": {
+        "act": 0.9813731526459539,
+        "reg": 26.707759469625348,
+        "state": 0.037894599889839974,
+        "zstd": 0.6044672434856788
+      },
+      "path": "/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/pass_90.pt",
+      "sha256": "9ac4510f433edbcedfa2c93673c4729f62cf120c683705eb187f18f3b7fa3aa7",
+      "state_sha256": "7b15c7855481d231fc838582e465e5e8f52ccfd68a77da7e83bf0bbe2f8e2fa1",
+      "validation_rows": 4390
+    }
+  },
+  "contract_sha256": "bcec12ece9f6c453d483dce8f956672ab2d76a1a0955f9c7fd841ce3a1df4185",
+  "created_at": "2026-10-22T22:31:00.345673+00:00",
+  "new_training_updates": 0,
+  "policy_probes": {
+    "1": {
+      "execute5_full_actions_exact": false,
+      "first_action_exact": true,
+      "input_frames": 32,
+      "replans": 32
+    },
+    "2": {
+      "execute5_full_actions_exact": false,
+      "first_action_exact": true,
+      "input_frames": 32,
+      "replans": 16
+    },
+    "5": {
+      "execute5_full_actions_exact": true,
+      "first_action_exact": true,
+      "input_frames": 32,
+      "replans": 7
+    }
+  },
+  "run_id": "square-score-20261023-v1",
+  "source_sha256": "858f0e6a1b1bf3658f90918f3f774508ce0beea73b756b16501f17a48f29f9d5",
+  "split_sha256": "57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2",
+  "status": "passed",
+  "test_evaluated": false
+}

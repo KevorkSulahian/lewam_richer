@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-22T22:43:46.476953+00:00",
+  "new_corrections_collected": 0,
+  "new_training_updates": 0,
+  "prior_recovery_source": "success-filtered frozen-policy self-imitation, not independent expert",
+  "sources": {
+    "experiments/rich_supervision/SELF_RECOVERY_FIT_REPORT.md": "9746eda26b0cd79159238d7eb76b0b8aa8440716a65b67efe7ea15bccc00e3bb",
+    "experiments/rich_supervision/evidence/modal/recovery-20261021-v1/recovery/expert_release/summary.json": "a62b584c35b9ca4c30151e234d71e62ebcafadd7136fb2f463bc4115a156a2c6",
+    "experiments/rich_supervision/evidence/modal/square-from-scratch-20261022-v1/preparation_v2/expert_replay.json": "a7a0867c98709339e7ece9b2024563db929ebe71d1091f1d92a6c973aa19e680"
+  },
+  "square_expert_replay_is_adaptive_correction": false,
+  "status": "not_ready_for_independent_learner_correction_fit",
+  "test_access": false,
+  "toolhang_expert_gate": {
+    "passed": false,
+    "required_distinct_training_demos": 4,
+    "successful_training_demos": [
+      "episode_00011"
+    ]
+  }
+}
