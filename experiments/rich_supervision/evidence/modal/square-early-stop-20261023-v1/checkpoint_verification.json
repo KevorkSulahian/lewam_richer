@@ -1,0 +1,55 @@
+{
+  "arms": {
+    "location": {
+      "checkpoint": "/vol/lewam/checkpoints/square_location_square-from-scratch-20261022-v1/pass_30.pt",
+      "checkpoint_sha256": "129addb49ab04af8bc1908624ca11cc8c54fadfd17e6a158c8f97f8dfdfb0418",
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "model_state_sha256": "25f332910f92c304466ca375fb5a65384e07d7e4c435b594916118b5870debf5",
+      "original_native_losses": {
+        "act": 0.7428442001885868,
+        "reg": 28.332727579103786,
+        "state": 0.029133620698658373,
+        "zstd": 0.571366373240812
+      },
+      "pass_number": 30,
+      "recomputed_native_losses": {
+        "act": 0.7428442001885868,
+        "reg": 28.332727579103786,
+        "state": 0.029133620698658373,
+        "zstd": 0.571366373240812
+      },
+      "updates": 8070,
+      "validation_rows": 4390
+    },
+    "vanilla": {
+      "checkpoint": "/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/pass_30.pt",
+      "checkpoint_sha256": "2fe0b366eaae9a07391f88d27af27cc6bdfff60ed8582569bfa7908483078635",
+      "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "model_state_sha256": "0ca1605baed8065a6c41730ebfd68b0bbf70638827b25e36a19a3a80b8cb1443",
+      "original_native_losses": {
+        "act": 0.7526525748346281,
+        "reg": 27.679509425760674,
+        "state": 0.03274955169758113,
+        "zstd": 0.6084737880490635
+      },
+      "pass_number": 30,
+      "recomputed_native_losses": {
+        "act": 0.7526525748346281,
+        "reg": 27.679509425760674,
+        "state": 0.03274955169758113,
+        "zstd": 0.6084737880490635
+      },
+      "updates": 8070,
+      "validation_rows": 4390
+    }
+  },
+  "contract_sha256": "c687ee18f070bd97e0decfb444b9c548daf317a5e815d7f5d7b367ddbdee2489",
+  "created_at": "2026-10-22T20:34:52.557399+00:00",
+  "early_geometry_head_not_retained": true,
+  "new_training_updates": 0,
+  "run_id": "square-early-stop-20261023-v1",
+  "source_sha256": "e40afca23dd1343fd17b9111b67676850fa84b5608d65a7ef2746be16c9bafb4",
+  "split_sha256": "57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2",
+  "status": "passed",
+  "test_evaluated": false
+}
