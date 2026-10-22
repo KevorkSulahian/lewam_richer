@@ -1,0 +1,50 @@
+[
+  {
+    "learning_rate": 1e-05,
+    "pass_number": 1,
+    "seconds": 62.264717846,
+    "training": {
+      "act": 1.9943382841327832,
+      "geometry_loss": 0.3199186620182153,
+      "reg": 11.94313554530649,
+      "state": 0.2454642340003126,
+      "translation_mae_cm": 4.099879088099261,
+      "zstd": 0.4663716025069373
+    },
+    "training_rows": 17180,
+    "updates": 269,
+    "validation": {
+      "act": 1.900335329811774,
+      "geometry_loss": 0.26428314198258257,
+      "reg": 26.01719961839819,
+      "state": 0.17136730374535014,
+      "translation_mae_cm": 3.26334006164503,
+      "zstd": 0.3176726309815952
+    },
+    "validation_rows": 4390
+  },
+  {
+    "learning_rate": 2e-05,
+    "pass_number": 2,
+    "seconds": 61.547662048999996,
+    "training": {
+      "act": 1.4148657933380606,
+      "geometry_loss": 0.23488931002938845,
+      "reg": 7.929694864053249,
+      "state": 0.10899643792279663,
+      "translation_mae_cm": 2.6673305984564792,
+      "zstd": 0.6546914173088474
+    },
+    "training_rows": 17180,
+    "updates": 538,
+    "validation": {
+      "act": 1.277688127769696,
+      "geometry_loss": 0.23512459980463926,
+      "reg": 29.768217770656854,
+      "state": 0.07228552305345383,
+      "translation_mae_cm": 2.7036228401921605,
+      "zstd": 0.4261760837158744
+    },
+    "validation_rows": 4390
+  }
+]

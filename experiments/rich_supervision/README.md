@@ -1,10 +1,11 @@
 # Rich-supervision experiment workspace
 
-**New Square specialist study:** one vanilla versus relative-location pair will
-train from identical fresh weights for120 complete TRAIN passes, with whole-episode
-holdout and fixed-endpoint native task-completion inference. Source download/hash/
-Volume readback passed; simulator, expert-replay, label and full-training profiling
-gates precede fitting. No measured Square model result yet. See
+**Running Square specialist study:** vanilla has completed its first full TRAIN
+pass and begun pass2 after all data, gradient and native-policy gates passed. One
+matched fresh-seed42 vanilla versus relative-location pair will each receive120
+complete passes, followed by320 fixed held-out native inference recordings.
+Automatic verification, visual report/video players, archival and exact Square
+shutdown follow. No Square model task-success result exists yet. See
 [Square status](SQUARE_STATUS.md) and [fixed contract](SQUARE_RUN.md).
 
 **Completed preservation / broader-recovery / replica study:** all eight fits and

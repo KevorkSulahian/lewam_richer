@@ -1,0 +1,42 @@
+{
+  "app_id": "ap-vxwTZoD190IbwllQdVeFZV",
+  "controller_call_id": "fc-01M5HMXB3ZW2606YVTT1XZBS9X",
+  "first_complete_pass": {
+    "learning_rate": 1e-05,
+    "pass_number": 1,
+    "seconds": 62.264717846,
+    "training": {
+      "act": 1.9943382841327832,
+      "geometry_loss": 0.3199186620182153,
+      "reg": 11.94313554530649,
+      "state": 0.2454642340003126,
+      "translation_mae_cm": 4.099879088099261,
+      "zstd": 0.4663716025069373
+    },
+    "training_rows": 17180,
+    "updates": 269,
+    "validation": {
+      "act": 1.900335329811774,
+      "geometry_loss": 0.26428314198258257,
+      "reg": 26.01719961839819,
+      "state": 0.17136730374535014,
+      "translation_mae_cm": 3.26334006164503,
+      "zstd": 0.3176726309815952
+    },
+    "validation_rows": 4390
+  },
+  "initial_model_sha256": "3c2644838a51cfd4915a4892aeb9c779ff6a5ebcb600cc92816120d3d82d3e6f",
+  "later_progress": {
+    "pass_number": 3,
+    "seen_this_pass": 64,
+    "total_rows": 17180,
+    "updated_at": "2026-10-22T11:14:15.850032+00:00",
+    "updates": 539
+  },
+  "policy_smoke_steps": 32,
+  "pretrained": false,
+  "remaining_work": "Vanilla through120 passes, location through120 passes, independent audit,320 fixed inference recordings, visual report, persistent readback, exact Square app shutdown and GitHub publication.",
+  "scored_rollouts": 0,
+  "status": "passed",
+  "verified_at": "2026-10-22T11:14:33.917381+00:00"
+}
