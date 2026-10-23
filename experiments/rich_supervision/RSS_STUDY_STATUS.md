@@ -1,5 +1,3 @@
 # RSS progress study
 
-Status: diagnostics implemented and locally tested; cloud launch pending. The full study is unfinished.
-
-Read [protocol](RSS_STUDY_RUN.md) and [novelty assessment](RSS_RELATED_WORK.md). $300 total ceiling, including April; $40 extension reserve protected. First worker is TRAIN-only, discarded optimization/readouts, no benchmark inference. Collection, human review, development and sealed confirmation remain gated. Completed old studies are immutable.
+G0 diagnostics COMPLETE and passed; [visual report](RSS_DIAGNOSTICS_REPORT.md). Native routing, tiny learning and source checks pass. Paired source qualification implemented; launch pending. No benchmark score or full-study completion claimed. Human review, development and confirmation remain pending.

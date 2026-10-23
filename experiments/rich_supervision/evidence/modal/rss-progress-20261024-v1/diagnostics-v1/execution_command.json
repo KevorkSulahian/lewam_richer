@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/diagnose_rss_progress.py",
+    "--storage",
+    "/vol/lewam",
+    "--attempt",
+    "diagnostics-v1"
+  ],
+  "elapsed_seconds": 47.485320819,
+  "log": "/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/diagnostics/diagnostics-v1/execution.log",
+  "output_tail": "20:53:35 | INFO  | __init__.py | generated new fontManager\n{\"phase\": \"native_contracts_passed\", \"seconds\": 18.210562267}\n{\"phase\": \"batchnorm_factorial_complete\", \"seconds\": 28.051687634999997}\n{\"phase\": \"tiny_memorization\", \"seconds\": 29.952539878}\n{\"phase\": \"tiny_memorization\", \"seconds\": 31.759516707}\n{\"phase\": \"tiny_memorization\", \"seconds\": 33.626039225}\n{\"phase\": \"tiny_memorization\", \"seconds\": 35.454684583}\n{\"phase\": \"tiny_memorization\", \"seconds\": 37.312599475}\n{\"phase\": \"tiny_memorization\", \"seconds\": 39.160114543000006}\n{\"phase\": \"tiny_memorization\", \"seconds\": 41.013673125}\n{\"phase\": \"tiny_memorization\", \"seconds\": 42.845547761000006}\n{\"phase\": \"tiny_complete_source_restored\", \"seconds\": 42.945010206000006}\n{\"status\": \"complete\", \"gate\": {\"passed\": true, \"failed_or_missing\": [], \"observability_probes_are_causal\": false, \"policy_improvement_established\": false}, \"seconds\": 44.02535175}\n",
+  "returncode": 0,
+  "started_at": "2026-10-23T20:53:30.684179+00:00",
+  "status": "passed"
+}

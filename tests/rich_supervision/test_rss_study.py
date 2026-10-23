@@ -40,3 +40,16 @@ def test_common_checkpoint_rule_and_tie():
     assert choose_duration(scores) == 5
     del scores[10]["A"]
     with pytest.raises(ValueError): choose_duration(scores)
+
+
+def test_progress_controller_does_not_open_a_verified_unseated_grasp():
+    from lewam.rich_supervision.rss_corrections import initial_phase
+    args = dict(grasp_history=[True]*3, nut_height=.91, settled_height=.83,
+        centered=False, level=True, seated_height=False, native_success=False)
+    assert initial_phase(**args) == 'secure_lift'
+    args['nut_height'] = .95
+    assert initial_phase(**args) == 'carry'
+    args.update(centered=True, seated_height=True)
+    assert initial_phase(**args) == 'release'
+    args.update(centered=False, seated_height=False, grasp_history=[False, True, True])
+    assert initial_phase(**args) == 'open_raise'

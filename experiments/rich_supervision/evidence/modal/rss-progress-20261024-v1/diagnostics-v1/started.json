@@ -1,0 +1,50 @@
+{
+  "owner": "fc-01M5N8MCFQRGTJFD9AGETCET9Y",
+  "created_at": "2026-10-23T20:53:28.006647+00:00",
+  "provenance": {
+    "git_head": "7b2ebd1d92dc7831ca4414b169b8d1929058910e",
+    "sources": {
+      "modal_rss_progress.py": "4c7dc042b712f9f0c428fb79501ad8e7672b7adcdd87418f897e2c9917e009b2",
+      "scripts/rich/diagnose_rss_progress.py": "0d87499be8bcee7684f71f2940049532eda22d9d82063a455073f427fab27002",
+      "lewam/rich_supervision/rss_study.py": "c65afe25b675e0d053104f7507cdd37cab7df1351fb01495b3ec26c4c1f6c40f",
+      "experiments/rich_supervision/RSS_STUDY_RUN.md": "d702f3f1b4c4e4bc9c723f881dec07250137ad21fd060a3cc4ba2946f041f06d"
+    }
+  },
+  "budget": {
+    "allocations": {
+      "collection": 40.0,
+      "confirmation": 110.0,
+      "development": 60.0,
+      "diagnostics": 30.0,
+      "extension": 40.0,
+      "overhead": 20.0
+    },
+    "ceiling_usd": 300.0,
+    "entries": {
+      "diagnostics-v1": {
+        "actual_usd": null,
+        "category": "diagnostics",
+        "maximum_usd": 2.1154032,
+        "state": "reserved"
+      },
+      "initial-overhead-reserve": {
+        "actual_usd": null,
+        "category": "overhead",
+        "maximum_usd": 5.0,
+        "state": "reserved"
+      }
+    },
+    "invoice_reconciled": false,
+    "overhead_scope": "Reserve for diagnostic image build, incremental storage and egress; no free-credit assumptions; reconcile before later stages",
+    "pricing_checked_local_date": "2026-10-24",
+    "pricing_source": "https://modal.com/pricing",
+    "rates": {
+      "L40S": 0.000542,
+      "cpu_core": 1.31e-05,
+      "egress_gib": 0.04,
+      "memory_gib": 2.22e-06,
+      "volume_gib_month": 0.09
+    },
+    "run_id": "rss-progress-20261024-v1"
+  }
+}

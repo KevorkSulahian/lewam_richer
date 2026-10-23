@@ -1,0 +1,377 @@
+{
+  "batchnorm": {
+    "interpretation": "Counterfactual output sensitivity on TRAIN inputs, not measured task-success recovery",
+    "keys": [
+      "encoder.projector.net.1.num_batches_tracked",
+      "encoder.projector.net.1.running_mean",
+      "encoder.projector.net.1.running_var"
+    ],
+    "records": [
+      {
+        "arm": "control",
+        "bn_buffers": "source",
+        "checkpoint_sha256": "e9a831a4c601e86ab5bd26c03257c24b8f21925a26ec2522aa4e7ef70a7ec4b4",
+        "normalized_action_rmse_from_demo": 0.37444740533828735,
+        "normalized_action_rmse_from_frozen": 0.0,
+        "weights": "source"
+      },
+      {
+        "arm": "control",
+        "bn_buffers": "tuned",
+        "checkpoint_sha256": "e9a831a4c601e86ab5bd26c03257c24b8f21925a26ec2522aa4e7ef70a7ec4b4",
+        "normalized_action_rmse_from_demo": 0.3881351947784424,
+        "normalized_action_rmse_from_frozen": 0.12251852452754974,
+        "weights": "source"
+      },
+      {
+        "arm": "control",
+        "bn_buffers": "source",
+        "checkpoint_sha256": "e9a831a4c601e86ab5bd26c03257c24b8f21925a26ec2522aa4e7ef70a7ec4b4",
+        "normalized_action_rmse_from_demo": 0.3772801458835602,
+        "normalized_action_rmse_from_frozen": 0.1070578396320343,
+        "weights": "tuned"
+      },
+      {
+        "arm": "control",
+        "bn_buffers": "tuned",
+        "checkpoint_sha256": "e9a831a4c601e86ab5bd26c03257c24b8f21925a26ec2522aa4e7ef70a7ec4b4",
+        "normalized_action_rmse_from_demo": 0.3756554424762726,
+        "normalized_action_rmse_from_frozen": 0.10643040388822556,
+        "weights": "tuned"
+      },
+      {
+        "arm": "corrective",
+        "bn_buffers": "source",
+        "checkpoint_sha256": "1b7c82f9c1753cb87f49849d4163a9916102058d5df8d6c35c5a692cafbe53ee",
+        "normalized_action_rmse_from_demo": 0.37444740533828735,
+        "normalized_action_rmse_from_frozen": 0.0,
+        "weights": "source"
+      },
+      {
+        "arm": "corrective",
+        "bn_buffers": "tuned",
+        "checkpoint_sha256": "1b7c82f9c1753cb87f49849d4163a9916102058d5df8d6c35c5a692cafbe53ee",
+        "normalized_action_rmse_from_demo": 0.37651708722114563,
+        "normalized_action_rmse_from_frozen": 0.08507038652896881,
+        "weights": "source"
+      },
+      {
+        "arm": "corrective",
+        "bn_buffers": "source",
+        "checkpoint_sha256": "1b7c82f9c1753cb87f49849d4163a9916102058d5df8d6c35c5a692cafbe53ee",
+        "normalized_action_rmse_from_demo": 0.4033343493938446,
+        "normalized_action_rmse_from_frozen": 0.13075727224349976,
+        "weights": "tuned"
+      },
+      {
+        "arm": "corrective",
+        "bn_buffers": "tuned",
+        "checkpoint_sha256": "1b7c82f9c1753cb87f49849d4163a9916102058d5df8d6c35c5a692cafbe53ee",
+        "normalized_action_rmse_from_demo": 0.39780986309051514,
+        "normalized_action_rmse_from_frozen": 0.11707103997468948,
+        "weights": "tuned"
+      }
+    ],
+    "rows": 32
+  },
+  "checks": {
+    "finite_gradients": true,
+    "native_parity": true,
+    "parameter_updates": true,
+    "routing": true,
+    "sample_alignment": true,
+    "source_identity": true,
+    "tiny_memorization": true,
+    "train_only": true
+  },
+  "completed_at": "2026-10-23T20:54:16.991006+00:00",
+  "created_at": "2026-10-23T20:53:32.965678+00:00",
+  "evidence_partition": "TRAIN only",
+  "gate": {
+    "failed_or_missing": [],
+    "observability_probes_are_causal": false,
+    "passed": true,
+    "policy_improvement_established": false
+  },
+  "new_policy_rollouts": 0,
+  "observability_readouts": {
+    "audit_demos": 12,
+    "development_demos": 12,
+    "fit_demos": 96,
+    "limitation": "Frozen representation readouts with unequal information; not an end-to-end vision capacity test, privileged policy, or causal proof of missing pixels. All groups were in original policy TRAIN.",
+    "mean_action_baseline_audit_mse": 1.0005837611600243,
+    "records": [
+      {
+        "audit_mse": 0.13648532472886327,
+        "audit_per_demo": {
+          "demo_109": 0.08634274632803697,
+          "demo_11": 0.17294983503675326,
+          "demo_128": 0.15394431839020012,
+          "demo_131": 0.11590473122092482,
+          "demo_145": 0.1545309224291008,
+          "demo_179": 0.1061162476955394,
+          "demo_185": 0.1431610863526615,
+          "demo_23": 0.15782746676920886,
+          "demo_38": 0.10037431778020107,
+          "demo_4": 0.1178830685887554,
+          "demo_57": 0.0896138379983174,
+          "demo_84": 0.23917531815665988
+        },
+        "development_mse": 0.12973316198267454,
+        "fit_mse": 0.14651218451900117,
+        "kind": "visual",
+        "selected_ridge_alpha": 10.0
+      },
+      {
+        "audit_mse": 0.2749159639050605,
+        "audit_per_demo": {
+          "demo_109": 0.28875540175225173,
+          "demo_11": 0.3281404806525261,
+          "demo_128": 0.286777824102626,
+          "demo_131": 0.2025145257740341,
+          "demo_145": 0.28697408655628226,
+          "demo_179": 0.1471639384236913,
+          "demo_185": 0.3471905862487701,
+          "demo_23": 0.33154202930075005,
+          "demo_38": 0.20226595995959157,
+          "demo_4": 0.21438429746335888,
+          "demo_57": 0.18511042297611457,
+          "demo_84": 0.4781720136507297
+        },
+        "development_mse": 0.2684438829245815,
+        "fit_mse": 0.2938250786449622,
+        "kind": "privileged",
+        "selected_ridge_alpha": 0.1
+      }
+    ],
+    "rows": 1440
+  },
+  "parameter_changes": {
+    "changed": 148,
+    "encoder_max": 0.006048113107681274,
+    "nonencoder_max": 0.016270112246274948,
+    "total": 162
+  },
+  "parity": {
+    "gradients_sha256": "423a297da810c9048d9e923d493520a0426b3a2e741be72690f82284de8e92e1",
+    "loss": {
+      "act": 0.30683663487434387,
+      "reg": 1.8234813213348389,
+      "state": 0.012617831118404865,
+      "zstd": 0.8971735239028931
+    },
+    "norms": {
+      "encoder": 3.4492740631103516
+    }
+  },
+  "phase": "tiny_complete_source_restored",
+  "probe_partitions": {
+    "audit": [
+      "demo_38",
+      "demo_84",
+      "demo_109",
+      "demo_57",
+      "demo_185",
+      "demo_4",
+      "demo_179",
+      "demo_145",
+      "demo_128",
+      "demo_131",
+      "demo_11",
+      "demo_23"
+    ],
+    "development": [
+      "demo_7",
+      "demo_103",
+      "demo_137",
+      "demo_91",
+      "demo_130",
+      "demo_33",
+      "demo_158",
+      "demo_74",
+      "demo_123",
+      "demo_195",
+      "demo_96",
+      "demo_50"
+    ],
+    "fit": [
+      "demo_70",
+      "demo_40",
+      "demo_12",
+      "demo_168",
+      "demo_121",
+      "demo_86",
+      "demo_68",
+      "demo_156",
+      "demo_186",
+      "demo_3",
+      "demo_46",
+      "demo_117",
+      "demo_24",
+      "demo_9",
+      "demo_22",
+      "demo_120",
+      "demo_178",
+      "demo_136",
+      "demo_163",
+      "demo_14",
+      "demo_8",
+      "demo_56",
+      "demo_170",
+      "demo_90",
+      "demo_151",
+      "demo_93",
+      "demo_19",
+      "demo_118",
+      "demo_6",
+      "demo_108",
+      "demo_61",
+      "demo_183",
+      "demo_43",
+      "demo_144",
+      "demo_26",
+      "demo_27",
+      "demo_167",
+      "demo_5",
+      "demo_142",
+      "demo_150",
+      "demo_89",
+      "demo_125",
+      "demo_122",
+      "demo_194",
+      "demo_177",
+      "demo_146",
+      "demo_157",
+      "demo_124",
+      "demo_47",
+      "demo_55",
+      "demo_63",
+      "demo_18",
+      "demo_51",
+      "demo_134",
+      "demo_107",
+      "demo_133",
+      "demo_181",
+      "demo_58",
+      "demo_10",
+      "demo_149",
+      "demo_39",
+      "demo_198",
+      "demo_13",
+      "demo_175",
+      "demo_172",
+      "demo_29",
+      "demo_82",
+      "demo_42",
+      "demo_79",
+      "demo_72",
+      "demo_88",
+      "demo_65",
+      "demo_28",
+      "demo_111",
+      "demo_162",
+      "demo_67",
+      "demo_45",
+      "demo_16",
+      "demo_21",
+      "demo_141",
+      "demo_17",
+      "demo_76",
+      "demo_101",
+      "demo_132",
+      "demo_171",
+      "demo_180",
+      "demo_165",
+      "demo_15",
+      "demo_166",
+      "demo_98",
+      "demo_1",
+      "demo_152",
+      "demo_169",
+      "demo_94",
+      "demo_0",
+      "demo_62"
+    ]
+  },
+  "routing": {
+    "action_change_clean_target": 0.0,
+    "action_change_future_slot": 0.0,
+    "action_change_history": 5.520454406738281,
+    "state_change_clean_target": 1.9010989665985107
+  },
+  "seconds": 44.02535175,
+  "source": {
+    "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+    "file_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+    "prepared_manifest_sha256": "62227016182fee4e5d8136f4019c5bba79e2671f5e47607fdcb2f492afbbd374",
+    "state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3"
+  },
+  "source_script_sha256": "0d87499be8bcee7684f71f2940049532eda22d9d82063a455073f427fab27002",
+  "status": "complete",
+  "test_access": false,
+  "tiny_demos": [
+    "demo_70",
+    "demo_40",
+    "demo_12",
+    "demo_168",
+    "demo_121",
+    "demo_86",
+    "demo_68",
+    "demo_156"
+  ],
+  "tiny_history": [
+    {
+      "fixed_noise_action_loss": 0.3129112124443054,
+      "step": 0
+    },
+    {
+      "fixed_noise_action_loss": 0.06379225011914968,
+      "step": 50
+    },
+    {
+      "fixed_noise_action_loss": 0.020071272738277912,
+      "step": 100
+    },
+    {
+      "fixed_noise_action_loss": 0.012962037231773138,
+      "step": 150
+    },
+    {
+      "fixed_noise_action_loss": 0.006325504858978093,
+      "step": 200
+    },
+    {
+      "fixed_noise_action_loss": 0.003638580732513219,
+      "step": 250
+    },
+    {
+      "fixed_noise_action_loss": 0.0037648596917279065,
+      "step": 300
+    },
+    {
+      "fixed_noise_action_loss": 0.002424693782813847,
+      "step": 350
+    },
+    {
+      "fixed_noise_action_loss": 0.0013031955168116838,
+      "step": 400
+    }
+  ],
+  "tiny_memorization": {
+    "final_initial_ratio": 0.004164745349429233,
+    "gate_maximum": 0.5,
+    "objective": "native action-only fixed-noise memorization; model.eval(); no task/generalization claim",
+    "steps": 400
+  },
+  "tiny_rows": [
+    10579,
+    6005,
+    1772,
+    25420,
+    18340,
+    13077,
+    10230,
+    23510
+  ],
+  "trained_checkpoints_saved": false
+}
