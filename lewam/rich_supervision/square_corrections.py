@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 RUN_ID='square-corrections-20261023-v1'
 SOURCE_RUN='square-from-scratch-20261022-v1'
-SOURCE_SHA='7627909cdde1af1a85bd62489061a8f4e8b14b907120916f9dec0107175dc9f3'
+SOURCE_SHA='9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae'
 CONFIG_SHA='44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b'
 SEEDS=(70007,170007)
 FIT_SEED=7

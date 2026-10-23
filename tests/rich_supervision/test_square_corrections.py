@@ -49,3 +49,12 @@ def test_matched_full_pass_schedule_and_minimum_corrective_coverage():
         assert np.array_equal(np.sort(anchor),np.arange(17180)) and len(extra)==358*16
         np.add.at(coverage,extra,1)
     assert coverage.min()==18 and coverage.max()==19
+
+def test_source_pin_matches_existing_completed_pass120_audit():
+    import json
+    from pathlib import Path
+    from lewam.rich_supervision.square_corrections import SOURCE_SHA,CONFIG_SHA
+    audit=Path(__file__).resolve().parents[2]/'experiments/rich_supervision/evidence/modal/square-score-20261023-v1/checkpoint_verification.json'
+    rows=json.loads(audit.read_text())['checkpoints']
+    assert SOURCE_SHA==rows['vanilla_p120']['sha256'] and SOURCE_SHA!=rows['vanilla_p60']['sha256']
+    assert CONFIG_SHA==rows['vanilla_p120']['config_sha256']

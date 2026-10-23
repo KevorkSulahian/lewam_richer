@@ -1,0 +1,17 @@
+{
+  "calls": [
+    {
+      "call_id": "fc-01M5MNMH41JVF0ZGSMM56WZ1EW",
+      "label": "collection"
+    }
+  ],
+  "completed_at": "2026-10-23T15:22:27.073482+00:00",
+  "error": "AssertionError: {'status': 'failed', 'label': 'collection', 'error': 'AssertionError: {\\'command\\': [\\'/usr/local/bin/python\\', \\'scripts/rich/collect_square_corrections.py\\', \\'--storage\\', \\'/vol/lewam\\', \\'--qualification\\', \\'engineering-v5-reachable-placement\\'], \\'started_at\\': \\'2026-10-23T15:21:33.095629+00:00\\', \\'log\\': \\'/vol/lewam/results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/execution.log\\', \\'returncode\\': 1, \\'elapsed_seconds\\': 21.025598285, \\'status\\': \\'failed\\', \\'output_tail\\': \\'15:21:38 | INFO  | __init__.py | generated new fontManager\\\\n/usr/local/lib/python3.11/site-packages/stable_worldmodel/envs/__init__.py:215: UserWarning: ale-py not found; ALE/* envs are unavailable. Install with: pip install \\\\\\'stable-worldmodel[env]\\\\\\' or pip install ale-py.\\\\n  from stable_worldmodel.envs import ale  # noqa: F401\\\\n15:21:52 | ERROR | richuru.py  | Exception:\\\\nTraceback (most recent call last):\\\\n\\\\n> File \"/root/lewam/scripts/rich/collect_square_corrections.py\", line 93, in <module>\\\\n    if __name__==\\\\\\'__main__\\\\\\':main()\\\\n       \u2502                    \u2514 <function main at 0x2ad7bdc3c4a0>\\\\n       \u2514 \\\\\\'__main__\\\\\\'\\\\n\\\\n  File \"/root/lewam/scripts/rich/collect_square_corrections.py\", line 28, in main\\\\n    assert file_sha256(config_path)==CONFIG_SHA and file_sha256(weights)==SOURCE_SHA\\\\n           \u2502           \u2502             \u2502              \u2502           \u2502         \u2514 \\\\\\'7627909cdde1af1a85bd62489061a8f4e8b14b907120916f9dec0107175dc9f3\\\\\\'\\\\n           \u2502           \u2502             \u2502              \u2502           \u2514 PosixPath(\\\\\\'/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt\\\\\\')\\\\n           \u2502           \u2502             \u2502              \u2514 <function file_sha256 at 0x2ad7d1e12ac0>\\\\n           \u2502           \u2502             \u2514 \\\\\\'44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b\\\\\\'\\\\n           \u2502           \u2514 PosixPath(\\\\\\'/vol/lewam/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_config.json\\\\\\')\\\\n           \u2514 <function file_sha256 at 0x2ad7d1e12ac0>\\\\n\\\\nAssertionError: assert file_sha256(config_path)==CONFIG_SHA and file_sha256(weights)==SOURCE_SHA\\\\n\\'}', 'seconds': 31.482605392, 'gpu_requested': True, 'resource_proxy_usd_not_invoice': 0.02707252202868864, 'source_script_sha256': 'da8dc531d035c6bf3823e2fed02c1d754345c0e52df26d73699ff189011eb297'}",
+  "no_extra_ml_queued": true,
+  "owner": "fc-01M5MNDZA7X0FDQTRND03DYTDC",
+  "publication": "pending verified visual report and Git push",
+  "qualification": "engineering-v5-reachable-placement",
+  "queue_version": "pipeline-v3",
+  "status": "failed",
+  "test_access": false
+}

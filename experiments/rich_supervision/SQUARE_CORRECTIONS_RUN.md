@@ -8,8 +8,11 @@ No completed study is relaunched; no Tool Hang/final A-B-C-D study or TEST acces
 ## Locked source and inference
 
 Start both fits from ordinary Square pass120, SHA-256
-`7627909cdde1af1a85bd62489061a8f4e8b14b907120916f9dec0107175dc9f3`;
-configuration SHA-256 `44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b`.
+`9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae`;
+The initial pre-inference collection gate caught and preserved a pass60-hash
+transcription error; this corrected pin is independently recorded in the prior
+checkpoint audit. The intended pass120 source file was never changed.
+Configuration SHA-256 `44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b`.
 Preserve the original120/30/50 whole-demo split and TRAIN normalization. Learned
 inference remains image-only, history2/stride1, prediction10, execute5, eight flow
 steps and400-action budget. Do not overwrite source weights/configs. Native54-file

@@ -175,7 +175,7 @@ def controller(qualification,qualification_call,queue_version):
     volume.commit();return dict(status=status,error=error)
 
 @app.local_entrypoint()
-def run_all(qualification:str='engineering-v5-reachable-placement',queue_version:str='pipeline-v3'):
+def run_all(qualification:str='engineering-v5-reachable-placement',queue_version:str='pipeline-v4'):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     receipt=ev/f'call_controller_{qualification}_{queue_version}.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
     previous=json.loads((ev/f'call_{qualification}.json').read_text())

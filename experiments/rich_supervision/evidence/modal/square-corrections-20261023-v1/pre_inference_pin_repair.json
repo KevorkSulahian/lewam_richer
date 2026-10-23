@@ -1,0 +1,30 @@
+{
+  "status": "verified_pre_inference_repair",
+  "previous_owner": "fc-01M5MNDZA7X0FDQTRND03DYTDC",
+  "previous_stage_call": "fc-01M5MNMH41JVF0ZGSMM56WZ1EW",
+  "reason": "Copied pass60 file SHA while source path and intended initialization were pass120. Fixed from two independent preexisting pass120 outcome/audit records plus direct Volume readback.",
+  "source_path": "/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt",
+  "correct_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+  "policy_inference_calls": 0,
+  "new_rollouts": 0,
+  "new_training_updates": 0,
+  "source_weights_changed": false,
+  "qualified_controller_reused": true,
+  "archived_stage_files": {
+    "results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/status.json": {
+      "bytes": 2465
+    },
+    "results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/execution_command.json": {
+      "bytes": 2177
+    },
+    "results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/execution.log": {
+      "bytes": 1613
+    },
+    "results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/started.json": {
+      "bytes": 132
+    },
+    "results/rich_supervision/modal/square-corrections-20261023-v1/stages/collection/protected_source.json": {
+      "bytes": 568
+    }
+  }
+}

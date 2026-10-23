@@ -18,7 +18,7 @@ class Matched:
     def __init__(self,storage,arm,experiment=None):
         from lewam.train.datasets import TrajectoryDataset,get_start_indices
         self.arm=arm;self.e=e=Experiment(storage) if experiment is None else experiment;e.hook.remove();e.captured.clear()
-        source=source_root(storage);assert file_sha256(source/'lewam_best.pt')==SOURCE_SHA and file_sha256(source/'lewam_config.json')==CONFIG_SHA,fit_schedule
+        source=source_root(storage);assert file_sha256(source/'lewam_best.pt')==SOURCE_SHA and file_sha256(source/'lewam_config.json')==CONFIG_SHA
         config=json.loads((source/'lewam_config.json').read_text());assert config==e.model_cfg
         e.model.load_state_dict(torch.load(source/'lewam_best.pt',map_location='cuda',weights_only=True),strict=True)
         self.optimizer=torch.optim.AdamW(e.model.parameters(),lr=1e-5,weight_decay=1e-4)
