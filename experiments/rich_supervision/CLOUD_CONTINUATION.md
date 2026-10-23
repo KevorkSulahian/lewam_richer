@@ -1,0 +1,11 @@
+# Cloud continuation after workspace restart
+
+The workspace server restarted after300 of480 declared Square validation episodes had completed. The local supervisors and report workers disappeared. The first completed execute2 location batch was reconciled from its passed stage file and original call result; its30 saved episodes are retained. The teacher GPU smoke has not been submitted. Old score/teacher continuation apps are stopped.
+
+`modal_score_cloud.py` completes only the six remaining fixed batches, then invokes the unchanged isolated teacher image smoke once, then CPU-only numeric/video verification and chart/viewer archiving. It runs on Modal itself. A durable project-only Modal Dict records submission claims and child call IDs. After controller preemption it reattaches to the same child call. A claim interrupted before its call ID is saved fails closed for audit; it never resubmits an ambiguous or failed scored stage. The native exclusive-start guards remain in place.
+
+The evaluator, retained checkpoints, native GPU stage, crop/noise/action budgets and original run contract are unchanged. [Source-equivalence proof](evidence/cloud-handoff-20261023/immutable_scoring_source.json). No new fit, seed, TEST access, completed-evaluation retry or RLM change.
+
+The remaining-stage controller has a fresh18000s maximum, a durable17400s deadline and the same1800s per scoring call /1200s teacher smoke bounds. This replaces a wall deadline consumed by more than eight hours of inactive workspace time; the original total requested-function resource reservation remains below$28 for scoring and below$3 for teacher feasibility, excluding startup/build/storage/egress and unrecovered old controller costs. No additional scored work is authorized.
+
+CPU verification builds the complete source-backed figures,600-recording viewer and teacher diagnostic, then checksums an archive on the dedicated LeWAM Volume. Browser playback QA, GitHub publication of final results and local viewing are explicitly pending workspace readback; the cloud image receives no Git credentials. GPU functions have no idle minimum and scale down after their calls. Exact app shutdown/zero-container checks are recorded on final workspace readback.
