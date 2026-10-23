@@ -59,7 +59,7 @@ class Corrector:
         self.ref=reference;self.retries=0;self.reset()
 
     def reset(self):
-        self.phase='open_raise';self.index=0;self.ticks=0;self.grasp_streak=0;self.target=None;self.missing=0;self.open_ticks=0
+        self.phase='open_raise';self.index=0;self.waypoint_ticks=0;self.ticks=0;self.grasp_streak=0;self.target=None;self.missing=0;self.open_ticks=0
 
     def transition(self,phase):self.phase=phase;self.ticks=0;self.target=None
 
@@ -92,12 +92,18 @@ class Corrector:
             if s['grasp'] and nut[2,3]-self.pickup_height>=.10:
                 self.index=int(self.ref['lift_index']);self.transition('carry')
         elif self.phase=='carry':
-            i=min(self.index,int(self.ref['release_index']))
+            i=min(self.index,int(self.ref['release_index']));self.waypoint_ticks+=1
             desired_nut=peg@np.linalg.inv(self.ref['peg'][i])@self.ref['nut'][i]
             target=desired_nut@np.linalg.inv(nut)@eef;grip=1.
             error=pose_error(desired_nut,nut)
-            if error[0]<(.012 if i<int(self.ref['release_index']) else .006) and error[1]<.10:
-                if i<int(self.ref['release_index']):self.index=min(i+3,int(self.ref['release_index']))
+            final=i==int(self.ref['release_index'])
+            reached=error[0]<(.012 if not final else .006) and error[1]<.10
+            # Contact may prevent exact intermediate tracking; keep moving through
+            # the demonstrated tilt/alignment instead of holding against the peg.
+            contact_progress=not final and self.waypoint_ticks>=8 and error[0]<.035 and error[1]<.35
+            release_ready=final and self.waypoint_ticks>=16 and error[0]<.015 and error[1]<.25
+            if reached or contact_progress or release_ready:
+                if not final:self.index=min(i+3,int(self.ref['release_index']));self.waypoint_ticks=0
                 else:self.transition('release')
         elif self.phase=='release':
             if self.target is None:self.target=eef.copy()
@@ -112,7 +118,8 @@ class Corrector:
                 self.retries+=1;self.reset();self.retries=min(self.retries,3)
         if self.phase in ('open_raise','pregrasp','approach','secure_lift') and self.ticks>110:
             self.retries+=1;self.reset();self.retries=min(self.retries,3)
-        return pose_action(s['ctrl'],target,eef,grip),dict(phase=self.phase,reference_index=int(self.index),grasp=s['grasp'],open_ticks=self.open_ticks,retries=self.retries)
+        error=pose_error(target,eef)
+        return pose_action(s['ctrl'],target,eef,grip),dict(target_position_error_m=error[0],target_rotation_error_rad=error[1],phase=self.phase,reference_index=int(self.index),grasp=s['grasp'],open_ticks=self.open_ticks,retries=self.retries)
 
 def qualification_gate(records):
     keys=[(r['episode_id'],r['kind']) for r in records]
@@ -145,3 +152,13 @@ def select_corrections(records,controls,train_ids):
     selected=sorted(selected,key=lambda r:(r['episode_id'],r['flow_seed']))[:24]
     return selected,dict(passed=len(selected)>=12 and len({r['episode_id'] for r in selected})>=8,
         traces=len(selected),distinct_demos=len({r['episode_id'] for r in selected}),minimum_traces=12,minimum_distinct_demos=8)
+
+
+def controller_digest(source=None):
+    """Pin executable controller semantics independently of unrelated curation helpers."""
+    import ast,hashlib
+    source=Path(__file__).read_text() if source is None else source
+    names={'pose','pose_error','pose_action','task_parts','scene','Corrector'}
+    tree=ast.parse(source);nodes=[n for n in tree.body if getattr(n,'name',None) in names]
+    assert len(nodes)==len(names)
+    return hashlib.sha256(ast.dump(ast.Module(body=nodes,type_ignores=[]),include_attributes=False).encode()).hexdigest()

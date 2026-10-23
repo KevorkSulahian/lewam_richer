@@ -19,6 +19,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--storage',type=Path,required=True);p.add_argument('--qualification',required=True);a=p.parse_args()
     root=output_root(a.storage);qualified=root/'qualification'/a.qualification
     assert json.loads((qualified/'gate.json').read_text())['passed']
+    assert json.loads((qualified/'invocation.json').read_text())['controller_sha256']==controller_digest(),'Collection controller differs from qualified source'
     source=a.storage/'datasets/square/ph/demo_v15.hdf5';assert file_sha256(source)==DATASET_SHA256
     split=json.loads((prepared_root(a.storage)/'split.json').read_text());episodes=sorted(split['partitions']['train'])[:48]
     inventory={r['episode_id']:r for r in split['episodes']}

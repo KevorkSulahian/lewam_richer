@@ -75,7 +75,7 @@ def main():
     split=json.loads((prepared_root(a.storage)/'split.json').read_text());episodes=sorted(split['partitions']['train'])[:16]
     assert not set(episodes)&set(split['partitions']['validation']+split['partitions']['test'])
     atomic_json(out/'invocation.json',dict(created_at=utc_now(),script_sha256=file_sha256(__file__),helper_sha256=file_sha256(ROOT/'lewam/rich_supervision/square_corrections.py'),
-        source_sha256=DATASET_SHA256,episodes=episodes,test_access=False,policy_inference_calls=0,new_training_updates=0))
+        controller_sha256=controller_digest(),source_sha256=DATASET_SHA256,episodes=episodes,test_access=False,policy_inference_calls=0,new_training_updates=0))
     records=json.loads((out/'records.json').read_text()) if (out/'records.json').exists() else []
     with h5py.File(source,'r') as h:
         runtime=SquareRuntime(json.loads(h['data'].attrs['env_args']))

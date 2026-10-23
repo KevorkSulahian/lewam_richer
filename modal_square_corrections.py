@@ -100,7 +100,7 @@ def controller(qualification,qualification_call):
     reserved=5400*.00085992+1800*.00014032+600*.00085992+2*5400*.00085992+8*1800*.00085992+1800*.00014032+39000*.00001778+3600*.00014032
     assert reserved<30
     root=output_root(STORAGE);root.mkdir(parents=True,exist_ok=True)
-    ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True);owner=modal.current_function_call_id()
+    ledger=modal.Dict.from_name('lewam-'+RUN_ID+'-'+__import__('hashlib').sha256(qualification.encode()).hexdigest()[:8],create_if_missing=True);owner=modal.current_function_call_id()
     ledger.put('owner',owner,skip_if_exists=True);assert ledger.get('owner')==owner,'Another controller owns this study'
     ledger.put('deadline',time.time()+39000,skip_if_exists=True)
     status='failed';error=None;calls=ledger.get('calls',[])
@@ -141,9 +141,9 @@ def controller(qualification,qualification_call):
     volume.commit();return dict(status=status,error=error)
 
 @app.local_entrypoint()
-def run_all(qualification:str='engineering-v2-direct-pregrasp'):
+def run_all(qualification:str='engineering-v3-contact-progress'):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
-    receipt=ev/'call_controller.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
+    receipt=ev/f'call_controller_{qualification}.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
     previous=json.loads((ev/f'call_{qualification}.json').read_text())
     call=controller.spawn(qualification,previous['call_id'])
     atomic_json(receipt,dict(created_at=utc_now(),app_id=app.app_id,call_id=call.object_id,qualification=qualification,
