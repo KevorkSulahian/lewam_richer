@@ -162,3 +162,12 @@ def controller_digest(source=None):
     tree=ast.parse(source);nodes=[n for n in tree.body if getattr(n,'name',None) in names]
     assert len(nodes)==len(names)
     return hashlib.sha256(ast.dump(ast.Module(body=nodes,type_ignores=[]),include_attributes=False).encode()).hexdigest()
+
+def fit_schedule(anchor_count,extra_count,epoch):
+    from .transforms import stable_seed
+    if min(anchor_count,extra_count)<1 or not 0<=epoch<PASSES:raise ValueError('Invalid complete-pass schedule')
+    steps=(anchor_count+ANCHOR_BATCH-1)//ANCHOR_BATCH
+    order=np.random.default_rng(stable_seed(FIT_SEED,epoch,'square-correction-anchor')).permutation(anchor_count)
+    pool=np.random.default_rng(stable_seed(FIT_SEED,'square-correction-extra')).permutation(extra_count)
+    stream=(epoch*steps*EXTRA_BATCH+np.arange(steps*EXTRA_BATCH))%extra_count
+    return order,pool[stream]

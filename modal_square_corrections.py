@@ -149,3 +149,15 @@ def run_all(qualification:str='engineering-v3-contact-progress'):
     atomic_json(receipt,dict(created_at=utc_now(),app_id=app.app_id,call_id=call.object_id,qualification=qualification,
         qualification_call=previous['call_id'],git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()))
     print(receipt.read_text(),flush=True)
+
+@app.function(image=image,cpu=(2,2),memory=(8192,8192),volumes={str(STORAGE):volume},timeout=300,
+    retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def contracts():
+    root=output_root(STORAGE)/'contracts';root.mkdir(parents=True,exist_ok=True)
+    result=run_logged([sys.executable,'scripts/rich/check_square_correction_contracts.py','--storage',str(STORAGE)],
+        root=REMOTE,output=root,name='check',timeout=240,commit=volume.commit)
+    volume.commit();return result
+
+@app.local_entrypoint()
+def check_contracts():
+    print(contracts.remote(),flush=True)

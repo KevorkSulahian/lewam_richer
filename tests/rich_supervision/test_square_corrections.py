@@ -40,3 +40,12 @@ def test_success_filter_requires_clean_control_and_train_membership():
     controls[0]['qualified_success']=False
     selected,_=select_corrections(rows,controls,[c['episode_id'] for c in controls]);assert len(selected)==15
     with pytest.raises(ValueError):select_corrections(rows,controls,['demo_0'])
+
+def test_matched_full_pass_schedule_and_minimum_corrective_coverage():
+    from lewam.rich_supervision.square_corrections import fit_schedule
+    coverage=np.zeros(6144,np.uint32)
+    for epoch in range(20):
+        anchor,extra=fit_schedule(17180,6144,epoch)
+        assert np.array_equal(np.sort(anchor),np.arange(17180)) and len(extra)==358*16
+        np.add.at(coverage,extra,1)
+    assert coverage.min()==18 and coverage.max()==19
