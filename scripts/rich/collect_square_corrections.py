@@ -28,10 +28,11 @@ def main():
     assert file_sha256(config_path)==CONFIG_SHA and file_sha256(weights)==SOURCE_SHA
     config=json.loads(config_path.read_text());configure();model=build_model(config).cuda().eval()
     model.load_state_dict(torch.load(weights,map_location='cuda',weights_only=True),strict=True)
-    noise=[];policies={s:make_policy(model,config,s,noise) for s in SEEDS}
+    noise=json.loads((out/'noise_trace.json').read_text()) if (out/'noise_trace.json').exists() else [];policies={s:make_policy(model,config,s,noise) for s in SEEDS}
     dummy=SimpleNamespace(num_envs=1,action_space=SimpleNamespace(shape=(1,7)))
     controls=[r for r in json.loads((qualified/'records.json').read_text()) if r['kind']=='control']
     for r in controls:r['path']=str(qualified/(r['episode_id']+'_control.npz'))
+    if (out/'controls.json').exists():controls=json.loads((out/'controls.json').read_text())
     records=json.loads((out/'records.json').read_text()) if (out/'records.json').exists() else []
     atomic_json(out/'invocation.json',dict(created_at=utc_now(),episodes=episodes,seeds=SEEDS,source_sha256=SOURCE_SHA,
         normalization_config_sha256=CONFIG_SHA,qualification_gate_sha256=file_sha256(qualified/'gate.json'),takeover_step=TAKEOVER_STEP,
@@ -42,11 +43,16 @@ def main():
             for ordinal,episode in enumerate(episodes):
                 ref,xml,initial=reference(runtime,h['data'][episode]);np.savez_compressed(out/f'{episode}_reference.npz',**ref)
                 if not any(r['episode_id']==episode for r in controls):
+                    marker=control_dir/(episode+'_started.json');assert not marker.exists(),'Incomplete control attempt retained; do not overwrite'
+                    atomic_json(marker,dict(created_at=utc_now(),episode_id=episode))
                     c=attempt(runtime,ref,xml,initial,control_dir,episode,'control',ordinal);c['path']=str(control_dir/(episode+'_control.npz'));controls.append(c)
                 atomic_json(out/'controls.json',controls)
                 for seed in SEEDS:
                     if any(r['episode_id']==episode and r['flow_seed']==seed for r in records):continue
-                    key=f'{episode}_s{seed}';path=out/key;image=runtime.reset(xml,initial);task=runtime.env.env
+                    key=f'{episode}_s{seed}';path=out/key
+                    marker=out/(key+'_started.json');assert not marker.exists(),'Incomplete natural attempt retained; do not overwrite'
+                    atomic_json(marker,dict(created_at=utc_now(),episode_id=episode,flow_seed=seed))
+                    image=runtime.reset(xml,initial);task=runtime.env.env
                     assert array_hash(image)==inventory[episode]['initial_rgb_sha256'],'Frozen TRAIN initialization RGB changed'
                     policy=policies[seed];policy.set_env(dummy);policy.episode_id=episode;policy.replans=0
                     pixels=[image];states=[];post=[];actions=[];raw_actions=[];flags=[];telemetry=[];takeover=None
@@ -57,7 +63,7 @@ def main():
                             takeover=step;corrector=Corrector(ref)
                         if corrector is None:
                             raw=np.asarray(policy.get_action(dict(pixels=policy_pixels(image),terminated=np.zeros(1,bool))))[0]
-                            action=np.clip(raw,-1,1).astype(np.float32);info=dict(phase='frozen_policy',open_ticks=0,retries=0)
+                            assert np.isfinite(raw).all();action=np.clip(raw,-1,1).astype(np.float32);info=dict(phase='frozen_policy',open_ticks=0,retries=0)
                         else:action,info=corrector.action(task);raw=action.copy()
                         states.append(runtime.state());actions.append(action);raw_actions.append(raw.copy())
                         image,success=runtime.step(action);post.append(runtime.state());pixels.append(image);flags.append(success)

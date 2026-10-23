@@ -5,7 +5,7 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader,Subset
 from .square_training import Experiment
-from .square_corrections import FIT_SEED,ANCHOR_BATCH,EXTRA_BATCH,output_root,source_root,SOURCE_SHA,CONFIG_SHA
+from .square_corrections import FIT_SEED,ANCHOR_BATCH,EXTRA_BATCH,output_root,source_root,SOURCE_SHA,CONFIG_SHA,fit_schedule
 from .datasets import QTrajectoryDataset
 from .transforms import stable_seed
 from .provenance import file_sha256
@@ -18,7 +18,7 @@ class Matched:
     def __init__(self,storage,arm,experiment=None):
         from lewam.train.datasets import TrajectoryDataset,get_start_indices
         self.arm=arm;self.e=e=Experiment(storage) if experiment is None else experiment;e.hook.remove();e.captured.clear()
-        source=source_root(storage);assert file_sha256(source/'lewam_best.pt')==SOURCE_SHA and file_sha256(source/'lewam_config.json')==CONFIG_SHA
+        source=source_root(storage);assert file_sha256(source/'lewam_best.pt')==SOURCE_SHA and file_sha256(source/'lewam_config.json')==CONFIG_SHA,fit_schedule
         config=json.loads((source/'lewam_config.json').read_text());assert config==e.model_cfg
         e.model.load_state_dict(torch.load(source/'lewam_best.pt',map_location='cuda',weights_only=True),strict=True)
         self.optimizer=torch.optim.AdamW(e.model.parameters(),lr=1e-5,weight_decay=1e-4)
@@ -46,12 +46,10 @@ class Matched:
         self.extra_order=np.random.default_rng(stable_seed(FIT_SEED,'square-correction-extra')).permutation(len(self.extra))
 
     def loaders(self,epoch):
-        e=self.e;order=np.random.default_rng(stable_seed(FIT_SEED,epoch,'square-correction-anchor')).permutation(len(e.datasets['train']))
+        e=self.e;order,extra_indices=fit_schedule(len(e.datasets['train']),len(self.extra),epoch)
         kwargs=dict(shuffle=False,num_workers=4,pin_memory=True,prefetch_factor=2)
         base=QTrajectoryDataset(e.datasets['train'],e.bank,seed=FIT_SEED,epoch=epoch,training=True)
         extra=QTrajectoryDataset(self.extra,self.bank,seed=FIT_SEED,epoch=epoch,training=True)
-        stream=(epoch*self.steps*EXTRA_BATCH+np.arange(self.steps*EXTRA_BATCH))%len(self.extra)
-        extra_indices=self.extra_order[stream]
         return (DataLoader(Subset(base,order.tolist()),batch_size=ANCHOR_BATCH,**kwargs),
                 DataLoader(Subset(extra,extra_indices.tolist()),batch_size=EXTRA_BATCH,**kwargs),order,extra_indices)
 

@@ -23,6 +23,7 @@ def main():
     f.tight_layout();f.savefig(fig/'qualification.png',dpi=160);plt.close(f)
     text=['# Square corrective-data experiment','',f'Updated {utc_now()}. Measured results below; pending stages are labelled explicitly.','',
         f'Qualification: **{"passed" if gate.get("passed") else "not passed"}**. '+json.dumps(gate),'','![TRAIN correction qualification](figures/qualification.png)','']
+    if (root/'failure_context.json').exists():text.extend(['Recorded stop: `'+json.dumps(read(root/'failure_context.json'))+'`.',''])
     inventory={};methods=[];evaluation_complete=all((root/'evaluations'/f'{arm}_p{n}_s{s}'/'outcome.json').exists() for arm in ('control','corrective') for n in (10,20) for s in SEEDS)
     if evaluation_complete:
         original=a.storage/'results/rich_supervision/modal'/SOURCE_RUN

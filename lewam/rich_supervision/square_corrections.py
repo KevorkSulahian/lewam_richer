@@ -91,20 +91,24 @@ class Corrector:
             target=self.target;grip=1.
             if s['grasp'] and nut[2,3]-self.pickup_height>=.10:
                 self.index=int(self.ref['lift_index']);self.transition('carry')
-        elif self.phase=='carry':
-            i=min(self.index,int(self.ref['release_index']));self.waypoint_ticks+=1
-            desired_nut=peg@np.linalg.inv(self.ref['peg'][i])@self.ref['nut'][i]
+        elif self.phase in ('carry','lower'):
+            # A square opening has four equivalent level orientations. Choose
+            # the closest once, above the peg, instead of replaying contact tilt.
+            from scipy.spatial.transform import Rotation
+            if not hasattr(self,'placement_rotation') or self.phase=='carry' and self.ticks==1:
+                candidates=[peg[:3,:3]@Rotation.from_euler('z',k*np.pi/2).as_matrix() for k in range(4)]
+                self.placement_rotation=min(candidates,key=lambda r:Rotation.from_matrix(r@nut[:3,:3].T).magnitude())
+            clearance=.15 if self.phase=='carry' else .065
+            desired_nut=pose(peg[:3,3]+peg[:3,:3]@np.array([0.,0.,clearance]),self.placement_rotation)
             target=desired_nut@np.linalg.inv(nut)@eef;grip=1.
             error=pose_error(desired_nut,nut)
-            final=i==int(self.ref['release_index'])
-            reached=error[0]<(.012 if not final else .006) and error[1]<.10
-            # Contact may prevent exact intermediate tracking; keep moving through
-            # the demonstrated tilt/alignment instead of holding against the peg.
-            contact_progress=not final and self.waypoint_ticks>=8 and error[0]<.035 and error[1]<.35
-            release_ready=final and self.waypoint_ticks>=16 and error[0]<.015 and error[1]<.25
-            if reached or contact_progress or release_ready:
-                if not final:self.index=min(i+3,int(self.ref['release_index']));self.waypoint_ticks=0
-                else:self.transition('release')
+            if self.phase=='carry' and error[0]<.01 and error[1]<.12:self.transition('lower')
+            elif self.phase=='lower':
+                horizontal=np.linalg.norm((peg[:3,:3].T@(nut[:3,3]-peg[:3,3]))[:2])
+                # Fingers can support the ring above its final resting height.
+                # Release after centered, level descent; actual completion gates
+                # all data, never proximity alone.
+                if horizontal<.012 and error[1]<.15 and (error[0]<.012 or self.ticks>=28):self.transition('release')
         elif self.phase=='release':
             if self.target is None:self.target=eef.copy()
             target=self.target;grip=-1.;self.open_ticks+=1

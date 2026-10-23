@@ -20,7 +20,10 @@ source verification and source hashes gate every remote stage.
 Use first16 sorted TRAIN demonstrations, never the12 validation failures. A
 simulator-guided corrector follows the TRAIN human hand/object trajectory: object-
 relative approach, verified contact and6cm pickup, peg-relative object transport,
-release near the demonstrated pre-release pose, then open-hand retreat. Object
+level alignment at the closest of four equivalent square orientations above the
+peg, centered descent and release, then open-hand retreat. Failed reference-tilt
+engineering versions are retained; the qualified generator uses human approach
+references and geometric placement feedback. Object
 poses are privileged collection supervision only. It is a new engineering
 controller, not a claimed ready expert or a full MimicGen reproduction.
 
@@ -87,7 +90,8 @@ Repeated validation and one training seed do not establish independent improveme
 
 ## Bounds and completion
 
-Qualification CPU<=3600s, collection GPU<=5400s, independent preparation<=1800s,
+Qualification aggregate CPU<=3600s plus one GPU-rendered version<=900s,
+collection GPU<=5400s, independent preparation<=1800s,
 native parity GPU<=600s, each fit GPU<=5400s, each of eight validation jobs<=1800s.
 At most one GPU at a time; total requested-function proxy<$30, not invoice,
 excluding startup/build/storage/egress. The source gate stops dependent fitting
