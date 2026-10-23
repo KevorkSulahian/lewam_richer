@@ -72,7 +72,12 @@ class Corrector:
                 self.target=eef.copy();self.target[2,3]=max(eef[2,3],task.table_offset[2]+.27)
             target=self.target
             if self.ticks>=10 and pose_error(target,eef)[0]<.012:
-                self.index=0;self.transition('approach')
+                self.index=max(0,int(self.ref['close_index'])-8);self.transition('pregrasp')
+        elif self.phase=='pregrasp':
+            i=int(self.ref['close_index'])
+            target=nut@np.linalg.inv(self.ref['nut'][i])@self.ref['eef'][i];target[2,3]+=.08
+            error=pose_error(target,eef)
+            if error[0]<.012 and error[1]<.12:self.transition('approach')
         elif self.phase=='approach':
             i=min(self.index,int(self.ref['grasp_index']))
             target=nut@np.linalg.inv(self.ref['nut'][i])@self.ref['eef'][i]
@@ -82,17 +87,17 @@ class Corrector:
             if i>=int(self.ref['close_index']) and self.grasp_streak>=3:
                 self.pickup_height=nut[2,3];self.transition('secure_lift')
         elif self.phase=='secure_lift':
-            if self.target is None:self.target=eef.copy();self.target[2,3]+=.085
+            if self.target is None:self.target=eef.copy();self.target[2,3]+=.14
             target=self.target;grip=1.
-            if s['grasp'] and nut[2,3]-self.pickup_height>=.06:
+            if s['grasp'] and nut[2,3]-self.pickup_height>=.10:
                 self.index=int(self.ref['lift_index']);self.transition('carry')
         elif self.phase=='carry':
             i=min(self.index,int(self.ref['release_index']))
             desired_nut=peg@np.linalg.inv(self.ref['peg'][i])@self.ref['nut'][i]
             target=desired_nut@np.linalg.inv(nut)@eef;grip=1.
             error=pose_error(desired_nut,nut)
-            if error[0]<.006 and error[1]<.10:
-                if i<int(self.ref['release_index']):self.index+=1
+            if error[0]<(.012 if i<int(self.ref['release_index']) else .006) and error[1]<.10:
+                if i<int(self.ref['release_index']):self.index=min(i+3,int(self.ref['release_index']))
                 else:self.transition('release')
         elif self.phase=='release':
             if self.target is None:self.target=eef.copy()
@@ -105,7 +110,7 @@ class Corrector:
             self.missing=0 if s['grasp'] else self.missing+1
             if self.missing>=8:
                 self.retries+=1;self.reset();self.retries=min(self.retries,3)
-        if self.phase in ('open_raise','approach','secure_lift') and self.ticks>110:
+        if self.phase in ('open_raise','pregrasp','approach','secure_lift') and self.ticks>110:
             self.retries+=1;self.reset();self.retries=min(self.retries,3)
         return pose_action(s['ctrl'],target,eef,grip),dict(phase=self.phase,reference_index=int(self.index),grasp=s['grasp'],open_ticks=self.open_ticks,retries=self.retries)
 
