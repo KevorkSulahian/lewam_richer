@@ -10,14 +10,14 @@ from lewam.rich_supervision.remote_runtime import run_logged
 app=modal.App('lewam-square-saved-failure-audit')
 manifest=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID/'population.json'
 contract=ROOT/'experiments/rich_supervision/SQUARE_FAILURE_AUDIT_RUN.md'
-image=(image.env({'MUJOCO_GL':'osmesa','PYOPENGL_PLATFORM':'osmesa'})
-    .add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py')
+image=(image.add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py')
     .add_local_file(manifest,str(REMOTE/'experiments/rich_supervision/evidence/modal'/RUN_ID/'population.json'))
     .add_local_file(contract,str(REMOTE/'experiments/rich_supervision/SQUARE_FAILURE_AUDIT_RUN.md')))
 
 @app.function(image=image,cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},
     timeout=3660,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
 def audit():
+    os.environ['MUJOCO_GL']='osmesa';os.environ['PYOPENGL_PLATFORM']='osmesa'
     root=output_root(STORAGE);root.mkdir(parents=True,exist_ok=True)
     if not (root/'started.json').exists():atomic_json(root/'started.json',dict(created_at=utc_now(),deadline=time.time()+3550,gpu_requested=False))
     deadline=json.loads((root/'started.json').read_text())['deadline'];volume.commit();tick=time.monotonic()
