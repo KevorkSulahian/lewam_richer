@@ -36,6 +36,10 @@ def main():
                 for seed in SEEDS:
                     key=f'{arm}_p{n}_s{seed}';r=read(root/'evaluations'/key/'outcome.json')
                     methods.append(dict(key=key,label=f'{arm.title()} +{n} · noise {seed}',seed=seed,arm=arm,pass_number=n,reused=False,outcome=r,path=root/'evaluations'/key))
+        totals={(arm,n):sum(m['outcome']['successes'] for m in methods if m['arm']==arm and m['pass_number']==n) for arm,n in [('frozen',0),('control',10),('control',20),('corrective',10),('corrective',20)]}
+        ranking=sorted(totals,key=lambda key:(-totals[key],key[0]!='frozen',key[1]))
+        verdict=('Retain the frozen model.' if ranking[0]==('frozen',0) else 'The exploratory leading checkpoint needs independent confirmation; no automatic promotion.')
+        text[2:2]=[f"**Measured result:** frozen {totals[('frozen',0)]}/60 ({totals[('frozen',0)]/60:.1%}); ordinary +20 {totals[('control',20)]}/60 ({totals[('control',20)]/60:.1%}); corrective +20 {totals[('corrective',20)]}/60 ({totals[('corrective',20)]/60:.1%}). {verdict}",'','The primary comparison uses the fixed pass-20 endpoints on the same 30 validation starts and two action-noise settings. One fine-tuning seed and repeated validation make this an exploratory result.','']
         ids=[r['episode_id'] for r in methods[0]['outcome']['records']];assert len(ids)==30
         jobs=[]
         for m in methods:
@@ -45,9 +49,7 @@ def main():
             m,r=job;ep=r['episode_id'];path=m['path'];trace=path/f'{ep}.npz';video=path/f'{ep}.mp4'
             assert file_sha256(trace)==r['trace_sha256'] and file_sha256(video)==r['video_sha256']
             with np.load(trace) as t:
-                assert len(t['actions'])==r['steps'] and bool(t['success'].any())==r['success']
-                assert np.isfinite(t['actions']).all() and np.max(np.abs(t['actions']))<=1.000001
-                assert hashlib.sha256(np.ascontiguousarray(t['states'][0]).tobytes()).hexdigest()==r['initial']['state']
+                verify_rollout_trace(t,r)
             frames=int(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-count_frames','-show_entries','stream=nb_read_frames','-of','csv=p=0',str(video)],text=True))
             assert frames==r['steps']+1
             target=out/'media'/m['key']/video.name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(video,target)

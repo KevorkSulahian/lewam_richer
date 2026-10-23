@@ -71,7 +71,10 @@ def main():
             print(json.dumps(phase),flush=True)
             if not a.wait:raise SystemExit('Cloud work is running; no ML submitted by this reader')
     print('Cloud call finished; verifying its complete result and publication',flush=True)
-    assert result['status']=='ml_complete_visual_report_archived_publication_pending',result
+    if result['status']!='ml_complete_visual_report_archived_publication_pending':
+        repair=json.loads(b''.join(v.read_file(prefix+'report_repair_summary.json')))
+        assert repair['status']=='passed' and repair['original_controller']==receipt['call_id'] and repair['all_ml_stages_verified'],repair
+        (EV/'report_repair_summary.json').write_text(json.dumps(repair,indent=2)+'\n')
     summary=json.loads(b''.join(v.read_file(prefix+'controller_summary.json')));assert summary['owner']==receipt['call_id']
     manifest=json.loads(b''.join(v.read_file(prefix+'publication/archive_manifest.json')));assert manifest['evaluation_complete']
     def fetch(item):

@@ -58,3 +58,14 @@ def test_source_pin_matches_existing_completed_pass120_audit():
     rows=json.loads(audit.read_text())['checkpoints']
     assert SOURCE_SHA==rows['vanilla_p120']['sha256'] and SOURCE_SHA!=rows['vanilla_p60']['sha256']
     assert CONFIG_SHA==rows['vanilla_p120']['config_sha256']
+
+def test_report_verifies_recorder_state_digest_with_shape_and_dtype():
+    import hashlib
+    from lewam.rich_supervision.square_corrections import verify_rollout_trace
+    from lewam.rich_supervision.replay import array_sha256
+    trace=dict(actions=np.zeros((2,7),np.float32),states=np.zeros((2,45),np.float64),success=np.zeros(2,bool))
+    record=dict(steps=2,success=False,initial=dict(state=array_sha256(trace['states'][0])))
+    assert record['initial']['state']!=hashlib.sha256(trace['states'][0].tobytes()).hexdigest()
+    verify_rollout_trace(trace,record)
+    trace['states'][0,1]=1
+    with pytest.raises(ValueError):verify_rollout_trace(trace,record)

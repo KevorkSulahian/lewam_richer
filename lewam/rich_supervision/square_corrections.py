@@ -178,3 +178,11 @@ def fit_schedule(anchor_count,extra_count,epoch):
     pool=np.random.default_rng(stable_seed(FIT_SEED,'square-correction-extra')).permutation(extra_count)
     stream=(epoch*steps*EXTRA_BATCH+np.arange(steps*EXTRA_BATCH))%extra_count
     return order,pool[stream]
+
+def verify_rollout_trace(trace,record):
+    """Use the recorder's shape/dtype-aware digest, not a raw-byte digest."""
+    from .replay import array_sha256
+    actions=np.asarray(trace['actions'])
+    if len(actions)!=record['steps'] or bool(trace['success'].any())!=record['success']:raise ValueError('Trace outcome mismatch')
+    if not np.isfinite(actions).all() or np.max(np.abs(actions))>1.000001:raise ValueError('Invalid executed actions')
+    if array_sha256(trace['states'][0])!=record['initial']['state']:raise ValueError('Initial state identity mismatch')

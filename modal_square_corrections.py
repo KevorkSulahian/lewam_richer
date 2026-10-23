@@ -212,3 +212,27 @@ def qualify_gpu(version:str='engineering-v5-reachable-placement'):
         git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
         sources={str(p.relative_to(ROOT)):file_sha256(p) for p in [Path(__file__),contract,ROOT/'scripts/rich/qualify_square_corrections.py',ROOT/'lewam/rich_supervision/square_corrections.py']}))
     print(receipt.read_text(),flush=True)
+
+@app.function(image=image,cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},timeout=1860,
+    retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def rebuild_reports_only():
+    import shutil
+    root=output_root(STORAGE);repair=root/'report_repair';repair.mkdir(parents=True,exist_ok=True)
+    labels=['collection','prepare','parity','fit_control','fit_corrective',*[f'eval_{arm}_p{n}_s{s}' for arm in ('control','corrective') for n in (10,20) for s in (70007,170007)]]
+    checks={label:json.loads((root/'stages'/label/'status.json').read_text())['status'] for label in labels}
+    assert all(status=='passed' for status in checks.values()),checks
+    previous=json.loads((root/'controller_summary.json').read_text());assert previous['owner']=='fc-01M5MP4R97W1BJ519Q0DWG6TNP'
+    for name in ('controller_summary.json','failure_context.json'):
+        if (root/name).exists():shutil.copyfile(root/name,repair/('preserved_'+name))
+    if (root/'failure_context.json').exists():(root/'failure_context.json').unlink()
+    volume.commit();result=execute_stage('report','engineering-v5-reachable-placement')
+    assert result['status']=='passed',result
+    atomic_json(root/'report_repair_summary.json',dict(status='passed',original_controller=previous['owner'],all_ml_stages_verified=True,
+        stage_statuses=checks,repair='Use recorder shape/dtype-aware state digest',new_training_updates=0,new_rollouts=0,policy_inference_calls=0,
+        report_script_sha256=file_sha256(REMOTE/'scripts/rich/report_square_corrections.py')))
+    volume.commit();return dict(status='passed',no_ml_submitted=True)
+
+@app.local_entrypoint()
+def repair_reports():
+    ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID;receipt=ev/'call_report_repair.json';assert not receipt.exists()
+    call=rebuild_reports_only.spawn();atomic_json(receipt,dict(app_id=app.app_id,call_id=call.object_id,created_at=utc_now(),cpu_only=True,new_rollouts=0));print(receipt.read_text(),flush=True)
