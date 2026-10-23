@@ -114,6 +114,15 @@ def controller(qualification,qualification_call,queue_version):
     ledger.put('deadline',time.time()+39000,skip_if_exists=True)
     status='failed';error=None;calls=ledger.get('calls',[])
     queue=root/'queues'/queue_version;queue.mkdir(parents=True,exist_ok=True)
+    if not (queue/'initialized.json').exists():
+        import shutil
+        for name in ('failure_context.json','controller_summary.json'):
+            path=root/name;target=queue/('predecessor_'+name)
+            if path.exists() and not target.exists():shutil.copyfile(path,target)
+        if (root/'failure_context.json').exists():(root/'failure_context.json').unlink()
+        if (root/'publication').exists():shutil.copytree(root/'publication',queue/'predecessor_publication',dirs_exist_ok=True)
+        atomic_json(root/'controller_summary.json',dict(status='running',owner=owner,qualification=qualification,queue_version=queue_version))
+        atomic_json(queue/'initialized.json',dict(owner=owner,created_at=utc_now()));volume.commit()
     def heartbeat(phase):
         atomic_json(root/'controller_heartbeat.json',dict(owner=owner,qualification=qualification,queue_version=queue_version,updated_at=utc_now(),phase=phase,calls=calls));volume.commit()
     try:

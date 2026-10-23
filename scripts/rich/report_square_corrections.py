@@ -94,7 +94,7 @@ def main():
     text.extend(['Start weights: `'+SOURCE_SHA+'`. Original TRAIN-only normalization is preserved. Simulator poses are collection supervision only; learned inference uses images.','',
         'Raw data, videos and checkpoints are outside Git in Modal Volume `lewam-rich-supervision-storage`, under `/results/rich_supervision/modal/'+RUN_ID+'/` and the separate `/checkpoints/square_{control,corrective}_'+RUN_ID+'/` folders.',''])
     (out/'SQUARE_CORRECTIONS_REPORT.md').write_text('\n'.join(text))
-    files=[p for p in out.rglob('*') if p.is_file() and p.name!='archive_manifest.json']
+    files=[p for p in out.rglob('*') if p.is_file() and p.name not in ('archive_manifest.json','archive_readback.json')]
     atomic_json(out/'archive_manifest.json',dict(status='built_readback_pending',evaluation_complete=evaluation_complete,files={str(p.relative_to(out)):dict(sha256=file_sha256(p),bytes=p.stat().st_size) for p in files},
         browser_qa='pending workspace readback',git_publication='pending workspace readback'))
     print(json.dumps(dict(status='passed',evaluation_complete=evaluation_complete,files=len(files))),flush=True)
