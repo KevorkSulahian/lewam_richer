@@ -1,9 +1,7 @@
 # Semantic teacher feasibility
 
-Status: CPU PREPARATION PASSED; one image GPU smoke is waiting for Square scoring to finish. Local supervisor PID27567, app `ap-WOPHwSkqHAec6wJJwqtHON`.
+Status: CPU PREPARATION PASSED; the single original image GPU smoke is queued behind remaining Square scoring. No teacher GPU inference result yet.
 
-All96 fixed Tool Hang Q crops (48 TRAIN/48 validation) match the raw source; pinned model/source/crop-bank checksums passed. CPU preparation is retained. The waiting remote controller was cancelled and replaced with local supervision after the observed Square preemption. An initial local lifecycle-RPC stall was preserved and repaired before any GPU submission; no ML stage was retried.
+Cloud-only controller app `ap-2TIg7cowcnJrzcvpQXJOFx` invokes the isolated deployed endpoint `lewam-semantic-teacher-feasibility/smoke`, app `ap-1fY7SqsgW82hWEpbCfNEWD`. Deployment has no idle GPU minimum. Previous local supervisors were lost in the workspace restart; previous continuation apps are stopped.
 
-[Fixed protocol](TEACHER_FEASIBILITY_RUN.md). Teacher dependencies are isolated; existing baseline runtime is unchanged. No teacher GPU inference result yet, policy update, TEST access or complete cache. Human-gold semantic quality, geometry sensitivity, native student head integration and C/D pilots remain pending.
-
-`artifacts/teacher/supervisor_status.json` records the wait/stage. The bounded no-ML worker `finish_teacher_feasibility.py` reconciles crops/vectors, builds source-backed figures, stops only exact teacher apps, archives/readbacks and waits for Square report publication before committing/pushing. No concurrent Git publication or final12-fit study.
+All96 fixed Tool Hang Q crops/source/model hashes remain verified from completed CPU preparation. That preparation is retained, never rerun. No new policy training, full cache or TEST access; semantic-quality, human gold and C/D pilots remain pending. Read [fixed protocol](TEACHER_FEASIBILITY_RUN.md) and [cloud continuation](CLOUD_CONTINUATION.md). Browser/Git/final exact-app shutdown checks are pending workspace readback. No RLM changes.

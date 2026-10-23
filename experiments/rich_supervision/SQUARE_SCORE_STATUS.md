@@ -1,9 +1,9 @@
 # Square checkpoint and feedback comparisons
 
-Status: RUNNING under durable local supervisor PID25733, app `ap-RKY4B1GD8ILtgAE2IhK9zV`.
+Status: RUNNING ON MODAL. Cloud app `ap-2TIg7cowcnJrzcvpQXJOFx`, controller `fc-01M5KXFJY4SQEK4WKS625B2E31`.
 
-The original CPU controller was preempted by Modal after the six-checkpoint/native-loss audit and first scored30-episode batch passed. Its restart guard stopped resubmission. Original failure and successful batch are retained; the continuation submits only the remaining15 declared cases, never scored retries. Source/native evaluation and fixed contract are unchanged.
+300 original episodes are retained. The workspace server restart killed the local supervisors; the next completed30-episode batch was reconciled from its saved stage/call before continuation. Only six remaining fixed batches/180 episodes are submitted by the restartable cloud controller. The first newly resumed batch has actual episode receipts and all54 protected upstream files pass source verification. No completed or partial scored stage is retried.
 
-[Fixed protocol](SQUARE_SCORE_RUN.md); `evidence/modal/square-score-20261023-v1/` preserves original and continuation source/call receipts.480 new validation attempts total;120 original pass120/execute5 references reused. No fit, TEST access or automatic promotion.
+Read [cloud continuation](CLOUD_CONTINUATION.md) and [fixed protocol](SQUARE_SCORE_RUN.md). `evidence/modal/score-teacher-cloud-20261023-v1/` records source/launch/call receipts. The corresponding durable status is `/results/rich_supervision/modal/score-teacher-cloud-20261023-v1/controller_heartbeat.json` and final `controller_summary.json` on dedicated LeWAM Volume. The old external local automation files are stale and their processes are dead.
 
-`artifacts/square_score/supervisor_status.json` records the active batch. The bounded no-ML completion worker `finish_square_score.py` verifies all numeric/video evidence, builds the20-method/600-recording visual comparison, archives/readbacks, verifies shutdown of both exact score apps, then commits/pushes. Its external automation status/started receipt records state and PID. Original source/checkpoints and RLM resources remain untouched.
+The cloud controller also queues the original teacher image smoke and CPU-only numeric/video verification, charts, viewer and archive readback. Browser QA, final Git publication, local viewing and exact-app shutdown receipts remain pending workspace readback. GPU functions scale down automatically with no idle minimum. No fit, TEST access, checkpoint promotion or RLM changes.
