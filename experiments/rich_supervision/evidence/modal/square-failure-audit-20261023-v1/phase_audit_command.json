@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/audit_square_failures.py",
+    "--storage",
+    "/vol/lewam",
+    "--manifest",
+    "/root/lewam/experiments/rich_supervision/evidence/modal/square-failure-audit-20261023-v1/population.json"
+  ],
+  "elapsed_seconds": 575.165635086,
+  "log": "/vol/lewam/results/rich_supervision/modal/square-failure-audit-20261023-v1/phase_audit.log",
+  "output_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: could not import mimicgen robosuite envs\nWARNING: could not import mimicgen envs\nWARNING: could not import LIBERO envs\nCreated environment with name NutAssemblySquare\nAction size is 7\nROBOMIMIC WARNING(\n    Dataset and installed environment version mismatch!\n    Dataset environment version: 1.5.0\n    Installed environment version: 1.5.1\n)\n{\"episode_id\": \"demo_102\", \"completed\": 20}\n{\"episode_id\": \"demo_105\", \"completed\": 40}\n{\"episode_id\": \"demo_106\", \"completed\": 60}\n{\"episode_id\": \"demo_110\", \"completed\": 80}\n{\"episode_id\": \"demo_113\", \"completed\": 100}\n{\"episode_id\": \"demo_116\", \"completed\": 120}\n{\"episode_id\": \"demo_127\", \"completed\": 140}\n{\"episode_id\": \"demo_135\", \"completed\": 160}\n{\"episode_id\": \"demo_138\", \"completed\": 180}\n{\"episode_id\": \"demo_140\", \"completed\": 200}\n{\"episode_id\": \"demo_155\", \"completed\": 220}\n{\"episode_id\": \"demo_160\", \"completed\": 240}\n{\"episode_id\": \"demo_164\", \"completed\": 260}\n{\"episode_id\": \"demo_174\", \"completed\": 280}\n{\"episode_id\": \"demo_188\", \"completed\": 300}\n{\"episode_id\": \"demo_193\", \"completed\": 320}\n{\"episode_id\": \"demo_196\", \"completed\": 340}\n{\"episode_id\": \"demo_199\", \"completed\": 360}\n{\"episode_id\": \"demo_25\", \"completed\": 380}\n{\"episode_id\": \"demo_30\", \"completed\": 400}\n{\"episode_id\": \"demo_31\", \"completed\": 420}\n{\"episode_id\": \"demo_34\", \"completed\": 440}\n{\"episode_id\": \"demo_36\", \"completed\": 460}\n{\"episode_id\": \"demo_44\", \"completed\": 480}\n{\"episode_id\": \"demo_49\", \"completed\": 500}\n{\"episode_id\": \"demo_59\", \"completed\": 520}\n{\"episode_id\": \"demo_66\", \"completed\": 540}\n{\"episode_id\": \"demo_71\", \"completed\": 560}\n{\"episode_id\": \"demo_92\", \"completed\": 580}\n{\"episode_id\": \"demo_99\", \"completed\": 600}\n",
+  "returncode": 0,
+  "started_at": "2026-10-23T12:51:13.599311+00:00",
+  "status": "passed"
+}

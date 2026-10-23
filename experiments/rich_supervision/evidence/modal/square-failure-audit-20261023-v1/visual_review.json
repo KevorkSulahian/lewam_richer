@@ -1,0 +1,103 @@
+{
+  "cases": [
+    {
+      "episode_id": "demo_110",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "Nut remains low while the hand leaves; sampled peer raises and places it. Exact finger contact is not visually certified."
+    },
+    {
+      "episode_id": "demo_174",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "Hand closes near the nut without an observed pickup; selected same-seed location peer lifts and completes."
+    },
+    {
+      "episode_id": "demo_193",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "contact_without_raise",
+      "observation": "Nut is dragged/repositioned low despite contact; selected peer lifts and completes. Contact force is unresolved."
+    },
+    {
+      "episode_id": "demo_34",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "raised_near_peg_unfinished",
+      "observation": "Nut is raised and approaches the peg, then remains high near it; peer finishes lower. Exact orientation/collision cause is unresolved."
+    },
+    {
+      "episode_id": "demo_36",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "contact_without_raise",
+      "observation": "Brief contact without an observed lift; the other-noise original-policy peer also fails."
+    },
+    {
+      "episode_id": "demo_71",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "native_category": "raised_near_peg_unfinished",
+      "observation": "Nut is raised, approaches the peg and remains high at its top; same-weight execute2 peer completes. Not proof of a causal cadence effect."
+    },
+    {
+      "episode_id": "demo_138",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "Nut remains low despite nearby hand motion; same-seed location peer lifts and completes. Occluded contact remains ambiguous."
+    },
+    {
+      "episode_id": "demo_193",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "raised_near_peg_unfinished",
+      "observation": "Nut is raised high, briefly approaches the peg, and ends low away from it; pass90 peer completes. Exact orientation cause is unresolved."
+    },
+    {
+      "episode_id": "demo_196",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "contact_without_raise",
+      "observation": "Contact and low dragging/repositioning without a clear lift; same-weight execute2 peer raises and completes."
+    },
+    {
+      "episode_id": "demo_31",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "Hand leaves while the nut remains low; same-seed location peer raises and completes."
+    },
+    {
+      "episode_id": "demo_36",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "No observed pickup; other-noise original-policy peer also fails. This does not establish physical impossibility."
+    },
+    {
+      "episode_id": "demo_59",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "native_category": "no_sustained_grasp_or_raise",
+      "observation": "Nut remains low in sampled frames; the same original policy at the other noise seed completes. Late finger contact is visually ambiguous."
+    }
+  ],
+  "limitations": "Not a full-motion human annotation or training gold. Native contact and physical insertion cannot be established visually from every occluded frame; categories remain simulator-derived and descriptive.",
+  "reviewed_at": "2026-10-23T13:20:08.993731+00:00",
+  "reviewer_type": "assistant_selected_frame_inspection",
+  "scope": "All12 primary failures at five fixed events plus all12 selected peer highest/final comparisons; three charts and desktop report screenshot inspected",
+  "source_analysis_sha256": "9d1bd8354c42ecd5a902e370d9af68c9479f9bfa67dc19f7cfdf7911ce1a4e33",
+  "source_figures": {
+    "square_failure_all_settings.png": "c815b7341124a7fd03e79ad20fb6a3f8ebfbc14aad9f8badb3b2f6938ff51134",
+    "square_failure_baseline.png": "9f0428921cfa1702338c02296e843f5122bfeb650f9f4b7aaf35e0f27b69069d",
+    "square_failure_commands.png": "19405bbc9ee6067b622192b998baa2950fb2a2976c0883813d80d638979b3a03",
+    "square_failure_frames_170007.png": "dc1e1096eb3a554f26403bee1797c5a55ac708a64342d39cc942e7171c3f0842",
+    "square_failure_frames_70007.png": "7fe906a7387f9c9954a80939bb04f71044f299ebbfc31b56e4547f889ccd9b54",
+    "square_failure_pairs_170007.png": "3aeec21f6d7f09459c28f86ca7baf44213f94fe9583b8b63147aca5a874d7490",
+    "square_failure_pairs_70007.png": "fb82063491a48a2b5cfd43f73d94cdb3314d4517deb75d1afaf3e4ea4c4cd41b"
+  },
+  "status": "complete_with_stated_ambiguities"
+}

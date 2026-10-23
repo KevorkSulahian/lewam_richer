@@ -1,0 +1,360 @@
+{
+  "binding": {
+    "counts": [
+      20,
+      30,
+      12
+    ],
+    "expected": [
+      "24/30",
+      "17/30",
+      "21/30",
+      "19/30",
+      "19/30",
+      "21/30",
+      "21/30",
+      "21/30",
+      "20/30",
+      "21/30",
+      "24/30",
+      "17/30",
+      "20/30",
+      "18/30",
+      "17/30",
+      "23/30",
+      "22/30",
+      "18/30",
+      "19/30",
+      "17/30"
+    ],
+    "findingMatches": true,
+    "scores": [
+      "24/30",
+      "17/30",
+      "21/30",
+      "19/30",
+      "19/30",
+      "21/30",
+      "21/30",
+      "21/30",
+      "20/30",
+      "21/30",
+      "24/30",
+      "17/30",
+      "20/30",
+      "18/30",
+      "17/30",
+      "23/30",
+      "22/30",
+      "18/30",
+      "19/30",
+      "17/30"
+    ],
+    "sourceMatches": true
+  },
+  "charts": [
+    {
+      "loaded": true,
+      "src": "figures/square_failure_baseline.png"
+    },
+    {
+      "loaded": true,
+      "src": "figures/square_failure_all_settings.png"
+    },
+    {
+      "loaded": true,
+      "src": "figures/square_failure_commands.png"
+    }
+  ],
+  "checked_at": "2026-10-23T13:16:49.703Z",
+  "eventSeek": {
+    "actual": [
+      5,
+      5
+    ],
+    "durations": [
+      20.05,
+      7.55
+    ],
+    "expected": 5
+  },
+  "methods_checked": 20,
+  "mobile": {
+    "scrollWidth": 390,
+    "stacked": true,
+    "width": 390
+  },
+  "playback": [
+    3.182196,
+    3.17664
+  ],
+  "reviews": [
+    {
+      "episode": "demo_110",
+      "expectedEpisode": "demo_110",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_110.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_110.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/vanilla_p120_e2_s70007/demo_110.mp4",
+          "source": "agent/vanilla_p120_e2_s70007/demo_110.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_174",
+      "expectedEpisode": "demo_174",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_174.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_174.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/location_p120_e5_s70007/demo_174.mp4",
+          "source": "agent/location_p120_e5_s70007/demo_174.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_193",
+      "expectedEpisode": "demo_193",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Finger contact; no 4 cm raise",
+          "expected": "Finger contact; no 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_193.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_193.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/location_p60_e5_s70007/demo_193.mp4",
+          "source": "agent/location_p60_e5_s70007/demo_193.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_34",
+      "expectedEpisode": "demo_34",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Raised and approached peg; unfinished",
+          "expected": "Raised and approached peg; unfinished",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_34.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_34.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/location_p120_e5_s70007/demo_34.mp4",
+          "source": "agent/location_p120_e5_s70007/demo_34.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_36",
+      "expectedEpisode": "demo_36",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Finger contact; no 4 cm raise",
+          "expected": "Finger contact; no 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_36.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_36.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_36.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_36.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_71",
+      "expectedEpisode": "demo_71",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Raised and approached peg; unfinished",
+          "expected": "Raised and approached peg; unfinished",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_71.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_71.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/vanilla_p120_e2_s70007/demo_71.mp4",
+          "source": "agent/vanilla_p120_e2_s70007/demo_71.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_138",
+      "expectedEpisode": "demo_138",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_138.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_138.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/location_p120_e5_s170007/demo_138.mp4",
+          "source": "agent/location_p120_e5_s170007/demo_138.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_193",
+      "expectedEpisode": "demo_193",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Raised and approached peg; unfinished",
+          "expected": "Raised and approached peg; unfinished",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_193.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_193.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/vanilla_p90_e5_s170007/demo_193.mp4",
+          "source": "agent/vanilla_p90_e5_s170007/demo_193.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_196",
+      "expectedEpisode": "demo_196",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "Finger contact; no 4 cm raise",
+          "expected": "Finger contact; no 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_196.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_196.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/vanilla_p120_e2_s170007/demo_196.mp4",
+          "source": "agent/vanilla_p120_e2_s170007/demo_196.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_31",
+      "expectedEpisode": "demo_31",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_31.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_31.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/location_p120_e5_s170007/demo_31.mp4",
+          "source": "agent/location_p120_e5_s170007/demo_31.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_36",
+      "expectedEpisode": "demo_36",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_36.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_36.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Finger contact; no 4 cm raise",
+          "expected": "Finger contact; no 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_36.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_36.mp4",
+          "width": 224
+        }
+      ]
+    },
+    {
+      "episode": "demo_59",
+      "expectedEpisode": "demo_59",
+      "leftMatches": true,
+      "rightMatches": true,
+      "stages": [
+        {
+          "displayed": "No sustained grasp or 4 cm raise",
+          "expected": "No sustained grasp or 4 cm raise",
+          "expectedSource": "agent/vanilla_p120_e5_s170007/demo_59.mp4",
+          "source": "agent/vanilla_p120_e5_s170007/demo_59.mp4",
+          "width": 224
+        },
+        {
+          "displayed": "Completed",
+          "expected": "Completed",
+          "expectedSource": "agent/vanilla_p120_e5_s70007/demo_59.mp4",
+          "source": "agent/vanilla_p120_e5_s70007/demo_59.mp4",
+          "width": 224
+        }
+      ]
+    }
+  ],
+  "status": "passed",
+  "uncaught_exceptions": 0,
+  "url": "http://127.0.0.1:4191/"
+}

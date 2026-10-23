@@ -1,0 +1,50 @@
+{
+  "definition": "Saved nut-root height during native3cm-per-axis XY proximity; height limit0.82+0.05m, not verified physical insertion",
+  "no_new_rollouts": true,
+  "rows": [
+    {
+      "episode_id": "demo_34",
+      "ever_on_peg": false,
+      "feature_sha256": "94b0bf05f27711b2e2b4cc6dbc53a3eab5537ecdb3d9ed4587d69c7538e9c1e5",
+      "final_nut_z_m": 0.9557349370880346,
+      "maximum_tilt_while_near_deg": 14.503875344916967,
+      "method": "vanilla_p120_e5_s70007",
+      "minimum_height_excess_while_near_cm": 8.424252458102977,
+      "minimum_nut_z_while_near_m": 0.9542425245810298,
+      "minimum_tilt_while_near_deg": 2.728106372759007,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 279,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s70007/demo_34.npz"
+    },
+    {
+      "episode_id": "demo_71",
+      "ever_on_peg": false,
+      "feature_sha256": "c6b96679f87345fcca5dee58f0df4bd9fafe29fd09ca9d4b808a5621c6b1b19d",
+      "final_nut_z_m": 0.934143924439706,
+      "maximum_tilt_while_near_deg": 74.91292280409878,
+      "method": "vanilla_p120_e5_s70007",
+      "minimum_height_excess_while_near_cm": 4.900601150062778,
+      "minimum_nut_z_while_near_m": 0.9190060115006278,
+      "minimum_tilt_while_near_deg": 3.7239627555189077,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 316,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s70007/demo_71.npz"
+    },
+    {
+      "episode_id": "demo_193",
+      "ever_on_peg": false,
+      "feature_sha256": "ea81bc7f939fd98d03a3acce8c3b7603ad7dffef7559d56f7bd53441cb902717",
+      "final_nut_z_m": 0.8299894729288877,
+      "maximum_tilt_while_near_deg": 9.301385914438935,
+      "method": "vanilla_p120_e5_s170007",
+      "minimum_height_excess_while_near_cm": 24.08787993556715,
+      "minimum_nut_z_while_near_m": 1.1108787993556715,
+      "minimum_tilt_while_near_deg": 8.226466938536861,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 6,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s170007/demo_193.npz"
+    }
+  ],
+  "status": "passed",
+  "test_access": false
+}

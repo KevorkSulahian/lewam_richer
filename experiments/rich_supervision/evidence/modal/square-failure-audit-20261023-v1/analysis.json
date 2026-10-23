@@ -1,0 +1,751 @@
+{
+  "cadence_command_diagnostics": [
+    {
+      "arm": "vanilla",
+      "execute": 2,
+      "means": {
+        "candidate_metrics": {
+          "rotation_change_mean": 0.028156624066953857,
+          "translation_change_mean": 0.18172684262196223
+        },
+        "reference_metrics": {
+          "rotation_change_mean": 0.022628754035880168,
+          "translation_change_mean": 0.16720639939109486
+        }
+      },
+      "minimum_compared_steps": 100,
+      "paired_recordings": 60,
+      "recordings_with_increased_translation_change": 51,
+      "rotation_change_increase_pct": 24.42852143917731,
+      "translation_change_increase_pct": 8.684143240776422,
+      "unique_starts": 30
+    },
+    {
+      "arm": "vanilla",
+      "execute": 1,
+      "means": {
+        "candidate_metrics": {
+          "rotation_change_mean": 0.0363019404001534,
+          "translation_change_mean": 0.21342568298180897
+        },
+        "reference_metrics": {
+          "rotation_change_mean": 0.022628754035880168,
+          "translation_change_mean": 0.16720639939109486
+        }
+      },
+      "minimum_compared_steps": 100,
+      "paired_recordings": 60,
+      "recordings_with_increased_translation_change": 60,
+      "rotation_change_increase_pct": 60.42394708340115,
+      "translation_change_increase_pct": 27.64205422700805,
+      "unique_starts": 30
+    },
+    {
+      "arm": "location",
+      "execute": 2,
+      "means": {
+        "candidate_metrics": {
+          "rotation_change_mean": 0.027996649981165925,
+          "translation_change_mean": 0.18067664429545402
+        },
+        "reference_metrics": {
+          "rotation_change_mean": 0.02280795476399362,
+          "translation_change_mean": 0.1687146065135797
+        }
+      },
+      "minimum_compared_steps": 100,
+      "paired_recordings": 60,
+      "recordings_with_increased_translation_change": 48,
+      "rotation_change_increase_pct": 22.749498018838477,
+      "translation_change_increase_pct": 7.090102054033776,
+      "unique_starts": 30
+    },
+    {
+      "arm": "location",
+      "execute": 1,
+      "means": {
+        "candidate_metrics": {
+          "rotation_change_mean": 0.03614210191493233,
+          "translation_change_mean": 0.21437680770953496
+        },
+        "reference_metrics": {
+          "rotation_change_mean": 0.02280795476399362,
+          "translation_change_mean": 0.1687146065135797
+        }
+      },
+      "minimum_compared_steps": 100,
+      "paired_recordings": 60,
+      "recordings_with_increased_translation_change": 60,
+      "rotation_change_increase_pct": 58.46270430169833,
+      "translation_change_increase_pct": 27.064758730465897,
+      "unique_starts": 30
+    }
+  ],
+  "created_at": "2026-10-23T13:16:26.491424+00:00",
+  "interpretation": "Observed stages and command differences; not proof of a training mechanism or causal root cause",
+  "method_counts": {
+    "location_p120_e1_s170007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 7,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 5,
+      "raised_never_near_peg": 0,
+      "success": 17
+    },
+    "location_p120_e1_s70007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 6,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 0,
+      "success": 21
+    },
+    "location_p120_e2_s170007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 4,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 5,
+      "raised_never_near_peg": 0,
+      "success": 19
+    },
+    "location_p120_e2_s70007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 2,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 6,
+      "raised_never_near_peg": 0,
+      "success": 20
+    },
+    "location_p120_e5_s170007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 3,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 3,
+      "raised_never_near_peg": 0,
+      "success": 23
+    },
+    "location_p120_e5_s70007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 3,
+      "no_sustained_grasp_or_raise": 4,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 0,
+      "raised_never_near_peg": 0,
+      "success": 21
+    },
+    "location_p60_e5_s170007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 1,
+      "no_sustained_grasp_or_raise": 3,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 1,
+      "success": 22
+    },
+    "location_p60_e5_s70007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 7,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 0,
+      "raised_never_near_peg": 0,
+      "success": 21
+    },
+    "location_p90_e5_s170007": {
+      "contact_without_raise": 3,
+      "hold_lost_returned_low": 1,
+      "no_sustained_grasp_or_raise": 3,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 4,
+      "raised_never_near_peg": 1,
+      "success": 18
+    },
+    "location_p90_e5_s70007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 2,
+      "no_sustained_grasp_or_raise": 5,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 0,
+      "raised_never_near_peg": 0,
+      "success": 21
+    },
+    "vanilla_p120_e1_s170007": {
+      "contact_without_raise": 3,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 5,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 4,
+      "raised_never_near_peg": 1,
+      "success": 17
+    },
+    "vanilla_p120_e1_s70007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 6,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 4,
+      "raised_never_near_peg": 0,
+      "success": 19
+    },
+    "vanilla_p120_e2_s170007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 1,
+      "no_sustained_grasp_or_raise": 6,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 1,
+      "success": 18
+    },
+    "vanilla_p120_e2_s70007": {
+      "contact_without_raise": 4,
+      "hold_lost_returned_low": 3,
+      "no_sustained_grasp_or_raise": 2,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 1,
+      "raised_never_near_peg": 1,
+      "success": 19
+    },
+    "vanilla_p120_e5_s170007": {
+      "contact_without_raise": 1,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 4,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 1,
+      "raised_never_near_peg": 0,
+      "success": 24
+    },
+    "vanilla_p120_e5_s70007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 2,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 0,
+      "success": 24
+    },
+    "vanilla_p60_e5_s170007": {
+      "contact_without_raise": 4,
+      "hold_lost_returned_low": 0,
+      "no_sustained_grasp_or_raise": 7,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 0,
+      "success": 17
+    },
+    "vanilla_p60_e5_s70007": {
+      "contact_without_raise": 5,
+      "hold_lost_returned_low": 1,
+      "no_sustained_grasp_or_raise": 6,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 1,
+      "raised_never_near_peg": 0,
+      "success": 17
+    },
+    "vanilla_p90_e5_s170007": {
+      "contact_without_raise": 2,
+      "hold_lost_returned_low": 1,
+      "no_sustained_grasp_or_raise": 5,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 2,
+      "raised_never_near_peg": 0,
+      "success": 20
+    },
+    "vanilla_p90_e5_s70007": {
+      "contact_without_raise": 3,
+      "hold_lost_returned_low": 2,
+      "no_sustained_grasp_or_raise": 3,
+      "peg_region_hand_near": 0,
+      "peg_region_then_lost": 0,
+      "raised_near_peg_unfinished": 0,
+      "raised_never_near_peg": 1,
+      "success": 21
+    }
+  },
+  "native_states_checked": 145955,
+  "no_new_rollouts": true,
+  "no_training": true,
+  "paired_changes": [
+    {
+      "candidate": "vanilla_p60_e5_s70007",
+      "gained": 2,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 9,
+      "lost_failure_categories": {
+        "contact_without_raise": 2,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 5,
+        "raised_near_peg_unfinished": 1
+      },
+      "net": -7,
+      "reference": "vanilla_p120_e5_s70007"
+    },
+    {
+      "candidate": "vanilla_p90_e5_s70007",
+      "gained": 4,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 2,
+        "raised_near_peg_unfinished": 2
+      },
+      "lost": 7,
+      "lost_failure_categories": {
+        "contact_without_raise": 3,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 2,
+        "raised_never_near_peg": 1
+      },
+      "net": -3,
+      "reference": "vanilla_p120_e5_s70007"
+    },
+    {
+      "candidate": "vanilla_p120_e2_s70007",
+      "gained": 2,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 7,
+      "lost_failure_categories": {
+        "contact_without_raise": 2,
+        "hold_lost_returned_low": 2,
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 1,
+        "raised_never_near_peg": 1
+      },
+      "net": -5,
+      "reference": "vanilla_p120_e5_s70007"
+    },
+    {
+      "candidate": "vanilla_p120_e1_s70007",
+      "gained": 2,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 7,
+      "lost_failure_categories": {
+        "no_sustained_grasp_or_raise": 4,
+        "raised_near_peg_unfinished": 3
+      },
+      "net": -5,
+      "reference": "vanilla_p120_e5_s70007"
+    },
+    {
+      "candidate": "location_p60_e5_s70007",
+      "gained": 3,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 2,
+        "no_sustained_grasp_or_raise": 1
+      },
+      "lost": 3,
+      "lost_failure_categories": {
+        "no_sustained_grasp_or_raise": 3
+      },
+      "net": 0,
+      "reference": "location_p120_e5_s70007"
+    },
+    {
+      "candidate": "location_p90_e5_s70007",
+      "gained": 3,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 1,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 1
+      },
+      "lost": 3,
+      "lost_failure_categories": {
+        "contact_without_raise": 1,
+        "no_sustained_grasp_or_raise": 2
+      },
+      "net": 0,
+      "reference": "location_p120_e5_s70007"
+    },
+    {
+      "candidate": "location_p120_e2_s70007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 1
+      },
+      "lost": 2,
+      "lost_failure_categories": {
+        "raised_near_peg_unfinished": 2
+      },
+      "net": -1,
+      "reference": "location_p120_e5_s70007"
+    },
+    {
+      "candidate": "location_p120_e1_s70007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "hold_lost_returned_low": 1
+      },
+      "lost": 1,
+      "lost_failure_categories": {
+        "no_sustained_grasp_or_raise": 1
+      },
+      "net": 0,
+      "reference": "location_p120_e5_s70007"
+    },
+    {
+      "candidate": "vanilla_p60_e5_s170007",
+      "gained": 0,
+      "gained_reference_failure_categories": {},
+      "lost": 7,
+      "lost_failure_categories": {
+        "contact_without_raise": 2,
+        "no_sustained_grasp_or_raise": 3,
+        "raised_near_peg_unfinished": 2
+      },
+      "net": -7,
+      "reference": "vanilla_p120_e5_s170007"
+    },
+    {
+      "candidate": "vanilla_p90_e5_s170007",
+      "gained": 2,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 1,
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 6,
+      "lost_failure_categories": {
+        "contact_without_raise": 1,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 2,
+        "raised_near_peg_unfinished": 2
+      },
+      "net": -4,
+      "reference": "vanilla_p120_e5_s170007"
+    },
+    {
+      "candidate": "vanilla_p120_e2_s170007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 1
+      },
+      "lost": 7,
+      "lost_failure_categories": {
+        "contact_without_raise": 1,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 3,
+        "raised_near_peg_unfinished": 1,
+        "raised_never_near_peg": 1
+      },
+      "net": -6,
+      "reference": "vanilla_p120_e5_s170007"
+    },
+    {
+      "candidate": "vanilla_p120_e1_s170007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "contact_without_raise": 1
+      },
+      "lost": 8,
+      "lost_failure_categories": {
+        "no_sustained_grasp_or_raise": 3,
+        "raised_near_peg_unfinished": 4,
+        "raised_never_near_peg": 1
+      },
+      "net": -7,
+      "reference": "vanilla_p120_e5_s170007"
+    },
+    {
+      "candidate": "location_p60_e5_s170007",
+      "gained": 3,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 2
+      },
+      "lost": 4,
+      "lost_failure_categories": {
+        "contact_without_raise": 1,
+        "hold_lost_returned_low": 1,
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 1
+      },
+      "net": -1,
+      "reference": "location_p120_e5_s170007"
+    },
+    {
+      "candidate": "location_p90_e5_s170007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "no_sustained_grasp_or_raise": 1
+      },
+      "lost": 6,
+      "lost_failure_categories": {
+        "contact_without_raise": 2,
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 2,
+        "raised_never_near_peg": 1
+      },
+      "net": -5,
+      "reference": "location_p120_e5_s170007"
+    },
+    {
+      "candidate": "location_p120_e2_s170007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 5,
+      "lost_failure_categories": {
+        "contact_without_raise": 1,
+        "no_sustained_grasp_or_raise": 1,
+        "raised_near_peg_unfinished": 3
+      },
+      "net": -4,
+      "reference": "location_p120_e5_s170007"
+    },
+    {
+      "candidate": "location_p120_e1_s170007",
+      "gained": 1,
+      "gained_reference_failure_categories": {
+        "raised_near_peg_unfinished": 1
+      },
+      "lost": 7,
+      "lost_failure_categories": {
+        "no_sustained_grasp_or_raise": 4,
+        "raised_near_peg_unfinished": 3
+      },
+      "net": -6,
+      "reference": "location_p120_e5_s170007"
+    }
+  ],
+  "persistent_failed_starts": [
+    "demo_36"
+  ],
+  "placement_detail": [
+    {
+      "episode_id": "demo_34",
+      "ever_on_peg": false,
+      "feature_sha256": "94b0bf05f27711b2e2b4cc6dbc53a3eab5537ecdb3d9ed4587d69c7538e9c1e5",
+      "final_nut_z_m": 0.9557349370880346,
+      "maximum_tilt_while_near_deg": 14.503875344916967,
+      "method": "vanilla_p120_e5_s70007",
+      "minimum_height_excess_while_near_cm": 8.424252458102977,
+      "minimum_nut_z_while_near_m": 0.9542425245810298,
+      "minimum_tilt_while_near_deg": 2.728106372759007,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 279,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s70007/demo_34.npz"
+    },
+    {
+      "episode_id": "demo_71",
+      "ever_on_peg": false,
+      "feature_sha256": "c6b96679f87345fcca5dee58f0df4bd9fafe29fd09ca9d4b808a5621c6b1b19d",
+      "final_nut_z_m": 0.934143924439706,
+      "maximum_tilt_while_near_deg": 74.91292280409878,
+      "method": "vanilla_p120_e5_s70007",
+      "minimum_height_excess_while_near_cm": 4.900601150062778,
+      "minimum_nut_z_while_near_m": 0.9190060115006278,
+      "minimum_tilt_while_near_deg": 3.7239627555189077,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 316,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s70007/demo_71.npz"
+    },
+    {
+      "episode_id": "demo_193",
+      "ever_on_peg": false,
+      "feature_sha256": "ea81bc7f939fd98d03a3acce8c3b7603ad7dffef7559d56f7bd53441cb902717",
+      "final_nut_z_m": 0.8299894729288877,
+      "maximum_tilt_while_near_deg": 9.301385914438935,
+      "method": "vanilla_p120_e5_s170007",
+      "minimum_height_excess_while_near_cm": 24.08787993556715,
+      "minimum_nut_z_while_near_m": 1.1108787993556715,
+      "minimum_tilt_while_near_deg": 8.226466938536861,
+      "native_height_threshold_m": 0.87,
+      "near_steps": 6,
+      "source_feature_path": "results/rich_supervision/modal/square-failure-audit-20261023-v1/features/vanilla_p120_e5_s170007/demo_193.npz"
+    }
+  ],
+  "primary_cases": [
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_110",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "vanilla_p120_e2_s70007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 9,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_174",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "location_p120_e5_s70007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 2,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "contact_without_raise",
+      "episode_id": "demo_193",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "location_p60_e5_s70007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 1,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "raised_near_peg_unfinished",
+      "episode_id": "demo_34",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "location_p120_e5_s70007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 5,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "contact_without_raise",
+      "episode_id": "demo_36",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "vanilla_p120_e5_s170007",
+      "peer_kind": "same_start_other_seed_also_failed",
+      "same_seed_successful_alternatives": 0,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "raised_near_peg_unfinished",
+      "episode_id": "demo_71",
+      "flow_seed": 70007,
+      "method": "vanilla_p120_e5_s70007",
+      "peer": "vanilla_p120_e2_s70007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 9,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_138",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "location_p120_e5_s170007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 5,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "raised_near_peg_unfinished",
+      "episode_id": "demo_193",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "vanilla_p90_e5_s170007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 1,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "contact_without_raise",
+      "episode_id": "demo_196",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "vanilla_p120_e2_s170007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 3,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_31",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "location_p120_e5_s170007",
+      "peer_kind": "same_start_seed_other_setting_success",
+      "same_seed_successful_alternatives": 1,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_36",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "vanilla_p120_e5_s70007",
+      "peer_kind": "same_start_other_seed_also_failed",
+      "same_seed_successful_alternatives": 0,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    },
+    {
+      "category": "no_sustained_grasp_or_raise",
+      "episode_id": "demo_59",
+      "flow_seed": 170007,
+      "method": "vanilla_p120_e5_s170007",
+      "peer": "vanilla_p120_e5_s70007",
+      "peer_kind": "same_start_other_seed_success",
+      "same_seed_successful_alternatives": 0,
+      "selection": "All12 original-policy failures; peer preference fixed in analysis code; outcome-selected illustration"
+    }
+  ],
+  "primary_failed_recordings": 12,
+  "primary_failed_unique_starts": 10,
+  "primary_lift_threshold_sensitivity": {
+    "2": {
+      "contact_without_raise": 3,
+      "no_sustained_grasp_or_raise": 6,
+      "raised_near_peg_unfinished": 3
+    },
+    "4": {
+      "contact_without_raise": 3,
+      "no_sustained_grasp_or_raise": 6,
+      "raised_near_peg_unfinished": 3
+    },
+    "6": {
+      "contact_without_raise": 3,
+      "no_sustained_grasp_or_raise": 6,
+      "raised_near_peg_unfinished": 3
+    }
+  },
+  "primary_phase_counts": {
+    "contact_without_raise": 3,
+    "hold_lost_returned_low": 0,
+    "no_sustained_grasp_or_raise": 6,
+    "peg_region_hand_near": 0,
+    "peg_region_then_lost": 0,
+    "raised_near_peg_unfinished": 3,
+    "raised_never_near_peg": 0
+  },
+  "recordings": 600,
+  "same_seed_alternative_recovers": 9,
+  "source_hashes": {
+    "action_analysis.json": "b9d39a855ca1cab2837ba9a27a3496a5fcd17a972697bd8b6651572ef466e22b",
+    "placement_detail.json": "46d5ea3566d895b84227245ecd1a92eac0ca4e4436f9f70d41c3420ce660f3af",
+    "population.json": "826d77426df262185cc3b76653d6f071955128a322c43adb6e914f708de1aa8e",
+    "records.json": "62ba86ccde53f6eab6cfb3d7035ac804e6d561c9437e8ecdc2bdda9c84386acb",
+    "render_gate.json": "c36b2d08bbb1c92a3d1cd44707f2823f172a52c088c5b0d6e38fb38dc34a84a3",
+    "runtime.json": "8414119ef322be60582957428cce2ed93f4df4c5dada2be92aa66d052ff002d3",
+    "summary.json": "73dfe038795f7ab7d34e0d3613e4772a0d006bfdbcb73ecb2f463b207c7d5a83"
+  },
+  "status": "passed",
+  "test_access": false,
+  "unique_starts": 30
+}
