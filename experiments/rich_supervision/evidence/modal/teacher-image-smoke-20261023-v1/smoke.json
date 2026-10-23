@@ -1,0 +1,35 @@
+{
+  "cd_policy_fits": false,
+  "created_at": "2026-10-23T09:09:34.796228+00:00",
+  "dimension": 768,
+  "files": {
+    "cache/train/manifest.json": "a0b06c165a371a9eef0e33fbaa03029f94edb395b5fe6ca5e27e3148fd6bb4c3",
+    "cache/train/rows.json": "3f2fe7b8dce41b7b06662b6378beb6ce2789adffc1b7b589e0ba4c7760cd6c29",
+    "cache/train/vectors.npy": "0aef920ba2a73a0c91bd70264fbd09c411191f03d20ddc62b29f8ff0c6badab0",
+    "cache/validation/manifest.json": "61cf87032ed577aad8cdc31d9ab8582d66c2a20d252bd5ccd9768e48a6a4b175",
+    "cache/validation/rows.json": "a1978db9a09f9b8325ec8cec5cba536e609482ba3045b2b5e871ff1b9e0c714e",
+    "cache/validation/vectors.npy": "3039f2d4941bb95cb987fa104fc0b9186858ebf2d92e88f8baff9fecc3b39164",
+    "preprocessing.json": "238a949631256ad8b2e6b5ede83e4c12363b0655b4efad464d93fee173847252",
+    "runtime.json": "ab897b38c718310929e3a4d1022644d00a5c19db18ff32ff4b4a815dd11a8553",
+    "validation_similarity.npy": "762ff23aa8de5e765ea5ae3253596457ee810d4d2f4b737f1fc85310e7a2b1ad"
+  },
+  "full_cache_extracted": false,
+  "image_rows": 96,
+  "image_seconds": 8.095868084000003,
+  "images_per_second": 11.857900722187702,
+  "norm_max": 1.0000001192092896,
+  "norm_min": 0.9999998807907104,
+  "partitions": {
+    "train": 48,
+    "validation": 48
+  },
+  "peak_gpu_allocated_bytes": 4161975296,
+  "policy_updates": 0,
+  "repeat_tolerance": 0.0002,
+  "repeated_max_absolute_error": 0.0,
+  "semantic_quality_gate": "PENDING: no human-reviewed retrieval gold; technical smoke is not G4 completion",
+  "status": "passed",
+  "teacher_trainable_parameters": 0,
+  "test_access": false,
+  "text_smoke": true
+}

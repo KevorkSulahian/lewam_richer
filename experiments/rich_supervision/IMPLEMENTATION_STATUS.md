@@ -14,7 +14,7 @@ some describe an earlier state that later studies superseded.
 | G1 original P baseline and reference evaluations | Completed; evaluation seeds are not independent training replicas |
 | G2 split/statistics/crops/allowlists | Engineering implemented and validated; human-gold quality gate pending |
 | G3 grounding/RNG/checkpoint/pilot infrastructure | Implemented for oracle/engineering pilots; core human-reviewed B remains unfinished |
-| G4 semantic image teacher, aligned cache, C/D pilots | Not implemented/run; cached teacher metadata is not inference evidence |
+| G4 semantic image teacher, aligned cache, C/D pilots | 96-image technical inference/cache smoke passed; semantic quality, full cache, native student head and C/D pilots pending |
 | G5 full Tool Hang A/B/C/D × seeds42/0/1 | Not run; later P-initialized recovery replicas and Square fits do not substitute |
 | G5 matched final-latent and future-state physical probes | Partial supporting diagnostics only; full common-space suite pending |
 | G6 artifact-backed reporting | Completed for executed milestones; original complete four-arm FINAL_REPORT remains pending |

@@ -90,6 +90,7 @@ def reconcile(v,summary):
     return passed
 
 def report(passed):
+    (EXP/'figures').mkdir(parents=True,exist_ok=True)
     figures=[]
     if passed:
         import numpy as np
