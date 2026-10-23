@@ -9,7 +9,7 @@ from lewam.rich_supervision.provenance import atomic_json,utc_now,verify_source_
 from lewam.rich_supervision.remote_runtime import run_logged
 app=modal.App('lewam-square-corrections')
 contract=ROOT/'experiments/rich_supervision/SQUARE_CORRECTIONS_RUN.md'
-image=image.add_local_file(contract,str(REMOTE/'experiments/rich_supervision/SQUARE_CORRECTIONS_RUN.md'))
+image=image.add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py').add_local_file(contract,str(REMOTE/'experiments/rich_supervision/SQUARE_CORRECTIONS_RUN.md'))
 
 @app.function(image=image,cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},timeout=3660,
     startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
