@@ -1,0 +1,634 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-23T19:56:28.776Z",
+  "binding": {
+    "methods": [
+      "frozen_s70007",
+      "frozen_s170007",
+      "control_p10_s70007",
+      "control_p10_s170007",
+      "control_p20_s70007",
+      "control_p20_s170007",
+      "corrective_p10_s70007",
+      "corrective_p10_s170007",
+      "corrective_p20_s70007",
+      "corrective_p20_s170007"
+    ],
+    "episodes": [
+      "demo_102",
+      "demo_105",
+      "demo_106",
+      "demo_110",
+      "demo_113",
+      "demo_116",
+      "demo_127",
+      "demo_135",
+      "demo_138",
+      "demo_140",
+      "demo_155",
+      "demo_160",
+      "demo_164",
+      "demo_174",
+      "demo_188",
+      "demo_193",
+      "demo_196",
+      "demo_199",
+      "demo_25",
+      "demo_30",
+      "demo_31",
+      "demo_34",
+      "demo_36",
+      "demo_44",
+      "demo_49",
+      "demo_59",
+      "demo_66",
+      "demo_71",
+      "demo_92",
+      "demo_99"
+    ],
+    "reused": 2
+  },
+  "checks": [
+    {
+      "episode": "demo_102",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_102.mp4",
+          "expected": "media/control_p20_s70007/demo_102.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_102.mp4",
+          "expected": "media/corrective_p20_s70007/demo_102.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_105",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_105.mp4",
+          "expected": "media/control_p20_s70007/demo_105.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_105.mp4",
+          "expected": "media/corrective_p20_s70007/demo_105.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_106",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_106.mp4",
+          "expected": "media/control_p20_s70007/demo_106.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_106.mp4",
+          "expected": "media/corrective_p20_s70007/demo_106.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_110",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_110.mp4",
+          "expected": "media/control_p20_s70007/demo_110.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_110.mp4",
+          "expected": "media/corrective_p20_s70007/demo_110.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_113",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_113.mp4",
+          "expected": "media/control_p20_s70007/demo_113.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_113.mp4",
+          "expected": "media/corrective_p20_s70007/demo_113.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_116",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_116.mp4",
+          "expected": "media/control_p20_s70007/demo_116.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_116.mp4",
+          "expected": "media/corrective_p20_s70007/demo_116.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_127",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_127.mp4",
+          "expected": "media/control_p20_s70007/demo_127.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_127.mp4",
+          "expected": "media/corrective_p20_s70007/demo_127.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_135",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_135.mp4",
+          "expected": "media/control_p20_s70007/demo_135.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_135.mp4",
+          "expected": "media/corrective_p20_s70007/demo_135.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_138",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_138.mp4",
+          "expected": "media/control_p20_s70007/demo_138.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_138.mp4",
+          "expected": "media/corrective_p20_s70007/demo_138.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_140",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_140.mp4",
+          "expected": "media/control_p20_s70007/demo_140.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_140.mp4",
+          "expected": "media/corrective_p20_s70007/demo_140.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_155",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_155.mp4",
+          "expected": "media/control_p20_s70007/demo_155.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_155.mp4",
+          "expected": "media/corrective_p20_s70007/demo_155.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_160",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_160.mp4",
+          "expected": "media/control_p20_s70007/demo_160.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_160.mp4",
+          "expected": "media/corrective_p20_s70007/demo_160.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_164",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_164.mp4",
+          "expected": "media/control_p20_s70007/demo_164.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_164.mp4",
+          "expected": "media/corrective_p20_s70007/demo_164.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_174",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_174.mp4",
+          "expected": "media/control_p20_s70007/demo_174.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_174.mp4",
+          "expected": "media/corrective_p20_s70007/demo_174.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_188",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_188.mp4",
+          "expected": "media/control_p20_s70007/demo_188.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_188.mp4",
+          "expected": "media/corrective_p20_s70007/demo_188.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_193",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_193.mp4",
+          "expected": "media/control_p20_s70007/demo_193.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_193.mp4",
+          "expected": "media/corrective_p20_s70007/demo_193.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_196",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_196.mp4",
+          "expected": "media/control_p20_s70007/demo_196.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_196.mp4",
+          "expected": "media/corrective_p20_s70007/demo_196.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_199",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_199.mp4",
+          "expected": "media/control_p20_s70007/demo_199.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_199.mp4",
+          "expected": "media/corrective_p20_s70007/demo_199.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_25",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_25.mp4",
+          "expected": "media/control_p20_s70007/demo_25.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_25.mp4",
+          "expected": "media/corrective_p20_s70007/demo_25.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_30",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_30.mp4",
+          "expected": "media/control_p20_s70007/demo_30.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_30.mp4",
+          "expected": "media/corrective_p20_s70007/demo_30.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_31",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_31.mp4",
+          "expected": "media/control_p20_s70007/demo_31.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_31.mp4",
+          "expected": "media/corrective_p20_s70007/demo_31.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_34",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_34.mp4",
+          "expected": "media/control_p20_s70007/demo_34.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_34.mp4",
+          "expected": "media/corrective_p20_s70007/demo_34.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_36",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_36.mp4",
+          "expected": "media/control_p20_s70007/demo_36.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_36.mp4",
+          "expected": "media/corrective_p20_s70007/demo_36.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        }
+      ]
+    },
+    {
+      "episode": "demo_44",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_44.mp4",
+          "expected": "media/control_p20_s70007/demo_44.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_44.mp4",
+          "expected": "media/corrective_p20_s70007/demo_44.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_49",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_49.mp4",
+          "expected": "media/control_p20_s70007/demo_49.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_49.mp4",
+          "expected": "media/corrective_p20_s70007/demo_49.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_59",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_59.mp4",
+          "expected": "media/control_p20_s70007/demo_59.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_59.mp4",
+          "expected": "media/corrective_p20_s70007/demo_59.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_66",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_66.mp4",
+          "expected": "media/control_p20_s70007/demo_66.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_66.mp4",
+          "expected": "media/corrective_p20_s70007/demo_66.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_71",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_71.mp4",
+          "expected": "media/control_p20_s70007/demo_71.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_71.mp4",
+          "expected": "media/corrective_p20_s70007/demo_71.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_92",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_92.mp4",
+          "expected": "media/control_p20_s70007/demo_92.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_92.mp4",
+          "expected": "media/corrective_p20_s70007/demo_92.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    },
+    {
+      "episode": "demo_99",
+      "result": [
+        {
+          "source": "media/control_p20_s70007/demo_99.mp4",
+          "expected": "media/control_p20_s70007/demo_99.mp4",
+          "decoded": true,
+          "display": "Native failure",
+          "expectedDisplay": "Native failure"
+        },
+        {
+          "source": "media/corrective_p20_s70007/demo_99.mp4",
+          "expected": "media/corrective_p20_s70007/demo_99.mp4",
+          "decoded": true,
+          "display": "Native success",
+          "expectedDisplay": "Native success"
+        }
+      ]
+    }
+  ],
+  "playback": [
+    0.802904,
+    0.802886
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "stacked": true,
+    "videoWidth": 358
+  },
+  "uncaught_exceptions": 0
+}

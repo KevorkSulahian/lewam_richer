@@ -1,0 +1,25 @@
+{
+  "arms": [
+    {
+      "arm": "control",
+      "first_timestamp": "2026/10/23 16:05:19.991",
+      "last_timestamp": "2026/10/23 16:12:03.291",
+      "maximum_observed_device_memory_mib": 6449.0,
+      "mean_device_utilization_percent": 74.39356435643565,
+      "measurement": "1-second NVML device sampling over the recorded interval; partial fit coverage, not an exact PyTorch allocator peak",
+      "samples": 404,
+      "source_sha256": "99e187a7809524d5dd9ee0de02adeab92515cb7a5549a2702711cbc5460abcf1"
+    },
+    {
+      "arm": "corrective",
+      "first_timestamp": "2026/10/23 16:20:17.874",
+      "last_timestamp": "2026/10/23 16:31:37.386",
+      "maximum_observed_device_memory_mib": 6454.0,
+      "mean_device_utilization_percent": 79.2235294117647,
+      "measurement": "1-second NVML device sampling over the recorded interval; partial fit coverage, not an exact PyTorch allocator peak",
+      "samples": 680,
+      "source_sha256": "ae8caefd19c83028789304680f88ded6a25b0c0f05cc7706cd6ab2636cde8aae"
+    }
+  ],
+  "status": "recorded"
+}
