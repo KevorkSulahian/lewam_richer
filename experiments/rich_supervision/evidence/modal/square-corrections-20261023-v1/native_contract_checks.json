@@ -1,0 +1,51 @@
+{
+  "anchor_starts_per_pass": 17180,
+  "cpu_only": true,
+  "helper_sha256": "6799219a759bbef0483143048a3c01ef94d74c95ee5ce7edc68b19aabf810654",
+  "largest_correction_pool": 6144,
+  "maximum_extra_exposure": 19,
+  "minimum_extra_exposure": 18,
+  "model_inference_calls": 0,
+  "native_sample_checks": [
+    {
+      "future": 7,
+      "history": [
+        1,
+        2
+      ],
+      "row": 2,
+      "valid_action_targets": 10
+    },
+    {
+      "future": 15,
+      "history": [
+        9,
+        10
+      ],
+      "row": 10,
+      "valid_action_targets": 5
+    },
+    {
+      "future": 21,
+      "history": [
+        16,
+        16
+      ],
+      "row": 16,
+      "valid_action_targets": 10
+    },
+    {
+      "future": 31,
+      "history": [
+        25,
+        26
+      ],
+      "row": 26,
+      "valid_action_targets": 5
+    }
+  ],
+  "new_training_updates": 0,
+  "passes": 20,
+  "status": "passed",
+  "updates_per_arm": 7160
+}

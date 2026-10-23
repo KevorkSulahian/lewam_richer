@@ -93,12 +93,15 @@ class Corrector:
                 self.index=int(self.ref['lift_index']);self.transition('carry')
         elif self.phase in ('carry','lower'):
             # A square opening has four equivalent level orientations. Choose
-            # the closest once, above the peg, instead of replaying contact tilt.
+            # the source demonstration's reachable quarter-turn above the peg,
+            # instead of replaying contact tilt. Ring symmetry does not imply
+            # equal arm reachability for every attached gripper orientation.
             from scipy.spatial.transform import Rotation
             if not hasattr(self,'placement_rotation') or self.phase=='carry' and self.ticks==1:
                 candidates=[peg[:3,:3]@Rotation.from_euler('z',k*np.pi/2).as_matrix() for k in range(4)]
-                self.placement_rotation=min(candidates,key=lambda r:Rotation.from_matrix(r@nut[:3,:3].T).magnitude())
-            clearance=.15 if self.phase=='carry' else .065
+                source_orientation=self.ref['nut'][int(self.ref['release_index']),:3,:3]
+                self.placement_rotation=min(candidates,key=lambda r:Rotation.from_matrix(r@source_orientation.T).magnitude())
+            clearance=.12 if self.phase=='carry' else .065
             desired_nut=pose(peg[:3,3]+peg[:3,:3]@np.array([0.,0.,clearance]),self.placement_rotation)
             target=desired_nut@np.linalg.inv(nut)@eef;grip=1.
             error=pose_error(desired_nut,nut)

@@ -106,7 +106,7 @@ def execute_stage(label,qualification):
 def controller(qualification,qualification_call,queue_version):
     from lewam.rich_supervision.cloud_queue import claim_submission
     # Fixed maximum requested-function reservations; excludes startup/build/storage/egress.
-    reserved=5400*.00085992+1800*.00014032+600*.00085992+2*5400*.00085992+8*1800*.00085992+1800*.00014032+39000*.00001778+3600*.00014032+900*.00085992
+    reserved=5400*.00085992+1800*.00014032+600*.00085992+2*5400*.00085992+8*1800*.00085992+1800*.00014032+39000*.00001778+2400*.00014032+1800*.00085992
     assert reserved<30
     root=output_root(STORAGE);root.mkdir(parents=True,exist_ok=True)
     ledger=modal.Dict.from_name('lewam-'+RUN_ID+'-'+__import__('hashlib').sha256((qualification+queue_version).encode()).hexdigest()[:8],create_if_missing=True);owner=modal.current_function_call_id()
@@ -166,7 +166,7 @@ def controller(qualification,qualification_call,queue_version):
     volume.commit();return dict(status=status,error=error)
 
 @app.local_entrypoint()
-def run_all(qualification:str='engineering-v4-geometric-placement',queue_version:str='pipeline-v2'):
+def run_all(qualification:str='engineering-v5-reachable-placement',queue_version:str='pipeline-v3'):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     receipt=ev/f'call_controller_{qualification}_{queue_version}.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
     previous=json.loads((ev/f'call_{qualification}.json').read_text())
@@ -194,7 +194,7 @@ def qualify_native(version):
     return qualify.local(version,native_gpu=True)
 
 @app.local_entrypoint()
-def qualify_gpu(version:str='engineering-v4-geometric-placement'):
+def qualify_gpu(version:str='engineering-v5-reachable-placement'):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID;receipt=ev/f'call_{version}.json'
     assert not receipt.exists(),'Do not duplicate source qualification'
     call=qualify_native.spawn(version)
