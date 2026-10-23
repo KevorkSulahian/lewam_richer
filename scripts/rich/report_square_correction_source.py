@@ -12,12 +12,12 @@ def main():
     collection=json.loads((a.evidence/'collection/summary.json').read_text());m=json.loads((a.evidence/'prepared/manifest.json').read_text());a.figures.mkdir(parents=True,exist_ok=True)
     f,axes=plt.subplots(1,2,figsize=(12,4),facecolor='#f8fafc',gridspec_kw={'width_ratios':[1.4,1]})
     values=[collection['attempts'],collection['eligible'],collection['corrected'],m['selected_traces']]
-    labels=['Fixed TRAIN prefixes','Below high-lift trigger at6s','Verified task completion','Successful clean-control match']
+    labels=['Fixed TRAIN prefixes','Below high-lift trigger at 6 s','Verified task completion','Successful clean-control match']
     axes[0].barh(range(4),values,color=['#64748b','#2563eb','#0d9488','#059669']);axes[0].set_yticks(range(4),labels);axes[0].invert_yaxis();axes[0].set_xlim(0,106);axes[0].set_xlabel('Number of trajectories')
     for i,n in enumerate(values):axes[0].text(n+1,i,str(n),va='center')
     actual=[m['selected_traces'],m['distinct_demos'],m['eligible_starts']];needed=[12,8,512]
-    axes[1].barh(range(3),np.array(actual)/needed,color='#0d9488');axes[1].set_yticks(range(3),['Correction traces','Distinct TRAIN starts','Usable fitting windows']);axes[1].invert_yaxis();axes[1].axvline(1,color='#475569',ls='--');axes[1].set_xlim(0,3.2);axes[1].set_xlabel('Actual / predeclared minimum')
-    for i,(x,n) in enumerate(zip(actual,needed)):axes[1].text(x/n+.04,i,f'{x} / {n}',va='center')
+    axes[1].barh(range(3),np.array(actual)/needed,color='#0d9488');axes[1].set_yticks(range(3),['Correction traces','Distinct TRAIN starts','Usable fitting windows']);axes[1].invert_yaxis();axes[1].axvline(1,color='#475569',ls='--');axes[1].set_xlim(0,3.9);axes[1].set_xlabel('Actual / predeclared minimum')
+    for i,(x,n) in enumerate(zip(actual,needed)):axes[1].text(x/n+.04,i,f'{x:,} / {n:,}',va='center')
     f.suptitle('Independent TRAIN correction source · data audit passed',fontweight='bold');f.tight_layout();f.savefig(a.figures/'square_corrections_data_source.png',dpi=170);plt.close(f)
     record=json.loads((a.example/'record.json').read_text());assert hashlib.sha256((a.example/'example.mp4').read_bytes()).hexdigest()==record['video_sha256'];telemetry=json.loads((a.example/'example.json').read_text());take=record['takeover_step']
     grasp=next(i+1 for i,t in enumerate(telemetry) if i>=take and t['native_grasp'])

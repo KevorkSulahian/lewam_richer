@@ -89,7 +89,24 @@ def main():
         target=EV/'completed'/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b''.join(v.read_file(prefix+name)))
     for name in ['comparison.json','archive_manifest.json','archive_readback.json']:
         (EV/name).write_bytes(b''.join(v.read_file(prefix+'publication/'+name)))
+    resources=[]
+    for arm in ('control','corrective'):
+        csv=ART/(arm+'_gpu_samples.csv')
+        if not csv.exists():continue
+        samples=[]
+        for line in csv.read_text().splitlines():
+            columns=[c.strip() for c in line.split(',')]
+            try:samples.append((columns[0],float(columns[2]),float(columns[3])))
+            except (ValueError,IndexError):continue
+        if samples:resources.append(dict(arm=arm,samples=len(samples),first_timestamp=samples[0][0],last_timestamp=samples[-1][0],maximum_observed_device_memory_mib=max(r[1] for r in samples),mean_device_utilization_percent=sum(r[2] for r in samples)/len(samples),source_sha256=file_sha256(csv),measurement='1-second NVML device sampling over the recorded interval; partial fit coverage, not an exact PyTorch allocator peak'))
+    atomic_json(EV/'gpu_resource_sampling.json',dict(status='recorded',arms=resources))
+    run(sys.executable,'scripts/rich/report_square_correction_components.py','--evidence',EV/'completed','--output',VIEWER/'figures/component_losses.png')
     report=(VIEWER/'SQUARE_CORRECTIONS_REPORT.md').read_text()
+    report+='\n![Native objective component curves](figures/component_losses.png)\n'
+    height=EV/'height_audit.json'
+    if height.exists():
+        audit=read(height);report+='\nThe fixed TRAIN takeover trigger measures a 4 cm rise above the recorded original initial pose. Among the 15 selected continuations, '+str(audit['existing_grasp_at_takeover'])+' already had a grasp at takeover and '+str(audit['previously_sustained_grasp_and_4cm_above_settled'])+' had previously achieved a sustained grasp with 4 cm lift above the settled reference. Height/window reconstruction error was '+str(audit['maximum_height_error_m'])+' m; no training selection changed.\n'
+    report+='\n![Verified TRAIN data source](figures/square_corrections_data_source.png)\n\n![Representative TRAIN continuation](figures/square_corrections_source_example.png)\n'
     for path in (VIEWER/'figures').glob('*.png'):
         target=EXP/'figures'/('square_corrections_'+path.name);shutil.copyfile(path,target);report=report.replace('figures/'+path.name,'figures/'+target.name)
     (EXP/'SQUARE_CORRECTIONS_REPORT.md').write_text(report+'\n[Interactive inference comparison](http://127.0.0.1:4192/) · [full measured comparison](evidence/modal/'+RUN_ID+'/comparison.json).\n')
@@ -106,6 +123,7 @@ def main():
     archive='/artifacts/square_corrections/'+RUN_ID+'/final'
     pairs=[(p,archive+'/report/'+str(p.relative_to(ROOT))) for item in paths for p in ([item] if item.is_file() else item.rglob('*')) if p.is_file()]
     pairs.extend((p,archive+'/viewer/'+str(p.relative_to(VIEWER))) for p in VIEWER.rglob('*') if p.is_file())
+    pairs.extend((p,archive+'/telemetry/'+p.name) for p in ART.glob('*_gpu_samples.csv'))
     with v.batch_upload(force=True) as batch:
         for local,remote in pairs:batch.put_file(local,remote)
     for local,remote in pairs:assert hashlib.sha256(b''.join(v.read_file(remote))).hexdigest()==file_sha256(local)

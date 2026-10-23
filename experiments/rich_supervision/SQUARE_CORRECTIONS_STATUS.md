@@ -1,7 +1,7 @@
 # Square corrective-data study
 
-Status: **TRAIN data and GPU parity verified; ordinary fine-tuning running on Modal**.
-Corrective fine-tuning, matched native evaluation and visual publication follow in the durable queue.
+Status: **TRAIN data and GPU parity verified; ordinary20-pass copy complete; corrective copy training on Modal**.
+Matched native evaluation and visual publication follow in the durable queue.
 No learned-policy improvement is claimed yet.
 
 ![Qualified correction source and experiment flow](figures/square_corrections_pipeline_status.png)
@@ -11,7 +11,7 @@ No learned-policy improvement is claimed yet.
 | Keep the best execution setting | Original ordinary pass120, execute5; reused validation24/30 at each noise seed |
 | Qualify independent corrections | **Passed:**14/16 clean,13/16 disturbed,12 successful matched pairs with measured miss>=5mm |
 | Collect policy-visited TRAIN states | Complete:96 fixed prefixes,19 takeovers,17 verified completions;15 matched-control traces across11 TRAIN starts and1,343 fitting windows passed the independent audit |
-| Matched fine-tuning | Ordinary branch running from verified pass120; corrective branch queued; each20 complete ordinary-data passes |
+| Matched fine-tuning | Ordinary20-pass copy complete:7,160 updates and exact20-fold ordinary coverage; corrective copy running; both start from the same verified pass120 weights |
 | Compare native completion | Queued: both copies at passes10/20, same30 validation starts/two noise seeds;240 new recordings plus60 reused references |
 | Visual publication | Cloud figures, paired comparison and inference viewer queued; final browser/readback/shutdown/Git publication follows |
 
@@ -19,8 +19,10 @@ The controller scores above qualify a **TRAIN data source**. They are not learne
 model scores. All unsuccessful controls and interventions remain in the ledger;
 success alone does not make a trace eligible when its matched clean control fails.
 The height trigger measures rise above the original recorded initial pose. It can
-include partially progressed grasps; a separate absolute-height audit documents
-them without changing selection or training. The six-second takeover rule does not establish that the frozen policy would fail
+include partially progressed grasps; the absolute-height audit found4 of15 takeovers with an existing grasp and2 with
+a prior sustained grasp and4cm lift above a settled reference. Every selected
+height/window reproduced exactly, with no selection/training change. Windows
+overlap; the source breadth is15 trajectories across11 TRAIN starts. The six-second takeover rule does not establish that the frozen policy would fail
 if allowed the whole400-action episode.
 
 ![Verified TRAIN source](figures/square_corrections_data_source.png)
