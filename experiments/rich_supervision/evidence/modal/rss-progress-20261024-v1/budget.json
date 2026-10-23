@@ -1,0 +1,37 @@
+{
+  "allocations": {
+    "collection": 40.0,
+    "confirmation": 110.0,
+    "development": 60.0,
+    "diagnostics": 30.0,
+    "extension": 40.0,
+    "overhead": 20.0
+  },
+  "ceiling_usd": 300.0,
+  "entries": {
+    "diagnostics-v1": {
+      "actual_usd": null,
+      "category": "diagnostics",
+      "maximum_usd": 2.1154032,
+      "state": "reserved"
+    },
+    "initial-overhead-reserve": {
+      "actual_usd": null,
+      "category": "overhead",
+      "maximum_usd": 5.0,
+      "state": "reserved"
+    }
+  },
+  "invoice_reconciled": false,
+  "overhead_scope": "Reserve for diagnostic image build, incremental storage and egress; no free-credit assumptions; reconcile before later stages",
+  "pricing_checked_local_date": "2026-10-24",
+  "pricing_source": "https://modal.com/pricing",
+  "rates": {
+    "L40S": 0.000542,
+    "cpu_core": 1.31e-05,
+    "egress_gib": 0.04,
+    "memory_gib": 2.22e-06,
+    "volume_gib_month": 0.09
+  },
+  "run_id": "rss-progress-20261024-v1"
+}
