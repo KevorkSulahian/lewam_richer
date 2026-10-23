@@ -23,3 +23,20 @@ def test_gate_requires_physical_miss_and_paired_success():
 def test_gate_rejects_duplicate_or_mismatched_sources():
     rows=population();rows[-1]=rows[-3].copy()
     with pytest.raises(ValueError):qualification_gate(rows)
+
+def test_windows_exclude_policy_actions_and_require_valid_future():
+    from lewam.rich_supervision.square_corrections import corrective_starts
+    heights=np.zeros(180);heights[150:]=.05
+    rows=corrective_starts(heights,120,180)
+    assert rows.min()==120 and rows.max()==160 and len(rows)==41
+    assert not len(corrective_starts(np.zeros(180),120,180))
+    with pytest.raises(ValueError):corrective_starts(heights,None,180)
+
+def test_success_filter_requires_clean_control_and_train_membership():
+    from lewam.rich_supervision.square_corrections import select_corrections
+    controls=[dict(episode_id=f'demo_{i}',qualified_success=True) for i in range(16)]
+    rows=[dict(episode_id=c['episode_id'],flow_seed=70007,qualified_success=True,eligible_failed_pickup=True) for c in controls]
+    selected,gate=select_corrections(rows,controls,[c['episode_id'] for c in controls]);assert gate['passed'] and len(selected)==16
+    controls[0]['qualified_success']=False
+    selected,_=select_corrections(rows,controls,[c['episode_id'] for c in controls]);assert len(selected)==15
+    with pytest.raises(ValueError):select_corrections(rows,controls,['demo_0'])

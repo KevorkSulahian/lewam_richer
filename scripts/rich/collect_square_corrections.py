@@ -21,6 +21,7 @@ def main():
     assert json.loads((qualified/'gate.json').read_text())['passed']
     source=a.storage/'datasets/square/ph/demo_v15.hdf5';assert file_sha256(source)==DATASET_SHA256
     split=json.loads((prepared_root(a.storage)/'split.json').read_text());episodes=sorted(split['partitions']['train'])[:48]
+    inventory={r['episode_id']:r for r in split['episodes']}
     out=root/'collection';out.mkdir(parents=True,exist_ok=True);control_dir=out/'controls';control_dir.mkdir(exist_ok=True)
     config_path=source_root(a.storage)/'lewam_config.json';weights=source_root(a.storage)/'lewam_best.pt'
     assert file_sha256(config_path)==CONFIG_SHA and file_sha256(weights)==SOURCE_SHA
@@ -45,6 +46,7 @@ def main():
                 for seed in SEEDS:
                     if any(r['episode_id']==episode and r['flow_seed']==seed for r in records):continue
                     key=f'{episode}_s{seed}';path=out/key;image=runtime.reset(xml,initial);task=runtime.env.env
+                    assert array_hash(image)==inventory[episode]['initial_rgb_sha256'],'Frozen TRAIN initialization RGB changed'
                     policy=policies[seed];policy.set_env(dummy);policy.episode_id=episode;policy.replans=0
                     pixels=[image];states=[];post=[];actions=[];raw_actions=[];flags=[];telemetry=[];takeover=None
                     z=float(scene(task)['nut'][2,3]);raised=False;ever_success=False;corrector=None;streak=0

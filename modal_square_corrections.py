@@ -38,3 +38,114 @@ def main(version:str='engineering_v1'):
         git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
         sources={str(p.relative_to(ROOT)):file_sha256(p) for p in [Path(__file__),contract,ROOT/'scripts/rich/qualify_square_corrections.py',ROOT/'lewam/rich_supervision/square_corrections.py']}))
     print(receipt.read_text(),flush=True)
+
+# All dependent jobs are serialized by the durable cloud controller below.
+@app.function(image=image,gpu='L40S',cpu=(8,8),memory=(98304,98304),volumes={str(STORAGE):volume},
+    timeout=5520,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def gpu_stage(label,qualification):
+    return execute_stage(label,qualification)
+
+@app.function(image=image,cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},
+    timeout=1860,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def cpu_stage(label,qualification):
+    os.environ['MUJOCO_GL']='osmesa';os.environ['PYOPENGL_PLATFORM']='osmesa'
+    return execute_stage(label,qualification)
+
+def execute_stage(label,qualification):
+    root=output_root(STORAGE);out=root/'stages'/label;out.mkdir(parents=True,exist_ok=True)
+    owner=modal.current_function_call_id();started=out/'started.json'
+    if started.exists():assert json.loads(started.read_text())['owner']==owner,'Another call already owns stage'
+    else:atomic_json(started,dict(owner=owner,created_at=utc_now()))
+    if (out/'status.json').exists():return json.loads((out/'status.json').read_text())
+    if label=='collection':script='collect_square_corrections';extra=['--qualification',qualification];limit=5400;gpu=True
+    elif label=='prepare':script='prepare_square_corrections';extra=[];limit=1800;gpu=False
+    elif label=='report':script='report_square_corrections';extra=['--qualification',qualification];limit=1800;gpu=False
+    elif label=='parity':script='check_square_correction_parity';extra=[];limit=600;gpu=True
+    elif label.startswith('fit_'):script='train_square_corrections';extra=['--arm',label[4:]];limit=5400;gpu=True
+    elif label.startswith('eval_'):script='evaluate_square_corrections';extra=['--case-id',label[5:]];limit=1800;gpu=True
+    else:raise ValueError('Unknown fixed stage '+label)
+    tick=time.monotonic();error=None
+    try:
+        check=verify_source_snapshot(REMOTE,REMOTE/'experiments/rich_supervision/evidence/phase0/upstream_snapshot.json')
+        atomic_json(out/'protected_source.json',check);assert check['status']=='passed'
+        start_record=json.loads(started.read_text())
+        if 'deadline' not in start_record:
+            start_record['deadline']=time.time()+limit;atomic_json(started,start_record)
+        remaining=start_record['deadline']-time.time();assert remaining>0,'Original stage wall bound reached'
+        command=[sys.executable,'scripts/rich/'+script+'.py','--storage',str(STORAGE),*extra]
+        result=run_logged(command,root=REMOTE,output=out,name='execution',timeout=min(limit,remaining),commit=volume.commit)
+        assert result['status']=='passed',result
+        if label=='report':
+            import hashlib
+            publication=root/'publication';manifest=json.loads((publication/'archive_manifest.json').read_text())
+            volume.commit();verified=[]
+            for relative,entry in manifest['files'].items():
+                digest=hashlib.sha256();size=0
+                for block in volume.read_file('/'+str((publication/relative).relative_to(STORAGE))):digest.update(block);size+=len(block)
+                assert digest.hexdigest()==entry['sha256'] and size==entry['bytes']
+                verified.append(relative)
+            atomic_json(publication/'archive_readback.json',dict(status='passed',files=verified,browser_qa='pending',git_publication='pending'))
+        status='passed'
+    except Exception as exc:status='failed';error=f'{type(exc).__name__}: {exc}'
+    seconds=time.monotonic()-tick
+    record=dict(status=status,label=label,error=error,seconds=seconds,gpu_requested=gpu,
+        resource_proxy_usd_not_invoice=seconds*(.00085992 if gpu else .00014032),source_script_sha256=file_sha256(REMOTE/'scripts/rich'/f'{script}.py'))
+    atomic_json(out/'status.json',record);volume.commit();return record
+
+@app.function(image=image,cpu=(1,1),memory=(2048,2048),volumes={str(STORAGE):volume},
+    timeout=39600,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def controller(qualification,qualification_call):
+    from lewam.rich_supervision.cloud_queue import claim_submission
+    # Fixed maximum requested-function reservations; excludes startup/build/storage/egress.
+    reserved=5400*.00085992+1800*.00014032+600*.00085992+2*5400*.00085992+8*1800*.00085992+1800*.00014032+39000*.00001778+3600*.00014032
+    assert reserved<30
+    root=output_root(STORAGE);root.mkdir(parents=True,exist_ok=True)
+    ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True);owner=modal.current_function_call_id()
+    ledger.put('owner',owner,skip_if_exists=True);assert ledger.get('owner')==owner,'Another controller owns this study'
+    ledger.put('deadline',time.time()+39000,skip_if_exists=True)
+    status='failed';error=None;calls=ledger.get('calls',[])
+    def heartbeat(phase):
+        atomic_json(root/'controller_heartbeat.json',dict(owner=owner,updated_at=utc_now(),phase=phase,calls=calls));volume.commit()
+    try:
+        heartbeat('waiting_for_source_qualification')
+        result=modal.FunctionCall.from_id(qualification_call).get(timeout=3660)
+        volume.reload();assert result['status']=='passed',result
+        assert json.loads((root/'qualification'/qualification/'gate.json').read_text())['passed']
+        stages=['collection','prepare','parity','fit_control','fit_corrective',
+            *[f'eval_{arm}_p{n}_s{seed}' for arm in ('control','corrective') for n in (10,20) for seed in (70007,170007)]]
+        for label in stages:
+            volume.reload();path=root/'stages'/label/'status.json'
+            if path.exists():
+                assert json.loads(path.read_text())['status']=='passed','Failed stage cannot be silently resubmitted';continue
+            limit=1920 if label=='prepare' or label.startswith('eval_') else 720 if label=='parity' else 5520
+            assert time.time()+limit<ledger.get('deadline'),'Cloud wall bound reached'
+            function=cpu_stage if label=='prepare' else gpu_stage
+            key='stage:'+label
+            if ledger.get(key) is None:assert not (root/'stages'/label/'started.json').exists(),'Unknown prior stage'
+            claim=claim_submission(ledger,key,lambda:function.spawn(label,qualification),time.time,limit)
+            if not any(r['label']==label for r in calls):calls.append(dict(label=label,call_id=claim['call_id']));ledger.put('calls',calls)
+            heartbeat(label);call=modal.FunctionCall.from_id(claim['call_id'])
+            try:result=call.get(timeout=max(1,min(limit,claim['deadline']-time.time())))
+            except Exception:call.cancel(terminate_containers=True);raise
+            volume.reload();assert result['status']=='passed',result
+        a=json.loads((root/'fits/control/summary.json').read_text());b=json.loads((root/'fits/corrective/summary.json').read_text())
+        assert a['order_hashes']==b['order_hashes'] and a['updates']==b['updates'] and a['initial_state_sha256']==b['initial_state_sha256']
+        claim=claim_submission(ledger,'cpu:report',lambda:cpu_stage.spawn('report',qualification),time.time,1920)
+        heartbeat('cpu_visual_report_and_readback')
+        report=modal.FunctionCall.from_id(claim['call_id']).get(timeout=max(1,min(1920,claim['deadline']-time.time())))
+        volume.reload();assert report['status']=='passed',report
+        status='ml_complete_visual_report_archived_publication_pending'
+    except Exception as exc:error=f'{type(exc).__name__}: {exc}'
+    atomic_json(root/'controller_summary.json',dict(status=status,error=error,completed_at=utc_now(),owner=owner,calls=calls,
+        no_extra_ml_queued=True,test_access=False,publication='pending verified visual report and Git push'))
+    volume.commit();return dict(status=status,error=error)
+
+@app.local_entrypoint()
+def run_all(qualification:str='engineering-v2-direct-pregrasp'):
+    ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    receipt=ev/'call_controller.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
+    previous=json.loads((ev/f'call_{qualification}.json').read_text())
+    call=controller.spawn(qualification,previous['call_id'])
+    atomic_json(receipt,dict(created_at=utc_now(),app_id=app.app_id,call_id=call.object_id,qualification=qualification,
+        qualification_call=previous['call_id'],git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()))
+    print(receipt.read_text(),flush=True)

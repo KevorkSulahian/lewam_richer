@@ -125,3 +125,23 @@ def qualification_gate(records):
     return dict(passed=sum(r['qualified_success'] for r in controls.values())>=14 and sum(r['qualified_success'] for r in disturbed)>=12 and len(pairs)>=12,
         control_successes=sum(r['qualified_success'] for r in controls.values()),miss_successes=sum(r['qualified_success'] for r in disturbed),
         paired_distinct_demos=len(pairs),requirements=dict(controls=14,misses=12,paired_distinct=12))
+
+def corrective_starts(heights,takeover,actions):
+    """Only expert action starts, with complete native five-frame future state."""
+    if takeover is None or not 2<=takeover<len(heights):raise ValueError('Missing expert takeover or history')
+    lifted=np.flatnonzero((np.arange(len(heights))>=takeover)&(np.asarray(heights)>=.04))
+    if not len(lifted):return np.empty(0,np.int64)
+    last=min(int(lifted[0])+10,actions-5)
+    rows=np.arange(takeover,last+1,dtype=np.int64)
+    return rows[np.unique(np.linspace(0,len(rows)-1,min(256,len(rows)),dtype=int))] if len(rows) else rows
+
+def select_corrections(records,controls,train_ids):
+    allowed=set(train_ids);clean={r['episode_id']:r for r in controls}
+    if len(clean)!=len(controls):raise ValueError('Duplicate clean controls')
+    keys=[(r['episode_id'],r['flow_seed']) for r in records]
+    if len(keys)!=len(set(keys)):raise ValueError('Duplicate natural attempts')
+    if any(r['episode_id'] not in allowed for r in [*records,*controls]):raise ValueError('Correction source outside TRAIN')
+    selected=[r for r in records if r['qualified_success'] and r['eligible_failed_pickup'] and clean[r['episode_id']]['qualified_success']]
+    selected=sorted(selected,key=lambda r:(r['episode_id'],r['flow_seed']))[:24]
+    return selected,dict(passed=len(selected)>=12 and len({r['episode_id'] for r in selected})>=8,
+        traces=len(selected),distinct_demos=len({r['episode_id'] for r in selected}),minimum_traces=12,minimum_distinct_demos=8)
