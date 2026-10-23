@@ -1,7 +1,7 @@
 # Square corrective-data study
 
-Status: **TRAIN data and GPU parity verified; ordinary20-pass copy complete; corrective copy training on Modal**.
-Matched native evaluation and visual publication follow in the durable queue.
+Status: **TRAIN data and GPU parity verified; both20-pass copies complete; matched native evaluation running on Modal**.
+The durable queue runs the fixed240 new validation rollouts and visual publication.
 No learned-policy improvement is claimed yet.
 
 ![Qualified correction source and experiment flow](figures/square_corrections_pipeline_status.png)
@@ -11,7 +11,7 @@ No learned-policy improvement is claimed yet.
 | Keep the best execution setting | Original ordinary pass120, execute5; reused validation24/30 at each noise seed |
 | Qualify independent corrections | **Passed:**14/16 clean,13/16 disturbed,12 successful matched pairs with measured miss>=5mm |
 | Collect policy-visited TRAIN states | Complete:96 fixed prefixes,19 takeovers,17 verified completions;15 matched-control traces across11 TRAIN starts and1,343 fitting windows passed the independent audit |
-| Matched fine-tuning | Ordinary20-pass copy complete:7,160 updates and exact20-fold ordinary coverage; corrective copy running; both start from the same verified pass120 weights |
+| Matched fine-tuning | Both complete:7,160 updates and exact20-fold ordinary coverage each; every corrective window received85–86 presentations; common initial weights and anchor order verified |
 | Compare native completion | Queued: both copies at passes10/20, same30 validation starts/two noise seeds;240 new recordings plus60 reused references |
 | Visual publication | Cloud figures, paired comparison and inference viewer queued; final browser/readback/shutdown/Git publication follows |
 
@@ -24,6 +24,8 @@ a prior sustained grasp and4cm lift above a settled reference. Every selected
 height/window reproduced exactly, with no selection/training change. Windows
 overlap; the source breadth is15 trajectories across11 TRAIN starts. The six-second takeover rule does not establish that the frozen policy would fail
 if allowed the whole400-action episode.
+
+![Native training and validation curves](figures/square_corrections_component_losses.png)
 
 ![Verified TRAIN source](figures/square_corrections_data_source.png)
 
@@ -65,7 +67,7 @@ Original checkpoint:
 `/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt`.
 
 Nine local contract tests and the independent native CPU window/mask checks passed.
-Curated-data checks and repeatable native loss/gradient parity passed. The actual fitting pool has1,343 corrective starts; the20-pass schedule gives each85–86 supplementary presentations (projected until the final coverage audit).
+Curated-data checks and repeatable native loss/gradient parity passed. The actual fitting pool has1,343 corrective starts; the20-pass schedule gives each85–86 supplementary presentations (now verified by the final coverage audit).
 The fixed requested-function reservation stays below$30; it excludes startup,
 build, storage and egress and is not an invoice. Each GPU function is single-use
 with no minimum idle allocation. Final exact-app/container shutdown is checked

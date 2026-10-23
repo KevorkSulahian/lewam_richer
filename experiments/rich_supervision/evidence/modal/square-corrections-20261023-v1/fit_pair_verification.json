@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "initial_state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3",
+  "same_anchor_order": true,
+  "updates_each": 7160,
+  "passes_each": 20,
+  "anchor_presentations_each": 343600,
+  "extra_presentations_each": 114560,
+  "corrective_exposures": [
+    85,
+    86
+  ],
+  "checkpoints": {
+    "control": {
+      "10": "6a697971830d2811a8edce7fda891ae7989a24d20339b01ebe171f554ca3eb4f",
+      "20": "e9a831a4c601e86ab5bd26c03257c24b8f21925a26ec2522aa4e7ef70a7ec4b4"
+    },
+    "corrective": {
+      "10": "12841d9125f55a4806e94a94e21effb91582f0f3bb2d408d2bcf6f2658a9851b",
+      "20": "1b7c82f9c1753cb87f49849d4163a9916102058d5df8d6c35c5a692cafbe53ee"
+    }
+  },
+  "files": {
+    "fits/corrective/history.json": "e384f94c1e73e567f4fe322f9a7e4e2c7198c6f725aaa0b51cfc00e8995c90ee",
+    "fits/corrective/run_config.json": "c41a87bec2c951029332c462fca04203e6e984aebc9caa5ca1e244e6ed74ef1e",
+    "fits/corrective/summary.json": "c87f9b81b6ae72b9caef8ac036e9f2e46f83d2f2f1bb5124c4764a9a941f5572",
+    "fits/control/history.json": "2bdb3c1f928d4e79fe1ecb75796222e5b03af4413af5e4d5eb559d5ca426a8f2",
+    "fits/control/run_config.json": "d0c837b643863afc131ca57ed0315185f3a15e1d38cf337e440612cc40eb36db",
+    "fits/control/summary.json": "687cfcbcfb4551fccb574fd2459588095627e35c2c8fd44a7b5654930ba389cb"
+  }
+}
