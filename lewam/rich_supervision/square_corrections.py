@@ -1,0 +1,122 @@
+"""Bounded Square correction study and a training-only pose-feedback controller."""
+from pathlib import Path
+import numpy as np
+RUN_ID='square-corrections-20261023-v1'
+SOURCE_RUN='square-from-scratch-20261022-v1'
+SOURCE_SHA='7627909cdde1af1a85bd62489061a8f4e8b14b907120916f9dec0107175dc9f3'
+CONFIG_SHA='44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b'
+SEEDS=(70007,170007)
+FIT_SEED=7
+PASSES=20
+ANCHOR_BATCH=48
+EXTRA_BATCH=16
+TAKEOVER_STEP=120
+HORIZON=400
+
+def output_root(storage):return Path(storage)/'results/rich_supervision/modal'/RUN_ID
+def source_root(storage):return Path(storage)/'checkpoints'/f'square_vanilla_{SOURCE_RUN}'
+def checkpoint_root(storage,arm):
+    if arm not in ('control','corrective'):raise ValueError('Unknown arm')
+    return Path(storage)/'checkpoints'/f'square_{arm}_{RUN_ID}'
+
+def pose(p,r):
+    t=np.eye(4);t[:3,3]=p;t[:3,:3]=np.asarray(r).reshape(3,3);return t
+
+def pose_error(target,current):
+    from scipy.spatial.transform import Rotation
+    return float(np.linalg.norm(target[:3,3]-current[:3,3])),float(Rotation.from_matrix(target[:3,:3]@current[:3,:3].T).magnitude())
+
+def pose_action(ctrl,target,current,grip):
+    from scipy.spatial.transform import Rotation
+    scale=(np.asarray(ctrl.output_max)-np.asarray(ctrl.output_min))/2
+    assert np.allclose(ctrl.input_min,-1) and np.allclose(ctrl.input_max,1) and np.all(scale>0)
+    origin=np.eye(3) if ctrl.input_ref_frame=='world' else np.asarray(ctrl.origin_ori)
+    assert origin.shape==(3,3) and ctrl.input_ref_frame in ('world','base')
+    value=np.zeros(7)
+    value[:3]=origin.T@(target[:3,3]-current[:3,3])/scale[:3]
+    rotation=(origin.T@target[:3,:3])@(origin.T@current[:3,:3]).T
+    value[3:6]=Rotation.from_matrix(rotation).as_rotvec()/scale[3:6];value[6]=grip
+    return np.clip(value,-1,1).astype(np.float32)
+
+def task_parts(task):
+    robot=task.robots[0];arm=robot.arms[0]
+    ctrl=next(c for c in robot.composite_controller.part_controllers.values() if getattr(c,'input_type',None)=='delta' and c.control_dim==6)
+    nut=task.nuts[task.nut_id];assert task.nut_id==0 and nut.name=='SquareNut'
+    return ctrl,robot.eef_site_id[arm],task.obj_body_id[nut.name],task.peg1_body_id,nut
+
+def scene(task):
+    ctrl,site,nut_id,peg_id,nut=task_parts(task);d=task.sim.data
+    return dict(ctrl=ctrl,eef=pose(d.site_xpos[site],d.site_xmat[site]),nut=pose(d.body_xpos[nut_id],d.body_xmat[nut_id]),
+        peg=pose(d.body_xpos[peg_id],d.body_xmat[peg_id]),grasp=bool(task._check_grasp(task.robots[0].gripper,nut.contact_geoms)),success=bool(task._check_success()))
+
+class Corrector:
+    """Object-relative source approach, verified pickup, peg-relative carry/release.
+
+    Source references are from this TRAIN demonstration. All current object/hand
+    poses are privileged collection inputs, never learned-policy inputs.
+    """
+    def __init__(self,reference):
+        self.ref=reference;self.retries=0;self.reset()
+
+    def reset(self):
+        self.phase='open_raise';self.index=0;self.ticks=0;self.grasp_streak=0;self.target=None;self.missing=0;self.open_ticks=0
+
+    def transition(self,phase):self.phase=phase;self.ticks=0;self.target=None
+
+    def action(self,task):
+        s=scene(task);self.ticks+=1
+        self.grasp_streak=self.grasp_streak+1 if s['grasp'] else 0
+        eef,nut,peg=s['eef'],s['nut'],s['peg'];grip=-1.
+        if self.phase=='open_raise':
+            if self.target is None:
+                self.target=eef.copy();self.target[2,3]=max(eef[2,3],task.table_offset[2]+.27)
+            target=self.target
+            if self.ticks>=10 and pose_error(target,eef)[0]<.012:
+                self.index=0;self.transition('approach')
+        elif self.phase=='approach':
+            i=min(self.index,int(self.ref['grasp_index']))
+            target=nut@np.linalg.inv(self.ref['nut'][i])@self.ref['eef'][i]
+            grip=1. if i>=int(self.ref['close_index']) else -1.
+            error=pose_error(target,eef)
+            if i<int(self.ref['grasp_index']) and error[0]<.006 and error[1]<.08:self.index+=1
+            if i>=int(self.ref['close_index']) and self.grasp_streak>=3:
+                self.pickup_height=nut[2,3];self.transition('secure_lift')
+        elif self.phase=='secure_lift':
+            if self.target is None:self.target=eef.copy();self.target[2,3]+=.085
+            target=self.target;grip=1.
+            if s['grasp'] and nut[2,3]-self.pickup_height>=.06:
+                self.index=int(self.ref['lift_index']);self.transition('carry')
+        elif self.phase=='carry':
+            i=min(self.index,int(self.ref['release_index']))
+            desired_nut=peg@np.linalg.inv(self.ref['peg'][i])@self.ref['nut'][i]
+            target=desired_nut@np.linalg.inv(nut)@eef;grip=1.
+            error=pose_error(desired_nut,nut)
+            if error[0]<.006 and error[1]<.10:
+                if i<int(self.ref['release_index']):self.index+=1
+                else:self.transition('release')
+        elif self.phase=='release':
+            if self.target is None:self.target=eef.copy()
+            target=self.target;grip=-1.;self.open_ticks+=1
+            if self.ticks>=12:self.transition('retreat')
+        else:
+            if self.target is None:self.target=eef.copy();self.target[2,3]+=.12
+            target=self.target;grip=-1.;self.open_ticks+=1
+        if self.phase in ('secure_lift','carry'):
+            self.missing=0 if s['grasp'] else self.missing+1
+            if self.missing>=8:
+                self.retries+=1;self.reset();self.retries=min(self.retries,3)
+        if self.phase in ('open_raise','approach','secure_lift') and self.ticks>110:
+            self.retries+=1;self.reset();self.retries=min(self.retries,3)
+        return pose_action(s['ctrl'],target,eef,grip),dict(phase=self.phase,reference_index=int(self.index),grasp=s['grasp'],open_ticks=self.open_ticks,retries=self.retries)
+
+def qualification_gate(records):
+    keys=[(r['episode_id'],r['kind']) for r in records]
+    if len(keys)!=len(set(keys)) or any(k not in ('control','miss') for _,k in keys):raise ValueError('Duplicate or unknown qualification attempts')
+    controls={r['episode_id']:r for r in records if r['kind']=='control'}
+    disturbed=[r for r in records if r['kind']=='miss']
+    if len(controls)!=16 or len(disturbed)!=16:raise ValueError('Incomplete fixed qualification population')
+    if {r['episode_id'] for r in disturbed}!=set(controls):raise ValueError('Unmatched qualification sources')
+    pairs=[r for r in disturbed if r['qualified_success'] and controls[r['episode_id']]['qualified_success'] and r['miss_displacement_m']>=.005]
+    return dict(passed=sum(r['qualified_success'] for r in controls.values())>=14 and sum(r['qualified_success'] for r in disturbed)>=12 and len(pairs)>=12,
+        control_successes=sum(r['qualified_success'] for r in controls.values()),miss_successes=sum(r['qualified_success'] for r in disturbed),
+        paired_distinct_demos=len(pairs),requirements=dict(controls=14,misses=12,paired_distinct=12))
