@@ -52,15 +52,25 @@ def browser():
 
 def main():
     import modal
+    from modal.exception import TimeoutError as ModalTimeoutError
     p=argparse.ArgumentParser();p.add_argument('--receipt',type=Path,required=True);p.add_argument('--wait',action='store_true');a=p.parse_args()
     ART.mkdir(parents=True,exist_ok=True);start_head=git('rev-parse','HEAD');receipt=read(a.receipt)
     v=modal.Volume.from_name('lewam-rich-supervision-storage');prefix='/results/rich_supervision/modal/'+RUN_ID+'/'
     call=modal.FunctionCall.from_id(receipt['call_id'])
     while True:
         try:result=call.get(timeout=30 if a.wait else 0);break
-        except TimeoutError:
-            phase=json.loads(b''.join(v.read_file(prefix+'controller_heartbeat.json')));print(json.dumps(phase),flush=True)
+        except (TimeoutError,ModalTimeoutError):
+            phase=json.loads(b''.join(v.read_file(prefix+'controller_heartbeat.json')))
+            label=phase.get('phase','')
+            if label.startswith('fit_'):
+                try:phase['fit_progress']=json.loads(b''.join(v.read_file(prefix+'fits/'+label[4:]+'/progress.json')))
+                except FileNotFoundError:pass
+            elif label.startswith('eval_'):
+                try:phase['evaluation_progress']=json.loads(b''.join(v.read_file(prefix+'evaluations/'+label[5:]+'/progress.json')))
+                except FileNotFoundError:pass
+            print(json.dumps(phase),flush=True)
             if not a.wait:raise SystemExit('Cloud work is running; no ML submitted by this reader')
+    print('Cloud call finished; verifying its complete result and publication',flush=True)
     assert result['status']=='ml_complete_visual_report_archived_publication_pending',result
     summary=json.loads(b''.join(v.read_file(prefix+'controller_summary.json')));assert summary['owner']==receipt['call_id']
     manifest=json.loads(b''.join(v.read_file(prefix+'publication/archive_manifest.json')));assert manifest['evaluation_complete']
@@ -92,11 +102,11 @@ def main():
         viewer_layout_repair='Responsive video width only; generated numeric results and media unchanged',new_ml_submitted=False))
     (EXP/'SQUARE_CORRECTIONS_STATUS.md').write_text('# Square corrective-data study\n\nStatus: COMPLETE. Two20-pass fits,240 new validation rollouts and60 reused frozen references verified. Read [visual report](SQUARE_CORRECTIONS_REPORT.md). All exact study apps stopped; no ML queued. One fitting seed and repeatedly inspected validation do not establish independent generalization. No TEST access or automatic promotion.\n')
     agents=ROOT/'AGENTS.md';s=agents.read_text();s=s.replace('# Project collaboration preferences\n','# Project collaboration preferences\n\n- Square correction study `'+RUN_ID+'` is COMPLETE. Read SQUARE_CORRECTIONS_REPORT.md and status. Both20-pass fits and240 validation recordings/60 reused frozen references verified; exact apps stopped, browser4192 and persistent archive/readback retained. Never duplicate completed fits/scored cases. One fitting seed, repeated VAL, no automatic promotion/TEST/RLM changes. Earlier ACTIVE notes below are superseded.\n',1);agents.write_text(s)
-    paths=[agents,EXP/'SQUARE_CORRECTIONS_STATUS.md',EXP/'SQUARE_CORRECTIONS_REPORT.md',EV,*[EXP/'figures'/('square_corrections_'+p.name) for p in (VIEWER/'figures').glob('*.png')]]
+    paths=[agents,EXP/'SQUARE_CORRECTIONS_STATUS.md',EXP/'SQUARE_CORRECTIONS_REPORT.md',EV,*list((EXP/'figures').glob('square_corrections_*.png'))]
     archive='/artifacts/square_corrections/'+RUN_ID+'/final'
     pairs=[(p,archive+'/report/'+str(p.relative_to(ROOT))) for item in paths for p in ([item] if item.is_file() else item.rglob('*')) if p.is_file()]
     pairs.extend((p,archive+'/viewer/'+str(p.relative_to(VIEWER))) for p in VIEWER.rglob('*') if p.is_file())
-    with v.batch_upload() as batch:
+    with v.batch_upload(force=True) as batch:
         for local,remote in pairs:batch.put_file(local,remote)
     for local,remote in pairs:assert hashlib.sha256(b''.join(v.read_file(remote))).hexdigest()==file_sha256(local)
     assert not git('diff','--cached','--name-only'),'Preserve unrelated staged work'

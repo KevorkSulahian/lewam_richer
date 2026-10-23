@@ -1,7 +1,7 @@
 # Square corrective-data study
 
-Status: **controller qualified; TRAIN collection running on Modal**. The two
-fine-tunes and native evaluation are queued behind independent data checks.
+Status: **TRAIN data and GPU parity verified; ordinary fine-tuning running on Modal**.
+Corrective fine-tuning, matched native evaluation and visual publication follow in the durable queue.
 No learned-policy improvement is claimed yet.
 
 ![Qualified correction source and experiment flow](figures/square_corrections_pipeline_status.png)
@@ -10,16 +10,22 @@ No learned-policy improvement is claimed yet.
 |---|---|
 | Keep the best execution setting | Original ordinary pass120, execute5; reused validation24/30 at each noise seed |
 | Qualify independent corrections | **Passed:**14/16 clean,13/16 disturbed,12 successful matched pairs with measured miss>=5mm |
-| Collect policy-visited TRAIN states | Running:96 fixed prefixes across48 TRAIN starts/two noise seeds; takeover at120 actions only without success or4cm lift |
-| Matched fine-tuning | Queued after verified minimum12 traces/eight TRAIN demos/512 eligible starts; two copies,20 complete ordinary-data passes each |
+| Collect policy-visited TRAIN states | Complete:96 fixed prefixes,19 takeovers,17 verified completions;15 matched-control traces across11 TRAIN starts and1,343 fitting windows passed the independent audit |
+| Matched fine-tuning | Ordinary branch running from verified pass120; corrective branch queued; each20 complete ordinary-data passes |
 | Compare native completion | Queued: both copies at passes10/20, same30 validation starts/two noise seeds;240 new recordings plus60 reused references |
 | Visual publication | Cloud figures, paired comparison and inference viewer queued; final browser/readback/shutdown/Git publication follows |
 
 The controller scores above qualify a **TRAIN data source**. They are not learned
 model scores. All unsuccessful controls and interventions remain in the ledger;
 success alone does not make a trace eligible when its matched clean control fails.
-The six-second takeover rule does not establish that the frozen policy would fail
+The height trigger measures rise above the original recorded initial pose. It can
+include partially progressed grasps; a separate absolute-height audit documents
+them without changing selection or training. The six-second takeover rule does not establish that the frozen policy would fail
 if allowed the whole400-action episode.
+
+![Verified TRAIN source](figures/square_corrections_data_source.png)
+
+![One verified policy-to-controller source example](figures/square_corrections_source_example.png)
 
 Both learned branches start from the same completed ordinary Square pass120 and
 retain its normalization. Every one of17,180 ordinary starts appears once per pass
@@ -57,7 +63,7 @@ Original checkpoint:
 `/checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt`.
 
 Nine local contract tests and the independent native CPU window/mask checks passed.
-Actual curated-data and GPU native-loss/gradient parity checks remain pending.
+Curated-data checks and repeatable native loss/gradient parity passed. The actual fitting pool has1,343 corrective starts; the20-pass schedule gives each85–86 supplementary presentations (projected until the final coverage audit).
 The fixed requested-function reservation stays below$30; it excludes startup,
 build, storage and egress and is not an invoice. Each GPU function is single-use
 with no minimum idle allocation. Final exact-app/container shutdown is checked
