@@ -55,8 +55,9 @@ def cpu_stage(label,qualification):
     return execute_stage(label,qualification)
 
 def execute_stage(label,qualification):
-    root=output_root(STORAGE);out=root/'stages'/label;out.mkdir(parents=True,exist_ok=True)
-    owner=modal.current_function_call_id();started=out/'started.json'
+    root=output_root(STORAGE);owner=modal.current_function_call_id()
+    out=root/'stages'/(label+'_'+owner if label=='report' else label);out.mkdir(parents=True,exist_ok=True)
+    started=out/'started.json'
     if started.exists():assert json.loads(started.read_text())['owner']==owner,'Another call already owns stage'
     else:atomic_json(started,dict(owner=owner,created_at=utc_now()))
     if (out/'status.json').exists():return json.loads((out/'status.json').read_text())
@@ -175,7 +176,7 @@ def controller(qualification,qualification_call,queue_version):
     volume.commit();return dict(status=status,error=error)
 
 @app.local_entrypoint()
-def run_all(qualification:str='engineering-v5-reachable-placement',queue_version:str='pipeline-v4'):
+def run_all(qualification:str='engineering-v5-reachable-placement',queue_version:str='pipeline-v5'):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     receipt=ev/f'call_controller_{qualification}_{queue_version}.json';assert not receipt.exists(),'Never duplicate an owned cloud queue'
     previous=json.loads((ev/f'call_{qualification}.json').read_text())
