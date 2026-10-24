@@ -1,9 +1,17 @@
 # RSS progress study
 
-G0 diagnostics COMPLETE; source-controller qualification COMPLETE and passed16/16 in both arms. [Diagnostic report](RSS_DIAGNOSTICS_REPORT.md), [qualification report](RSS_QUALIFICATION_REPORT.md).
+Status: INCOMPLETE. The full plan is neither fully implemented nor fully executed.
 
-The240-attempt paired TRAIN collection is ACTIVE: app ap-XxQigYESnvtOseU6mZzqlq / call fc-01M5NPBKRR901A1EXC70JC1D79, source commit f1de0b15ef96fdf50f93bbc211cb15f5b6760f8b. Last readback:24 planned cases completed,14 matched successful pairs at2026-10-24T01:01:51UTC. This is partial source progress, not a learned-policy score. Never duplicate the owned call.
+- Native learning/routing diagnostics: implemented and passed.
+- Progress-aware source controller: implemented; qualification16/16 completions in both arms, progress retained all16 existing grasps.
+- Fixed paired TRAIN collection: implemented but stopped after214/240 planned cases.200 unfinished paired cases were recorded, including117 matched successes across85 distinct TRAIN initializations. These source outcomes await independent verification; they are not learned-policy scores.
+- Failure: demo_8 violates the reference helper's assumption that a positive gripper command precedes the first sustained native grasp. Empty flatnonzero indexing raised IndexError. All partial results remain on the dedicated Modal Volume.
+- Independent source/data audit and40-pair review packaging: implemented and queued, but blocked by collection failure. Review interface/component QA is implemented; real-user review is pending.
+- Joint duration/preservation selector: implemented and tested; no model selected.
+- Matched policy training, fresh confirmation-generation/evaluation, independent-pretraining replication and RSS paper: not completed; training/evaluation orchestration remains to be implemented.
+- Later proposed coverage arm/larger confirmation set: recommendations, not implemented or launched.
 
-Durable CPU audit/review controller is waiting in app ap-1h8lLAY8dXI5v4DFkVfRHH / call fc-01M5NPMJYTH3YVHNR53TJD7BVA. It follows the owned collection only; source/numeric gates stop downstream work. The no-ML local reader finish_rss_source.py synchronizes and verifies artifacts, checks real-clip browser playback, serves40 blinded pairs on port4193, archives/readbacks, stops exact source apps and commits/pushes. Browser component QA passed on an explicitly synthetic fixture; actual-study playback remains pending. No genuine human judgments have been created by the agent.
+The no-ML reader preserved the failure receipts and stopped all four exact source-study apps. Shutdown verification reports zero own containers. No new policy fitting or TEST access occurred. Repair reference handling, preserve214 completed cases and continue only the remaining26 after a versioned recovery audit; do not relaunch the original collection wholesale.
 
-Human review and all policy fits/confirmation remain pending. $300 total-study ceiling; $40 extension reserve protected. Reservations are not invoice charges. Read budget.json for conservative per-stage allocations. No learned-policy gain or full-study completion claimed.
+[Exact completion audit](evidence/modal/rss-progress-20261024-v1/completion_audit.json) · [Diagnostic report](RSS_DIAGNOSTICS_REPORT.md) · [Qualification report](RSS_QUALIFICATION_REPORT.md) · [Prospective study contract](RSS_STUDY_RUN.md).
+$300 total-study ceiling and$40 extension reserve remain in force. Earlier active notes are superseded by this status.

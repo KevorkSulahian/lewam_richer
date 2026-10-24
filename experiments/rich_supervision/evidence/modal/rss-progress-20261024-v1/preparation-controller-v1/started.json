@@ -1,0 +1,80 @@
+{
+  "budget": {
+    "allocations": {
+      "collection": 40.0,
+      "confirmation": 110.0,
+      "development": 60.0,
+      "diagnostics": 30.0,
+      "extension": 40.0,
+      "overhead": 20.0
+    },
+    "ceiling_usd": 300.0,
+    "entries": {
+      "collection-v1": {
+        "actual_usd": null,
+        "category": "collection",
+        "maximum_usd": 9.854683199999998,
+        "state": "reserved"
+      },
+      "diagnostics-v1": {
+        "actual_usd": null,
+        "category": "diagnostics",
+        "maximum_usd": 2.1154032,
+        "measured_function_seconds": 53.799050312,
+        "requested_resource_runtime_proxy_usd": 0.04626287934429504,
+        "state": "completed_reservation_retained"
+      },
+      "initial-overhead-reserve": {
+        "actual_usd": null,
+        "category": "overhead",
+        "maximum_usd": 5.0,
+        "state": "reserved"
+      },
+      "preparation-and-wait-v1": {
+        "actual_usd": null,
+        "category": "collection",
+        "maximum_usd": 0.6861647999999999,
+        "state": "reserved"
+      },
+      "qualification-v1": {
+        "actual_usd": null,
+        "category": "diagnostics",
+        "maximum_usd": 1.7194463999999998,
+        "measured_function_seconds": 180.825871551,
+        "state": "completed_reservation_retained"
+      },
+      "source-storage-egress-reserve": {
+        "actual_usd": null,
+        "category": "overhead",
+        "maximum_usd": 6.56,
+        "scope": "Up to12GiB incremental storage for6months at.09/GiB/month plus2GiB download at.04/GiB; no free usage assumed",
+        "state": "reserved"
+      }
+    },
+    "invoice_reconciled": false,
+    "overhead_scope": "Reserve for diagnostic image build, incremental storage and egress; no free-credit assumptions; reconcile before later stages",
+    "pricing_checked_local_date": "2026-10-24",
+    "pricing_source": "https://modal.com/pricing",
+    "rates": {
+      "L40S": 0.000542,
+      "cpu_core": 1.31e-05,
+      "egress_gib": 0.04,
+      "memory_gib": 2.22e-06,
+      "volume_gib_month": 0.09
+    },
+    "run_id": "rss-progress-20261024-v1"
+  },
+  "collection_call": "fc-01M5NPBKRR901A1EXC70JC1D79",
+  "created_at": "2026-10-24T00:58:28.648570+00:00",
+  "owner": "fc-01M5NPMJYTH3YVHNR53TJD7BVA",
+  "provenance": {
+    "git_head": "23f11e01e903c8c65b00ae5196e98f9182079130",
+    "sources": {
+      "experiments/rich_supervision/RSS_PREPARATION_RUN.md": "5b53518076d4bd592ab333d800b66022ac7c419a8a9d8bb4183ce097cb676982",
+      "lewam/rich_supervision/rss_review.py": "c9e7d9128fe65677a01703cccd92faf5795995d787a7754ae7e4e93966419ad6",
+      "modal_rss_preparation.py": "8a4d590066eb3ee30f82518e8ae33da3cc3ea31395a40250b86efdcd622a952b",
+      "scripts/rich/prepare_rss_corrections.py": "450a0546cbcd483d7122fd1a1052cb4ae6d6172ab67441cd178c662b1dff0a8c",
+      "scripts/rich/rss_review.html": "66b7f471c19e3070a21c82517f5a5f23ea6f2a5691e141b40d82aabfa8b8b5d3"
+    }
+  }
+}
