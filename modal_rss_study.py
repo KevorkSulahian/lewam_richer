@@ -15,8 +15,8 @@ from lewam.rich_supervision.remote_runtime import run_logged
 from lewam.rich_supervision.cloud_queue import claim_submission
 app=modal.App('lewam-rss-controlled-study')
 image=image.add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py')
-image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_FITTING_RUN.md','experiments/rich_supervision/RSS_EVALUATION_RECOVERY_RUN.md',
-        'scripts/rich/recover_rss_evaluation.py','scripts/rich/diagnose_rss_renderer.py','scripts/rich/freeze_rss_native_renderer.py','lewam/rich_supervision/rss_evaluation_recovery.py',str(REMOTE/'experiments/rich_supervision/RSS_FITTING_RUN.md'))
+image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_FITTING_RUN.md',str(REMOTE/'experiments/rich_supervision/RSS_FITTING_RUN.md'))
+image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_EVALUATION_RECOVERY_RUN.md',str(REMOTE/'experiments/rich_supervision/RSS_EVALUATION_RECOVERY_RUN.md'))
 
 
 def verify(provenance):
