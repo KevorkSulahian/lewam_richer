@@ -1,0 +1,44 @@
+{
+  "annotations_sha256": "d07ae0a440c616f37a63822b1e7e2ee25087a49cb1caf350eb8b880910608ea6",
+  "archive_readback": [
+    {
+      "bytes": 9028,
+      "path": "/results/rich_supervision/modal/rss-progress-20261024-v1/human_review-v1/human_annotations.json",
+      "sha256": "d07ae0a440c616f37a63822b1e7e2ee25087a49cb1caf350eb8b880910608ea6"
+    },
+    {
+      "bytes": 885,
+      "path": "/results/rich_supervision/modal/rss-progress-20261024-v1/human_review-v1/human_review_receipt.json",
+      "sha256": "1f4063fbbe00c32da701ad58a10ea987cba22117125a0cd0690b5c00c9bb07ff"
+    },
+    {
+      "bytes": 13488,
+      "path": "/results/rich_supervision/modal/rss-progress-20261024-v1/human_review-v1/human_review_comparisons.json",
+      "sha256": "bbe27e767d998a185b920d5949872a0b332b3b4f73d0b8a4f84abe8f4ea1396b"
+    }
+  ],
+  "automatic_label_limitation": "First20-step grasp loss is narrower than human judgment of useful progress. Ambiguous judgments excluded from agreement denominator.",
+  "comparable_grasp_judgments": 50,
+  "completion_gate": true,
+  "counts": {
+    "progress": {
+      "ambiguous": 0,
+      "discarded": 5,
+      "preserved": 35
+    },
+    "reset": {
+      "ambiguous": 4,
+      "discarded": 13,
+      "preserved": 23
+    }
+  },
+  "created_at": "2026-10-24T15:10:42.711312+00:00",
+  "inter_rater_reliability_established": false,
+  "manifest_sha256": "6297f9bd07e274f33cca8820edac9e3555ba431eb8e636d4076d7b893db5169e",
+  "matching_grasp_judgments": 25,
+  "policy_fitting_submitted": false,
+  "review_count": 40,
+  "reviewers": 1,
+  "source_selection_changed": false,
+  "status": "complete"
+}
