@@ -4,7 +4,7 @@ os.environ['LEWAM_RUNTIME_MINIMAL']='1'
 from modal_lewam import ROOT,REMOTE,STORAGE,image,volume
 import modal
 from lewam.rich_supervision.rss_study import RUN_ID,output_root
-from lewam.rich_supervision.rss_fitting import EVALUATION_DIR
+from lewam.rich_supervision.rss_fitting import EVALUATION_DIR,ENGINEERING_DIR
 from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now,verify_source_snapshot
 from lewam.rich_supervision.remote_runtime import run_logged
 from lewam.rich_supervision.cloud_queue import claim_submission
@@ -14,7 +14,7 @@ image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_FITTING_RUN.md
 
 
 def execute(label,provenance):
-    root=output_root(STORAGE);out=root/(EVALUATION_DIR if label=='fresh' else 'engineering-v1');out.mkdir(parents=True,exist_ok=True)
+    root=output_root(STORAGE);out=root/(EVALUATION_DIR if label=='fresh' else ENGINEERING_DIR);out.mkdir(parents=True,exist_ok=True)
     with (out/'started.json').open('x') as h:json.dump(dict(owner=modal.current_function_call_id(),provenance=provenance,created_at=utc_now()),h,indent=2)
     volume.commit();tick=time.monotonic();error=None
     try:
@@ -47,11 +47,11 @@ def fresh(provenance):
 
 @app.function(image=image,cpu=(1,1),memory=(2048,2048),volumes={str(STORAGE):volume},timeout=4200,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
 def controller(provenance):
-    root=output_root(STORAGE);out=root/'engineering-repair-controller-v1';out.mkdir(parents=True,exist_ok=True)
+    root=output_root(STORAGE);out=root/'engineering-repair-controller-v2';out.mkdir(parents=True,exist_ok=True)
     ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True);calls=[];error=None
     try:
         for label,fn,limit in [('parity',parity,1500),('fresh',fresh,2400)]:
-            claim=claim_submission(ledger,'engineering-repair-v1:'+label,lambda:fn.spawn(provenance),time.time,limit)
+            claim=claim_submission(ledger,'engineering-repair-v2:'+label,lambda:fn.spawn(provenance),time.time,limit)
             calls.append(dict(label=label,call_id=claim['call_id']));atomic_json(out/'calls.json',calls);volume.commit()
             result=modal.FunctionCall.from_id(claim['call_id']).get(timeout=max(1,claim['deadline']-time.time()))
             assert result['status']=='passed',result;volume.reload()
@@ -64,7 +64,7 @@ def controller(provenance):
 @app.local_entrypoint()
 def main():
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID;budget=json.loads((ev/'budget.json').read_text())
-    assert 'canonical-engineering-repair-v1' in budget['entries']
+    assert 'gradient-engineering-repair-v2' in budget['entries']
     names=['modal_rss_engineering_repair.py','scripts/rich/prepare_rss_evaluation.py','scripts/rich/check_rss_initializations.py',
         'scripts/rich/check_rss_parity.py','lewam/rich_supervision/rss_training.py','lewam/rich_supervision/rss_fitting.py','experiments/rich_supervision/RSS_FITTING_RUN.md']
     head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
@@ -72,9 +72,9 @@ def main():
     assert subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],cwd=ROOT,text=True).split()[0]==head
     provenance=dict(git_head=head,sources={name:file_sha256(ROOT/name) for name in names})
     ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True)
-    claim=claim_submission(ledger,'engineering-repair-controller-v1',lambda:controller.spawn(provenance),time.time,4800)
+    claim=claim_submission(ledger,'engineering-repair-controller-v2',lambda:controller.spawn(provenance),time.time,4800)
     receipt=dict(app_id=app.app_id,call_id=claim['call_id'],created_at=utc_now(),**provenance)
-    path=ev/'call_engineering_repair_v1.json'
+    path=ev/'call_engineering_repair_v2.json'
     if path.exists():assert json.loads(path.read_text())['call_id']==claim['call_id']
     else:atomic_json(path,receipt)
     print(json.dumps(receipt,indent=2),flush=True)

@@ -119,3 +119,14 @@ additional continuations,19 locked models at two noises, CPU lock/report and two
 durable controllers within$110. Functions stay below24h each, chained across
 confirmation fit/evaluation controllers. All such paid policy runs still require
 actual human completion; a reservation alone does not launch them.
+
+## Numerical gradient parity diagnostic
+
+The first GPU check stopped with identical losses but differing gradient byte
+hashes, before any optimizer update. Its failed engineering-v1 files are retained.
+Engineering-v2 records native repeated-backward and native-versus-full-objective
+per-parameter errors, requiring every tensor to satisfy fixed fp32 tolerances
+atol1e-6/rtol1e-5. Both hashes and numerical comparisons remain in evidence.
+This distinguishes numerical reproducibility from bitwise equality; failures
+still block fitting. Another bounded diagnostic reservation of$1.72 includes
+fresh-v2 setup, which the stopped first GPU check never submitted.

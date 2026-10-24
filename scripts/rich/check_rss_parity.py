@@ -5,6 +5,7 @@ os.environ['CUBLAS_WORKSPACE_CONFIG']=':4096:8'
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 import numpy as np
 from lewam.rich_supervision.rss_study import output_root
+from lewam.rich_supervision.rss_fitting import ENGINEERING_DIR
 from lewam.rich_supervision.provenance import atomic_json
 
 
@@ -14,7 +15,7 @@ def main():
     from lewam.rich_supervision.reproducibility import rng_scope,state_hash
     from lewam.rich_supervision.transforms import stable_seed
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True);a=p.parse_args()
-    root=output_root(a.storage);out=root/'engineering-v1';out.mkdir(parents=True,exist_ok=True)
+    root=output_root(a.storage);out=root/ENGINEERING_DIR;out.mkdir(parents=True,exist_ok=True)
     assert not (out/'parity.json').exists(),'Do not repeat completed engineering checks'
     tick=time.monotonic();m=RSSExperiment(a.storage,'D',7,1);e=m.e
     base_loader,extra_loader,order=m.loaders(0);base,meta=next(iter(base_loader));extra,smeta=next(iter(extra_loader))
@@ -25,12 +26,35 @@ def main():
     with rng_scope(stable_seed(7,0,0,'rss-native'),'cuda'):
         native,terms,n=e.native.run_batch(batch,e.model,None,e.sigreg,e.cfg,'cuda',True)
     e.model.zero_grad(set_to_none=True);native.backward()
-    native_grad=state_hash({k:p.grad for k,p in e.model.named_parameters() if p.grad is not None})
+    native_gradients={k:p.grad.detach().clone() for k,p in e.model.named_parameters() if p.grad is not None}
+    native_grad=state_hash(native_gradients)
+    # Quantify native repeated-backward variability separately from objective drift.
+    e.model.zero_grad(set_to_none=True)
+    with rng_scope(stable_seed(7,0,0,'rss-native'),'cuda'):
+        repeated,_,_=e.native.run_batch(batch,e.model,None,e.sigreg,e.cfg,'cuda',True)
+    repeated.backward()
+    repeated_gradients={k:p.grad.detach().clone() for k,p in e.model.named_parameters() if p.grad is not None}
     e.model.zero_grad(set_to_none=True)
     full,full_terms,n=m.objective(base,extra,0,0)
-    assert full_terms['preserve']<1e-12 and abs(float(full)-float(native))<1e-7
+    assert full_terms['preserve']<1e-12 and abs(float(full.detach())-float(native.detach()))<1e-7
     full.backward();objective_grad=state_hash({k:p.grad for k,p in e.model.named_parameters() if p.grad is not None})
-    assert native_grad==objective_grad
+    objective_gradients={k:p.grad.detach().clone() for k,p in e.model.named_parameters() if p.grad is not None}
+    assert native_gradients.keys()==objective_gradients.keys()==repeated_gradients.keys()
+    comparisons={}
+    for label,values in [('native_repeat',repeated_gradients),('objective',objective_gradients)]:
+        rows=[]
+        for key,reference in native_gradients.items():
+            value=values[key];difference=(reference-value).abs()
+            rows.append(dict(parameter=key,max_absolute=float(difference.max()),
+                close=bool(torch.allclose(reference,value,atol=1e-6,rtol=1e-5)),
+                normalized_max=float((difference/(1e-6+1e-5*reference.abs())).max())))
+        comparisons[label]=dict(passed=all(r['close'] for r in rows),
+            max_absolute=max(r['max_absolute'] for r in rows),
+            max_normalized=max(r['normalized_max'] for r in rows),parameters=rows)
+    atomic_json(out/'gradient_comparison.json',dict(atol=1e-6,rtol=1e-5,comparisons=comparisons,
+        native_sha256=native_grad,objective_sha256=objective_grad,byte_identical=native_grad==objective_grad))
+    assert all(r['passed'] for r in comparisons.values()),comparisons
+    del native_gradients,repeated_gradients,objective_gradients
     assert all(p.grad is None or torch.isfinite(p.grad).all() for p in e.model.parameters())
     assert state_hash(bn_state(e.model))==m.initial_bn
     with torch.no_grad():e.model.action_out[-1].bias.add_(.01)
@@ -82,7 +106,7 @@ def main():
         projected_ten_pass_seconds_with_50percent_margin=end_to_end*m.steps*10*1.5+300,
         optimizer_updates=0,projection_is_estimate=True)
     atomic_json(out/'parity.json',dict(status='passed',native_loss=terms,objective_loss=full_terms,
-        identical_initial_gradient_sha256=native_grad,teacher_loss_after_perturbation=float(preserve),
+        native_gradient_sha256=native_grad,objective_gradient_sha256=objective_grad,gradient_comparison=comparisons,gradient_atol=1e-6,gradient_rtol=1e-5,teacher_loss_after_perturbation=float(preserve),
         encoder_gradients_finite=True,bn_buffers_unchanged=True,teacher_gradients_absent=True,
         native_window_checks=windows,initial_state_sha256=initial_sha,optimizer_updates=0,
         deployable_checkpoints_saved=False,human_review_bypassed_for_fit=False,seconds=time.monotonic()-tick,

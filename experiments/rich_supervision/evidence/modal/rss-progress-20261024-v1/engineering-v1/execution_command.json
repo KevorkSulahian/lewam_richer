@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/check_rss_parity.py",
+    "--storage",
+    "/vol/lewam"
+  ],
+  "elapsed_seconds": 25.030634399,
+  "log": "/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/engineering-v1/execution.log",
+  "output_tail": "13:43:18 | INFO  | __init__.py | generated new fontManager\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n/root/lewam/scripts/rich/check_rss_parity.py:31: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)\n  assert full_terms['preserve']<1e-12 and abs(float(full)-float(native))<1e-7\n13:43:37 | ERROR | richuru.py  | Exception:\nTraceback (most recent call last):\n\n> File \"/root/lewam/scripts/rich/check_rss_parity.py\", line 93, in <module>\n    if __name__=='__main__':main()\n       \u2502                    \u2514 <function main at 0x2b7da56684a0>\n       \u2514 '__main__'\n\n  File \"/root/lewam/scripts/rich/check_rss_parity.py\", line 33, in main\n    assert native_grad==objective_grad\n           \u2502            \u2514 'c5661574a2a4f207b0ce5607effcee705f472acba61fdd14b19d702388ba361c'\n           \u2514 '73bbef20718b274aa9dac2621a1d410b47dbe1455a054c7d7dd124931976a65d'\n\nAssertionError: assert native_grad==objective_grad\n",
+  "returncode": 1,
+  "started_at": "2026-10-24T13:43:13.913471+00:00",
+  "status": "failed"
+}

@@ -11,6 +11,7 @@ CONFIRMATION_NOISE=(9107001,9107002)
 BASE_BATCH=48
 EXTRA_BATCH=16
 EVALUATION_DIR='fresh-evaluation-v2'
+ENGINEERING_DIR='engineering-v2'
 
 
 def fit_key(arm,seed,weight=0):

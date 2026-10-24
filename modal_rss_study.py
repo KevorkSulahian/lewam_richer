@@ -104,7 +104,7 @@ def development(provenance):
         require_human_review(STORAGE);verify(provenance)
         wait_stage(ledger,'initialization_audit',lambda:cpu_stage.spawn('initialization_audit','init_audit',provenance),1200,calls)
         require_fitting(STORAGE)
-        profile=json.loads((root/'engineering-v1/parity.json').read_text())['profile']
+        profile=json.loads((root/ENGINEERING_DIR/'parity.json').read_text())['profile']
         assert profile['projected_ten_pass_seconds_with_50percent_margin']<4140,'Profile exceeds bounded fit reservation'
         summaries=[]
         for job in development_jobs():
