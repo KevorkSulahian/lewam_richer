@@ -1,5 +1,7 @@
 # Project collaboration preferences
 
+- RSS progress study rss-progress-20261024-v1: G0 passed and paired-controller qualification16/16 both arms; progress retained16 grasps, reset discarded16. Paired TRAIN collection240 planned cases is ACTIVE: app ap-XxQigYESnvtOseU6mZzqlq / call fc-01M5NPBKRR901A1EXC70JC1D79, source commit f1de0b15ef96fdf50f93bbc211cb15f5b6760f8b. Do not resubmit or modify collection/controller sources during this call. CPU audit and blinded human review follow; no policy fitting before those gates. Read RSS_STUDY_STATUS.md and call receipts.
+
 - User authorized the RSS progress-preservation plan on2026-10-24, with a $300 ceiling for the ENTIRE study and willingness to review40 blinded clip pairs. Read RSS_STUDY_RUN.md/RSS_STUDY_STATUS.md. First milestone is bounded TRAIN-only diagnostics; gate failures stop collection, no old scored reruns, no automatic TEST or paper upload. Original four-arm semantic study is deferred. Preserve $40 extension reserve; RLM resources untouched.
 
 - Square correction study `square-corrections-20261023-v1` is COMPLETE. Read SQUARE_CORRECTIONS_REPORT.md and status. Both20-pass fits and240 validation recordings/60 reused frozen references verified; exact apps stopped, browser4192 and persistent archive/readback retained. Never duplicate completed fits/scored cases. One fitting seed, repeated VAL, no automatic promotion/TEST/RLM changes. Earlier ACTIVE notes below are superseded.
