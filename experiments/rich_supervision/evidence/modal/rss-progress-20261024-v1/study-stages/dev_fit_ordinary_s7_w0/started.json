@@ -1,0 +1,147 @@
+{
+  "created_at": "2026-10-24T16:38:07.974715+00:00",
+  "owner": "fc-01M5QCDK8MEAYPQ4F1YH39FSEN",
+  "payload": {
+    "arm": "ordinary",
+    "seed": 7,
+    "weight": 0,
+    "passes": 10,
+    "key": "ordinary_s7_w0"
+  },
+  "provenance": {
+    "git_head": "d06d8d335b9d187f09be849c2f06c64774f61ec7",
+    "sources": {
+      "modal_lewam.py": "4c7bfdef7d5168fb396c59f0e35aba9ed56baf8db4b84b07491c0c9dbfe1c763",
+      "modal_rss_study.py": "e088c0d8750b48948443272f5784c6a31e6ad8201fb93a02ab72220027e019bf",
+      "scripts/rich/train_rss.py": "344c968161e9d0fdb77b3e22dc5a1034141a04fc3a192c2850a3681465694cca",
+      "scripts/rich/evaluate_rss.py": "f9cbb17546268c15b2a61d77ea054eb408d0c5b135199f79eb80014ba6b21d3d",
+      "scripts/rich/lock_rss_confirmation.py": "d6daf2258f39274d2aacb5016ddcb8f7ba645615d774acdebaf96f7f71924694",
+      "scripts/rich/report_rss_results.py": "4e3eb1610e6ec8210738926a34b9edb5f8238f89f86ab7503a7ca5efd3e10de9",
+      "scripts/rich/check_rss_initializations.py": "5acc91ff54177c0b4e97830152fc2ea2572d30b77abb8c37332dceccc5421e99",
+      "scripts/rich/rss_inference.html": "426ac25ba18a1493482e64afb5257e23aa172788f59e7feb38647e634ff05a0d",
+      "lewam/rich_supervision/rss_metrics.py": "de36334cd9712403f85e127e4c3f9133f663ff6f374cb16d81458d63ba16e427",
+      "lewam/rich_supervision/rss_training.py": "cce09ff00ae23162ece82112886113cb19895cfd45876809be5a20fd6a9f59a7",
+      "lewam/rich_supervision/rss_gates.py": "d6b6bd3a5f8d21301b9b5c1c2abd932515221c0ce623ffa713c8a5f4786d4436",
+      "lewam/rich_supervision/rss_fitting.py": "1d903acc6dba1f40123fd80cad3ccfcf96a4c7c8f0fb1b1db506b6eb170cec97",
+      "lewam/rich_supervision/rss_pipeline.py": "65cee08ef49a6e2e3beebb77edb5208df1d9b4e7fa8ddae32c2ac575a44adab7",
+      "lewam/rich_supervision/rss_design.py": "554de3b6caf02d887ea818bd4036e81aeedc95b30a6e9a99049fd32001f2d022",
+      "experiments/rich_supervision/RSS_FITTING_RUN.md": "ed59e395165745442dccbcaf3ecc6a7fcd6abb5d3799e37166084835ea8069c5",
+      "lewam/rich_supervision/square_training.py": "a25032b3666b9479091e1a7546c81eb032769c214ad3edb2731762297fba305b",
+      "lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+      "lewam/rich_supervision/square_policy.py": "e2cf35c222fa0bb463fdd62c7c37f63d2baff135ba5d08559ef83b6ec996a1a4",
+      "lewam/rich_supervision/square_corrections.py": "a514f62c57a624b17893c1e6bf0c4a76c7135577a54a0d59c30454f1a1d105e4",
+      "lewam/rich_supervision/replay.py": "40cddeb6353f72449a5e9a105d60cd3372eae7335c5d62d492fd8441e9c7ddc8",
+      "lewam/rich_supervision/datasets.py": "cd7ddd19d7afe6ee0be47d714916d9404564ad2194b2fda3f41de64246225b57",
+      "lewam/rich_supervision/transforms.py": "024bda56d0b813a72a1bba5b4a372fb7c72c8b7b475876082bc039a85d535e3b",
+      "lewam/rich_supervision/reproducibility.py": "d81bc1f58de0bad5be6991a8f32d7d6cad4b5f70a3b1734afb58aeb8d18aa78f"
+    },
+    "budget": {
+      "allocations": {
+        "collection": 40.0,
+        "confirmation": 110.0,
+        "development": 60.0,
+        "diagnostics": 30.0,
+        "extension": 40.0,
+        "overhead": 20.0
+      },
+      "ceiling_usd": 300.0,
+      "entries": {
+        "canonical-engineering-repair-v1": {
+          "actual_usd": null,
+          "category": "diagnostics",
+          "maximum_usd": 1.71084,
+          "state": "reserved"
+        },
+        "collection-v1": {
+          "actual_usd": null,
+          "category": "collection",
+          "maximum_usd": 9.854683199999998,
+          "state": "reserved"
+        },
+        "confirmation-v1": {
+          "actual_usd": null,
+          "category": "confirmation",
+          "maximum_usd": 84.4951056,
+          "state": "reserved"
+        },
+        "development-v1": {
+          "actual_usd": null,
+          "category": "development",
+          "maximum_usd": 49.9524672,
+          "state": "reserved"
+        },
+        "diagnostics-v1": {
+          "actual_usd": null,
+          "category": "diagnostics",
+          "maximum_usd": 2.1154032,
+          "measured_function_seconds": 53.799050312,
+          "requested_resource_runtime_proxy_usd": 0.04626287934429504,
+          "state": "completed_reservation_retained"
+        },
+        "fit-checkpoint-storage-reserve": {
+          "actual_usd": null,
+          "category": "overhead",
+          "maximum_usd": 5.4,
+          "scope": "Additional10GiB/checkpoints through six months at.09/GiB/month",
+          "state": "reserved"
+        },
+        "gradient-engineering-repair-v2": {
+          "actual_usd": null,
+          "category": "diagnostics",
+          "maximum_usd": 1.71084,
+          "state": "reserved"
+        },
+        "initial-overhead-reserve": {
+          "actual_usd": null,
+          "category": "overhead",
+          "maximum_usd": 5.0,
+          "state": "reserved"
+        },
+        "native-engineering-v1": {
+          "actual_usd": null,
+          "category": "diagnostics",
+          "maximum_usd": 1.7560931999999998,
+          "state": "reserved"
+        },
+        "preparation-and-wait-v1": {
+          "actual_usd": null,
+          "category": "collection",
+          "maximum_usd": 0.6861647999999999,
+          "state": "reserved"
+        },
+        "qualification-v1": {
+          "actual_usd": null,
+          "category": "diagnostics",
+          "maximum_usd": 1.7194463999999998,
+          "measured_function_seconds": 180.825871551,
+          "state": "completed_reservation_retained"
+        },
+        "recovery-and-audit-v1": {
+          "actual_usd": null,
+          "category": "collection",
+          "maximum_usd": 4.1725932,
+          "state": "reserved"
+        },
+        "source-storage-egress-reserve": {
+          "actual_usd": null,
+          "category": "overhead",
+          "maximum_usd": 6.56,
+          "scope": "Up to12GiB incremental storage for6months at.09/GiB/month plus2GiB download at.04/GiB; no free usage assumed",
+          "state": "reserved"
+        }
+      },
+      "invoice_reconciled": false,
+      "overhead_scope": "Reserve for diagnostic image build, incremental storage and egress; no free-credit assumptions; reconcile before later stages",
+      "pricing_checked_local_date": "2026-10-24",
+      "pricing_source": "https://modal.com/pricing",
+      "rates": {
+        "L40S": 0.000542,
+        "cpu_core": 1.31e-05,
+        "egress_gib": 0.04,
+        "memory_gib": 2.22e-06,
+        "volume_gib_month": 0.09
+      },
+      "run_id": "rss-progress-20261024-v1"
+    }
+  }
+}

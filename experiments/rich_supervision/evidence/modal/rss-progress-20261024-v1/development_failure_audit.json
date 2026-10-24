@@ -1,0 +1,63 @@
+{
+  "status": "development_training_complete_evaluation_blocked",
+  "checked_at": "2026-10-24T17:20:07.572447+00:00",
+  "completed_fits": [
+    {
+      "fit_key": "A_s7_w0",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "B_s7_w0",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "C_s7_w1",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "C_s7_w5",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "D_s7_w1",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "D_s7_w5",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "balanced_s7_w0",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    },
+    {
+      "fit_key": "ordinary_s7_w0",
+      "passes": 10,
+      "updates": 3580,
+      "status": "passed"
+    }
+  ],
+  "failure": "First frozen development initialization failed combined exact RGB/state restoration assertion before first policy action; root component not yet measured.",
+  "development_scores_available": false,
+  "confirmation_started": false,
+  "checkpoints_preserved": true,
+  "app_states": {
+    "ap-5zDdQyIcTcOyiFwGzAUzna": "APP_STATE_STOPPED"
+  },
+  "active_own_containers": 0,
+  "automatic_scored_retry": false
+}

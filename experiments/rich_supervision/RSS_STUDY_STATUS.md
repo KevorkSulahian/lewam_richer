@@ -1,17 +1,23 @@
 # RSS progress study
 
 Measured source collection, independent audit, native loss/gradient checks and
-80 fresh initialization restoration checks are COMPLETE. Human review is **COMPLETE: 40/40 validated judgments**, privately archived and
-read back. The authorized study launched on Modal; initialization audit passed
-and the first arm A_s7_w0 recorded pass 1, 61 optimizer updates at
-2026-10-24 15:11:57 UTC. These are startup evidence, not completed training or
-policy success results. The earlier Square corrective results remain unchanged.
+80 fresh initialization restoration checks are COMPLETE. Human review is **COMPLETE: 40/40 validated judgments**. **All eight development
+fits completed ten passes and 3,580 optimizer updates each.** The first frozen
+policy evaluation stopped at initialization validation on October 24, 16:59 UTC,
+before its first policy action. The combined exact state/RGB restoration assertion
+failed; the failure alone does not identify which component differs. No development
+success scores or confirmation results exist. Saved training checkpoints remain
+available. The owned study app is verified stopped with zero own containers.
+The next dependency is diagnosis of evaluation initialization across its runtime
+and rendering configuration; completed fits must be reused.
+
+The earlier Square corrective results remain unchanged.
 
 | Requested stage | Implemented / measured status | Remaining dependency |
 |---|---|---|
 | Source recovery | 214 preserved + 26 added; all 240 cases audited | Complete |
 | Source/human audit | 448 traces independently verified; blinded review UI ready | Complete: actual user's 40 judgments |
-| Matched continuation and confirmation | Native trainer, six arms + frozen, selection/locks/controllers/readback implemented; no-update GPU parity passed | Training started; development, confirmation and real-result QA pending |
+| Matched continuation and confirmation | Native trainer, six arms + frozen, selection/locks/controllers/readback implemented; no-update GPU parity passed | All eight development fits complete; evaluation initialization repair required |
 | Visual report and RSS package | Source figures, anonymous four-page PDF and inference player implemented | Real policy results, manuscript revision, author submission |
 
 [Live Modal study](https://modal.com/apps/kevork-ysulahian/main/ap-5zDdQyIcTcOyiFwGzAUzna) ·
