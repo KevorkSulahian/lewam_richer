@@ -68,7 +68,7 @@ def browser(web):
 
 def stop_apps():
     # Only this new RSS source study; never viewers, old studies or RLM apps.
-    names=('call_diagnostics_v1.json','call_qualification_v1.json','call_collection_v1.json','call_preparation_controller_v1.json')
+    names=('call_diagnostics_v1.json','call_qualification_v1.json','call_collection_v1.json','call_preparation_controller_v1.json','call_recovery_controller_v1.json')
     ids=sorted({read_json(EV/name)['app_id'] for name in names if (EV/name).exists()})
     code='''import asyncio,sys
 from modal.client import _Client
@@ -88,10 +88,12 @@ asyncio.run(main())'''
 
 def main():
     import modal
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true')
+    p.add_argument('--controller-receipt',default='call_preparation_controller_v1.json');a=p.parse_args()
     ART.mkdir(parents=True,exist_ok=True)
-    owner=read_json(EV/'call_preparation_controller_v1.json')
-    wait_deadline=datetime.fromisoformat(owner['created_at']).timestamp()+15180
+    assert a.controller_receipt in ('call_preparation_controller_v1.json','call_recovery_controller_v1.json')
+    owner=read_json(EV/a.controller_receipt)
+    wait_deadline=datetime.fromisoformat(owner['created_at']).timestamp()+owner.get('wait_bound_seconds',15120)+60
     while True:
         try:result=modal.FunctionCall.from_id(owner['call_id']).get(timeout=0);break
         except (TimeoutError,modal.exception.TimeoutError):
@@ -106,6 +108,10 @@ def main():
     groups={'collection-v1':['status.json','summary.json','gate.json','records.json','invocation.json','started.json','protected_source.json','execution_command.json'],
         'preparation-v1':['status.json','manifest.json','invocation.json','trace_checks.json','protected_source.json','started.json','review_files.json'],
         'preparation-controller-v1':['summary.json','started.json']}
+    if a.controller_receipt=='call_recovery_controller_v1.json':
+        groups.pop('preparation-controller-v1')
+        groups['recovery-v1']=['status.json','summary.json','preflight.json','reference_parity.json','immutable_files.json','protected_source.json','started.json']
+        groups['recovery-controller-v1']=['summary.json','started.json','calls.json']
     def sync(task):
         stage,name=task
         try:return download(stage+'/'+name,EV/stage/name)

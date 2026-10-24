@@ -26,6 +26,7 @@ def main():
     from lewam.rich_supervision.square_runtime import SquareRuntime
     from lewam.rich_supervision.square_policy import make_policy, policy_pixels
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True)
+    p.add_argument('--resume-contract',type=Path)
     a=p.parse_args();root=output_root(a.storage)
     qualification=root/'qualification/qualification-v1'
     assert json.loads((qualification/'gate.json').read_text())['passed']
@@ -37,14 +38,29 @@ def main():
     episodes=sorted(split['partitions']['train']);assert len(episodes)==120
     inventory={r['episode_id']:r for r in split['episodes']}
     out=root/'collection-v1';out.mkdir(parents=True,exist_ok=True)
-    assert not (out/'invocation.json').exists(),'Preserve completed/ambiguous attempts; never repeat collection'
+    records=[];noise=[];completed=set()
+    if a.resume_contract:
+        from lewam.rich_supervision.rss_reference import reference as recovered_reference
+        contract=json.loads(a.resume_contract.read_text())
+        assert contract['status']=='passed' and contract['completed_cases']==214 and contract['remaining_cases']==26
+        assert file_sha256(out/'records.json')==contract['prior_records_sha256']
+        records=json.loads((out/'records.json').read_text());assert len(records)==214
+        noise=json.loads((out/'noise_trace.json').read_text())
+        completed={r['takeover_id'] for r in records};assert len(completed)==214
+        for r in records:
+            for item in r['pair']:assert file_sha256(item['path'])==item['trace_sha256']
+        reference_for_run=recovered_reference
+    else:
+        assert not (out/'invocation.json').exists(),'Preserve completed/ambiguous attempts; never repeat collection'
+        reference_for_run=reference
     weights=source_root(a.storage)/'lewam_best.pt';config_path=source_root(a.storage)/'lewam_config.json'
     assert file_sha256(weights)==SOURCE_SHA and file_sha256(config_path)==CONFIG_SHA
     config=json.loads(config_path.read_text());configure();model=build_model(config).cuda().eval()
     model.load_state_dict(torch.load(weights,map_location='cuda',weights_only=True),strict=True)
     dummy=SimpleNamespace(num_envs=1,action_space=SimpleNamespace(shape=(1,7)))
-    noise=[];records=[]
-    atomic_json(out/'invocation.json',dict(created_at=utc_now(),episodes=episodes,cases=CASES,
+    invocation_path=out/('recovery_invocation.json' if a.resume_contract else 'invocation.json')
+    assert not invocation_path.exists(),'Do not repeat an owned recovery'
+    atomic_json(invocation_path,dict(created_at=utc_now(),episodes=episodes,cases=CASES,
         attempts=240,scope='unfinished states at fixed interventions, not diagnosed failures',
         source_weights_sha256=SOURCE_SHA,source_config_sha256=CONFIG_SHA,dataset_sha256=DATASET_SHA256,
         reset_controller_digest=controller_digest(),progress_controller_sha256=qualified['progress_controller_sha256'],
@@ -54,13 +70,15 @@ def main():
         runtime=SquareRuntime(json.loads(h['data'].attrs['env_args']))
         try:
             for ordinal,episode in enumerate(episodes):
+                if all(f'{episode}_t{takeover}_s{seed}' in completed for takeover,seed in CASES):continue
                 group=h['data'][episode]
                 try:
-                    ref,xml,initial=reference(runtime,group)
+                    ref,xml,initial=reference_for_run(runtime,group)
                 except AssertionError as exc:
                     # An unusable expert reference is a source failure, not license
                     # to substitute a more convenient demonstration.
                     for takeover,seed in CASES:
+                        if f'{episode}_t{takeover}_s{seed}' in completed:continue
                         records.append(dict(takeover_id=f'{episode}_t{takeover}_s{seed}',episode_id=episode,
                             partition='train',takeover_step=takeover,flow_seed=seed,prefix_steps=0,
                             already_completed=False,source_unavailable=True,source_error=str(exc),pair=[],
@@ -73,6 +91,8 @@ def main():
                 assert np.isfinite(settled)
                 for takeover,seed in CASES:
                     key=f'{episode}_t{takeover}_s{seed}'
+                    if key in completed:continue
+                    assert not (out/(key+'_started.json')).exists(),'Ambiguous unrecorded attempt; audit instead of repeating'
                     atomic_json(out/(key+'_started.json'),dict(created_at=utc_now(),episode_id=episode,takeover_step=takeover,flow_seed=seed))
                     image=runtime.reset(xml,initial)
                     assert array_hash(image)==inventory[episode]['initial_rgb_sha256']
