@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 from .rss_study import output_root
-from .rss_fitting import human_gate
+from .rss_fitting import human_gate,EVALUATION_DIR
 from .rss_review import review_complete
 from .provenance import file_sha256
 
@@ -27,6 +27,8 @@ def require_fitting(storage):
     require_human_review(storage)
     assert json.loads((root/'preparation-v1/manifest.json').read_text())['status']=='passed'
     assert json.loads((root/'engineering-v1/parity.json').read_text())['status']=='passed'
-    manifest=root/'fresh-evaluation-v1/manifest.json'
+    manifest=root/EVALUATION_DIR/'manifest.json'
     assert json.loads(manifest.read_text())['status']=='passed'
+    cross=json.loads((root/EVALUATION_DIR/'cross_runtime.json').read_text())
+    assert cross['status']=='passed' and cross['evaluation_manifest_sha256']==file_sha256(manifest)
     return file_sha256(manifest)

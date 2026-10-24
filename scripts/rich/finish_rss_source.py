@@ -89,7 +89,8 @@ asyncio.run(main())'''
 def main():
     import modal
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true')
-    p.add_argument('--controller-receipt',default='call_preparation_controller_v1.json');a=p.parse_args()
+    p.add_argument('--controller-receipt',default='call_preparation_controller_v1.json')
+    p.add_argument('--no-git',action='store_true',help='Root agent will commit while implementing later phases');a=p.parse_args()
     ART.mkdir(parents=True,exist_ok=True)
     assert a.controller_receipt in ('call_preparation_controller_v1.json','call_recovery_controller_v1.json')
     owner=read_json(EV/a.controller_receipt)
@@ -159,6 +160,9 @@ def main():
     atomic_json(ART/'reader_status.json',dict(status='ready_for_human_review',updated_at=utc_now(),
         url='http://127.0.0.1:4193/',manifest_sha256=public['manifest_sha256'],ml_submissions=0,
         human_annotations=str(ART/'human_annotations.json'),review_count=40,training_submitted=False))
+    if a.no_git:
+        print(json.dumps(read_json(ART/'reader_status.json'),indent=2),flush=True)
+        return
     changed=['experiments/rich_supervision/RSS_SOURCE_REPORT.md','experiments/rich_supervision/RSS_STUDY_STATUS.md',
         'experiments/rich_supervision/figures/rss_source.png','experiments/rich_supervision/figures/rss_source.pdf',str(EV.relative_to(ROOT))]
     run('git','add','--',*changed)

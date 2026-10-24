@@ -96,3 +96,26 @@ Before policy-run submission, profile projected complete stage cost with margin
 and validate per-stage caps: development$60, confirmation$110, total$300. Serialize
 GPU fits/evaluation with max one worker, min containers0, exact lifecycle/readback.
 An executable pipeline is not proof that training or confirmation was performed.
+
+## Canonical fresh-initialization repair
+
+The first fresh-v1 setup stopped before recording any evaluation case or policy
+rollout: the raw factory state/RGB did not round-trip exactly. That failed
+setup remains preserved. Fresh-v2 defines evaluation inputs after canonical XML/
+state import, records raw/canonical state and RGB differences, requires physical
+state drift<=1e-12 and then exact repeated reset state/RGB equality. A second
+runtime must reproduce all controller/hidden/RGB fingerprints before any fit.
+No outcome-driven candidate replacement or scored retry occurs.
+
+Versioned repair runs first the previously unexecuted zero-update GPU parity,
+then fresh-v2 generation/cross-runtime verification. Bounds: parity900s+600s GPU,
+fresh1800s+600s CPU, controller4200s+600s; reserve<$1.72 in diagnostics.
+The original failed fresh-v1/controller evidence is retained; no old policy
+rollout, failed score, completed source case or qualification is rerun.
+
+Development reserves the complete eight-fit/three-endpoint campaign plus frozen
+reference and setup/selection CPU stages within$60. Confirmation reserves twelve
+additional continuations,19 locked models at two noises, CPU lock/report and two
+durable controllers within$110. Functions stay below24h each, chained across
+confirmation fit/evaluation controllers. All such paid policy runs still require
+actual human completion; a reservation alone does not launch them.
