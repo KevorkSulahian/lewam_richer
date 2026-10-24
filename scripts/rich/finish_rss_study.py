@@ -20,9 +20,11 @@ def run(*args,**kwargs):return subprocess.run(list(map(str,args)),cwd=ROOT,check
 
 def main():
     import modal
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true');p.add_argument('--commit',action='store_true');a=p.parse_args()
-    owner=json.loads((EV/'call_study_controller_v1.json').read_text());deadline=datetime.fromisoformat(owner['created_at']).timestamp()+63840+60600+51000+3600;call_id=owner['call_id'];volume=modal.Volume.from_name('lewam-rich-supervision-storage')
-    for stage in ('development','confirmation-fits','confirmation-evals'):
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true');p.add_argument('--commit',action='store_true');p.add_argument('--recovery',action='store_true');a=p.parse_args()
+    receipt_name='call_study_recovery_v1.json' if a.recovery else 'call_study_controller_v1.json'
+    development_name='development-recovery' if a.recovery else 'development'
+    owner=json.loads((EV/receipt_name).read_text());deadline=datetime.fromisoformat(owner['created_at']).timestamp()+63840+60600+51000+3600;call_id=owner['call_id'];volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    for stage in (development_name,'confirmation-fits','confirmation-evals'):
         while True:
             try:result=modal.FunctionCall.from_id(call_id).get(timeout=0);break
             except (TimeoutError,modal.exception.TimeoutError):
@@ -39,8 +41,11 @@ def main():
                     try:data=b''.join(volume.read_file(REMOTE+'/'+path))
                     except FileNotFoundError:continue
                     dest=EV/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
-            atomic_json(ART/'study_reader_status.json',dict(status='cloud_failed_audit_required',stage=stage,result=result,ml_submissions=0))
-            raise SystemExit('Owned study failed; no automatic fit or scored retry')
+            from lewam.rich_supervision.rss_lifecycle import stop_owned_apps
+            states=stop_owned_apps([owner['app_id']])
+            atomic_json(EV/(stage+'_failure_shutdown.json'),dict(status='passed',states=states,active_own_containers=0,checked_at=utc_now()))
+            atomic_json(ART/'study_reader_status.json',dict(status='cloud_failed_audit_required',stage=stage,result=result,owned_apps_stopped=states,ml_submissions=0))
+            raise SystemExit('Owned study failed; exact app stopped, no automatic fit or scored retry')
         if stage!='confirmation-evals':call_id=result['next_call_id'];assert call_id
     assert result['status']=='ml_complete_report_pending_local_readback'
     manifest_data=b''.join(volume.read_file(REMOTE+'/publication/archive_manifest.json'));manifest=json.loads(manifest_data);size=publication_inventory(manifest)
@@ -108,7 +113,7 @@ def main():
     atomic_json(ART/'study_reader_status.json',dict(status='complete',viewer_url=receipt['viewer_url'],updated_at=utc_now(),ml_submissions=0))
     if a.commit:
         assert not subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT,text=True).strip(),'Unrelated staged changes'
-        run('git','add',str(publication),str(EV/'study_readback.json'),str(EV/'study_readback_archive.json'),str(EV/'development_selection.json'),str(EV/'final_lock.json'),str(status),*map(str,fit_files),*[str(EV/(stage+'-controller-v1')/'local_readback.json') for stage in ('development','confirmation-fits','confirmation-evals')])
+        run('git','add',str(publication),str(EV/'study_readback.json'),str(EV/'study_readback_archive.json'),str(EV/'development_selection.json'),str(EV/'final_lock.json'),str(status),*map(str,fit_files),*[str(EV/(stage+'-controller-v1')/'local_readback.json') for stage in (development_name,'confirmation-fits','confirmation-evals')])
         run('git','commit','-m','Report locked RSS continuation outcomes with verified inference clips')
         run('git','push','origin','HEAD:main')
         head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()

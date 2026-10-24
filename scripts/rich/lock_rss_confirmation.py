@@ -28,6 +28,8 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True)
     p.add_argument('--selection-only',action='store_true');a=p.parse_args();root=output_root(a.storage)
     selected,scores,receipts=select(root)
+    renderer=root/'evaluation-repair-v1/native-renderer-v1'
+    assert json.loads((renderer/'summary.json').read_text())['status']=='passed'
     record=dict(status='selected_on_development_only',selected=selected,scores=scores,development_receipts=receipts,created_at=utc_now())
     destination=root/'development_selection.json'
     if destination.exists():assert json.loads(destination.read_text())['selected']==selected
@@ -46,6 +48,7 @@ def main():
             models[key]=dict(passes=passes,checkpoint_sha256=sha,config_sha256=CONFIG_SHA)
     atomic_json(root/'final_lock.json',dict(status='locked',created_at=utc_now(),selection=selected,
         evaluation_manifest_sha256=file_sha256(root/EVALUATION_DIR/'manifest.json'),
+        renderer_backend='egl',renderer_manifest_sha256=file_sha256(renderer/'manifest.json'),renderer_validation_sha256=file_sha256(renderer/'summary.json'),
         human_completion_sha256=file_sha256(root/'human_review-v1/completion.json'),
         development_selection_sha256=file_sha256(destination),models=models,
         primary='D minus frozen, averaged over the three continuation seeds and two noises, paired by initialization',

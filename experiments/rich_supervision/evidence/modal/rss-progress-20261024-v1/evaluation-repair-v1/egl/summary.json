@@ -1,0 +1,36 @@
+{
+  "all_states_exact": true,
+  "backend": "egl",
+  "cases": 2,
+  "checks": [
+    {
+      "actual_rgb_sha256": "3f8ba661eaccdc8ce057870370402583d6c65257001a48ea16f151ec8228105e",
+      "controller_exact": true,
+      "episode_id": "development_000",
+      "expected_rgb_sha256": "47338f0fd677210d78f0807f3c28da268a5ed6abc240ea2e1ff4c8cf89ef0812",
+      "hidden_exact": true,
+      "initial_success": false,
+      "rgb_exact": false,
+      "state_exact": true,
+      "state_max_error": 0.0
+    },
+    {
+      "actual_rgb_sha256": "d5b2a225c00ec50e5a60c59934abfd7a802b23ad7313c3d292dc9de2d7baf083",
+      "controller_exact": true,
+      "episode_id": "confirmation_000",
+      "expected_rgb_sha256": "bfff2bbff126ab74c4bfaad199e61acd1e94014ca26f5c8b9e77219dec4d48e0",
+      "hidden_exact": true,
+      "initial_success": false,
+      "rgb_exact": false,
+      "state_exact": true,
+      "state_max_error": 0.0
+    }
+  ],
+  "evaluation_manifest_sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814",
+  "exact_matches": 0,
+  "mean_render_seconds": null,
+  "optimizer_updates": 0,
+  "policy_inference_calls": 0,
+  "seconds": 3.435763968,
+  "status": "mismatch_measured"
+}

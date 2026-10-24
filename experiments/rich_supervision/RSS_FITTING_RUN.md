@@ -130,3 +130,14 @@ atol1e-6/rtol1e-5. Both hashes and numerical comparisons remain in evidence.
 This distinguishes numerical reproducibility from bitwise equality; failures
 still block fitting. Another bounded diagnostic reservation of$1.72 includes
 fresh-v2 setup, which the stopped first GPU check never submitted.
+
+## Native-renderer evaluation repair
+
+All eight development fits completed ten passes, but the first frozen evaluation
+stopped before its first action: CPU-reference OSMesa and native GPU EGL pixels
+differed despite equal physical states. See [versioned recovery](RSS_EVALUATION_RECOVERY_RUN.md).
+Original physical inputs, CPU hashes, fits and failed evidence remain unchanged.
+An auxiliary native-EGL image manifest is fixed and independently restored before
+any policy rollout, and its hashes enter the confirmation lock. Evaluation retains
+native GPU rendering with exact within-backend pixel checks. No completed fit or
+scored outcome is repeated.

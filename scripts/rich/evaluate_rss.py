@@ -24,12 +24,19 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--storage',type=Path,required=True)
     p.add_argument('--fit-key',required=True);p.add_argument('--passes',type=int,required=True)
     p.add_argument('--partition',choices=['development','confirmation'],required=True);p.add_argument('--flow-seed',type=int,required=True)
-    a=p.parse_args();require_fitting(a.storage);root=output_root(a.storage);fresh=root/EVALUATION_DIR
+    a=p.parse_args();require_fitting(a.storage)
+    from lewam.rich_supervision.rss_evaluation_recovery import require_renderer
+    renderer_sha=require_renderer(a.storage)
+    root=output_root(a.storage);fresh=root/EVALUATION_DIR
+    renderer_manifest_path=root/'evaluation-repair-v1/native-renderer-v1/manifest.json'
+    native_reference=json.loads(renderer_manifest_path.read_text());native_images={r['episode_id']:r for r in native_reference['records']}
     manifest=json.loads((fresh/'manifest.json').read_text());partition_path=fresh/(a.partition+'.json')
     assert file_sha256(partition_path)==manifest['partitions'][a.partition]
     if a.partition=='confirmation':
         lock=json.loads((root/'final_lock.json').read_text());assert lock['status']=='locked'
         assert lock['evaluation_manifest_sha256']==file_sha256(fresh/'manifest.json')
+        assert lock['renderer_backend']=='egl' and lock['renderer_manifest_sha256']==file_sha256(renderer_manifest_path)
+        assert lock['renderer_validation_sha256']==renderer_sha
         assert a.fit_key in lock['models'] and a.passes==lock['models'][a.fit_key]['passes']
     elif a.fit_key!='frozen':
         assert a.fit_key.split('_')[1]=='s7','Only declared development training seed'
@@ -47,22 +54,28 @@ def main():
     out=root/'evaluations'/case;out.mkdir(parents=True,exist_ok=False)
     atomic_json(out/'invocation.json',dict(case_id=case,partition=a.partition,fit_key=a.fit_key,passes=a.passes,
         checkpoint_sha256=expected,config_sha256=CONFIG_SHA,initializations_sha256=file_sha256(partition_path),
-        created_at=utc_now(),scored_retry_allowed=False))
+        created_at=utc_now(),scored_retry_allowed=False,renderer='egl',renderer_validation_sha256=renderer_sha))
     configure();config=json.loads((checkpoint/'lewam_config.json').read_text());assert config['goal_type']=='none'
     model=build_model(config).cuda().eval();model.load_state_dict(torch.load(weights,map_location='cuda',weights_only=True),strict=True)
     noise=[];policy=make_policy(model,config,a.flow_seed,noise);dummy=SimpleNamespace(num_envs=1,action_space=SimpleNamespace(shape=(1,7)))
     source=a.storage/'datasets/square/ph/demo_v15.hdf5';assert file_sha256(source)==DATASET_SHA256
     with h5py.File(source,'r') as h:metadata=json.loads(h['data'].attrs['env_args'])
-    runtime=SquareRuntime(metadata);rows=[];tick=time.monotonic()
+    runtime=SquareRuntime(metadata);rows=[];initialization_checks=[];tick=time.monotonic()
     try:
         for item in partition['records']:
             key=item['episode_id'];state=np.load(fresh/item['state_file']);xml=(fresh/item['xml_file']).read_text()
             assert array_hash(state)==item['initial_state_sha256'] and file_sha256(fresh/item['xml_file'])==item['xml_sha256']
+            native_row=native_images[key]
+            assert native_row['initial_state_sha256']==item['initial_state_sha256'] and native_row['xml_sha256']==item['xml_sha256']
+            assert native_row['original_osmesa_rgb_sha256']==item['initial_rgb_sha256']
             image=runtime.reset(xml,state,seed=item['reset_seed'])
-            assert array_hash(image)==item['initial_rgb_sha256'] and np.array_equal(runtime.state(),state)
             controller={k:array_sha256(v) for k,v in controller_values(runtime).items()}
             hidden={k:array_sha256(np.asarray(getattr(runtime.env.env.sim.data,k))) for k in HIDDEN if hasattr(runtime.env.env.sim.data,k)}
-            assert controller==item['controller'] and hidden==item['hidden'],'Fresh controller/hidden initialization changed'
+            check=dict(episode_id=key,state_exact=np.array_equal(runtime.state(),state),state_max_error=float(np.abs(runtime.state()-state).max()),
+                rgb_exact=array_hash(image)==native_images[key]['initial_rgb_sha256'],actual_rgb_sha256=array_hash(image),expected_rgb_sha256=native_images[key]['initial_rgb_sha256'],original_osmesa_rgb_sha256=item['initial_rgb_sha256'],
+                controller_exact=controller==item['controller'],hidden_exact=hidden==item['hidden'])
+            initialization_checks.append(check);atomic_json(out/'initialization_checks.json',initialization_checks)
+            assert all(check[k] for k in ('state_exact','rgb_exact','controller_exact','hidden_exact')),check
             initial=dict(state=array_sha256(runtime.state()),rgb=array_hash(image),controller=controller,hidden=hidden)
             policy.set_env(dummy);policy.episode_id=key;policy.replans=0
             writer=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','224x224','-r','20','-i','pipe:0',
@@ -86,7 +99,8 @@ def main():
     atomic_json(out/'outcome.json',dict(status='passed',case_id=case,partition=a.partition,fit_key=a.fit_key,passes=a.passes,flow_seed=a.flow_seed,
         successes=sum(r['success'] for r in rows),episodes=len(rows),records=rows,checkpoint_sha256=expected,config_sha256=CONFIG_SHA,
         evaluation_manifest_sha256=file_sha256(fresh/'manifest.json'),initializations_sha256=file_sha256(partition_path),
-        noise_sha256=file_sha256(out/'noise_trace.json'),seconds=time.monotonic()-tick,old_test_access=False,new_training_updates=0))
+        noise_sha256=file_sha256(out/'noise_trace.json'),renderer='egl',renderer_validation_sha256=renderer_sha,
+        initialization_checks_sha256=file_sha256(out/'initialization_checks.json'),seconds=time.monotonic()-tick,old_test_access=False,new_training_updates=0))
 
 
 if __name__=='__main__':main()

@@ -1,0 +1,125 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-PDp8EkzxruIW7ecjNCXCUh": "APP_STATE_STOPPED",
+    "ap-znYXhsxmbntl2hTDPGlh9v": "APP_STATE_STOPPED"
+  },
+  "completed_at": "2026-10-24T18:45:43.545685+00:00",
+  "files": [
+    {
+      "bytes": 686,
+      "path": "evaluation-repair-v1/summary.json",
+      "sha256": "97ef983b30aa75398e35045cf5f0604c3ed2eb373dbf1070560bd67d8692fbf1"
+    },
+    {
+      "bytes": 662,
+      "path": "evaluation-repair-v1/started.json",
+      "sha256": "e6389b42867b50b3fa05d0d9750958a4843524a434dde929dc50c391eddec55d"
+    },
+    {
+      "bytes": 1625,
+      "path": "evaluation-repair-v1/egl_command.json",
+      "sha256": "1dbaed13b2c06b9a955765b06181691547c902bec5adb7631e9b1923e863879e"
+    },
+    {
+      "bytes": 1630,
+      "path": "evaluation-repair-v1/osmesa_command.json",
+      "sha256": "aa56f20a019af49a3cfbc7bce4ed8dd23e8b82b24b197d21ff4be0678914a433"
+    },
+    {
+      "bytes": 1183,
+      "path": "evaluation-repair-v1/egl.log",
+      "sha256": "4965a6285af6b575d85d8302cbcd32b673bc9c0fc3cdafb106d430a8bf633439"
+    },
+    {
+      "bytes": 1181,
+      "path": "evaluation-repair-v1/osmesa.log",
+      "sha256": "d8f378b4b7f8fb96fb2d297eaa2e143ba76253b4620093bcd4ed01a87b24c946"
+    },
+    {
+      "bytes": 1189,
+      "path": "evaluation-repair-v1/egl/summary.json",
+      "sha256": "3ad7e10d7c16356df6b746c8902339092d412cca8bcf91e876fe48381627d51e"
+    },
+    {
+      "bytes": 796,
+      "path": "evaluation-repair-v1/egl/checks.json",
+      "sha256": "627334d5638dd2325cf7d534cdeb9704a1133fa98c61b3f6e1b75258be7c33a1"
+    },
+    {
+      "bytes": 33772,
+      "path": "evaluation-repair-v1/osmesa/summary.json",
+      "sha256": "176d4b9b326e668b277771f5491272604b09f03538dab8c8d6a723b8ae911302"
+    },
+    {
+      "bytes": 31653,
+      "path": "evaluation-repair-v1/osmesa/checks.json",
+      "sha256": "119ff94db72cba0ae4824af85d8af0d03800c8d266dff74259ea9414b13e9049"
+    },
+    {
+      "bytes": 782,
+      "path": "evaluation-repair-v1/native-renderer-v1/started.json",
+      "sha256": "b66a995fa98614ddec5dc0e11737311e8f1bae1abc19e116d5c424e6ea43100e"
+    },
+    {
+      "bytes": 455,
+      "path": "evaluation-repair-v1/native-renderer-v1/summary.json",
+      "sha256": "b33d9e54514e027c6639cff6e90d282a706eda0231807b94753c69c50e93bbe2"
+    },
+    {
+      "bytes": 58969,
+      "path": "evaluation-repair-v1/native-renderer-v1/manifest.json",
+      "sha256": "61852993a1943d37083871d58e546365d8700b90dd0af8700d18f32974427c40"
+    },
+    {
+      "bytes": 1890,
+      "path": "evaluation-repair-v1/native-renderer-v1/freeze_command.json",
+      "sha256": "8c6826f11f1df63f627889143b24045c381869053b3d731630c9e37ec525e3b2"
+    },
+    {
+      "bytes": 1437,
+      "path": "evaluation-repair-v1/native-renderer-v1/freeze.log",
+      "sha256": "53e4069ddc95b6eb77abb957c22a74caded2ef53ba8450347f6a459a39c96a69"
+    }
+  ],
+  "optimizer_updates": 0,
+  "policy_inference_calls": 0,
+  "results": [
+    {
+      "cases": 80,
+      "comparison": {
+        "confirmation": {
+          "changed_channels": 89742,
+          "rgb_mae": 0.8885921556122449,
+          "rgb_max": 99.0
+        },
+        "development": {
+          "changed_channels": 90212,
+          "rgb_mae": 0.9035395408163265,
+          "rgb_max": 99.0
+        }
+      },
+      "completed_at": "2026-10-24T18:40:10.995946+00:00",
+      "evaluation_manifest_sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814",
+      "mean_render_seconds": 0.0332977862727273,
+      "optimizer_updates": 0,
+      "osmesa_summary_sha256": "176d4b9b326e668b277771f5491272604b09f03538dab8c8d6a723b8ae911302",
+      "policy_inference_calls": 0,
+      "required_backend": "osmesa",
+      "status": "passed"
+    },
+    {
+      "cases": 80,
+      "completed_at": "2026-10-24T18:45:21.902463+00:00",
+      "evaluation_manifest_sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814",
+      "independent_runtime_cases": 80,
+      "optimizer_updates": 0,
+      "original_fresh_files_unchanged": true,
+      "policy_inference_calls": 0,
+      "renderer_manifest_sha256": "61852993a1943d37083871d58e546365d8700b90dd0af8700d18f32974427c40",
+      "required_backend": "egl",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

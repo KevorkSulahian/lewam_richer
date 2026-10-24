@@ -15,7 +15,8 @@ from lewam.rich_supervision.remote_runtime import run_logged
 from lewam.rich_supervision.cloud_queue import claim_submission
 app=modal.App('lewam-rss-controlled-study')
 image=image.add_local_file(ROOT/'modal_lewam.py','/root/modal_lewam.py')
-image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_FITTING_RUN.md',str(REMOTE/'experiments/rich_supervision/RSS_FITTING_RUN.md'))
+image=image.add_local_file(ROOT/'experiments/rich_supervision/RSS_FITTING_RUN.md','experiments/rich_supervision/RSS_EVALUATION_RECOVERY_RUN.md',
+        'scripts/rich/recover_rss_evaluation.py','scripts/rich/diagnose_rss_renderer.py','scripts/rich/freeze_rss_native_renderer.py','lewam/rich_supervision/rss_evaluation_recovery.py',str(REMOTE/'experiments/rich_supervision/RSS_FITTING_RUN.md'))
 
 
 def verify(provenance):
@@ -39,6 +40,8 @@ def execute(label,kind,payload,provenance):
             result=run_logged([sys.executable,'scripts/rich/train_rss.py','--storage',str(STORAGE),*args],root=REMOTE,output=out,name='fit',timeout=4140,commit=volume.commit)
             assert result['status']=='passed',result
         elif kind=='evaluate':
+            from lewam.rich_supervision.rss_evaluation_recovery import require_renderer
+            require_renderer(STORAGE)
             deadline=time.monotonic()+1860
             for passes in payload['passes']:
                 for noise in payload['noise']:
@@ -52,6 +55,9 @@ def execute(label,kind,payload,provenance):
                     result=run_logged([sys.executable,'scripts/rich/evaluate_rss.py','--storage',str(STORAGE),*args],
                         root=REMOTE,output=out,name=case,timeout=limit,commit=volume.commit)
                     assert result['status']=='passed',result
+        elif kind=='eval_recovery':
+            result=run_logged([sys.executable,'scripts/rich/recover_rss_evaluation.py','--storage',str(STORAGE)],root=REMOTE,output=out,name='recovery',timeout=540,commit=volume.commit)
+            assert result['status']=='passed',result
         elif kind=='init_audit':
             cross=root/EVALUATION_DIR/'cross_runtime.json'
             if cross.exists():
@@ -78,11 +84,15 @@ def fit_stage(label,payload,provenance):return execute(label,'fit',payload,prove
 
 
 @app.function(image=image,gpu='L40S',cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},timeout=1920,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
-def eval_stage(label,payload,provenance):return execute(label,'evaluate',payload,provenance)
+def eval_stage(label,payload,provenance):
+    os.environ['MUJOCO_GL']='egl';os.environ['PYOPENGL_PLATFORM']='egl'
+    return execute(label,'evaluate',payload,provenance)
 
 
 @app.function(image=image,cpu=(8,8),memory=(16384,16384),volumes={str(STORAGE):volume},timeout=600,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
-def cpu_stage(label,kind,provenance):return execute(label,kind,{},provenance)
+def cpu_stage(label,kind,provenance):
+    os.environ['MUJOCO_GL']='osmesa';os.environ['PYOPENGL_PLATFORM']='osmesa'
+    return execute(label,kind,{},provenance)
 
 
 def wait_stage(ledger,key,spawn,limit,log):
@@ -127,6 +137,32 @@ def development(provenance):
     atomic_json(out/'summary.json',result);volume.commit();return result
 
 
+@app.function(image=image,cpu=(1,1),memory=(2048,2048),volumes={str(STORAGE):volume},timeout=26400,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
+def development_recovery(provenance):
+    root=output_root(STORAGE);out=root/'development-recovery-controller-v1';out.mkdir(parents=True,exist_ok=True)
+    ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True);owner=modal.current_function_call_id()
+    ledger.put('development_recovery_owner_v1',owner,skip_if_exists=True);assert ledger.get('development_recovery_owner_v1')==owner
+    calls=[];error=None
+    try:
+        from lewam.rich_supervision.rss_gates import require_fitting
+        require_fitting(STORAGE);verify(provenance)
+        assert not (root/'development_selection.json').exists() and not (root/'final_lock.json').exists()
+        wait_stage(ledger,'evaluation_preaction_recovery_v1',lambda:cpu_stage.spawn('evaluation_preaction_recovery_v1','eval_recovery',provenance),1200,calls)
+        atomic_json(out/'calls.json',calls);volume.commit()
+        # No fit submission: all eight ten-pass continuations and24 endpoints are reused.
+        for key in ['frozen']+[r['key'] for r in development_jobs()]:
+            payload=dict(key=key,passes=[0] if key=='frozen' else list(DURATIONS),partition='development',noise=list(DEVELOPMENT_NOISE))
+            label='repair1_dev_eval_'+key
+            wait_stage(ledger,label,lambda:eval_stage.spawn(label,payload,provenance),2520,calls)
+            atomic_json(out/'calls.json',calls);volume.commit()
+        wait_stage(ledger,'development_select',lambda:cpu_stage.spawn('development_select','select',provenance),1200,calls)
+        claim=claim_submission(ledger,'confirmation-fits-controller-v1',lambda:confirmation_fits.spawn(provenance),time.time,60600)
+        status='development_complete_confirmation_fits_queued';next_call=claim['call_id']
+    except Exception as exc:status='failed';error=f'{type(exc).__name__}: {exc}';next_call=None
+    result=dict(status=status,error=error,calls=calls,next_call_id=next_call,completed_at=utc_now(),development_fits_repeated=0)
+    atomic_json(out/'summary.json',result);volume.commit();return result
+
+
 @app.function(image=image,cpu=(1,1),memory=(2048,2048),volumes={str(STORAGE):volume},timeout=60000,startup_timeout=600,retries=0,max_containers=1,single_use_containers=True,scaledown_window=2)
 def confirmation_fits(provenance):
     root=output_root(STORAGE);out=root/'confirmation-fits-controller-v1';out.mkdir(parents=True,exist_ok=True)
@@ -164,7 +200,7 @@ def confirmation_evals(provenance):
 
 
 @app.local_entrypoint()
-def main():
+def main(resume_evaluation:bool=False):
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     human=json.loads((ev/'human_review_completion.json').read_text());assert human['status']=='complete' and human['review_count']==40
     budget=json.loads((ev/'budget.json').read_text());assert all(k in budget['entries'] for k in ('development-v1','confirmation-v1'))
@@ -172,7 +208,8 @@ def main():
         'scripts/rich/report_rss_results.py','scripts/rich/check_rss_initializations.py','scripts/rich/rss_inference.html',
         'lewam/rich_supervision/rss_metrics.py','lewam/rich_supervision/rss_training.py','lewam/rich_supervision/rss_gates.py',
         'lewam/rich_supervision/rss_fitting.py','lewam/rich_supervision/rss_pipeline.py','lewam/rich_supervision/rss_design.py',
-        'experiments/rich_supervision/RSS_FITTING_RUN.md',
+        'experiments/rich_supervision/RSS_FITTING_RUN.md','experiments/rich_supervision/RSS_EVALUATION_RECOVERY_RUN.md',
+        'scripts/rich/recover_rss_evaluation.py','scripts/rich/diagnose_rss_renderer.py','scripts/rich/freeze_rss_native_renderer.py','lewam/rich_supervision/rss_evaluation_recovery.py',
         'lewam/rich_supervision/square_training.py','lewam/rich_supervision/square_runtime.py','lewam/rich_supervision/square_policy.py',
         'lewam/rich_supervision/square_corrections.py','lewam/rich_supervision/replay.py',
         'lewam/rich_supervision/datasets.py','lewam/rich_supervision/transforms.py','lewam/rich_supervision/reproducibility.py']
@@ -181,9 +218,15 @@ def main():
     assert subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],cwd=ROOT,text=True).split()[0]==head
     provenance=dict(git_head=head,sources={name:file_sha256(ROOT/name) for name in names},budget=budget)
     ledger=modal.Dict.from_name('lewam-'+RUN_ID,create_if_missing=True)
-    claim=claim_submission(ledger,'development-controller-v1',lambda:development.spawn(provenance),time.time,63840)
+    if resume_evaluation:
+        assert 'evaluation-runtime-repair-v1' in budget['entries']
+        renderer=json.loads((ev/'evaluation-repair-v1/native-renderer-v1/summary.json').read_text());assert renderer['status']=='passed'
+        claim=claim_submission(ledger,'development-recovery-controller-v1',lambda:development_recovery.spawn(provenance),time.time,27000)
+    else:
+        assert not (ev/'call_study_controller_v1.json').exists(),'Existing study: use explicit audited recovery'
+        claim=claim_submission(ledger,'development-controller-v1',lambda:development.spawn(provenance),time.time,63840)
     receipt=dict(app_id=app.app_id,call_id=claim['call_id'],created_at=utc_now(),**provenance)
-    path=ev/'call_study_controller_v1.json'
+    path=ev/('call_study_recovery_v1.json' if resume_evaluation else 'call_study_controller_v1.json')
     if path.exists():assert json.loads(path.read_text())['call_id']==claim['call_id']
     else:atomic_json(path,receipt)
     print(json.dumps(dict(app_id=app.app_id,call_id=claim['call_id'],git_head=head)),flush=True)

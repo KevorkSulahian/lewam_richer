@@ -1,0 +1,23 @@
+{
+  "cases": 80,
+  "comparison": {
+    "confirmation": {
+      "changed_channels": 89742,
+      "rgb_mae": 0.8885921556122449,
+      "rgb_max": 99.0
+    },
+    "development": {
+      "changed_channels": 90212,
+      "rgb_mae": 0.9035395408163265,
+      "rgb_max": 99.0
+    }
+  },
+  "completed_at": "2026-10-24T18:40:10.995946+00:00",
+  "evaluation_manifest_sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814",
+  "mean_render_seconds": 0.0332977862727273,
+  "optimizer_updates": 0,
+  "osmesa_summary_sha256": "176d4b9b326e668b277771f5491272604b09f03538dab8c8d6a723b8ae911302",
+  "policy_inference_calls": 0,
+  "required_backend": "osmesa",
+  "status": "passed"
+}

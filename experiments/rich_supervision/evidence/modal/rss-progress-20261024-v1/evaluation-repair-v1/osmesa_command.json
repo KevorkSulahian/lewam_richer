@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/diagnose_rss_renderer.py",
+    "--storage",
+    "/vol/lewam",
+    "--backend",
+    "osmesa"
+  ],
+  "elapsed_seconds": 153.795054542,
+  "log": "/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/evaluation-repair-v1/osmesa.log",
+  "output_tail": "[robosuite WARNING] No private macro file found! (macros.py:53)\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\n[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\nWARNING: could not import mimicgen robosuite envs\nWARNING: could not import mimicgen envs\nWARNING: could not import LIBERO envs\nCreated environment with name NutAssemblySquare\nAction size is 7\nROBOMIMIC WARNING(\n    Dataset and installed environment version mismatch!\n    Dataset environment version: 1.5.0\n    Installed environment version: 1.5.1\n)\n{\"backend\": \"osmesa\", \"cases\": 80, \"passed\": true, \"seconds\": 146.386047356}\n",
+  "returncode": 0,
+  "started_at": "2026-10-24T18:37:36.301102+00:00",
+  "status": "passed"
+}
