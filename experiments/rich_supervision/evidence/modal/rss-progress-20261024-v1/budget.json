@@ -23,10 +23,23 @@
       "requested_resource_runtime_proxy_usd": 0.04626287934429504,
       "state": "completed_reservation_retained"
     },
+    "fit-checkpoint-storage-reserve": {
+      "actual_usd": null,
+      "category": "overhead",
+      "maximum_usd": 5.4,
+      "scope": "Additional10GiB/checkpoints through six months at.09/GiB/month",
+      "state": "reserved"
+    },
     "initial-overhead-reserve": {
       "actual_usd": null,
       "category": "overhead",
       "maximum_usd": 5.0,
+      "state": "reserved"
+    },
+    "native-engineering-v1": {
+      "actual_usd": null,
+      "category": "diagnostics",
+      "maximum_usd": 1.7560931999999998,
       "state": "reserved"
     },
     "preparation-and-wait-v1": {

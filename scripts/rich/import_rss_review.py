@@ -49,6 +49,10 @@ def main():
         verified.append(dict(path=remote+path.name,sha256=file_sha256(path),bytes=len(data)))
     receipt.update(archive_readback=verified)
     atomic_json(EV/'human_review_completion.json',receipt)
+    with volume.batch_upload() as upload:
+        upload.put_file(EV/'human_review_completion.json',remote+'completion.json')
+    completion_bytes=b''.join(volume.read_file(remote+'completion.json'))
+    assert hashlib.sha256(completion_bytes).hexdigest()==file_sha256(EV/'human_review_completion.json')
     print(json.dumps(receipt,indent=2),flush=True)
 
 
