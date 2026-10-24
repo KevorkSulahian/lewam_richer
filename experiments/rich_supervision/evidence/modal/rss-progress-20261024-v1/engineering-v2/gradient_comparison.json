@@ -1,0 +1,1943 @@
+{
+  "atol": 1e-06,
+  "byte_identical": false,
+  "comparisons": {
+    "native_repeat": {
+      "max_absolute": 0.0,
+      "max_normalized": 0.0,
+      "parameters": [
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "hist_pos_embed"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "next_state_pos"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "next_state_query"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_pos_embed"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.4.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.5.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.6.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.trunk.7.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.kp_conv.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.kp_conv.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "encoder.projector.net.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "hist_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "hist_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_type.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_type.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "tau_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "tau_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.0.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.1.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.2.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_out.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_out.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_out.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "action_out.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.1.bias"
+        }
+      ],
+      "passed": true
+    },
+    "objective": {
+      "max_absolute": 5.21540641784668e-08,
+      "max_normalized": 0.03600163012742996,
+      "parameters": [
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006723051192238927,
+          "parameter": "hist_pos_embed"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "next_state_pos"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "next_state_query"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.190951585769653e-09,
+          "normalized_max": 0.0039018355309963226,
+          "parameter": "action_pos_embed"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.51925802230835e-09,
+          "normalized_max": 0.006239599082618952,
+          "parameter": "encoder.trunk.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.725290298461914e-09,
+          "normalized_max": 0.003077681176364422,
+          "parameter": "encoder.trunk.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-09,
+          "normalized_max": 0.002243066905066371,
+          "parameter": "encoder.trunk.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.725290298461914e-09,
+          "normalized_max": 0.0033533694222569466,
+          "parameter": "encoder.trunk.4.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-09,
+          "normalized_max": 0.0022269729524850845,
+          "parameter": "encoder.trunk.4.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.001778986188583076,
+          "parameter": "encoder.trunk.4.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.230525180697441e-09,
+          "normalized_max": 0.0032259495928883553,
+          "parameter": "encoder.trunk.4.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3865140974521637e-09,
+          "normalized_max": 0.0023661504965275526,
+          "parameter": "encoder.trunk.4.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013363792095333338,
+          "parameter": "encoder.trunk.4.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.7939677238464355e-09,
+          "normalized_max": 0.002498425543308258,
+          "parameter": "encoder.trunk.4.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017637356650084257,
+          "parameter": "encoder.trunk.4.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013276945101097226,
+          "parameter": "encoder.trunk.4.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017317403107881546,
+          "parameter": "encoder.trunk.4.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017721059266477823,
+          "parameter": "encoder.trunk.4.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009222768130712211,
+          "parameter": "encoder.trunk.4.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.5133991837501526e-09,
+          "normalized_max": 0.0014919476816430688,
+          "parameter": "encoder.trunk.5.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008869471494108438,
+          "parameter": "encoder.trunk.5.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006982472259551287,
+          "parameter": "encoder.trunk.5.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013362605823203921,
+          "parameter": "encoder.trunk.5.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-09,
+          "normalized_max": 0.0022605026606470346,
+          "parameter": "encoder.trunk.5.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 7.566995918750763e-10,
+          "normalized_max": 0.0007547846180386841,
+          "parameter": "encoder.trunk.5.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0018075017724186182,
+          "parameter": "encoder.trunk.5.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.001317738089710474,
+          "parameter": "encoder.trunk.5.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 7.566995918750763e-10,
+          "normalized_max": 0.0007547846180386841,
+          "parameter": "encoder.trunk.5.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.001364503987133503,
+          "parameter": "encoder.trunk.5.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006824414012953639,
+          "parameter": "encoder.trunk.5.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.529727786779404e-10,
+          "normalized_max": 0.0005504243890754879,
+          "parameter": "encoder.trunk.5.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.280568540096283e-09,
+          "normalized_max": 0.0012602726928889751,
+          "parameter": "encoder.trunk.5.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008541691931895912,
+          "parameter": "encoder.trunk.5.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00045601994497701526,
+          "parameter": "encoder.trunk.5.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.2223608791828156e-09,
+          "normalized_max": 0.0012142711784690619,
+          "parameter": "encoder.trunk.6.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.402842700481415e-10,
+          "normalized_max": 0.0006358377286233008,
+          "parameter": "encoder.trunk.6.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004580776731017977,
+          "parameter": "encoder.trunk.6.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009149863617494702,
+          "parameter": "encoder.trunk.6.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006791514460928738,
+          "parameter": "encoder.trunk.6.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.149072527885437e-10,
+          "normalized_max": 0.0008017522050067782,
+          "parameter": "encoder.trunk.6.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013816816499456763,
+          "parameter": "encoder.trunk.6.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013171001337468624,
+          "parameter": "encoder.trunk.6.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.149072527885437e-10,
+          "normalized_max": 0.0008017522050067782,
+          "parameter": "encoder.trunk.6.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.149072527885437e-10,
+          "normalized_max": 0.0008041892433539033,
+          "parameter": "encoder.trunk.6.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008932346827350557,
+          "parameter": "encoder.trunk.6.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004502880328800529,
+          "parameter": "encoder.trunk.6.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009111436665989459,
+          "parameter": "encoder.trunk.6.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.966285243630409e-10,
+          "normalized_max": 0.0005954219377599657,
+          "parameter": "encoder.trunk.6.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004597794031724334,
+          "parameter": "encoder.trunk.6.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.731149137020111e-10,
+          "normalized_max": 0.0008672998519614339,
+          "parameter": "encoder.trunk.7.0.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.055902197957039e-10,
+          "normalized_max": 0.00030523393070325255,
+          "parameter": "encoder.trunk.7.0.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.4924596548080444e-10,
+          "normalized_max": 0.0003444300964474678,
+          "parameter": "encoder.trunk.7.0.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.238689482212067e-10,
+          "normalized_max": 0.0005207750364206731,
+          "parameter": "encoder.trunk.7.0.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009010687936097383,
+          "parameter": "encoder.trunk.7.0.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004581464745569974,
+          "parameter": "encoder.trunk.7.0.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009134277352131903,
+          "parameter": "encoder.trunk.7.0.downsample.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.149072527885437e-10,
+          "normalized_max": 0.0008052352932281792,
+          "parameter": "encoder.trunk.7.0.downsample.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004581464745569974,
+          "parameter": "encoder.trunk.7.0.downsample.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006905089248903096,
+          "parameter": "encoder.trunk.7.1.conv1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.093170329928398e-10,
+          "normalized_max": 0.0005085584125481546,
+          "parameter": "encoder.trunk.7.1.bn1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00045667996164411306,
+          "parameter": "encoder.trunk.7.1.bn1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00046099655446596444,
+          "parameter": "encoder.trunk.7.1.conv2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006803168798796833,
+          "parameter": "encoder.trunk.7.1.bn2.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004570773453451693,
+          "parameter": "encoder.trunk.7.1.bn2.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 7.450580596923828e-09,
+          "normalized_max": 0.006313710007816553,
+          "parameter": "encoder.kp_conv.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.996003610813204e-16,
+          "normalized_max": 4.996003610813204e-10,
+          "parameter": "encoder.kp_conv.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.587935447692871e-09,
+          "normalized_max": 0.00517953559756279,
+          "parameter": "encoder.projector.net.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.1175870895385742e-08,
+          "normalized_max": 0.010854260995984077,
+          "parameter": "encoder.projector.net.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.1641532182693481e-09,
+          "normalized_max": 0.00112910196185112,
+          "parameter": "encoder.projector.net.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.0477378964424133e-09,
+          "normalized_max": 0.0010382563341408968,
+          "parameter": "encoder.projector.net.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.7939677238464355e-09,
+          "normalized_max": 0.002694016322493553,
+          "parameter": "encoder.projector.net.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013129797298461199,
+          "parameter": "encoder.projector.net.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.259629011154175e-09,
+          "normalized_max": 0.00315000768750906,
+          "parameter": "hist_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009180199122056365,
+          "parameter": "hist_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009180199122056365,
+          "parameter": "state_type.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.6763806343078613e-08,
+          "normalized_max": 0.01508842222392559,
+          "parameter": "action_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.725290298461914e-09,
+          "normalized_max": 0.0028331419453024864,
+          "parameter": "action_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.725290298461914e-09,
+          "normalized_max": 0.002828198717907071,
+          "parameter": "action_type.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008632504614070058,
+          "parameter": "tau_proj.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008598697604611516,
+          "parameter": "tau_proj.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017734561115503311,
+          "parameter": "blocks.0.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.820766091346741e-10,
+          "normalized_max": 0.0005779720959253609,
+          "parameter": "blocks.0.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017818972701206803,
+          "parameter": "blocks.0.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004499478091020137,
+          "parameter": "blocks.0.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.89530235528946e-10,
+          "normalized_max": 0.0009867586195468903,
+          "parameter": "blocks.0.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008846473647281528,
+          "parameter": "blocks.0.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.958120942115784e-09,
+          "normalized_max": 0.003918063826858997,
+          "parameter": "blocks.0.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017000812804326415,
+          "parameter": "blocks.0.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.111804395914078e-10,
+          "normalized_max": 0.0006084886263124645,
+          "parameter": "blocks.0.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.0372681319713593e-10,
+          "normalized_max": 0.0002032666961895302,
+          "parameter": "blocks.0.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006945709465071559,
+          "parameter": "blocks.0.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006909040967002511,
+          "parameter": "blocks.0.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.5693013817071915e-09,
+          "normalized_max": 0.004556335974484682,
+          "parameter": "blocks.0.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.3655745685100555e-10,
+          "normalized_max": 0.00043473319965414703,
+          "parameter": "blocks.0.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.259629011154175e-09,
+          "normalized_max": 0.0032491006422787905,
+          "parameter": "blocks.0.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008583478629589081,
+          "parameter": "blocks.0.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.587935447692871e-09,
+          "normalized_max": 0.005201290361583233,
+          "parameter": "blocks.0.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.6566128730773926e-09,
+          "normalized_max": 0.004362174309790134,
+          "parameter": "blocks.0.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.6298145055770874e-09,
+          "normalized_max": 0.0016010260442271829,
+          "parameter": "blocks.1.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006904597976244986,
+          "parameter": "blocks.1.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.0954757928848267e-09,
+          "normalized_max": 0.0020748719107359648,
+          "parameter": "blocks.1.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.000674061942845583,
+          "parameter": "blocks.1.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 7.275957614183426e-10,
+          "normalized_max": 0.0007263837615028024,
+          "parameter": "blocks.1.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004552088212221861,
+          "parameter": "blocks.1.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.3551048040390015e-09,
+          "normalized_max": 0.005199270788580179,
+          "parameter": "blocks.1.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.001718795276246965,
+          "parameter": "blocks.1.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.4924596548080444e-10,
+          "normalized_max": 0.0003483410400804132,
+          "parameter": "blocks.1.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3096723705530167e-10,
+          "normalized_max": 0.00013076553295832127,
+          "parameter": "blocks.1.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.238689482212067e-10,
+          "normalized_max": 0.0005204157787375152,
+          "parameter": "blocks.1.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00045616322313435376,
+          "parameter": "blocks.1.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.587935447692871e-09,
+          "normalized_max": 0.005451749544590712,
+          "parameter": "blocks.1.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.238689482212067e-10,
+          "normalized_max": 0.0005217194557189941,
+          "parameter": "blocks.1.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.2118911147117615e-09,
+          "normalized_max": 0.002185434801504016,
+          "parameter": "blocks.1.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.001539533375762403,
+          "parameter": "blocks.1.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.725290298461914e-09,
+          "normalized_max": 0.003520207479596138,
+          "parameter": "blocks.1.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.259629011154175e-09,
+          "normalized_max": 0.0030698024202138186,
+          "parameter": "blocks.1.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.280568540096283e-09,
+          "normalized_max": 0.0012621157802641392,
+          "parameter": "blocks.2.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 6.984919309616089e-10,
+          "normalized_max": 0.0006845041643828154,
+          "parameter": "blocks.2.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.561137080192566e-09,
+          "normalized_max": 0.002507668687030673,
+          "parameter": "blocks.2.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.0004561918321996927,
+          "parameter": "blocks.2.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00045672411215491593,
+          "parameter": "blocks.2.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-10,
+          "normalized_max": 0.00023146711464505643,
+          "parameter": "blocks.2.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.7939677238464355e-09,
+          "normalized_max": 0.002591001568362117,
+          "parameter": "blocks.2.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.1641532182693481e-09,
+          "normalized_max": 0.0011399727081879973,
+          "parameter": "blocks.2.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-10,
+          "normalized_max": 0.0002323381049791351,
+          "parameter": "blocks.2.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 7.275957614183426e-11,
+          "normalized_max": 7.27111182641238e-05,
+          "parameter": "blocks.2.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.9103830456733704e-10,
+          "normalized_max": 0.000290172960376367,
+          "parameter": "blocks.2.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-10,
+          "normalized_max": 0.00023145500745158643,
+          "parameter": "blocks.2.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0018592916894704103,
+          "parameter": "blocks.2.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 3.4924596548080444e-10,
+          "normalized_max": 0.0003438441490288824,
+          "parameter": "blocks.2.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.648448571562767e-09,
+          "normalized_max": 0.002639654092490673,
+          "parameter": "blocks.2.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0017777279717847705,
+          "parameter": "blocks.2.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013249731855466962,
+          "parameter": "blocks.2.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.0477378964424133e-09,
+          "normalized_max": 0.0010360247688367963,
+          "parameter": "blocks.2.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.001380813424475491,
+          "parameter": "blocks.3.qkv_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.656612873077393e-10,
+          "normalized_max": 0.00045928312465548515,
+          "parameter": "blocks.3.qkv_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.3969838619232178e-09,
+          "normalized_max": 0.0013680262491106987,
+          "parameter": "blocks.3.qkv_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.001776687800884e-10,
+          "normalized_max": 0.0003998482716269791,
+          "parameter": "blocks.3.qkv_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_state.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.out_state.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.3283064365386963e-09,
+          "normalized_max": 0.002171376720070839,
+          "parameter": "blocks.3.out_action.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.1641532182693481e-09,
+          "normalized_max": 0.0011215056292712688,
+          "parameter": "blocks.3.out_action.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "blocks.3.mlp_state.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 2.7721398510038853e-09,
+          "normalized_max": 0.002769319573417306,
+          "parameter": "blocks.3.mlp_action.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.206857167650014e-10,
+          "normalized_max": 0.0005206554778851569,
+          "parameter": "blocks.3.mlp_action.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.2223608791828156e-09,
+          "normalized_max": 0.0012125566136091948,
+          "parameter": "blocks.3.mlp_action.3.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0009103140910156071,
+          "parameter": "blocks.3.mlp_action.3.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.862645149230957e-09,
+          "normalized_max": 0.0016991968732327223,
+          "parameter": "blocks.3.ada_action.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 9.313225746154785e-10,
+          "normalized_max": 0.0008933732751756907,
+          "parameter": "blocks.3.ada_action.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 4.190951585769653e-09,
+          "normalized_max": 0.0038985793944448233,
+          "parameter": "action_out.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 1.1641532182693481e-09,
+          "normalized_max": 0.0011351329740136862,
+          "parameter": "action_out.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 5.21540641784668e-08,
+          "normalized_max": 0.03600163012742996,
+          "parameter": "action_out.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 8.381903171539307e-09,
+          "normalized_max": 0.007702810689806938,
+          "parameter": "action_out.1.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.0.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.0.bias"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.1.weight"
+        },
+        {
+          "close": true,
+          "max_absolute": 0.0,
+          "normalized_max": 0.0,
+          "parameter": "state_out.1.bias"
+        }
+      ],
+      "passed": true
+    }
+  },
+  "native_sha256": "73bbef20718b274aa9dac2621a1d410b47dbe1455a054c7d7dd124931976a65d",
+  "objective_sha256": "c5661574a2a4f207b0ce5607effcee705f472acba61fdd14b19d702388ba361c",
+  "rtol": 1e-05
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/rich/check_rss_parity.py",
+    "--storage",
+    "/vol/lewam"
+  ],
+  "elapsed_seconds": 40.043739161000005,
+  "log": "/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/engineering-v2/execution.log",
+  "output_tail": "13:52:45 | INFO  | __init__.py | generated new fontManager\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\n  warnings.warn(\n/root/lewam/scripts/rich/check_rss_parity.py:62: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)\n  assert float(preserve)>1e-6;preserve.backward()\n{\"status\": \"passed\", \"optimizer_updates\": 0, \"seconds\": 36.246899134}\n",
+  "returncode": 0,
+  "started_at": "2026-10-24T13:52:41.183129+00:00",
+  "status": "passed"
+}

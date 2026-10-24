@@ -1,7 +1,40 @@
 # RSS progress study
 
-Source collection and independent audit are COMPLETE after versioned recovery:240 planned cases,224 unfinished paired interventions,131 reset/190 progress completions,131 paired successes across93 TRAIN starts. All214 old cases remained unchanged; only26 new planned cases ran. Audit passed448 trajectories,113122 native flags and1344 restored image checks. Forty actual human clip-pair judgments are pending at http://127.0.0.1:4193/ . No labels were invented.
+Measured source collection, independent audit, native loss/gradient checks and
+80 fresh initialization restoration checks are COMPLETE. Human review remains
+**0/40 saved pairs at the last check**. No RSS policy fitting or fresh policy
+rollout has started. The earlier Square corrective results remain unchanged.
 
-Native matched trainer, joint development selection, sealed confirmation locks, continuation replicas, evaluation recorder, clustered metrics and final report/player generation are implemented. Local contract tests pass; the native GPU objective test/profile has not yet run. The first fresh-initialization setup failed before any policy rollout on raw factory XML/state reset equality; its failed evidence is preserved. Fresh-v2 canonicalization and cross-runtime parity repair are implemented, launch pending. This is unscored setup, not a model result.
+| Requested stage | Implemented / measured status | Remaining dependency |
+|---|---|---|
+| Source recovery | 214 preserved + 26 added; all 240 cases audited | Complete |
+| Source/human audit | 448 traces independently verified; blinded review UI ready | Actual user's 40 judgments |
+| Matched continuation and confirmation | Native trainer, six arms + frozen, selection/locks/controllers/readback implemented; no-update GPU parity passed | Human gate, then execution and real-result QA |
+| Visual report and RSS package | Source figures, anonymous four-page PDF and inference player implemented | Real policy results, manuscript revision, author submission |
 
-No policy fit or confirmation rollout has started. Paid study controllers remain gated on human completion, independent source audit, native parity and fresh initialization identity. RSS paper preparation is in progress. $300 total ceiling; $40 extension reserve remains protected. See [source report](RSS_SOURCE_REPORT.md), [fitting contract](RSS_FITTING_RUN.md), and historical failed/recovery receipts. Do not duplicate completed source or scored stages.
+[Source evidence and figures](RSS_SOURCE_REPORT.md) ·
+[Exact training/evaluation protocol](RSS_FITTING_RUN.md) ·
+[Preliminary paper](../../docs/rss2027/paper.pdf) ·
+[Paper build and limitations](../../docs/rss2027/README.md)
+
+Open [the blinded review](http://127.0.0.1:4193/). Judge useful progress separately
+from eventual task success, and save each pair. Once all 40 are saved, the
+local continuation watcher may import the completed review and start the already
+authorized bounded study. The watcher creates no labels. It stops if pinned code
+changes, provenance fails, or a prior submission is ambiguous; scored partial
+attempts and failed fits never auto-repeat. A local process restart can stop the
+watcher; Modal study controllers are durable once launched.
+
+Native preflight found maximum gradient drift 5.22e-8, unchanged BN buffers, no
+teacher gradients, and a 31.98-minute ten-pass runtime estimate including margin.
+That is a timing estimate, not a training-completion receipt. All three engineering
+apps are verified stopped with zero own containers. No GPU is held while waiting
+for human review. Total authorized ceiling remains $300; the $40 extension
+reserve remains protected. Resource reservations are not an invoice.
+
+After launch, `finish_rss_study.py --wait --commit` follows only the recorded owned
+controllers, verifies all 1,900 confirmation recordings and archive hashes, checks
+the real browser player, stops only the study app, and commits/pushes final results.
+Media/checkpoints remain outside Git on the dedicated LeWAM Volume. The final
+manuscript must then be revised from actual locked outcomes, including regressions.
+This is not a claim that all experiments or the submission are complete.

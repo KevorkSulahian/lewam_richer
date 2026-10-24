@@ -1,0 +1,142 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-5XAv2dssJlWjX2WQtMkKx9": "APP_STATE_STOPPED",
+    "ap-A8gEnwJXnC0pO2jnXeS0fK": "APP_STATE_STOPPED",
+    "ap-sWRQvJR4PGUsENRXExjExA": "APP_STATE_STOPPED"
+  },
+  "archive_readback": true,
+  "files": [
+    {
+      "bytes": 357,
+      "path": "engineering-repair-controller-v2/summary.json",
+      "sha256": "78eedb19c263d06b8c533606e90887c21dbfae4177784d149d9394f67711aa06"
+    },
+    {
+      "bytes": 160,
+      "path": "engineering-repair-controller-v2/calls.json",
+      "sha256": "fe78f44d32afc6b63c84c33a66ee0f6fe5d53ec0d824be88c3505ca6d31ad582"
+    },
+    {
+      "bytes": 200,
+      "path": "engineering-v2/status.json",
+      "sha256": "59cf62df9afc05d1875d0a9da8afa34922e98aacc08654c374b22d331f46be39"
+    },
+    {
+      "bytes": 1013,
+      "path": "engineering-v2/started.json",
+      "sha256": "8b8673000a25a5220014fc7f41659a0a0bdffdde74942d16b4b6bdcb67e425ed"
+    },
+    {
+      "bytes": 59534,
+      "path": "engineering-v2/parity.json",
+      "sha256": "8528fadff76643cdf0151e482bfdb52ef4b62d5031914aa0c3105d350b3c4dd8"
+    },
+    {
+      "bytes": 57681,
+      "path": "engineering-v2/gradient_comparison.json",
+      "sha256": "3362dfa0046bd87ea87b6f60f39e87ad8b1c9822a34108f838506233be8848e3"
+    },
+    {
+      "bytes": 1054,
+      "path": "engineering-v2/execution_command.json",
+      "sha256": "422fca6bfb5e00292009d6f4d1eedd09173d6f0591120f87bf24f01846f47915"
+    },
+    {
+      "bytes": 650,
+      "path": "engineering-v2/execution.log",
+      "sha256": "ac023da0ec32350ac7bfb931ef5b4dfb9f7bb6432254b2a2aeb195eca27ae7df"
+    },
+    {
+      "bytes": 568,
+      "path": "engineering-v2/protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 787,
+      "path": "fresh-evaluation-v2/manifest.json",
+      "sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814"
+    },
+    {
+      "bytes": 71989,
+      "path": "fresh-evaluation-v2/development.json",
+      "sha256": "48e8881dce6d3aafda8e8691d64153109a4065c17caae5e0c41db01501c8d1b6"
+    },
+    {
+      "bytes": 120010,
+      "path": "fresh-evaluation-v2/confirmation.json",
+      "sha256": "dda0d205979b6d20dd8f6a1cfd647652f6b1af032cc41f375eddd8b9fa043994"
+    },
+    {
+      "bytes": 30090,
+      "path": "fresh-evaluation-v2/canonicalization.json",
+      "sha256": "f15801dc7dbba8a8a8ef14d56c3e82e5adf75d4165e232cd5e7fe112e5044064"
+    },
+    {
+      "bytes": 2107,
+      "path": "fresh-evaluation-v2/cross_runtime.json",
+      "sha256": "eb17da00e1e04845cd304ce0ed5d1c4db589ea2b969774c77dd510fb1b18407c"
+    },
+    {
+      "bytes": 194,
+      "path": "fresh-evaluation-v2/status.json",
+      "sha256": "2c904d1cf1d23e04f4f4cd417151462b6f2ff11804775204e4bbf3e7e0719675"
+    },
+    {
+      "bytes": 1013,
+      "path": "fresh-evaluation-v2/started.json",
+      "sha256": "b6c71df7c61b54cf416e4390773c1c6b371385df5ee8baec38ea4b086cbb6be2"
+    },
+    {
+      "bytes": 6592,
+      "path": "fresh-evaluation-v2/execution_command.json",
+      "sha256": "9f74815c81540af27bd771bd8f58071688d751fcdbd69abea06d9eae6e836eae"
+    },
+    {
+      "bytes": 18712,
+      "path": "fresh-evaluation-v2/execution.log",
+      "sha256": "d0a88f57645b42580e18d80dd49d601d0703814a3fd01178839b55ee74fae53d"
+    },
+    {
+      "bytes": 1521,
+      "path": "fresh-evaluation-v2/cross_runtime_command.json",
+      "sha256": "067e995c86d4e4428c169c5288892fe1db5f4e7676d37cb49f1277fdaa611319"
+    },
+    {
+      "bytes": 1104,
+      "path": "fresh-evaluation-v2/cross_runtime.log",
+      "sha256": "93751e4da9b8a01c46a3b8bab33a6ff88a4169553ef3ad842836dff1c8d6049b"
+    },
+    {
+      "bytes": 568,
+      "path": "fresh-evaluation-v2/protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    }
+  ],
+  "optimizer_updates": 0,
+  "policy_rollouts": 0,
+  "readback_at": "2026-10-24T14:03:40.723586+00:00",
+  "result": {
+    "calls": [
+      {
+        "call_id": "fc-01M5Q2YH0Q1RPA9BYT77M0NEYT",
+        "label": "parity"
+      },
+      {
+        "call_id": "fc-01M5Q305A166KG0GBX2E3FJPTM",
+        "label": "fresh"
+      }
+    ],
+    "completed_at": "2026-10-24T14:01:45.967099+00:00",
+    "error": null,
+    "optimizer_updates": 0,
+    "policy_rollouts": 0,
+    "status": "passed_pending_human_review"
+  },
+  "status": "passed",
+  "stopped_exact_apps": [
+    "ap-5XAv2dssJlWjX2WQtMkKx9",
+    "ap-A8gEnwJXnC0pO2jnXeS0fK",
+    "ap-sWRQvJR4PGUsENRXExjExA"
+  ]
+}

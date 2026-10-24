@@ -168,11 +168,14 @@ def main():
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     human=json.loads((ev/'human_review_completion.json').read_text());assert human['status']=='complete' and human['review_count']==40
     budget=json.loads((ev/'budget.json').read_text());assert all(k in budget['entries'] for k in ('development-v1','confirmation-v1'))
-    names=['modal_rss_study.py','scripts/rich/train_rss.py','scripts/rich/evaluate_rss.py','scripts/rich/lock_rss_confirmation.py',
+    names=['modal_lewam.py','modal_rss_study.py','scripts/rich/train_rss.py','scripts/rich/evaluate_rss.py','scripts/rich/lock_rss_confirmation.py',
         'scripts/rich/report_rss_results.py','scripts/rich/check_rss_initializations.py','scripts/rich/rss_inference.html',
         'lewam/rich_supervision/rss_metrics.py','lewam/rich_supervision/rss_training.py','lewam/rich_supervision/rss_gates.py',
         'lewam/rich_supervision/rss_fitting.py','lewam/rich_supervision/rss_pipeline.py','lewam/rich_supervision/rss_design.py',
-        'experiments/rich_supervision/RSS_FITTING_RUN.md']
+        'experiments/rich_supervision/RSS_FITTING_RUN.md',
+        'lewam/rich_supervision/square_training.py','lewam/rich_supervision/square_runtime.py','lewam/rich_supervision/square_policy.py',
+        'lewam/rich_supervision/square_corrections.py','lewam/rich_supervision/replay.py',
+        'lewam/rich_supervision/datasets.py','lewam/rich_supervision/transforms.py','lewam/rich_supervision/reproducibility.py']
     head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     assert not subprocess.check_output(['git','status','--porcelain','--',*names],cwd=ROOT,text=True).strip()
     assert subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],cwd=ROOT,text=True).split()[0]==head
