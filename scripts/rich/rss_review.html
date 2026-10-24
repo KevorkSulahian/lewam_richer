@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Correction clip review</title>
+<style>
+body{font:17px/1.5 system-ui,sans-serif;background:#f3f5f7;color:#172b3a;margin:0}main{max-width:1120px;margin:28px auto;padding:0 22px}h1{font-size:30px;margin-bottom:8px}p{max-width:85ch}.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0}button,select,textarea{font:inherit;padding:9px;border:1px solid #889ba8;border-radius:5px}button{cursor:pointer;background:white}button.primary{background:#176f9b;color:white}button:disabled{opacity:.5;cursor:default}.clips{display:grid;grid-template-columns:1fr 1fr;gap:22px}article{background:white;padding:18px;border:1px solid #d4dce2;border-radius:8px}video{width:100%;aspect-ratio:1;background:#111}label{display:block;margin-top:12px}select{width:100%;margin-top:5px}textarea{width:100%;box-sizing:border-box;min-height:75px}#status{min-height:2em;color:#284f37}.note{color:#425663;font-size:15px}@media(max-width:650px){.clips{grid-template-columns:1fr}main{padding:0 14px}}
+</style>
+<main><h1>Does the correction preserve useful progress?</h1>
+<p id="instructions"></p><p class="note">Watch the grasp and object position around takeover. Opening a valid grasp or returning an already lifted object may discard progress even if the task finishes. A release that completes placement can preserve progress. When there is no visible progress to preserve, choose “Ambiguous / no visible progress.”</p>
+<div class="toolbar"><button id="prev">Previous</button><strong id="position"></strong><button id="next">Next</button><button id="play">Play both from takeover</button><span id="timing"></span></div>
+<section class="clips"><article><h2>Left clip</h2><video id="leftVideo" controls playsinline preload="metadata"></video><label>Progress judgment<select id="left"><option value="">Choose…</option><option value="preserved">Preserved</option><option value="discarded">Discarded</option><option value="ambiguous">Ambiguous / no visible progress</option></select></label></article>
+<article><h2>Right clip</h2><video id="rightVideo" controls playsinline preload="metadata"></video><label>Progress judgment<select id="right"><option value="">Choose…</option><option value="preserved">Preserved</option><option value="discarded">Discarded</option><option value="ambiguous">Ambiguous / no visible progress</option></select></label></article></section>
+<label>Optional observation<textarea id="note" maxlength="2000"></textarea></label>
+<div class="toolbar"><button id="save" class="primary">Save judgment</button><button id="export">Download saved judgments</button><span id="count"></span></div><p id="status" role="status"></p></main>
+<script>
+let manifest, saved={}, index=0;
+const el=id=>document.getElementById(id), videos=[el('leftVideo'),el('rightVideo')];
+async function load(){
+ const r=await fetch('/review.json');if(!r.ok)throw Error('Review manifest is unavailable');manifest=await r.json();
+ const a=await fetch('/annotations');if(!a.ok)throw Error('Saved judgments are unavailable');
+ for(const row of await a.json())saved[row.case_id]=row;
+ el('instructions').textContent=manifest.instructions;show();
+}
+function show(){
+ const c=manifest.cases[index],old=saved[c.case_id]||{};
+ el('position').textContent=`Pair ${index+1} of ${manifest.count}`;
+ el('timing').textContent=`Takeover at ${c.takeover_seconds.toFixed(1)} s`;
+ for(const side of ['left','right']){el(side+'Video').src=c.clips[side];el(side).value=old[side]||'';}
+ el('note').value=old.note||'';el('prev').disabled=index===0;el('next').disabled=index===manifest.count-1;
+ el('count').textContent=`${Object.keys(saved).length} of ${manifest.count} saved`;
+ el('status').textContent=old.case_id?'Saved judgment loaded. You can revise it.':'';
+}
+el('prev').onclick=()=>{if(index>0){index--;show()}};
+el('next').onclick=()=>{if(index<manifest.count-1){index++;show()}};
+el('play').onclick=async()=>{
+ try{await Promise.all(videos.map(async v=>{v.currentTime=Math.max(0,manifest.cases[index].takeover_seconds-1);await v.play()}));}
+ catch(e){el('status').textContent='Playback could not start. Use each clip’s controls.'}
+};
+el('save').onclick=async()=>{
+ if(!el('left').value||!el('right').value){el('status').textContent='Choose a judgment for both clips.';return;}
+ const row={case_id:manifest.cases[index].case_id,left:el('left').value,right:el('right').value,note:el('note').value,manifest_sha256:manifest.manifest_sha256};
+ el('save').disabled=true;
+ try{const response=await fetch('/annotations',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(row)});if(!response.ok)throw Error(await response.text());saved[row.case_id]=row;el('count').textContent=`${Object.keys(saved).length} of ${manifest.count} saved`;el('status').textContent=Object.keys(saved).length===manifest.count?'All judgments saved. The review is complete.':'Judgment saved.';}
+ catch(e){el('status').textContent='Save failed: '+e.message}finally{el('save').disabled=false;}
+};
+el('export').onclick=()=>{const blob=new Blob([JSON.stringify(Object.values(saved),null,2)],{type:'application/json'});const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='correction-judgments.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+load().catch(e=>{el('status').textContent=e.message;el('save').disabled=true});
+</script></html>

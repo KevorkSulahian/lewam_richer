@@ -1,0 +1,59 @@
+{
+  "owner": "fc-01M5N8YHPF2JKFJMDT1NHZMVEN",
+  "created_at": "2026-10-23T20:59:01.260883+00:00",
+  "provenance": {
+    "git_head": "1bbf2e747ad477bebda904d28ffcb36be9a6c195",
+    "sources": {
+      "modal_rss_qualification.py": "61a7f6bd29cba441f5d0a416e96e021d379c1465417852b4862f8e259cb18ff0",
+      "scripts/rich/qualify_rss_corrections.py": "5559d667bce8ec85dfaaf10b057529b05f5c6b1c68c0ff1920b317580926d1fb",
+      "lewam/rich_supervision/rss_corrections.py": "c85ce5060fc8ac546d47439fd09ac57908464b34d0c792b5721aa90101f9aedb",
+      "lewam/rich_supervision/square_corrections.py": "a514f62c57a624b17893c1e6bf0c4a76c7135577a54a0d59c30454f1a1d105e4",
+      "experiments/rich_supervision/RSS_QUALIFICATION_RUN.md": "bbeb55333a7e9545970025d9df9f86cb063710eb15672b46d263e8ed7059e55a"
+    }
+  },
+  "budget": {
+    "allocations": {
+      "collection": 40.0,
+      "confirmation": 110.0,
+      "development": 60.0,
+      "diagnostics": 30.0,
+      "extension": 40.0,
+      "overhead": 20.0
+    },
+    "ceiling_usd": 300.0,
+    "entries": {
+      "diagnostics-v1": {
+        "actual_usd": null,
+        "category": "diagnostics",
+        "maximum_usd": 2.1154032,
+        "measured_function_seconds": 53.799050312,
+        "requested_resource_runtime_proxy_usd": 0.04626287934429504,
+        "state": "completed_reservation_retained"
+      },
+      "initial-overhead-reserve": {
+        "actual_usd": null,
+        "category": "overhead",
+        "maximum_usd": 5.0,
+        "state": "reserved"
+      },
+      "qualification-v1": {
+        "actual_usd": null,
+        "category": "diagnostics",
+        "maximum_usd": 1.7194463999999998,
+        "state": "reserved"
+      }
+    },
+    "invoice_reconciled": false,
+    "overhead_scope": "Reserve for diagnostic image build, incremental storage and egress; no free-credit assumptions; reconcile before later stages",
+    "pricing_checked_local_date": "2026-10-24",
+    "pricing_source": "https://modal.com/pricing",
+    "rates": {
+      "L40S": 0.000542,
+      "cpu_core": 1.31e-05,
+      "egress_gib": 0.04,
+      "memory_gib": 2.22e-06,
+      "volume_gib_month": 0.09
+    },
+    "run_id": "rss-progress-20261024-v1"
+  }
+}

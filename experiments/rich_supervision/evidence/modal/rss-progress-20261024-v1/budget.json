@@ -9,6 +9,12 @@
   },
   "ceiling_usd": 300.0,
   "entries": {
+    "collection-v1": {
+      "actual_usd": null,
+      "category": "collection",
+      "maximum_usd": 9.854683199999998,
+      "state": "reserved"
+    },
     "diagnostics-v1": {
       "actual_usd": null,
       "category": "diagnostics",
@@ -27,6 +33,14 @@
       "actual_usd": null,
       "category": "diagnostics",
       "maximum_usd": 1.7194463999999998,
+      "measured_function_seconds": 180.825871551,
+      "state": "completed_reservation_retained"
+    },
+    "source-storage-egress-reserve": {
+      "actual_usd": null,
+      "category": "overhead",
+      "maximum_usd": 6.56,
+      "scope": "Up to12GiB incremental storage for6months at.09/GiB/month plus2GiB download at.04/GiB; no free usage assumed",
       "state": "reserved"
     }
   },

@@ -1,3 +1,3 @@
 # RSS progress study
 
-G0 diagnostics COMPLETE and passed; [visual report](RSS_DIAGNOSTICS_REPORT.md). Native routing, tiny learning and source checks pass. Paired source qualification implemented; launch pending. No benchmark score or full-study completion claimed. Human review, development and confirmation remain pending.
+G0 diagnostics COMPLETE; source-controller qualification COMPLETE and passed16/16 in both arms. Progress controller retained all16 grasps; reset discarded all16. [Diagnostic report](RSS_DIAGNOSTICS_REPORT.md), [qualification report](RSS_QUALIFICATION_REPORT.md). The240-attempt paired TRAIN collection is implemented and awaiting launch; human review and all policy fits/confirmation remain pending. $300 total ceiling; $40 extension reserve protected. No learned-policy gain or full-study completion claimed.
