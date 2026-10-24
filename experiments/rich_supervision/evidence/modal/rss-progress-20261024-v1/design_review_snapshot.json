@@ -1,0 +1,152 @@
+{
+  "captured_at": "2026-10-24T01:14:27.471528+00:00",
+  "modeled_power": {
+    "assumption": "Independent binary paired cases, exact two-sided McNemar test, fixed5pp mean benefit,10% or20% discordance. Not the actual multi-seed/two-noise design; no effect assumed established.",
+    "confirmation_size_changed": false,
+    "new_paid_runs": 0,
+    "rows": [
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 50,
+        "net_effect": 0.05,
+        "power": 0.06440031074110227
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 100,
+        "net_effect": 0.05,
+        "power": 0.24088877126989758
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 150,
+        "net_effect": 0.05,
+        "power": 0.40491248315226314
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 200,
+        "net_effect": 0.05,
+        "power": 0.5432963571965513
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 300,
+        "net_effect": 0.05,
+        "power": 0.7444715537062659
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 400,
+        "net_effect": 0.05,
+        "power": 0.873989609924636
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.1,
+        "initializations": 600,
+        "net_effect": 0.05,
+        "power": 0.9731236145139595
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 50,
+        "net_effect": 0.05,
+        "power": 0.06585851126733881
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 100,
+        "net_effect": 0.05,
+        "power": 0.1427670823512636
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 150,
+        "net_effect": 0.05,
+        "power": 0.2141853856530597
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 200,
+        "net_effect": 0.05,
+        "power": 0.29835269876103904
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 300,
+        "net_effect": 0.05,
+        "power": 0.44596392497866433
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 400,
+        "net_effect": 0.05,
+        "power": 0.5693134309561292
+      },
+      {
+        "alpha": 0.05,
+        "discordance": 0.2,
+        "initializations": 600,
+        "net_effect": 0.05,
+        "power": 0.7600474143613315
+      }
+    ]
+  },
+  "policy_fits_inspected": 0,
+  "snapshot": {
+    "completed_planned_cases": 63,
+    "different_initial_controller_phase": 48,
+    "expected_planned_cases": 240,
+    "exposure_expectations": {
+      "progress": {
+        "eligible_overlapping_starts": 2532,
+        "expected_maximum_presentations_per_start": 79.55555555555556,
+        "expected_mean_presentations_per_start": 22.622432859399684,
+        "expected_minimum_presentations_per_start": 7.435098650051921
+      },
+      "reset": {
+        "eligible_overlapping_starts": 4402,
+        "expected_maximum_presentations_per_start": 18.501291989664082,
+        "expected_mean_presentations_per_start": 13.012267151294866,
+        "expected_minimum_presentations_per_start": 7.435098650051921
+      }
+    },
+    "limitations": [
+      "Partial snapshots are descriptive, not the final data-quality gate.",
+      "Initial-phase differences do not measure full action disagreement.",
+      "Window exposures are modeled; actual sampler coverage must be verified before fitting.",
+      "Paired-success selection excludes outcomes where only one controller succeeds."
+    ],
+    "modeled_full_passes": 10,
+    "modeled_supplementary_presentations": 57280,
+    "outcome_quadrants": {
+      "both_fail": 4,
+      "both_success": 36,
+      "progress_only": 21,
+      "reset_only": 0
+    },
+    "paired_unfinished_cases": 61,
+    "policy_success_improvement_established": false,
+    "selected_distinct_initializations": 26,
+    "selected_paired_successes": 36,
+    "shared_initial_controller_phase": 13,
+    "snapshot_complete": false,
+    "stable_grasp_takeovers": 48
+  },
+  "snapshot_is_partial": true,
+  "source": "Read-only JSON analysis inside the owned running collection container",
+  "source_summary_sha256": "83004b773bd55a1d041d2ca6ad89c70b08edbceb94e5e5cf11c363f44c74a73e"
+}
