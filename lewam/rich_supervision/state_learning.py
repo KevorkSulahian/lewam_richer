@@ -64,3 +64,16 @@ def summarize_learning(arms):
         image_state_minus_image_only_holdout_loss=arms['image_state']['adaptation_holdout_after']-arms['image_only']['adaptation_holdout_after'],
         improved_task_success_established=False,universal_no_information_benefit_proved=False,
         automatic_next_stage=False)
+
+
+def validate_compute_approval(approval):
+    """Reject absent, reused or broader spending authority before any submission."""
+    required=dict(run_id=RUN_ID,status='approved',user_explicitly_approved=True,
+        budget_usd=.25,cpu_only=True,cpu_cores=8,memory_gib=16,
+        execution_seconds=900,startup_seconds=600,gpu_allowed=False,
+        updates_per_arm=UPDATES,retries_allowed=0,simulator_actions_allowed=0,
+        deployable_checkpoints_allowed=False,automatic_next_stage=False)
+    if any(approval.get(key)!=value or type(approval.get(key)) is not type(value)
+           for key,value in required.items()):
+        raise ValueError('Fresh explicit $0.25 CPU-learning approval with exact bounds is required')
+    return None

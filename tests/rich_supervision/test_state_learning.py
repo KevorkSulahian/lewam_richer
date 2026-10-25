@@ -62,3 +62,20 @@ def test_frozen_real_selection_and_exposure_budget():
         with pytest.raises(ValueError):batch_indices(count,step)
     for start in (True,1.5):
         with pytest.raises(ValueError):action_window(np.zeros((20,7)),start)
+
+
+def test_paid_learning_requires_fresh_exact_scope_and_rejects_consumed_preflight():
+    import json
+    from pathlib import Path
+    root=Path(__file__).resolve().parents[2]/'experiments/rich_supervision'
+    pending=json.loads((root/'STATE_LEARNING_APPROVAL.json').read_text())
+    with pytest.raises(ValueError):validate_compute_approval(pending)
+    consumed=json.loads((root/'STATE_INFORMATION_PREFLIGHT_APPROVAL.json').read_text())
+    with pytest.raises(ValueError):validate_compute_approval(consumed)
+    approved=dict(pending,status='approved',user_explicitly_approved=True)
+    validate_compute_approval(approved)
+    for key,value in [('budget_usd',1.),('gpu_allowed',True),('retries_allowed',1),
+                      ('updates_per_arm',256),('status','consumed_complete'),
+                      ('execution_seconds',1800),('automatic_next_stage',True),
+                      ('cpu_only',1),('deployable_checkpoints_allowed',True)]:
+        with pytest.raises(ValueError):validate_compute_approval(dict(approved,**{key:value}))

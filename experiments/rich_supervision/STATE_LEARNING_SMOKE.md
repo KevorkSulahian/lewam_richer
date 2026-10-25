@@ -100,9 +100,9 @@ single-use output directory is created before data/model work. Partial receipts
 remain if a gate fails. No automatic retry or stage expansion.
 
 Prepared native entrypoint: `scripts/rich/check_state_learning.py` with required
-`--storage`, `--selection` and a fresh `--output`. No Modal launch wrapper or new
-compute approval is included in this milestone. Runtime duration and affordability
-are unmeasured; the prior wiring check's runtime is not a training-time estimate.
+`--storage`, `--selection` and a fresh `--output`. A launch wrapper is now prepared in `modal_state_learning_smoke.py`; its separate
+approval record remains pending. Training runtime is unmeasured; the prior wiring
+check's runtime is not a training-time estimate.
 
 ## Interpretation
 
@@ -113,3 +113,38 @@ Neither is a robot success-rate improvement. Flat losses should trigger inspecti
 of this recipe before buying rollouts. A negative result cannot prove that richer
 information is universally unhelpful. The completed RSS study's measured negative
 result remains unchanged.
+
+
+## Concrete execution proposal — approval pending
+
+The user's “sure go ahead” followed a preparation handoff without a numerical
+new budget. The existing paid-compute hold explicitly requires a concrete new
+cap/scope. Therefore `STATE_LEARNING_APPROVAL.json` remains
+`pending_explicit_budget`; no remote call has been submitted.
+
+| Bound | Prepared launch |
+|---|---|
+|Separate proposed allowance|$0.25 for this single CPU learning check|
+|Worker|One container, capped8 CPU cores and16GiB RAM; no GPU|
+|Execution / startup|900s /600s; learning subprocess timeout840s|
+|Compute estimate|$0.21048 at maximum startup+execution; $0.21076064 including2s idle|
+|Rate source|[Modal pricing](https://modal.com/pricing), rechecked2026-10-25|
+|Training|Exactly the two128-update variants already specified; no rollout or saved model|
+|No expansion|No retry, waiting controller, next stage or reserve draw|
+|Output location|Dedicated Volume `/results/rich_supervision/modal/state-information-learning-smoke-v1/`|
+
+Estimate formula: `(900+600+2) × (8×0.0000131 +16×0.00000222)`.
+This is a resource estimate, not an invoice or account-level spending cap. No
+free credits are assumed. Existing image/Volume are reused; only small JSON/logs
+are written. Existing storage costs are not attributed to this incremental run.
+It may time out before both variants finish; any partial progress remains evidence,
+and the wrapper forbids an automatic retry. An incomplete result is not a negative
+learning result.
+
+The local approval guard rejects pending/consumed approvals, the previous wiring
+allowance, a GPU, extra updates, retries and broader resource bounds.20 local
+contract tests pass; the Modal module safely imports without invoking a remote
+function. After separate approval: commit/push the exact allowance, submit once,
+verify the durable call started, read back exact results, stop only its app,
+mark the one-run allowance consumed, and publish both loss curves locally.
+No author-submission or larger study is covered by this proposal.
