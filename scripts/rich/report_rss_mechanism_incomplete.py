@@ -1,0 +1,103 @@
+"""Publish the verified incomplete audit without inventing missing gate results."""
+from pathlib import Path
+import json
+import sys
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+import numpy as np
+from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
+from lewam.rich_supervision.rss_mechanism import RUN_ID
+from lewam.rich_supervision.rss_study import resource_bound
+
+
+def main():
+    evidence = ROOT / "experiments/rich_supervision/evidence/modal" / RUN_ID
+    divergence = json.loads((evidence / "divergence.json").read_text())
+    v2 = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud/summary.json").read_text())
+    v3 = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud_v3/summary.json").read_text())
+    v2_command = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud/diagnostic_command.json").read_text())
+    v3_command = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud_v3/diagnostic_command.json").read_text())
+    assert v2["status"] == v3["status"] == "failed_no_retry"
+    assert "same device" in v2["error"] and "CUBLAS_WORKSPACE_CONFIG" in v3["error"]
+    assert divergence["attempts"] == 60 and divergence["new_simulator_actions"] == 0
+    assert all(not (ROOT.parent / "artifacts/rss_mechanism" / name / "diagnostic/readout_audit.json").exists()
+               for name in ("cloud", "cloud_v3"))
+    assert all(not (ROOT.parent / "artifacts/rss_mechanism" / name / "diagnostic/gradients.json").exists()
+               for name in ("cloud", "cloud_v3"))
+    seconds = v2_command["elapsed_seconds"] + v3_command["elapsed_seconds"]
+    groups = divergence["groups"]
+    thresholds = {}
+    for threshold in ("0.05", "0.1", "0.2"):
+        values = [row["first_sustained_divergence"][threshold] for row in divergence["records"]]
+        detected = [value for value in values if value is not None]
+        thresholds[threshold] = dict(detected=len(detected), median_step=float(np.median(detected)))
+    table = "\n".join(f"| {group} | {row['attempts']} | {row['mean_action_rms_difference']:.3f} | {row['median_primary_divergence_step']} |"
+                      for group, row in groups.items())
+    threshold_table = "\n".join(f"| {threshold} | {row['detected']}/60 | {row['median_step']:.1f} |"
+                                for threshold, row in thresholds.items())
+    report = f"""# RSS mechanism audit — stopped incomplete
+
+**Status:** the saved-development behavior analysis is complete; the corrective readout, matched-gradient and saved-state physical-stage diagnostics did not complete. The learnability gate is **unmeasured**, not passed or failed. No variant fit or rollout was launched.
+
+## What is wrong with the project?
+
+The completed policy study gives a reliable negative result: frozen **82%**, ordinary continuation **80%**, primary D **75%** on locked confirmation. D's paired 95% interval was −15.7 to +1.3 points and its +5-point target was not met. No continued arm beat frozen on average. These are historical results, not inputs to this mechanism audit.
+
+The new saved-trace analysis rules out one overly simple explanation: **training did change the policy's executed actions substantially**. It did not produce reliably useful behavior. Among 60 matched seed-7 development attempts, D gained five frozen failures, lost two frozen successes, both succeeded in 42, and both failed in 11. Ordinary continuation's mean normalized action RMS difference was {divergence['ordinary_context']['mean_action_rms_difference']:.3f}.
+
+| Outcome group | Attempts | Mean normalized action RMS difference | Median first sustained divergence step |
+|---|---:|---:|---:|
+{table}
+
+| Normalized RMS threshold | Detected | Median first step |
+|---|---:|---:|
+{threshold_table}
+
+![Saved behavior divergence](figures/rss_mechanism_divergence.png)
+
+These are descriptive associations. Noise is verified per episode/replan, but later flow draws may differ after behavior changes. Physical-stage reconstruction was not completed, so this analysis does not identify the exact failing task phase or establish causation.
+
+## Interpretation
+
+1. **Better corrections are not automatically better policy training.** Progress-preserving teacher completion and human preference did not translate into a frozen-policy improvement. Success-filtered controller data may still be too narrow, too easy, or insufficiently aligned with robust closed-loop recovery.
+2. **Preservation limits damage but does not create new capability.** In the historical study, D scored above B and C above A, yet all remained below frozen on average. This supports preservation as damage control, not as an improvement mechanism.
+3. **The corrective data/evaluation overlap limits the conclusion.** The audit population is 131 jointly successful cases over 93 original TRAIN initializations; the source was pretrained on that pool. It does not establish broad recovery generalization.
+4. **A broad repeat fit is not justified.** The right unresolved questions are whether visual histories support the teacher's corrective phase/action and whether ordinary and corrective gradients conflict. Those gates remain unmeasured; this report cannot claim that the teacher is unlearnable or that gradients are the cause.
+5. **Our diagnostic engineering was insufficiently preflighted.** Three attempts were consumed before a tiny native deterministic-GPU forward/backward check had established the full path. That is a real process failure, separate from the model result.
+
+## Attempt ledger and spending decision
+
+- v1 `fc-01M5T6V7EE0AKASE9PGNP63KBP`: terminated before Modal task assignment or invocation; app stopped.
+- v2 `fc-01M5T73KEC7VFC73GTVEK9RBBH`: CPU/GPU image-normalization mismatch; {v2_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back.
+- v3 `fc-01M5TN8NE7HXJ200936SSGK5EB`: passed the repaired device path, then deterministic CUDA required `CUBLAS_WORKSPACE_CONFIG`; {v3_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back.
+
+The two executed diagnostic commands total {seconds:.2f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The original requested-resource bound was $3.611664 per full diagnostic, within the $5 reservation.
+
+The final-repair authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. The conditional $10 pilot allowance was not used.** A future run would require fresh authorization and a tiny native deterministic-GPU end-to-end preflight, not an informal retry.
+
+## Evidence
+
+- Machine-readable divergence: `evidence/modal/{RUN_ID}/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in the same evidence directory.
+- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/` and `artifacts/rss_mechanism/cloud_v3/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/{RUN_ID}/`.
+- `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
+- Local verification: 209 rich-supervision tests passed, 8 skipped. Tests do not substitute for the missing native GPU end-to-end preflight.
+
+Generated {utc_now()} from verified saved evidence.
+"""
+    destination = ROOT / "experiments/rich_supervision/RSS_MECHANISM_REPORT.md"
+    destination.write_text(report)
+    verification = dict(status="incomplete_audit_report_verified", run_id=RUN_ID, created_at=utc_now(),
+        readout_gate="unmeasured", new_policy_fits=0, new_rollouts=0, policy_optimizer_updates=0,
+        simulator_actions=0, conditional_pilot_allowance_used=False,
+        threshold_sensitivity=thresholds, diagnostic_command_seconds=seconds,
+        resource_proxy_not_invoice=resource_bound(seconds, gpu=True, startup=0),
+        report_sha256=file_sha256(destination), divergence_sha256=file_sha256(evidence / "divergence.json"),
+        readbacks={name: file_sha256(evidence / name) for name in ("diagnostic_readback.json", "diagnostic_readback_v3.json")},
+        shutdowns={name: file_sha256(evidence / name) for name in ("diagnostic_shutdown.json", "diagnostic_shutdown_v3.json")})
+    atomic_json(evidence / "incomplete_report_verification.json", verification)
+    print(json.dumps(verification), flush=True)
+
+
+if __name__ == "__main__":
+    main()

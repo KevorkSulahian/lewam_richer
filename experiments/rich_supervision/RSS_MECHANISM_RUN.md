@@ -1,7 +1,7 @@
 # RSS mechanism audit and gated variant
 
 **Run:** `rss-mechanism-20261025-v1`  
-**Status:** v1 terminated before task assignment; v2 found two device-placement bugs before updates/rollouts. One explicitly authorized final repair run is pending.
+**Status:** STOPPED INCOMPLETE after v1 pre-task termination, v2 device-placement failure, and v3 deterministic-CUDA configuration failure. Readout gate unmeasured; no gradient/physical-stage result or pilot. No further retry is permitted under the explicit final-repair scope.
 
 **Approval:** [RSS_MECHANISM_APPROVAL.json](RSS_MECHANISM_APPROVAL.json), **$15 total maximum**. The [infrastructure authorization](RSS_MECHANISM_RETRY_APPROVAL.json) and final [code-repair authorization](RSS_MECHANISM_REPAIR_APPROVAL.json) add no budget and do not relax any diagnostic or pilot gate. No further retry is permitted.
 

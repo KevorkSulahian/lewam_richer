@@ -1,0 +1,54 @@
+# RSS mechanism audit — stopped incomplete
+
+**Status:** the saved-development behavior analysis is complete; the corrective readout, matched-gradient and saved-state physical-stage diagnostics did not complete. The learnability gate is **unmeasured**, not passed or failed. No variant fit or rollout was launched.
+
+## What is wrong with the project?
+
+The completed policy study gives a reliable negative result: frozen **82%**, ordinary continuation **80%**, primary D **75%** on locked confirmation. D's paired 95% interval was −15.7 to +1.3 points and its +5-point target was not met. No continued arm beat frozen on average. These are historical results, not inputs to this mechanism audit.
+
+The new saved-trace analysis rules out one overly simple explanation: **training did change the policy's executed actions substantially**. It did not produce reliably useful behavior. Among 60 matched seed-7 development attempts, D gained five frozen failures, lost two frozen successes, both succeeded in 42, and both failed in 11. Ordinary continuation's mean normalized action RMS difference was 0.318.
+
+| Outcome group | Attempts | Mean normalized action RMS difference | Median first sustained divergence step |
+|---|---:|---:|---:|
+| both_fail | 11 | 0.441 | 44.0 |
+| both_success | 42 | 0.225 | 45.0 |
+| candidate_only | 5 | 0.412 | 53.0 |
+| frozen_only | 2 | 0.516 | 40.0 |
+
+| Normalized RMS threshold | Detected | Median first step |
+|---|---:|---:|
+| 0.05 | 60/60 | 3.0 |
+| 0.1 | 60/60 | 45.0 |
+| 0.2 | 60/60 | 68.0 |
+
+![Saved behavior divergence](figures/rss_mechanism_divergence.png)
+
+These are descriptive associations. Noise is verified per episode/replan, but later flow draws may differ after behavior changes. Physical-stage reconstruction was not completed, so this analysis does not identify the exact failing task phase or establish causation.
+
+## Interpretation
+
+1. **Better corrections are not automatically better policy training.** Progress-preserving teacher completion and human preference did not translate into a frozen-policy improvement. Success-filtered controller data may still be too narrow, too easy, or insufficiently aligned with robust closed-loop recovery.
+2. **Preservation limits damage but does not create new capability.** In the historical study, D scored above B and C above A, yet all remained below frozen on average. This supports preservation as damage control, not as an improvement mechanism.
+3. **The corrective data/evaluation overlap limits the conclusion.** The audit population is 131 jointly successful cases over 93 original TRAIN initializations; the source was pretrained on that pool. It does not establish broad recovery generalization.
+4. **A broad repeat fit is not justified.** The right unresolved questions are whether visual histories support the teacher's corrective phase/action and whether ordinary and corrective gradients conflict. Those gates remain unmeasured; this report cannot claim that the teacher is unlearnable or that gradients are the cause.
+5. **Our diagnostic engineering was insufficiently preflighted.** Three attempts were consumed before a tiny native deterministic-GPU forward/backward check had established the full path. That is a real process failure, separate from the model result.
+
+## Attempt ledger and spending decision
+
+- v1 `fc-01M5T6V7EE0AKASE9PGNP63KBP`: terminated before Modal task assignment or invocation; app stopped.
+- v2 `fc-01M5T73KEC7VFC73GTVEK9RBBH`: CPU/GPU image-normalization mismatch; 24.53 seconds; app stopped, six files read back.
+- v3 `fc-01M5TN8NE7HXJ200936SSGK5EB`: passed the repaired device path, then deterministic CUDA required `CUBLAS_WORKSPACE_CONFIG`; 25.53 seconds; app stopped, six files read back.
+
+The two executed diagnostic commands total 50.06 seconds. Their measured-duration requested-resource proxy is **$0.0430**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The original requested-resource bound was $3.611664 per full diagnostic, within the $5 reservation.
+
+The final-repair authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. The conditional $10 pilot allowance was not used.** A future run would require fresh authorization and a tiny native deterministic-GPU end-to-end preflight, not an informal retry.
+
+## Evidence
+
+- Machine-readable divergence: `evidence/modal/rss-mechanism-20261025-v1/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in the same evidence directory.
+- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/` and `artifacts/rss_mechanism/cloud_v3/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/rss-mechanism-20261025-v1/`.
+- `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
+- Local verification: 209 rich-supervision tests passed, 8 skipped. Tests do not substitute for the missing native GPU end-to-end preflight.
+
+Generated 2026-10-25T23:13:33.243687+00:00 from verified saved evidence.

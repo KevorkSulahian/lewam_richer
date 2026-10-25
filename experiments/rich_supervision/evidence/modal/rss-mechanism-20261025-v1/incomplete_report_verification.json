@@ -1,0 +1,37 @@
+{
+  "conditional_pilot_allowance_used": false,
+  "created_at": "2026-10-25T23:13:33.243803+00:00",
+  "diagnostic_command_seconds": 50.057763415,
+  "divergence_sha256": "3b0ba65e5df81bdb9e87e0294ee0b93bb1102300858cbdeb121d1c3649bdf40d",
+  "new_policy_fits": 0,
+  "new_rollouts": 0,
+  "policy_optimizer_updates": 0,
+  "readbacks": {
+    "diagnostic_readback.json": "12914c429af2f758528e24ee113cd247ce930935f0a48c801a75409420e0ef4f",
+    "diagnostic_readback_v3.json": "70bb67112e4d6d9f3cfaa512ab7f3992d8ea97e5345cf314aca9abd249335f30"
+  },
+  "readout_gate": "unmeasured",
+  "report_sha256": "ce9a4944b966a71b54b7203c1a71697d83b104c1205532ef2ff9f911a385c011",
+  "resource_proxy_not_invoice": 0.04304567191582679,
+  "run_id": "rss-mechanism-20261025-v1",
+  "shutdowns": {
+    "diagnostic_shutdown.json": "223e96f3aeddd9be5c7dca36324091ab0a20a49df91d6754ebb6f006f380e283",
+    "diagnostic_shutdown_v3.json": "e22010f4e948b36f6cbaaaa59a9b8497b1f617bafa084838c24645d1c7dec5cb"
+  },
+  "simulator_actions": 0,
+  "status": "incomplete_audit_report_verified",
+  "threshold_sensitivity": {
+    "0.05": {
+      "detected": 60,
+      "median_step": 3.0
+    },
+    "0.1": {
+      "detected": 60,
+      "median_step": 45.0
+    },
+    "0.2": {
+      "detected": 60,
+      "median_step": 68.0
+    }
+  }
+}

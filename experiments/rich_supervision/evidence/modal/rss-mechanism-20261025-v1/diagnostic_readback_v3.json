@@ -1,0 +1,53 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-OBarMIsUzByOGSw4xZ92Ec": "APP_STATE_STOPPED"
+  },
+  "automatic_next_stage": false,
+  "automatic_retry": false,
+  "checked_at": "2026-10-25T23:11:11.369136+00:00",
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "created_at": "2026-10-25T23:10:55.843912+00:00",
+    "error": "AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/diagnose_rss_mechanism.py', '--storage', '/vol/lewam', '--output', '/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025-v1/repair-v3/diagnostic', '--commit'], 'started_at': '2026-10-25T23:10:28.766773+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025-v1/repair-v3/diagnostic.log', 'returncode': 1, 'elapsed_seconds': 25.528131023, 'status': 'failed', 'output_tail': ' ..., -0.5264,  0...\\n             \u2514 MoTBlock(\\n                 (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n                 (norm_mlp): LayerNorm((192,), eps=1e-05, el...\\n\\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1773, in _wrapped_call_impl\\n    return self._call_impl(*args, **kwargs)\\n           \u2502    \u2502           \u2502       \u2514 {}\\n           \u2502    \u2502           \u2514 (tensor([[[-1.1673, -0.1479,  0.5202,  ..., -0.4966,  0.7676, -0.5959],\\n           \u2502    \u2502                      [-1.1838, -0.1636,  0.5786,  ..., -0.5264,  ...\\n           \u2502    \u2514 <function Module._call_impl at 0x2ba2a0d76020>\\n           \u2514 MoTBlock(\\n               (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n               (norm_mlp): LayerNorm((192,), eps=1e-05, el...\\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1784, in _call_impl\\n    return forward_call(*args, **kwargs)\\n           \u2502             \u2502       \u2514 {}\\n           \u2502             \u2514 (tensor([[[-1.1673, -0.1479,  0.5202,  ..., -0.4966,  0.7676, -0.5959],\\n           \u2502                        [-1.1838, -0.1636,  0.5786,  ..., -0.5264,  ...\\n           \u2514 <bound method MoTBlock.forward of MoTBlock(\\n               (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n               (norm_mlp...\\n\\n  File \"/root/lewam/lewam/models/lewam.py\", line 101, in forward\\n    qkv = self._per_stream(h, n_state, self.qkv_state, self.qkv_action)\\n          \u2502    \u2502           \u2502  \u2502        \u2502               \u2514 MoTBlock(\\n          \u2502    \u2502           \u2502  \u2502        \u2502                   (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n          \u2502    \u2502           \u2502  \u2502        \u2502                   (norm_mlp): LayerNorm((192,), eps=1e-05, el...\\n          \u2502    \u2502           \u2502  \u2502        \u2514 MoTBlock(\\n          \u2502    \u2502           \u2502  \u2502            (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n          \u2502    \u2502           \u2502  \u2502            (norm_mlp): LayerNorm((192,), eps=1e-05, el...\\n          \u2502    \u2502           \u2502  \u2514 3\\n          \u2502    \u2502           \u2514 tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n          \u2502    \u2502                      [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  0...\\n          \u2502    \u2514 <staticmethod(<function MoTBlock._per_stream at 0x2ba32852b6a0>)>\\n          \u2514 MoTBlock(\\n              (norm_attn): LayerNorm((192,), eps=1e-05, elementwise_affine=False)\\n              (norm_mlp): LayerNorm((192,), eps=1e-05, el...\\n\\n  File \"/root/lewam/lewam/models/lewam.py\", line 78, in _per_stream\\n    return torch.cat([f_state(x[:, :n_state]), f_action(x[:, n_state:])], dim=1)\\n           \u2502     \u2502    \u2502       \u2502     \u2502          \u2502        \u2502    \u2514 3\\n           \u2502     \u2502    \u2502       \u2502     \u2502          \u2502        \u2514 tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n           \u2502     \u2502    \u2502       \u2502     \u2502          \u2502                   [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  0...\\n           \u2502     \u2502    \u2502       \u2502     \u2502          \u2514 Linear(in_features=192, out_features=576, bias=True)\\n           \u2502     \u2502    \u2502       \u2502     \u2514 3\\n           \u2502     \u2502    \u2502       \u2514 tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n           \u2502     \u2502    \u2502                  [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  0...\\n           \u2502     \u2502    \u2514 Linear(in_features=192, out_features=576, bias=True)\\n           \u2502     \u2514 <built-in method cat of type object at 0x2ba1aa6374c0>\\n           \u2514 <module \\'torch\\' from \\'/usr/local/lib/python3.11/site-packages/torch/__init__.py\\'>\\n\\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1773, in _wrapped_call_impl\\n    return self._call_impl(*args, **kwargs)\\n           \u2502    \u2502           \u2502       \u2514 {}\\n           \u2502    \u2502           \u2514 (tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n           \u2502    \u2502                      [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  ...\\n           \u2502    \u2514 <function Module._call_impl at 0x2ba2a0d76020>\\n           \u2514 Linear(in_features=192, out_features=576, bias=True)\\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1784, in _call_impl\\n    return forward_call(*args, **kwargs)\\n           \u2502             \u2502       \u2514 {}\\n           \u2502             \u2514 (tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n           \u2502                        [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  ...\\n           \u2514 <bound method Linear.forward of Linear(in_features=192, out_features=576, bias=True)>\\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/linear.py\", line 125, in forward\\n    return F.linear(input, self.weight, self.bias)\\n           \u2502 \u2502      \u2502      \u2502            \u2514 Linear(in_features=192, out_features=576, bias=True)\\n           \u2502 \u2502      \u2502      \u2514 Linear(in_features=192, out_features=576, bias=True)\\n           \u2502 \u2502      \u2514 tensor([[[-1.1969, -0.1862,  0.4762,  ..., -0.5320,  0.7214, -0.6304],\\n           \u2502 \u2502                 [-1.2070, -0.2011,  0.5306,  ..., -0.5588,  0...\\n           \u2502 \u2514 <built-in function linear>\\n           \u2514 <module \\'torch.nn.functional\\' from \\'/usr/local/lib/python3.11/site-packages/torch/nn/functional.py\\'>\\n\\nRuntimeError: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility\\n'}",
+    "new_rollouts": 0,
+    "policy_optimizer_updates": "Diagnostic contract is zero; inspect preserved progress after any infrastructure failure",
+    "status": "failed_no_retry"
+  },
+  "files": [
+    {
+      "bytes": 7364,
+      "path": "summary.json",
+      "sha256": "aca2581598f0bb0025ada33ee6a3a865fe3ad6e4315bf3f7aaab67e573d8ab70"
+    },
+    {
+      "bytes": 7029,
+      "path": "diagnostic_command.json",
+      "sha256": "f02e5087a84841e711d54a4ce899f8d8cfef3a160dd8c86d36273f28b0dd2075"
+    },
+    {
+      "bytes": 13278,
+      "path": "diagnostic.log",
+      "sha256": "37c2a42079dc42ec23b18a35ab77f45e06600d5eeb03d475451e65ca01a668b7"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 367,
+      "path": "diagnostic/started.json",
+      "sha256": "116ed7f95da523f0d7e037e2f60b919e8cce6684e7ebe7b49dbf2e47207daf45"
+    },
+    {
+      "bytes": 3921,
+      "path": "invocation.json",
+      "sha256": "6bd7693d12f973b230eecc5322435534f3f9d05ad73f50fd72ccbe907d9e68b7"
+    }
+  ],
+  "new_cloud_calls": 0,
+  "source_git_head": "41040b17d12251b6c80a7ad3b4aa1d16905b6244",
+  "status": "failed_no_retry",
+  "submitted_call_id": "fc-01M5TN8NE7HXJ200936SSGK5EB"
+}

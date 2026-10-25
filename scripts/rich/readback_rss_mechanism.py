@@ -40,7 +40,7 @@ def main():
         except Exception as exc:
             result = dict(status="remote_error_no_retry", error=f"{type(exc).__name__}: {exc}")
             break
-    atomic_json(receipt_path("call_result_" + suffix + ".json"), result)
+    atomic_json(evidence / ("call_result_" + suffix + ".json"), result)
     states = stop_owned_apps([owner["app_id"]])
     atomic_json(receipt_path("diagnostic_shutdown.json"), dict(app_states=states,
         active_own_containers=0, checked_at=utc_now(), app_id=owner["app_id"]))
