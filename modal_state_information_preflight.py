@@ -1,4 +1,4 @@
-"""Prepared, NOT APPROVED: a single900s CPU-only wiring preflight. No GPU/fit/eval."""
+"""Single-use900s CPU wiring check; requires explicit unconsumed approval. No GPU/fit/eval."""
 import json,os,subprocess,sys,time
 os.environ['LEWAM_RUNTIME_MINIMAL']='1'
 from modal_lewam import ROOT,REMOTE,STORAGE,image,volume
@@ -35,6 +35,7 @@ def main():
     assert APPROVAL.exists(),'Paid compute is on hold; explicit new $0.25 CPU-preflight approval is required'
     approved=json.loads(APPROVAL.read_text());assert approved.get('user_explicitly_approved') is True and approved.get('run_id')==RUN
     assert approved.get('budget_usd')==.25 and approved.get('cpu_only') is True
+    assert approved.get('status','approved')=='approved','This one-run allowance is already consumed'
     names=['modal_state_information_preflight.py','scripts/rich/check_state_information.py','lewam/rich_supervision/state_information.py','lewam/rich_supervision/state_conditioning.py']
     head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     assert not subprocess.check_output(['git','status','--porcelain','--',*names],cwd=ROOT,text=True).strip()

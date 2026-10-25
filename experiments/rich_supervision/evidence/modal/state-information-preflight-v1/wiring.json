@@ -1,0 +1,47 @@
+{
+  "adapter_initial_gradient_norm": 14.314111709594727,
+  "closed_loop_rollouts": 0,
+  "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+  "created_at": "2026-10-25T11:15:36.824335+00:00",
+  "deployable_checkpoints_saved": false,
+  "feature_version": "square-physical-state-v1",
+  "identities": [
+    {
+      "episode_id": "demo_0",
+      "history_steps": [
+        1,
+        2
+      ],
+      "image_sha256": "5b40234c5ea4e7880fb84db59e9e65769fe4d1b68d365cce4b100257c97c9190",
+      "maximum_input_step": 2,
+      "state_feature_sha256": "b95e7ee3533a14f546d0ddbbb2dc01062adafc2b5bc4a704a44f26af7d1b2f39"
+    },
+    {
+      "episode_id": "demo_1",
+      "history_steps": [
+        1,
+        2
+      ],
+      "image_sha256": "3ee37d1846eb7cf9f1d14bc57f79a31c3d618f1b400fc00abb4f0084d1f3689e",
+      "maximum_input_step": 2,
+      "state_feature_sha256": "7e246bac5bfd1fb2a7cb7b4bb0c6a612c45f9475d0d60258af0b5a1c77cc5369"
+    }
+  ],
+  "limitation": "Engineering dependency check only; not proof that extra state improves task success.",
+  "masked_history_state_effect": 0,
+  "meaningful_improvement_tested": false,
+  "optimizer_updates": 0,
+  "simulator_actions_executed": 0,
+  "source_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+  "source_state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3",
+  "source_weights_unchanged": true,
+  "statistics_rows": 4,
+  "statistics_train_episodes": [
+    "demo_0",
+    "demo_1"
+  ],
+  "status": "passed_native_cpu_wiring_only",
+  "temporary_nonzero_adapter_action_effect": 0.020515428856015205,
+  "temporary_nonzero_adapter_input_gradient_norm": 0.12488630414009094,
+  "zero_adapter_actions_exact": true
+}

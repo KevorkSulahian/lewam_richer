@@ -1,10 +1,13 @@
 # Test richer student inputs: free preparation, paid execution on hold
 
-Status2026-10-25: local feature/causality/statistical code is implemented and unit
-checked. A zero-initialized native-history adapter and single CPU wiring-preflight
-script are prepared. Torch/MuJoCo are unavailable in the local test environment:
-**native action-output/gradient parity is PENDING**. No new cloud job, model fit,
-policy rollout, checkpoint search or data collection has been launched.
+Status2026-10-25: local checks and the single approved CPU-only native wiring
+preflight are COMPLETE. Two recorded TRAIN histories passed exact zero-adapter
+action equivalence, nonzero adapter/input gradients, action sensitivity after a
+temporary adapter perturbation, masking and unchanged source weights. The app is
+stopped with zero own containers and evidence has been archived/read back.
+No optimizer updates, simulator actions or deployable checkpoints were produced.
+See [measured result](STATE_INFORMATION_PREFLIGHT_REPORT.md). The$0.25 one-run
+allowance is consumed; future paid jobs remain on hold.
 The completed RSS correction study and its negative result remain unchanged.
 
 ## Question and permitted conclusion
@@ -151,8 +154,8 @@ buying repeated batches until a preferred conclusion appears.
 ## Current handoff
 
 Implemented:59D causal schema, TRAIN-only normalization, zero adapter prototype,
-statistical classification and local unit tests. Prepared: CPU native wiring
-check and fail-closed Modal wrapper. Pending: native dependency validation,
+statistical classification and local unit tests. Completed: CPU native wiring
+check on two TRAIN histories, archive readback and exact-app shutdown. Pending:
 full saved-data extraction/alignment, training/inference integration, pilot and
-fresh confirmation. No new performance result is claimed. The single$0.25 CPU wiring preflight is
-authorized; no training or confirmation campaign is authorized.
+fresh confirmation. No new performance result is claimed. The single$0.25 CPU wiring preflight completed successfully; its allowance is
+consumed. No additional preflight, training or confirmation campaign is authorized.

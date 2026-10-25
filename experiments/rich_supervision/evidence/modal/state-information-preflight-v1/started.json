@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-10-25T11:14:57.264009+00:00",
+  "owner": "fc-01M5SCAHKMJA5EB7PVAYHDX4PX",
+  "provenance": {
+    "approval": {
+      "approval_quote": "sure",
+      "approved_at": "2026-10-25T11:14:41.723219+00:00",
+      "budget_usd": 0.25,
+      "cpu_cores": 8,
+      "cpu_only": true,
+      "execution_seconds": 900,
+      "gpu_allowed": false,
+      "memory_gib": 16,
+      "optimizer_updates_allowed": 0,
+      "requested_compute_estimate_usd": 0.21048,
+      "retries_allowed": 0,
+      "reviewed_source_commit": "bbae9d95395ecc0ac13ef703c123481444300a46",
+      "run_id": "state-information-preflight-v1",
+      "simulator_actions_allowed": 0,
+      "startup_seconds": 600,
+      "training_campaign_authorized": false,
+      "user_explicitly_approved": true
+    },
+    "git_head": "318d36e5c41cec95d37ac5d2c404b2e8716a18f6",
+    "sources": {
+      "lewam/rich_supervision/state_conditioning.py": "35bba5bc6ff1a5f5441bfc1350d6b166623a9514f466bee6ef39cbd89189f933",
+      "lewam/rich_supervision/state_information.py": "aacde8aba7be35f5c31e06b1db1d73a20b67fd0e02025fdbf3fc8f051f4285b7",
+      "modal_state_information_preflight.py": "d577bfd0fd6f73eb170f039074f9bb69ac7bc4137f65951007176ecbfff5e31c",
+      "scripts/rich/check_state_information.py": "366428d867fcf1ccc3fd1a266b5084dcf8ab7ca8e87540c096b95b544a6a6c2a"
+    }
+  }
+}
