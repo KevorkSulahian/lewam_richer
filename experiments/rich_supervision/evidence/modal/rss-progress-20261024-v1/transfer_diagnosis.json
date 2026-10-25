@@ -1,0 +1,311 @@
+{
+  "D_selected_pass_supplementary_presentations": 28640,
+  "best_D_development_setting": {
+    "passes": 5,
+    "success": 0.8333333333333334,
+    "weight": 1
+  },
+  "contrasts": {
+    "preservation_on_progress": {
+      "difference": 0.05999999999999999,
+      "exploratory_not_multiplicity_adjusted": true,
+      "paired_case_interval": [
+        -0.006666666666666659,
+        0.12666666666666665
+      ]
+    },
+    "preservation_on_reset": {
+      "difference": 0.05333333333333334,
+      "exploratory_not_multiplicity_adjusted": true,
+      "paired_case_interval": [
+        -0.01333333333333334,
+        0.11999999999999998
+      ]
+    },
+    "source_with_preservation": {
+      "difference": 0.019999999999999997,
+      "exploratory_not_multiplicity_adjusted": true,
+      "paired_case_interval": [
+        -0.03666666666666667,
+        0.07999999999999999
+      ]
+    },
+    "source_without_preservation": {
+      "difference": 0.013333333333333334,
+      "exploratory_not_multiplicity_adjusted": true,
+      "paired_case_interval": [
+        -0.05999999999999999,
+        0.08
+      ]
+    }
+  },
+  "created_at": "2026-10-25T10:15:27.683688+00:00",
+  "histories": {
+    "A": {
+      "fifth_pass_max_case_exposure": 219,
+      "fifth_pass_min_case_exposure": 218,
+      "first_to_fifth_train_change": -33.9350080920543,
+      "first_to_fifth_validation_change": -1.8455923640119054,
+      "first_to_tenth_train_change": -36.17206739844633,
+      "first_to_tenth_validation_change": 2.0319832785169467,
+      "fit_key": "A_s7_w0",
+      "legacy_validation_action_loss": {
+        "1": 0.8438017283593875,
+        "10": 0.8609476383834873,
+        "2": 0.7915525247404407,
+        "3": 0.800274233014274,
+        "4": 0.8208171987316332,
+        "5": 0.8282285880933862,
+        "6": 0.8387454705792299,
+        "7": 0.8433387991507667,
+        "8": 0.8553949885053352,
+        "9": 0.855512659044635
+      },
+      "train_action_loss": {
+        "1": 0.8071461565648155,
+        "10": 0.5151847048082213,
+        "2": 0.641626910064698,
+        "3": 0.5867529615007896,
+        "4": 0.5533399216808614,
+        "5": 0.5332410430198401,
+        "6": 0.5251618289543692,
+        "7": 0.5183146513734415,
+        "8": 0.5089312017442711,
+        "9": 0.5074833017671964
+      }
+    },
+    "B": {
+      "fifth_pass_max_case_exposure": 219,
+      "fifth_pass_min_case_exposure": 218,
+      "first_to_fifth_train_change": -30.549840260308226,
+      "first_to_fifth_validation_change": -1.37063723322296,
+      "first_to_tenth_train_change": -34.43933861207951,
+      "first_to_tenth_validation_change": 2.8501375481496893,
+      "fit_key": "B_s7_w0",
+      "legacy_validation_action_loss": {
+        "1": 0.8694760086867696,
+        "10": 0.8942572708825044,
+        "2": 0.8187050073184837,
+        "3": 0.8269000281505541,
+        "4": 0.8459822975693096,
+        "5": 0.8575586467777678,
+        "6": 0.8672261979965523,
+        "7": 0.8755824881968575,
+        "8": 0.8833854197912716,
+        "9": 0.8857811153342349
+      },
+      "train_action_loss": {
+        "1": 0.6599991338320047,
+        "10": 0.43269979729480884,
+        "2": 0.5493194443383974,
+        "3": 0.5009327781477253,
+        "4": 0.47641428107155415,
+        "5": 0.45837045272690935,
+        "6": 0.45586285304706803,
+        "7": 0.4522576003210362,
+        "8": 0.44477460062043794,
+        "9": 0.436000562341754
+      }
+    },
+    "C": {
+      "fifth_pass_max_case_exposure": 219,
+      "fifth_pass_min_case_exposure": 218,
+      "first_to_fifth_train_change": -32.373323995972456,
+      "first_to_fifth_validation_change": -2.2076486420939068,
+      "first_to_tenth_train_change": -35.22163053360616,
+      "first_to_tenth_validation_change": -1.4027070221827254,
+      "fit_key": "C_s7_w5",
+      "legacy_validation_action_loss": {
+        "1": 0.9167318295237686,
+        "10": 0.9038727677764545,
+        "2": 0.889986764054092,
+        "3": 0.8945239216428683,
+        "4": 0.8981129126016534,
+        "5": 0.8964936117376445,
+        "6": 0.90030905988602,
+        "7": 0.9009960996805942,
+        "8": 0.9035493289691169,
+        "9": 0.9032698542219089
+      },
+      "train_action_loss": {
+        "1": 0.8345889882286203,
+        "10": 0.5406331383205738,
+        "2": 0.6909877176848469,
+        "3": 0.627532633963692,
+        "4": 0.5897186082841964,
+        "5": 0.5644047910346606,
+        "6": 0.5526016231646437,
+        "7": 0.5454893491489633,
+        "8": 0.533519519026916,
+        "9": 0.5331917062300296
+      }
+    },
+    "D": {
+      "fifth_pass_max_case_exposure": 219,
+      "fifth_pass_min_case_exposure": 218,
+      "first_to_fifth_train_change": -28.703971830976748,
+      "first_to_fifth_validation_change": -1.751968234123924,
+      "first_to_tenth_train_change": -33.04588988865401,
+      "first_to_tenth_validation_change": -1.1653646097842252,
+      "fit_key": "D_s7_w5",
+      "legacy_validation_action_loss": {
+        "1": 0.9337469609831894,
+        "10": 0.9228654043549557,
+        "2": 0.9120850973085824,
+        "3": 0.9136359194688211,
+        "4": 0.9149075378861135,
+        "5": 0.9173880108396665,
+        "6": 0.9183102864067756,
+        "7": 0.921049090941566,
+        "8": 0.9230672402371035,
+        "9": 0.9226534371495518
+      },
+      "train_action_loss": {
+        "1": 0.6829954043293532,
+        "10": 0.4572934950701079,
+        "2": 0.5918557344982506,
+        "3": 0.5387892116733469,
+        "4": 0.5091729169951822,
+        "5": 0.4869485958637899,
+        "6": 0.48451692085002174,
+        "7": 0.47925469421353745,
+        "8": 0.46957134759736263,
+        "9": 0.46098452970393355
+      }
+    },
+    "balanced": {
+      "fifth_pass_max_case_exposure": 219,
+      "fifth_pass_min_case_exposure": 218,
+      "first_to_fifth_train_change": -44.777594749330376,
+      "first_to_fifth_validation_change": -4.567571671617654,
+      "first_to_tenth_train_change": -49.91488115125625,
+      "first_to_tenth_validation_change": 0.025463339068698687,
+      "fit_key": "balanced_s7_w0",
+      "legacy_validation_action_loss": {
+        "1": 0.8596040611658118,
+        "10": 0.8598229450625547,
+        "2": 0.7972823251081219,
+        "3": 0.790678985732563,
+        "4": 0.8166613919859866,
+        "5": 0.8203410295799273,
+        "6": 0.8377179341327085,
+        "7": 0.8430561603337594,
+        "8": 0.854503758132865,
+        "9": 0.8534794262710085
+      },
+      "train_action_loss": {
+        "1": 0.953286353551386,
+        "10": 0.47745460314506716,
+        "2": 0.687680815076753,
+        "3": 0.5965967586220757,
+        "4": 0.5536102048281247,
+        "5": 0.5264276533574777,
+        "6": 0.5210535001001246,
+        "7": 0.5126607347184167,
+        "8": 0.49677891014278797,
+        "9": 0.48489202413547305
+      }
+    },
+    "ordinary": {
+      "fifth_pass_max_case_exposure": 239,
+      "fifth_pass_min_case_exposure": 238,
+      "first_to_fifth_train_change": -0.47967191031590417,
+      "first_to_fifth_validation_change": 1.637974530777897,
+      "first_to_tenth_train_change": -0.5967353286411625,
+      "first_to_tenth_validation_change": 4.159667840970149,
+      "fit_key": "ordinary_s7_w0",
+      "legacy_validation_action_loss": {
+        "1": 1.0354441214802597,
+        "10": 1.07851515761269,
+        "2": 1.0365192139610342,
+        "3": 1.0546251038483987,
+        "4": 1.0445912583813852,
+        "5": 1.0524044324705433,
+        "6": 1.059260184455298,
+        "7": 1.0527494480506705,
+        "8": 1.0730361184661101,
+        "9": 1.0621534332327527
+      },
+      "train_action_loss": {
+        "1": 0.33467730345350505,
+        "10": 0.3326801657468544,
+        "2": 0.3369924617163357,
+        "3": 0.33645157683826105,
+        "4": 0.3367072336436858,
+        "5": 0.33307195043863586,
+        "6": 0.335604176162029,
+        "7": 0.33575338340667354,
+        "8": 0.3350838768465556,
+        "9": 0.33242464750895895
+      }
+    }
+  },
+  "limitations": [
+    "Loss populations differ; compare trends within each arm, not training loss magnitudes across arms.",
+    "Legacy offline validation differs from fresh development/confirmation.",
+    "Only one pretrained source; confirmation contrasts condition on three continuation seeds.",
+    "Preservation/source contrasts are exploratory; no causal mechanism proved.",
+    "D-only development peak is not a measured alternative confirmation score; no retuning on opened confirmation."
+  ],
+  "paired_selected": 131,
+  "progress_only_successes_excluded": 59,
+  "selected_setting": {
+    "passes": 5,
+    "success": 0.7833333333333333,
+    "weight": 5
+  },
+  "source_completions": {
+    "progress": 190,
+    "reset": 131
+  },
+  "sources": {
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/collection-v1/records.json": "0ac186a7f2112b69a4c7b3d4e9b66e4156df74cfa4672897362e084c92272dc6",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/development_selection.json": "d27918d1eaf1a3c2633694d793ac2476195482dc550cff3c15c1ec40a6f60313",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s0_w0_p5_n9107001/outcome.json": "010252e16fafbb89839b8c8feec7515b9fd4c5eb26d2600d59f0ce8c6b8acaa1",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s0_w0_p5_n9107002/outcome.json": "68c9c4fa29983a32fa4daac410ee6b30221b30441e6a168c57f1053ff2d55cfe",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s1_w0_p5_n9107001/outcome.json": "dfc3c8ed53dc5593fe8ae90c7fb7e778c65bd4a151b8fa1bc03a591c5d7184e5",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s1_w0_p5_n9107002/outcome.json": "4214f98db7f7083783bb0e57675ef654a358a708d90038b6b2af161d58df29ea",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s7_w0_p5_n9107001/outcome.json": "6fbb9fd79d0cad677097770daad277bf514f36ac8318b6bb04e7427916d710cf",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_A_s7_w0_p5_n9107002/outcome.json": "7a50d5a252b95a84c98aa8f47202e95fe153c79325309d4250e5cfd0e7ef52c9",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s0_w0_p5_n9107001/outcome.json": "301bc3320d1ed9e5e824c2f002bb8f38aa7f9cd9d8801684f4a9aa28a70275c3",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s0_w0_p5_n9107002/outcome.json": "aa7c4d589bc206815084c33b543e9d9ebfc6e5af704577bad244877a26dacb5d",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s1_w0_p5_n9107001/outcome.json": "cb94f3380a22c4f3f8957e8cf3c8c5490c6975dc5ca23877058c70bbf9598daf",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s1_w0_p5_n9107002/outcome.json": "f17878d7680ce8c3590f87d0fb6cd6e40701e585d85bb775770ae3f9f8637480",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s7_w0_p5_n9107001/outcome.json": "a84bb3ab04052050363d4373316a1c67e68e7c6a0e89e114025f4783356a8ea6",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_B_s7_w0_p5_n9107002/outcome.json": "59533e751f144e28806714746478fa0f8d4bbd2f355b68d1c66cf0a4dfdc72cf",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s0_w5_p5_n9107001/outcome.json": "5d19e56b26d3ecef0b4950fdec53c5fb931a0bdad6392aa36d529b55b1dc27b4",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s0_w5_p5_n9107002/outcome.json": "806f5292923f8d20cabb8bfbfb08df629fbced689f8e91e966befcae40a30738",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s1_w5_p5_n9107001/outcome.json": "23f6d34dafee53c698bff7773a03f451f36426b0f95869580d7c5f505b30f28e",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s1_w5_p5_n9107002/outcome.json": "f26aeee431f74ef3b7ab587177e50eac58469c3cf83fcece74e8c85e070beeee",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s7_w5_p5_n9107001/outcome.json": "fdfcdc403a4cd5460e8eef1e3648dede96245c980c3d18b4479a86d4cc1b8788",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_C_s7_w5_p5_n9107002/outcome.json": "77abaca5ac520cfe3d6b2fc5bd775a7d0f8f66e14dadf208220e6c1a68099fbe",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s0_w5_p5_n9107001/outcome.json": "5791f3ee336592e71159d24f15e93d3d3b786338d9ae9ee8ba6d91dda7f03df2",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s0_w5_p5_n9107002/outcome.json": "4569d4653e79f2763c34f4054411350e9bc421b703c397fb775d80121815436f",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s1_w5_p5_n9107001/outcome.json": "e2de43acb80c4da31b339aaa52b1a447cecbcc7d4e68dc7435adf8169df192c0",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s1_w5_p5_n9107002/outcome.json": "a84e3f7da288f8b6a7a961607c230dcd214cbfbdf12e03624b8d402b78b84104",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s7_w5_p5_n9107001/outcome.json": "990f77a9f1e56fd61ea0aca07c348d2605381ac7feac4d0acbc8d8234ef6e446",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_D_s7_w5_p5_n9107002/outcome.json": "9d233c137ff1ac437af83094be4ab290d73c879af01aaf3bd4ab1b5f79f76e83",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s0_w0_p5_n9107001/outcome.json": "46d63e762008977307e3095f6285def4ff6808c0abc1d5547ea750fb3e26c482",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s0_w0_p5_n9107002/outcome.json": "b9eb14a2c3921f004e94dfe404014268b0d4850b14c116ddfe0f9ffa9548b089",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s1_w0_p5_n9107001/outcome.json": "8e9590a4cb2f7be660d7335c957d77ffb7f0fefd07b292d0b21eab9fce920123",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s1_w0_p5_n9107002/outcome.json": "e939afa9b7aba16e591badf6962d19df35147fb7149e9526434f7d49bd3dc54c",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s7_w0_p5_n9107001/outcome.json": "90ff173daf815ffdfb49ec91f950b7f5d8dffbefbff5cc9de5d665425391d053",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_balanced_s7_w0_p5_n9107002/outcome.json": "e5777bff0b402eec3cc8c328f8c1b62a1237d2d1d490db0304a277845fae0682",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s0_w0_p5_n9107001/outcome.json": "9f85a5aa1983aa46ec98f6a4e3e311338328899839406a37601c64d46575ea0c",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s0_w0_p5_n9107002/outcome.json": "e5565112ed16f9f7426534e5076575bf64ce46342a99f966a4107678887da248",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s1_w0_p5_n9107001/outcome.json": "f48a6f5ba9c94201952474c60cde44a105c0d5cd51f9b7515c0e48355fc9f4c0",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s1_w0_p5_n9107002/outcome.json": "edec9de7bdd19a80cb2b211dd6b808334f77da5746d72c82bc6f79fd210521af",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s7_w0_p5_n9107001/outcome.json": "58417b9913a0b0c0a51f1386989ec03cca22acd84f6396db800935ba80f4ac7e",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/evaluations/confirmation_ordinary_s7_w0_p5_n9107002/outcome.json": "c9c0c6f5a35d48859a1092a4668dd00f0614b2e5957ea861afd0aa304ff960fa",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/A_s7_w0/history.json": "f6b5ff46cff3cbf7b1f7684f27398f26e3bc07fed94275d836453e10e1d2342e",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/B_s7_w0/history.json": "7e80db5dbf5cc5003ca5587110dfe1389e9e7aa670aacbbf56a6fa4c01fea5ee",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/C_s7_w5/history.json": "6108d32cfd16fedb6acd0095c83a0675e2ea37c30fc5f8c8e6379d2ad9e6cd79",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/D_s7_w5/history.json": "91b3abe43d2afeef357f75418451b45bb2655347e9263d7e1e6f0d6330f18f62",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/balanced_s7_w0/history.json": "8cb1de92bd2a577a4b662d5734f2d75b851247ddd8513942ac1ad361506bccfd",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fits/ordinary_s7_w0/history.json": "d12b1a03ededc1ce5681c946c56ab60530d346dd28fe131b373fd898133ae226",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/preparation-v1/manifest.json": "f1ab11ba1af8017da4fd566fcdf48a7307c259627a468c06ec7360cdea57c475",
+    "experiments/rich_supervision/rss_publication/results.json": "1468930507821302f5388fbbb7a1b293d1b681d232966a887eb2bf58726b5d1b"
+  },
+  "status": "read_only_completed_study_diagnosis",
+  "training_or_policy_runs_submitted": 0
+}
