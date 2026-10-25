@@ -2,6 +2,8 @@
 
 **Run:** `rss-mechanism-completion-20261026-v1`
 
+**Status:** FAILED PREFLIGHT/STOPPED. Visual encode and fixed-noise prediction passed; native loader pair unpacking failed before matched backward or full extraction. No retry, gate, pilot, policy update, simulator action or rollout. Exact app stopped and six files read back.
+
 **Authorization:** User selected “Preflight + finish audit” after the incomplete `rss-mechanism-20261025-v1` report. Separate maximum **$5**; no pilot or additional fit/evaluation budget.
 
 ## Fixed scope

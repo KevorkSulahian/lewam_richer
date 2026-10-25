@@ -257,7 +257,7 @@ def extract_and_gradients(storage, output, commit):
     base_loader, extra_loader, order = experiment.loaders(0)
     selected_steps = set(np.linspace(0, experiment.steps-1, GRADIENT_BATCHES, dtype=int).tolist())
     gradient_rows = []
-    for step, (base, extra) in enumerate(zip(base_loader, extra_loader)):
+    for step, ((base, _), (extra, _)) in enumerate(zip(base_loader, extra_loader)):
         if step not in selected_steps:
             continue
         batch = tuple(torch.cat([x, y], dim=0).cuda() for x, y in zip(base, extra))
@@ -381,7 +381,7 @@ def native_preflight(storage, output, commit):
             prediction = model.predict_actions(visual, padding, action_noise=noise)
             assert torch.isfinite(prediction).all()
     base_loader, extra_loader, _ = experiment.loaders(0)
-    base, extra = next(iter(zip(base_loader, extra_loader)))
+    (base, _), (extra, _) = next(iter(zip(base_loader, extra_loader)))
     batch = tuple(torch.cat([x, y], dim=0).cuda() for x, y in zip(base, extra))
     count = len(base[0]); total = len(batch[0])
     model.train(); freeze_running_statistics(model)

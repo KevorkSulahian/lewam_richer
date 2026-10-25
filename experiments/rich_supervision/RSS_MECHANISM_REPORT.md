@@ -38,17 +38,18 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 - v1 `fc-01M5T6V7EE0AKASE9PGNP63KBP`: terminated before Modal task assignment or invocation; app stopped.
 - v2 `fc-01M5T73KEC7VFC73GTVEK9RBBH`: CPU/GPU image-normalization mismatch; 24.53 seconds; app stopped, six files read back.
 - v3 `fc-01M5TN8NE7HXJ200936SSGK5EB`: passed the repaired device path, then deterministic CUDA required `CUBLAS_WORKSPACE_CONFIG`; 25.53 seconds; app stopped, six files read back.
+- v4 `fc-01M5TNQ98BRXPGXWT6YERY1J2R`: visual encoding and fixed-noise prediction passed, then native loader `(batch, metadata)` pairs were treated as tensors; 31.26 seconds; app stopped, six files read back. Matched backward, saved-state restoration and full extraction did not run.
 
-The two executed diagnostic commands total 50.06 seconds. Their measured-duration requested-resource proxy is **$0.0430**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The original requested-resource bound was $3.611664 per full diagnostic, within the $5 reservation.
+The three executed diagnostic commands total 81.32 seconds. Their measured-duration requested-resource proxy is **$0.0699**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The original requested-resource bound was $3.611664 per full diagnostic, within the $5 reservation.
 
-The final-repair authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. The conditional $10 pilot allowance was not used.** A future run would require fresh authorization and a tiny native deterministic-GPU end-to-end preflight, not an informal retry.
+The completion authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** A local correction unpacks the loader pairs in the full loop and preflight, but it has not been executed against the native diagnostic. A future run would require fresh authorization, not an informal retry.
 
 ## Evidence
 
 - Machine-readable divergence: `evidence/modal/rss-mechanism-20261025-v1/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
-- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in the same evidence directory.
-- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/` and `artifacts/rss_mechanism/cloud_v3/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/rss-mechanism-20261025-v1/`.
-- `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/rss-mechanism-20261025-v1/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`, including `readback.json` and `shutdown.json`.
+- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/` and `artifacts/rss_mechanism_completion/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
+- `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
 - Local verification: 209 rich-supervision tests passed, 8 skipped. Tests do not substitute for the missing native GPU end-to-end preflight.
 
-Generated 2026-10-25T23:13:33.243687+00:00 from verified saved evidence.
+Generated 2026-10-25T23:22:46.126721+00:00 from verified saved evidence.
