@@ -20,10 +20,11 @@ def run(*args,**kwargs):return subprocess.run(list(map(str,args)),cwd=ROOT,check
 
 def main():
     import modal
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true');p.add_argument('--commit',action='store_true');p.add_argument('--recovery',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--wait',action='store_true');p.add_argument('--commit',action='store_true');p.add_argument('--recovery',action='store_true');p.add_argument('--report-recovery',action='store_true');a=p.parse_args()
     receipt_name='call_study_recovery_v1.json' if a.recovery else 'call_study_controller_v1.json'
     development_name='development-recovery' if a.recovery else 'development'
-    owner=json.loads((EV/receipt_name).read_text());deadline=datetime.fromisoformat(owner['created_at']).timestamp()+63840+60600+51000+3600;call_id=owner['call_id'];volume=modal.Volume.from_name('lewam-rich-supervision-storage')
+    report_owner=json.loads((EV/'call_report_recovery_v1.json').read_text()) if a.report_recovery else None
+    owner=json.loads((EV/receipt_name).read_text());owned_apps=[owner['app_id']]+([report_owner['app_id']] if report_owner else []);deadline=datetime.fromisoformat(owner['created_at']).timestamp()+63840+60600+51000+3600;call_id=owner['call_id'];volume=modal.Volume.from_name('lewam-rich-supervision-storage')
     for stage in (development_name,'confirmation-fits','confirmation-evals'):
         while True:
             try:result=modal.FunctionCall.from_id(call_id).get(timeout=0);break
@@ -33,6 +34,19 @@ def main():
                 if time.time()>deadline:raise SystemExit('Owned total study bound exceeded; inspect without resubmitting')
                 time.sleep(15)
         atomic_json(EV/(stage+'-controller-v1')/'local_readback.json',result)
+        if result['status']=='failed' and a.report_recovery and stage=='confirmation-evals':
+            assert result['calls'][-1]['stage']=='final_report','Report recovery may not bypass a failed ML stage'
+            report_deadline=datetime.fromisoformat(report_owner['created_at']).timestamp()+4260
+            while True:
+                try:report_result=modal.FunctionCall.from_id(report_owner['call_id']).get(timeout=0);break
+                except (TimeoutError,modal.exception.TimeoutError):
+                    atomic_json(ART/'study_reader_status.json',dict(status='waiting_for_cpu_report_recovery',call_id=report_owner['call_id'],updated_at=utc_now(),ml_submissions=0))
+                    if not a.wait:raise SystemExit('Owned CPU report still running; no ML submitted')
+                    assert time.time()<report_deadline,'CPU report recovery bound exceeded'
+                    time.sleep(15)
+            atomic_json(EV/'report-recovery-v1/local_readback.json',report_result)
+            assert report_result['status']=='ml_complete_report_pending_local_readback',report_result
+            result=report_result
         if result['status']=='failed':
             # Preserve small stage receipts/logs without repeating any scored attempt.
             for item in result.get('calls',[]):
@@ -42,7 +56,7 @@ def main():
                     except FileNotFoundError:continue
                     dest=EV/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
             from lewam.rich_supervision.rss_lifecycle import stop_owned_apps
-            states=stop_owned_apps([owner['app_id']])
+            states=stop_owned_apps(owned_apps)
             atomic_json(EV/(stage+'_failure_shutdown.json'),dict(status='passed',states=states,active_own_containers=0,checked_at=utc_now()))
             atomic_json(ART/'study_reader_status.json',dict(status='cloud_failed_audit_required',stage=stage,result=result,owned_apps_stopped=states,ml_submissions=0))
             raise SystemExit('Owned study failed; exact app stopped, no automatic fit or scored retry')
@@ -88,8 +102,8 @@ def main():
         persistent_publication='lewam-rich-supervision-storage:'+REMOTE+'/publication/',viewer_url='http://127.0.0.1:4195/',ml_submissions=0)
     # Exact app only; detached controllers have returned and cannot queue more work.
     from lewam.rich_supervision.rss_lifecycle import stop_owned_apps
-    states=stop_owned_apps([owner['app_id']])
-    receipt.update(archive_readback=True,owned_app_stopped=owner['app_id'],app_states=states,active_own_containers=0)
+    states=stop_owned_apps(owned_apps)
+    receipt.update(archive_readback=True,owned_app_stopped=owner['app_id'],owned_apps_stopped=owned_apps,app_states=states,active_own_containers=0)
     from lewam.rich_supervision.rss_artifacts import archive_receipt
     receipt_path=ART/'study_readback.json';atomic_json(receipt_path,receipt)
     archive=archive_receipt(volume,receipt_path,REMOTE)
@@ -98,6 +112,11 @@ def main():
     publication=ROOT/'experiments/rich_supervision/rss_publication';publication.mkdir(exist_ok=True)
     for name in ('results.json','artifact_checks.json','success.pdf','success.png','RSS_RESULTS_REPORT.md','archive_manifest.json'):
         __import__('shutil').copyfile(local/name,publication/name)
+    report_receipts=[]
+    if report_owner:
+        for name in ('summary.json','started.json','immutable_outcomes.json','protected_source.json','report_command.json'):
+            relative='report-recovery-v1/'+name;data=b''.join(volume.read_file(REMOTE+'/'+relative));dest=EV/relative;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data);report_receipts.append(dest)
+        report_receipts.extend([EV/'report-recovery-v1/local_readback.json',EV/'call_report_recovery_v1.json'])
     for name in ('development_selection.json','final_lock.json'):
         data=b''.join(volume.read_file(REMOTE+'/'+name));(EV/name).write_bytes(data)
     from lewam.rich_supervision.rss_pipeline import development_jobs,confirmation_jobs
@@ -113,7 +132,7 @@ def main():
     atomic_json(ART/'study_reader_status.json',dict(status='complete',viewer_url=receipt['viewer_url'],updated_at=utc_now(),ml_submissions=0))
     if a.commit:
         assert not subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT,text=True).strip(),'Unrelated staged changes'
-        run('git','add',str(publication),str(EV/'study_readback.json'),str(EV/'study_readback_archive.json'),str(EV/'development_selection.json'),str(EV/'final_lock.json'),str(status),*map(str,fit_files),*[str(EV/(stage+'-controller-v1')/'local_readback.json') for stage in (development_name,'confirmation-fits','confirmation-evals')])
+        run('git','add',str(publication),str(EV/'study_readback.json'),str(EV/'study_readback_archive.json'),str(EV/'development_selection.json'),str(EV/'final_lock.json'),str(status),*map(str,fit_files),*map(str,report_receipts),*[str(EV/(stage+'-controller-v1')/'local_readback.json') for stage in (development_name,'confirmation-fits','confirmation-evals')])
         run('git','commit','-m','Report locked RSS continuation outcomes with verified inference clips')
         run('git','push','origin','HEAD:main')
         head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
