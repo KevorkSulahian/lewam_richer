@@ -1,0 +1,41 @@
+{
+  "fit_episodes": [
+    "demo_165",
+    "demo_57",
+    "demo_76",
+    "demo_8"
+  ],
+  "fit_groups": [
+    [
+      "demo_76"
+    ],
+    [
+      "demo_165"
+    ],
+    [
+      "demo_57"
+    ],
+    [
+      "demo_8"
+    ]
+  ],
+  "holdout_episodes": [
+    "demo_14",
+    "demo_61"
+  ],
+  "holdout_groups": [
+    [
+      "demo_61"
+    ],
+    [
+      "demo_14"
+    ]
+  ],
+  "holdout_scope": "Held out from this tiny adaptation fit, not from source pretraining",
+  "pretrained_source_has_seen_both_groups": true,
+  "run_id": "state-information-learning-smoke-v1",
+  "selection_seed": 20261025,
+  "sha256": "cc3315e8146ccbda910d456a2c2935e4d5771cd4f844a7ce52e5326676783a68",
+  "source_split_sha256": "57daf53b27dae42fa3384c22a1b9039b4c54aa4446a97524cbd5bd6a8ced21a2",
+  "validation_or_test_used": false
+}

@@ -159,3 +159,10 @@ check on two TRAIN histories, archive readback and exact-app shutdown. Pending:
 full saved-data extraction/alignment, training/inference integration, pilot and
 fresh confirmation. No new performance result is claimed. The single$0.25 CPU wiring preflight completed successfully; its allowance is
 consumed. No additional preflight, training or confirmation campaign is authorized.
+
+
+Local continuation2026-10-25: the [tiny matched action-learning protocol](STATE_LEARNING_SMOKE.md),
+frozen TRAIN selection, NumPy contracts and native runner are prepared.19 local
+tests pass; the runner compiles but has not run in Torch/MuJoCo. No paid job,
+optimizer update or rollout was launched. A separate concrete execution budget
+and native runtime validation remain pending.
