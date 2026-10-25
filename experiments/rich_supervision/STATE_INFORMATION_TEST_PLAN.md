@@ -86,7 +86,7 @@ No deployable model is saved. Passing proves a usable computational path; it doe
 not establish learnability, success improvement or a minimal training budget.
 Failing stops dependent work and preserves the receipt; there is no automatic retry.
 
-## Reviewable cost for ONLY that preflight — NOT YET APPROVED
+## Approved cost for ONLY that preflight
 
 Prepared entrypoint: `modal_state_information_preflight.py`.
 
@@ -97,7 +97,8 @@ Prepared entrypoint: `modal_state_information_preflight.py`.
   reuse existing image, volume and checkpoint. No bulk egress or new persistent
   dataset. No waiting cloud controller, deployment, training or evaluation campaign.
 - The entrypoint refuses submission while its explicit approval file is absent.
-  That file has NOT been created. Directional approval of this plan does not
+  The user explicitly approved this single preflight on2026-10-25; its approval
+  receipt is now recorded. This does not
   authorize an unpriced training/confirmation campaign or spending the$40 reserve.
 - After any approved preflight, read back its exact call result and stop only that
   new app. If an outcome is ambiguous or the bound is exceeded, do not resubmit.
@@ -153,4 +154,5 @@ Implemented:59D causal schema, TRAIN-only normalization, zero adapter prototype,
 statistical classification and local unit tests. Prepared: CPU native wiring
 check and fail-closed Modal wrapper. Pending: native dependency validation,
 full saved-data extraction/alignment, training/inference integration, pilot and
-fresh confirmation. No new performance result or paid-run authorization claimed.
+fresh confirmation. No new performance result is claimed. The single$0.25 CPU wiring preflight is
+authorized; no training or confirmation campaign is authorized.
