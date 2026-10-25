@@ -1,0 +1,30 @@
+{
+  "approval_quote": "$15 audit + pilot (Recommended)",
+  "approved_at": "2026-10-25T18:41:07Z",
+  "authority": "User selected the $15 audit + pilot option after requesting execution of the full mechanism-audit proposal.",
+  "run_id": "rss-mechanism-20261025-v1",
+  "status": "approved",
+  "user_explicitly_approved": true,
+  "budget_usd": 15.0,
+  "diagnostic_reservation_usd": 5.0,
+  "conditional_pilot_reservation_usd": 10.0,
+  "diagnostic": {
+    "saved_data_only": true,
+    "new_policy_updates": 0,
+    "simulator_actions": 0,
+    "new_rollouts": 0,
+    "readout_probes_allowed": true,
+    "confirmation_or_test_for_selection": false
+  },
+  "conditional_pilot": {
+    "requires_prospective_gate": true,
+    "maximum_new_policy_fits": 1,
+    "maximum_new_development_rollouts": 120,
+    "new_confirmation_rollouts": 0,
+    "new_test_rollouts": 0,
+    "automatic_retries": 0,
+    "automatic_next_stage": false,
+    "checkpoint_promotion": false
+  },
+  "rlm_changes_allowed": false
+}

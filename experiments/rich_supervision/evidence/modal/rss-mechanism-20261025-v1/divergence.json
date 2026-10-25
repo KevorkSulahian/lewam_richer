@@ -1,0 +1,1814 @@
+{
+  "attempts": 60,
+  "created_at": "2026-10-25T18:51:40.833210+00:00",
+  "download_sha256": "572001f5bf094510d737614aa6b9b119df1bd9fabb783a20ad6e756d5409defa",
+  "groups": {
+    "both_fail": {
+      "attempts": 11,
+      "mean_action_rms_difference": 0.44090862208061615,
+      "median_primary_divergence_step": 44.0,
+      "primary_divergence_detected": 11
+    },
+    "both_success": {
+      "attempts": 42,
+      "mean_action_rms_difference": 0.22473714676441017,
+      "median_primary_divergence_step": 45.0,
+      "primary_divergence_detected": 42
+    },
+    "candidate_only": {
+      "attempts": 5,
+      "mean_action_rms_difference": 0.41190751687019433,
+      "median_primary_divergence_step": 53.0,
+      "primary_divergence_detected": 5
+    },
+    "frozen_only": {
+      "attempts": 2,
+      "mean_action_rms_difference": 0.5158191344547592,
+      "median_primary_divergence_step": 40.0,
+      "primary_divergence_detected": 2
+    }
+  },
+  "limitations": [
+    "Divergence thresholds are descriptive, not causal or physical-success thresholds.",
+    "Shared noise is verified by episode/replan; later replans can differ after behavior changes.",
+    "Task stages await saved-state reconstruction; no stage is inferred from outcome alone."
+  ],
+  "new_policy_rollouts": 0,
+  "new_simulator_actions": 0,
+  "normalization_sha256": "6d5321802fd7000d794f2798e467a251ff40f76d7cf4a9bea66e3ad09489d6c6",
+  "ordinary_context": {
+    "groups": {
+      "both_fail": {
+        "attempts": 11,
+        "mean_action_rms_difference": 0.3743274237601409,
+        "median_primary_divergence_step": 53.0,
+        "primary_divergence_detected": 11
+      },
+      "both_success": {
+        "attempts": 40,
+        "mean_action_rms_difference": 0.2679067102319257,
+        "median_primary_divergence_step": 45.5,
+        "primary_divergence_detected": 40
+      },
+      "candidate_only": {
+        "attempts": 5,
+        "mean_action_rms_difference": 0.45859789447236754,
+        "median_primary_divergence_step": 48.0,
+        "primary_divergence_detected": 5
+      },
+      "frozen_only": {
+        "attempts": 4,
+        "mean_action_rms_difference": 0.49139190096936125,
+        "median_primary_divergence_step": 46.5,
+        "primary_divergence_detected": 4
+      }
+    },
+    "mean_action_rms_difference": 0.31820711911463107
+  },
+  "primary_comparison": "D_s7_w5 pass5 minus frozen",
+  "records": [
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 122,
+      "candidate_success": true,
+      "episode_id": "development_000",
+      "first_sustained_divergence": {
+        "0.05": 56,
+        "0.1": 76,
+        "0.2": 101
+      },
+      "frozen_steps": 122,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.24777024792608815,
+      "mean_action_rms_difference": 0.0813051201886209,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.06059319683501265,
+        0.056950080322602854,
+        0.09739374435988421,
+        0.1139471294555312,
+        0.06221909700878129,
+        0.04323463248932192,
+        0.0028753134848538307
+      ],
+      "shared_steps": 122,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 25
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 158,
+      "candidate_success": true,
+      "episode_id": "development_001",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 59,
+        "0.2": 73
+      },
+      "frozen_steps": 191,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9172373841390655,
+      "mean_action_rms_difference": 0.25314037744098733,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.18366409671243294,
+        0.23824928871871803,
+        0.22246773136039832,
+        0.24409898677475125,
+        0.22695553267991417,
+        0.08280285456118568,
+        0.10348725036096747
+      ],
+      "shared_steps": 158,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 32
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_002",
+      "first_sustained_divergence": {
+        "0.05": 1,
+        "0.1": 4,
+        "0.2": 118
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 0.7852761887978181,
+      "mean_action_rms_difference": 0.10508113444081943,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.12088310058158593,
+        0.1036749527973284,
+        0.09106511302709575,
+        0.09642676917794595,
+        0.05623658115500898,
+        0.030125941876110316,
+        0.03919662770308925
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 118,
+      "candidate_success": true,
+      "episode_id": "development_003",
+      "first_sustained_divergence": {
+        "0.05": 2,
+        "0.1": 3,
+        "0.2": 64
+      },
+      "frozen_steps": 115,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9681920595168497,
+      "mean_action_rms_difference": 0.15270098805720328,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.11889651709092405,
+        0.10404702658926583,
+        0.1333662452885961,
+        0.18306247164698566,
+        0.13904398136084084,
+        0.06181488424732117,
+        0.05867089175216156
+      ],
+      "shared_steps": 115,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 23
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 170,
+      "candidate_success": true,
+      "episode_id": "development_004",
+      "first_sustained_divergence": {
+        "0.05": 8,
+        "0.1": 78,
+        "0.2": 78
+      },
+      "frozen_steps": 231,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9312602531193366,
+      "mean_action_rms_difference": 0.20856551183695712,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1252636242439094,
+        0.1027990554912508,
+        0.2168230950111401,
+        0.19238486737784308,
+        0.17101188500109826,
+        0.09638552464518652,
+        0.13142225691491471
+      ],
+      "shared_steps": 170,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 34
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 166,
+      "candidate_success": true,
+      "episode_id": "development_005",
+      "first_sustained_divergence": {
+        "0.05": 4,
+        "0.1": 83,
+        "0.2": 95
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.9465911465936239,
+      "mean_action_rms_difference": 0.26125326416360756,
+      "noise_seed": 8107001,
+      "outcome_group": "candidate_only",
+      "per_dimension_mean_absolute_difference": [
+        0.1934868459695288,
+        0.10407745251555621,
+        0.32504674331114414,
+        0.24804178683212358,
+        0.33486667435309386,
+        0.09066975164447329,
+        0.07578697177344211
+      ],
+      "shared_steps": 166,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 34
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 136,
+      "candidate_success": true,
+      "episode_id": "development_006",
+      "first_sustained_divergence": {
+        "0.05": 49,
+        "0.1": 68,
+        "0.2": 86
+      },
+      "frozen_steps": 159,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9924342584559749,
+      "mean_action_rms_difference": 0.15813624451187933,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.14910435684179937,
+        0.06599035938994523,
+        0.1549397355207058,
+        0.139487065327802,
+        0.1727482125951031,
+        0.03594177486238944,
+        0.10539694277877544
+      ],
+      "shared_steps": 136,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 28
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 107,
+      "candidate_success": true,
+      "episode_id": "development_007",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 38,
+        "0.2": 48
+      },
+      "frozen_steps": 110,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9072093879949097,
+      "mean_action_rms_difference": 0.19106435687189965,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.09956481125672947,
+        0.09702419066352713,
+        0.14601164940285669,
+        0.16382503324492537,
+        0.2267998879631302,
+        0.1140548830640214,
+        0.09434873611828515
+      ],
+      "shared_steps": 107,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_008",
+      "first_sustained_divergence": {
+        "0.05": 2,
+        "0.1": 44,
+        "0.2": 68
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 2.01455243639206,
+      "mean_action_rms_difference": 0.5417846117328837,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.4148777932046719,
+        0.29989229539058665,
+        0.415695914686805,
+        0.24260544268059925,
+        0.4614304283557529,
+        0.28411799579927455,
+        0.7391734651856399
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 115,
+      "candidate_success": true,
+      "episode_id": "development_009",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 44,
+        "0.2": 53
+      },
+      "frozen_steps": 113,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.7986279946923357,
+      "mean_action_rms_difference": 0.12169498833056551,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.0709177297502522,
+        0.11068049960571372,
+        0.08835926610659155,
+        0.1176488609888882,
+        0.09225426463257852,
+        0.060988367619467805,
+        0.06972880611909701
+      ],
+      "shared_steps": 113,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 23
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 309,
+      "candidate_success": true,
+      "episode_id": "development_010",
+      "first_sustained_divergence": {
+        "0.05": 18,
+        "0.1": 65,
+        "0.2": 73
+      },
+      "frozen_steps": 162,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.4201143443356037,
+      "mean_action_rms_difference": 0.5097129036867637,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.5218670138941622,
+        0.35288992386140744,
+        0.6213200574025755,
+        0.289131616528898,
+        0.5187770739297299,
+        0.11103998995191841,
+        0.26075235281528997
+      ],
+      "shared_steps": 162,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 33
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_011",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 0,
+        "0.2": 85
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.9886839278678863,
+      "mean_action_rms_difference": 0.719763115605721,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.6555406071371094,
+        0.41021607848774555,
+        0.5543741518843052,
+        0.62724567700892,
+        0.6320709472558906,
+        0.1671387973242143,
+        0.9781317102894751
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 112,
+      "candidate_success": true,
+      "episode_id": "development_012",
+      "first_sustained_divergence": {
+        "0.05": 1,
+        "0.1": 38,
+        "0.2": 38
+      },
+      "frozen_steps": 106,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8502131817599748,
+      "mean_action_rms_difference": 0.2750259320328345,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.2839824524382709,
+        0.22444036479232307,
+        0.2688101690471662,
+        0.2639615973604857,
+        0.2395762360769777,
+        0.13350587928661722,
+        0.05832106442518227
+      ],
+      "shared_steps": 106,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 185,
+      "candidate_success": true,
+      "episode_id": "development_013",
+      "first_sustained_divergence": {
+        "0.05": 52,
+        "0.1": 93,
+        "0.2": 94
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.4168331299457169,
+      "mean_action_rms_difference": 0.27247710819071974,
+      "noise_seed": 8107001,
+      "outcome_group": "candidate_only",
+      "per_dimension_mean_absolute_difference": [
+        0.21225673842405166,
+        0.28171483616707504,
+        0.23833211200567814,
+        0.2501771002754627,
+        0.22539928268972623,
+        0.15278706896294253,
+        0.09937521317710464
+      ],
+      "shared_steps": 185,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 37
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_014",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 48,
+        "0.2": 117
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.8286951865477035,
+      "mean_action_rms_difference": 0.768474180025308,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.5908681083181595,
+        0.33990655716291907,
+        0.7078106651078115,
+        0.44826110547580195,
+        0.60617840855113,
+        0.2637630323879776,
+        1.2680645741874477
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_015",
+      "first_sustained_divergence": {
+        "0.05": 49,
+        "0.1": 53,
+        "0.2": 169
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 2.5912978848823753,
+      "mean_action_rms_difference": 0.5468573223452754,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.45306894426685274,
+        0.30963008531036273,
+        0.5692595147275323,
+        0.4972078210285658,
+        0.5877510177945898,
+        0.3588908634733102,
+        0.18949410549401716
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 146,
+      "candidate_success": true,
+      "episode_id": "development_016",
+      "first_sustained_divergence": {
+        "0.05": 9,
+        "0.1": 39,
+        "0.2": 53
+      },
+      "frozen_steps": 130,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.6340243541018264,
+      "mean_action_rms_difference": 0.5385815217977462,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.48366878811158887,
+        0.21237281402562075,
+        0.6021422217281547,
+        0.4216353837680651,
+        0.5818713460444432,
+        0.4711324876122685,
+        0.14674090235311277
+      ],
+      "shared_steps": 130,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 26
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 132,
+      "candidate_success": true,
+      "episode_id": "development_017",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 43,
+        "0.2": 62
+      },
+      "frozen_steps": 127,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9901527977732546,
+      "mean_action_rms_difference": 0.2523771130660659,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.19725921040709976,
+        0.17758034875199838,
+        0.24867789052237183,
+        0.2534151516980899,
+        0.17625024640158612,
+        0.08812018672712611,
+        0.14586421427358115
+      ],
+      "shared_steps": 127,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 26
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 145,
+      "candidate_success": true,
+      "episode_id": "development_018",
+      "first_sustained_divergence": {
+        "0.05": 4,
+        "0.1": 32,
+        "0.2": 118
+      },
+      "frozen_steps": 173,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9693280909556911,
+      "mean_action_rms_difference": 0.1509513221828209,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.14239924977623286,
+        0.09488513833883584,
+        0.1156563761004143,
+        0.14678324232442364,
+        0.1130262206734569,
+        0.07485543772782505,
+        0.09916520880585376
+      ],
+      "shared_steps": 145,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 29
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 166,
+      "candidate_success": true,
+      "episode_id": "development_019",
+      "first_sustained_divergence": {
+        "0.05": 4,
+        "0.1": 23,
+        "0.2": 56
+      },
+      "frozen_steps": 160,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0710157401022722,
+      "mean_action_rms_difference": 0.2772303291637454,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1965510061424231,
+        0.1618695889704703,
+        0.2169379018576126,
+        0.42129624553599176,
+        0.26191614704373595,
+        0.08739605053752882,
+        0.10150783090103332
+      ],
+      "shared_steps": 160,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 32
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_020",
+      "first_sustained_divergence": {
+        "0.05": 10,
+        "0.1": 141,
+        "0.2": 190
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.0123898542448668,
+      "mean_action_rms_difference": 0.17156396890788975,
+      "noise_seed": 8107001,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.07727330394298776,
+        0.05635305780703155,
+        0.12460351403650576,
+        0.10313554877953987,
+        0.1119467177289421,
+        0.03142643988820861,
+        0.2267260989651239
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 153,
+      "candidate_success": true,
+      "episode_id": "development_021",
+      "first_sustained_divergence": {
+        "0.05": 53,
+        "0.1": 53,
+        "0.2": 53
+      },
+      "frozen_steps": 149,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8050342961076022,
+      "mean_action_rms_difference": 0.1193429287705734,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.08374466294978411,
+        0.09125939679506256,
+        0.09089386557006128,
+        0.1292988424108948,
+        0.06765517394104474,
+        0.05034777075660175,
+        0.06436075625341625
+      ],
+      "shared_steps": 149,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 30
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 133,
+      "candidate_success": true,
+      "episode_id": "development_022",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 17,
+        "0.2": 53
+      },
+      "frozen_steps": 130,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0241820586656523,
+      "mean_action_rms_difference": 0.23348976941682037,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.14642445869917803,
+        0.20803847823137617,
+        0.1706417039292464,
+        0.25888102404089125,
+        0.26833883927602176,
+        0.09136462614443162,
+        0.04634632334041436
+      ],
+      "shared_steps": 130,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 26
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 133,
+      "candidate_success": true,
+      "episode_id": "development_023",
+      "first_sustained_divergence": {
+        "0.05": 6,
+        "0.1": 108,
+        "0.2": 110
+      },
+      "frozen_steps": 133,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.4022475295277666,
+      "mean_action_rms_difference": 0.08504294733641704,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.04694240398856741,
+        0.06574648916132839,
+        0.09355329074452323,
+        0.11235407933041958,
+        0.08224399347822553,
+        0.041585695703550724,
+        0.0018022950091502842
+      ],
+      "shared_steps": 133,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 27
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 191,
+      "candidate_success": true,
+      "episode_id": "development_024",
+      "first_sustained_divergence": {
+        "0.05": 2,
+        "0.1": 2,
+        "0.2": 4
+      },
+      "frozen_steps": 191,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.6581264129232174,
+      "mean_action_rms_difference": 0.4140927991283397,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.3931065227007381,
+        0.2286029310386602,
+        0.4031918399977291,
+        0.5021539435999088,
+        0.3908494509754766,
+        0.15304292498828032,
+        0.09550371563926945
+      ],
+      "shared_steps": 191,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 39
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 136,
+      "candidate_success": true,
+      "episode_id": "development_025",
+      "first_sustained_divergence": {
+        "0.05": 8,
+        "0.1": 48,
+        "0.2": 54
+      },
+      "frozen_steps": 129,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8974887858932994,
+      "mean_action_rms_difference": 0.18626800848105127,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.11144551174761162,
+        0.13486241669792193,
+        0.14756179942502567,
+        0.2302576613018291,
+        0.17499261000708807,
+        0.0575894182421098,
+        0.07961176789604275
+      ],
+      "shared_steps": 129,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 26
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 153,
+      "candidate_success": true,
+      "episode_id": "development_026",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 23,
+        "0.2": 59
+      },
+      "frozen_steps": 192,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.6628911165685198,
+      "mean_action_rms_difference": 0.3071578762734329,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.24141160548585938,
+        0.2507323213598026,
+        0.32759813065085686,
+        0.296003856036362,
+        0.22368665616891853,
+        0.2105158901786087,
+        0.12129266636853554
+      ],
+      "shared_steps": 153,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 31
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 137,
+      "candidate_success": true,
+      "episode_id": "development_027",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 8,
+        "0.2": 68
+      },
+      "frozen_steps": 142,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8887220544539962,
+      "mean_action_rms_difference": 0.1672260727196101,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1239779182758459,
+        0.1475695407931853,
+        0.18752053647095054,
+        0.1644310954236623,
+        0.1297856660128191,
+        0.09848771424386342,
+        0.03182024445059699
+      ],
+      "shared_steps": 137,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 28
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 110,
+      "candidate_success": true,
+      "episode_id": "development_028",
+      "first_sustained_divergence": {
+        "0.05": 43,
+        "0.1": 46,
+        "0.2": 46
+      },
+      "frozen_steps": 107,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8636945084777985,
+      "mean_action_rms_difference": 0.16478829901381153,
+      "noise_seed": 8107001,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.12736199500480289,
+        0.0961609601734265,
+        0.19872838407020396,
+        0.14237886287392593,
+        0.1109057801922899,
+        0.060746459657341656,
+        0.08953256143034619
+      ],
+      "shared_steps": 107,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 203,
+      "candidate_success": true,
+      "episode_id": "development_029",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 3,
+        "0.2": 8
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.7537843195378515,
+      "mean_action_rms_difference": 0.73026559762347,
+      "noise_seed": 8107001,
+      "outcome_group": "candidate_only",
+      "per_dimension_mean_absolute_difference": [
+        0.6752218892828646,
+        0.4262266964193966,
+        0.6964878149474073,
+        0.7867450733811208,
+        0.6148625435535997,
+        0.14347743814774316,
+        0.5191926862915737
+      ],
+      "shared_steps": 203,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 41
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 119,
+      "candidate_success": true,
+      "episode_id": "development_000",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 68,
+        "0.2": 83
+      },
+      "frozen_steps": 118,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.7696032763168773,
+      "mean_action_rms_difference": 0.12266773733458772,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.06982035394990585,
+        0.054807523396229005,
+        0.10467021288138406,
+        0.18215845687167886,
+        0.0757297611868085,
+        0.0260805488964251,
+        0.05151834411223545
+      ],
+      "shared_steps": 118,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 24
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 151,
+      "candidate_success": true,
+      "episode_id": "development_001",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 53,
+        "0.2": 55
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.4937570542997796,
+      "mean_action_rms_difference": 0.5125198356757147,
+      "noise_seed": 8107002,
+      "outcome_group": "candidate_only",
+      "per_dimension_mean_absolute_difference": [
+        0.5561236442134778,
+        0.23254403556648276,
+        0.5445146614170561,
+        0.3467505775076445,
+        0.7255217412141501,
+        0.15042494842512563,
+        0.1746120579585731
+      ],
+      "shared_steps": 151,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 31
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_002",
+      "first_sustained_divergence": {
+        "0.05": 2,
+        "0.1": 4,
+        "0.2": 242
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 2.1203434172740625,
+      "mean_action_rms_difference": 0.3589037662782251,
+      "noise_seed": 8107002,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.46083890519803267,
+        0.22866711449308622,
+        0.4010186380858658,
+        0.3152677747078844,
+        0.27724803390194297,
+        0.12314989622247591,
+        0.09673222993622474
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 107,
+      "candidate_success": true,
+      "episode_id": "development_003",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 48,
+        "0.2": 53
+      },
+      "frozen_steps": 107,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.7119040250759869,
+      "mean_action_rms_difference": 0.1524359443142839,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.10227632108242733,
+        0.09573229292352502,
+        0.08850209604178141,
+        0.1917386181398673,
+        0.19044813619165687,
+        0.091044958450353,
+        0.01865404449658736
+      ],
+      "shared_steps": 107,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_004",
+      "first_sustained_divergence": {
+        "0.05": 4,
+        "0.1": 104,
+        "0.2": 136
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.016262466681468,
+      "mean_action_rms_difference": 0.11179202156477629,
+      "noise_seed": 8107002,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.10378497068206548,
+        0.05375185282580208,
+        0.08566309939376299,
+        0.11941883293561409,
+        0.08506651152047617,
+        0.04576356046556624,
+        0.0616417728970682
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_005",
+      "first_sustained_divergence": {
+        "0.05": 4,
+        "0.1": 78,
+        "0.2": 103
+      },
+      "frozen_steps": 231,
+      "frozen_success": true,
+      "max_action_rms_difference": 2.53100996848746,
+      "mean_action_rms_difference": 0.4725103418946253,
+      "noise_seed": 8107002,
+      "outcome_group": "frozen_only",
+      "per_dimension_mean_absolute_difference": [
+        0.31515677434099165,
+        0.16166345118979347,
+        0.48632407824216967,
+        0.5648465442597992,
+        0.43216861012072977,
+        0.2454567895862629,
+        0.20959860796923663
+      ],
+      "shared_steps": 231,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 47
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 111,
+      "candidate_success": true,
+      "episode_id": "development_006",
+      "first_sustained_divergence": {
+        "0.05": 42,
+        "0.1": 42,
+        "0.2": 49
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.358591755833478,
+      "mean_action_rms_difference": 0.28302177869746015,
+      "noise_seed": 8107002,
+      "outcome_group": "candidate_only",
+      "per_dimension_mean_absolute_difference": [
+        0.24834708866579241,
+        0.1668577328551813,
+        0.21562357697472184,
+        0.2739084801103191,
+        0.2978738681990433,
+        0.1713213534970006,
+        0.1812621781874064
+      ],
+      "shared_steps": 111,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 23
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 110,
+      "candidate_success": true,
+      "episode_id": "development_007",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 63,
+        "0.2": 68
+      },
+      "frozen_steps": 109,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8810871321400059,
+      "mean_action_rms_difference": 0.13569319607202693,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1025643222887985,
+        0.08429740953473294,
+        0.09377266813429617,
+        0.18756410112319238,
+        0.1384877269584587,
+        0.06756378251953365,
+        0.02231074820916081
+      ],
+      "shared_steps": 109,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 394,
+      "candidate_success": true,
+      "episode_id": "development_008",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 43,
+        "0.2": 43
+      },
+      "frozen_steps": 145,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.7231204472411745,
+      "mean_action_rms_difference": 0.6147029756459316,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.6592194464248535,
+        0.27352823285513755,
+        0.5396569061594255,
+        0.356743710820356,
+        0.39908744305787897,
+        0.2968236035761731,
+        0.837249931679555
+      ],
+      "shared_steps": 145,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 29
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 120,
+      "candidate_success": true,
+      "episode_id": "development_009",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 63,
+        "0.2": 68
+      },
+      "frozen_steps": 128,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.802127315463991,
+      "mean_action_rms_difference": 0.4233440392268264,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.26811325540115466,
+        0.21842012301260386,
+        0.1516386671304715,
+        0.35567960188087605,
+        0.3347684746678376,
+        0.6712507827227653,
+        0.11756961911348911
+      ],
+      "shared_steps": 120,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 24
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 140,
+      "candidate_success": true,
+      "episode_id": "development_010",
+      "first_sustained_divergence": {
+        "0.05": 8,
+        "0.1": 42,
+        "0.2": 74
+      },
+      "frozen_steps": 143,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0987406301692615,
+      "mean_action_rms_difference": 0.23824411653860525,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1557405257439244,
+        0.204372153918819,
+        0.2715845675043641,
+        0.18770006446914672,
+        0.22225275678232853,
+        0.08666722306575825,
+        0.08768604842288746
+      ],
+      "shared_steps": 140,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 28
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_011",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 0,
+        "0.2": 65
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 2.2906398634702834,
+      "mean_action_rms_difference": 0.7765204296660301,
+      "noise_seed": 8107002,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.5853804077893509,
+        0.49629102150589655,
+        0.570116661290125,
+        0.5711029515621298,
+        0.5331901999153373,
+        0.46059334879272357,
+        1.0781538333881353
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 117,
+      "candidate_success": true,
+      "episode_id": "development_012",
+      "first_sustained_divergence": {
+        "0.05": 1,
+        "0.1": 47,
+        "0.2": 48
+      },
+      "frozen_steps": 107,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0596511986775794,
+      "mean_action_rms_difference": 0.1872879718565558,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.14338272249061682,
+        0.09487400107776664,
+        0.19753560758252342,
+        0.19154816516602854,
+        0.1668224720085214,
+        0.07993643215199632,
+        0.12083509074394856
+      ],
+      "shared_steps": 107,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 22
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 163,
+      "candidate_success": true,
+      "episode_id": "development_013",
+      "first_sustained_divergence": {
+        "0.05": 1,
+        "0.1": 92,
+        "0.2": 98
+      },
+      "frozen_steps": 176,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.587332800567624,
+      "mean_action_rms_difference": 0.21572561071283347,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1605412703825943,
+        0.15256576269297298,
+        0.14481280909575495,
+        0.25700966816753484,
+        0.1645945992631745,
+        0.13914778523959032,
+        0.10573366697310715
+      ],
+      "shared_steps": 163,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 33
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_014",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 82,
+        "0.2": 115
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 1.7646369755824658,
+      "mean_action_rms_difference": 0.6292474996868276,
+      "noise_seed": 8107002,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.5175796370498847,
+        0.2260400883374153,
+        0.4297397669007274,
+        0.5635815812026268,
+        0.3952307710705709,
+        0.14977137830981227,
+        1.0112849030628572
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 183,
+      "candidate_success": true,
+      "episode_id": "development_015",
+      "first_sustained_divergence": {
+        "0.05": 54,
+        "0.1": 80,
+        "0.2": 94
+      },
+      "frozen_steps": 175,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8074898161710763,
+      "mean_action_rms_difference": 0.12062000174945568,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.0879895535599376,
+        0.10752554698230686,
+        0.13508047414777188,
+        0.12773098587388768,
+        0.0777507484632568,
+        0.040670495122993484,
+        0.03664147545680227
+      ],
+      "shared_steps": 175,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 35
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 149,
+      "candidate_success": true,
+      "episode_id": "development_016",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 43,
+        "0.2": 66
+      },
+      "frozen_steps": 135,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.315838120012294,
+      "mean_action_rms_difference": 0.3627552604428367,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.2730847433192047,
+        0.286344541465759,
+        0.3990790754444901,
+        0.45027235870360394,
+        0.2656450465653442,
+        0.18790940618164423,
+        0.07593794420806972
+      ],
+      "shared_steps": 135,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 27
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 139,
+      "candidate_success": true,
+      "episode_id": "development_017",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 44,
+        "0.2": 61
+      },
+      "frozen_steps": 135,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0852425759936177,
+      "mean_action_rms_difference": 0.21559094331510478,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.16757063885767584,
+        0.11731392732984768,
+        0.22204435420801352,
+        0.20669986687352834,
+        0.18434214023515386,
+        0.06268863319326597,
+        0.16302082865129466
+      ],
+      "shared_steps": 135,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 27
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 136,
+      "candidate_success": true,
+      "episode_id": "development_018",
+      "first_sustained_divergence": {
+        "0.05": 8,
+        "0.1": 63,
+        "0.2": 63
+      },
+      "frozen_steps": 137,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.9936842748294128,
+      "mean_action_rms_difference": 0.19629128244008298,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.17364256470446895,
+        0.1200460604124272,
+        0.1176278039664081,
+        0.24839553547776583,
+        0.2063524753789261,
+        0.07535171375010372,
+        0.06029377211699504
+      ],
+      "shared_steps": 136,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 28
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 165,
+      "candidate_success": true,
+      "episode_id": "development_019",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 8,
+        "0.2": 73
+      },
+      "frozen_steps": 193,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.0791352179069353,
+      "mean_action_rms_difference": 0.2102429329297721,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.16518278282435256,
+        0.11459327443920982,
+        0.18946271350910046,
+        0.2889263694196462,
+        0.16492219751730808,
+        0.05257019442226032,
+        0.08813196637175347
+      ],
+      "shared_steps": 165,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 33
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 135,
+      "candidate_success": true,
+      "episode_id": "development_020",
+      "first_sustained_divergence": {
+        "0.05": 7,
+        "0.1": 68,
+        "0.2": 68
+      },
+      "frozen_steps": 134,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.761520190725318,
+      "mean_action_rms_difference": 0.0880368836432329,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.051063941332001955,
+        0.05430775865405346,
+        0.06686001675672731,
+        0.0954037601064932,
+        0.05758679871091259,
+        0.03256526401621192,
+        0.0586528250720203
+      ],
+      "shared_steps": 134,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 27
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 157,
+      "candidate_success": true,
+      "episode_id": "development_021",
+      "first_sustained_divergence": {
+        "0.05": 3,
+        "0.1": 83,
+        "0.2": 92
+      },
+      "frozen_steps": 146,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.810670275241581,
+      "mean_action_rms_difference": 0.10500066246564786,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.06750670459157343,
+        0.0678714130457092,
+        0.08546089913091362,
+        0.11036635392833713,
+        0.0760318928549302,
+        0.06641815544065752,
+        0.051741303481167414
+      ],
+      "shared_steps": 146,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 30
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 152,
+      "candidate_success": true,
+      "episode_id": "development_022",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 12,
+        "0.2": 73
+      },
+      "frozen_steps": 129,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8272408540647624,
+      "mean_action_rms_difference": 0.1907115451072739,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1246839064833787,
+        0.15997847761331052,
+        0.1144123317862919,
+        0.1308285321784122,
+        0.1836843678068335,
+        0.1030350246347644,
+        0.11965546949691427
+      ],
+      "shared_steps": 129,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 26
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 138,
+      "candidate_success": true,
+      "episode_id": "development_023",
+      "first_sustained_divergence": {
+        "0.05": 7,
+        "0.1": 24,
+        "0.2": 113
+      },
+      "frozen_steps": 134,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.6647176430838345,
+      "mean_action_rms_difference": 0.13435403800076784,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.09066855432357696,
+        0.08474156957666151,
+        0.07584627395226018,
+        0.16793746499001272,
+        0.17446957365200894,
+        0.04476174117283591,
+        0.016322422269249577
+      ],
+      "shared_steps": 134,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 27
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_024",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 2,
+        "0.2": 23
+      },
+      "frozen_steps": 184,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.964743111224002,
+      "mean_action_rms_difference": 0.5591279270148931,
+      "noise_seed": 8107002,
+      "outcome_group": "frozen_only",
+      "per_dimension_mean_absolute_difference": [
+        0.3801507206413453,
+        0.4720881856121184,
+        0.4735181076784812,
+        0.49701460398461167,
+        0.6715233494056443,
+        0.284941531275931,
+        0.24650027889846648
+      ],
+      "shared_steps": 184,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 37
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 128,
+      "candidate_success": true,
+      "episode_id": "development_025",
+      "first_sustained_divergence": {
+        "0.05": 18,
+        "0.1": 57,
+        "0.2": 89
+      },
+      "frozen_steps": 116,
+      "frozen_success": true,
+      "max_action_rms_difference": 1.70100886199271,
+      "mean_action_rms_difference": 0.21478613728568405,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.11132605063401323,
+        0.09692165335989983,
+        0.19991356103471886,
+        0.32255426138526605,
+        0.151130569919201,
+        0.05503530226451944,
+        0.16231574304104618
+      ],
+      "shared_steps": 116,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 24
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 187,
+      "candidate_success": true,
+      "episode_id": "development_026",
+      "first_sustained_divergence": {
+        "0.05": 2,
+        "0.1": 23,
+        "0.2": 53
+      },
+      "frozen_steps": 183,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.7676106994230906,
+      "mean_action_rms_difference": 0.22239898336618927,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.13992648942640604,
+        0.1486491402753319,
+        0.2039411124855953,
+        0.3048658431394767,
+        0.19406925628391475,
+        0.08525099840898004,
+        0.013455598837855747
+      ],
+      "shared_steps": 183,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 37
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 139,
+      "candidate_success": true,
+      "episode_id": "development_027",
+      "first_sustained_divergence": {
+        "0.05": 6,
+        "0.1": 8,
+        "0.2": 73
+      },
+      "frozen_steps": 252,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.8484779579800312,
+      "mean_action_rms_difference": 0.22451123095195247,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1559525144436086,
+        0.1616428113777327,
+        0.20453626822314172,
+        0.19459102502859751,
+        0.14280245092404129,
+        0.12233166505997105,
+        0.1597025535106182
+      ],
+      "shared_steps": 139,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 28
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 147,
+      "candidate_success": true,
+      "episode_id": "development_028",
+      "first_sustained_divergence": {
+        "0.05": 13,
+        "0.1": 53,
+        "0.2": 53
+      },
+      "frozen_steps": 145,
+      "frozen_success": true,
+      "max_action_rms_difference": 0.7837460202707689,
+      "mean_action_rms_difference": 0.21566326039743058,
+      "noise_seed": 8107002,
+      "outcome_group": "both_success",
+      "per_dimension_mean_absolute_difference": [
+        0.1741499735157664,
+        0.13453074534226614,
+        0.21678300301732834,
+        0.26226148227554363,
+        0.2029117546259995,
+        0.07931155244930818,
+        0.03003518304369471
+      ],
+      "shared_steps": 145,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 29
+    },
+    {
+      "candidate": "D_s7_w5",
+      "candidate_steps": 400,
+      "candidate_success": false,
+      "episode_id": "development_029",
+      "first_sustained_divergence": {
+        "0.05": 0,
+        "0.1": 7,
+        "0.2": 8
+      },
+      "frozen_steps": 400,
+      "frozen_success": false,
+      "max_action_rms_difference": 0.7073676081317302,
+      "mean_action_rms_difference": 0.12000679263302157,
+      "noise_seed": 8107002,
+      "outcome_group": "both_fail",
+      "per_dimension_mean_absolute_difference": [
+        0.06928369936787601,
+        0.10203482468665172,
+        0.11482328078887727,
+        0.18197216883690065,
+        0.11503221914573913,
+        0.04218297498259599,
+        0.0023352314533395557
+      ],
+      "shared_steps": 400,
+      "stage": "pending_saved_state_reconstruction",
+      "verified_shared_noise_replans": 80
+    }
+  ],
+  "run_id": "rss-mechanism-20261025-v1",
+  "scope": "Saved development only; no confirmation or TEST inputs",
+  "status": "development_divergence_complete_stages_pending"
+}
