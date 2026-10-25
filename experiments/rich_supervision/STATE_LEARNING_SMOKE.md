@@ -148,3 +148,9 @@ function. After separate approval: commit/push the exact allowance, submit once,
 verify the durable call started, read back exact results, stop only its app,
 mark the one-run allowance consumed, and publish both loss curves locally.
 No author-submission or larger study is covered by this proposal.
+
+
+Execution approval2026-10-25: after the concrete25-cent proposal, the user said
+“do it”. The separate one-run approval is recorded in STATE_LEARNING_APPROVAL.json.
+Exactly the bounded CPU check above is authorized; no retry or automatic follow-up.
+Earlier pending notes describe the pre-approval stage.

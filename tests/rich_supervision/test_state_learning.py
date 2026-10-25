@@ -68,7 +68,7 @@ def test_paid_learning_requires_fresh_exact_scope_and_rejects_consumed_preflight
     import json
     from pathlib import Path
     root=Path(__file__).resolve().parents[2]/'experiments/rich_supervision'
-    pending=json.loads((root/'STATE_LEARNING_APPROVAL.json').read_text())
+    pending=dict(json.loads((root/'STATE_LEARNING_APPROVAL.json').read_text()),status='pending_explicit_budget',user_explicitly_approved=False)
     with pytest.raises(ValueError):validate_compute_approval(pending)
     consumed=json.loads((root/'STATE_INFORMATION_PREFLIGHT_APPROVAL.json').read_text())
     with pytest.raises(ValueError):validate_compute_approval(consumed)
