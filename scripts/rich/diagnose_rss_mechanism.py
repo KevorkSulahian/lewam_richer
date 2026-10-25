@@ -2,8 +2,10 @@
 from pathlib import Path
 import argparse
 import json
+import os
 import sys
 import time
+os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 import numpy as np
@@ -348,11 +350,91 @@ def reconstruct_stages(storage, output, commit):
             runtime.close()
 
 
+def native_preflight(storage, output, commit):
+    import gc
+    import h5py
+    import torch
+    from lewam.train.utils import _IMG_MEAN, _IMG_STD
+    from lewam.rich_supervision.reproducibility import state_hash
+    from lewam.rich_supervision.rss_training import RSSExperiment, freeze_running_statistics
+    from lewam.rich_supervision.square_runtime import SquareRuntime
+    assert os.environ.get("CUBLAS_WORKSPACE_CONFIG") == ":4096:8"
+    experiment = RSSExperiment(storage, "B", 7, 0)
+    model = experiment.e.model
+    initial = state_hash(model.state_dict())
+    records = json.loads((experiment.root / "collection-v1/records.json").read_text())
+    eligible = [r for r in records if r["reset_success"] and r["progress_success"] and r["restoration_verified"]]
+    assert_train_records(eligible)
+    row = eligible[0]
+    key = row["takeover_id"]
+    inventory = {r["takeover_id"]: r for r in json.loads((experiment.prepared / "progress_inventory.json").read_text())}
+    path = experiment.root / "collection-v1" / (key + "_progress.npz")
+    with np.load(path) as trace:
+        start = int(inventory[key]["eligible_starts"][0])
+        pixels = np.asarray(trace["pixels"][start-1:start+1, 11:213, 11:213])
+        images = torch.from_numpy(pixels[None]).cuda().float().reshape(-1, 3, 202, 202)
+        model.eval()
+        with torch.no_grad():
+            visual = model.encode((images / 255 - _IMG_MEAN.cuda()) / _IMG_STD.cuda()).reshape(1, 2, -1)
+            noise = torch.randn(1, 10, 7, generator=torch.Generator().manual_seed(20261026)).cuda()
+            padding = torch.zeros(1, 2, dtype=torch.bool, device="cuda")
+            prediction = model.predict_actions(visual, padding, action_noise=noise)
+            assert torch.isfinite(prediction).all()
+    base_loader, extra_loader, _ = experiment.loaders(0)
+    base, extra = next(iter(zip(base_loader, extra_loader)))
+    batch = tuple(torch.cat([x, y], dim=0).cuda() for x, y in zip(base, extra))
+    count = len(base[0]); total = len(batch[0])
+    model.train(); freeze_running_statistics(model)
+    pixels = batch[0].float().reshape(-1, 3, 202, 202)
+    visual = model.encode((pixels / 255 - _IMG_MEAN.cuda()) / _IMG_STD.cuda()).reshape(total, 2, -1)
+    generator = torch.Generator().manual_seed(20261026)
+    tau = (torch.rand(total, generator=generator) ** (1. / model.flow_alpha_act)).cuda()
+    noise = torch.randn(total, 10, 7, generator=generator).cuda()
+    noisy = torch.lerp(noise, batch[2].float(), tau[:, None, None])
+    clean = torch.zeros(total, model.n_clean_actions, 7, device="cuda")
+    states = torch.zeros(total, model.n_state_tokens, model.z_dim, device="cuda")
+    prediction, _ = model.forward_mot(visual, batch[1], clean, noisy, states, tau, torch.ones(total, device="cuda"))
+    per = ((prediction - (batch[2].float() - noise)).square().mean(-1) * batch[3]).sum(-1) / batch[3].sum(-1).clamp_min(1)
+    parameters = list(model.parameters())
+    ordinary = torch.autograd.grad(per[:count].mean(), parameters, retain_graph=True, allow_unused=True)
+    corrective = torch.autograd.grad(per[count:].mean(), parameters, retain_graph=False, allow_unused=True)
+    assert any(g is not None and torch.isfinite(g).all() and g.abs().sum() > 0 for g in ordinary)
+    assert any(g is not None and torch.isfinite(g).all() and g.abs().sum() > 0 for g in corrective)
+    assert state_hash(model.state_dict()) == initial
+    root = output_root(storage)
+    directory = root / "fresh-evaluation-v2" / f"development_frozen_p0_n{DEVELOPMENT_NOISE[0]}"
+    outcome = json.loads((directory / "outcome.json").read_text())
+    episode = outcome["records"][0]["episode_id"]
+    with h5py.File(storage / "datasets/square/ph/demo_v15.hdf5", "r") as raw:
+        runtime = SquareRuntime(json.loads(raw["data"].attrs["env_args"]))
+        try:
+            group = raw["data"][episode]
+            runtime.reset(group.attrs["model_file"], group["states"][0])
+            with np.load(directory / (episode + ".npz")) as trace:
+                runtime.restore(trace["states"][0])
+            measured = scene(runtime.env.env)
+            assert set(measured) >= {"grasp", "success", "eef", "nut", "peg"}
+        finally:
+            runtime.close()
+    receipt = dict(status="passed", created_at=utc_now(), source_state_sha256=initial,
+        final_state_sha256=state_hash(model.state_dict()), corrective_case=key,
+        visual_encode=True, fixed_noise_prediction=True, matched_forward_backward=True,
+        finite_nonzero_ordinary_and_corrective_gradients=True, saved_state_restoration=True,
+        deterministic_cuda=os.environ["CUBLAS_WORKSPACE_CONFIG"], optimizer_updates=0,
+        simulator_actions=0, new_rollouts=0)
+    atomic_json(output / "preflight.json", receipt)
+    commit()
+    del experiment, model, base_loader, extra_loader, base, extra, batch, visual, prediction, ordinary, corrective
+    gc.collect(); torch.cuda.empty_cache()
+    return receipt
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--storage", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--commit", action="store_true")
+    parser.add_argument("--preflight", action="store_true")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     tick = time.monotonic()
@@ -362,15 +444,18 @@ def main():
             volume.commit()
     atomic_json(args.output / "started.json", dict(run_id=RUN_ID, created_at=utc_now(),
         script_sha256=file_sha256(__file__), gradient_batches=GRADIENT_BATCHES,
+        native_preflight=args.preflight, cublas_workspace_config=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
         ridge_alphas=RIDGE_ALPHAS, policy_optimizer_updates=0, simulator_actions=0, new_rollouts=0))
     commit()
+    if args.preflight:
+        native_preflight(args.storage, args.output, commit)
     readout = extract_and_gradients(args.storage, args.output, commit)
     reconstruct_stages(args.storage, args.output, commit)
     summary = dict(status="complete_mechanism_diagnostic", run_id=RUN_ID, created_at=utc_now(),
         seconds=time.monotonic()-tick, source_sha256=SOURCE_SHA, config_sha256=CONFIG_SHA,
-        corrective_cases=131, source_episodes=93, gradient_batches=GRADIENT_BATCHES,
+        native_preflight=args.preflight, corrective_cases=131, source_episodes=93, gradient_batches=GRADIENT_BATCHES,
         gate=readout["gate"], policy_optimizer_updates=0, simulator_actions=0, new_rollouts=0,
-        confirmation_or_test_used=False, pilot_authorized=bool(readout["gate"]["passed"]),
+        confirmation_or_test_used=False, readout_gate_passed=bool(readout["gate"]["passed"]), pilot_authorized=False,
         automatic_next_stage=False, artifacts={path.name: file_sha256(path) for path in args.output.iterdir() if path.is_file()})
     atomic_json(args.output / "summary.json", summary)
     commit()
