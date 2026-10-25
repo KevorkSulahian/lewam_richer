@@ -1,8 +1,9 @@
 # RSS mechanism audit and gated variant
 
 **Run:** `rss-mechanism-20261025-v1`  
-**Status:** contract frozen; no diagnostic outcomes or paid job yet.  
-**Approval:** [RSS_MECHANISM_APPROVAL.json](RSS_MECHANISM_APPROVAL.json), **$15 total maximum**.
+**Status:** first call terminated before task assignment/model work; one explicitly authorized detached infrastructure resubmission pending.
+
+**Approval:** [RSS_MECHANISM_APPROVAL.json](RSS_MECHANISM_APPROVAL.json), **$15 total maximum**. The separate [infrastructure authorization](RSS_MECHANISM_RETRY_APPROVAL.json) adds no budget and does not relax any diagnostic or pilot gate.
 
 ## Scope and exclusions
 

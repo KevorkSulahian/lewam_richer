@@ -1,0 +1,65 @@
+{
+  "app_id": "ap-y4dneUAiyij2QTrgQzeSVT",
+  "approval": {
+    "approval_quote": "$15 audit + pilot (Recommended)",
+    "approved_at": "2026-10-25T18:41:07Z",
+    "authority": "User selected the $15 audit + pilot option after requesting execution of the full mechanism-audit proposal.",
+    "budget_usd": 15.0,
+    "conditional_pilot": {
+      "automatic_next_stage": false,
+      "automatic_retries": 0,
+      "checkpoint_promotion": false,
+      "maximum_new_development_rollouts": 120,
+      "maximum_new_policy_fits": 1,
+      "new_confirmation_rollouts": 0,
+      "new_test_rollouts": 0,
+      "requires_prospective_gate": true
+    },
+    "conditional_pilot_reservation_usd": 10.0,
+    "diagnostic": {
+      "confirmation_or_test_for_selection": false,
+      "new_policy_updates": 0,
+      "new_rollouts": 0,
+      "readout_probes_allowed": true,
+      "saved_data_only": true,
+      "simulator_actions": 0
+    },
+    "diagnostic_reservation_usd": 5.0,
+    "rlm_changes_allowed": false,
+    "run_id": "rss-mechanism-20261025-v1",
+    "status": "approved",
+    "user_explicitly_approved": true
+  },
+  "call_id": "fc-01M5T6V7EE0AKASE9PGNP63KBP",
+  "created_at": "2026-10-25T18:58:23.293357+00:00",
+  "git_head": "a9491cfde4ef592e6041933a7a2d880512607e6d",
+  "hardware": {
+    "cpu": 8,
+    "execution_seconds": 3600,
+    "gpu": "L40S",
+    "memory_gib": 96,
+    "startup_seconds": 600
+  },
+  "requested_resource_estimate_usd": 3.6116639999999998,
+  "sources": {
+    "experiments/rich_supervision/RSS_MECHANISM_RUN.md": "038ea6e56afbca8878e174b944fcbecb00e6b7e526d8b8af7a3b67bb11c10080",
+    "lewam/rich_supervision/cloud_queue.py": "b3676da83f8f3757f9ca48b6ca96283a73b80c6183a743e642036dbce4b34bc6",
+    "lewam/rich_supervision/datasets.py": "cd7ddd19d7afe6ee0be47d714916d9404564ad2194b2fda3f41de64246225b57",
+    "lewam/rich_supervision/provenance.py": "822e8b71ba87d9397f31e1d3a0e189879542b99e04a7c92c64c265292f5ec5aa",
+    "lewam/rich_supervision/remote_runtime.py": "dc951b4931d0b01959ebf5d918b513fd2c9cb07649a29bf742b6ebfa2fa2e1cf",
+    "lewam/rich_supervision/reproducibility.py": "d81bc1f58de0bad5be6991a8f32d7d6cad4b5f70a3b1734afb58aeb8d18aa78f",
+    "lewam/rich_supervision/rss_fitting.py": "1d903acc6dba1f40123fd80cad3ccfcf96a4c7c8f0fb1b1db506b6eb170cec97",
+    "lewam/rich_supervision/rss_mechanism.py": "4a651589fafc175480e8855a9fa1ff047401e6a74e603a73f98de39c00d5e172",
+    "lewam/rich_supervision/rss_metrics.py": "de36334cd9712403f85e127e4c3f9133f663ff6f374cb16d81458d63ba16e427",
+    "lewam/rich_supervision/rss_study.py": "c65afe25b675e0d053104f7507cdd37cab7df1351fb01495b3ec26c4c1f6c40f",
+    "lewam/rich_supervision/rss_training.py": "cce09ff00ae23162ece82112886113cb19895cfd45876809be5a20fd6a9f59a7",
+    "lewam/rich_supervision/square.py": "c5f014f798cb42d0e7a28927bfa76bd25bc2202720e71242b683f490a887de5f",
+    "lewam/rich_supervision/square_corrections.py": "a514f62c57a624b17893c1e6bf0c4a76c7135577a54a0d59c30454f1a1d105e4",
+    "lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+    "lewam/rich_supervision/square_training.py": "a25032b3666b9479091e1a7546c81eb032769c214ad3edb2731762297fba305b",
+    "lewam/rich_supervision/transforms.py": "024bda56d0b813a72a1bba5b4a372fb7c72c8b7b475876082bc039a85d535e3b",
+    "modal_rss_mechanism.py": "66f7a0a94165054c7990c3e951b8313af3f5a7db9af334f26fe45dce641ead9f",
+    "scripts/rich/analyze_rss_divergence.py": "c229b132b0c7f396db8975c6077f615098d1efd05a635e6cf401948e486093ca",
+    "scripts/rich/diagnose_rss_mechanism.py": "11d5d2bd2c02e85a275fda6eb51693501fc63da36e094edf32c22aae27a79b74"
+  }
+}

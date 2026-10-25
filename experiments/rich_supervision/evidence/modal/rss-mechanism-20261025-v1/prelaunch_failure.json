@@ -1,0 +1,24 @@
+{
+  "status": "terminated_before_modal_task_assignment_no_retry_without_new_authorization",
+  "run_id": "rss-mechanism-20261025-v1",
+  "app_id": "ap-y4dneUAiyij2QTrgQzeSVT",
+  "call_id": "fc-01M5T6V7EE0AKASE9PGNP63KBP",
+  "submitted_git_head": "a9491cfde4ef592e6041933a7a2d880512607e6d",
+  "observed_app_state": "stopped",
+  "observed_tasks": 0,
+  "call_graph": {
+    "function_name": "diagnose",
+    "module_name": "modal_rss_mechanism",
+    "task_id": "",
+    "input_status": "TERMINATED"
+  },
+  "function_result": "Modal RemoteError with an empty remote traceback",
+  "remote_invocation_file_found": false,
+  "remote_diagnostic_artifacts_found": false,
+  "model_forward_or_gradient_work_observed": false,
+  "policy_optimizer_updates": 0,
+  "simulator_actions": 0,
+  "new_rollouts": 0,
+  "resubmission": "Held for explicit user authorization; original contract prohibits retries",
+  "note": "The local entrypoint stopped the ephemeral app immediately after spawn; the exact cause is not established by the available logs."
+}

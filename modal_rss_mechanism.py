@@ -69,9 +69,14 @@ def diagnose(provenance):
 
 
 @app.local_entrypoint()
-def main():
+def main(resume_infrastructure: bool = False):
     approval = json.loads(APPROVAL.read_text())
     validate_approval(approval)
+    if resume_infrastructure:
+        retry = json.loads((ROOT / "experiments/rich_supervision/RSS_MECHANISM_RETRY_APPROVAL.json").read_text())
+        assert retry["status"] == "approved" and retry["user_explicitly_approved"] is True
+        assert retry["original_call_id"] == "fc-01M5T6V7EE0AKASE9PGNP63KBP"
+        assert retry["original_task_id"] == "" and retry["additional_budget_usd"] == 0.
     names = ["modal_rss_mechanism.py", "scripts/rich/diagnose_rss_mechanism.py",
         "scripts/rich/analyze_rss_divergence.py", "lewam/rich_supervision/rss_mechanism.py",
         "lewam/rich_supervision/rss_metrics.py", "lewam/rich_supervision/rss_training.py",
@@ -90,9 +95,11 @@ def main():
         hardware=dict(gpu="L40S", cpu=8, memory_gib=96, execution_seconds=3600, startup_seconds=600))
     provenance["sources"].pop(str(APPROVAL.relative_to(ROOT)))
     ledger = modal.Dict.from_name("lewam-" + RUN_ID, create_if_missing=True)
-    claim = claim_submission(ledger, "diagnostic-v1", lambda: diagnose.spawn(provenance), time.time, 4200)
+    key = "diagnostic-infrastructure-v2" if resume_infrastructure else "diagnostic-v1"
+    claim = claim_submission(ledger, key, lambda: diagnose.spawn(provenance), time.time, 4200)
     evidence = ROOT / "experiments/rich_supervision/evidence/modal" / RUN_ID
-    atomic_json(evidence / "call_diagnostic_v1.json", dict(app_id=app.app_id, call_id=claim["call_id"],
-        created_at=utc_now(), **provenance))
+    receipt = "call_diagnostic_v2.json" if resume_infrastructure else "call_diagnostic_v1.json"
+    atomic_json(evidence / receipt, dict(app_id=app.app_id, call_id=claim["call_id"],
+        created_at=utc_now(), infrastructure_resubmission=resume_infrastructure, **provenance))
     print(json.dumps(dict(app_id=app.app_id, call_id=claim["call_id"], git_head=head,
         requested_resource_estimate_usd=RESOURCE_ESTIMATE)), flush=True)
