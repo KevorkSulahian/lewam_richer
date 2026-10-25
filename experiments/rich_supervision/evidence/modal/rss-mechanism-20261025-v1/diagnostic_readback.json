@@ -1,0 +1,53 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-CWscYyQWHWR6JMTtzjRGnI": "APP_STATE_STOPPED"
+  },
+  "automatic_next_stage": false,
+  "automatic_retry": false,
+  "checked_at": "2026-10-25T19:04:08.175540+00:00",
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "created_at": "2026-10-25T19:03:29.956299+00:00",
+    "error": "AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/diagnose_rss_mechanism.py', '--storage', '/vol/lewam', '--output', '/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025-v1/diagnostic', '--commit'], 'started_at': '2026-10-25T19:03:03.897122+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025-v1/diagnostic.log', 'returncode': 1, 'elapsed_seconds': 24.529632392, 'status': 'failed', 'output_tail': '19:03:10 | INFO  | __init__.py | generated new fontManager\\n19:03:26 | ERROR | richuru.py  | Exception:\\nTraceback (most recent call last):\\n\\n> File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 381, in <module>\\n    main()\\n    \u2514 <function main at 0x2b3503fd7ec0>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 367, in main\\n    readout = extract_and_gradients(args.storage, args.output, commit)\\n              \u2502                     \u2502    \u2502        \u2502    \u2502       \u2514 <function main.<locals>.commit at 0x2b3503fec180>\\n              \u2502                     \u2502    \u2502        \u2502    \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025-v1/diagnostic\\')\\n              \u2502                     \u2502    \u2502        \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025...\\n              \u2502                     \u2502    \u2514 PosixPath(\\'/vol/lewam\\')\\n              \u2502                     \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-20261025...\\n              \u2514 <function extract_and_gradients at 0x2b3503fd7d80>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 192, in extract_and_gradients\\n    visual = model.encode((images / 255 - _IMG_MEAN) / _IMG_STD).reshape(len(starts), 2, -1)\\n             \u2502     \u2502       \u2502              \u2502            \u2502                     \u2514 array([ 80,  92, 104, 116, 128, 140, 152, 164, 176, 188, 200, 213])\\n             \u2502     \u2502       \u2502              \u2502            \u2514 tensor([[[[0.2290]],\\n             \u2502     \u2502       \u2502              \u2502              \\n             \u2502     \u2502       \u2502              \u2502                       [[0.2240]],\\n             \u2502     \u2502       \u2502              \u2502              \\n             \u2502     \u2502       \u2502              \u2502                       [[0.2250]]]])\\n             \u2502     \u2502       \u2502              \u2514 tensor([[[[0.4850]],\\n             \u2502     \u2502       \u2502                \\n             \u2502     \u2502       \u2502                         [[0.4560]],\\n             \u2502     \u2502       \u2502                \\n             \u2502     \u2502       \u2502                         [[0.4060]]]])\\n             \u2502     \u2502       \u2514 tensor([[[[116., 114., 110.,  ...,  57.,  57.,  58.],\\n             \u2502     \u2502                   [ 58.,  58.,  57.,  ...,  68.,  76.,  76.],\\n             \u2502     \u2502                   [ 76., ...\\n             \u2502     \u2514 <function LeWAM.encode at 0x2b369548b600>\\n             \u2514 LeWAM(\\n                 (encoder): ResNetEncoder(\\n                   (trunk): Sequential(\\n                     (0): Conv2d(3, 64, kernel_size=(7, 7), stride=(2, 2), paddi...\\n\\nRuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!\\n'}",
+    "new_rollouts": 0,
+    "policy_optimizer_updates": "Diagnostic contract is zero; inspect preserved progress after any infrastructure failure",
+    "status": "failed_no_retry"
+  },
+  "files": [
+    {
+      "bytes": 3943,
+      "path": "summary.json",
+      "sha256": "cc4f01743d41be49bf8fee6b8be3f449be51aa9e6d428115472b4b82ede9bebf"
+    },
+    {
+      "bytes": 3639,
+      "path": "diagnostic_command.json",
+      "sha256": "fae07e85dd0f3f6c391ae2c167b231973be476551c7ced0bfcd8417c4e6cb8d4"
+    },
+    {
+      "bytes": 2874,
+      "path": "diagnostic.log",
+      "sha256": "40c378a765664b207716d1bfce7ba2c9252c75580749d958a38c210b2e085460"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 367,
+      "path": "diagnostic/started.json",
+      "sha256": "46eda3979b966880b103f2962fe5a7f55de105beca4f1dad95ed5d766604d149"
+    },
+    {
+      "bytes": 3893,
+      "path": "invocation.json",
+      "sha256": "d4681bec95346a18750a066d986c6397116469f9f93bfabb8d9fa09cb0605b3c"
+    }
+  ],
+  "new_cloud_calls": 0,
+  "source_git_head": "d1d72b758b36d42cdc806543d8333a66decb195b",
+  "status": "failed_no_retry",
+  "submitted_call_id": "fc-01M5T73KEC7VFC73GTVEK9RBBH"
+}

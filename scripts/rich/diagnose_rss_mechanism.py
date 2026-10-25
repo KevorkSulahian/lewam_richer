@@ -189,7 +189,7 @@ def extract_and_gradients(storage, output, commit):
                 starts = evenly_spaced_starts(inventory[key]["eligible_starts"], 12)
                 pixels = np.stack([trace["pixels"][start-1:start+1, 11:213, 11:213] for start in starts])
                 images = torch.from_numpy(pixels).cuda().float().reshape(-1, 3, 202, 202)
-                visual = model.encode((images / 255 - _IMG_MEAN) / _IMG_STD).reshape(len(starts), 2, -1)
+                visual = model.encode((images / 255 - _IMG_MEAN.cuda()) / _IMG_STD.cuda()).reshape(len(starts), 2, -1)
                 padding = torch.zeros(len(starts), 2, dtype=torch.bool, device="cuda")
                 generator = torch.Generator(device="cpu").manual_seed(stable_seed(20261025, key, "fixed-offline-flow-v1"))
                 noise = torch.randn(len(starts), 10, 7, generator=generator).cuda()
@@ -262,7 +262,7 @@ def extract_and_gradients(storage, output, commit):
         count = len(base[0]); extra_count = len(extra[0]); total = count + extra_count
         pixels = batch[0].float().reshape(-1, 3, 202, 202)
         model.train(); freeze_running_statistics(model)
-        visual = model.encode((pixels / 255 - _IMG_MEAN) / _IMG_STD).reshape(total, 2, -1)
+        visual = model.encode((pixels / 255 - _IMG_MEAN.cuda()) / _IMG_STD.cuda()).reshape(total, 2, -1)
         generator = torch.Generator(device="cpu").manual_seed(stable_seed(20261025, step, "matched-gradient-flow-v1"))
         tau = (torch.rand(total, generator=generator) ** (1. / model.flow_alpha_act)).cuda()
         noise = torch.randn(total, 10, 7, generator=generator).cuda()
