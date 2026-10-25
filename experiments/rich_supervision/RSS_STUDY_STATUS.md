@@ -1,5 +1,10 @@
 # RSS progress study — complete
 
+**Paid compute is on hold following the user's cost concern.** No additional
+cloud job is authorized by unused study/extension reservations. Further work is
+limited to saved-data local analysis and reporting unless a new concrete spend
+cap/scope is explicitly authorized. Existing storage/evidence is retained.
+
 All20 planned fits,1,500 development rollouts and1,900 locked confirmation rollouts
 are complete. All confirmation recordings and native final outcomes passed
 verification. Desktop/mobile inference-player QA and persistent archive readback
