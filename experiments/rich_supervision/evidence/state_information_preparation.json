@@ -1,0 +1,24 @@
+{
+  "approval_file_created": false,
+  "closed_loop_rollouts": 0,
+  "cloud_jobs_submitted": 0,
+  "combined_local_tests_passed": 29,
+  "created_at": "2026-10-25T10:42:22.018039+00:00",
+  "feature_contract_tests": "14 passed",
+  "feature_dim": 59,
+  "native_torch_tests_executed": false,
+  "optimizer_updates": 0,
+  "pricing_checked_date": "2026-10-25",
+  "pricing_source": "https://modal.com/pricing",
+  "proposed_budget_usd": 0.25,
+  "proposed_cpu_preflight_resource_estimate_usd": 0.21047999999999997,
+  "reason": "Torch/MuJoCo absent locally; new paid CPU check not approved",
+  "sources": {
+    "experiments/rich_supervision/STATE_INFORMATION_TEST_PLAN.md": "6fe4e531c96a24b49df7d29ed049b487c6d770adf4fac850bf6330a955997955",
+    "lewam/rich_supervision/state_conditioning.py": "35bba5bc6ff1a5f5441bfc1350d6b166623a9514f466bee6ef39cbd89189f933",
+    "lewam/rich_supervision/state_information.py": "aacde8aba7be35f5c31e06b1db1d73a20b67fd0e02025fdbf3fc8f051f4285b7",
+    "modal_state_information_preflight.py": "d577bfd0fd6f73eb170f039074f9bb69ac7bc4137f65951007176ecbfff5e31c",
+    "scripts/rich/check_state_information.py": "366428d867fcf1ccc3fd1a266b5084dcf8ab7ca8e87540c096b95b544a6a6c2a"
+  },
+  "status": "local_preparation_complete_native_validation_pending"
+}
