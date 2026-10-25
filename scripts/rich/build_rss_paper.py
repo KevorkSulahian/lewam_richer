@@ -1,4 +1,4 @@
-"""Build the anonymous preliminary RSS manuscript from measured source receipts."""
+"""Build the anonymous RSS manuscript from verified source and confirmation receipts."""
 from pathlib import Path
 import argparse,json,os,subprocess,sys
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
@@ -8,6 +8,7 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--confirmed',action='store_true',help='Bind the completed locked confirmation and recording audit')
     p.add_argument('--tools',type=Path,default=ROOT.parent/'artifacts/rss_progress/paper_tools')
     a=p.parse_args();paper=ROOT/'docs/rss2027';ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     rows=json.loads((ev/'collection-v1/records.json').read_text());audit=json.loads((ev/'preparation-v1/manifest.json').read_text())
@@ -29,7 +30,7 @@ def main():
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    plt.rcParams.update({'font.size':9,'pdf.use14corefonts':True})
+    plt.rcParams.update({'font.size':9,'pdf.use14corefonts':True,'axes.unicode_minus':False})
     fig,axes=plt.subplots(1,2,figsize=(7,2.4),layout='constrained')
     ax=axes[0];ax.bar(['Reset','Preserve progress'],[counts['reset'],counts['progress']],color=['#c46a32','#176f9b'])
     ax.set(ylabel='Strict source completions',ylim=(0,245),title='224 paired unfinished TRAIN cases')
@@ -39,16 +40,58 @@ def main():
     for i,v in enumerate(values):ax.text(i,v+3,str(v),ha='center')
     for ax in axes:ax.spines[['top','right']].set_visible(False)
     fig.savefig(paper/'source.pdf',metadata={'Creator':'Measured source report','Author':'Anonymous'});fig.savefig(paper/'source.png',dpi=180);plt.close(fig)
+    confirmation_files=[]
+    if a.confirmed:confirmation_files=confirmed_assets(paper,ev)
     build=ROOT.parent/'artifacts/rss_progress/paper_build';build.mkdir(parents=True,exist_ok=True)
     env=os.environ.copy();env['TEXINPUTS']=str(a.tools)+os.pathsep+env.get('TEXINPUTS','')
     result=subprocess.run([str(a.tools/'tectonic'),'--keep-logs','--outdir',str(build),str(paper/'paper.tex')],cwd=paper,env=env,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
     (build/'build.log').write_text(result.stdout);print(result.stdout,flush=True);result.check_returncode()
     import shutil
     shutil.copyfile(build/'paper.pdf',paper/'paper.pdf')
-    atomic_json(paper/'build_receipt.json',dict(status='compiled_preliminary_source_results',created_at=utc_now(),
-        sources={str(p.relative_to(ROOT)):file_sha256(p) for p in [ev/'collection-v1/records.json',ev/'preparation-v1/manifest.json',parity,fresh,cross,paper/'paper.tex',paper/'references.bib',paper/'measured.tex',paper/'source.pdf']},
+    atomic_json(paper/'build_receipt.json',dict(status='compiled_verified_confirmation' if a.confirmed else 'compiled_preliminary_source_results',created_at=utc_now(),
+        sources={str(p.relative_to(ROOT)):file_sha256(p) for p in [ev/'collection-v1/records.json',ev/'preparation-v1/manifest.json',parity,fresh,cross,paper/'paper.tex',paper/'references.bib',paper/'measured.tex',paper/'source.pdf',*confirmation_files]},
         compiler_sha256=file_sha256(a.tools/'tectonic'),official_template_sha256=file_sha256(a.tools/'IEEEtran.cls'),
-        pdf_sha256=file_sha256(paper/'paper.pdf'),policy_confirmation_complete=False,submitted=False))
+        pdf_sha256=file_sha256(paper/'paper.pdf'),policy_confirmation_complete=a.confirmed,submitted=False))
+
+
+def confirmed_assets(paper,ev):
+    import numpy as np
+    import matplotlib.pyplot as plt
+    publication=ROOT/'experiments/rich_supervision/rss_publication'
+    path=publication/'results.json';result=json.loads(path.read_text());lock_path=ev/'final_lock.json';lock=json.loads(lock_path.read_text())
+    assert result['status']=='passed' and result['verified_recordings']==result['native_final_checks']==1900
+    assert result['lock_sha256']==file_sha256(lock_path) and result['independent_initializations']==50
+    human_path=ev/'human_review_completion.json';human=json.loads(human_path.read_text());assert human['status']=='complete' and human['review_count']==40
+    d=result['arms']['D'];ci=d['paired_95percent_case_interval']
+    commands=dict(FrozenScore=f"{result['frozen_success']*100:.1f}",ProposedScore=f"{d['success']*100:.1f}",
+        OrdinaryScore=f"{result['arms']['ordinary']['success']*100:.1f}",PrimaryDifference=f"{d['difference']*100:.1f}",
+        PrimaryLower=f"{ci[0]*100:.1f}",PrimaryUpper=f"{ci[1]*100:.1f}",SelectedPasses=lock['selection']['passes'],
+        SelectedWeight=lock['selection']['preservation_weight'],HumanProgress=human['counts']['progress']['preserved'],
+        HumanReset=human['counts']['reset']['preserved'])
+    table=['% Generated from locked, fully verified confirmation.']
+    table+=['\\newcommand{\\'+k+'}{'+str(v)+'\\xspace}' for k,v in commands.items()]
+    table+=['\\newcommand{\\ConfirmationRows}{',f"Frozen & {result['frozen_success']*100:.1f} & --- & --- \\\\"]
+    labels={'A':'Reset (A)','B':'Progress (B)','C':'Reset + keep (C)','D':'Progress + keep (D)','ordinary':'Ordinary','balanced':'Balanced'}
+    for arm,m in result['arms'].items():
+        lower,upper=m['paired_95percent_case_interval']
+        table.append(f"{labels[arm]} & {m['success']*100:.1f} & {m['difference']*100:+.1f} & [{lower*100:+.1f}, {upper*100:+.1f}] \\\\")
+    table.append('}')
+    (paper/'confirmed.tex').write_text('\n'.join(table)+'\n')
+    arms=list(labels);fig,axes=plt.subplots(1,2,figsize=(7,2.65),layout='constrained',gridspec_kw={'width_ratios':[1,1.2]})
+    values=[result['frozen_success']]+[result['arms'][k]['success'] for k in arms]
+    axes[0].bar(range(7),np.asarray(values)*100,color=['#666666']+['#176f9b']*6,alpha=.8)
+    for i,k in enumerate(arms,1):
+        ys=result['arms'][k]['fit_seed_success'];axes[0].scatter(i+np.asarray([-.15,0,.15]),np.asarray(ys)*100,c=['#eab464','#b35034','#162d3d'],s=12,zorder=3)
+    axes[0].set(xticks=range(7),xticklabels=['Frozen','A','B','C','D','Ord.','Bal.'],ylabel='Task completion (%)',ylim=(0,100),title='Fresh locked confirmation')
+    for i,v in enumerate(values):axes[0].text(i,v*100+2,f'{v*100:.1f}',ha='center',fontsize=8)
+    for i,k in enumerate(arms):
+        m=result['arms'][k];lo,hi=m['paired_95percent_case_interval'];v=m['difference']
+        axes[1].errorbar(v*100,i,xerr=[[100*(v-lo)],[100*(hi-v)]],fmt='o',color='#176f9b',markersize=4,capsize=2)
+    axes[1].axvline(0,color='#666666',linestyle='--',linewidth=1)
+    axes[1].set(yticks=range(6),yticklabels=['A','B','C','D','Ordinary','Balanced'],xlabel='Difference from frozen (percentage points)',title='Paired 95% case intervals',xlim=(-29,8));axes[1].invert_yaxis()
+    for ax in axes:ax.spines[['top','right']].set_visible(False);ax.tick_params(labelsize=8)
+    fig.savefig(paper/'confirmation.pdf',metadata={'Author':'Anonymous'});fig.savefig(paper/'confirmation.png',dpi=180);plt.close(fig)
+    return [path,lock_path,human_path,paper/'confirmed.tex',paper/'confirmation.pdf']
 
 
 if __name__=='__main__':main()

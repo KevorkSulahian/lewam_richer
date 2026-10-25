@@ -1,0 +1,231 @@
+{
+  "arms": {
+    "A": {
+      "case_direction_counts": {
+        "gained": 10,
+        "lost": 24,
+        "unchanged": 16
+      },
+      "continuation_fits": 3,
+      "difference": -0.1433333333333333,
+      "directional_sign_test_p_value": 0.024306510109454393,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.67,
+        0.71,
+        0.65
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.24333333333333332,
+        -0.04333333333333334
+      ],
+      "per_fit_seed_difference": [
+        -0.15,
+        -0.11,
+        -0.17
+      ],
+      "success": 0.6766666666666666,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    },
+    "B": {
+      "case_direction_counts": {
+        "gained": 9,
+        "lost": 24,
+        "unchanged": 17
+      },
+      "continuation_fits": 3,
+      "difference": -0.13,
+      "directional_sign_test_p_value": 0.013530986849218607,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.67,
+        0.69,
+        0.71
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.23333333333333336,
+        -0.026666666666666675
+      ],
+      "per_fit_seed_difference": [
+        -0.15,
+        -0.13,
+        -0.11
+      ],
+      "success": 0.69,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    },
+    "C": {
+      "case_direction_counts": {
+        "gained": 8,
+        "lost": 17,
+        "unchanged": 25
+      },
+      "continuation_fits": 3,
+      "difference": -0.09,
+      "directional_sign_test_p_value": 0.10775214433670044,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.72,
+        0.73,
+        0.74
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.17000000000000004,
+        -0.01333333333333334
+      ],
+      "per_fit_seed_difference": [
+        -0.1,
+        -0.09,
+        -0.08
+      ],
+      "success": 0.73,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    },
+    "D": {
+      "case_direction_counts": {
+        "gained": 10,
+        "lost": 14,
+        "unchanged": 26
+      },
+      "continuation_fits": 3,
+      "difference": -0.06999999999999999,
+      "directional_sign_test_p_value": 0.5412561893463135,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.76,
+        0.72,
+        0.77
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.15666666666666668,
+        0.013333333333333334
+      ],
+      "per_fit_seed_difference": [
+        -0.06,
+        -0.1,
+        -0.05
+      ],
+      "success": 0.75,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    },
+    "balanced": {
+      "case_direction_counts": {
+        "gained": 10,
+        "lost": 27,
+        "unchanged": 13
+      },
+      "continuation_fits": 3,
+      "difference": -0.15666666666666665,
+      "directional_sign_test_p_value": 0.007632078602910042,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.66,
+        0.71,
+        0.62
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.2533333333333333,
+        -0.05999999999999999
+      ],
+      "per_fit_seed_difference": [
+        -0.16,
+        -0.11,
+        -0.2
+      ],
+      "success": 0.6633333333333333,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    },
+    "ordinary": {
+      "case_direction_counts": {
+        "gained": 9,
+        "lost": 16,
+        "unchanged": 25
+      },
+      "continuation_fits": 3,
+      "difference": -0.019999999999999997,
+      "directional_sign_test_p_value": 0.2295229434967041,
+      "directional_test_is_not_a_mean_effect_test": true,
+      "fit_seed_success": [
+        0.76,
+        0.87,
+        0.77
+      ],
+      "frozen_success": 0.82,
+      "independent_initializations": 50,
+      "meets_locked_positive_target": false,
+      "noise_repeats": 2,
+      "paired_95percent_case_interval": [
+        -0.08999999999999998,
+        0.05
+      ],
+      "per_fit_seed_difference": [
+        -0.06,
+        0.05,
+        -0.05
+      ],
+      "success": 0.8,
+      "uncertainty_scope": "Case bootstrap preserves all fit/noise outcomes within each initialization; conditional on one source checkpoint and these fitted policies. No pretraining-population confidence claim."
+    }
+  },
+  "automatic_model_promotion": false,
+  "continuation_seeds": [
+    0,
+    1,
+    7
+  ],
+  "factorial": {
+    "interaction": {
+      "case_interval": [
+        -0.06666666666666667,
+        0.08333333333333334
+      ],
+      "effect": 0.0066666666666666576,
+      "inferential_claim": "exploratory, not multiplicity-adjusted"
+    },
+    "preservation": {
+      "case_interval": [
+        0.0016666666666666596,
+        0.11166666666666664
+      ],
+      "effect": 0.056666666666666664,
+      "inferential_claim": "exploratory, not multiplicity-adjusted"
+    },
+    "progress": {
+      "case_interval": [
+        -0.036666666666666674,
+        0.06833333333333332
+      ],
+      "effect": 0.016666666666666666,
+      "inferential_claim": "exploratory, not multiplicity-adjusted"
+    }
+  },
+  "frozen_success": 0.82,
+  "independent_initializations": 50,
+  "independent_pretraining_checkpoints": 1,
+  "lock_sha256": "8badfb6ada76ff085200670adcfd980f2730748578c6b0c513fbf4fc1808c715",
+  "native_final_checks": 1900,
+  "positive_target_met": false,
+  "primary": "D minus frozen",
+  "status": "passed",
+  "verified_recordings": 1900
+}

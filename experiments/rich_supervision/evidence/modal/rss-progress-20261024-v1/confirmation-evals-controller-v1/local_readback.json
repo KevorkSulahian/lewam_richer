@@ -1,0 +1,88 @@
+{
+  "calls": [
+    {
+      "call_id": "fc-01M5R3HY8GF2VN8K66DVE5XXEQ",
+      "stage": "confirm_eval_A_s0_w0"
+    },
+    {
+      "call_id": "fc-01M5R46VAB6S2YHK19WHKH0RKW",
+      "stage": "confirm_eval_A_s1_w0"
+    },
+    {
+      "call_id": "fc-01M5R4XXENNQCMTRPA4EA3R668",
+      "stage": "confirm_eval_A_s7_w0"
+    },
+    {
+      "call_id": "fc-01M5R5J3B1GH4Q096SNE9HYBEJ",
+      "stage": "confirm_eval_B_s0_w0"
+    },
+    {
+      "call_id": "fc-01M5R6E52Y7ZGZYM4DMNN46EMJ",
+      "stage": "confirm_eval_B_s1_w0"
+    },
+    {
+      "call_id": "fc-01M5R754W72D3GDN3GMJSHY3E1",
+      "stage": "confirm_eval_B_s7_w0"
+    },
+    {
+      "call_id": "fc-01M5R7TQ37NJ0AV8A282QGCMS8",
+      "stage": "confirm_eval_C_s0_w5"
+    },
+    {
+      "call_id": "fc-01M5R8GANXPHDAY9X2R57K266B",
+      "stage": "confirm_eval_C_s1_w5"
+    },
+    {
+      "call_id": "fc-01M5R96VXP644Z3Q9TS2GZ2Q90",
+      "stage": "confirm_eval_C_s7_w5"
+    },
+    {
+      "call_id": "fc-01M5R9WV5JCCRRZ8WYRTH76PQT",
+      "stage": "confirm_eval_D_s0_w5"
+    },
+    {
+      "call_id": "fc-01M5RAQ351HZJ4GXFPM5WZB4Y2",
+      "stage": "confirm_eval_D_s1_w5"
+    },
+    {
+      "call_id": "fc-01M5RBAMQSEH0H05FC7X8XCT9T",
+      "stage": "confirm_eval_D_s7_w5"
+    },
+    {
+      "call_id": "fc-01M5RBY9NESRPKFY59RG1020A1",
+      "stage": "confirm_eval_balanced_s0_w0"
+    },
+    {
+      "call_id": "fc-01M5RCTMQPRKRRRYW3RYFB9Q94",
+      "stage": "confirm_eval_balanced_s1_w0"
+    },
+    {
+      "call_id": "fc-01M5RDHJZSM2FKATR751VJ2F0T",
+      "stage": "confirm_eval_balanced_s7_w0"
+    },
+    {
+      "call_id": "fc-01M5REAKERYMRZFNHVDZQ60KZ7",
+      "stage": "confirm_eval_frozen"
+    },
+    {
+      "call_id": "fc-01M5RF0PK258J4CTAZW4HVRVKY",
+      "stage": "confirm_eval_ordinary_s0_w0"
+    },
+    {
+      "call_id": "fc-01M5RFPZP34DYGMS0N3CHFT9DB",
+      "stage": "confirm_eval_ordinary_s1_w0"
+    },
+    {
+      "call_id": "fc-01M5RG8DMM14RJRFGS6WTR8E4Y",
+      "stage": "confirm_eval_ordinary_s7_w0"
+    },
+    {
+      "call_id": "fc-01M5RGXEEHYQKQZW2K73P1CJ6V",
+      "stage": "final_report"
+    }
+  ],
+  "completed_at": "2026-10-25T03:25:01.180647+00:00",
+  "error": "AssertionError: {'status': 'failed', 'error': \"AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/report_rss_results.py', '--storage', '/vol/lewam'], 'started_at': '2026-10-25T03:15:58.762294+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/study-stages/final_report/report.log', 'timed_out': True, 'returncode': -15, 'elapsed_seconds': 540.086745254, 'status': 'failed', 'output_tail': ''}\", 'label': 'final_report', 'kind': 'report', 'seconds': 541.38663912, 'completed_at': '2026-10-25T03:25:00.091040+00:00'}",
+  "new_jobs_queued": false,
+  "status": "failed"
+}

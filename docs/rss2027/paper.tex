@@ -6,12 +6,13 @@
 \usepackage[bookmarks=true,hidelinks]{hyperref}
 \hypersetup{pdfauthor={Anonymous},pdftitle={Corrective Data Quality and Policy Preservation in Visual Manipulation}}
 \input{measured}
+\input{confirmed}
 \begin{document}
 \title{Corrective Data Quality and Policy Preservation\\in Visual Manipulation}
 \author{Author Names Omitted for Anonymous Review}
 \maketitle
 \begin{abstract}
-A successful corrective controller does not imply that its trajectories will improve an already trained visual policy. Corrections may discard useful progress, and continued optimization may change behavior that was already reliable. We investigate these two mechanisms separately using a matched source intervention and a policy-preservation objective for a native world-and-action model. Our completed source collection contains \PairedCases unfinished paired interventions from \SourceCases planned TRAIN cases. Preserving progress completes \ProgressSuccesses cases, compared with \ResetSuccesses for resetting and reapproaching. Their \MatchedPairs jointly successful pairs, spanning \SourceStarts training initializations, define the primary matched learning dataset. An independent audit reproduces simulator outcomes and verifies native image and action reconstruction. We specify a factorial continuation study, ordinary and intervention-balanced controls, prospective development selection, and sealed confirmation. Human review and numerical training validation remain prerequisites: no new learned-policy advantage or confirmation result is claimed here. The study separates a measured source-controller advantage from the unresolved question of whether it transfers to image-only control.
+A successful corrective controller need not improve an already trained visual policy. We separate corrective source behavior from policy preservation in a matched continuation study of a native world-and-action model. Progress-preserving and reset controllers complete 190/224 and 131/224 unfinished TRAIN interventions, respectively. A blinded human audit judges useful progress preserved in \HumanProgress/40 versus \HumanReset/40 clips. Their 131 jointly successful pairs define a controlled learning dataset. After prospective development selection, locked confirmation evaluates six continuation arms at three fitting seeds against one frozen source on 50 fresh initializations and two action-noise seeds. Frozen completion is \FrozenScore\unskip\%, compared with \ProposedScore\unskip\% for progress-preserving corrections plus policy preservation and \OrdinaryScore\unskip\% for ordinary continuation. The primary difference is \PrimaryDifference percentage points, with a paired 95\% case interval of $[\PrimaryLower,\PrimaryUpper]$. Preservation reduces degradation relative to unregularized correction learning, but no continuation arm improves average completion over frozen. Independently checked trajectories, recordings and final simulator outcomes support a bounded negative result: better privileged source completion is insufficient to establish better image-only policy continuation under matched joint-success selection.
 \end{abstract}
 \IEEEpeerreviewmaketitle
 
@@ -20,7 +21,7 @@ Visual imitation policies encounter states that differ from demonstration states
 
 We study two distinct hypotheses: (H1) corrections that preserve visible manipulation progress yield better continuation than reset-and-reapproach corrections; and (H2) matching a frozen source policy on ordinary training histories reduces destructive behavioral drift. We test their combination against the frozen source, with ordinary continuation and intervention-balanced learning as controls. The proposed contribution is a controlled study of source behavior and preservation under matched optimization, rather than a new general-purpose imitation algorithm. Simulator state is available to the correction teacher and audit; the learner receives images only.
 
-A prerequisite is separating evidence levels. Source-controller completion measures the quality of privileged supervision. It does not establish learnability from the learner's observations. Offline regression measures optimization, not closed-loop performance. Only a prospectively locked learned-policy comparison can establish a task-success improvement. The present manuscript reports the completed source study and the specified continuation experiment; its learned-policy results remain pending.
+A prerequisite is separating evidence levels. Source-controller completion measures the quality of privileged supervision. It does not establish learnability from the learner's observations. Offline regression measures optimization, not closed-loop performance. Only a prospectively locked learned-policy comparison can establish a task-success improvement. The completed experiment finds a source-controller advantage but no improvement over frozen in the prospectively locked policy comparison. This result tests a specific adaptation protocol rather than ruling out corrective learning in general.
 
 \section{Context and related work}
 Dataset aggregation queries supervision under learner-induced distributions~\cite{ross2011dagger}. Remote human intervention and intervention-weighted regression emphasize bottleneck corrections~\cite{mandlekar2020iwr}; Sirius combines intervention data and continual learning during deployment~\cite{liu2023sirius}. Our fixed-time simulator interventions are neither human-triggered failure detection nor a complete reproduction of these systems. They isolate source behavior at identical states.
@@ -40,7 +41,7 @@ All source attempts and failures are preserved. Primary fitting restricts both s
 
 The prepared data contain images, actions, native masks, and source identifiers. A correction action target starts at or after takeover; learner-prefix actions never become labels. Prefix images may provide causal history. Native action statistics are retained, and a terminal dummy action only supports native dataset indexing. An independent CPU audit verifies \VerifiedTraces trajectories, reproduces \NativeFlags native success/grasp flags, and checks \RGBChecks rendered observations after state restoration. Median and maximum RGB mean absolute errors are \MedianMAE and \MaximumMAE out of 255.
 
-A uniformly sampled, blinded 40-pair audit asks one human reviewer whether each clip preserves, discards, or ambiguously represents useful progress. Sampling includes unsuccessful outcomes and does not select agreement with automated labels. The reviewer judges progress separately from eventual completion. This audit is pending and gates fitting; one reviewer cannot establish inter-rater reliability.
+A uniformly sampled, blinded 40-pair audit asks one human reviewer whether each clip preserves, discards, or ambiguously represents useful progress. Sampling includes unsuccessful outcomes and does not select agreement with automated labels. The reviewer judges progress separately from completion. Progress is rated preserved in \HumanProgress/40 progress-source and \HumanReset/40 reset-source clips; ambiguous counts are 0 and 4. A narrow automatic 20-action grasp-loss proxy agrees with only 25/50 nonambiguous comparable judgments, so it is not validated as a general progress label. Review is completed before fitting and does not alter source selection or create action targets. One reviewer cannot establish inter-rater reliability.
 
 \begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{source.pdf}
@@ -81,37 +82,49 @@ A full ordinary pass visits all 17,180 eligible starts once, in 358 batches of u
 We use AdamW with learning rate $10^{-5}$, weight decay $10^{-4}$, gradient clipping at 1, a two-pass linear warmup, then constant learning rate. Development uses fit seed 7, preservation weights $\{1,5\}$, and retained endpoints after $\{2,5,10\}$ full passes. A/B/ordinary/balanced each fit once; C/D fit at both weights. A/B results are reused across coefficient choices. A common duration and coefficient maximize mean A/B/C/D development success, breaking ties by shorter duration and then lower coefficient. Legacy offline validation loss is diagnostic only.
 
 \subsection{Prospective evaluation and confirmation lock}
-We specify 30 new development and 50 sealed confirmation initializations from the native task factory, rejecting exact state/image duplicates against all 200 legacy initializations and accepted draws. Native factory draws need not match the curated demonstration distribution. Initialization export/import must preserve physical state within $10^{-12}$ and then reproduce canonical state and RGB exactly, including a second runtime check. All 80 canonical initializations pass independent runtime restoration; no policy outcomes determine draw replacement.
+We freeze 30 new development and 50 sealed confirmation initializations from the native task factory, rejecting exact state/image duplicates against all 200 legacy initializations and accepted draws. Native factory draws need not match the curated demonstration distribution. Initialization export/import must preserve physical state within $10^{-12}$ and then reproduce canonical state and RGB exactly, including a second runtime check. All 80 canonical initializations pass independent runtime restoration; no policy outcomes determine draw replacement. An initial pre-action check exposed OSMesa/EGL pixel differences despite identical physical states. Before the first policy action, auxiliary native-EGL fingerprints were frozen for all 80 states and reproduced exactly in a second runtime. Original CPU hashes and physical inputs remain intact; every scored evaluation uses native EGL with exact within-backend image checks.
 
 Each rollout uses a 400-action budget, image history length 2 and stride 1, native 10-action chunks, execution of 5 actions, and 8 flow steps. Two prospective flow seeds are shared across models within each partition. Confirmation adds continuation fit seeds 0 and 1, reusing the selected seed-7 models. A hash lock fixes all 19 models (six arms at three seeds plus frozen), selected duration and weight, confirmation inputs, noise seeds, and the primary D-minus-frozen contrast before confirmation inference. Scored partial attempts stop for audit rather than automatically repeating.
 
 The primary effect averages paired success differences over continuation and flow seeds within each of the 50 initializations. A paired case-cluster bootstrap interval conditions on the fitted policies; repeated fit/noise evaluations are not counted as independent environments. We also report each continuation-seed effect, all losing arms, and exploratory factorial contrasts. The prespecified positive target is at least five percentage points improvement for D over frozen, positive effects for each continuation seed, and a paired 95\% interval above zero. This target is not a guarantee or an automatic model-promotion rule.
 
-\section{Measured evidence and unresolved questions}
-Figure~\ref{fig:source} establishes a source-controller difference: 190/224 (84.8\%) versus 131/224 (58.5\%), a descriptive 26.3-point difference on unfinished TRAIN cases. These cases are clustered within TRAIN initializations. We do not interpret this source difference as a generalization gain or a randomized population treatment estimate.
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{confirmation.pdf}
+\caption{Measured locked confirmation. Left: average completion, with individual continuation-seed points. Ord. denotes ordinary continuation and Bal. the intervention-balanced control. Right: paired case-bootstrap intervals relative to frozen. No continuation arm exceeds frozen on average; the primary D interval crosses zero. Repeated fit/noise outcomes remain clustered within each of 50 independent initializations.}
+\label{fig:confirmation}
+\end{figure*}
 
-The source and data audits are complete. An earlier local source-reference assumption failed on a contact-before-closure trace; recovery preserved all 214 completed cases and added only the remaining 26. The original files and failed receipts remain available. An initial fresh-environment setup and a gradient byte-equality preflight stopped before any learned-policy rollout or optimizer update. Versioned validation now passes: the maximum native-versus-full-objective gradient difference is $5.22\times10^{-8}$, repeated native gradients are byte-identical, and all 80 fresh initializations restore in a second runtime. Failure receipts are engineering evidence, not scored test failures.
+\section{Results}
+\subsection{Source completion and locked development choice}
+Figure~\ref{fig:source} shows a source-controller difference: 190/224 (84.8\%) versus 131/224 (58.5\%), a descriptive 26.3-point advantage on unfinished TRAIN cases. Cases cluster within TRAIN initializations. Primary fitting deliberately excludes 59 progress-only successes to match source coverage, and therefore does not test the benefit of that extra coverage.
+
+Development evaluates all declared endpoints and coefficients on 30 fresh starts at both prospective noise seeds. The common selection is \SelectedPasses full passes and preservation coefficient \SelectedWeight, with mean A/B/C/D development completion of 74.6\%. Confirmation adds seeds 0 and 1 at these fixed settings and reuses the selected seed-7 checkpoints. No confirmation result changes the duration, coefficient, checkpoint or primary contrast.
+
+\subsection{Fresh confirmation}
+Table~\ref{tab:confirmation} reports every arm. Frozen reaches \FrozenScore\unskip\%, progress plus preservation (D) \ProposedScore\unskip\%, and ordinary continuation \OrdinaryScore\unskip\%. The primary D-minus-frozen difference is \PrimaryDifference points, with a paired 95\% interval of $[\PrimaryLower,\PrimaryUpper]$. The five-point positive target is not met. D's per-seed completions are 76\%, 72\%, and 77\%; all are below frozen's 82\%. The interval includes zero and does not establish a statistically resolved D-versus-frozen decrease.
 
 \begin{table}[t]
-\caption{Evidence status at manuscript generation. No pending value is imputed.}
-\centering
-\begin{tabular}{ll}\toprule
-Evidence & Status\\\midrule
-Paired source collection & Complete: 240 planned cases\\
-Independent native data audit & Passed: 448 traces\\
-Human progress review & Pending: 40 paired judgments\\
-Native fitting/init validation & Passed: zero updates\\
-Continued-policy development & Pending\\
-Locked fresh confirmation & Pending\\\bottomrule
-\end{tabular}
+\caption{Locked confirmation completion and paired differences from frozen. Each continuation mean uses three fit seeds and two noises on the same 50 initializations. Intervals condition on these fitted policies.}
+\label{tab:confirmation}
+\centering\begin{tabular}{lrrr}\toprule
+Policy & Success (\%) & $\Delta$ (pp) & Paired 95\% interval\\\midrule
+\ConfirmationRows
+\bottomrule\end{tabular}
 \end{table}
 
+Preservation mitigates correction-induced degradation descriptively: reset improves from 67.7\% (A) to 73.0\% (C), and progress from 69.0\% (B) to 75.0\% (D). Changing the correction source alone yields smaller differences: 1.3 points for B minus A and 2.0 for D minus C. These secondary comparisons are exploratory and do not establish multiplicity-adjusted effects. The balanced control reaches 66.3\%, whereas ordinary continuation stays closer to frozen at 80.0\%. No single favorable fitting seed is promoted.
+
+
+
+\subsection{Integrity and engineering failures}
+The audit verifies all 1,900 confirmation numeric/video recordings and independently restores their final native task outcomes. All source and checkpoint hashes, losing candidates, initialization/noise seeds, and failed engineering receipts are retained. The original 214 completed source cases were preserved while recovering the remaining 26. Renderer and gradient checks failed before scoring or optimization; the report timeout occurred after all learning/evaluation work and was recovered through saved-data CPU verification. These repairs do not replace a scored trial or retrain a completed model. Native full-objective gradients agree within $5.22\times10^{-8}$ at source; batch-normalization buffers remain fixed.
+
 \section{Interpretation and limitations}
-Better source completion may fail to transfer because paired selection removes the source's coverage advantage, the camera cannot resolve useful state distinctions, limited corrections overfit, or preservation suppresses useful change. The factorial design distinguishes these explanations only partially: source behavior changes trajectories and length together, and a preservation benefit cannot by itself prove a particular representation mechanism. Identical source weights and matched update exposure prevent a simple training-budget explanation.
+The completed primary comparison does not support the proposed improvement over frozen. Source quality and policy utility are distinct: the privileged progress controller completes more source cases and receives more positive human judgments, but its matched action supervision does not improve image-only continuation. The exclusion of progress-only successes limits the conclusion to jointly successful takeover states; it cannot rule out a coverage benefit from a larger unpaired dataset.
 
-If D improves over frozen, all controls and per-seed effects are needed to attribute the gain. If B exceeds A while both underperform frozen, source quality transfers relatively but does not justify deployment. If D improves over B while C improves over A, preservation is a plausible general continuation mechanism. If only a privileged controller improves, the defensible result concerns corrective-source design rather than image-policy success. A null confirmation must be reported as such.
+The control pattern is consistent with correction-induced adaptation drift. Ordinary continuation remains near frozen, while corrective arms degrade more; prediction preservation recovers part of the loss in both source conditions. This is a descriptive mechanism hypothesis, not proof that forgetting is the sole cause. Source behavior changes suffix length and action distribution together. Partial observability, privileged teacher decisions and correction consistency remain plausible contributors; the study does not isolate them causally. Broad human progress judgments also differ from the narrow grasp proxy, limiting semantic interpretations of automated labels.
 
-The study uses one simulated task, one pretrained source, privileged source controllers, two fixed takeover times, and a single human reviewer. It does not establish cross-task transfer, human intervention quality, hardware reliability, or independent-pretraining reproducibility. The old source has prior evaluation exposure, motivating fresh prospective confirmation. Statistical intervals condition on the selected fits and sampled initializations. A second task or broader confirmation is an extension, not an unreported requirement silently added to the primary study.
+The study uses one simulated task, one pretrained source, privileged controllers, fixed takeover times and one reviewer. Three continuation seeds are not independent pretraining replications. Native factory draws differ from the curated demonstration distribution, although all compared policies share them. The source has prior legacy-evaluation exposure, motivating prospective confirmation. Intervals condition on the selected fitted policies and do not establish hardware, cross-task or pretraining-population robustness. Stronger claims require independent sources, additional tasks and multiple human reviewers. The defensible result is the measured gap between corrective-controller quality and learned-policy benefit under this controlled continuation recipe.
 
 \clearpage
 \bibliographystyle{plainnat}

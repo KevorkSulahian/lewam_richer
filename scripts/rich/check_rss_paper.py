@@ -1,4 +1,4 @@
-"""Inspect compiled manuscript pages, fonts, anonymity and unsupported pending claims.
+"""Inspect compiled manuscript pages, fonts, anonymity and measured confirmation claims.
 
 Run in an isolated environment with PyMuPDF; render pages outside Git for review.
 """
@@ -13,7 +13,8 @@ def main():
     root=ROOT/'docs/rss2027';pdf=root/'paper.pdf';document=pymupdf.open(pdf)
     assert 1<=len(document)<=6 and document.metadata['author']=='Anonymous'
     text=' '.join(' '.join(p.get_text().split()) for p in document)
-    assert 'pending' in text.lower() and 'no new learned-policy advantage' in text.lower()
+    assert '82.0' in text and '75.0' in text and '15.7' in text and '1.3' in text
+    assert 'does not support' in text.lower() and 'pending' not in text.lower()
     for word in ('kevork','sulahian','/home/hero','github.com','127.0.0.1','Paper-ID ['):
         assert word.lower() not in text.lower(),word
     types=sorted({f[2] for p in document for f in p.get_fonts()});assert types==['Type1'],types
@@ -25,9 +26,9 @@ def main():
     for i,page in enumerate(document):page.get_pixmap(matrix=pymupdf.Matrix(1.3,1.3)).save(build/f'page_{i+1}.png')
     log=(build/'paper.log').read_text()
     assert 'Overfull' not in log and 'undefined citations' not in log and 'undefined references' not in log
-    receipt=dict(status='passed_technical_checks_preliminary_manuscript',pdf_sha256=file_sha256(pdf),checked_at=utc_now(),
+    receipt=dict(status='passed_technical_checks_confirmed_manuscript',pdf_sha256=file_sha256(pdf),checked_at=utc_now(),
         pages=len(document),references_begin_page=references[0],font_types=types,anonymous_author=True,external_pdf_links=0,
-        overfull_boxes=0,pending_results_explicit=True,policy_confirmation_complete=False,submitted=False,
+        overfull_boxes=0,confirmed_results_explicit=True,policy_confirmation_complete=True,submitted=False,
         visual_review_images=str(build/'page_*.png'),limitation='Technical checks do not establish scientific novelty or submission readiness.')
     atomic_json(root/'validation.json',receipt);print(json.dumps(receipt,indent=2))
 
