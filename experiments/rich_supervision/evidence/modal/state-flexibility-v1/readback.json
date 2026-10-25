@@ -1,0 +1,110 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-SrJQFVm2ubKVXM9jfwmhv4": "APP_STATE_STOPPED"
+  },
+  "automatic_retry": false,
+  "budget_usd": 2.0,
+  "checked_at": "2026-10-25T13:08:15.337659+00:00",
+  "closed_loop_rollouts": 0,
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "closed_loop_rollouts": 0,
+    "created_at": "2026-10-25T13:07:41.333986+00:00",
+    "error": "AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/check_state_flexibility.py', '--storage', '/vol/lewam', '--selection', '/root/lewam/experiments/rich_supervision/STATE_FLEXIBILITY_SELECTION.json', '--output', '/vol/lewam/results/rich_supervision/modal/state-flexibility-v1/flexibility'], 'started_at': '2026-10-25T12:49:44.635543+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/state-flexibility-v1/flexibility.log', 'returncode': 1, 'elapsed_seconds': 1075.395389429, 'status': 'failed', 'output_tail': 'holdout\": 0.3020428419113159}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 2, \"updates\": 120, \"last_pass_training_loss\": 0.30685317491491637, \"last_fixed_evaluation\": {\"pass_number\": 2, \"updates\": 120, \"fit_probe\": 0.3044983446598053, \"holdout\": 0.3010830581188202}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 3, \"updates\": 180, \"last_pass_training_loss\": 0.30477557753523193, \"last_fixed_evaluation\": {\"pass_number\": 2, \"updates\": 120, \"fit_probe\": 0.3044983446598053, \"holdout\": 0.3010830581188202}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 4, \"updates\": 240, \"last_pass_training_loss\": 0.30033518373966217, \"last_fixed_evaluation\": {\"pass_number\": 4, \"updates\": 240, \"fit_probe\": 0.30407533049583435, \"holdout\": 0.3008411228656769}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 5, \"updates\": 300, \"last_pass_training_loss\": 0.316558925062418, \"last_fixed_evaluation\": {\"pass_number\": 4, \"updates\": 240, \"fit_probe\": 0.30407533049583435, \"holdout\": 0.3008411228656769}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 6, \"updates\": 360, \"last_pass_training_loss\": 0.316244625300169, \"last_fixed_evaluation\": {\"pass_number\": 6, \"updates\": 360, \"fit_probe\": 0.3038336932659149, \"holdout\": 0.3010616898536682}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 7, \"updates\": 420, \"last_pass_training_loss\": 0.31476765250166255, \"last_fixed_evaluation\": {\"pass_number\": 6, \"updates\": 360, \"fit_probe\": 0.3038336932659149, \"holdout\": 0.3010616898536682}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 8, \"updates\": 480, \"last_pass_training_loss\": 0.3128952798744043, \"last_fixed_evaluation\": {\"pass_number\": 8, \"updates\": 480, \"fit_probe\": 0.30317720770835876, \"holdout\": 0.3013385832309723}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 9, \"updates\": 540, \"last_pass_training_loss\": 0.3224382241566976, \"last_fixed_evaluation\": {\"pass_number\": 8, \"updates\": 480, \"fit_probe\": 0.30317720770835876, \"holdout\": 0.3013385832309723}}\\n{\"condition\": \"frozen_image_only\", \"pass_number\": 10, \"updates\": 600, \"last_pass_training_loss\": 0.31100791692733765, \"last_fixed_evaluation\": {\"pass_number\": 10, \"updates\": 600, \"fit_probe\": 0.3030742108821869, \"holdout\": 0.30097806453704834}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 1, \"updates\": 60, \"last_pass_training_loss\": 0.302124547958374, \"last_fixed_evaluation\": {\"pass_number\": 0, \"updates\": 0, \"fit_probe\": 0.305282860994339, \"holdout\": 0.3020428419113159}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 2, \"updates\": 120, \"last_pass_training_loss\": 0.3066677692035834, \"last_fixed_evaluation\": {\"pass_number\": 2, \"updates\": 120, \"fit_probe\": 0.3042171895503998, \"holdout\": 0.30104631185531616}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 3, \"updates\": 180, \"last_pass_training_loss\": 0.30445824315150577, \"last_fixed_evaluation\": {\"pass_number\": 2, \"updates\": 120, \"fit_probe\": 0.3042171895503998, \"holdout\": 0.30104631185531616}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 4, \"updates\": 240, \"last_pass_training_loss\": 0.2998822696506977, \"last_fixed_evaluation\": {\"pass_number\": 4, \"updates\": 240, \"fit_probe\": 0.3033061623573303, \"holdout\": 0.3007691204547882}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 5, \"updates\": 300, \"last_pass_training_loss\": 0.3159371465444565, \"last_fixed_evaluation\": {\"pass_number\": 4, \"updates\": 240, \"fit_probe\": 0.3033061623573303, \"holdout\": 0.3007691204547882}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 6, \"updates\": 360, \"last_pass_training_loss\": 0.31573738952477776, \"last_fixed_evaluation\": {\"pass_number\": 6, \"updates\": 360, \"fit_probe\": 0.30302396416664124, \"holdout\": 0.3011077642440796}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 7, \"updates\": 420, \"last_pass_training_loss\": 0.3139925986528397, \"last_fixed_evaluation\": {\"pass_number\": 6, \"updates\": 360, \"fit_probe\": 0.30302396416664124, \"holdout\": 0.3011077642440796}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 8, \"updates\": 480, \"last_pass_training_loss\": 0.311934686700503, \"last_fixed_evaluation\": {\"pass_number\": 8, \"updates\": 480, \"fit_probe\": 0.30228155851364136, \"holdout\": 0.30154159665107727}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 9, \"updates\": 540, \"last_pass_training_loss\": 0.32175254250566165, \"last_fixed_evaluation\": {\"pass_number\": 8, \"updates\": 480, \"fit_probe\": 0.30228155851364136, \"holdout\": 0.30154159665107727}}\\n{\"condition\": \"frozen_image_state\", \"pass_number\": 10, \"updates\": 600, \"last_pass_training_loss\": 0.3099149100482464, \"last_fixed_evaluation\": {\"pass_number\": 10, \"updates\": 600, \"fit_probe\": 0.30184322595596313, \"holdout\": 0.30083975195884705}}\\n13:07:36 | ERROR | richuru.py  | Exception:\\nTraceback (most recent call last):\\n\\n> File \"/root/lewam/scripts/rich/check_state_flexibility.py\", line 323, in <module>\\n    main()\\n    \u2514 <function main at 0x2b38b9ed1260>\\n\\n  File \"/root/lewam/scripts/rich/check_state_flexibility.py\", line 225, in main\\n    assert all(np.array_equal(before[k], curve_initial[k]) for k in before), \\'Initial paired losses must match exactly\\'\\n               \u2502  \u2502           \u2502          \u2502                          \u2514 {\\'fit\\': array([[0.15978637, 0.04345685, 0.02582616, 0.10296531, 0.8223904 ,\\n               \u2502  \u2502           \u2502          \u2502                                    0.06369315, 0.04381392, 0.21378985, 0.097...\\n               \u2502  \u2502           \u2502          \u2514 {\\'fit\\': array([[0.15978639, 0.04345685, 0.02582616, 0.1029653 , 0.82239026,\\n               \u2502  \u2502           \u2502                    0.06369315, 0.04381391, 0.21378982, 0.097...\\n               \u2502  \u2502           \u2514 {\\'fit\\': array([[0.15978637, 0.04345685, 0.02582616, 0.10296531, 0.8223904 ,\\n               \u2502  \u2502                     0.06369315, 0.04381392, 0.21378985, 0.097...\\n               \u2502  \u2514 <function array_equal at 0x2b38a88e7270>\\n               \u2514 <module \\'numpy\\' from \\'/usr/local/lib/python3.11/site-packages/numpy/__init__.py\\'>\\n\\nAssertionError: Initial paired losses must match exactly\\n'}",
+    "gpu_requested": false,
+    "optimizer_updates": "Inspect preserved progress; partial work possible",
+    "status": "failed_no_retry"
+  },
+  "files": [
+    {
+      "bytes": 7363,
+      "path": "summary.json",
+      "sha256": "079527f29290aec6342ee5af7e916af4859241c19b4c735aad9af2a57497decb"
+    },
+    {
+      "bytes": 7072,
+      "path": "flexibility_command.json",
+      "sha256": "953d45fb421d70d5fb9715563fcc1ae4ed738a53b0d285201c5f046f25dc8213"
+    },
+    {
+      "bytes": 8214,
+      "path": "flexibility.log",
+      "sha256": "8761ff9f8c257d607ca610ded5050494b7904977fed38f2fea565bce5735aea4"
+    },
+    {
+      "bytes": 485,
+      "path": "flexibility/recovery/frozen_image_state.json",
+      "sha256": "85500b026833f3c1d368b92f6b1e27b59bf01d2a9337fe6f7158d34256dcdb93"
+    },
+    {
+      "bytes": 61366,
+      "path": "flexibility/frozen_image_state_result.json",
+      "sha256": "d93956156c51cc48808b584fd4e4b4ee8a37e8c55c5c02152bb1ee8bb3a90eea"
+    },
+    {
+      "bytes": 1025,
+      "path": "flexibility/frozen_image_state_progress.json",
+      "sha256": "58203c4904ed8089fedff48daf89edaa7beb315335d77d33a93a3e6644841a5b"
+    },
+    {
+      "bytes": 61365,
+      "path": "flexibility/frozen_image_only_result.json",
+      "sha256": "93a545a185a828b1f31a9ffd19b1c295ca01a7fa774ed9dd463934b5a71853c2"
+    },
+    {
+      "bytes": 484,
+      "path": "flexibility/recovery/frozen_image_only.json",
+      "sha256": "e43808f26d4265fb776edaf0e10336a524645a994fba2f0c324fcdfe4299b32d"
+    },
+    {
+      "bytes": 1023,
+      "path": "flexibility/frozen_image_only_progress.json",
+      "sha256": "d799b5257e8cc45f46d89e2bb563ddeb431b6746bb197eaaca7a9ae7391c4916"
+    },
+    {
+      "bytes": 433664,
+      "path": "flexibility/data.json",
+      "sha256": "c3d171a834df034151c156554c0affe2e9085b9b5ac37681470903c6b9d19a5f"
+    },
+    {
+      "bytes": 129,
+      "path": "flexibility/extraction_progress.json",
+      "sha256": "e90c7c993cff329b74f06ef0c41f53759f3e4e8440b6bbcb75623a13de19a684"
+    },
+    {
+      "bytes": 201,
+      "path": "flexibility/started.json",
+      "sha256": "3e666c572943351650e1f23c989d103884b1a26914819695b3af69d38a30e5f6"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 2425,
+      "path": "started.json",
+      "sha256": "94e28c3e6dcbe6062407a5c078188a34fbb1d9fbf1cc58a8168aab81173cd608"
+    }
+  ],
+  "gpu_requested": false,
+  "persistent_large_artifacts": [
+    {
+      "bytes": 245271,
+      "hash_source": "flexibility/data.json:cache_sha256 or recovery/*.json",
+      "path": "/results/rich_supervision/modal/state-flexibility-v1/flexibility/recovery/frozen_image_state.pt"
+    },
+    {
+      "bytes": 245233,
+      "hash_source": "flexibility/data.json:cache_sha256 or recovery/*.json",
+      "path": "/results/rich_supervision/modal/state-flexibility-v1/flexibility/recovery/frozen_image_only.pt"
+    },
+    {
+      "bytes": 2384381,
+      "hash_source": "flexibility/data.json:cache_sha256 or recovery/*.json",
+      "path": "/results/rich_supervision/modal/state-flexibility-v1/flexibility/inputs.npz"
+    }
+  ],
+  "status": "failed_no_retry"
+}

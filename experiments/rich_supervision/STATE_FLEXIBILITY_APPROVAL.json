@@ -4,6 +4,8 @@
   "approved_at": "2026-10-25T12:47:50.567514+00:00",
   "automatic_next_stage": false,
   "budget_usd": 2.0,
+  "completed_at": "2026-10-25T13:08:17.928749+00:00",
+  "completed_call_id": "fc-01M5SHR20H28E3N68N3XBMY7PC",
   "cpu_cores": 8,
   "cpu_only": true,
   "deployable_checkpoints_allowed": false,
@@ -13,6 +15,7 @@
   "gpu_allowed": false,
   "holdout_episodes": 20,
   "memory_gib": 16,
+  "new_spending_authorized": false,
   "passes_per_fit": 10,
   "pricing_checked_date": "2026-10-25",
   "pricing_source": "https://modal.com/pricing",
@@ -23,7 +26,7 @@
   "run_id": "state-flexibility-v1",
   "simulator_actions_allowed": 0,
   "startup_seconds": 600,
-  "status": "approved",
+  "status": "consumed_failed_no_retry",
   "user_explicitly_approved": true,
   "windows_per_episode": 12
 }
