@@ -1,9 +1,9 @@
 # RSS mechanism audit and gated variant
 
 **Run:** `rss-mechanism-20261025-v1`  
-**Status:** first call terminated before task assignment/model work; one explicitly authorized detached infrastructure resubmission pending.
+**Status:** v1 terminated before task assignment; v2 found two device-placement bugs before updates/rollouts. One explicitly authorized final repair run is pending.
 
-**Approval:** [RSS_MECHANISM_APPROVAL.json](RSS_MECHANISM_APPROVAL.json), **$15 total maximum**. The separate [infrastructure authorization](RSS_MECHANISM_RETRY_APPROVAL.json) adds no budget and does not relax any diagnostic or pilot gate.
+**Approval:** [RSS_MECHANISM_APPROVAL.json](RSS_MECHANISM_APPROVAL.json), **$15 total maximum**. The [infrastructure authorization](RSS_MECHANISM_RETRY_APPROVAL.json) and final [code-repair authorization](RSS_MECHANISM_REPAIR_APPROVAL.json) add no budget and do not relax any diagnostic or pilot gate. No further retry is permitted.
 
 ## Scope and exclusions
 

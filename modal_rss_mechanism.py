@@ -37,6 +37,8 @@ def validate_approval(approval):
 def diagnose(provenance):
     validate_approval(provenance["approval"])
     out = STORAGE / "results/rich_supervision/modal" / RUN_ID
+    if provenance.get("attempt"):
+        out = out / provenance["attempt"]
     out.mkdir(parents=True, exist_ok=False)
     atomic_json(out / "invocation.json", dict(created_at=utc_now(), owner=modal.current_function_call_id(),
         provenance=provenance, requested_resource_estimate_usd=RESOURCE_ESTIMATE,
@@ -69,14 +71,20 @@ def diagnose(provenance):
 
 
 @app.local_entrypoint()
-def main(resume_infrastructure: bool = False):
+def main(resume_infrastructure: bool = False, code_repair: bool = False):
     approval = json.loads(APPROVAL.read_text())
     validate_approval(approval)
+    assert not (resume_infrastructure and code_repair)
     if resume_infrastructure:
         retry = json.loads((ROOT / "experiments/rich_supervision/RSS_MECHANISM_RETRY_APPROVAL.json").read_text())
         assert retry["status"] == "approved" and retry["user_explicitly_approved"] is True
         assert retry["original_call_id"] == "fc-01M5T6V7EE0AKASE9PGNP63KBP"
         assert retry["original_task_id"] == "" and retry["additional_budget_usd"] == 0.
+    if code_repair:
+        repair = json.loads((ROOT / "experiments/rich_supervision/RSS_MECHANISM_REPAIR_APPROVAL.json").read_text())
+        assert repair["status"] == "approved" and repair["user_explicitly_approved"] is True
+        assert repair["prior_call_id"] == "fc-01M5T73KEC7VFC73GTVEK9RBBH"
+        assert repair["additional_budget_usd"] == 0. and repair["further_retries_allowed"] is False
     names = ["modal_rss_mechanism.py", "scripts/rich/diagnose_rss_mechanism.py",
         "scripts/rich/analyze_rss_divergence.py", "lewam/rich_supervision/rss_mechanism.py",
         "lewam/rich_supervision/rss_metrics.py", "lewam/rich_supervision/rss_training.py",
@@ -92,14 +100,15 @@ def main(resume_infrastructure: bool = False):
     assert subprocess.check_output(["git", "ls-remote", "origin", "refs/heads/main"], cwd=ROOT, text=True).split()[0] == head
     provenance = dict(git_head=head, sources={name: file_sha256(ROOT / name) for name in names},
         approval=approval, requested_resource_estimate_usd=RESOURCE_ESTIMATE,
-        hardware=dict(gpu="L40S", cpu=8, memory_gib=96, execution_seconds=3600, startup_seconds=600))
+        hardware=dict(gpu="L40S", cpu=8, memory_gib=96, execution_seconds=3600, startup_seconds=600),
+        attempt="repair-v3" if code_repair else None)
     provenance["sources"].pop(str(APPROVAL.relative_to(ROOT)))
     ledger = modal.Dict.from_name("lewam-" + RUN_ID, create_if_missing=True)
-    key = "diagnostic-infrastructure-v2" if resume_infrastructure else "diagnostic-v1"
+    key = "diagnostic-code-repair-v3" if code_repair else "diagnostic-infrastructure-v2" if resume_infrastructure else "diagnostic-v1"
     claim = claim_submission(ledger, key, lambda: diagnose.spawn(provenance), time.time, 4200)
     evidence = ROOT / "experiments/rich_supervision/evidence/modal" / RUN_ID
-    receipt = "call_diagnostic_v2.json" if resume_infrastructure else "call_diagnostic_v1.json"
+    receipt = "call_diagnostic_v3.json" if code_repair else "call_diagnostic_v2.json" if resume_infrastructure else "call_diagnostic_v1.json"
     atomic_json(evidence / receipt, dict(app_id=app.app_id, call_id=claim["call_id"],
-        created_at=utc_now(), infrastructure_resubmission=resume_infrastructure, **provenance))
+        created_at=utc_now(), infrastructure_resubmission=resume_infrastructure, code_repair=code_repair, **provenance))
     print(json.dumps(dict(app_id=app.app_id, call_id=claim["call_id"], git_head=head,
         requested_resource_estimate_usd=RESOURCE_ESTIMATE)), flush=True)
