@@ -166,3 +166,10 @@ frozen TRAIN selection, NumPy contracts and native runner are prepared.19 local
 tests pass; the runner compiles but has not run in Torch/MuJoCo. No paid job,
 optimizer update or rollout was launched. A separate concrete execution budget
 and native runtime validation remain pending.
+
+
+Completed continuation: the separately approved25-cent CPU learning smoke finished
+both128-update variants. Fitting losses decreased, adaptation-holdout losses
+increased; no rollout was warranted or executed. See
+[STATE_LEARNING_REPORT.md](STATE_LEARNING_REPORT.md). Both one-run allowances
+are now consumed; further paid compute remains on hold.

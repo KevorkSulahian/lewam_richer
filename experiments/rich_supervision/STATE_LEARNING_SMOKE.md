@@ -1,3 +1,10 @@
+# Completed: see measured results
+
+Both128-update variants completed successfully; the app is stopped and the25-cent
+allowance consumed. Read [STATE_LEARNING_REPORT.md](STATE_LEARNING_REPORT.md).
+The preparation/pending notes below preserve the protocol history, not current
+authority to launch another run. No further paid compute is authorized.
+
 # Tiny matched learning check — prepared, not run
 
 Status2026-10-25: local contracts/tests and an unlaunched CPU runner are prepared.

@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-10-25T11:54:26.474428+00:00",
+  "owner": "fc-01M5SEJVBZFVVEYM3TZGH4871V",
+  "provenance": {
+    "approval": {
+      "approval_limitation": "Exactly one scoped CPU learning smoke under the separately presented $0.25 allowance; no retry or next stage",
+      "approval_quote": "do it",
+      "approved_at": "2026-10-25T11:54:07.722978+00:00",
+      "automatic_next_stage": false,
+      "budget_usd": 0.25,
+      "cpu_cores": 8,
+      "cpu_only": true,
+      "deployable_checkpoints_allowed": false,
+      "execution_seconds": 900,
+      "gpu_allowed": false,
+      "latest_user_quote": "do it",
+      "memory_gib": 16,
+      "pricing_checked_date": "2026-10-25",
+      "pricing_source": "https://modal.com/pricing",
+      "requested_compute_estimate_usd": 0.21048,
+      "requested_compute_with_idle_estimate_usd": 0.21076064,
+      "retries_allowed": 0,
+      "reviewed_source_commit": "78077aceedd9e5bbc29e8ed0eeb51a6cde6bb571",
+      "run_id": "state-information-learning-smoke-v1",
+      "simulator_actions_allowed": 0,
+      "startup_seconds": 600,
+      "status": "approved",
+      "updates_per_arm": 128,
+      "user_explicitly_approved": true
+    },
+    "git_head": "f10834c6d656ec4e02ae5d301fb3ae06bc903ee5",
+    "sources": {
+      "experiments/rich_supervision/STATE_LEARNING_SELECTION.json": "fb3909deede18e954d78fcb03e76014730edf8faa2cad65305d71a1236c1cd8a",
+      "lewam/rich_supervision/state_conditioning.py": "35bba5bc6ff1a5f5441bfc1350d6b166623a9514f466bee6ef39cbd89189f933",
+      "lewam/rich_supervision/state_information.py": "aacde8aba7be35f5c31e06b1db1d73a20b67fd0e02025fdbf3fc8f051f4285b7",
+      "lewam/rich_supervision/state_learning.py": "14adc484055cbeed93dcdc39d7f0337ab5c895271592cedf25bfac35dcd30a2b",
+      "modal_state_learning_smoke.py": "e8dc15385c5a651bffd5804aa53e736e4112bc1562296aac834eb60e8aa16565",
+      "scripts/rich/check_state_information.py": "366428d867fcf1ccc3fd1a266b5084dcf8ab7ca8e87540c096b95b544a6a6c2a",
+      "scripts/rich/check_state_learning.py": "ce114729698986d986863d55dd8ffa65550ceb3f1c0f87028a1963914aea5016"
+    }
+  }
+}

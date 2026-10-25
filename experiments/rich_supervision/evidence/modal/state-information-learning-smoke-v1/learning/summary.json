@@ -1,0 +1,196 @@
+{
+  "arms": {
+    "image_only": {
+      "adaptation_holdout_change": 0.04714815318584442,
+      "train_fractional_reduction": 0.1473731440551146
+    },
+    "image_state": {
+      "adaptation_holdout_change": 0.0705571323633194,
+      "train_fractional_reduction": 0.17335835511389106
+    }
+  },
+  "automatic_next_stage": false,
+  "completed_at": "2026-10-25T11:55:52.740504+00:00",
+  "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+  "deployable_checkpoints_saved": false,
+  "frozen_backbone_and_buffers_unchanged": true,
+  "image_state_minus_image_only_holdout_loss": 0.023408979177474976,
+  "improved_task_success_established": false,
+  "losses": {
+    "image_only": {
+      "adaptation_holdout_after": 0.24536290764808655,
+      "adaptation_holdout_before": 0.19821475446224213,
+      "train_after": 0.29477325081825256,
+      "train_before": 0.34572362899780273
+    },
+    "image_state": {
+      "adaptation_holdout_after": 0.2687718868255615,
+      "adaptation_holdout_before": 0.19821475446224213,
+      "train_after": 0.2857895493507385,
+      "train_before": 0.34572362899780273
+    }
+  },
+  "normalization": "source action statistics; state statistics fit on tiny adaptation fit only",
+  "objective": "action-flow only; zero clean/future slots; no world/SIGReg loss",
+  "records": {
+    "image_only": {
+      "adapter_final_sha256": "23336acb06714fcf5460f3cd9c936427a2250ed63e131f23cf8bd11564b2fea5",
+      "adapter_initial_sha256": "2c3f292c4d9162d3b16a9d2751ee9e78e3ea43a378befd78e5810234b2101b47",
+      "coverage": [
+        58,
+        72,
+        67,
+        74,
+        65,
+        55,
+        62,
+        66,
+        80,
+        61,
+        49,
+        60,
+        56,
+        65,
+        67,
+        67
+      ],
+      "curve": [
+        {
+          "fit": 0.34572362899780273,
+          "holdout": 0.19821475446224213,
+          "update": 0
+        },
+        {
+          "fit": 0.32822465896606445,
+          "holdout": 0.21338191628456116,
+          "update": 16
+        },
+        {
+          "fit": 0.32068106532096863,
+          "holdout": 0.2150784581899643,
+          "update": 32
+        },
+        {
+          "fit": 0.3128501772880554,
+          "holdout": 0.22329764068126678,
+          "update": 48
+        },
+        {
+          "fit": 0.3087698817253113,
+          "holdout": 0.22377213835716248,
+          "update": 64
+        },
+        {
+          "fit": 0.30345579981803894,
+          "holdout": 0.22333724796772003,
+          "update": 80
+        },
+        {
+          "fit": 0.29809248447418213,
+          "holdout": 0.23450282216072083,
+          "update": 96
+        },
+        {
+          "fit": 0.2964494526386261,
+          "holdout": 0.2357877790927887,
+          "update": 112
+        },
+        {
+          "fit": 0.29477325081825256,
+          "holdout": 0.24536290764808655,
+          "update": 128
+        }
+      ],
+      "final_model_state_sha256": "7eda944c24153eab7187526b5ebe5ce5f7fe60f21b0f65d31be09821d164c2d7"
+    },
+    "image_state": {
+      "adapter_final_sha256": "2122fe51854f4396debe31cfd78297fc8c9b23651bf6d59b5f6504bff05033a3",
+      "adapter_initial_sha256": "2c3f292c4d9162d3b16a9d2751ee9e78e3ea43a378befd78e5810234b2101b47",
+      "coverage": [
+        58,
+        72,
+        67,
+        74,
+        65,
+        55,
+        62,
+        66,
+        80,
+        61,
+        49,
+        60,
+        56,
+        65,
+        67,
+        67
+      ],
+      "curve": [
+        {
+          "fit": 0.34572362899780273,
+          "holdout": 0.19821475446224213,
+          "update": 0
+        },
+        {
+          "fit": 0.32788196206092834,
+          "holdout": 0.22458942234516144,
+          "update": 16
+        },
+        {
+          "fit": 0.3145744502544403,
+          "holdout": 0.22074076533317566,
+          "update": 32
+        },
+        {
+          "fit": 0.30597490072250366,
+          "holdout": 0.23830226063728333,
+          "update": 48
+        },
+        {
+          "fit": 0.30016830563545227,
+          "holdout": 0.240096315741539,
+          "update": 64
+        },
+        {
+          "fit": 0.29207709431648254,
+          "holdout": 0.2388777881860733,
+          "update": 80
+        },
+        {
+          "fit": 0.28652840852737427,
+          "holdout": 0.24651694297790527,
+          "update": 96
+        },
+        {
+          "fit": 0.2818499505519867,
+          "holdout": 0.24736391007900238,
+          "update": 112
+        },
+        {
+          "fit": 0.2857895493507385,
+          "holdout": 0.2687718868255615,
+          "update": 128
+        }
+      ],
+      "final_model_state_sha256": "06d4213e00ceef609438f0c8c178c761d51ed6be856b3d26025e8bd68757a676"
+    }
+  },
+  "rollouts": 0,
+  "seconds": 66.84816444399999,
+  "selection_sha256": "cc3315e8146ccbda910d456a2c2935e4d5771cd4f844a7ce52e5326676783a68",
+  "simulator_actions_executed": 0,
+  "source_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+  "source_state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3",
+  "status": "offline_learning_check_only",
+  "trainable_names": [
+    "base.action_out.0.weight",
+    "base.action_out.0.bias",
+    "base.action_out.1.weight",
+    "base.action_out.1.bias",
+    "adapter.adapter.0.weight",
+    "adapter.adapter.0.bias",
+    "adapter.adapter.2.weight",
+    "adapter.adapter.2.bias"
+  ],
+  "universal_no_information_benefit_proved": false,
+  "updates_per_arm": 128
+}

@@ -1,0 +1,74 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-5PpX6HixL1wfaIeLIfPGyz": "APP_STATE_STOPPED"
+  },
+  "automatic_retry": false,
+  "budget_usd": 0.25,
+  "checked_at": "2026-10-25T11:56:44.227451+00:00",
+  "closed_loop_rollouts": 0,
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "closed_loop_rollouts": 0,
+    "created_at": "2026-10-25T11:55:56.047024+00:00",
+    "gpu_requested": false,
+    "improved_task_success_established": false,
+    "result_sha256": "76dd35c4e193ebea82aa93895968311b217c3f3d32b6d93cad6f880d37ff0fe6",
+    "status": "complete_offline_learning_only",
+    "updates_per_arm": 128
+  },
+  "files": [
+    {
+      "bytes": 348,
+      "path": "summary.json",
+      "sha256": "397be09d99a447b2b965ba159237fb1b748247b46c5f0d6a1bfdcdc711a6d2f9"
+    },
+    {
+      "bytes": 4815,
+      "path": "learning_command.json",
+      "sha256": "e2e83d79374f5d643f0a24df081b989c615c873f228298f8112825f479f6b984"
+    },
+    {
+      "bytes": 3964,
+      "path": "learning.log",
+      "sha256": "31bf2ce5289ca73462923512366e264d726d121d843f671c0fcf675b76ee5b29"
+    },
+    {
+      "bytes": 5449,
+      "path": "learning/summary.json",
+      "sha256": "76dd35c4e193ebea82aa93895968311b217c3f3d32b6d93cad6f880d37ff0fe6"
+    },
+    {
+      "bytes": 1098,
+      "path": "learning/image_state_progress.json",
+      "sha256": "86cf5c2b9864ff06ba7984e187f4cd3c79d7e2f2728ca8910c10910c121408e6"
+    },
+    {
+      "bytes": 1100,
+      "path": "learning/image_only_progress.json",
+      "sha256": "4577afd53c047bb0eebdf3f5de68bb5d27b3935e640a77328c956d2671eea613"
+    },
+    {
+      "bytes": 12637,
+      "path": "learning/data.json",
+      "sha256": "b1c7f58a55d04ccb218dd5f0fe01d8813f69ebf998190736d89e6516f7dee516"
+    },
+    {
+      "bytes": 213,
+      "path": "learning/started.json",
+      "sha256": "0eaf67d524982eb640aa6913a9592b452b970f678165e4ef9c8e7e772ed60091"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 2103,
+      "path": "started.json",
+      "sha256": "d2895f3c3d8996cfff6afb0f842f24e39a49e7c09de9293331c9f3a3f647df0a"
+    }
+  ],
+  "gpu_requested": false,
+  "status": "complete_offline_learning_only"
+}
