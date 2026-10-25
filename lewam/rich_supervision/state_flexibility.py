@@ -93,11 +93,11 @@ def contrasts(episode_losses):
 
 def validate_approval(approval):
     required = dict(run_id=RUN_ID, status='approved', user_explicitly_approved=True,
-        budget_usd=.75, cpu_only=True, cpu_cores=8, memory_gib=16,
-        execution_seconds=3600, startup_seconds=600, gpu_allowed=False,
+        budget_usd=2.0, cpu_only=True, cpu_cores=8, memory_gib=16,
+        execution_seconds=10800, startup_seconds=600, gpu_allowed=False,
         fits=4, passes_per_fit=PASSES, fit_episodes=FIT_EPISODES,
         holdout_episodes=HOLDOUT_EPISODES, windows_per_episode=WINDOWS_PER_EPISODE,
         retries_allowed=0, simulator_actions_allowed=0,
-        deployable_checkpoints_allowed=False, automatic_next_stage=False)
+        deployable_checkpoints_allowed=False, recovery_checkpoints_allowed=True, automatic_next_stage=False)
     if any(approval.get(k) != v or type(approval.get(k)) is not type(v) for k, v in required.items()):
-        raise ValueError('Fresh explicit $0.75 approval for exactly this four-fit CPU check is required')
+        raise ValueError('Fresh explicit $2.00 approval for exactly this four-fit CPU check is required')

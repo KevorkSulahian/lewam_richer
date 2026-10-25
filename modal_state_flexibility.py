@@ -20,7 +20,7 @@ image = image.add_local_file(ROOT / SELECTION, str(REMOTE / SELECTION))
 
 
 @app.function(image=image, cpu=(8, 8), memory=(16384, 16384), volumes={str(STORAGE): volume},
-              timeout=3600, startup_timeout=600, retries=0, max_containers=1,
+              timeout=10800, startup_timeout=600, retries=0, max_containers=1,
               single_use_containers=True, scaledown_window=2)
 def flexibility(provenance):
     os.environ['MUJOCO_GL'] = 'osmesa'
@@ -41,7 +41,7 @@ def flexibility(provenance):
         result = run_logged([sys.executable, 'scripts/rich/check_state_flexibility.py',
             '--storage', str(STORAGE), '--selection', str(REMOTE / SELECTION),
             '--output', str(out / 'flexibility')], root=REMOTE, output=out,
-            name='flexibility', timeout=3540, commit=volume.commit)
+            name='flexibility', timeout=10740, commit=volume.commit)
         assert result['status'] == 'passed', result
         checks = json.loads((out / 'flexibility/summary.json').read_text())
         assert checks['status'] == 'complete_offline_flexibility_only'
@@ -78,7 +78,7 @@ def main():
     # Approval stays local; validate it again remotely through the hashed provenance.
     provenance['sources'].pop(str(APPROVAL.relative_to(ROOT)))
     ledger = modal.Dict.from_name('lewam-' + RUN_ID, create_if_missing=True)
-    claim = claim_submission(ledger, RUN_ID, lambda: flexibility.spawn(provenance), time.time, 4200)
+    claim = claim_submission(ledger, RUN_ID, lambda: flexibility.spawn(provenance), time.time, 11400)
     evidence = ROOT / 'experiments/rich_supervision/evidence/modal' / RUN_ID
     atomic_json(evidence / 'call_flexibility_v1.json', dict(app_id=app.app_id,
         call_id=claim['call_id'], created_at=utc_now(), **provenance))

@@ -21,7 +21,7 @@ def main():
     ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
     artifact=ROOT.parent/'artifacts/state_flexibility'
     owner=json.loads((ev/'call_flexibility_v1.json').read_text())
-    deadline=datetime.fromisoformat(owner['created_at']).timestamp()+4260
+    deadline=datetime.fromisoformat(owner['created_at']).timestamp()+11460
     while True:
         try:
             result=modal.FunctionCall.from_id(owner['call_id']).get(timeout=0)
@@ -45,8 +45,8 @@ def main():
     persistent=[]
     for entry in volume.iterdir(prefix,recursive=True):
         name=entry.path.lstrip('/').removeprefix(prefix.lstrip('/')+'/')
-        if name.endswith('.npz'):
-            persistent.append(dict(path=prefix+'/'+name,bytes=entry.size,hash_source='flexibility/data.json:cache_sha256'))
+        if name.endswith(('.npz','.pt')):
+            persistent.append(dict(path=prefix+'/'+name,bytes=entry.size,hash_source='flexibility/data.json:cache_sha256 or recovery/*.json'))
         if not name.endswith(('.json','.log')) or name.startswith('readbacks/'):continue
         assert not Path(name).is_absolute() and '..' not in Path(name).parts
         assert entry.size<=2_000_000,'Unexpected large smoke artifact'
@@ -57,8 +57,8 @@ def main():
         dest.write_bytes(data)
         receipts.append(dict(path=name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest()))
     assert any(r['path']=='started.json' for r in receipts)
-    receipt=dict(status=result['status'],cloud_result=result,files=receipts,persistent_input_arrays=persistent,
-        app_states=states,active_own_containers=0,checked_at=utc_now(),budget_usd=.75,
+    receipt=dict(status=result['status'],cloud_result=result,files=receipts,persistent_large_artifacts=persistent,
+        app_states=states,active_own_containers=0,checked_at=utc_now(),budget_usd=2.0,
         gpu_requested=False,closed_loop_rollouts=0,automatic_retry=False)
     atomic_json(ev/'readback.json',receipt)
     data=(ev/'readback.json').read_bytes()

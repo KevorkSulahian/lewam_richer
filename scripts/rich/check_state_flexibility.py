@@ -1,6 +1,6 @@
-"""Expanded TRAIN-only 2x2 action-learning test. Native CPU execution is not yet approved.
+"""Expanded TRAIN-only 2x2 action-learning test. CPU execution has a single scoped allowance.
 
-No rollouts/checkpoints. A fixed final-block control separates unfreezing from
+No rollouts or model promotion; recovery snapshots stay outside Git. A fixed final-block control separates unfreezing from
 state input on the same larger data; the original completed smoke is unchanged.
 """
 from pathlib import Path
@@ -95,7 +95,7 @@ def main():
     from lewam.train.utils import _IMG_MEAN, _IMG_STD
     from lewam.rich_supervision.square_corrections import SOURCE_SHA, CONFIG_SHA, source_root
     from lewam.rich_supervision.state_conditioning import StateConditioner
-    from lewam.rich_supervision.reproducibility import state_hash
+    from lewam.rich_supervision.reproducibility import state_hash, atomic_torch_save
     from lewam.rich_supervision.square import array_hash
 
     parser = argparse.ArgumentParser(description=__doc__)
@@ -254,6 +254,31 @@ def main():
                 measured = evaluate(adapter, real_state)
                 curve.append(dict(pass_number=epoch+1, updates=updates,
                     fit_probe=float(measured['fit'].mean()), holdout=float(measured['holdout'].mean())))
+            # Keep one latest complete-pass snapshot per condition, outside Git.
+            # Fixed step/noise schedules plus optimizer state preserve the continuation boundary.
+            recovery = a.output / 'recovery'
+            recovery.mkdir(exist_ok=True)
+            recovery_path = recovery / (condition+'.pt')
+            native_subset = {name: p.detach().cpu().clone() for name, p in base.named_parameters() if p.requires_grad}
+            atomic_torch_save(dict(format_version=1, run_id=RUN_ID, condition=condition,
+                completed_passes=epoch+1, updates=updates, coverage=coverage,
+                trainable_native=native_subset, adapter=adapter.state_dict(), optimizer=optimizer.state_dict(),
+                source_sha256=SOURCE_SHA, source_state_sha256=initial, config_sha256=CONFIG_SHA,
+                selection_sha256=selection['sha256'], data_sha256=file_sha256(a.output / 'data.json'),
+                script_sha256=file_sha256(Path(__file__)), fit_seed=7,
+                curve=curve, order_hashes=order_hashes, before=before,
+                adapter_initial_sha256=adapter_initial, first_block_gradient=first_block_gradient), recovery_path)
+            saved = torch.load(recovery_path, map_location='cpu', weights_only=False)
+            assert saved['completed_passes'] == epoch+1 and saved['updates'] == updates
+            assert np.array_equal(saved['coverage'], coverage)
+            assert state_hash(saved['trainable_native']) == state_hash(native_subset)
+            assert state_hash(saved['adapter']) == state_hash(adapter.state_dict())
+            # Validate optimizer recovery against the current parameter grouping.
+            optimizer.load_state_dict(saved['optimizer'])
+            atomic_json(recovery / (condition+'.json'), dict(path=str(recovery_path),
+                sha256=file_sha256(recovery_path), bytes=recovery_path.stat().st_size,
+                completed_passes=epoch+1, updates=updates, source_sha256=SOURCE_SHA,
+                selection_sha256=selection['sha256'], purpose='recovery_only_not_promoted'))
             atomic_json(a.output / (condition+'_progress.json'), dict(completed_passes=epoch+1, updates=updates,
                 minimum_coverage=int(coverage.min()), maximum_coverage=int(coverage.max()), curve=curve,
                 last_pass_training_loss=training_sum/960, created_at=utc_now()))
@@ -290,6 +315,7 @@ def main():
         evaluation_draws=EVALUATION_DRAWS, fit_loss_scope='Fixed128-window probe of960 trained windows',
         backbone_mode='Evaluation mode in all fits; gradients enabled only for specified subset',
         simulator_actions_executed=0, rollouts=0, deployable_checkpoints_saved=False,
+        recovery_checkpoints_saved=True, checkpoint_purpose="recovery_only_not_promoted",
         seconds=time.monotonic()-tick, automatic_next_stage=False))
 
 

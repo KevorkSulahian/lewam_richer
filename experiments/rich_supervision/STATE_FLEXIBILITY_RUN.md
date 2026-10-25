@@ -1,3 +1,28 @@
+# Approved completion allowance supersedes the initial proposal
+
+2026-10-25: the user explicitly said “go even higher if needed so it doesnt stop
+after we spend money”. The same four-fit scope is now authorized with a bounded
+**$2 total allowance**, **10,800s total CPU execution** plus600s startup. One
+8CPU/16GiB worker, no GPU or automatic retry/next stage. Maximum configured
+compute estimate including2s idle: **$1.59992864** at the previously checked rates;
+this is not an invoice or account-level cap. Keep the allowance bounded even if
+an interruption or failure occurs. No further user confirmation is required for
+this scoped launch.
+
+For recoverability, atomically save the trainable weights, adapter, optimizer,
+coverage, source/data/config hashes and fixed-schedule position after each whole
+pass. Retain only the latest snapshot per condition under `flexibility/recovery/`
+on the dedicated project Volume. Reload/verify every saved snapshot immediately.
+The parent commits Volume progress periodically and at subprocess completion.
+There is no automatic resume/retry; if infrastructure interrupts the run, an audited
+continuation can reuse saved complete-pass boundaries instead of discarding all
+training. Recovery snapshots are not promoted or exported as a deployed policy.
+Earlier “no checkpoint” wording below means the original pre-approval proposal;
+recovery-only snapshots are now explicitly permitted for this completion scope.
+
+The following one-hour/$0.75 pending notes retain the initial proposal history.
+The current authority is STATE_FLEXIBILITY_APPROVAL.json and this update.
+
 # More TRAIN examples, with a matched final-transformer-block comparison
 
 Status2026-10-25: **implementation prepared; no paid job launched**.26 local
