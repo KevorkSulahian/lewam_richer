@@ -1,5 +1,6 @@
 """Verify confirmation artifacts and report every locked arm, including regressions."""
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 import argparse,json,shutil,subprocess,sys
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 import numpy as np
@@ -7,7 +8,7 @@ from lewam.rich_supervision.rss_study import output_root,RUN_ID
 from lewam.rich_supervision.rss_fitting import *
 from lewam.rich_supervision.rss_metrics import compare_policies,case_interval
 from lewam.rich_supervision.square_corrections import verify_rollout_trace,scene
-from lewam.rich_supervision.provenance import atomic_json,file_sha256
+from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
 
 
 def main():
@@ -31,16 +32,20 @@ def main():
             assert [r['episode_id'] for r in result['records']]==ids
             results[key].append([r['success'] for r in result['records']]);records[(key,noise)]=(directory,result)
             method=key+'_n'+str(noise);media=viewer/'media'/method;media.mkdir(exist_ok=True)
-            for record in result['records']:
+            def verify_record(record):
                 ep=record['episode_id'];trace=directory/(ep+'.npz');video=directory/(ep+'.mp4')
                 assert file_sha256(trace)==record['trace_sha256'] and file_sha256(video)==record['video_sha256']
                 with np.load(trace) as t:
                     verify_rollout_trace(t,record);assert np.array_equal(t['states'][1:],t['post_states'][:-1])
-                probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-count_frames',
-                    '-show_entries','stream=nb_read_frames','-of','json',str(video)],text=True))['streams'][0]
+                probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-threads','1','-select_streams','v:0','-count_frames',
+                    '-show_entries','stream=nb_read_frames','-of','json',str(video)],text=True,timeout=30))['streams'][0]
                 assert int(probe['nb_read_frames'])==record['video_frames']==record['steps']+1
                 shutil.copyfile(video,media/(ep+'.mp4'))
-                verified.append(dict(case=case,episode_id=ep,trace_sha256=record['trace_sha256'],video_sha256=record['video_sha256']))
+                assert file_sha256(media/(ep+'.mp4'))==record['video_sha256']
+                return dict(case=case,episode_id=ep,trace_sha256=record['trace_sha256'],video_sha256=record['video_sha256'])
+            with ThreadPoolExecutor(max_workers=4) as pool:verified.extend(pool.map(verify_record,result['records']))
+            atomic_json(root/'report_verification_progress.json',dict(stage='numeric_video_validation',verified_recordings=len(verified),target=1900,updated_at=utc_now()))
+            print(json.dumps(dict(stage='numeric_video_validation',verified_recordings=len(verified),target=1900)),flush=True)
             arm=key.split('_')[0] if key!='frozen' else 'frozen'
             labels=dict(A='Reset corrections',B='Progress corrections',C='Reset + preservation',D='Progress + preservation',ordinary='Ordinary continuation',balanced='Intervention-balanced continuation',frozen='Frozen source')
             seed=None if key=='frozen' else int(key.split('_')[1][1:])
@@ -59,6 +64,8 @@ def main():
                 record=next(r for r in result['records'] if r['episode_id']==item['episode_id'])
                 with np.load(directory/(item['episode_id']+'.npz')) as t:
                     restore_reference(task,t['post_states'][-1]);assert scene(task)['success']==record['success'];native_checks+=1
+            atomic_json(root/'report_verification_progress.json',dict(stage='native_final_state_validation',verified_recordings=len(verified),native_final_checks=native_checks,target=1900,updated_at=utc_now()))
+            print(json.dumps(dict(stage='native_final_state_validation',native_final_checks=native_checks,target=1900)),flush=True)
     finally:runtime.close()
     frozen=np.asarray(results['frozen'],bool).T;metrics={};arrays={}
     weight=lock['selection']['preservation_weight']
@@ -92,6 +99,7 @@ def main():
         f"Verified {len(verified)} numeric/video recordings and {native_checks} restored native final outcomes. Primary target met: {metrics['D']['meets_locked_positive_target']}. Raw source/hash/checkpoints remain in dedicated LeWAM Volume."]
     (out/'RSS_RESULTS_REPORT.md').write_text('\n'.join(lines)+'\n')
     atomic_json(out/'archive_manifest.json',{str(p.relative_to(out)):dict(sha256=file_sha256(p),bytes=p.stat().st_size) for p in out.rglob('*') if p.is_file() and p.name!='archive_manifest.json'})
+    atomic_json(root/'report_verification_progress.json',dict(stage='complete',verified_recordings=len(verified),native_final_checks=native_checks,target=1900,updated_at=utc_now()))
     print(json.dumps(dict(status='passed',recordings=len(verified),primary_target_met=metrics['D']['meets_locked_positive_target'])),flush=True)
 
 

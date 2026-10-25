@@ -1,0 +1,1773 @@
+{
+  "case_id": "confirmation_C_s0_w5_p5_n9107001",
+  "checkpoint_sha256": "e98c0ced86c10b77d11b8adab21cf9d0d929c023ff2c7c2622859d6632fc49f4",
+  "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+  "episodes": 50,
+  "evaluation_manifest_sha256": "0729c91cd70258c1c4ea02ab8daa12364a019a0a31f2938aa76a337da648e814",
+  "fit_key": "C_s0_w5",
+  "flow_seed": 9107001,
+  "initialization_checks_sha256": "010721d0f9c222566aa145be2d1f425725fc7d0dfb553eedb95c31b44b0dda3b",
+  "initializations_sha256": "dda0d205979b6d20dd8f6a1cfd647652f6b1af032cc41f375eddd8b9fa043994",
+  "new_training_updates": 0,
+  "noise_sha256": "c1e5ed9b9b9298a7a4fb5ed792df6ddf455e63022961c990bac180b9664608b4",
+  "old_test_access": false,
+  "partition": "confirmation",
+  "passes": 5,
+  "records": [
+    {
+      "budget": 400,
+      "episode_id": "confirmation_000",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "0dd76040a42fce1c7038662cc0bc238b4ad59b7c7417fe099484266794208a22",
+          "robot0.right.goal_pos": "a13ae0094abdddbfe1812944c92c31d57d336800a087fd2f5fd969fd5768fcae",
+          "robot0.right.initial_joint": "42a29ad3d903b604c4f0e184c967dd9479dc12c5ace411a51808f397a3144a55",
+          "robot0.right.joint_pos": "42a29ad3d903b604c4f0e184c967dd9479dc12c5ace411a51808f397a3144a55",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "0dd76040a42fce1c7038662cc0bc238b4ad59b7c7417fe099484266794208a22",
+          "robot0.right.ref_pos": "a13ae0094abdddbfe1812944c92c31d57d336800a087fd2f5fd969fd5768fcae",
+          "robot0.right_gripper.initial_joint": "42a29ad3d903b604c4f0e184c967dd9479dc12c5ace411a51808f397a3144a55",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "074d40b789c11c59915b903eaad8b2eee8ffd2c576294a03a7c1c5b1980e961e",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "d5b2a225c00ec50e5a60c59934abfd7a802b23ad7313c3d292dc9de2d7baf083",
+        "state": "1cf490cd3993c41eeae70218b07174ba00710b86cdca6f72b6918cf82889924d"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "f9aed170605a559c4cc3c7fbac78ab729ef766e9ab748d3a74484712fe3c4226",
+      "video_frames": 401,
+      "video_sha256": "cae2302adbe53bd0049dea30f1bdc7f819377f9b2e9b05d9ad0af4783147c49d"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_001",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "c3ad4340fc9fd256a978ae80a943cf61252f46dd7c69b206f2bed01ce596d13c",
+          "robot0.right.goal_pos": "e58ddac202ca2986cfdee756bafba0457f47dd559c2739631eab42a775d68334",
+          "robot0.right.initial_joint": "9c0e249330945253aab41777333cff2deb214ff5b2f5cb866b73f2528ccb4fd5",
+          "robot0.right.joint_pos": "9c0e249330945253aab41777333cff2deb214ff5b2f5cb866b73f2528ccb4fd5",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "c3ad4340fc9fd256a978ae80a943cf61252f46dd7c69b206f2bed01ce596d13c",
+          "robot0.right.ref_pos": "e58ddac202ca2986cfdee756bafba0457f47dd559c2739631eab42a775d68334",
+          "robot0.right_gripper.initial_joint": "9c0e249330945253aab41777333cff2deb214ff5b2f5cb866b73f2528ccb4fd5",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "ab466feaffb97e65659c53425280344bbdf577f0bd9f9471b3e86e21d47673f1",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "dd68cbefff2ca520ea547f9a8ce3a9b6b96809dd07ed0f72495f5a6b3c284a80",
+        "state": "0d7480af2fe39dbb855e02629fca5e1ac50720ec74baa023c71835c733e7555f"
+      },
+      "steps": 203,
+      "success": true,
+      "trace_sha256": "453d63cef431ee357314941db4103f9f374d3001be24f48c5d7ef235da8b476f",
+      "video_frames": 204,
+      "video_sha256": "7809bb6845bd3f80b85a55a50d8905d03c07ae2b2a760c6889602e1147d915b1"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_002",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "96fb31d13cee875bbcddfa0ee723431216e28845667d1ffb1a5c52bb6c4f6e93",
+          "robot0.right.goal_pos": "79bbb4cdcef9f7af2b4a30fa4daa975f049131fc9b46ae9532cde22c098b2afb",
+          "robot0.right.initial_joint": "38df81b9a2ddf77ce2163ca52cc651a51aa5bcf4d059f273d6a816e4a29bcac8",
+          "robot0.right.joint_pos": "38df81b9a2ddf77ce2163ca52cc651a51aa5bcf4d059f273d6a816e4a29bcac8",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "96fb31d13cee875bbcddfa0ee723431216e28845667d1ffb1a5c52bb6c4f6e93",
+          "robot0.right.ref_pos": "79bbb4cdcef9f7af2b4a30fa4daa975f049131fc9b46ae9532cde22c098b2afb",
+          "robot0.right_gripper.initial_joint": "38df81b9a2ddf77ce2163ca52cc651a51aa5bcf4d059f273d6a816e4a29bcac8",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "2a78c3f40bddf68c2f7f5eed7e9e91bc7806fe7992234d2ca33f6e1a9d939438",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "f2aac7b6562ea6a1d927c72914491a8788978144752297634ab0bdec9c6daeb0",
+        "state": "3d6de17edc9d2750b9b7d4678c27609670f3f0371824169c57a7c831b860179d"
+      },
+      "steps": 145,
+      "success": true,
+      "trace_sha256": "0fd960d4908ac4b9a1bd11c8e06927442f1beaac07c1c121c3d2923dc8cffdb1",
+      "video_frames": 146,
+      "video_sha256": "efdde329d29e69ef9a7365bcdaf9cbd8a5863ee28b8029fd933e415bbcd0bb51"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_003",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "18b865aeab52f772cb490d72794dd7f57b0fd6970a7625e2a77ff84c32f21ca2",
+          "robot0.right.goal_pos": "5539da638170a50935c74e97b89719040f95d20ddb95b132146bbe582ee5c19e",
+          "robot0.right.initial_joint": "4a4475eeb0068fbe0df0de3029e5b353b224d75b19bd8fa7c8bb932def8019c7",
+          "robot0.right.joint_pos": "4a4475eeb0068fbe0df0de3029e5b353b224d75b19bd8fa7c8bb932def8019c7",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "18b865aeab52f772cb490d72794dd7f57b0fd6970a7625e2a77ff84c32f21ca2",
+          "robot0.right.ref_pos": "5539da638170a50935c74e97b89719040f95d20ddb95b132146bbe582ee5c19e",
+          "robot0.right_gripper.initial_joint": "4a4475eeb0068fbe0df0de3029e5b353b224d75b19bd8fa7c8bb932def8019c7",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "f0582b62ecab8f8d87f5cc5dc1e415af968ebf119c8095c9c416aae033d151c1",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "cdc24d9cb760afff8dddb872190c6eabc795325debc88e51fb2bac4e4adec693",
+        "state": "5e0079ed5364cc5f3c93bd0943e13129f928bdc5a4c7818d9e6acd3003537f7f"
+      },
+      "steps": 202,
+      "success": true,
+      "trace_sha256": "3f99ae53ebfb2c7b9e938ef5ca492cdaf9a18b8f5207bf141a37a880ee8bf550",
+      "video_frames": 203,
+      "video_sha256": "b4e08f6f26bd251a654454299b7e1ce16155ff23d5fe17b066ec0c358a57e229"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_004",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "68d2660e6802b96068f7a0f5f8a2e9339036e52c39178051f960873904eb70dd",
+          "robot0.right.goal_pos": "bbbdb1b8efaa3547082b8227abf7e87cce52d94d0a059cc07442a32e469f2253",
+          "robot0.right.initial_joint": "990de26ea3500ac0ac6cb084cb345efdcc0b38192a9754faf6c7b4377bcbf3ca",
+          "robot0.right.joint_pos": "990de26ea3500ac0ac6cb084cb345efdcc0b38192a9754faf6c7b4377bcbf3ca",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "68d2660e6802b96068f7a0f5f8a2e9339036e52c39178051f960873904eb70dd",
+          "robot0.right.ref_pos": "bbbdb1b8efaa3547082b8227abf7e87cce52d94d0a059cc07442a32e469f2253",
+          "robot0.right_gripper.initial_joint": "990de26ea3500ac0ac6cb084cb345efdcc0b38192a9754faf6c7b4377bcbf3ca",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "9c40a03958b996824e05bd3b97d05d96be01672fd33e840ce3926fe8cf5256e7",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "10e069f4292b3b84ddaa80376052b00853a6279c23a99e0fc5a57332a4eca42a",
+        "state": "387ffafc2febc58170f52faeffda7cf796531b5a0c1b8918f744ba36566e494a"
+      },
+      "steps": 122,
+      "success": true,
+      "trace_sha256": "71e55b0ec7a9dc19be29c39ea6b57b79f073c542395dc05e9f5829e87c014857",
+      "video_frames": 123,
+      "video_sha256": "1c84e678047bcbbb57b75c2bb72e129af6d2e9ce73dd1208094bf738602d1b3c"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_005",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "76d8c0361f5d05dad4227392c26c831293108394a31caf8625a4be40e735c7d5",
+          "robot0.right.goal_pos": "7e11dff42d070e569d6572818b0b6be502e5de17f127ff8aa85c660f5fbf9409",
+          "robot0.right.initial_joint": "71d773f918955a64ec5aeeab06df4959cf6d65933795ee1e9decd56efd263ca8",
+          "robot0.right.joint_pos": "71d773f918955a64ec5aeeab06df4959cf6d65933795ee1e9decd56efd263ca8",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "76d8c0361f5d05dad4227392c26c831293108394a31caf8625a4be40e735c7d5",
+          "robot0.right.ref_pos": "7e11dff42d070e569d6572818b0b6be502e5de17f127ff8aa85c660f5fbf9409",
+          "robot0.right_gripper.initial_joint": "71d773f918955a64ec5aeeab06df4959cf6d65933795ee1e9decd56efd263ca8",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "5f58d70085e24247017c18fe6686cc503eabd324ba8db9dd7389d779c5c29952",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "d39222d38549762781cbd9a570ace12acf4aa142472a17cfc80d6fe5b5d9ab64",
+        "state": "c53390104641defe73b6b528e9aea41279939862fe72a3820f19c75539052018"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "9a0920b6bafcbd08f6958eb9d1f80e21e623042bfca86772fbf77ea290b23726",
+      "video_frames": 401,
+      "video_sha256": "569bb2d27d98d94037e9d0fb1e1725e3f4ae80d5c72fc3c630b6ed116826139a"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_006",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "de23d400806c5be015294191eb056aa3b5d2175dfe31b4e1a777b2e75f7348a1",
+          "robot0.right.goal_pos": "e65c325b069c3467919cca12cd5a49e98aefe538dcc5aa9617c56062bbadec05",
+          "robot0.right.initial_joint": "67865d5a0a9224b817932f475c05922b3c3bb520a97760ab0c6ab95fec171a73",
+          "robot0.right.joint_pos": "67865d5a0a9224b817932f475c05922b3c3bb520a97760ab0c6ab95fec171a73",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "de23d400806c5be015294191eb056aa3b5d2175dfe31b4e1a777b2e75f7348a1",
+          "robot0.right.ref_pos": "e65c325b069c3467919cca12cd5a49e98aefe538dcc5aa9617c56062bbadec05",
+          "robot0.right_gripper.initial_joint": "67865d5a0a9224b817932f475c05922b3c3bb520a97760ab0c6ab95fec171a73",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "b1887b8cf3e1b0552cb6af2e0d5cf21990b9aa9cb7c29c32702c71e84855f153",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "df88b13c10e3f0f9228492bc5655b0b236f9f762af7c618f3ef6547648705075",
+        "state": "7bbda709b013f3fd43f887dcd0b5c5de1643d1f2e67947ef36f720f03a58cf7e"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "eb124721a7dc1303a10a3d482a767ae9c785e9ed3bc6b33c3406721a37084f0e",
+      "video_frames": 401,
+      "video_sha256": "a659d1353f7424c5709f2d526365f83015762e2f4f85809e48df86158e792247"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_007",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "8c739c2862367c8ecfb214c55e0de48bc92d188b76d25aa3dcdff7c684ef4575",
+          "robot0.right.goal_pos": "4e1b66e1ed2e993a939b7f941f710c9c9b1d6ad30a511635f4a1cbc154f9e42f",
+          "robot0.right.initial_joint": "cae2db40b3f97b5506da210738e5499dea844857afd4475c3801a65c3af1d1ae",
+          "robot0.right.joint_pos": "cae2db40b3f97b5506da210738e5499dea844857afd4475c3801a65c3af1d1ae",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "8c739c2862367c8ecfb214c55e0de48bc92d188b76d25aa3dcdff7c684ef4575",
+          "robot0.right.ref_pos": "4e1b66e1ed2e993a939b7f941f710c9c9b1d6ad30a511635f4a1cbc154f9e42f",
+          "robot0.right_gripper.initial_joint": "cae2db40b3f97b5506da210738e5499dea844857afd4475c3801a65c3af1d1ae",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "bbb3f554d339ad54a7adcdd560ddb2587483d195470ce94826845a51d2ce6f52",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "e320930f13ef207ec78b6b7cdc8bfc46d1ff50f4144167c7be60b949a39e4709",
+        "state": "3924285f10c96d3e2676132a01dcd02c75b6550c22df1bc17c8acc5a5affa04b"
+      },
+      "steps": 180,
+      "success": true,
+      "trace_sha256": "5ef25b464e3255912a137afaf70734f517819f6542eed1540bf9229df0cd43ca",
+      "video_frames": 181,
+      "video_sha256": "977d193962ef13ba8fcffca0a32aaab5b1a141a511ddfd832e97c1d3d8de815b"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_008",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "f1b6c48622bd035f13a828ca86da84f1755682a9743a1a6940d36116cfe1edb4",
+          "robot0.right.goal_pos": "5d499e51318bcf002a4bf0cb2460f9ac669c29edd7d00c146ec594454928585b",
+          "robot0.right.initial_joint": "46cdb11c4b1ce4c1b3a689c20368f91d470c53c57ccc212bea8feb0541b38a1f",
+          "robot0.right.joint_pos": "46cdb11c4b1ce4c1b3a689c20368f91d470c53c57ccc212bea8feb0541b38a1f",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "f1b6c48622bd035f13a828ca86da84f1755682a9743a1a6940d36116cfe1edb4",
+          "robot0.right.ref_pos": "5d499e51318bcf002a4bf0cb2460f9ac669c29edd7d00c146ec594454928585b",
+          "robot0.right_gripper.initial_joint": "46cdb11c4b1ce4c1b3a689c20368f91d470c53c57ccc212bea8feb0541b38a1f",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "53618341a3ce715daff13831b77f91ba898ca2f248355099841cad137d328082",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "eb0ef892cb7556b09789f304afe35b8979a14f88fc56747090e78147129fd99c",
+        "state": "9475a9ed684348b0b11f22be9d6e1dc359e36fb3f101ddf57069493fff62a19a"
+      },
+      "steps": 120,
+      "success": true,
+      "trace_sha256": "c8d72b72a488263e732aa89e10c0aa0d0f71f0d02c290df936cbec3cd677059a",
+      "video_frames": 121,
+      "video_sha256": "a63680750876beccc2d65402e1b193b9c50ae87dfbcbd34e4cd4de5fda196fb1"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_009",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "1c12d2ee94f41082e7845796ed23bface883f9c02b39741d64a792f724f91287",
+          "robot0.right.goal_pos": "354003ffa7d7270acdd32ef28a16f7d672b2d03651225311c9bdb6b4e58cc335",
+          "robot0.right.initial_joint": "41514eaa54d81a09f78464aa676de59a1a5db3aef00b42c52e02d2157d4e5393",
+          "robot0.right.joint_pos": "41514eaa54d81a09f78464aa676de59a1a5db3aef00b42c52e02d2157d4e5393",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "1c12d2ee94f41082e7845796ed23bface883f9c02b39741d64a792f724f91287",
+          "robot0.right.ref_pos": "354003ffa7d7270acdd32ef28a16f7d672b2d03651225311c9bdb6b4e58cc335",
+          "robot0.right_gripper.initial_joint": "41514eaa54d81a09f78464aa676de59a1a5db3aef00b42c52e02d2157d4e5393",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "53f4407c1284b5ca09dae55ff16729baa78190f05852e4239efdbfa9cd88a82f",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "f96822c2babf72be4520942294e71e0e11c92769aeb530e347677ff50fc67b0c",
+        "state": "aa034175ae4b844ab97f4b53270250ad1f3b4e324603d58fc012651246920fc9"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "42d1184922d78111117c9cb7491f6438eae4dd93143324cb5957663f3a1232ba",
+      "video_frames": 401,
+      "video_sha256": "99fb8920a6f35f2b20422fd9992f0fbfb4394c3701a3da6a2bc4f407fbd4cd53"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_010",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "8b8728f37858249b44365eb864e3373ed506dc06e5cee518b746167665d4e8bc",
+          "robot0.right.goal_pos": "b0a5e5d4df8f30fa6109eca77a6ffddc6c4ca46913d72ed40d80a6b250ad9884",
+          "robot0.right.initial_joint": "e3e953787b7302ad5ab1703f070f2f88d54011a5042569893905e6dcb8421ea5",
+          "robot0.right.joint_pos": "e3e953787b7302ad5ab1703f070f2f88d54011a5042569893905e6dcb8421ea5",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "8b8728f37858249b44365eb864e3373ed506dc06e5cee518b746167665d4e8bc",
+          "robot0.right.ref_pos": "b0a5e5d4df8f30fa6109eca77a6ffddc6c4ca46913d72ed40d80a6b250ad9884",
+          "robot0.right_gripper.initial_joint": "e3e953787b7302ad5ab1703f070f2f88d54011a5042569893905e6dcb8421ea5",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "46f9d2e091a5600255c4704a1929a54f362506702f90f0b5e5865731dcd5b059",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "d7f0af68945da2a7e9b5b66aaee9a2c129fa3faaa7ded288efa20bf25681fd95",
+        "state": "b1981fd58b5d6c8a2ecfc1d266d23554c7362f3e232f2e3dc3182191e077a82f"
+      },
+      "steps": 133,
+      "success": true,
+      "trace_sha256": "bb4f900d8b4f1e0ff982d42e1b8273e2b440a15637a429a212a9765b0fff0bd4",
+      "video_frames": 134,
+      "video_sha256": "f576bf51b1c4f0acb82e49971b6f3c7cf4292e883aa17f1c95c9057922d711a2"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_011",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "91a4abcad23f5fcbb95cbe368b031327a0f0a373b17d421a4f7b051a752f2194",
+          "robot0.right.goal_pos": "403c29e69f7e639c7a69498863e7101f9bd6dc3a83fd5009a5d4fc256e40982b",
+          "robot0.right.initial_joint": "54797b7a41f696bcdf131cadd1df02565c3631bd2eda28f23948ae115a6a2d5f",
+          "robot0.right.joint_pos": "54797b7a41f696bcdf131cadd1df02565c3631bd2eda28f23948ae115a6a2d5f",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "91a4abcad23f5fcbb95cbe368b031327a0f0a373b17d421a4f7b051a752f2194",
+          "robot0.right.ref_pos": "403c29e69f7e639c7a69498863e7101f9bd6dc3a83fd5009a5d4fc256e40982b",
+          "robot0.right_gripper.initial_joint": "54797b7a41f696bcdf131cadd1df02565c3631bd2eda28f23948ae115a6a2d5f",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "552140d5fe2b5b271c67db21b41d6caf7f38bff1fe54731cdf6579123fbbe5f8",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "95f1b224d1416b912d56a6b75c9abd9e76eec748f47bd678a317d2c88621c26c",
+        "state": "40f3ec7f6f0050bc7a66fc7415fcf9135e74cc02754fe64e86809c268c7230a8"
+      },
+      "steps": 151,
+      "success": true,
+      "trace_sha256": "19a60090d77d642a82a6e4383b4db3a0945f6ace7f3c4bffbaed8cb08ea1b22d",
+      "video_frames": 152,
+      "video_sha256": "df179164934cbc8d8e5e7bda94a785465b386b00e8664df8da2c56000c16107e"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_012",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "42ec634a675fa803347606f99631b7455f9ae2bfccfeb8e6afab86bbd671857a",
+          "robot0.right.goal_pos": "f1c6df294333ba3b65e242c45ba51a64d3942c25bd70860233e877f5ca17754c",
+          "robot0.right.initial_joint": "f3b3b83f45903a67534c98b42cd789f4cf7f170d35ec74b33ef9243db7995fdf",
+          "robot0.right.joint_pos": "f3b3b83f45903a67534c98b42cd789f4cf7f170d35ec74b33ef9243db7995fdf",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "42ec634a675fa803347606f99631b7455f9ae2bfccfeb8e6afab86bbd671857a",
+          "robot0.right.ref_pos": "f1c6df294333ba3b65e242c45ba51a64d3942c25bd70860233e877f5ca17754c",
+          "robot0.right_gripper.initial_joint": "f3b3b83f45903a67534c98b42cd789f4cf7f170d35ec74b33ef9243db7995fdf",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "d5fb8ce3b566c52ac8ec3f82fd34a15360f08ce2014372cab1e5e0ae65ab1bd0",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "35a329fd304f64bff9f156358f9db7ed9e1a53dbc290d05c1ad4c70296a18a35",
+        "state": "cd6beb2a8c7fabb5b5489a4df2dd79aeffff93efaf5048d879f9284cbf520391"
+      },
+      "steps": 210,
+      "success": true,
+      "trace_sha256": "a80be22b6dce2cc7fca1fce4c4a792aa879aa4bede4c2dd5d113426c4f607949",
+      "video_frames": 211,
+      "video_sha256": "bb4b7aa8dc5353e5b027b16402e36e8046886018766f026bb861d67e74abdcc5"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_013",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "52fe823b27394778824f87ebf7a51e821ac8887ebfbfd24dc240c9ab6a8c293a",
+          "robot0.right.goal_pos": "8691f64b0692c46dd917a7844612e360de7bc56b8752fd8413f8407812769add",
+          "robot0.right.initial_joint": "1414867e4d65279e52226201729da04346ef29b43b25af940de69c05b294adeb",
+          "robot0.right.joint_pos": "1414867e4d65279e52226201729da04346ef29b43b25af940de69c05b294adeb",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "52fe823b27394778824f87ebf7a51e821ac8887ebfbfd24dc240c9ab6a8c293a",
+          "robot0.right.ref_pos": "8691f64b0692c46dd917a7844612e360de7bc56b8752fd8413f8407812769add",
+          "robot0.right_gripper.initial_joint": "1414867e4d65279e52226201729da04346ef29b43b25af940de69c05b294adeb",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "af934277d2dafc612184e2c9f0730808cc47eda86346ea97f181ece089e73695",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "4654fc1fea1216df8398ac12d32af5055952b4e6787f6c8acb99220c30e38b3f",
+        "state": "05b81dc5497a408b61eb57869afd79567beb161bdaa271728948f4cfe9bf164b"
+      },
+      "steps": 215,
+      "success": true,
+      "trace_sha256": "115c3c94fbaad7953790e3c38f6026088949cf487ac6e347fc16088a8f3e2568",
+      "video_frames": 216,
+      "video_sha256": "b3a0dc937916f88d28fa11a3ca967e496bf87514e32006e2617b9c913255d259"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_014",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "5b4ed2f2ae5a1fd2a77474900fa0830551ae9a86f663d92a08fe4ecf32b8330c",
+          "robot0.right.goal_pos": "e5a4991a0be02f3c20f6f1f008ba1ce80687e8dd7b470160c8619b97d5a35372",
+          "robot0.right.initial_joint": "14ee23617cb4d3a9bf49dd168fe05422b99a4587918d176fd31c512553851978",
+          "robot0.right.joint_pos": "14ee23617cb4d3a9bf49dd168fe05422b99a4587918d176fd31c512553851978",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "5b4ed2f2ae5a1fd2a77474900fa0830551ae9a86f663d92a08fe4ecf32b8330c",
+          "robot0.right.ref_pos": "e5a4991a0be02f3c20f6f1f008ba1ce80687e8dd7b470160c8619b97d5a35372",
+          "robot0.right_gripper.initial_joint": "14ee23617cb4d3a9bf49dd168fe05422b99a4587918d176fd31c512553851978",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "4746c4eb88930f63f3861f7046ad1cdd5978a69c6a38fb445d674d689dcc4406",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "8fec6bb092586b0b1a1b8bdb8636b5899b77992b93da4e656353bed1685b50e0",
+        "state": "1fe8e8402d589b58ab6c82c465f45b267725bfa6a006a6ce3b7fc059476cccdb"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "3cae5464b7a3a7734c6c2ce6bf3eab656f5d6e78e77e6535528adbef9cabb4b3",
+      "video_frames": 401,
+      "video_sha256": "b559a5c8bac1ca322204002cfe8e7aa6b5c7a64c0718f46ed8b090ca3a4ab0b7"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_015",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "ddf4cc2970fdb8b5b514757ec31845e266af218da850d663f120c21614d5d106",
+          "robot0.right.goal_pos": "0969951773525f132447f1fcfa934f18f524a544e408950c1bf509d9e7fd88f2",
+          "robot0.right.initial_joint": "34051da50e8f5741383048193af0bd77b7f94cd3d05ea4d0088e1c0319a9a35a",
+          "robot0.right.joint_pos": "34051da50e8f5741383048193af0bd77b7f94cd3d05ea4d0088e1c0319a9a35a",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "ddf4cc2970fdb8b5b514757ec31845e266af218da850d663f120c21614d5d106",
+          "robot0.right.ref_pos": "0969951773525f132447f1fcfa934f18f524a544e408950c1bf509d9e7fd88f2",
+          "robot0.right_gripper.initial_joint": "34051da50e8f5741383048193af0bd77b7f94cd3d05ea4d0088e1c0319a9a35a",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "dada0fe7819e0c96fe3034e4741658db922d056fd57e88eaf55ba6b971f9d139",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "a4d89211da09f9e3ced7b9c8a32e95bec52d7fe40ea7160894e57985aba6fc30",
+        "state": "db627d231d8a9caa79095a9f57474bd34da6fca7fcffdd9742b4f95fcae40015"
+      },
+      "steps": 136,
+      "success": true,
+      "trace_sha256": "fd6743c89740487e75021fd4173d1c13b2194283d14d74fbb0c9e83b941ff822",
+      "video_frames": 137,
+      "video_sha256": "fd6d3c8d35a81c0a15ce487cebd0e7e172625185ebe9525d386535feb621be0a"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_016",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "568de45d83b8cfbbb793cafe9598c723e7e7665a3428d628c8dca566ed517e51",
+          "robot0.right.goal_pos": "b3badd1441e79679e961e74ccb5dace49dbc735fd6878b1c02bd0189ca14ba40",
+          "robot0.right.initial_joint": "2c729d1bdab0a64c154d61ce1259ac40fe95a2f652a0df8b0177bec2d6709403",
+          "robot0.right.joint_pos": "2c729d1bdab0a64c154d61ce1259ac40fe95a2f652a0df8b0177bec2d6709403",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "568de45d83b8cfbbb793cafe9598c723e7e7665a3428d628c8dca566ed517e51",
+          "robot0.right.ref_pos": "b3badd1441e79679e961e74ccb5dace49dbc735fd6878b1c02bd0189ca14ba40",
+          "robot0.right_gripper.initial_joint": "2c729d1bdab0a64c154d61ce1259ac40fe95a2f652a0df8b0177bec2d6709403",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "01a67d22f9ccbcbc426dfc5e3b699f379b0c89c8906b45862e0d71c0405d1577",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "b35001a92b0060298f126dd7d6e0756d07bb51a0dbaccf9c81d65a99c46c550f",
+        "state": "6751b78563818f1b71e86378369ac7f58fba19f3375dea1736359e1392a8af9c"
+      },
+      "steps": 171,
+      "success": true,
+      "trace_sha256": "f0be0b998f49438dd3b64a47e0fbfcf9d75307aa159cee7a7497edaa151ceed7",
+      "video_frames": 172,
+      "video_sha256": "0d6133675be0c0c07f5b344742cd6081103ec5f98af7bc99812005024e050334"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_017",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "92aee485c55878e953e4c2b0a82aa5241ce3693feb4a9ffe90ffb69f639d327d",
+          "robot0.right.goal_pos": "ef0024b6aad1f38d64a30a5ae7b9f4ec3e9982d518997db397877eac80c94f83",
+          "robot0.right.initial_joint": "49bf16f944d9b56ae6dc624d0cb19962f36f8461268642b091b35b11b75c7330",
+          "robot0.right.joint_pos": "49bf16f944d9b56ae6dc624d0cb19962f36f8461268642b091b35b11b75c7330",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "92aee485c55878e953e4c2b0a82aa5241ce3693feb4a9ffe90ffb69f639d327d",
+          "robot0.right.ref_pos": "ef0024b6aad1f38d64a30a5ae7b9f4ec3e9982d518997db397877eac80c94f83",
+          "robot0.right_gripper.initial_joint": "49bf16f944d9b56ae6dc624d0cb19962f36f8461268642b091b35b11b75c7330",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "36d5f5daf7cc2d89e80eca5d37972e117d130cbeb7f8a74ef517d93e9bd35cf1",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "f3f9b6acf2830d0504a62191a2e85c7b0623d82afee607d4f86f9b2f17a57ee2",
+        "state": "ad1eda6fc5013a9f8c69719abe40da0e092841d4a61de4817a4260ae1cb63776"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "7bb8eb99bd5c8370a3a1320650d723cf34daac4e3cad6f23908ca65ca59a1beb",
+      "video_frames": 401,
+      "video_sha256": "1e1402837037446366cb77c6859356ee25560e74f1a3fab4398dae42efa334ac"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_018",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "e510ff9448a9f6a0b8ac01e599d11de5b701fd0d0231ed5c68854d58b383e5e2",
+          "robot0.right.goal_pos": "62e5f15021ea25df676afc5927af95ec0cfbfd3895ab3d2141f81de484678a0e",
+          "robot0.right.initial_joint": "16959ae53ae9ac1f8fa248b07b61baef17d4c2558db6e7f6de0b234eb5111ffb",
+          "robot0.right.joint_pos": "16959ae53ae9ac1f8fa248b07b61baef17d4c2558db6e7f6de0b234eb5111ffb",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "e510ff9448a9f6a0b8ac01e599d11de5b701fd0d0231ed5c68854d58b383e5e2",
+          "robot0.right.ref_pos": "62e5f15021ea25df676afc5927af95ec0cfbfd3895ab3d2141f81de484678a0e",
+          "robot0.right_gripper.initial_joint": "16959ae53ae9ac1f8fa248b07b61baef17d4c2558db6e7f6de0b234eb5111ffb",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "f24a8ff919d09ebab5aad3ef37f4896cd44a706e500b9d8517f756b1daf327fe",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "17120c1182a21b1cf487334ded8ce009f867722385603e2d44f289882938a8fc",
+        "state": "9ce241e264a6f0824a92c3d8c9b7ab2be99a73a6f17e7609e0a342e0f5d09554"
+      },
+      "steps": 122,
+      "success": true,
+      "trace_sha256": "60ea7fd27ae39ad015a4d1b58f2571cc0597ece9677f014956c45c3402a8dc38",
+      "video_frames": 123,
+      "video_sha256": "f9956359c857353146ce52123ae28aec6c4f42f80190b7dbafccc293497726bf"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_019",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "4452b4e53cd823a52fa25dfe6bb9e9ac67f361cae21b1df130183444fbe51660",
+          "robot0.right.goal_pos": "6ae2d6236d55d5984028cda10d52aeba9cd4a4dc4b7ac968a6660f41ae9897bc",
+          "robot0.right.initial_joint": "c66c8cb26f3ac19233cc333c7cd061e916abeec269e8b47fb01891f8a71976fe",
+          "robot0.right.joint_pos": "c66c8cb26f3ac19233cc333c7cd061e916abeec269e8b47fb01891f8a71976fe",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "4452b4e53cd823a52fa25dfe6bb9e9ac67f361cae21b1df130183444fbe51660",
+          "robot0.right.ref_pos": "6ae2d6236d55d5984028cda10d52aeba9cd4a4dc4b7ac968a6660f41ae9897bc",
+          "robot0.right_gripper.initial_joint": "c66c8cb26f3ac19233cc333c7cd061e916abeec269e8b47fb01891f8a71976fe",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "ad54b2913dde5e06c0dded85947910f00f557a60947bbbcbd19f5eafd692c59d",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "e4812888bde363427fc7cf60505082559ce3c57e1f3731bdff0a5985671b5bbc",
+        "state": "a6592d97a274ef493bdc7dcf49c356c77c5bb39bb3b713c3c3b3858399e9bbe7"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "aa456d54db1b51223c978544bb1d90090d26462c732a56d83251e86417e84095",
+      "video_frames": 401,
+      "video_sha256": "6503bd2d00dce664cb5741a3bac473aa709e98a836bdfffb85768731ccd57a2d"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_020",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "eb4caeaf33f8e63da28a32ae2705b4afe9b1b92772bfe08cdf384f97c7a94a74",
+          "robot0.right.goal_pos": "64f65ae2f6be0bea71ce12bfdba64399485856ee5f5b6ed3f192bd6e8b403f14",
+          "robot0.right.initial_joint": "15e3e959f7396ca136cfc72f2cce722ba86d4a8daa6926920ad39cf221752db9",
+          "robot0.right.joint_pos": "15e3e959f7396ca136cfc72f2cce722ba86d4a8daa6926920ad39cf221752db9",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "eb4caeaf33f8e63da28a32ae2705b4afe9b1b92772bfe08cdf384f97c7a94a74",
+          "robot0.right.ref_pos": "64f65ae2f6be0bea71ce12bfdba64399485856ee5f5b6ed3f192bd6e8b403f14",
+          "robot0.right_gripper.initial_joint": "15e3e959f7396ca136cfc72f2cce722ba86d4a8daa6926920ad39cf221752db9",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "810302236ff1e3ddc063381b65c8738a4cab3df40e8457a392ba0dc6f026591f",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "1e9738234028c647e31dfffde5d4107d6f41ed2b8d4225a36f409b9f56b44469",
+        "state": "e28d801dfbfc7792a140f52cbe6957f21cbe2482f235cb0827b982bb24717146"
+      },
+      "steps": 165,
+      "success": true,
+      "trace_sha256": "2680311533632aa6ed7d88b0efe606013273412ac4fe32eb115a8237cc9f6dbb",
+      "video_frames": 166,
+      "video_sha256": "daa82c6bf39257f3cdf1f4b57255318ce55201ae4d0f41bdc310b3815de1ca30"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_021",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "801510f864eee6d6c9e0f8e6bae824305bb4d5f7db00f40711cf181f6b38bcf0",
+          "robot0.right.goal_pos": "f500ba9c8478ec6f399663c56e636b2796694f5d0eb14861936125d6e4c96774",
+          "robot0.right.initial_joint": "55b2f2e83870ab6cc982997cc75c34475bb21cce5a2eeae36c03b98df34759dd",
+          "robot0.right.joint_pos": "55b2f2e83870ab6cc982997cc75c34475bb21cce5a2eeae36c03b98df34759dd",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "801510f864eee6d6c9e0f8e6bae824305bb4d5f7db00f40711cf181f6b38bcf0",
+          "robot0.right.ref_pos": "f500ba9c8478ec6f399663c56e636b2796694f5d0eb14861936125d6e4c96774",
+          "robot0.right_gripper.initial_joint": "55b2f2e83870ab6cc982997cc75c34475bb21cce5a2eeae36c03b98df34759dd",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "828196947940c6b572f7ffeb89ff55068ba11f47308ed272bea5bdb90dd72901",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "69eb7b393dc30db0ec21bdf3dd008ed7fffdbc47d9e14170f29303334d8dd60b",
+        "state": "effeb63a08ef2c656f40f290b267f4954a1027b69b20785bfc1a2486eedbf0a4"
+      },
+      "steps": 200,
+      "success": true,
+      "trace_sha256": "cdc1dbbf98a185f0ddbae16f3c622e1f2234e3a2e75eca4e12f1896823b58d26",
+      "video_frames": 201,
+      "video_sha256": "ab34884851951ae3b557b9959c9b0e552b1ee03bc2901f1116c77bce28c81590"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_022",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "3b591c45f31d5d432fd2d373ad527ba456771f9089449c35d1541b35661d40be",
+          "robot0.right.goal_pos": "1ae18decf5900821df1fa1e516b144e3c3cd724561b7d368cf3818801ae82ba7",
+          "robot0.right.initial_joint": "17ce11f66dd44da7969e2533b1d43f88578a5e7e471b7e13ebd91eff3788c557",
+          "robot0.right.joint_pos": "17ce11f66dd44da7969e2533b1d43f88578a5e7e471b7e13ebd91eff3788c557",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "3b591c45f31d5d432fd2d373ad527ba456771f9089449c35d1541b35661d40be",
+          "robot0.right.ref_pos": "1ae18decf5900821df1fa1e516b144e3c3cd724561b7d368cf3818801ae82ba7",
+          "robot0.right_gripper.initial_joint": "17ce11f66dd44da7969e2533b1d43f88578a5e7e471b7e13ebd91eff3788c557",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "45b39d71ec58505504080ec82b3765dbddf58f7c88356b8053aa55bf7fe9da5a",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "655659e1d7506c9c2dc111c2e6a47170e1c590218c85ecc457d9346ccba920e8",
+        "state": "8f2d000b950191bcf2e8da68f985c09d81f718efa3e2690a2d19d0d6e2ab02a9"
+      },
+      "steps": 129,
+      "success": true,
+      "trace_sha256": "5bbd187c5275da614e616778523280bc27e51c306c6c6b50f90e23bd4ae61705",
+      "video_frames": 130,
+      "video_sha256": "6c32a94c397910fd6f875c33eb2862406bb10b6fb63d467e6a274e7d27ea6af8"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_023",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "6d1d9483babaa1be732b7e9c790879b9980ba2942f8e4d7ea135e1c97baecba9",
+          "robot0.right.goal_pos": "36d31fc56c71550ebd939cd62e07c9da038ebb77e7f894813995dac8c5499e99",
+          "robot0.right.initial_joint": "508ad033434ad4a5a3512fba8159f4296fc381d0e66b5fbe8bf8a1a75c0b09fe",
+          "robot0.right.joint_pos": "508ad033434ad4a5a3512fba8159f4296fc381d0e66b5fbe8bf8a1a75c0b09fe",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "6d1d9483babaa1be732b7e9c790879b9980ba2942f8e4d7ea135e1c97baecba9",
+          "robot0.right.ref_pos": "36d31fc56c71550ebd939cd62e07c9da038ebb77e7f894813995dac8c5499e99",
+          "robot0.right_gripper.initial_joint": "508ad033434ad4a5a3512fba8159f4296fc381d0e66b5fbe8bf8a1a75c0b09fe",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "d04b037fdf0fd765489dfcc60d2ff320c20ade38c4c99f6a3c2df333437e1c5f",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "3e8590d4419bc606a937eb4b7921f3e76fed938fcf9eb4fcf2588ad91a2b37dc",
+        "state": "965c15c6ef2802ddcb5dce683d2f450f6c05181eaf4fce5a45f753fe1fd519d7"
+      },
+      "steps": 147,
+      "success": true,
+      "trace_sha256": "c9fd5abcf044cea2bccc14af2a334809c3fb542aea457a0dd3770b1605945275",
+      "video_frames": 148,
+      "video_sha256": "95368344a6a5f49c0513d735a2ff1a5805bef9cfb3624a54f3509a0973a972de"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_024",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "bd94274fe7e9b2e416e4b43ca423347fe0f55615dc98429ad96b6c1359d635c5",
+          "robot0.right.goal_pos": "f8c6d942b4f77ee73d7fff94642984528c4795b915532f15be140f88e3b775e9",
+          "robot0.right.initial_joint": "a034d58d95a38288292d18815eeef62917504651e155eb56e59808b149aca6e9",
+          "robot0.right.joint_pos": "a034d58d95a38288292d18815eeef62917504651e155eb56e59808b149aca6e9",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "bd94274fe7e9b2e416e4b43ca423347fe0f55615dc98429ad96b6c1359d635c5",
+          "robot0.right.ref_pos": "f8c6d942b4f77ee73d7fff94642984528c4795b915532f15be140f88e3b775e9",
+          "robot0.right_gripper.initial_joint": "a034d58d95a38288292d18815eeef62917504651e155eb56e59808b149aca6e9",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "d3255a08f6b0747b973e8f0f5b7d5d8d420b93caa6822a12d85a5a26bc9bf66a",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "013fdaba540baebc18751cc023e7a7b76bfe222cfd2297df3369c7833a106efd",
+        "state": "772efcb7a77bb3940ca2b61fa135403cb4bda5cc44db4ce42e20b115ca958c55"
+      },
+      "steps": 147,
+      "success": true,
+      "trace_sha256": "84d99a246ea4a912163ca1453e69cd61a135f53aa5ba050bd656851598ab34b3",
+      "video_frames": 148,
+      "video_sha256": "d617b976976b3146f13865a8ff17669b7f9c34fc793013af078ff988e0b7201f"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_025",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "08a8929f93112381a733dc9322819d5efb94634916760b919c4b27d5605e7f91",
+          "robot0.right.goal_pos": "4968514475c3bcb1c82e4e4c9fb7f061762a8575cc3bb3147c3063f6528e2bf0",
+          "robot0.right.initial_joint": "fd331a2fbcc06ffd2b6ee44372d6ba70198ef4221d7279be93fa0d52ecb873c6",
+          "robot0.right.joint_pos": "fd331a2fbcc06ffd2b6ee44372d6ba70198ef4221d7279be93fa0d52ecb873c6",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "08a8929f93112381a733dc9322819d5efb94634916760b919c4b27d5605e7f91",
+          "robot0.right.ref_pos": "4968514475c3bcb1c82e4e4c9fb7f061762a8575cc3bb3147c3063f6528e2bf0",
+          "robot0.right_gripper.initial_joint": "fd331a2fbcc06ffd2b6ee44372d6ba70198ef4221d7279be93fa0d52ecb873c6",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "8d69f539c89a28ea6fc92f6b3047fbc67e1ccd6aa76141af4aa22a8ba24c06e9",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "c43e03fca6688821e38771e1f1b808c9642a1846daf88c6e09181af8689ac62c",
+        "state": "24620b3b8c796c9a2d02e62d73f4fb13b5aaa7043c3d4992befb75b1857085b7"
+      },
+      "steps": 172,
+      "success": true,
+      "trace_sha256": "28c6ead2365ae6e3b9294d8c12e8980df3d2ec1b3db0914653064490379113f2",
+      "video_frames": 173,
+      "video_sha256": "efd9285757fc6f4ea237f78c557f5a9acec28076d3962cdfbc0450082fb9e232"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_026",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "f532b2f52e9db22776bce87b6e486303ebd0c3d9110b3e1b1c2a685c406fbcaf",
+          "robot0.right.goal_pos": "6431fee4b3c1bccf46323f227462c7593767f7ef9c88e85d54be6154aae587d7",
+          "robot0.right.initial_joint": "4e03383a13da5d9472b0c7217f59b0a20248c2aa02a9194dec3f1501fedafd95",
+          "robot0.right.joint_pos": "4e03383a13da5d9472b0c7217f59b0a20248c2aa02a9194dec3f1501fedafd95",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "f532b2f52e9db22776bce87b6e486303ebd0c3d9110b3e1b1c2a685c406fbcaf",
+          "robot0.right.ref_pos": "6431fee4b3c1bccf46323f227462c7593767f7ef9c88e85d54be6154aae587d7",
+          "robot0.right_gripper.initial_joint": "4e03383a13da5d9472b0c7217f59b0a20248c2aa02a9194dec3f1501fedafd95",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "7d0caa0bd218e77ea9b72754150282230398b192cd02b5074a221b82dd0d67d7",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "925719fcb7815f78d74c6a97d98621f2d14a8e08623067f1931b26c59eabc486",
+        "state": "bd3592a059cd7883dfa9176e2ddc3e49cb84714d940e1a223dcc6cd01c920a5a"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "be11f073b94e9029f9253566c353e848eb01cf220e5ecda845aa0e3ba598c8b3",
+      "video_frames": 401,
+      "video_sha256": "95b640a27f6e76bbd9361cae45cbe07e3b4a19fea2a215b94c2f94ba935d794f"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_027",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "13cbe4f255046c559f362f343c5efb70b8985842a24083b9f67840aa38183598",
+          "robot0.right.goal_pos": "f9da4ba5f405e4eb1eb042462b042fd40083a0efa259222bdcb973791c784268",
+          "robot0.right.initial_joint": "9a14cf92d83d57c8d664f1a8916c11edb9d740549ea9eedaa95e4464a1d2cc28",
+          "robot0.right.joint_pos": "9a14cf92d83d57c8d664f1a8916c11edb9d740549ea9eedaa95e4464a1d2cc28",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "13cbe4f255046c559f362f343c5efb70b8985842a24083b9f67840aa38183598",
+          "robot0.right.ref_pos": "f9da4ba5f405e4eb1eb042462b042fd40083a0efa259222bdcb973791c784268",
+          "robot0.right_gripper.initial_joint": "9a14cf92d83d57c8d664f1a8916c11edb9d740549ea9eedaa95e4464a1d2cc28",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "bd08a5a646d1898502def8f6c1aa9b4c0cd5d990b6e27897c2002dd9aac04bbd",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "d636856211a15bf37564716fb035f2048527fa1a7f3074975169a5633d55a96c",
+        "state": "fd958d7b740f544097fa23a984b08d8bfb074f86c1763393e8da9cd0e887760d"
+      },
+      "steps": 146,
+      "success": true,
+      "trace_sha256": "a2d2d13f728bb050acf95a8583dac74dfd6ff61d17f63ec8058384fd63b80943",
+      "video_frames": 147,
+      "video_sha256": "f3a36552c4fb42904551060ac269bcc6dd70c00c53dc244b2197bd0c06ac87a2"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_028",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "a42a180878d627742e9f1b0e9c37bf9c60c0931973506e84f4a28299b8406f02",
+          "robot0.right.goal_pos": "c334b76c1df04fae431f1e746ecafae3cfc8fcd3c4e3cc454081937cd6a3ab38",
+          "robot0.right.initial_joint": "f1b8807a367667e857057fce1086649fc787b7ec7b8d35236271463602c47e46",
+          "robot0.right.joint_pos": "f1b8807a367667e857057fce1086649fc787b7ec7b8d35236271463602c47e46",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "a42a180878d627742e9f1b0e9c37bf9c60c0931973506e84f4a28299b8406f02",
+          "robot0.right.ref_pos": "c334b76c1df04fae431f1e746ecafae3cfc8fcd3c4e3cc454081937cd6a3ab38",
+          "robot0.right_gripper.initial_joint": "f1b8807a367667e857057fce1086649fc787b7ec7b8d35236271463602c47e46",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "bb2bf561d436deb3d64b61d6f3f41b3cf8cc8b625c10a7b8525307e300115cd5",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "8d6c25aaf57422f5a48a29075b581a31ef156761d7ec55958d5b62d1dcfa156c",
+        "state": "16a6b8569cddf6790246e915a7cc769fbc81e81d0e1d5b0af9bc5ca8bd4a7368"
+      },
+      "steps": 117,
+      "success": true,
+      "trace_sha256": "e71dbd7d4b2c806089506d2927a3ec8336a3169f6917797416532d2098fbb240",
+      "video_frames": 118,
+      "video_sha256": "9d6b1e2928de4ff73efba5c5937d3f35e5e7ba2f86aebf69b7c197ed1096ec99"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_029",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "094639180302368c66f89b87f61d31751e3f31cc5ad9c8c7810c358ab83e53fe",
+          "robot0.right.goal_pos": "eecea137ce272f59327d613ddba5a26f6668ed5ddc1e0e956afce6d58bed4857",
+          "robot0.right.initial_joint": "e39f6a787db85d3278de279442b52646afc75479ecc7b3517fd87caab9f06ece",
+          "robot0.right.joint_pos": "e39f6a787db85d3278de279442b52646afc75479ecc7b3517fd87caab9f06ece",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "094639180302368c66f89b87f61d31751e3f31cc5ad9c8c7810c358ab83e53fe",
+          "robot0.right.ref_pos": "eecea137ce272f59327d613ddba5a26f6668ed5ddc1e0e956afce6d58bed4857",
+          "robot0.right_gripper.initial_joint": "e39f6a787db85d3278de279442b52646afc75479ecc7b3517fd87caab9f06ece",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "8f06cfb50e45b8e5762711224b2da1c7dd05fa2cbc866736e13f1f163f239c04",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "83e5d6f707765856f866518d09732de2ddb840da37fa5730cabf84a8d38ce008",
+        "state": "ee2797d626f7ec7190c51fb1b3b8a61819efd750d3d2e6666345f899260ddc3c"
+      },
+      "steps": 119,
+      "success": true,
+      "trace_sha256": "9bc1c34dc38d608c05dadc7ced2b656f29b13f9eb738f847fcee8978292d2517",
+      "video_frames": 120,
+      "video_sha256": "8c56390dbf8374f3c95248926d1aae6e7e56d7bb2e0799312676800775364e4d"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_030",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "74f2f0c77eb47d31e13a7651de7b7fef05443bd6e471ebd6fed2aad96a20bac3",
+          "robot0.right.goal_pos": "49bee52e7babf9b43869425a8dcc25129baf0fb44783e0c9e1f15ba820a778ca",
+          "robot0.right.initial_joint": "b61d9f9449ab71c4810b8ca117238c3321a4e5d94586d40a016f1c5f24912d9d",
+          "robot0.right.joint_pos": "b61d9f9449ab71c4810b8ca117238c3321a4e5d94586d40a016f1c5f24912d9d",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "74f2f0c77eb47d31e13a7651de7b7fef05443bd6e471ebd6fed2aad96a20bac3",
+          "robot0.right.ref_pos": "49bee52e7babf9b43869425a8dcc25129baf0fb44783e0c9e1f15ba820a778ca",
+          "robot0.right_gripper.initial_joint": "b61d9f9449ab71c4810b8ca117238c3321a4e5d94586d40a016f1c5f24912d9d",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "9e6cba5a7c4b466133484375b85bb9193ac7b6ce67f186f6efa4a32ccbbf6607",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "cf83770b2bd1cd560cc661b74538124c1ac01b7efd3b7528abc6fdd241a74f2a",
+        "state": "abd4b4881aff7f2e625df7906deb01ae6657d2d8ed78fb5cb97f8ae9af706885"
+      },
+      "steps": 121,
+      "success": true,
+      "trace_sha256": "5d61050ef1d7af0cc7d0dfd385463451b7e5f7add76376b23beed9b8013355ff",
+      "video_frames": 122,
+      "video_sha256": "4d65ac64a49ae9253db8763377a74bbf549fabf8c8869f89e5a4548d0e2e5886"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_031",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "0f19e6573bbd0b21a786f9ed39c3783b164d96ba24b7ab425a13a85d4bfdfe97",
+          "robot0.right.goal_pos": "f766a9e96f055a60fff874eb540ef1e1c349477965a3c4b457ca6c5fc652e025",
+          "robot0.right.initial_joint": "d02bd64018954dc761960f122b317582b5f6c5c29d0f7b077b53bae1b4108ef0",
+          "robot0.right.joint_pos": "d02bd64018954dc761960f122b317582b5f6c5c29d0f7b077b53bae1b4108ef0",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "0f19e6573bbd0b21a786f9ed39c3783b164d96ba24b7ab425a13a85d4bfdfe97",
+          "robot0.right.ref_pos": "f766a9e96f055a60fff874eb540ef1e1c349477965a3c4b457ca6c5fc652e025",
+          "robot0.right_gripper.initial_joint": "d02bd64018954dc761960f122b317582b5f6c5c29d0f7b077b53bae1b4108ef0",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "12c1073666bf8f208d0b699cf0a4a867beca91be4cddc70be51885758f52d6ec",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "5b9d44658b83530f1864b74c925865a3c9716c6227ef1c9453bced9ba692f2f1",
+        "state": "606fbc3c2430f185e661cd629c1a3c3545efdd1b64be819053714b5f02b37572"
+      },
+      "steps": 135,
+      "success": true,
+      "trace_sha256": "132cd1db93e21326760361e6e31db8d0ec351006a66efb08ca83e223d19acebb",
+      "video_frames": 136,
+      "video_sha256": "0a619d02c5fb0bf812152cce5488353eaa07f68d0d40e278f415a0b81afa9fc3"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_032",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "74e2633e373f7876c3d41abd3807a83af113620077713a91e4179a827a041dcf",
+          "robot0.right.goal_pos": "58df00f67784e7f77768cd9a818bed65f78ce5d350c3fbd2ceb34dd827ec92fb",
+          "robot0.right.initial_joint": "5eb78e699804e277d233caf67c94a634d662cc5c96095d36a77a2d3f33c046a5",
+          "robot0.right.joint_pos": "5eb78e699804e277d233caf67c94a634d662cc5c96095d36a77a2d3f33c046a5",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "74e2633e373f7876c3d41abd3807a83af113620077713a91e4179a827a041dcf",
+          "robot0.right.ref_pos": "58df00f67784e7f77768cd9a818bed65f78ce5d350c3fbd2ceb34dd827ec92fb",
+          "robot0.right_gripper.initial_joint": "5eb78e699804e277d233caf67c94a634d662cc5c96095d36a77a2d3f33c046a5",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "36e1b68cb5825befc9c7012f54934b34ea8e19d28b28606cc233b2b509cfc78a",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "1d484ce246d7a57c6db26af0004567626265e4f844e3560a29ac9cc60f229a77",
+        "state": "b867439b4878ea116684b76d8f526d9862754fd22fcb4b59ea2ed6c3d952f0d5"
+      },
+      "steps": 284,
+      "success": true,
+      "trace_sha256": "a7b55edd834409411e4842fc45c9fdfc6efd2a1c0bafdab3b75a1b707869556e",
+      "video_frames": 285,
+      "video_sha256": "f7e9557a85d82410905b3654e34a74cbe9874c8cb9e9862b8cea88840db4ac4c"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_033",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "0663e910ad6255d2b4844237d14bfa28fae96de66ae639925f7e84452c17060a",
+          "robot0.right.goal_pos": "311f11c6093df884365654ffae3454f9a9d5a8f9ebac6c456416fbc0c53ecbfb",
+          "robot0.right.initial_joint": "f7e5225d3d302f25c43bbd0144809c595ffb834a1f84fce9e4525b073b4626cc",
+          "robot0.right.joint_pos": "f7e5225d3d302f25c43bbd0144809c595ffb834a1f84fce9e4525b073b4626cc",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "0663e910ad6255d2b4844237d14bfa28fae96de66ae639925f7e84452c17060a",
+          "robot0.right.ref_pos": "311f11c6093df884365654ffae3454f9a9d5a8f9ebac6c456416fbc0c53ecbfb",
+          "robot0.right_gripper.initial_joint": "f7e5225d3d302f25c43bbd0144809c595ffb834a1f84fce9e4525b073b4626cc",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "0e4e26837e8a419a85a180fb3f7e248cd3f4db379cc6138e968b7230a931e333",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "5e17bf7a92b51875698394425356be6dbb2ee7d20f07206be0d212916f3709fa",
+        "state": "7a724128398e9bad3b0e8bd7ca7c713365b7a2e7f6b333a0116f135f00b99dd6"
+      },
+      "steps": 152,
+      "success": true,
+      "trace_sha256": "e3c2245237416ed64167ceb003c43f7bc58644342353598a418a2d02a487b372",
+      "video_frames": 153,
+      "video_sha256": "a28db4d893e2937d608160c5465d3e3a90a5d6ce9d9d7443e9a50508199a3ce6"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_034",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "3e4a824efc4626ec5c4b8adcfedcf1886ad5b4eee83456211f4cb2a280c855b0",
+          "robot0.right.goal_pos": "5294dd4ffc056c81f5b2cdaddafdeb91713f7fcb23fe3984bf199b3269306066",
+          "robot0.right.initial_joint": "630863037e107df69a5256a1d3d2c60f1fa7fcf9e4c634a200a2ba171e065c14",
+          "robot0.right.joint_pos": "630863037e107df69a5256a1d3d2c60f1fa7fcf9e4c634a200a2ba171e065c14",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "3e4a824efc4626ec5c4b8adcfedcf1886ad5b4eee83456211f4cb2a280c855b0",
+          "robot0.right.ref_pos": "5294dd4ffc056c81f5b2cdaddafdeb91713f7fcb23fe3984bf199b3269306066",
+          "robot0.right_gripper.initial_joint": "630863037e107df69a5256a1d3d2c60f1fa7fcf9e4c634a200a2ba171e065c14",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "368d0f48937796b5de1677bb8d37ba8b92521f16f62fb7661015620a5c1ff3d1",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "fbcdeefcf1b3a6d78fbf2e2b6f469ae324e4c5f456c413f60dbc924a463f3042",
+        "state": "3a3c87fd797471b7154910e7b06d88f9b69165f3f74a1f2944ab37024b215bfc"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "c25fcf443d43d1e10a3977b20409a5519b61b2301630888329b2cb0869577a17",
+      "video_frames": 401,
+      "video_sha256": "59ff6bafc14f8d9ad9e3fa89ea5aad80004052c20652760d82377d50d68177d2"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_035",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "63ed05ab671bb33827e282ae986f0178317bccdf628301c92e32224ceba3b9cf",
+          "robot0.right.goal_pos": "b16bd9b21fa1ce0656c0d5fec0e32ab01f73bf3c377ad20b1338402fa58ec47b",
+          "robot0.right.initial_joint": "22ed1a79df711594de540d50320c775ddd5123ecd769892fe1c9c99d1b73c75b",
+          "robot0.right.joint_pos": "22ed1a79df711594de540d50320c775ddd5123ecd769892fe1c9c99d1b73c75b",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "63ed05ab671bb33827e282ae986f0178317bccdf628301c92e32224ceba3b9cf",
+          "robot0.right.ref_pos": "b16bd9b21fa1ce0656c0d5fec0e32ab01f73bf3c377ad20b1338402fa58ec47b",
+          "robot0.right_gripper.initial_joint": "22ed1a79df711594de540d50320c775ddd5123ecd769892fe1c9c99d1b73c75b",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "5cd2c7084167a3625b36d9ab931b29d8dadcc948772af8b77b709c41e28ffaee",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "38717e7d5ce5e139dea32917b59a0ec2c340947fe9a20161841d522eff20e8e4",
+        "state": "b40796f4db603016d63612e568ea2d47ed9c90e2a290419f19652a2846d9e0ba"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "da14b7edba8cfefd91d47cb30e9e728a5198478efc8ed8adde43056f101a0531",
+      "video_frames": 401,
+      "video_sha256": "8a96c8b4bfa0edec5fd9609fc285da0fb30bf5ed9e8943ae9b292a919b55261a"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_036",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "93ece5f16d00d18b55cbb435d5359457580161804cb854810c02b8053a8160f1",
+          "robot0.right.goal_pos": "d096509217d256b3fb724c3ad04c43bb483f2ee8639f1df7813fd21c9cac5040",
+          "robot0.right.initial_joint": "b89db538915e3bfacc4d3b48a863934e74b586111decee01fd8ffe14e76f409f",
+          "robot0.right.joint_pos": "b89db538915e3bfacc4d3b48a863934e74b586111decee01fd8ffe14e76f409f",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "93ece5f16d00d18b55cbb435d5359457580161804cb854810c02b8053a8160f1",
+          "robot0.right.ref_pos": "d096509217d256b3fb724c3ad04c43bb483f2ee8639f1df7813fd21c9cac5040",
+          "robot0.right_gripper.initial_joint": "b89db538915e3bfacc4d3b48a863934e74b586111decee01fd8ffe14e76f409f",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "1a28938de44db5c1ebdae1409e2a50c3e26e120b634f17818ec61807de06523f",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "4f33ef9298dfe3918b6a1f5c951f5aced4a97f43066c01101661f45b4d74648e",
+        "state": "2fcada011100fd36b9abe1a2149d374b98f40b07c3d1711ec6f1acb90a40a33f"
+      },
+      "steps": 234,
+      "success": true,
+      "trace_sha256": "e5477ef6cbc64cc9c39c71bb69b3e609730651df490299e991a5ba409bd73a58",
+      "video_frames": 235,
+      "video_sha256": "a97334b12f36559444224148017b833dd6e7d71aac22ce6d47cb7be05b6e5321"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_037",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "569e23850f6b0273506e37a09efbb4d2abfe9868ca68480041d1e949e924f433",
+          "robot0.right.goal_pos": "b5c5bc4055809c0b15c53a190f783854607ec768aeb4fbb968ac1d29c405c9f2",
+          "robot0.right.initial_joint": "023c13b272804a5207a4e8b9cf0a3c3340461b2942ff8dd1d2fda16d50b0a20a",
+          "robot0.right.joint_pos": "023c13b272804a5207a4e8b9cf0a3c3340461b2942ff8dd1d2fda16d50b0a20a",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "569e23850f6b0273506e37a09efbb4d2abfe9868ca68480041d1e949e924f433",
+          "robot0.right.ref_pos": "b5c5bc4055809c0b15c53a190f783854607ec768aeb4fbb968ac1d29c405c9f2",
+          "robot0.right_gripper.initial_joint": "023c13b272804a5207a4e8b9cf0a3c3340461b2942ff8dd1d2fda16d50b0a20a",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "552e3520306fff75a0f14eb84fd238120c687f5a687c13e5008dc7a8eb8d46bf",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "f56eb67f1eebbb18e856b305911b724104b169157959de8b6027d1e47b74fce6",
+        "state": "ac9cb645271fd23705c7ccb41808a35876c548e4352e32dee85045533cd98cf9"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "65cd5746347eea8eead6f6e4aa8e0315932bd6d2c54886294f73228ff4348bee",
+      "video_frames": 401,
+      "video_sha256": "e5323037b6f1153dc8872f68970bc0ac0369276ac170b0cb32d765e7630ad3a7"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_038",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "406345945af18cecae1caa66d8cf80456a6ce79773fbfd654ca402eaa4638493",
+          "robot0.right.goal_pos": "877687e2b51788c0ab94d7eae86abb1d846fa6905d1e858fdf426293a1faed0c",
+          "robot0.right.initial_joint": "37c8f5e3b0e5a47cb13dbec3ea222c49593b3790ee9c154e4efb9739e596b5e7",
+          "robot0.right.joint_pos": "37c8f5e3b0e5a47cb13dbec3ea222c49593b3790ee9c154e4efb9739e596b5e7",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "406345945af18cecae1caa66d8cf80456a6ce79773fbfd654ca402eaa4638493",
+          "robot0.right.ref_pos": "877687e2b51788c0ab94d7eae86abb1d846fa6905d1e858fdf426293a1faed0c",
+          "robot0.right_gripper.initial_joint": "37c8f5e3b0e5a47cb13dbec3ea222c49593b3790ee9c154e4efb9739e596b5e7",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "609b4560a716260bdde50f54e782ed8b304e36839bb4fa271cd31c058603c458",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "63f7b06f09eeca46a31182a65fc0fbcba6ee8b1e5d0d60547fe7c25a7f9a7dc3",
+        "state": "a3f6f52ab9aa239d8ad2760f6bcf218a9f240fda06f6f34b6a1b7822fe8b103b"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "ee60041420bd9cbef55d9c940a5b921c074682cb7b78118ed29c8bf3904df06b",
+      "video_frames": 401,
+      "video_sha256": "030915ef473a6b607b8337956245d731257c543a3bd0dae3a5989c046a8513df"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_039",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "8ba4f96702d2e3afa32584cda5740c8a28329a64e9230e77605f937e4cd0f21a",
+          "robot0.right.goal_pos": "7cc9b8532930058ddadc5f14ce5452ca4546387393dee45a2800bd759e017f59",
+          "robot0.right.initial_joint": "63cb6f65bbee2f2bb4bc9d9821165217a12fb5baf84ad2df3ed429a9996fad94",
+          "robot0.right.joint_pos": "63cb6f65bbee2f2bb4bc9d9821165217a12fb5baf84ad2df3ed429a9996fad94",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "8ba4f96702d2e3afa32584cda5740c8a28329a64e9230e77605f937e4cd0f21a",
+          "robot0.right.ref_pos": "7cc9b8532930058ddadc5f14ce5452ca4546387393dee45a2800bd759e017f59",
+          "robot0.right_gripper.initial_joint": "63cb6f65bbee2f2bb4bc9d9821165217a12fb5baf84ad2df3ed429a9996fad94",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "3a02cc85926e368dcedbbc81f8a103817b91ba076a73874b086867eec3e907fa",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "fc5bacce97e1d42c5c96f3e35d6e4a64b1932d65bd54d56a7d85d1197aec9932",
+        "state": "4c6426c2ca5528677a8cf3beef8154e2dbf3c1cd40328d5f40970323d002f5d1"
+      },
+      "steps": 135,
+      "success": true,
+      "trace_sha256": "298b4375921fb7c5b23a300bebef5435d4e5f77ced76ad22aea3e947313b6e14",
+      "video_frames": 136,
+      "video_sha256": "dbcfaa9d518bb5bf5bb60256b28d8457631978b740b3ffa45e0cc11f613baa11"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_040",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "5ad91a6fd83f4fdff90c5400574e400aa35bcabe4b918815810897ec58c2e66f",
+          "robot0.right.goal_pos": "6c4b802b4a9fded336c38013792267e902655ffa1c8f81c1356d7d3ca217744c",
+          "robot0.right.initial_joint": "6b1dda952778437dc946afde8d0a400ca56a6a0db506c32ed057455c2bb77b8a",
+          "robot0.right.joint_pos": "6b1dda952778437dc946afde8d0a400ca56a6a0db506c32ed057455c2bb77b8a",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "5ad91a6fd83f4fdff90c5400574e400aa35bcabe4b918815810897ec58c2e66f",
+          "robot0.right.ref_pos": "6c4b802b4a9fded336c38013792267e902655ffa1c8f81c1356d7d3ca217744c",
+          "robot0.right_gripper.initial_joint": "6b1dda952778437dc946afde8d0a400ca56a6a0db506c32ed057455c2bb77b8a",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "09eb6a246d9e1f14eb7a8eaa3a3695d2c1cffb10aa78c8b0e670a3431e4b72c5",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "4cb498bdd10b60935b312f14b29dae158c1f1d4e2cac0a1f1a72f11194a0cf99",
+        "state": "89952ee651578425ae79b1d605e82b54452cf0e7ab32f6496dd7c05db99a056a"
+      },
+      "steps": 236,
+      "success": true,
+      "trace_sha256": "f2c48aea6e417a937eae60d2164680bcbaf7086c793940006d90e36edf3436af",
+      "video_frames": 237,
+      "video_sha256": "a385d7ac2f0dbbb0492f2ed3fd6c3edeb12940336bc4211b78ab61854f840aac"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_041",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "e3a5dfd40884efa9f8a4814e13f9af2d00fd07ef16d921eff7a5438aee24b088",
+          "robot0.right.goal_pos": "cc5892f1d6dc9550a61ea2190d9679ce97dd19ffef7571207a808a8d522b0cc1",
+          "robot0.right.initial_joint": "f5b0ae9d77a1a6749ce50194f1b05e5acb4ea32c4dc1920d1a2fa0a44ff79661",
+          "robot0.right.joint_pos": "f5b0ae9d77a1a6749ce50194f1b05e5acb4ea32c4dc1920d1a2fa0a44ff79661",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "e3a5dfd40884efa9f8a4814e13f9af2d00fd07ef16d921eff7a5438aee24b088",
+          "robot0.right.ref_pos": "cc5892f1d6dc9550a61ea2190d9679ce97dd19ffef7571207a808a8d522b0cc1",
+          "robot0.right_gripper.initial_joint": "f5b0ae9d77a1a6749ce50194f1b05e5acb4ea32c4dc1920d1a2fa0a44ff79661",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "31c6b0e53e64e569727e7b93d1100f74421d72b5e03e3a2a841f5716c48f94e0",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "a6ed9e6d9a87d97b02dc57adba93bf28efd0158901ba73fa76bf9b1c8be3b71d",
+        "state": "0234e2274c3118378156efc981bd48c66aaa26dd6ba7d916c2a0ea500571ffb9"
+      },
+      "steps": 164,
+      "success": true,
+      "trace_sha256": "0e47e48f57b910047855575a9a9af982cdeb12ea5f5ffab0a20ce01e99826598",
+      "video_frames": 165,
+      "video_sha256": "78227bc13503440aae5249da42f8f042f3378fc7efc6ff826d7c41655db14eec"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_042",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "396c951675f767d53d0c8c7d1645dc789b91ad94d32404d08cf3e0121467b258",
+          "robot0.right.goal_pos": "a88baaa70b00ee6a32edcf3233e2283fb2f651ccc7b55691986e7c7bd0f55acc",
+          "robot0.right.initial_joint": "dfe9a348cd772a979b1449e0dfaee653c0d9b9d0c264710b16242cfd2abeb536",
+          "robot0.right.joint_pos": "dfe9a348cd772a979b1449e0dfaee653c0d9b9d0c264710b16242cfd2abeb536",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "396c951675f767d53d0c8c7d1645dc789b91ad94d32404d08cf3e0121467b258",
+          "robot0.right.ref_pos": "a88baaa70b00ee6a32edcf3233e2283fb2f651ccc7b55691986e7c7bd0f55acc",
+          "robot0.right_gripper.initial_joint": "dfe9a348cd772a979b1449e0dfaee653c0d9b9d0c264710b16242cfd2abeb536",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "c620d791d4fd5ac918a555795e6e3027db6c84d3713e216cd1c5f5d7be0c877a",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "a04fc7771f450e775bfc5109bcb1644d65a95ae5dbcfc939a3e2a951974d8807",
+        "state": "4ace1c2576f9ca296773222ba69159f6dbdc1a9a81c3d6e8e375c7144f07d2df"
+      },
+      "steps": 165,
+      "success": true,
+      "trace_sha256": "a26b2570bf9ef6a73ba8e1731668804589c98d6bbccd5f38c5428b2079c334f0",
+      "video_frames": 166,
+      "video_sha256": "10105b0517dfcb2c745f3ffe139448b125d228ad58ba005aaa953017512f2fee"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_043",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "d77c55d7d42284bd99b69ebf0e904318848f5a0cec032584816941dcae1e37df",
+          "robot0.right.goal_pos": "c4c8b5202e296b246d8ee1a659977a240ecda3ed375438cc9c76c9aa8127f2ec",
+          "robot0.right.initial_joint": "2fc514268021fa92d12b29783f7f63f3812c863f84fb54bb668f8655127ffd8c",
+          "robot0.right.joint_pos": "2fc514268021fa92d12b29783f7f63f3812c863f84fb54bb668f8655127ffd8c",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "d77c55d7d42284bd99b69ebf0e904318848f5a0cec032584816941dcae1e37df",
+          "robot0.right.ref_pos": "c4c8b5202e296b246d8ee1a659977a240ecda3ed375438cc9c76c9aa8127f2ec",
+          "robot0.right_gripper.initial_joint": "2fc514268021fa92d12b29783f7f63f3812c863f84fb54bb668f8655127ffd8c",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "1f7cf69b80155870d3e29c5126706e20af1336cb2145aab4f8be6a46aab984a2",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "0471cc462522ff181e10f14148c17ffc93fd57ffb49dc019ff72cc2f112580f4",
+        "state": "e0f48f914da3f2046bfcd467956cdcc5fed70a5f908419674edac74497344d7d"
+      },
+      "steps": 135,
+      "success": true,
+      "trace_sha256": "e2631d7d7b8abf3f55be5c44c41d1afe3b797c279d4b710d57373359f182d00b",
+      "video_frames": 136,
+      "video_sha256": "78b725e067b22bf755c3a849aed0a2588da79cc275f720f8dc276defdc33588c"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_044",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "cf4431e4bd578ee7cd0d83664ef575e5a71f0deeb7f5d2876091aa819a7aac2e",
+          "robot0.right.goal_pos": "488fcda079ed7993e4acca56bafd2a685e1cd7e85d57842310f81664775a6005",
+          "robot0.right.initial_joint": "6625289734ea77c4a1003b0472181ce933d8fadf2ea5f45d7ee4ce17f583ced9",
+          "robot0.right.joint_pos": "6625289734ea77c4a1003b0472181ce933d8fadf2ea5f45d7ee4ce17f583ced9",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "cf4431e4bd578ee7cd0d83664ef575e5a71f0deeb7f5d2876091aa819a7aac2e",
+          "robot0.right.ref_pos": "488fcda079ed7993e4acca56bafd2a685e1cd7e85d57842310f81664775a6005",
+          "robot0.right_gripper.initial_joint": "6625289734ea77c4a1003b0472181ce933d8fadf2ea5f45d7ee4ce17f583ced9",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "9fd5a949b9d7ac495eb93bf515d43d546f787319a5b6a7f76575fdd2eba99ff3",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "eca93d601408e3266c2b4e717c58a5d00d8892da0601b9e6f41e409e0e7ce862",
+        "state": "90d620d052a7b31a7c40118893f0affd35f63c1fd5a04807f186cd850483093f"
+      },
+      "steps": 167,
+      "success": true,
+      "trace_sha256": "d257f80e641fcad5f6d8fadffff4834405834b2975eedaa6a29bbb23e93fef86",
+      "video_frames": 168,
+      "video_sha256": "3a1fbd2a04de46421b2092cddb23aae5bc7fee9eab628728227ee18c799336a8"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_045",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "406824c897fa6a30bf31e392f0b1d77d732dfb33e961c97918d20635a0b233f7",
+          "robot0.right.goal_pos": "d6eb5ed3026f97802be25a3483afe6c0dbf84a1969ab6b4686213719b3196fcd",
+          "robot0.right.initial_joint": "59c40207a06ebc58d5dbffbdf21918b0612cf381cc6e9b9aab54d4dac6568879",
+          "robot0.right.joint_pos": "59c40207a06ebc58d5dbffbdf21918b0612cf381cc6e9b9aab54d4dac6568879",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "406824c897fa6a30bf31e392f0b1d77d732dfb33e961c97918d20635a0b233f7",
+          "robot0.right.ref_pos": "d6eb5ed3026f97802be25a3483afe6c0dbf84a1969ab6b4686213719b3196fcd",
+          "robot0.right_gripper.initial_joint": "59c40207a06ebc58d5dbffbdf21918b0612cf381cc6e9b9aab54d4dac6568879",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "e2280c5c42266e29dbd61762646c9359e2c6eb122c0d00b4c93d7f4777dd51b7",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "52293ad84177271d7649de77695ec8501d720d046ade541094c9f6566c227312",
+        "state": "51af48d4daf51cdd38151f9f67d2ea71cdbf9796b755beb3097ca2a2d1b7cf2e"
+      },
+      "steps": 111,
+      "success": true,
+      "trace_sha256": "484f4fbb117467ba126cbc480dd42eaf433bffbe4231ff9de20087ab621ecb13",
+      "video_frames": 112,
+      "video_sha256": "5fddff7b006c9f718a35bf622180228de566677021784417487688497f1d3cba"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_046",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "249dba97ae3c36959b662eaa5becd58cf807078ae3fa7cf2ae5a853ea4843482",
+          "robot0.right.goal_pos": "88ace790e96deff6fb25257e2cb0e0740a6169aef5b13e1a846b406964651ad6",
+          "robot0.right.initial_joint": "50327d92bbf2e630236f734ac7df11a7c72ee593c6f673793e5cdb7cbc91c5f2",
+          "robot0.right.joint_pos": "50327d92bbf2e630236f734ac7df11a7c72ee593c6f673793e5cdb7cbc91c5f2",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "249dba97ae3c36959b662eaa5becd58cf807078ae3fa7cf2ae5a853ea4843482",
+          "robot0.right.ref_pos": "88ace790e96deff6fb25257e2cb0e0740a6169aef5b13e1a846b406964651ad6",
+          "robot0.right_gripper.initial_joint": "50327d92bbf2e630236f734ac7df11a7c72ee593c6f673793e5cdb7cbc91c5f2",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "2ee2e972a80821647931b62bb9372a066dd6cfcf0fea493fbc45f788f1d026d6",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "2fedf1fc636457209b60fc479aebe90a97bc76fbfc99ab1f7595428256e4d01b",
+        "state": "c8d75e4c0a5319d127b4a7511a06ae465ed17683fb48d2a7ef0f085dea1609d8"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "fda69d8d506be51d4dcafab798b76a3a839ccdca5cf06c1e18a4166767256a80",
+      "video_frames": 401,
+      "video_sha256": "af416fe36b856c8b0c426aa53b07bb2438c65aef54dd2a7537e9c260a9f1c2dc"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_047",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "a699c57c6f5a6224d6acabc16f4050f605c12ddfd67b20039098df3fdfef1fbe",
+          "robot0.right.goal_pos": "26fefebdcec874a62a889c75480093c2452c68f82117eae8aa9e9605f6e524a2",
+          "robot0.right.initial_joint": "600a76e030ddb6119d492ad2feacbce36ab06529edf3fddde81925305e5e0d87",
+          "robot0.right.joint_pos": "600a76e030ddb6119d492ad2feacbce36ab06529edf3fddde81925305e5e0d87",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "a699c57c6f5a6224d6acabc16f4050f605c12ddfd67b20039098df3fdfef1fbe",
+          "robot0.right.ref_pos": "26fefebdcec874a62a889c75480093c2452c68f82117eae8aa9e9605f6e524a2",
+          "robot0.right_gripper.initial_joint": "600a76e030ddb6119d492ad2feacbce36ab06529edf3fddde81925305e5e0d87",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "6df6275ced527d6a4de6f7c68f3ba0be3b16d8beb0dbd4d725cf030d19bc88e0",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "e7802b300682c164ce373bc3fded53763774e3f8cfcd29b65258ebdd7cd734ac",
+        "state": "c2a971f8bdbf318b3de479d290355825579005c341ca3e85f8528697dc63f2bf"
+      },
+      "steps": 136,
+      "success": true,
+      "trace_sha256": "9ba76638742d092d3e9de2746bf794fe562999f1e256454eec3e6b739c5cb883",
+      "video_frames": 137,
+      "video_sha256": "ff5c85c5bb71c8a41f1e926d687b65e4b17eb2b52c6f448861f585ccb1cf7c33"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_048",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "283c231e7fa18ab54983f1e1cf95763cab63f9c7b0ea6da726c0f14e3ca1a9a8",
+          "robot0.right.goal_pos": "b896e6e8c1f017769b8660f48ae1c5cc73316edb76370090f8abbe32fd90f0d5",
+          "robot0.right.initial_joint": "9fdb3d161a8d657cb44a3895ad6eee73fd2e57b0f666fad96beb6323e9b97b80",
+          "robot0.right.joint_pos": "9fdb3d161a8d657cb44a3895ad6eee73fd2e57b0f666fad96beb6323e9b97b80",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "283c231e7fa18ab54983f1e1cf95763cab63f9c7b0ea6da726c0f14e3ca1a9a8",
+          "robot0.right.ref_pos": "b896e6e8c1f017769b8660f48ae1c5cc73316edb76370090f8abbe32fd90f0d5",
+          "robot0.right_gripper.initial_joint": "9fdb3d161a8d657cb44a3895ad6eee73fd2e57b0f666fad96beb6323e9b97b80",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "dd3a8b991761b7b7c13d770bf79bcf2c31ea92c6e010ad993043b081cedb4707",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "eceed4f621f020bde10a7b2e111bc1df2dc5d6054f9bdca199e8aab154f53cc8",
+        "state": "2e79b475e7fc1e9fcb64b7c0062833957b372eea4d883660dfe784038ba5ca4d"
+      },
+      "steps": 115,
+      "success": true,
+      "trace_sha256": "8c49276ea7c4f20be6a12985f99c07f36c8e6549cf067c77e2591e5e35c74942",
+      "video_frames": 116,
+      "video_sha256": "6b6a9ddcbbaa430e46c6a945ea3e20bc043d6ac59c4beb06587a62787a1258f9"
+    },
+    {
+      "budget": 400,
+      "episode_id": "confirmation_049",
+      "initial": {
+        "controller": {
+          "robot0.right.goal_ori": "5b2e95a37b5067241bf092039060235665ca30114a73d030341a0401fef2cb87",
+          "robot0.right.goal_pos": "3a78c1558d247b992df7428f5d4b0cb4f1568d6738f6042f94551c27407e8a45",
+          "robot0.right.initial_joint": "7fbebc936916c5c6c6bd78f52b7225d15d046a7d0401e7588b4a89e83fd74daa",
+          "robot0.right.joint_pos": "7fbebc936916c5c6c6bd78f52b7225d15d046a7d0401e7588b4a89e83fd74daa",
+          "robot0.right.joint_vel": "6a8d090781b09fbc8fe9426ae3646aaa1cac46270cc57c8838a2cdf402ecd146",
+          "robot0.right.origin_ori": "c59bc5c1d0397dea88f66ad891c84a2503af41268effb21648832144932b3650",
+          "robot0.right.origin_pos": "2ec34d8482c6b50307c27e72aa31b82684592d69ec343ce2397f5f15b9507c14",
+          "robot0.right.ref_ori_mat": "5b2e95a37b5067241bf092039060235665ca30114a73d030341a0401fef2cb87",
+          "robot0.right.ref_pos": "3a78c1558d247b992df7428f5d4b0cb4f1568d6738f6042f94551c27407e8a45",
+          "robot0.right_gripper.initial_joint": "7fbebc936916c5c6c6bd78f52b7225d15d046a7d0401e7588b4a89e83fd74daa",
+          "robot0.right_gripper.joint_pos": "1eb1387bef3f53297e7b1e7f85ba3a07abd40492e112f262c1e92b8f1dc119ba",
+          "robot0.right_gripper.joint_vel": "bbce8ef5c163b80b0189031f43dffdaaebacd527a569769465710fb360e507b5"
+        },
+        "hidden": {
+          "act": "b037cbc9dee89448b6d0833fcff33a5d91b340ece6aadd2f54de61bf6169c339",
+          "ctrl": "2b79ce3894bd5ae6948c804696b28caace89dea5beebd3f72b3072ebec6e9b12",
+          "qacc": "70c775fec3c5eca5fc652e574b8db82293f4cbd95d5c55fb656ad2c7b8d3c53f",
+          "qacc_warmstart": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "qfrc_applied": "15354f1d6f1d62f00f4a04b9e0d56ba6040064616ce629fcec7bee94f9496796",
+          "xfrc_applied": "e66cb4c811e1d7b6823f06892d12e56279ea1938a381ca6f0a0d5feb991d1930"
+        },
+        "rgb": "98d43bf7f178023a536f9f867ecba5752fdaa8894399bb2795d09797ba6de209",
+        "state": "4414525f9de8e0695d5fd4e66939a958358b29e8db66aae17fad813d0454657a"
+      },
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "02dfb54d76f7aca580190984016603f23e2747c6b06babafe17eed7b9030975d",
+      "video_frames": 401,
+      "video_sha256": "daf2b55bc54108a54bc575f9c0cbcbe978f65579bfe5c7e2528ee5856813689a"
+    }
+  ],
+  "renderer": "egl",
+  "renderer_validation_sha256": "b33d9e54514e027c6639cff6e90d282a706eda0231807b94753c69c50e93bbe2",
+  "seconds": 333.054687983,
+  "status": "passed",
+  "successes": 36
+}
