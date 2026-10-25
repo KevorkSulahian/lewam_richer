@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-10-25T18:10:40.576168+00:00",
+  "owner": "fc-01M5T43REKWXNJ8TAXGBVZY5NW",
+  "provenance": {
+    "approval": {
+      "approval_quote": "do it",
+      "approved_at": "2026-10-25T18:07:18.174032+00:00",
+      "authority": "Current do it approves the stated repair/missing-pair continuation; previous user authorized higher completion runway. Fresh bounded recovery allowance; old consumed record stays unchanged.",
+      "automatic_next_stage": false,
+      "budget_usd": 0.75,
+      "cpu_cores": 8,
+      "cpu_only": true,
+      "execution_seconds": 3600,
+      "gpu_allowed": false,
+      "memory_gib": 16,
+      "new_fits": 2,
+      "passes_per_fit": 10,
+      "pricing_checked_date": "2026-10-25",
+      "pricing_source": "https://modal.com/pricing",
+      "recovery_checkpoints_allowed": true,
+      "requested_compute_with_idle_estimate_usd": 0.58962464,
+      "retries_allowed": 0,
+      "reused_fits": 2,
+      "run_id": "state-flexibility-recovery-v1",
+      "scope": "Versioned continuation of only the missing final-block pair. Preserve failed attempt and both completed frozen fits; reuse exact saved input cache. No full-study restart.",
+      "simulator_actions_allowed": 0,
+      "startup_seconds": 600,
+      "status": "approved",
+      "user_explicitly_approved": true
+    },
+    "git_head": "c4ca53638c4a0fc67a59f5eb1d9f0236af886460",
+    "sources": {
+      "experiments/rich_supervision/STATE_FLEXIBILITY_RECOVERY_INPUTS.json": "0c69add64b103e808aa17c3a894c5029cde8c41b3d9b44fc33b3326af55c8cd0",
+      "experiments/rich_supervision/STATE_FLEXIBILITY_SELECTION.json": "8d9bcd1dd560f06773508c6809a675a0f3f88eae82b48ba274291e10da5627ea",
+      "lewam/rich_supervision/state_conditioning.py": "35bba5bc6ff1a5f5441bfc1350d6b166623a9514f466bee6ef39cbd89189f933",
+      "lewam/rich_supervision/state_flexibility.py": "11ce238f42c1951ad84eba5175434e2167b89958ea522e9892052a77e021f922",
+      "lewam/rich_supervision/state_flexibility_recovery.py": "bfcc65641dc3b2dc3d36246480324e6243577e5b75a28b73b58ded09ac4dacd2",
+      "lewam/rich_supervision/state_information.py": "aacde8aba7be35f5c31e06b1db1d73a20b67fd0e02025fdbf3fc8f051f4285b7",
+      "lewam/rich_supervision/state_learning.py": "14adc484055cbeed93dcdc39d7f0337ab5c895271592cedf25bfac35dcd30a2b",
+      "modal_state_flexibility_recovery.py": "1541850e9f7fcec4d114b0226161031f1d56d86fe73f13f19d99c0fc04353645",
+      "scripts/rich/check_state_flexibility_recovery.py": "e3a8484bd2db3acfb88108da55aa444092724781b8aaa3b0ea96460858781efe",
+      "scripts/rich/check_state_information.py": "366428d867fcf1ccc3fd1a266b5084dcf8ab7ca8e87540c096b95b544a6a6c2a"
+    }
+  }
+}

@@ -4,12 +4,15 @@
   "authority": "Current do it approves the stated repair/missing-pair continuation; previous user authorized higher completion runway. Fresh bounded recovery allowance; old consumed record stays unchanged.",
   "automatic_next_stage": false,
   "budget_usd": 0.75,
+  "completed_at": "2026-10-25T18:12:59.132971+00:00",
+  "completed_call_id": "fc-01M5T43REKWXNJ8TAXGBVZY5NW",
   "cpu_cores": 8,
   "cpu_only": true,
   "execution_seconds": 3600,
   "gpu_allowed": false,
   "memory_gib": 16,
   "new_fits": 2,
+  "new_spending_authorized": false,
   "passes_per_fit": 10,
   "pricing_checked_date": "2026-10-25",
   "pricing_source": "https://modal.com/pricing",
@@ -21,6 +24,6 @@
   "scope": "Versioned continuation of only the missing final-block pair. Preserve failed attempt and both completed frozen fits; reuse exact saved input cache. No full-study restart.",
   "simulator_actions_allowed": 0,
   "startup_seconds": 600,
-  "status": "approved",
+  "status": "consumed_complete",
   "user_explicitly_approved": true
 }

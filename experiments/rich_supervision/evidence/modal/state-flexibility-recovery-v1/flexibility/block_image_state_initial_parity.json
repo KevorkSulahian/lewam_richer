@@ -1,0 +1,20 @@
+{
+  "atol": 5e-07,
+  "passed": true,
+  "populations": {
+    "fit": {
+      "exact": false,
+      "max_absolute_difference": 2.384185791015625e-07,
+      "mean_absolute_difference": 3.7369318306446075e-08,
+      "within_tolerance": true
+    },
+    "holdout": {
+      "exact": false,
+      "max_absolute_difference": 3.5762786865234375e-07,
+      "mean_absolute_difference": 3.671545224885146e-08,
+      "within_tolerance": true
+    }
+  },
+  "rtol": 2e-06,
+  "weights_must_still_match_exactly": true
+}

@@ -62,7 +62,9 @@ def main():
     colors={key:('#BA6223' if key.endswith('image_state') else '#2864A0') for key in CONDITIONS}
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,
         'axes.spines.right':False,'svg.hashsalt':'state-flexibility-v1'})
-    maximum=max(point[metric] for result in r['conditions'].values() for point in result['curve'] for metric in ('fit_probe','holdout'))
+    reviewed=[point[metric] for result in r['conditions'].values() for point in result['curve'] for metric in ('fit_probe','holdout')]
+    minimum,maximum=min(reviewed),max(reviewed)
+    margin=max((maximum-minimum)*.12,1e-5)
     fig,axes=plt.subplots(1,2,figsize=(12,5.4),sharey=True)
     for ax,metric,title in zip(axes,('fit_probe','holdout'),('128-window fixed fitting probe','240 windows from 20 adaptation-holdout episodes')):
         for condition,result in r['conditions'].items():
@@ -72,8 +74,8 @@ def main():
                 linestyle='--' if condition.startswith('frozen') else '-',
                 marker='o' if condition.endswith('image_only') else 's',markersize=3)
         ax.set(title=title,xlabel='Complete data passes',xlim=(-.15,10.15))
-        ax.set_ylim(0,maximum*1.12);ax.set_xticks([0,2,4,6,8,10]);ax.grid(axis='y',color='#E3E5E8');ax.set_axisbelow(True)
-    axes[0].set_ylabel('Action-flow loss (lower is better)')
+        ax.set_ylim(minimum-margin,maximum+margin);ax.set_xticks([0,2,4,6,8,10]);ax.grid(axis='y',color='#E3E5E8');ax.set_axisbelow(True)
+    axes[0].set_ylabel('Action-flow loss (focused y scale; lower is better)')
     handles,legend=axes[0].get_legend_handles_labels()
     fig.legend(handles,legend,loc='upper center',bbox_to_anchor=(.5,.90),ncol=2,frameon=False)
     fig.suptitle('Expanded-data state inputs and final-block adaptation',x=.08,ha='left',y=.99,fontsize=16)

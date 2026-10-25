@@ -1,0 +1,39 @@
+{
+  "bootstrap_resamples": 20000,
+  "bootstrap_unit": "episode",
+  "figures": {
+    "learning_curves.png": "fa2b2575a74c409065535a75bd56912d470083ed1a7a1e91f665cd0dbeed6d55",
+    "learning_curves.svg": "2d4ad344cede3ea1428131abd9f7f3358b3e5058055685ea8a04efcfd30a1df0",
+    "paired_contrasts.png": "d3eff3c82dd83c25a74442c9936c4612c01c68bd5fa7094b12d4af743e98d4f1",
+    "paired_contrasts.svg": "71cb32fb3ec59f96ce97e04acfcb47e5d1b3e854fc8b90669ba0c78e1761009f"
+  },
+  "fitting_seeds": 1,
+  "paired": {
+    "block_input": {
+      "interval95": [
+        -0.00030021462589502335,
+        0.00041575500741600967
+      ],
+      "mean": 4.558563232421875e-05
+    },
+    "frozen_input": {
+      "interval95": [
+        -0.0006488855928182603,
+        0.00037848014384508097
+      ],
+      "mean": -0.00013832226395606994
+    },
+    "interaction": {
+      "interval95": [
+        -4.7531668096780775e-05,
+        0.0004279322922229767
+      ],
+      "mean": 0.0001839078962802887
+    }
+  },
+  "raw_state_extraction_reexecuted": false,
+  "robot_success_measured": false,
+  "source_readback_sha256": "dd2e7293ee8e01c4e93e5325c29251abe7c9f3865a1e56806362c3d557db0622",
+  "source_summary_sha256": "78df884e759367e40095a8782c473fd5b8578f0c7209922e3eb9cec64dd04acc",
+  "status": "passed_saved_evidence_checks"
+}
