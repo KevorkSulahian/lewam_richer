@@ -13,8 +13,8 @@ from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
 from lewam.rich_supervision.rss_fitting import DEVELOPMENT_NOISE, EVALUATION_DIR
 from lewam.rich_supervision.rss_mechanism import (
     RUN_ID, PHASES, PROBE_PARTITION_LABEL, PROBE_PARTITION_SEED, assert_train_records,
-    episode_partition, episode_interval, evenly_spaced_starts, fit_masked_ridge,
-    gradient_comparison, learnability_gate, masked_action_mse, mean_baseline,
+    episode_partition, episode_interval, evenly_spaced_starts, first_sustained_divergence,
+    fit_masked_ridge, gradient_comparison, learnability_gate, masked_action_mse, mean_baseline,
     persistence_baseline, phase_scores, ridge_predict,
 )
 from lewam.rich_supervision.rss_study import output_root
@@ -43,20 +43,49 @@ def development_initializations(storage):
     manifest = json.loads((fresh / "manifest.json").read_text())
     partition = json.loads((fresh / "development.json").read_text())
     assert manifest["status"] == partition["status"] == "passed"
-    assert partition["partition"] == "development"
+    assert manifest["development_cases"] == 30 and partition["partition"] == "development"
     assert file_sha256(fresh / "development.json") == manifest["partitions"]["development"]
     records = {row["episode_id"]: row for row in partition["records"]}
-    assert len(records) == len(partition["records"]) == 30
+    expected = {f"development_{index:03d}" for index in range(30)}
+    assert len(records) == len(partition["records"]) == 30 and set(records) == expected
+    assert all(row["partition"] == "development" for row in records.values())
     return fresh, records
 
 
 def reset_development_initialization(runtime, fresh, item):
     state_path = fresh / item["state_file"]
     xml_path = fresh / item["xml_file"]
-    state = np.load(state_path)
+    state = np.load(state_path, allow_pickle=False)
+    assert state.shape == (45,) and np.isfinite(state).all()
     assert array_hash(state) == item["initial_state_sha256"]
     assert file_sha256(xml_path) == item["xml_sha256"]
-    return runtime.reset(xml_path.read_text(), state, seed=item["reset_seed"])
+    image = runtime.reset(xml_path.read_text(), state, seed=item["reset_seed"])
+    assert np.array_equal(runtime.state(), state)
+    return image
+
+
+def development_records(directory, fit_key, passes, noise, initializations):
+    outcome = json.loads((directory / "outcome.json").read_text())
+    assert outcome["status"] == "passed"
+    assert outcome["partition"] == "development" and outcome["case_id"] == directory.name
+    assert outcome["fit_key"] == fit_key and outcome["passes"] == passes
+    assert outcome["flow_seed"] == noise and outcome["episodes"] == len(outcome["records"]) == 30
+    assert {row["episode_id"] for row in outcome["records"]} == set(initializations)
+    for record in outcome["records"]:
+        trace = directory / (record["episode_id"] + ".npz")
+        assert file_sha256(trace) == record["trace_sha256"]
+    return outcome["records"]
+
+
+def restore_development_trace(runtime, trace, step, record):
+    states = np.asarray(trace["states"])
+    actions = np.asarray(trace["actions"])
+    assert states.ndim == 2 and states.shape[1] == 45 and len(states) > 0
+    assert actions.ndim == 2 and actions.shape[1:] == (7,) and len(actions) == len(states)
+    assert record["steps"] == len(states) and 0 <= step < len(states)
+    assert np.isfinite(states).all() and np.isfinite(actions).all()
+    runtime.restore(states[step])
+    assert np.array_equal(runtime.state(), states[step])
 
 
 def phase_vector(labels):
@@ -342,6 +371,7 @@ def reconstruct_stages(storage, output, commit):
     from lewam.rich_supervision.square_corrections import source_root
     root = development_evaluation_root(storage)
     fresh, initializations = development_initializations(storage)
+    config = json.loads((source_root(storage) / "lewam_config.json").read_text())
     rows = []
     source = storage / "datasets/square/ph/demo_v15.hdf5"
     assert file_sha256(source) == DATASET_SHA256
@@ -351,25 +381,20 @@ def reconstruct_stages(storage, output, commit):
             for noise in DEVELOPMENT_NOISE:
                 for key, passes in (("frozen", 0), ("ordinary_s7_w0", 5), ("D_s7_w5", 5)):
                     directory = root / f"development_{key}_p{passes}_n{noise}"
-                    outcome = json.loads((directory / "outcome.json").read_text())
-                    for record in outcome["records"]:
-                        with np.load(directory / (record["episode_id"] + ".npz")) as trace:
+                    records = development_records(directory, key, passes, noise, initializations)
+                    for record in records:
+                        with np.load(directory / (record["episode_id"] + ".npz"), allow_pickle=False) as trace:
                             episode = record["episode_id"]
                             reset_development_initialization(runtime, fresh, initializations[episode])
                             divergence = None
                             if key != "frozen":
                                 frozen_path = root / f"development_frozen_p0_n{noise}" / (episode + ".npz")
-                                with np.load(frozen_path) as frozen:
-                                    config = json.loads((source_root(storage) / "lewam_config.json").read_text())
+                                with np.load(frozen_path, allow_pickle=False) as frozen:
                                     a = (trace["actions"] - config["action_mean"]) / config["action_std"]
                                     b = (frozen["actions"] - config["action_mean"]) / config["action_std"]
-                                    difference = np.sqrt(np.mean((a[:min(len(a), len(b))] - b[:min(len(a), len(b))]) ** 2, axis=1))
-                                    for start in range(max(0, len(difference)-4)):
-                                        if np.median(difference[start:start+5]) >= .10:
-                                            divergence = start
-                                            break
-                            step = divergence if divergence is not None else min(len(trace["states"]), 30)-1
-                            runtime.restore(trace["states"][step])
+                                    divergence = first_sustained_divergence(a, b)
+                            step = divergence if divergence is not None else min(len(trace["states"]), 30) - 1
+                            restore_development_trace(runtime, trace, step, record)
                             current = scene(runtime.env.env)
                             task_stage = "released_success" if current["success"] and not current["grasp"] else "grasped" if current["grasp"] else "not_grasped"
                             rows.append(dict(episode_id=episode, noise_seed=noise, fit_key=key, divergence_step=divergence,
@@ -438,14 +463,15 @@ def native_preflight(storage, output, commit):
     root = development_evaluation_root(storage)
     fresh, initializations = development_initializations(storage)
     directory = root / f"development_frozen_p0_n{DEVELOPMENT_NOISE[0]}"
-    outcome = json.loads((directory / "outcome.json").read_text())
-    episode = outcome["records"][0]["episode_id"]
+    records = development_records(directory, "frozen", 0, DEVELOPMENT_NOISE[0], initializations)
+    record = records[0]
+    episode = record["episode_id"]
     with h5py.File(storage / "datasets/square/ph/demo_v15.hdf5", "r") as raw:
         runtime = SquareRuntime(json.loads(raw["data"].attrs["env_args"]))
         try:
             reset_development_initialization(runtime, fresh, initializations[episode])
-            with np.load(directory / (episode + ".npz")) as trace:
-                runtime.restore(trace["states"][0])
+            with np.load(directory / (episode + ".npz"), allow_pickle=False) as trace:
+                restore_development_trace(runtime, trace, 0, record)
             measured = scene(runtime.env.env)
             assert set(measured) >= {"grasp", "success", "eef", "nut", "peg"}
         finally:

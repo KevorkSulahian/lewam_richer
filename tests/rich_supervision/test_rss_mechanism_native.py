@@ -19,19 +19,21 @@ def test_development_rollouts_use_results_not_evaluation_setup(tmp_path):
 
 def write_development_initializations(tmp_path):
     fresh = tmp_path / "results/rich_supervision/modal/rss-progress-20261024-v1/fresh-evaluation-v2"
-    fresh.mkdir(parents=True)
+    directory = fresh / "development"
+    directory.mkdir(parents=True)
     records = []
     for index in range(30):
         episode = f"development_{index:03d}"
-        xml_path = fresh / f"{episode}.xml"
-        state_path = fresh / f"{episode}.npy"
+        xml_path = directory / f"{episode}.xml"
+        state_path = directory / f"{episode}.npy"
         xml_path.write_text(f"<mujoco><episode name='{episode}'/></mujoco>")
-        np.save(state_path, np.asarray([index, index + .5]))
-        records.append(dict(episode_id=episode, xml_file=xml_path.name, state_file=state_path.name,
+        np.save(state_path, np.full(45, index, dtype=np.float64))
+        records.append(dict(episode_id=episode, partition="development",
+            xml_file=f"development/{episode}.xml", state_file=f"development/{episode}.npy",
             reset_seed=1000 + index, xml_sha256=file_sha256(xml_path),
             initial_state_sha256=array_hash(np.load(state_path))))
     (fresh / "development.json").write_text(json.dumps(dict(status="passed", partition="development", records=records)))
-    (fresh / "manifest.json").write_text(json.dumps(dict(status="passed",
+    (fresh / "manifest.json").write_text(json.dumps(dict(status="passed", development_cases=30,
         partitions={"development": file_sha256(fresh / "development.json")})))
     return fresh
 
@@ -43,13 +45,32 @@ def test_development_reset_uses_saved_fresh_initialization(tmp_path):
 
     class Runtime:
         def reset(self, xml, state, seed):
+            self.current = state.copy()
             return xml, state.copy(), seed
+
+        def state(self):
+            return self.current.copy()
 
     item = records["development_000"]
     xml, state, seed = reset_development_initialization(Runtime(), fresh, item)
     assert xml == (fresh / item["xml_file"]).read_text()
     np.testing.assert_array_equal(state, np.load(fresh / item["state_file"]))
     assert seed == item["reset_seed"]
+
+
+def test_development_reset_rejects_inexact_runtime_state(tmp_path):
+    fresh = write_development_initializations(tmp_path)
+    _, records = development_initializations(tmp_path)
+
+    class Runtime:
+        def reset(self, xml, state, seed):
+            self.current = state + 1
+
+        def state(self):
+            return self.current
+
+    with pytest.raises(AssertionError):
+        reset_development_initialization(Runtime(), fresh, records["development_000"])
 
 
 def test_development_initializations_require_manifest_linkage(tmp_path):
@@ -108,3 +129,98 @@ def test_readout_pipeline_keeps_audit_out_of_selection(tmp_path):
     assert len(result["visual_episode_relative_improvements"]) == 14
     assert len(calls) == 2
     assert (tmp_path / "audit_arrays.npz").is_file()
+
+
+def test_reconstruct_stages_end_to_end_with_saved_initializations(tmp_path, monkeypatch):
+    import h5py
+    from types import SimpleNamespace
+    import scripts.rich.diagnose_rss_mechanism as diagnostic
+    from lewam.rich_supervision import square_corrections, square_runtime
+
+    fresh = write_development_initializations(tmp_path)
+    _, initializations = development_initializations(tmp_path)
+    root = development_evaluation_root(tmp_path)
+    for noise in (8107001, 8107002):
+        for fit_key, passes in (("frozen", 0), ("ordinary_s7_w0", 5), ("D_s7_w5", 5)):
+            directory = root / f"development_{fit_key}_p{passes}_n{noise}"
+            directory.mkdir(parents=True)
+            records = []
+            for index in range(30):
+                episode = f"development_{index:03d}"
+                initial = np.load(fresh / initializations[episode]["state_file"])
+                states = initial[None, :] + np.arange(8)[:, None] / 1000
+                actions = np.zeros((8, 7))
+                if fit_key != "frozen":
+                    actions[2:, 0] = .3
+                trace_path = directory / f"{episode}.npz"
+                np.savez_compressed(trace_path, states=states, actions=actions)
+                records.append(dict(episode_id=episode, steps=8, success=False,
+                    trace_sha256=file_sha256(trace_path)))
+            (directory / "outcome.json").write_text(json.dumps(dict(status="passed",
+                case_id=directory.name, partition="development", fit_key=fit_key, passes=passes,
+                flow_seed=noise, episodes=30, records=records)))
+
+    source = tmp_path / "datasets/square/ph/demo_v15.hdf5"
+    source.parent.mkdir(parents=True)
+    with h5py.File(source, "w") as raw:
+        raw.create_group("data").attrs["env_args"] = "{}"
+    checkpoint = tmp_path / "checkpoint"
+    checkpoint.mkdir()
+    (checkpoint / "lewam_config.json").write_text(json.dumps(dict(
+        action_mean=np.zeros(7).tolist(), action_std=np.ones(7).tolist())))
+
+    class Runtime:
+        instances = []
+
+        def __init__(self, metadata):
+            self.env = SimpleNamespace(env=self)
+            self.resets = []
+            self.restores = []
+            self.closed = False
+            self.current = None
+            self.instances.append(self)
+
+        def reset(self, xml, state, seed):
+            self.resets.append((xml, state.copy(), seed))
+            self.current = state.copy()
+            return np.zeros((224, 224, 3), dtype=np.uint8)
+
+        def restore(self, state):
+            self.restores.append(state.copy())
+            self.current = state.copy()
+
+        def state(self):
+            return self.current.copy()
+
+        def close(self):
+            self.closed = True
+
+    def scene(runtime):
+        pose = np.eye(4)
+        pose[2, 3] = runtime.current[0]
+        return dict(success=False, grasp=False, eef=pose, nut=pose, peg=pose)
+
+    monkeypatch.setattr(diagnostic, "DATASET_SHA256", file_sha256(source))
+    monkeypatch.setattr(diagnostic, "scene", scene)
+    monkeypatch.setattr(square_runtime, "SquareRuntime", Runtime)
+    monkeypatch.setattr(square_corrections, "source_root", lambda storage: checkpoint)
+    output = tmp_path / "stage-output"
+    output.mkdir()
+    commits = []
+    diagnostic.reconstruct_stages(tmp_path, output, lambda: commits.append(True))
+
+    result = json.loads((output / "development_stages.json").read_text())
+    assert result["status"] == "complete_saved_states_only"
+    assert result["simulator_actions"] == result["rollouts"] == 0
+    assert len(result["rows"]) == 180 and commits == [True]
+    assert len({(r["episode_id"], r["noise_seed"], r["fit_key"]) for r in result["rows"]}) == 180
+    assert all(r["divergence_step"] is None and r["reconstructed_step"] == 7
+               for r in result["rows"] if r["fit_key"] == "frozen")
+    assert all(r["divergence_step"] == r["reconstructed_step"] == 0
+               for r in result["rows"] if r["fit_key"] != "frozen")
+    assert all(r["stage"] == "not_grasped" and r["simulator_actions"] == 0 for r in result["rows"])
+    runtime = Runtime.instances[0]
+    assert runtime.closed and len(runtime.resets) == len(runtime.restores) == 180
+    assert runtime.resets[0][2] == 1000
+    np.testing.assert_array_equal(runtime.restores[0], np.full(45, 7 / 1000))
+    np.testing.assert_array_equal(runtime.restores[30], np.zeros(45))

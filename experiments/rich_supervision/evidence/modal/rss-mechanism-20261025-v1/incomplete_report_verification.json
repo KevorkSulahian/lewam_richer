@@ -1,9 +1,20 @@
 {
   "conditional_pilot_allowance_used": false,
-  "created_at": "2026-10-26T15:46:34.256441+00:00",
+  "created_at": "2026-10-26T16:13:20.513007+00:00",
   "development_path_audit_sha256": "13ebe502a0ef13acfd6fd81e609444283a179556a3cc45acd35c8d8cb62bd4ef",
+  "development_trace_audit": {
+    "checks": 2160,
+    "directories": 6,
+    "status": "passed",
+    "traces": 180
+  },
   "diagnostic_command_seconds": 150.256403735,
+  "diagnostic_source_sha256": "a9be1195bd1cc7cc3988fdd58f0f8a13cf0b18c11f921b441bfeae5f615e4371",
   "divergence_sha256": "3b0ba65e5df81bdb9e87e0294ee0b93bb1102300858cbdeb121d1c3649bdf40d",
+  "local_tests": {
+    "passed": 219,
+    "skipped": 8
+  },
   "new_policy_fits": 0,
   "new_rollouts": 0,
   "policy_optimizer_updates": 0,
@@ -15,7 +26,7 @@
     "finish_v2_readback.json": "2e82b8e98da80f72a2629630edf0d897b612abd510f2d993a2539df4420cd629"
   },
   "readout_gate": "unmeasured",
-  "report_sha256": "181f7a32ce4e2efbe3b5a95cf2935d711087cdf48aa16f3b61f5970858045e0a",
+  "report_sha256": "5b562cb76236a8ebfb6c50df3f6a985959c2dd8460703036cebbe554a518e7db",
   "resource_proxy_not_invoice": 0.12920848669980117,
   "run_id": "rss-mechanism-20261025-v1",
   "shutdowns": {

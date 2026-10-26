@@ -6,12 +6,46 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 import numpy as np
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
+from lewam.rich_supervision.replay import array_sha256
 from lewam.rich_supervision.rss_mechanism import RUN_ID
 from lewam.rich_supervision.rss_study import resource_bound
 
 
+def audit_development_traces(root):
+    directories = sorted(path for path in root.iterdir() if path.is_dir())
+    assert len(directories) == 6
+    traces = 0
+    for directory in directories:
+        outcome = json.loads((directory / "outcome.json").read_text())
+        assert outcome["status"] == "passed" and outcome["episodes"] == len(outcome["records"]) == 30
+        assert directory.name == outcome["case_id"]
+        for record in outcome["records"]:
+            episode = record["episode_id"]
+            path = directory / f"{episode}.npz"
+            video = directory / f"{episode}.mp4"
+            assert file_sha256(path) == record["trace_sha256"]
+            assert file_sha256(video) == record["video_sha256"]
+            with np.load(path, allow_pickle=False) as trace:
+                states, post = trace["states"], trace["post_states"]
+                actions, raw = trace["actions"], trace["raw_actions"]
+                success, images = trace["success"], trace["input_rgb_sha256"]
+                count = record["steps"]
+                assert states.shape == post.shape == (count, 45)
+                assert actions.shape == raw.shape == (count, 7)
+                assert success.shape == images.shape == (count,)
+                assert np.isfinite(states).all() and np.isfinite(post).all()
+                assert np.isfinite(actions).all() and np.isfinite(raw).all()
+                assert np.array_equal(post[:-1], states[1:])
+                assert array_sha256(states[0]) == record["initial"]["state"]
+                assert bool(success.any()) == record["success"] and not success[:-1].any()
+                assert record["video_frames"] == count + 1
+                traces += 1
+    return dict(status="passed", directories=len(directories), traces=traces, checks=12 * traces)
+
+
 def main():
     evidence = ROOT / "experiments/rich_supervision/evidence/modal" / RUN_ID
+    trace_audit = audit_development_traces(ROOT.parent / "artifacts/rss_mechanism/development")
     divergence = json.loads((evidence / "divergence.json").read_text())
     v2 = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud/summary.json").read_text())
     v3 = json.loads((ROOT.parent / "artifacts/rss_mechanism/cloud_v3/summary.json").read_text())
@@ -100,7 +134,7 @@ The v6 one-run/no-retry authorization is consumed. **No corrective readout gate,
 - v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`; v6 receipts in `evidence/modal/rss-mechanism-finish-20261026-v2/`.
 - Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/`, `artifacts/rss_mechanism_finish/` and `artifacts/rss_mechanism_finish_v2/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 217 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, fresh-initialization reset and manifest-linkage regressions. Tests and read-only path verification do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 219 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, manifest linkage, exact reset/restore, and a 180-case synthetic end-to-end stage reconstruction. An independent audit of all {trace_audit['traces']} real saved traces and videos passed {trace_audit['checks']} integrity/transition/outcome checks. Native Torch/MuJoCo execution is unavailable locally, so these checks do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """
@@ -114,6 +148,8 @@ Generated {utc_now()} from verified saved evidence.
         simulator_actions=0, conditional_pilot_allowance_used=False,
         threshold_sensitivity=thresholds, diagnostic_command_seconds=seconds,
         resource_proxy_not_invoice=resource_bound(seconds, gpu=True, startup=0),
+        development_trace_audit=trace_audit, local_tests=dict(passed=219, skipped=8),
+        diagnostic_source_sha256=file_sha256(ROOT / "scripts/rich/diagnose_rss_mechanism.py"),
         report_sha256=file_sha256(destination), divergence_sha256=file_sha256(evidence / "divergence.json"),
         development_path_audit_sha256=file_sha256(finish_evidence / "development_path_audit.json"),
         readbacks={name: file_sha256(path) for name, path in (
