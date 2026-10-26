@@ -1,5 +1,20 @@
 # Implementation status
 
+## Research closeout — 2026-10-27
+
+Read the [final research closeout](RESEARCH_CLOSEOUT.md) for the current decision
+and evidence map. The RSS Square correction study completed all 20 fits and
+3,400 rollouts; its primary improvement target was not met (frozen 82%, ordinary
+80%, primary D 75%). State/flexibility checks completed without a demonstrated
+held-out benefit. The subsequent mechanism diagnostic is **closed incomplete**;
+its readout/gradient/physical-stage questions remain **unmeasured**.
+
+The original Tool Hang plan below remains **incomplete and deferred**. RSS uses
+a different A/B/C/D definition and does not close the original study. The current
+cycle is closed for evidence-backed reporting; paid compute is on hold. The
+revised manuscript is for author review, not an uploaded submission. Earlier
+priorities, pending/active notes and reservations authorize no new execution.
+
 ## Current scope audit — 2026-10-23
 
 **The original implementation/research plan is not complete.** See the

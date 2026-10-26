@@ -1,5 +1,8 @@
 # Completed RSS study: frozen remains strongest on average
 
+[Final research closeout, 2026-10-27](RESEARCH_CLOSEOUT.md) reconciles this completed
+study with the later offline checks and the incomplete mechanism diagnosis.
+
 **The experiment is complete and verified. The proposed improvement was not achieved.**
 Frozen LeWAM completed82% of the fresh evaluations. Our primary combination of
 progress-preserving corrections and policy preservation reached75%; ordinary

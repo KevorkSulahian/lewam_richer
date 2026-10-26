@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- User "finish the research before we spend more" (2026-10-27) authorizes local
+  saved-evidence closeout, manuscript/report revision and verified commit/push,
+  not paid execution. Read `experiments/rich_supervision/RESEARCH_CLOSEOUT.md`.
+  The RSS policy study is complete with no demonstrated improvement; the
+  mechanism follow-up is closed incomplete/gate unmeasured; the original Tool
+  Hang semantic/final study is incomplete and deferred. Keep frozen references,
+  failed receipts and all outcomes. No retry, pilot, fit, collection or rollout
+  is queued by closeout. Paid compute remains on hold; actual invoices/assistant
+  credit balance are unknown. The manuscript is for author review, unsubmitted.
+
 - RSS corrected mechanism diagnostic `rss-mechanism-finish-20261026-v3` FAILED PRE-INVOCATION/STOPPED (2026-10-26): submitted commit `b5b19cfb5d43a888591196c7b429e6421a0a390b`, call `fc-01M5WHC2B1T895W676VZWAKTW8`, app `ap-S5hpCiWSyYhN19FJ4ftaVO`. The non-detached Modal run terminated with blank `RemoteError` before invocation or any diagnostic/model computation. Verified readback has zero remote artifacts; exact app STOPPED/zero owned active containers. No optimizer updates, simulator actions, rollouts or pilot; readout gate/gradient hypothesis UNMEASURED. Actual spend unknown; no invoice inferred. The $5/one-run/no-retry scope is consumed and its approval is now locked as `consumed`; local guards reject non-detached invocation before submission. Any future diagnostic needs newly versioned source/contract/approval/output plus new explicit scope/spend cap and detached mode. Read `RSS_MECHANISM_FINISH_V3_RUN.md`, `RSS_MECHANISM_REPORT.md` and v3 receipts.
 
 - RSS corrected mechanism diagnostic `rss-mechanism-finish-20261026-v2` FAILED PREFLIGHT/STOPPED (2026-10-26): submitted commit `a4a12c8ed322aeb7bbfae9665cf59743ee3c314c`, call `fc-01M5W6NJG35VF3B4EN8YN889SK`, app `ap-O8blYyatsOKyCOOMFzEHdg`. Corrected `evaluations` path worked and simulator constructed, then fresh initialization `development_000` was incorrectly looked up in source demonstration HDF5 (`KeyError`). Command39.398846503s; six files/readback verified, exact app STOPPED/zero own containers. No preflight receipt, readout gate, gradients, physical stages, optimizer updates, simulator actions, rollouts or pilot. $5/one-run/no-retry scope consumed; no further paid run without new explicit scope and spend cap. Local repair verifies fresh-evaluation-v2 manifest/XML/state hashes, exact runtime reset/restore states, outcome/trace linkage and shared divergence selection;180-case synthetic reconstruction passed. All180 real traces/videos passed2160 integrity/transition/outcome checks; suite219 passed/8 skipped. Native Torch/MuJoCo execution remains unavailable locally and the diagnostic incomplete. Read `RSS_MECHANISM_REPORT.md`, `RSS_MECHANISM_FINISH_V2_RUN.md` and v2 receipts.

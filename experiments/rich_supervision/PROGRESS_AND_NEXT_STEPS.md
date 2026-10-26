@@ -1,5 +1,10 @@
 # Learning plateau, next experiments and original-plan audit
 
+**Historical proposal, superseded for execution by the 2026-10-27
+[research closeout](RESEARCH_CLOSEOUT.md).** Later studies and the paid-compute
+hold supersede these priorities. Retain this audit as dated evidence; its proposed
+experiments are not a current queue or authorization.
+
 **Measured:** both training and validation action losses are nearly flat at the end of the Square120-pass schedule. **Audit:** the original Tool Hang rich-supervision implementation/research plan is not complete. No new ML work was launched for this review.
 
 ![Late losses and learning rate](figures/progress_late_losses.png)

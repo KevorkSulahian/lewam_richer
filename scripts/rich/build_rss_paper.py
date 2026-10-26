@@ -9,8 +9,20 @@ from lewam.rich_supervision.provenance import atomic_json,file_sha256,utc_now
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--confirmed',action='store_true',help='Bind the completed locked confirmation and recording audit')
+    p.add_argument('--reuse-assets',action='store_true',help='Recompile edited prose using hash-verified existing measured assets; no plotting dependency')
+    p.add_argument('--offline',action='store_true',help='Use only locally cached TeX resources')
     p.add_argument('--tools',type=Path,default=ROOT.parent/'artifacts/rss_progress/paper_tools')
     a=p.parse_args();paper=ROOT/'docs/rss2027';ev=ROOT/'experiments/rich_supervision/evidence/modal'/RUN_ID
+    if a.reuse_assets:
+        previous=json.loads((paper/'build_receipt.json').read_text())
+        if not a.confirmed or not previous['policy_confirmation_complete']:
+            raise ValueError('Asset reuse requires a previously confirmed manuscript and --confirmed')
+        sources=[ROOT/name for name in previous['sources']]
+        for name,digest in previous['sources'].items():
+            if name!='docs/rss2027/paper.tex' and file_sha256(ROOT/name)!=digest:
+                raise ValueError(f'Measured asset or evidence changed: {name}')
+        compile_paper(paper,a.tools,sources,confirmed=True,offline=a.offline)
+        return
     rows=json.loads((ev/'collection-v1/records.json').read_text());audit=json.loads((ev/'preparation-v1/manifest.json').read_text())
     assert audit['status']=='passed'
     parity=ev/'engineering-v2/parity.json';fresh=ev/'fresh-evaluation-v2/manifest.json';cross=ev/'fresh-evaluation-v2/cross_runtime.json'
@@ -42,16 +54,23 @@ def main():
     fig.savefig(paper/'source.pdf',metadata={'Creator':'Measured source report','Author':'Anonymous'});fig.savefig(paper/'source.png',dpi=180);plt.close(fig)
     confirmation_files=[]
     if a.confirmed:confirmation_files=confirmed_assets(paper,ev)
+    sources=[ev/'collection-v1/records.json',ev/'preparation-v1/manifest.json',parity,fresh,cross,paper/'paper.tex',paper/'references.bib',paper/'measured.tex',paper/'source.pdf',*confirmation_files]
+    compile_paper(paper,a.tools,sources,confirmed=a.confirmed,offline=a.offline)
+
+
+def compile_paper(paper,tools,sources,*,confirmed,offline):
     build=ROOT.parent/'artifacts/rss_progress/paper_build';build.mkdir(parents=True,exist_ok=True)
-    env=os.environ.copy();env['TEXINPUTS']=str(a.tools)+os.pathsep+env.get('TEXINPUTS','')
-    result=subprocess.run([str(a.tools/'tectonic'),'--keep-logs','--outdir',str(build),str(paper/'paper.tex')],cwd=paper,env=env,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+    env=os.environ.copy();env['TEXINPUTS']=str(tools)+os.pathsep+env.get('TEXINPUTS','')
+    command=[str(tools/'tectonic'),'--keep-logs','--outdir',str(build),str(paper/'paper.tex')]
+    if offline:command.insert(1,'--only-cached')
+    result=subprocess.run(command,cwd=paper,env=env,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
     (build/'build.log').write_text(result.stdout);print(result.stdout,flush=True);result.check_returncode()
     import shutil
     shutil.copyfile(build/'paper.pdf',paper/'paper.pdf')
-    atomic_json(paper/'build_receipt.json',dict(status='compiled_verified_confirmation' if a.confirmed else 'compiled_preliminary_source_results',created_at=utc_now(),
-        sources={str(p.relative_to(ROOT)):file_sha256(p) for p in [ev/'collection-v1/records.json',ev/'preparation-v1/manifest.json',parity,fresh,cross,paper/'paper.tex',paper/'references.bib',paper/'measured.tex',paper/'source.pdf',*confirmation_files]},
-        compiler_sha256=file_sha256(a.tools/'tectonic'),official_template_sha256=file_sha256(a.tools/'IEEEtran.cls'),
-        pdf_sha256=file_sha256(paper/'paper.pdf'),policy_confirmation_complete=a.confirmed,submitted=False))
+    atomic_json(paper/'build_receipt.json',dict(status='compiled_verified_confirmation' if confirmed else 'compiled_preliminary_source_results',created_at=utc_now(),
+        sources={str(p.relative_to(ROOT)):file_sha256(p) for p in sources},
+        compiler_sha256=file_sha256(tools/'tectonic'),official_template_sha256=file_sha256(tools/'IEEEtran.cls'),
+        pdf_sha256=file_sha256(paper/'paper.pdf'),policy_confirmation_complete=confirmed,submitted=False))
 
 
 def confirmed_assets(paper,ev):

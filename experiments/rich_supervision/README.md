@@ -1,16 +1,25 @@
 # Rich-supervision experiment workspace
 
+**Current handoff, 2026-10-27:** [final research closeout](RESEARCH_CLOSEOUT.md).
+The completed RSS study did not improve over frozen (82% frozen, 80% ordinary,
+75% primary correction method). The [revised manuscript](../../docs/rss2027/paper.pdf)
+is ready for author review with its limitations. The mechanism follow-up is
+closed incomplete, with its gate unmeasured; the original Tool Hang plan is
+deferred and incomplete. **Paid compute remains on hold.**
+
+## Historical milestone notes
+
+The following entries preserve prior milestones. Their running/pending wording
+and proposals do not override the current closeout or authorize another run.
+
 **Current implementation audit:** the original Tool Hang A/B/C/D plan is incomplete. See [learning curves, next experiments and scope audit](PROGRESS_AND_NEXT_STEPS.md) and [master implementation status](IMPLEMENTATION_STATUS.md). No new ML run was launched for this audit.
 
 **Latest Square outcome:** complete_first_training_pair. See [visual report](SQUARE_REPORT.md) and [final status](SQUARE_STATUS.md). No further ML work is queued in this first pair.
 
-**Running Square specialist study:** vanilla has completed its first full TRAIN
-pass and begun pass2 after all data, gradient and native-policy gates passed. One
-matched fresh-seed42 vanilla versus relative-location pair will each receive120
-complete passes, followed by320 fixed held-out native inference recordings.
-Automatic verification, visual report/video players, archival and exact Square
-shutdown follow. No Square model task-success result exists yet. See
-[Square status](SQUARE_STATUS.md) and [fixed contract](SQUARE_RUN.md).
+**Completed Square specialist study:** both fresh-seed42 arms completed 120 full
+passes and all 320 declared rollouts. Vanilla TEST scored 43/50 and 39/50;
+relative-location scored 36/50 and 36/50. See the [report](SQUARE_REPORT.md),
+[status](SQUARE_STATUS.md) and [original contract](SQUARE_RUN.md).
 
 **Completed preservation / broader-recovery / replica study:** all eight fits and
 480 new native evaluation rollouts finished. Every fit completed ten full dataset

@@ -1,0 +1,52 @@
+{
+  "actual_total_spend": null,
+  "arithmetic_audit": "validation.json",
+  "checked_at": "2026-10-26T23:23:39.174233+00:00",
+  "limitations": [
+    "Conditional negative result on one task/source; see RESEARCH_CLOSEOUT.md.",
+    "Saved shutdowns only; no fresh live cloud status check or invoice reconciliation.",
+    "Author scientific review, authorship, venue choice and external submission remain author decisions."
+  ],
+  "mechanism_status": "closed_incomplete_gate_unmeasured",
+  "new_paid_cloud_submissions": 0,
+  "new_scored_rollouts": 0,
+  "new_simulator_actions": 0,
+  "new_training_updates": 0,
+  "original_plan_status": "incomplete_deferred",
+  "original_result_and_modal_evidence_mutated": false,
+  "pdf_sha256": "98ff8885445afabf6fdfa69b3ab7fd93868c5c29e04838213b7884186f4f4fd4",
+  "pdf_technical_checks": "docs/rss2027/validation.json",
+  "pdf_visual_review": {
+    "findings": "Both figures, tables, new limitations, conclusion and references are readable; no clipping or overlap observed.",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "requested_scope": "Local closeout of saved research evidence and author-review manuscript; no new paid work",
+  "source_review": "Locked outcomes, artifact receipts, source collection/human completion, fit histories and state summary; original literature citations retained, not a new exhaustive literature or venue review.",
+  "status": "share_with_caveats",
+  "submitted_to_venue": false,
+  "tests": {
+    "combined_result": {
+      "failed": 0,
+      "passed": 222,
+      "skipped": 8
+    },
+    "command": ".venv/bin/python -m pytest tests/rich_supervision -q",
+    "failures": "Both failures were localhost socket PermissionError, not assertion failures.",
+    "limitation": "Eight documented Torch-dependent modules are skipped in the lightweight runtime; no native/GPU revalidation.",
+    "permitted_local_http_rerun": {
+      "failed": 0,
+      "passed": 2
+    },
+    "sandbox_result": {
+      "failed": 2,
+      "passed": 220,
+      "skipped": 8
+    }
+  }
+}

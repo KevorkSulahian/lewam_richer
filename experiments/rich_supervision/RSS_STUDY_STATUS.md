@@ -1,5 +1,10 @@
 # RSS progress study — complete
 
+**2026-10-27 closeout:** the [final research handoff](RESEARCH_CLOSEOUT.md)
+reconciles the completed experiment, later state checks and incomplete mechanism
+diagnosis. The current cycle is closed for reporting; no new execution is
+authorized. The manuscript is revised for author review and remains unsubmitted.
+
 **Paid compute is on hold following the user's cost concern.** No additional
 cloud job is authorized by unused study/extension reservations. Further work is
 limited to saved-data local analysis and reporting unless a new concrete spend

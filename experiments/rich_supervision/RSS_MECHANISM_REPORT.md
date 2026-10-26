@@ -1,5 +1,10 @@
 # RSS mechanism audit — stopped incomplete
 
+**Closeout, 2026-10-27:** closed incomplete for the current research cycle.
+The [final handoff](RESEARCH_CLOSEOUT.md) preserves this as missing mechanism
+evidence. This disposition does not measure the gate, erase failed attempts,
+authorize a retry or launch a conditional pilot.
+
 **Status:** the saved-development behavior analysis is complete; the corrective readout, matched-gradient and saved-state physical-stage diagnostics did not complete. The learnability gate is **unmeasured**, not passed or failed. No variant fit or rollout was launched.
 
 ## What is wrong with the project?

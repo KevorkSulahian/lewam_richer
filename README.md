@@ -19,6 +19,17 @@
   <img src="assets/lewam_teaser.gif" alt="LeWAM animated teaser" width="100%">
 </p>
 
+## Rich-supervision research closeout
+
+The workspace research extension is closed for reporting as of 2026-10-27.
+The completed Square correction study did not improve over frozen (82% frozen,
+80% ordinary continuation, 75% primary corrections + preservation).
+Read the [final research handoff](experiments/rich_supervision/RESEARCH_CLOSEOUT.md)
+and [author-review manuscript](docs/rss2027/paper.pdf). The mechanism follow-up
+remains incomplete, the original Tool Hang semantic study is deferred, and paid
+compute remains on hold. These results are separate from the upstream benchmarks
+documented below.
+
 ## Using the code
 
 **Installation:**
