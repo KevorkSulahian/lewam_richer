@@ -2,19 +2,27 @@
 
 **Run:** `rss-mechanism-finish-20261026-v3`
 
-**Status:** AUTHORIZED/PREPARED. No cloud call has been submitted.
+**Status:** FAILED PRE-INVOCATION / STOPPED. The single-use run scope is consumed; no retry is authorized.
 
-**Authorization:** After “Approve a $5 cap for one v3 diagnostic run, no retry” was requested, the user replied “yea go ahead” on 2026-10-26. This is a new single-use **$5 maximum** authorization for the corrected diagnostic only. No training, data collection, simulator actions, rollouts, or pilot is authorized. The consumed v2 allowance is not reused.
+**Authorization:** After “Approve a $5 cap for one v3 diagnostic run, no retry” was requested, the user replied “yea go ahead” on 2026-10-26. This authorized one corrected diagnostic under a **$5 maximum**, with no training, data collection, simulator actions, rollouts, or pilot.
 
-## Fixed scope
+## Observed outcome
 
-- Submit exactly one corrected diagnostic from the current verified source, then stop without retry on either success or failure.
-- Run the mandatory native deterministic-GPU preflight, then only if it passes complete disagreement, episode-held-out readout/gate, eight matched gradient batches, and saved-state physical-stage analyses.
-- Use the corrected `evaluations` rollout root and `fresh-evaluation-v2` XML/state/seed initialization records. Require manifest, XML, state, outcome, and trace hash checks plus exact runtime reset/restore states.
-- One L40S, 8 CPU, 96 GiB, 3600-second execution plus 600-second startup. Requested-resource estimate **$3.611664**, not an invoice. The user-approved cap must be at least this estimate.
+- Submitted source: `b5b19cfb5d43a888591196c7b429e6421a0a390b`; call `fc-01M5WHC2B1T895W676VZWAKTW8`; app `ap-S5hpCiWSyYhN19FJ4ftaVO`.
+- The submission used `modal run modal_rss_mechanism_finish_v3.py` without `--detach`. Modal reported `Stopping app - local entrypoint completed.` and `Runner terminated.` The call returned a blank `RemoteError` before writing `invocation.json`, `protected_source.json`, `diagnostic/started.json`, or `preflight.json`.
+- No native diagnostic command, model computation, optimizer update, simulator action, rollout, or pilot occurred. The readout gate and gradient hypothesis remain **UNMEASURED**.
+- Verified readback contains `files: []`, `APP_STATE_STOPPED`, and zero owned active containers. Only the exact owned app was stopped. Actual spend is unknown; no invoice is inferred.
+- The preceding direct local import of the entrypoint created no Modal call or receipt and was not a second submission. The failed reader was repaired locally to accept a missing remote output prefix; its verified empty readback is preserved under `evidence/modal/rss-mechanism-finish-20261026-v3/`.
+
+Any future submission requires new explicit scope and spend-cap authorization and must use detached mode: `modal run --detach modal_rss_mechanism_finish_v3.py`. Do not treat that command as current authorization.
+
+## Original fixed scope
+
+- One L40S, 8 CPU, 96 GiB, 3600-second execution plus 600-second startup. Requested-resource estimate **$3.611664**, not an invoice.
+- Mandatory native deterministic-GPU preflight before disagreement, episode-held-out readout/gate, eight matched gradient batches, and saved-state physical-stage analyses.
+- Corrected `evaluations` rollout root and `fresh-evaluation-v2` XML/state/seed initialization records, with manifest, XML, state, outcome, and trace hash checks plus exact runtime reset/restore states.
 - Saved TRAIN corrections and saved development rollouts only. No new fit, optimizer update, simulator action, rollout, confirmation/TEST selection, checkpoint promotion, pilot, automatic next stage, or RLM change under either gate outcome.
-- Commit and push the exact source before launch. Preserve all artifacts and failures, stop only the exact owned app, download and hash all outputs, and publish the verified result.
 
 ## Completion criteria
 
-A complete result contains a passed native preflight, disagreement metrics, episode-held-out readouts and gate, eight matched gradient batches, saved-state physical stages, verified source/final model hashes, and zero-update/zero-action receipts. Any failure stops without retry and is reported as incomplete. Local tests and synthetic reconstruction do not substitute for native execution.
+A complete result contains a passed native preflight, disagreement metrics, episode-held-out readouts and gate, eight matched gradient batches, saved-state physical stages, verified source/final model hashes, and zero-update/zero-action receipts. This attempt produced none of those scientific artifacts. Local tests and synthetic reconstruction do not substitute for native execution.

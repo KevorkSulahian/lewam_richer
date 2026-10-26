@@ -43,7 +43,11 @@ def main():
     volume = modal.Volume.from_name("lewam-rich-supervision-storage")
     prefix = "/results/rich_supervision/modal/" + RUN_ID
     receipts = []
-    for entry in volume.iterdir(prefix, recursive=True):
+    try:
+        entries = list(volume.iterdir(prefix, recursive=True))
+    except modal.exception.NotFoundError:
+        entries = []
+    for entry in entries:
         name = entry.path.lstrip("/").removeprefix(prefix.lstrip("/") + "/")
         if not Path(name).suffix or name.startswith("readbacks/"):
             continue
@@ -55,7 +59,8 @@ def main():
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(payload)
         receipts.append(dict(path=name, bytes=len(payload), sha256=hashlib.sha256(payload).hexdigest()))
-    assert any(row["path"] == "invocation.json" for row in receipts)
+    if receipts:
+        assert any(row["path"] == "invocation.json" for row in receipts)
     by_path = {row["path"]: row for row in receipts}
     if "diagnostic/summary.json" in by_path:
         summary = json.loads((artifact / "diagnostic/summary.json").read_text())

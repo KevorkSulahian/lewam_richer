@@ -26,3 +26,5 @@ def test_v3_launcher_and_readback_keep_diagnostic_safeguards():
     assert '"--preflight"' in launcher and 'claim_submission(ledger, "finish-v3"' in launcher
     assert ".spawn(" not in readback and "stop_owned_apps([owner[\"app_id\"]])" in readback
     assert "artifacts/rss_mechanism_finish_v3" in readback
+    assert "except modal.exception.NotFoundError" in readback
+    assert "if receipts:" in readback

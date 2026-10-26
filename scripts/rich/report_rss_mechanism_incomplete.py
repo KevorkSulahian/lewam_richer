@@ -60,6 +60,14 @@ def main():
     finish_v2_root = ROOT.parent / "artifacts/rss_mechanism_finish_v2"
     v6 = json.loads((finish_v2_root / "summary.json").read_text())
     v6_command = json.loads((finish_v2_root / "diagnostic_command.json").read_text())
+    finish_v3_evidence = ROOT / "experiments/rich_supervision/evidence/modal/rss-mechanism-finish-20261026-v3"
+    v7 = json.loads((finish_v3_evidence / "readback.json").read_text())
+    v7_result = json.loads((finish_v3_evidence / "call_result.json").read_text())
+    assert v7["status"] == v7_result["status"] == "remote_error_no_retry"
+    assert v7["cloud_result"] == v7_result
+    assert v7["files"] == [] and v7["active_own_containers"] == 0
+    assert v7["app_states"] == {"ap-S5hpCiWSyYhN19FJ4ftaVO": "APP_STATE_STOPPED"}
+    assert v7["submitted_call_id"] == "fc-01M5WHC2B1T895W676VZWAKTW8"
     assert v2["status"] == v3["status"] == v4["status"] == v5["status"] == v6["status"] == "failed_no_retry"
     assert "same device" in v2["error"] and "CUBLAS_WORKSPACE_CONFIG" in v3["error"]
     assert "expected Tensor" in v4["error"] and not (completion_root / "diagnostic/preflight.json").exists()
@@ -113,7 +121,7 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 2. **Preservation limits damage but does not create new capability.** In the historical study, D scored above B and C above A, yet all remained below frozen on average. This supports preservation as damage control, not as an improvement mechanism.
 3. **The corrective data/evaluation overlap limits the conclusion.** The audit population is 131 jointly successful cases over 93 original TRAIN initializations; the source was pretrained on that pool. It does not establish broad recovery generalization.
 4. **A broad repeat fit is not justified.** The right unresolved questions are whether visual histories support the teacher's corrective phase/action and whether ordinary and corrective gradients conflict. Those gates remain unmeasured; this report cannot claim that the teacher is unlearnable or that gradients are the cause.
-5. **Our diagnostic engineering was insufficiently preflighted.** Five executed attempts failed before the full scientific path completed. The latest found the corrected rollout directory and constructed the simulator, but incorrectly restored a fresh evaluation initialization from the source demonstration HDF5. That is a real process failure, separate from the model result.
+5. **Our diagnostic engineering was insufficiently preflighted.** Five executed attempts failed before the full scientific path completed. The fifth found the corrected rollout directory and constructed the simulator, but incorrectly restored a fresh evaluation initialization from the source demonstration HDF5. A separate v7 submission then failed before invocation because the Modal runner was not detached. These are process failures, separate from the model result.
 
 ## Attempt ledger and spending decision
 
@@ -123,18 +131,19 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 - v4 `fc-01M5TNQ98BRXPGXWT6YERY1J2R`: visual encoding and fixed-noise prediction passed, then native loader `(batch, metadata)` pairs were treated as tensors; {v4_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back. Matched backward, saved-state restoration and full extraction did not run.
 - v5 `fc-01M5W56N7C75B21ZAFGXFAYH45`: loader correction and matched ordinary/corrective backward passed, then saved-state preflight failed on missing `development_frozen_p0_n8107001/outcome.json`; {v5_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back. No preflight receipt or full extraction was produced.
 - v6 `fc-01M5W6NJG35VF3B4EN8YN889SK` / app `ap-O8blYyatsOKyCOOMFzEHdg`: the corrected `evaluations` path worked and the simulator was constructed, but `development_000` was incorrectly looked up in the source demonstration HDF5, raising `KeyError`; {v6_command['elapsed_seconds']:.9f} seconds; exact app stopped, six files read back. Fresh initializations are simulator states saved under `fresh-evaluation-v2`, not demonstration IDs. No preflight receipt or scientific diagnostic artifact was produced.
+- v7 `fc-01M5WHC2B1T895W676VZWAKTW8` / app `ap-S5hpCiWSyYhN19FJ4ftaVO`: non-detached `modal run modal_rss_mechanism_finish_v3.py` ended with blank `RemoteError` after Modal reported local-entrypoint completion and runner termination. No invocation or diagnostic/model computation occurred. Verified readback has zero files; exact app is stopped with zero owned active containers. No command duration is added.
 
-The five executed diagnostic commands total {seconds:.9f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The latest requested-resource bound was $3.611664 within its separate $5 cap.
+The five executed diagnostic commands total {seconds:.9f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The v7 pre-invocation failure contributes no diagnostic command time or spending estimate; its requested-resource estimate was $3.611664 within its separate $5 cap.
 
-The v6 one-run/no-retry authorization is consumed. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check in v5, but the complete native preflight has never passed. The rollout-root repair is retained, and the local restoration repair now verifies the saved manifest, XML and NumPy-state hashes before calling `runtime.reset(xml, state, seed=reset_seed)` and restoring the rollout trace state. Neither local repair has been rerun natively; they do not change the failed run or unmeasured gate. No further paid run is authorized by this report.
+The finish-v3 one-run/no-retry authorization is consumed. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check in v5, but the complete native preflight has never passed. The rollout-root and restoration repairs have never run natively; the finish-v3 infrastructure failure adds no scientific evidence and does not change the unmeasured gate. Any future run needs new explicit scope and spend-cap authorization and detached submission; no further run is authorized.
 
 ## Evidence
 
 - Machine-readable divergence: `evidence/modal/{RUN_ID}/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
-- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`; v6 receipts in `evidence/modal/rss-mechanism-finish-20261026-v2/`.
-- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/`, `artifacts/rss_mechanism_finish/` and `artifacts/rss_mechanism_finish_v2/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`; v6 receipts in `evidence/modal/rss-mechanism-finish-20261026-v2/`; v7 zero-artifact readback and exact-app shutdown in `evidence/modal/rss-mechanism-finish-20261026-v3/`.
+- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/`, `artifacts/rss_mechanism_finish/`, `artifacts/rss_mechanism_finish_v2/` and `artifacts/rss_mechanism_finish_v3_driver.log`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 219 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, manifest linkage, exact reset/restore, and a 180-case synthetic end-to-end stage reconstruction. An independent audit of all {trace_audit['traces']} real saved traces and videos passed {trace_audit['checks']} integrity/transition/outcome checks. Native Torch/MuJoCo execution is unavailable locally, so these checks do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 221 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, manifest linkage, exact reset/restore, missing-output readback handling, and a 180-case synthetic end-to-end stage reconstruction. An independent audit of all {trace_audit['traces']} real saved traces and videos passed {trace_audit['checks']} integrity/transition/outcome checks. Native Torch/MuJoCo execution is unavailable locally, so these checks do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """
@@ -148,7 +157,7 @@ Generated {utc_now()} from verified saved evidence.
         simulator_actions=0, conditional_pilot_allowance_used=False,
         threshold_sensitivity=thresholds, diagnostic_command_seconds=seconds,
         resource_proxy_not_invoice=resource_bound(seconds, gpu=True, startup=0),
-        development_trace_audit=trace_audit, local_tests=dict(passed=219, skipped=8),
+        development_trace_audit=trace_audit, local_tests=dict(passed=221, skipped=8),
         diagnostic_source_sha256=file_sha256(ROOT / "scripts/rich/diagnose_rss_mechanism.py"),
         report_sha256=file_sha256(destination), divergence_sha256=file_sha256(evidence / "divergence.json"),
         development_path_audit_sha256=file_sha256(finish_evidence / "development_path_audit.json"),
@@ -157,13 +166,15 @@ Generated {utc_now()} from verified saved evidence.
             ("diagnostic_readback_v3.json", evidence / "diagnostic_readback_v3.json"),
             ("completion_readback.json", completion_evidence / "readback.json"),
             ("finish_readback.json", finish_evidence / "readback.json"),
-            ("finish_v2_readback.json", finish_v2_evidence / "readback.json"))},
+            ("finish_v2_readback.json", finish_v2_evidence / "readback.json"),
+            ("finish_v3_readback.json", finish_v3_evidence / "readback.json"))},
         shutdowns={name: file_sha256(path) for name, path in (
             ("diagnostic_shutdown.json", evidence / "diagnostic_shutdown.json"),
             ("diagnostic_shutdown_v3.json", evidence / "diagnostic_shutdown_v3.json"),
             ("completion_shutdown.json", completion_evidence / "shutdown.json"),
             ("finish_shutdown.json", finish_evidence / "shutdown.json"),
-            ("finish_v2_shutdown.json", finish_v2_evidence / "shutdown.json"))})
+            ("finish_v2_shutdown.json", finish_v2_evidence / "shutdown.json"),
+            ("finish_v3_shutdown.json", finish_v3_evidence / "shutdown.json"))})
     atomic_json(evidence / "incomplete_report_verification.json", verification)
     print(json.dumps(verification), flush=True)
 
