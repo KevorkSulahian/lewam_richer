@@ -43,14 +43,14 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 
 The four executed diagnostic commands total 110.86 seconds. Their measured-duration requested-resource proxy is **$0.0953**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The latest requested-resource bound was $3.611664 within its separate $5 cap.
 
-The final authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check, but the complete native preflight did not pass. A future run would require fresh scope and spend-cap authorization plus a complete saved-artifact path audit, not an informal retry.
+The final authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check, but the complete native preflight did not pass. The incorrect `fresh-evaluation-v2` rollout path is now corrected to `evaluations`; all 373 saved development artifacts verified read-only with zero new cloud calls. This local repair has not been rerun natively and does not change the failed run or unmeasured gate.
 
 ## Evidence
 
 - Machine-readable divergence: `evidence/modal/rss-mechanism-20261025-v1/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
-- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/rss-mechanism-20261025-v1/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json` and `shutdown.json`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/rss-mechanism-20261025-v1/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`.
 - Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/` and `artifacts/rss_mechanism_finish/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 212 rich-supervision tests passed, 8 skipped, including loader-pair and final-run contract regressions. Tests do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 213 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path and final-run contract regressions. Tests and read-only path verification do not substitute for the missing native GPU end-to-end preflight.
 
-Generated 2026-10-26T13:13:24.561215+00:00 from verified saved evidence.
+Generated 2026-10-26T13:23:27.544564+00:00 from verified saved evidence.

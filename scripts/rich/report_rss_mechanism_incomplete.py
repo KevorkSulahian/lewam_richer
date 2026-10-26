@@ -84,15 +84,15 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 
 The four executed diagnostic commands total {seconds:.2f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The latest requested-resource bound was $3.611664 within its separate $5 cap.
 
-The final authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check, but the complete native preflight did not pass. A future run would require fresh scope and spend-cap authorization plus a complete saved-artifact path audit, not an informal retry.
+The final authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check, but the complete native preflight did not pass. The incorrect `fresh-evaluation-v2` rollout path is now corrected to `evaluations`; all 373 saved development artifacts verified read-only with zero new cloud calls. This local repair has not been rerun natively and does not change the failed run or unmeasured gate.
 
 ## Evidence
 
 - Machine-readable divergence: `evidence/modal/{RUN_ID}/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
-- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json` and `shutdown.json`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`.
 - Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/` and `artifacts/rss_mechanism_finish/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 212 rich-supervision tests passed, 8 skipped, including loader-pair and final-run contract regressions. Tests do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 213 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path and final-run contract regressions. Tests and read-only path verification do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """
@@ -106,6 +106,7 @@ Generated {utc_now()} from verified saved evidence.
         threshold_sensitivity=thresholds, diagnostic_command_seconds=seconds,
         resource_proxy_not_invoice=resource_bound(seconds, gpu=True, startup=0),
         report_sha256=file_sha256(destination), divergence_sha256=file_sha256(evidence / "divergence.json"),
+        development_path_audit_sha256=file_sha256(finish_evidence / "development_path_audit.json"),
         readbacks={name: file_sha256(path) for name, path in (
             ("diagnostic_readback.json", evidence / "diagnostic_readback.json"),
             ("diagnostic_readback_v3.json", evidence / "diagnostic_readback_v3.json"),

@@ -34,6 +34,10 @@ def native_loader_pair(loaded):
     return base, extra
 
 
+def development_evaluation_root(storage):
+    return output_root(storage) / "evaluations"
+
+
 def phase_vector(labels):
     vocabulary = list(PHASES) + ["source_prefix", "frozen_policy"]
     unknown = set(labels) - set(vocabulary)
@@ -315,7 +319,7 @@ def reconstruct_stages(storage, output, commit):
     import h5py
     from lewam.rich_supervision.square_runtime import SquareRuntime
     from lewam.rich_supervision.square_corrections import source_root
-    root = output_root(storage)
+    root = development_evaluation_root(storage)
     rows = []
     source = storage / "datasets/square/ph/demo_v15.hdf5"
     assert file_sha256(source) == DATASET_SHA256
@@ -324,7 +328,7 @@ def reconstruct_stages(storage, output, commit):
         try:
             for noise in DEVELOPMENT_NOISE:
                 for key, passes in (("frozen", 0), ("ordinary_s7_w0", 5), ("D_s7_w5", 5)):
-                    directory = root / "fresh-evaluation-v2" / f"development_{key}_p{passes}_n{noise}"
+                    directory = root / f"development_{key}_p{passes}_n{noise}"
                     outcome = json.loads((directory / "outcome.json").read_text())
                     for record in outcome["records"]:
                         with np.load(directory / (record["episode_id"] + ".npz")) as trace:
@@ -333,7 +337,7 @@ def reconstruct_stages(storage, output, commit):
                             runtime.reset(group.attrs["model_file"], group["states"][0])
                             divergence = None
                             if key != "frozen":
-                                frozen_path = root / "fresh-evaluation-v2" / f"development_frozen_p0_n{noise}" / (episode + ".npz")
+                                frozen_path = root / f"development_frozen_p0_n{noise}" / (episode + ".npz")
                                 with np.load(frozen_path) as frozen:
                                     config = json.loads((source_root(storage) / "lewam_config.json").read_text())
                                     a = (trace["actions"] - config["action_mean"]) / config["action_std"]
@@ -410,8 +414,8 @@ def native_preflight(storage, output, commit):
     assert any(g is not None and torch.isfinite(g).all() and g.abs().sum() > 0 for g in ordinary)
     assert any(g is not None and torch.isfinite(g).all() and g.abs().sum() > 0 for g in corrective)
     assert state_hash(model.state_dict()) == initial
-    root = output_root(storage)
-    directory = root / "fresh-evaluation-v2" / f"development_frozen_p0_n{DEVELOPMENT_NOISE[0]}"
+    root = development_evaluation_root(storage)
+    directory = root / f"development_frozen_p0_n{DEVELOPMENT_NOISE[0]}"
     outcome = json.loads((directory / "outcome.json").read_text())
     episode = outcome["records"][0]["episode_id"]
     with h5py.File(storage / "datasets/square/ph/demo_v15.hdf5", "r") as raw:

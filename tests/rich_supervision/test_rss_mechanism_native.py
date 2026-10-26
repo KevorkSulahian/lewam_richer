@@ -4,8 +4,15 @@ import pytest
 
 from lewam.rich_supervision.rss_mechanism import PHASES, episode_partition
 from scripts.rich.diagnose_rss_mechanism import (
-    fit_phase, fit_readouts, native_loader_pair, phase_vector, predict_phase,
+    development_evaluation_root, fit_phase, fit_readouts, native_loader_pair,
+    phase_vector, predict_phase,
 )
+
+
+def test_development_rollouts_use_results_not_evaluation_setup(tmp_path):
+    assert development_evaluation_root(tmp_path) == (
+        tmp_path / "results/rich_supervision/modal/rss-progress-20261024-v1/evaluations"
+    )
 
 
 def test_native_loader_pair_excludes_collated_metadata():
