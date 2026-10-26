@@ -14,7 +14,11 @@
 - Verified readback contains `files: []`, `APP_STATE_STOPPED`, and zero owned active containers. Only the exact owned app was stopped. Actual spend is unknown; no invoice is inferred.
 - The preceding direct local import of the entrypoint created no Modal call or receipt and was not a second submission. The failed reader was repaired locally to accept a missing remote output prefix; its verified empty readback is preserved under `evidence/modal/rss-mechanism-finish-20261026-v3/`.
 
-Any future submission requires new explicit scope and spend-cap authorization and must use detached mode: `modal run --detach modal_rss_mechanism_finish_v3.py`. Do not treat that command as current authorization.
+## Local submission hardening
+
+The entrypoint now calls `require_detached_modal_run(sys.argv[1:])` before approval validation or function submission. Direct tests cover canonical `modal run --detach` / `modal run -d` acceptance and rejection of missing, non-detached, and misplaced-flag invocations. The original approval is marked `consumed` with its call ID, so the existing `validate_approval` check rejects any reuse. These are local safety checks; they do not execute or complete the native diagnostic.
+
+Any future diagnostic requires newly versioned source, contract, approval, and output namespace, plus new explicit scope and spend-cap authorization. It must use detached submission (`modal run --detach <new-entrypoint>`). The consumed v3 entrypoint is intentionally locked against reuse.
 
 ## Original fixed scope
 

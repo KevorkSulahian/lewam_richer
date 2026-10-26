@@ -9,7 +9,7 @@ from modal_lewam import ROOT, REMOTE, STORAGE, image, volume
 import modal
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now, verify_source_snapshot
 from lewam.rich_supervision.remote_runtime import run_logged
-from lewam.rich_supervision.cloud_queue import claim_submission
+from lewam.rich_supervision.cloud_queue import claim_submission, require_detached_modal_run
 from lewam.rich_supervision.rss_study import resource_bound
 
 RUN_ID = "rss-mechanism-finish-20261026-v3"
@@ -75,6 +75,7 @@ def complete(provenance):
 
 @app.local_entrypoint()
 def main():
+    require_detached_modal_run(sys.argv[1:])
     approval = json.loads(APPROVAL.read_text())
     validate_approval(approval)
     names = ["modal_rss_mechanism_finish_v3.py", "scripts/rich/diagnose_rss_mechanism.py",

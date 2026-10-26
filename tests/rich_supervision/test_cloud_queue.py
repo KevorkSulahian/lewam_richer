@@ -1,6 +1,6 @@
 from types import SimpleNamespace
 import pytest
-from lewam.rich_supervision.cloud_queue import claim_submission
+from lewam.rich_supervision.cloud_queue import claim_submission, require_detached_modal_run
 
 class Ledger:
     def __init__(self):self.values={}
@@ -21,3 +21,11 @@ def test_ambiguous_submission_stops_instead_of_repeating():
     def interrupted():raise RuntimeError('preemption during submission')
     with pytest.raises(RuntimeError,match='preemption'):claim_submission(ledger,'case',interrupted,lambda:123,1800)
     with pytest.raises(RuntimeError,match='Ambiguous'):claim_submission(ledger,'case',lambda:pytest.fail('duplicate'),lambda:456,1800)
+
+
+def test_detached_submission_guard_accepts_only_explicit_detached_run():
+    require_detached_modal_run(['run', '--detach', 'modal_job.py'])
+    require_detached_modal_run(['run', '-d', 'modal_job.py'])
+    for argv in ([], ['run', 'modal_job.py'], ['modal_job.py'], ['run', 'modal_job.py', '--detach']):
+        with pytest.raises(RuntimeError, match='non-detached'):
+            require_detached_modal_run(argv)

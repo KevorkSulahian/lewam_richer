@@ -143,7 +143,7 @@ The finish-v3 one-run/no-retry authorization is consumed. **No corrective readou
 - v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`; v6 receipts in `evidence/modal/rss-mechanism-finish-20261026-v2/`; v7 zero-artifact readback and exact-app shutdown in `evidence/modal/rss-mechanism-finish-20261026-v3/`.
 - Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/`, `artifacts/rss_mechanism_finish/`, `artifacts/rss_mechanism_finish_v2/` and `artifacts/rss_mechanism_finish_v3_driver.log`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 221 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, manifest linkage, exact reset/restore, missing-output readback handling, and a 180-case synthetic end-to-end stage reconstruction. An independent audit of all {trace_audit['traces']} real saved traces and videos passed {trace_audit['checks']} integrity/transition/outcome checks. Native Torch/MuJoCo execution is unavailable locally, so these checks do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 222 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, manifest linkage, exact reset/restore, missing-output readback handling, detached-submission/consumed-scope guards, and a 180-case synthetic end-to-end stage reconstruction. An independent audit of all {trace_audit['traces']} real saved traces and videos passed {trace_audit['checks']} integrity/transition/outcome checks. Native Torch/MuJoCo execution is unavailable locally, so these checks do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """
@@ -157,7 +157,7 @@ Generated {utc_now()} from verified saved evidence.
         simulator_actions=0, conditional_pilot_allowance_used=False,
         threshold_sensitivity=thresholds, diagnostic_command_seconds=seconds,
         resource_proxy_not_invoice=resource_bound(seconds, gpu=True, startup=0),
-        development_trace_audit=trace_audit, local_tests=dict(passed=221, skipped=8),
+        development_trace_audit=trace_audit, local_tests=dict(passed=222, skipped=8),
         diagnostic_source_sha256=file_sha256(ROOT / "scripts/rich/diagnose_rss_mechanism.py"),
         report_sha256=file_sha256(destination), divergence_sha256=file_sha256(evidence / "divergence.json"),
         development_path_audit_sha256=file_sha256(finish_evidence / "development_path_audit.json"),

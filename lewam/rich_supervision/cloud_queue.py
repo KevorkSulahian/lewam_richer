@@ -15,3 +15,8 @@ def claim_submission(ledger, key, spawn, now, timeout):
     record = {'state': 'submitted', 'call_id': call.object_id, 'created_at': now(), 'deadline': now()+timeout}
     ledger.put(key, record)
     return record
+
+
+def require_detached_modal_run(argv):
+    if len(argv) < 3 or argv[0] != "run" or argv[1] not in ("--detach", "-d"):
+        raise RuntimeError("Refusing non-detached submission; use `modal run --detach <entrypoint>`")

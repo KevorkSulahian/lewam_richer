@@ -5,9 +5,12 @@ ROOT = Path(__file__).resolve().parents[2]
 RUN_ID = "rss-mechanism-finish-20261026-v3"
 
 
-def test_v3_approval_is_single_use_and_diagnostic_only():
+def test_v3_approval_is_consumed_and_diagnostic_only():
     approval = json.loads((ROOT / "experiments/rich_supervision/RSS_MECHANISM_FINISH_V3_APPROVAL.json").read_text())
-    assert approval["run_id"] == RUN_ID and approval["status"] == "approved"
+    result = json.loads((ROOT / "experiments/rich_supervision/evidence/modal" / RUN_ID / "call_result.json").read_text())
+    assert approval["run_id"] == RUN_ID and approval["status"] == "consumed"
+    assert approval["consumed_call_id"] == "fc-01M5WHC2B1T895W676VZWAKTW8"
+    assert result["status"] == "remote_error_no_retry"
     assert approval["user_explicitly_approved"] is True and approval["budget_usd"] == 5
     assert approval["requested_resource_estimate_usd"] <= approval["budget_usd"]
     assert approval["native_preflight_required"] is True and approval["retries"] == 0
@@ -15,7 +18,9 @@ def test_v3_approval_is_single_use_and_diagnostic_only():
     assert approval["simulator_actions"] == approval["new_rollouts"] == 0
     assert approval["pilot_authorized"] is False and approval["pilot_regardless_of_readout_gate"] is False
     launcher = (ROOT / "modal_rss_mechanism_finish_v3.py").read_text()
-    assert launcher.index("validate_approval(approval)") < launcher.index("complete.spawn(provenance)")
+    detached_guard = launcher.index("require_detached_modal_run(sys.argv[1:])")
+    approval_check = launcher.index("validate_approval(approval)", detached_guard)
+    assert detached_guard < approval_check < launcher.index("complete.spawn(provenance)")
 
 
 def test_v3_launcher_and_readback_keep_diagnostic_safeguards():
