@@ -77,7 +77,7 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 
 The three executed diagnostic commands total {seconds:.2f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The original requested-resource bound was $3.611664 per full diagnostic, within the $5 reservation.
 
-The completion authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** A local correction unpacks the loader pairs in the full loop and preflight, but it has not been executed against the native diagnostic. A future run would require fresh authorization, not an informal retry.
+The completion authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** A shared local correction now unpacks and validates loader pairs in both the full loop and preflight; its regression test passes, but it has not been executed against the native diagnostic. A future run would require fresh scope and spend-cap authorization, not an informal retry.
 
 ## Evidence
 
@@ -85,7 +85,7 @@ The completion authorization explicitly prohibits another retry. **No corrective
 - v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`, including `readback.json` and `shutdown.json`.
 - Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/` and `artifacts/rss_mechanism_completion/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 209 rich-supervision tests passed, 8 skipped. Tests do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 210 rich-supervision tests passed, 8 skipped, including the loader-pair regression. Tests do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """

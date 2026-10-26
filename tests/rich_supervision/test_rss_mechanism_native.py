@@ -1,8 +1,20 @@
 import json
 import numpy as np
+import pytest
 
 from lewam.rich_supervision.rss_mechanism import PHASES, episode_partition
-from scripts.rich.diagnose_rss_mechanism import fit_readouts, phase_vector, predict_phase, fit_phase
+from scripts.rich.diagnose_rss_mechanism import (
+    fit_phase, fit_readouts, native_loader_pair, phase_vector, predict_phase,
+)
+
+
+def test_native_loader_pair_excludes_collated_metadata():
+    base = tuple(object() for _ in range(8))
+    extra = tuple(object() for _ in range(8))
+    loaded = ((base, {"row": [1]}), (extra, {"case_id": ["train_case"]}))
+    assert native_loader_pair(loaded) == (base, extra)
+    with pytest.raises(AssertionError):
+        native_loader_pair(((base, None), (extra, {})))
 
 
 def test_phase_readout_and_privileged_inputs_are_explicit():
