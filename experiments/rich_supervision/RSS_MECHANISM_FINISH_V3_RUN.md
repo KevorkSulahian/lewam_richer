@@ -2,9 +2,9 @@
 
 **Run:** `rss-mechanism-finish-20261026-v3`
 
-**Status:** PREPARED — AWAITING A NEW NUMERIC SPENDING CAP. No cloud call has been submitted.
+**Status:** AUTHORIZED/PREPARED. No cloud call has been submitted.
 
-**Authorization boundary:** The user's “ok lets do it” approved proceeding with the native diagnostic plan, but did not specify a new spending cap. The earlier $5 one-run authorization was consumed by v2 and cannot be reused. `RSS_MECHANISM_FINISH_V3_APPROVAL.json` deliberately blocks submission until explicit budget approval is recorded.
+**Authorization:** After “Approve a $5 cap for one v3 diagnostic run, no retry” was requested, the user replied “yea go ahead” on 2026-10-26. This is a new single-use **$5 maximum** authorization for the corrected diagnostic only. No training, data collection, simulator actions, rollouts, or pilot is authorized. The consumed v2 allowance is not reused.
 
 ## Fixed scope
 

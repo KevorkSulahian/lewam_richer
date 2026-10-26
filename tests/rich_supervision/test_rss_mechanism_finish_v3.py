@@ -5,11 +5,15 @@ ROOT = Path(__file__).resolve().parents[2]
 RUN_ID = "rss-mechanism-finish-20261026-v3"
 
 
-def test_v3_submission_is_blocked_until_budget_approval():
+def test_v3_approval_is_single_use_and_diagnostic_only():
     approval = json.loads((ROOT / "experiments/rich_supervision/RSS_MECHANISM_FINISH_V3_APPROVAL.json").read_text())
-    assert approval["run_id"] == RUN_ID and approval["status"] == "pending_budget_cap"
-    assert approval["user_explicitly_approved"] is False and approval["budget_usd"] is None
-    assert approval["requested_resource_estimate_usd"] == 3.611664
+    assert approval["run_id"] == RUN_ID and approval["status"] == "approved"
+    assert approval["user_explicitly_approved"] is True and approval["budget_usd"] == 5
+    assert approval["requested_resource_estimate_usd"] <= approval["budget_usd"]
+    assert approval["native_preflight_required"] is True and approval["retries"] == 0
+    assert approval["new_policy_fits"] == approval["policy_optimizer_updates"] == 0
+    assert approval["simulator_actions"] == approval["new_rollouts"] == 0
+    assert approval["pilot_authorized"] is False and approval["pilot_regardless_of_readout_gate"] is False
     launcher = (ROOT / "modal_rss_mechanism_finish_v3.py").read_text()
     assert launcher.index("validate_approval(approval)") < launcher.index("complete.spawn(provenance)")
 
