@@ -1,0 +1,54 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-yPEHqTQE6By0NfmlLgMCd5": "APP_STATE_STOPPED"
+  },
+  "automatic_next_stage": false,
+  "automatic_retry": false,
+  "checked_at": "2026-10-26T13:09:13.525113+00:00",
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "created_at": "2026-10-26T13:08:44.240780+00:00",
+    "error": "AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/diagnose_rss_mechanism.py', '--storage', '/vol/lewam', '--output', '/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v1/diagnostic', '--commit', '--preflight'], 'started_at': '2026-10-26T13:08:13.900892+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v1/diagnostic.log', 'returncode': 1, 'elapsed_seconds': 29.539571919, 'status': 'failed', 'output_tail': '13:08:21 | INFO  | __init__.py | generated new fontManager\\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\\n  warnings.warn(\\n13:08:41 | ERROR | richuru.py  | Exception:\\nTraceback (most recent call last):\\n\\n> File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 475, in <module>\\n    main()\\n    \u2514 <function main at 0x2ac687a04180>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 460, in main\\n    native_preflight(args.storage, args.output, commit)\\n    \u2502                \u2502    \u2502        \u2502    \u2502       \u2514 <function main.<locals>.commit at 0x2ac687a04400>\\n    \u2502                \u2502    \u2502        \u2502    \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v1/diagnostic\\')\\n    \u2502                \u2502    \u2502        \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-2...\\n    \u2502                \u2502    \u2514 PosixPath(\\'/vol/lewam\\')\\n    \u2502                \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-2...\\n    \u2514 <function native_preflight at 0x2ac687a040e0>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 415, in native_preflight\\n    outcome = json.loads((directory / \"outcome.json\").read_text())\\n              \u2502    \u2502      \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development_frozen_p0_n8107...\\n              \u2502    \u2514 <function loads at 0x2ac6735d5e40>\\n              \u2514 <module \\'json\\' from \\'/usr/local/lib/python3.11/json/__init__.py\\'>\\n\\n  File \"/usr/local/lib/python3.11/pathlib.py\", line 1058, in read_text\\n    with self.open(mode=\\'r\\', encoding=encoding, errors=errors) as f:\\n         \u2502    \u2502                       \u2502                \u2514 None\\n         \u2502    \u2502                       \u2514 \\'locale\\'\\n         \u2502    \u2514 <function Path.open at 0x2ac67355ede0>\\n         \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development_frozen_p0_n8107...\\n  File \"/usr/local/lib/python3.11/pathlib.py\", line 1044, in open\\n    return io.open(self, mode, buffering, encoding, errors, newline)\\n           \u2502  \u2502    \u2502     \u2502     \u2502          \u2502         \u2502       \u2514 None\\n           \u2502  \u2502    \u2502     \u2502     \u2502          \u2502         \u2514 None\\n           \u2502  \u2502    \u2502     \u2502     \u2502          \u2514 \\'locale\\'\\n           \u2502  \u2502    \u2502     \u2502     \u2514 -1\\n           \u2502  \u2502    \u2502     \u2514 \\'r\\'\\n           \u2502  \u2502    \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development_frozen_p0_n8107...\\n           \u2502  \u2514 <built-in function open>\\n           \u2514 <module \\'io\\' (frozen)>\\n\\nFileNotFoundError: [Errno 2] No such file or directory: \\'/vol/lewam/results/rich_supervision/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development_frozen_p0_n8107001/outcome.json\\'\\n'}",
+    "new_rollouts": 0,
+    "policy_optimizer_updates": "Diagnostic contract is zero; inspect preserved partial artifacts",
+    "status": "failed_no_retry"
+  },
+  "files": [
+    {
+      "bytes": 4224,
+      "path": "summary.json",
+      "sha256": "a2c538a90f5de49668f67b039b81723025ec6dd1fa573eda25f27d2afc790815"
+    },
+    {
+      "bytes": 3907,
+      "path": "diagnostic_command.json",
+      "sha256": "cd022a517b41fc9fd1983ec27584a9b73272e02d5c5a6b541695e99386a2bb2b"
+    },
+    {
+      "bytes": 3103,
+      "path": "diagnostic.log",
+      "sha256": "933297b5722b31ff6b316ca9967890a51eae6bf47e13f27152676ed279de18ee"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 435,
+      "path": "diagnostic/started.json",
+      "sha256": "94acc70f111ef11175afd689c71b04f66c57b04de5c2867278ae9722b3d1ccfc"
+    },
+    {
+      "bytes": 3651,
+      "path": "invocation.json",
+      "sha256": "ece3ff4caed87a06d248397fa1891e4d923e7a84708abc0fab0c16b000ccae01"
+    }
+  ],
+  "new_cloud_calls": 0,
+  "pilot_authorized": false,
+  "source_git_head": "069e9b7795c9657e892288b71469b8c37333db5e",
+  "status": "failed_no_retry",
+  "submitted_call_id": "fc-01M5W56N7C75B21ZAFGXFAYH45"
+}

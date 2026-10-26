@@ -2,7 +2,7 @@
 
 **Run:** `rss-mechanism-finish-20261026-v1`
 
-**Status:** AUTHORIZED/PREPARED. No cloud call yet.
+**Status:** FAILED PREFLIGHT/STOPPED. Loader correction and matched ordinary/corrective backward passed, then saved-state restoration failed on missing `development_frozen_p0_n8107001/outcome.json`. No complete preflight, readout gate, gradient result, physical-stage analysis, policy update, simulator action, rollout or pilot. Exact app `ap-yPEHqTQE6By0NfmlLgMCd5` stopped; six files read back. The no-retry authorization is consumed.
 
 **Authorization:** After being asked to authorize “one diagnostic-only run with a maximum spend of $5, no retry, training, rollout, or pilot,” the user replied “ok do it” on 2026-10-26. This is a fresh scope and cap, not reuse of the exhausted completion authorization.
 
