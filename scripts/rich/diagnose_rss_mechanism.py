@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 import numpy as np
 from lewam.rich_supervision.provenance import atomic_json, file_sha256, utc_now
-from lewam.rich_supervision.rss_fitting import DEVELOPMENT_NOISE
+from lewam.rich_supervision.rss_fitting import DEVELOPMENT_NOISE, EVALUATION_DIR
 from lewam.rich_supervision.rss_mechanism import (
     RUN_ID, PHASES, PROBE_PARTITION_LABEL, PROBE_PARTITION_SEED, assert_train_records,
     episode_partition, episode_interval, evenly_spaced_starts, fit_masked_ridge,
@@ -36,6 +36,27 @@ def native_loader_pair(loaded):
 
 def development_evaluation_root(storage):
     return output_root(storage) / "evaluations"
+
+
+def development_initializations(storage):
+    fresh = output_root(storage) / EVALUATION_DIR
+    manifest = json.loads((fresh / "manifest.json").read_text())
+    partition = json.loads((fresh / "development.json").read_text())
+    assert manifest["status"] == partition["status"] == "passed"
+    assert partition["partition"] == "development"
+    assert file_sha256(fresh / "development.json") == manifest["partitions"]["development"]
+    records = {row["episode_id"]: row for row in partition["records"]}
+    assert len(records) == len(partition["records"]) == 30
+    return fresh, records
+
+
+def reset_development_initialization(runtime, fresh, item):
+    state_path = fresh / item["state_file"]
+    xml_path = fresh / item["xml_file"]
+    state = np.load(state_path)
+    assert array_hash(state) == item["initial_state_sha256"]
+    assert file_sha256(xml_path) == item["xml_sha256"]
+    return runtime.reset(xml_path.read_text(), state, seed=item["reset_seed"])
 
 
 def phase_vector(labels):
@@ -320,6 +341,7 @@ def reconstruct_stages(storage, output, commit):
     from lewam.rich_supervision.square_runtime import SquareRuntime
     from lewam.rich_supervision.square_corrections import source_root
     root = development_evaluation_root(storage)
+    fresh, initializations = development_initializations(storage)
     rows = []
     source = storage / "datasets/square/ph/demo_v15.hdf5"
     assert file_sha256(source) == DATASET_SHA256
@@ -333,8 +355,7 @@ def reconstruct_stages(storage, output, commit):
                     for record in outcome["records"]:
                         with np.load(directory / (record["episode_id"] + ".npz")) as trace:
                             episode = record["episode_id"]
-                            group = raw["data"][episode]
-                            runtime.reset(group.attrs["model_file"], group["states"][0])
+                            reset_development_initialization(runtime, fresh, initializations[episode])
                             divergence = None
                             if key != "frozen":
                                 frozen_path = root / f"development_frozen_p0_n{noise}" / (episode + ".npz")
@@ -415,14 +436,14 @@ def native_preflight(storage, output, commit):
     assert any(g is not None and torch.isfinite(g).all() and g.abs().sum() > 0 for g in corrective)
     assert state_hash(model.state_dict()) == initial
     root = development_evaluation_root(storage)
+    fresh, initializations = development_initializations(storage)
     directory = root / f"development_frozen_p0_n{DEVELOPMENT_NOISE[0]}"
     outcome = json.loads((directory / "outcome.json").read_text())
     episode = outcome["records"][0]["episode_id"]
     with h5py.File(storage / "datasets/square/ph/demo_v15.hdf5", "r") as raw:
         runtime = SquareRuntime(json.loads(raw["data"].attrs["env_args"]))
         try:
-            group = raw["data"][episode]
-            runtime.reset(group.attrs["model_file"], group["states"][0])
+            reset_development_initialization(runtime, fresh, initializations[episode])
             with np.load(directory / (episode + ".npz")) as trace:
                 runtime.restore(trace["states"][0])
             measured = scene(runtime.env.env)

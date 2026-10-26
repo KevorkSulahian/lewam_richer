@@ -1,8 +1,8 @@
 {
   "conditional_pilot_allowance_used": false,
-  "created_at": "2026-10-26T13:23:27.544855+00:00",
+  "created_at": "2026-10-26T15:46:34.256441+00:00",
   "development_path_audit_sha256": "13ebe502a0ef13acfd6fd81e609444283a179556a3cc45acd35c8d8cb62bd4ef",
-  "diagnostic_command_seconds": 110.857557232,
+  "diagnostic_command_seconds": 150.256403735,
   "divergence_sha256": "3b0ba65e5df81bdb9e87e0294ee0b93bb1102300858cbdeb121d1c3649bdf40d",
   "new_policy_fits": 0,
   "new_rollouts": 0,
@@ -11,17 +11,19 @@
     "completion_readback.json": "f10892f93662f6c21509756d8ea5dd4654db4ae63cb41e75096ce4003012346b",
     "diagnostic_readback.json": "12914c429af2f758528e24ee113cd247ce930935f0a48c801a75409420e0ef4f",
     "diagnostic_readback_v3.json": "70bb67112e4d6d9f3cfaa512ab7f3992d8ea97e5345cf314aca9abd249335f30",
-    "finish_readback.json": "187574b031ad94f3d15542703ef499c040f089e3782b7099441308137d0a829b"
+    "finish_readback.json": "187574b031ad94f3d15542703ef499c040f089e3782b7099441308137d0a829b",
+    "finish_v2_readback.json": "2e82b8e98da80f72a2629630edf0d897b612abd510f2d993a2539df4420cd629"
   },
   "readout_gate": "unmeasured",
-  "report_sha256": "139c58c782587af9a55bfc231e677c702bab7521f55f352d9fc6657909832e7e",
-  "resource_proxy_not_invoice": 0.09532863061494143,
+  "report_sha256": "181f7a32ce4e2efbe3b5a95cf2935d711087cdf48aa16f3b61f5970858045e0a",
+  "resource_proxy_not_invoice": 0.12920848669980117,
   "run_id": "rss-mechanism-20261025-v1",
   "shutdowns": {
     "completion_shutdown.json": "bdf1efaf385550de705e57a912f391780cbb20b21bcde0b64b459d270271e367",
     "diagnostic_shutdown.json": "223e96f3aeddd9be5c7dca36324091ab0a20a49df91d6754ebb6f006f380e283",
     "diagnostic_shutdown_v3.json": "e22010f4e948b36f6cbaaaa59a9b8497b1f617bafa084838c24645d1c7dec5cb",
-    "finish_shutdown.json": "9b016bfec53e0c989349d0eeaa50a613e96bf99c096ed3b0ce4194814b702e79"
+    "finish_shutdown.json": "9b016bfec53e0c989349d0eeaa50a613e96bf99c096ed3b0ce4194814b702e79",
+    "finish_v2_shutdown.json": "b27a3db4c95564dea0fac6ec0a8e60087137a2ed1b8be827328d6e2da68cafeb"
   },
   "simulator_actions": 0,
   "status": "incomplete_audit_report_verified",

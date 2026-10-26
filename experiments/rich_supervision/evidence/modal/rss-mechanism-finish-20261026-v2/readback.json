@@ -1,0 +1,54 @@
+{
+  "active_own_containers": 0,
+  "app_states": {
+    "ap-O8blYyatsOKyCOOMFzEHdg": "APP_STATE_STOPPED"
+  },
+  "automatic_next_stage": false,
+  "automatic_retry": false,
+  "checked_at": "2026-10-26T13:34:54.758382+00:00",
+  "cloud_result": {
+    "automatic_next_stage": false,
+    "created_at": "2026-10-26T13:34:33.803129+00:00",
+    "error": "AssertionError: {'command': ['/usr/local/bin/python', 'scripts/rich/diagnose_rss_mechanism.py', '--storage', '/vol/lewam', '--output', '/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v2/diagnostic', '--commit', '--preflight'], 'started_at': '2026-10-26T13:33:53.546284+00:00', 'log': '/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v2/diagnostic.log', 'returncode': 1, 'elapsed_seconds': 39.398846503, 'status': 'failed', 'output_tail': '13:34:01 | INFO  | __init__.py | generated new fontManager\\n/usr/local/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.\\n  warnings.warn(\\n[robosuite WARNING] No private macro file found! (macros.py:53)\\n13:34:22 | WARN  | __init__.py | No private macro file found!\\n[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)\\n13:34:22 | WARN  | __init__.py | It is recommended to use a private macro file\\n[robosuite WARNING] To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)\\n13:34:22 | WARN  | __init__.py | To setup, run: python /usr/local/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py\\n13:34:23 | INFO  | __init__.py | Failed to load library ( \\'libOpenGL.so.0\\' ): libOpenGL.so.0: cannot open shared object file: No such file or directory\\n13:34:23 | INFO  | __init__.py | No OpenGL_accelerate module loaded: No module named \\'OpenGL_accelerate\\'\\n13:34:23 | INFO  | __init__.py | Failed to load library ( \\'libOpenGL.so.0\\' ): libOpenGL.so.0: cannot open shared object file: No such file or directory\\n[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)\\n13:34:24 | WARN  | __init__.py | Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install.\\n[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)\\n13:34:24 | WARN  | __init__.py | Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot.\\nWARNING: could not import mimicgen robosuite envs\\nWARNING: could not import mimicgen envs\\nWARNING: could not import LIBERO envs\\n13:34:24 | INFO  | __init__.py | Device 0 is available for rendering\\nCreated environment with name NutAssemblySquare\\nAction size is 7\\nROBOMIMIC WARNING(\\n    Dataset and installed environment version mismatch!\\n    Dataset environment version: 1.5.0\\n    Installed environment version: 1.5.1\\n)\\n13:34:30 | ERROR | richuru.py  | Exception:\\nTraceback (most recent call last):\\n\\n> File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 479, in <module>\\n    main()\\n    \u2514 <function main at 0x2ad7d8c64220>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 464, in main\\n    native_preflight(args.storage, args.output, commit)\\n    \u2502                \u2502    \u2502        \u2502    \u2502       \u2514 <function main.<locals>.commit at 0x2ad7d8c644a0>\\n    \u2502                \u2502    \u2502        \u2502    \u2514 PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-20261026-v2/diagnostic\\')\\n    \u2502                \u2502    \u2502        \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-2...\\n    \u2502                \u2502    \u2514 PosixPath(\\'/vol/lewam\\')\\n    \u2502                \u2514 Namespace(storage=PosixPath(\\'/vol/lewam\\'), output=PosixPath(\\'/vol/lewam/results/rich_supervision/modal/rss-mechanism-finish-2...\\n    \u2514 <function native_preflight at 0x2ad7d8c64180>\\n\\n  File \"/root/lewam/scripts/rich/diagnose_rss_mechanism.py\", line 424, in native_preflight\\n    group = raw[\"data\"][episode]\\n            \u2502           \u2514 \\'development_000\\'\\n            \u2514 <Closed HDF5 file>\\n\\n  File \"/usr/local/lib/python3.11/site-packages/h5py/_hl/group.py\", line 407, in __getitem__\\n    return self._get(name)\\n           \u2502    \u2502    \u2514 \\'development_000\\'\\n           \u2502    \u2514 <cyfunction Group._get at 0x2ad7da753880>\\n           \u2514 <Closed HDF5 group>\\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\\n  File \"/usr/local/lib/python3.11/site-packages/h5py/_hl/group.py\", line 421, in _get\\n    oid = h5o.open(self.id, self._e(name), lapl=lapl)\\n          \u2502   \u2502    \u2502    \u2502   \u2502    \u2502  \u2502           \u2514 None\\n          \u2502   \u2502    \u2502    \u2502   \u2502    \u2502  \u2514 \\'development_000\\'\\n          \u2502   \u2502    \u2502    \u2502   \u2502    \u2514 <function CommonStateObject._e at 0x2ad7da724d60>\\n          \u2502   \u2502    \u2502    \u2502   \u2514 <Closed HDF5 group>\\n          \u2502   \u2502    \u2502    \u2514 <property object at 0x2ad7da717c90>\\n          \u2502   \u2502    \u2514 <Closed HDF5 group>\\n          \u2502   \u2514 <cyfunction open at 0x2ad7da70ae00>\\n          \u2514 <module \\'h5py.h5o\\' from \\'/usr/local/lib/python3.11/site-packages/h5py/h5o.cpython-311-x86_64-linux-gnu.so\\'>\\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\\n  File \"h5py/h5o.pyx\", line 255, in h5py.h5o.open\\n\\nKeyError: \"Unable to synchronously open object (object \\'development_000\\' doesn\\'t exist)\"\\n'}",
+    "new_rollouts": 0,
+    "policy_optimizer_updates": "Diagnostic contract is zero; inspect preserved partial artifacts",
+    "status": "failed_no_retry"
+  },
+  "files": [
+    {
+      "bytes": 6424,
+      "path": "summary.json",
+      "sha256": "021bfe9e16ba9cc308762b4b70f893c432a9842c7f0548c5d8fc2d0c99eeec8d"
+    },
+    {
+      "bytes": 6080,
+      "path": "diagnostic_command.json",
+      "sha256": "5224386d8e026b68a094dfc40c7ac7d6d9c8475717e59c50d02b6da37878c377"
+    },
+    {
+      "bytes": 5258,
+      "path": "diagnostic.log",
+      "sha256": "72e6263a06f10756fe3ecbe502c0d84e55ff98a5f091dd86537ba7afaad8673d"
+    },
+    {
+      "bytes": 568,
+      "path": "protected_source.json",
+      "sha256": "2bba06b75b2ef005a10969465af2fb507313c803d68308f3e3e5b93aa813993e"
+    },
+    {
+      "bytes": 435,
+      "path": "diagnostic/started.json",
+      "sha256": "fb9b52342a503e31447acb4819bb8649a2133f1e38e14ec273430e150bf1c9ed"
+    },
+    {
+      "bytes": 3705,
+      "path": "invocation.json",
+      "sha256": "d02b3143ed4a1c7a40166f8699bfadd0f56db0a9fedd614b9058ebec65d9db24"
+    }
+  ],
+  "new_cloud_calls": 0,
+  "pilot_authorized": false,
+  "source_git_head": "a4a12c8ed322aeb7bbfae9665cf59743ee3c314c",
+  "status": "failed_no_retry",
+  "submitted_call_id": "fc-01M5W6NJG35VF3B4EN8YN889SK"
+}

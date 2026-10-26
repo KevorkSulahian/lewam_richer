@@ -23,17 +23,24 @@ def main():
     finish_root = ROOT.parent / "artifacts/rss_mechanism_finish"
     v5 = json.loads((finish_root / "summary.json").read_text())
     v5_command = json.loads((finish_root / "diagnostic_command.json").read_text())
-    assert v2["status"] == v3["status"] == v4["status"] == v5["status"] == "failed_no_retry"
+    finish_v2_root = ROOT.parent / "artifacts/rss_mechanism_finish_v2"
+    v6 = json.loads((finish_v2_root / "summary.json").read_text())
+    v6_command = json.loads((finish_v2_root / "diagnostic_command.json").read_text())
+    assert v2["status"] == v3["status"] == v4["status"] == v5["status"] == v6["status"] == "failed_no_retry"
     assert "same device" in v2["error"] and "CUBLAS_WORKSPACE_CONFIG" in v3["error"]
     assert "expected Tensor" in v4["error"] and not (completion_root / "diagnostic/preflight.json").exists()
     assert "outcome.json" in v5["error"] and "FileNotFoundError" in v5["error"]
     assert not (finish_root / "diagnostic/preflight.json").exists()
+    assert "development_000" in v6["error"] and "KeyError" in v6["error"]
+    assert not (finish_v2_root / "diagnostic/preflight.json").exists()
     assert divergence["attempts"] == 60 and divergence["new_simulator_actions"] == 0
-    for base in (ROOT.parent / "artifacts/rss_mechanism/cloud", ROOT.parent / "artifacts/rss_mechanism/cloud_v3", completion_root, finish_root):
+    for base in (ROOT.parent / "artifacts/rss_mechanism/cloud", ROOT.parent / "artifacts/rss_mechanism/cloud_v3", completion_root, finish_root, finish_v2_root):
         assert not (base / "diagnostic/readout_audit.json").exists()
         assert not (base / "diagnostic/gradients.json").exists()
         assert not (base / "diagnostic/development_stages.json").exists()
-    seconds = sum(command["elapsed_seconds"] for command in (v2_command, v3_command, v4_command, v5_command))
+    commands = (v2_command, v3_command, v4_command, v5_command, v6_command)
+    seconds = sum(command["elapsed_seconds"] for command in commands)
+    assert abs(seconds - 150.256403735) < 1e-9
     groups = divergence["groups"]
     thresholds = {}
     for threshold in ("0.05", "0.1", "0.2"):
@@ -72,7 +79,7 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 2. **Preservation limits damage but does not create new capability.** In the historical study, D scored above B and C above A, yet all remained below frozen on average. This supports preservation as damage control, not as an improvement mechanism.
 3. **The corrective data/evaluation overlap limits the conclusion.** The audit population is 131 jointly successful cases over 93 original TRAIN initializations; the source was pretrained on that pool. It does not establish broad recovery generalization.
 4. **A broad repeat fit is not justified.** The right unresolved questions are whether visual histories support the teacher's corrective phase/action and whether ordinary and corrective gradients conflict. Those gates remain unmeasured; this report cannot claim that the teacher is unlearnable or that gradients are the cause.
-5. **Our diagnostic engineering was insufficiently preflighted.** Four executed attempts failed before the full scientific path completed. The latest passed native matched backward but exposed an unverified saved-artifact path. That is a real process failure, separate from the model result.
+5. **Our diagnostic engineering was insufficiently preflighted.** Five executed attempts failed before the full scientific path completed. The latest found the corrected rollout directory and constructed the simulator, but incorrectly restored a fresh evaluation initialization from the source demonstration HDF5. That is a real process failure, separate from the model result.
 
 ## Attempt ledger and spending decision
 
@@ -81,18 +88,19 @@ These are descriptive associations. Noise is verified per episode/replan, but la
 - v3 `fc-01M5TN8NE7HXJ200936SSGK5EB`: passed the repaired device path, then deterministic CUDA required `CUBLAS_WORKSPACE_CONFIG`; {v3_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back.
 - v4 `fc-01M5TNQ98BRXPGXWT6YERY1J2R`: visual encoding and fixed-noise prediction passed, then native loader `(batch, metadata)` pairs were treated as tensors; {v4_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back. Matched backward, saved-state restoration and full extraction did not run.
 - v5 `fc-01M5W56N7C75B21ZAFGXFAYH45`: loader correction and matched ordinary/corrective backward passed, then saved-state preflight failed on missing `development_frozen_p0_n8107001/outcome.json`; {v5_command['elapsed_seconds']:.2f} seconds; app stopped, six files read back. No preflight receipt or full extraction was produced.
+- v6 `fc-01M5W6NJG35VF3B4EN8YN889SK` / app `ap-O8blYyatsOKyCOOMFzEHdg`: the corrected `evaluations` path worked and the simulator was constructed, but `development_000` was incorrectly looked up in the source demonstration HDF5, raising `KeyError`; {v6_command['elapsed_seconds']:.9f} seconds; exact app stopped, six files read back. Fresh initializations are simulator states saved under `fresh-evaluation-v2`, not demonstration IDs. No preflight receipt or scientific diagnostic artifact was produced.
 
-The four executed diagnostic commands total {seconds:.2f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The latest requested-resource bound was $3.611664 within its separate $5 cap.
+The five executed diagnostic commands total {seconds:.9f} seconds. Their measured-duration requested-resource proxy is **${resource_bound(seconds, gpu=True, startup=0):.4f}**, excluding separate startup and **not an invoice**. No actual spending total is inferred. The latest requested-resource bound was $3.611664 within its separate $5 cap.
 
-The final authorization explicitly prohibits another retry. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check, but the complete native preflight did not pass. The incorrect `fresh-evaluation-v2` rollout path is now corrected to `evaluations`; all 373 saved development artifacts verified read-only with zero new cloud calls. This local repair has not been rerun natively and does not change the failed run or unmeasured gate.
+The v6 one-run/no-retry authorization is consumed. **No corrective readout gate, matched-gradient result, new fit, simulator action, rollout, confirmation/TEST selection, checkpoint promotion or RLM change occurred. No pilot was authorized or launched.** The loader-pair correction passed its native forward/backward check in v5, but the complete native preflight has never passed. The rollout-root repair is retained, and the local restoration repair now verifies the saved manifest, XML and NumPy-state hashes before calling `runtime.reset(xml, state, seed=reset_seed)` and restoring the rollout trace state. Neither local repair has been rerun natively; they do not change the failed run or unmeasured gate. No further paid run is authorized by this report.
 
 ## Evidence
 
 - Machine-readable divergence: `evidence/modal/{RUN_ID}/divergence.json`; downloaded traces and normalization under `artifacts/rss_mechanism/development/`.
-- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`.
-- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/` and `artifacts/rss_mechanism_finish/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
+- v1 failure: `prelaunch_failure.json`; v2/v3 calls, results, shutdowns and readbacks in `evidence/modal/{RUN_ID}/`; v4 receipts in `evidence/modal/rss-mechanism-completion-20261026-v1/`; v5 receipts in `evidence/modal/rss-mechanism-finish-20261026-v1/`, including `readback.json`, `shutdown.json` and `development_path_audit.json`; v6 receipts in `evidence/modal/rss-mechanism-finish-20261026-v2/`.
+- Raw failed-run logs and receipts: `artifacts/rss_mechanism/cloud/`, `artifacts/rss_mechanism/cloud_v3/`, `artifacts/rss_mechanism_completion/`, `artifacts/rss_mechanism_finish/` and `artifacts/rss_mechanism_finish_v2/`; persistent source is the dedicated `lewam-rich-supervision-storage` Volume under `/results/rich_supervision/modal/`.
 - `preflight.json`, `readout_audit.json`, `gradients.json` and `development_stages.json` are absent by verified inspection. Their absence is not evidence for either hypothesis.
-- Local verification: 213 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path and final-run contract regressions. Tests and read-only path verification do not substitute for the missing native GPU end-to-end preflight.
+- Local verification: 217 rich-supervision tests passed, 8 skipped, including loader-pair, rollout-path, fresh-initialization reset and manifest-linkage regressions. Tests and read-only path verification do not substitute for the missing native GPU end-to-end preflight.
 
 Generated {utc_now()} from verified saved evidence.
 """
@@ -100,6 +108,7 @@ Generated {utc_now()} from verified saved evidence.
     destination.write_text(report)
     completion_evidence = ROOT / "experiments/rich_supervision/evidence/modal/rss-mechanism-completion-20261026-v1"
     finish_evidence = ROOT / "experiments/rich_supervision/evidence/modal/rss-mechanism-finish-20261026-v1"
+    finish_v2_evidence = ROOT / "experiments/rich_supervision/evidence/modal/rss-mechanism-finish-20261026-v2"
     verification = dict(status="incomplete_audit_report_verified", run_id=RUN_ID, created_at=utc_now(),
         readout_gate="unmeasured", new_policy_fits=0, new_rollouts=0, policy_optimizer_updates=0,
         simulator_actions=0, conditional_pilot_allowance_used=False,
@@ -111,12 +120,14 @@ Generated {utc_now()} from verified saved evidence.
             ("diagnostic_readback.json", evidence / "diagnostic_readback.json"),
             ("diagnostic_readback_v3.json", evidence / "diagnostic_readback_v3.json"),
             ("completion_readback.json", completion_evidence / "readback.json"),
-            ("finish_readback.json", finish_evidence / "readback.json"))},
+            ("finish_readback.json", finish_evidence / "readback.json"),
+            ("finish_v2_readback.json", finish_v2_evidence / "readback.json"))},
         shutdowns={name: file_sha256(path) for name, path in (
             ("diagnostic_shutdown.json", evidence / "diagnostic_shutdown.json"),
             ("diagnostic_shutdown_v3.json", evidence / "diagnostic_shutdown_v3.json"),
             ("completion_shutdown.json", completion_evidence / "shutdown.json"),
-            ("finish_shutdown.json", finish_evidence / "shutdown.json"))})
+            ("finish_shutdown.json", finish_evidence / "shutdown.json"),
+            ("finish_v2_shutdown.json", finish_v2_evidence / "shutdown.json"))})
     atomic_json(evidence / "incomplete_report_verification.json", verification)
     print(json.dumps(verification), flush=True)
 
