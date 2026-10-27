@@ -1,5 +1,7 @@
 # Research roadmap after the negative result
 
+Concrete next-item plans: [1. Action-history robustness](next_steps/01_ACTION_HISTORY_ROBUSTNESS.md) · [2. Corrected geometry/stage evidence](next_steps/02_CORRECTED_LABEL_EVIDENCE.md).
+
 Current next step: [post-takeover history robustness](ACTION_TRANSITION_REPORT.md),
 followed by correctly timed geometry/stage evidence and component gradients.
 The completed subgroup audit found prefix-dominated sampling and a v1 physical

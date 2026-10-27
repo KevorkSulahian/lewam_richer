@@ -1,5 +1,7 @@
 # Step 2 onward: making extra information useful in LeWAM
 
+Concrete next-item plans: [1. Action-history robustness](next_steps/01_ACTION_HISTORY_ROBUSTNESS.md) · [2. Corrected geometry/stage evidence](next_steps/02_CORRECTED_LABEL_EVIDENCE.md).
+
 **Status: local feature extraction and information probes complete; policy efficacy still unmeasured. No paid experiment.**
 The completed RSS manuscript is **Step 1 — negative result**, frozen at
 `1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c`, PDF SHA-256
