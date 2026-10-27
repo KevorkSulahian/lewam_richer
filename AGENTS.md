@@ -1,5 +1,19 @@
 # Project collaboration preferences
 
+- Local research-v2 native preflight COMPLETE (2026-10-27 user “do next”):
+  read `experiments/rich_supervision/research_v2/LOCAL_PREFLIGHT_REPORT.md`.
+  A local RTX 4090 Laptop GPU is available. Isolated Python 3.11/CUDA 12.8/
+  Torch 2.8.0 and pinned MuJoCo/robosuite/robomimic ran four real TRAIN windows,
+  exact source/wrapper predictions and capture-gradient parity, and one recorded
+  simulator action/restoration. No optimizer updates, readout fits, scored
+  rollouts or cloud jobs. Saved assets were downloaded read-only from the LeWAM
+  Volume. Do not rerun this completed check. Full information probes, native
+  RSSExperiment worker orchestration and paid-worker parity remain unmeasured.
+  The old mechanism gate stays unmeasured; no consumed authorization reopened.
+  Paid compute remains on hold. Local saved-data analysis can now use the native
+  environment at `/tmp/lewam-native-preflight`; exact packages and receipts are
+  retained. Step 1 candidate hashes remain unchanged.
+
 - Research v2 implementation (2026-10-27 user “Implement the plan”): preserve the
   current RSS paper as Step 1, completed negative result. Read
   `experiments/rich_supervision/research_v2/README.md` and `ROADMAP.md`.

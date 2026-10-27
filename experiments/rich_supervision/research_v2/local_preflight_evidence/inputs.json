@@ -1,0 +1,82 @@
+{
+  "config": {
+    "H_max": 10,
+    "action_head": "flow",
+    "action_mean": [
+      0.16930989921092987,
+      0.06594780832529068,
+      -0.07255354523658752,
+      -0.0002457282680552453,
+      0.010258210822939873,
+      -0.0013653819914907217,
+      0.04555680602788925
+    ],
+    "action_raw_dim": 7,
+    "action_std": [
+      0.4177447557449341,
+      0.2695158123970032,
+      0.3851943016052246,
+      0.031579554080963135,
+      0.06435658037662506,
+      0.15486837923526764,
+      0.9989898204803467
+    ],
+    "d_model": 192,
+    "depth": 4,
+    "dropout": 0.1,
+    "encoder_backbone": "resnet18dp",
+    "encoder_ckpt": null,
+    "encoder_size": "tiny",
+    "flow_alpha_act": 1.0,
+    "flow_alpha_state": 1.0,
+    "fs": 5,
+    "goal_type": "none",
+    "goal_view_indices": [
+      0
+    ],
+    "goal_views": [
+      "pixels"
+    ],
+    "history_len": 2,
+    "history_stride": 1,
+    "img_size": 224,
+    "n_flow_steps": 8,
+    "n_heads": 4,
+    "num_actions_pred": 10,
+    "num_states_pred": 1,
+    "num_views": 1,
+    "proj_hidden": 384,
+    "sigreg_grouped": true,
+    "sigreg_proj_dim": 0,
+    "state_head": "mse",
+    "views": [
+      "pixels"
+    ],
+    "z_dim": 192
+  },
+  "files": {
+    "dataset": {
+      "bytes": 68982198,
+      "path": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+      "sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596"
+    },
+    "lewam_best.pt": {
+      "bytes": 63625531,
+      "path": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+      "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae"
+    },
+    "lewam_config.json": {
+      "bytes": 1069,
+      "path": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json",
+      "sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b"
+    },
+    "progress.npz": {
+      "bytes": 7139813,
+      "path": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/progress.npz",
+      "sha256": "86600f4b2076bc5439b56531de9703271c1a77dfefbc074b20b6f153ba5362b0"
+    }
+  },
+  "source_state_sha256": "db2211805ed63a3028b765404ce7b2b1af469ade608d718a9428b3313cec6fa3",
+  "strict_research_native_initialization": true,
+  "strict_source_reload": true
+}

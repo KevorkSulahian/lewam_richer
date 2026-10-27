@@ -4,6 +4,13 @@ Run identity: `lewam-information-diagnostic-20261027-v1`. This is a new scope,
 not another retry of any `rss-mechanism-*` run. The previous gate stays unmeasured.
 No diagnostic result, policy fit or rollout is claimed by this document.
 
+2026-10-27 update: a separately bounded **local** native preflight passed;
+see `LOCAL_PREFLIGHT_REPORT.md` and `local_preflight_contract.json`. It used four
+TRAIN windows and exactly one recorded simulator action, with no policy update,
+probe fit or cloud job. This does not complete the full information diagnostic
+below or establish full RSS worker / paid-worker / cloud-readback parity. No
+paid run is requested merely to repeat the completed local checks.
+
 ## Inputs and scope
 
 Use the original Square TRAIN inventory and source model, not confirmation data.

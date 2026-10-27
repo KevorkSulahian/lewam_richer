@@ -34,3 +34,9 @@ Primary records: [research closeout](../RESEARCH_CLOSEOUT.md),
 All new variants currently have `experiment_status: not_run`. No completed fit or
 scored trial is reclassified as pending work. Historical confirmation is retained
 as evidence and cannot select v2 models.
+
+2026-10-27 v2 engineering update: the [local native preflight](LOCAL_PREFLIGHT_REPORT.md)
+passed on four real TRAIN windows and one recorded simulator action. Layer capture,
+source prediction parity, finite nonzero gradients and unchanged weights now have
+local CUDA evidence. None of the unmeasured efficacy/readout/conflict questions in
+the table is answered by this miniature check. No paid job was launched.

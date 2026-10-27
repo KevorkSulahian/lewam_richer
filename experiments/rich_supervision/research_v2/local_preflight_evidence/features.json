@@ -1,0 +1,98 @@
+{
+  "conditioning": "deployment_fixed_noise",
+  "hooked_actions_exact": true,
+  "hooks_removed": true,
+  "identities": [
+    {
+      "episode_id": "demo_0",
+      "future_step": 5,
+      "history_steps": [
+        0,
+        0
+      ],
+      "source": "ordinary",
+      "start": 0,
+      "valid_actions": 10
+    },
+    {
+      "episode_id": "demo_0",
+      "future_step": 126,
+      "history_steps": [
+        120,
+        121
+      ],
+      "source": "ordinary",
+      "start": 121,
+      "valid_actions": 5
+    },
+    {
+      "episode_id": "demo_0",
+      "future_step": 126,
+      "history_steps": [
+        120,
+        121
+      ],
+      "source": "corrective",
+      "start": 121,
+      "valid_actions": 10
+    },
+    {
+      "episode_id": "demo_0",
+      "future_step": 146,
+      "history_steps": [
+        140,
+        141
+      ],
+      "source": "corrective",
+      "start": 141,
+      "valid_actions": 5
+    }
+  ],
+  "native_tuple_length": 8,
+  "rng_unchanged": true,
+  "shapes": {
+    "kp_conv": [
+      8,
+      32,
+      7,
+      7
+    ],
+    "latent": [
+      8,
+      192
+    ],
+    "preprojector": [
+      8,
+      64
+    ],
+    "transformer_0": [
+      4,
+      18,
+      192
+    ],
+    "transformer_1": [
+      4,
+      18,
+      192
+    ],
+    "transformer_2": [
+      4,
+      18,
+      192
+    ],
+    "transformer_3": [
+      4,
+      18,
+      192
+    ],
+    "trunk": [
+      8,
+      512,
+      7,
+      7
+    ]
+  },
+  "source_actions_exact": true,
+  "status": "passed",
+  "transformer_capture": "last solver invocation"
+}

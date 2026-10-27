@@ -1,0 +1,17 @@
+{
+  "disabled_auxiliary_nan_bypassed": true,
+  "hooked_gradients_exact": true,
+  "nonzero_action_gradients": {
+    "corrective": {
+      "l2": 32.9274263474169,
+      "used_parameters": 156
+    },
+    "ordinary": {
+      "l2": 12.32269940485228,
+      "used_parameters": 156
+    }
+  },
+  "policy_optimizer_updates": 0,
+  "source_and_wrapper_state_unchanged": true,
+  "status": "passed"
+}

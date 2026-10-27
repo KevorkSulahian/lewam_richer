@@ -1,6 +1,6 @@
 # Step 2 onward: making extra information useful in LeWAM
 
-**Status: local implementation and preparation; no new paid experiment.**
+**Status: local native preflight passed; information probes still pending. No new paid experiment.**
 The completed RSS manuscript is **Step 1 — negative result**, frozen at
 `1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c`, PDF SHA-256
 `e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504`.
@@ -16,7 +16,7 @@ Start on Square; require Tool Hang replication for a broader claim.
 
 [Research steps](ROADMAP.md) · [First diagnostic contract](FIRST_DIAGNOSTIC_RUN.md) ·
 [Evidence ledger](EVIDENCE_LEDGER.md) · [Machine-readable registry](registry.json) ·
-[Local source audit](local_audit_final.json) · [Cost template](first_stage_estimate.json)
+[Local source audit](local_audit_after_native.json) · [Native preflight](LOCAL_PREFLIGHT_REPORT.md) · [Cost template](first_stage_estimate.json)
 
 ## Implemented now
 
@@ -43,9 +43,12 @@ Start on Square; require Tool Hang replication for a broader claim.
 
 ## What is still pending
 
-No new real-data information probe, native simulator preflight, model fit, rollout,
-confirmation or task-success result has been produced. CPU tests on synthetic
-inputs are software checks, not scientific evidence. The previous mechanism gate
+The local native preflight passed on four real TRAIN windows, including one
+recorded simulator action and exact restoration. Source predictions, capture
+gradients, loader masks and unchanged weights were checked on a local CUDA GPU.
+See the report for its miniature-loader and renderer limitations. No new real-data
+information probe, model fit, scored rollout, confirmation or task-success result
+has been produced. CPU tests on synthetic inputs remain software checks. The previous mechanism gate
 remains unmeasured, and its consumed no-retry authorization is not reopened.
 
 Conditional implementations are explicit in `registry.json`: video encoders,
@@ -132,6 +135,7 @@ native contact/success and controller phases remain privileged diagnostics.
 ## Funding boundary
 
 The user selected **costed stages, cap later**. There is no new spend cap, cloud
-launcher or automatic continuation. The first estimate deliberately has an unknown
-total until measured timing, current rates and overhead are supplied. Existing
-unused reservations and consumed diagnostic approvals do not fund this program.
+launcher or automatic continuation. The native preflight ran locally in 21.4 seconds;
+it used no paid cloud job. Local saved-data analysis is available for the next stage.
+The older cloud estimate remains unknown and is not an estimate of local expense.
+Existing unused reservations and consumed approvals do not fund further paid work.

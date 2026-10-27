@@ -1,0 +1,31 @@
+{
+  "cloud_jobs": 0,
+  "created_at": "2026-10-27T17:40:05.190847+00:00",
+  "evidence_hashes": {
+    "local_preflight_evidence/asset_readback.json": "a91fb6b5bf3565ff0e27868150836f76e83562b138e1546d367fb704644a27aa",
+    "local_preflight_evidence/features.json": "187499c7743878862d60147c9e5eaa0c3ea7b9fd771f1dd7a6a7f41d9db49367",
+    "local_preflight_evidence/gradients.json": "e22837d42f6058e091ce42d6be6b12b568b898a983dd46300c8ef5b95c077083",
+    "local_preflight_evidence/inputs.json": "a96a884198174bafccfaa2b4781c12420a3aaf5adb4435a6c15a1f604004fe96",
+    "local_preflight_evidence/invocation.json": "8e25debf01624b35a8bbab2a6facbaec46bfdd3cf4f75682e5df158b7f3d6af6",
+    "local_preflight_evidence/lightweight_tests.txt": "6912e1401467874753544cbf34b3adc319920c8252de497562398b080c59aac9",
+    "local_preflight_evidence/native_source_check.json": "8db73b374663936076b88c7ea48f932eaef1957ea661ecd7ca5b7d4b2df0b89b",
+    "local_preflight_evidence/native_tests.txt": "2a85acd3294354b8c9512dbbef6d468f864d9344aacc5e4e12aa27f697286cdd",
+    "local_preflight_evidence/protected_source.json": "c38b25b5c369aa27210f51b8a363730cc47f5f8d237699272cc66c38b15964c2",
+    "local_preflight_evidence/simulator.json": "4b403f97e3c2df53cfbd26ba5577dd522d0214056b650b50b85dd30150217045",
+    "local_preflight_evidence/source_inventory.json": "23795f038f19e2996002d174a1eb5b28dd739da95a5f59a1c72262eb6ef9ae84",
+    "local_preflight_evidence/summary.json": "b3495a67060a8c5c94376e6be7864e801241370dfc156460a68a4ffc5dbd8907"
+  },
+  "frozen_step_1_verified": "verified_frozen_negative_result",
+  "lightweight": {
+    "passed": 242,
+    "skipped": 10
+  },
+  "native_real_data_receipt": "local_preflight_evidence/summary.json",
+  "native_targeted": {
+    "passed": 30,
+    "skipped": 0,
+    "synthetic_tests": true
+  },
+  "sources_match_executed_receipt": true,
+  "status": "passed"
+}

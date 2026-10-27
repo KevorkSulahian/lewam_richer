@@ -1,0 +1,66 @@
+{
+  "contract": {
+    "assets": {
+      "lewam_best.pt": {
+        "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+        "volume_path": "checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_best.pt"
+      },
+      "lewam_config.json": {
+        "sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+        "volume_path": "checkpoints/square_vanilla_square-from-scratch-20261022-v1/lewam_config.json"
+      },
+      "progress.npz": {
+        "sha256": "86600f4b2076bc5439b56531de9703271c1a77dfefbc074b20b6f153ba5362b0",
+        "volume_path": "results/rich_supervision/modal/rss-progress-20261024-v1/collection-v1/demo_0_t120_s7007002_progress.npz"
+      }
+    },
+    "automatic_next_stage": false,
+    "case_id": "demo_0_t120_s7007002",
+    "cloud_jobs": 0,
+    "corrective_starts": [
+      "takeover_plus_1",
+      "terminal_minus_5"
+    ],
+    "corrective_steps": 146,
+    "dataset_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+    "episode_id": "demo_0",
+    "execution": "local_only",
+    "full_cache_extraction": false,
+    "inputs": {
+      "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/collection-v1/records.json": "0ac186a7f2112b69a4c7b3d4e9b66e4156df74cfa4672897362e084c92272dc6",
+      "experiments/rich_supervision/research_v2/local_audit_final.json": "21556263026bb1cee4d67719130f87eda64f6354e8196dd26e765a10864e1b33"
+    },
+    "limitations": [
+      "single fitting episode; pretraining exposed",
+      "local renderer is not historical pixel parity",
+      "miniature native loader is not a full RSSExperiment/data-worker preflight",
+      "no persistent cloud readback or paid-worker parity is established"
+    ],
+    "maximum_execution_seconds": 900,
+    "ordinary_starts": [
+      "first",
+      "terminal_minus_5"
+    ],
+    "paid_execution_authorized": false,
+    "policy_optimizer_updates": 0,
+    "preprocessing": "center crop [11:213,11:213], native ImageNet normalization; checkpoint action statistics",
+    "probe_fits": 0,
+    "run_id": "lewam-local-native-preflight-20261027-v1",
+    "scored_rollouts": 0,
+    "selection": "lexicographically first joint-success case in adaptation fit; no outcomes optimized",
+    "simulator_actions": 1,
+    "simulator_check": "one recorded TRAIN action, then exact saved-state restore; no success score",
+    "split_sha256": "d8ce23e9b359afa45946d2421c07a1cba57c3f9b66174c1ae77dcad485920641",
+    "takeover_step": 120,
+    "total_windows": 4,
+    "version": "lewam-local-native-preflight-v1"
+  },
+  "contract_sha256": "4fcea81cddffd65cf42781635704fdb003f37050411d8a490733c78635abc875",
+  "created_at": "2026-10-27T17:35:26.518570+00:00",
+  "sources": {
+    "lewam/rich_supervision/research_models.py": "bd6a98b1fe766ec68e2348a3e4fc79c81d17f76d44d4be1b11f539a348d3f3a9",
+    "lewam/rich_supervision/research_preflight.py": "cc84d181d574bc7cad535d3b5cf2e1a1b39aaa63f66df5429e317d1edff6d5fd",
+    "lewam/rich_supervision/research_program.py": "1052ceeca1e419fdf404f50db1a9ea78ee1f20a6754b710dc404c98b35816d2e",
+    "scripts/rich/research_preflight.py": "76b87311e186ed4a92c9b9390758a0bb3d87706f8339ca8bebf38185c6030117"
+  }
+}

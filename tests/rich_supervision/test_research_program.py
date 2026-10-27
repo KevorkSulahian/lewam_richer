@@ -53,7 +53,8 @@ def test_real_registry_audit_preserves_negative_paper_and_identifies_unused_cove
     assert result['coverage']['joint_success']['count'] == 131
     assert result['coverage']['progress_only']['count'] == 59
     assert result['coverage']['all_progress_success']['count'] == 190
-    assert result['native_preflight'] == 'not_executed'
+    assert result['native_preflight']['status'] == 'passed_local_native_preflight'
+    assert result['native_preflight']['simulator_actions'] == 1
     assert result['new_cloud_submissions'] == result['new_policy_fits'] == 0
 
 

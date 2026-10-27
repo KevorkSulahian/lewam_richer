@@ -1,0 +1,166 @@
+{
+  "files": [
+    {
+      "path": "configs/eval/base.yaml",
+      "sha256": "7bb10f245d9657528dce90ea8fc9aaa2f3d118ef8fd7c3a5bf73610381fcbacf"
+    },
+    {
+      "path": "configs/eval/cube.yaml",
+      "sha256": "853d86bdd929de6e0b3c46d71b8bc31852b3cb02904b6c4eae8bef26c3c06c97"
+    },
+    {
+      "path": "configs/eval/drawer.yaml",
+      "sha256": "d4f0777a4065de3a8e864018ff4b2a0d36268ed65a8ee93065375d2f2da6ab59"
+    },
+    {
+      "path": "configs/eval/pointmaze.yaml",
+      "sha256": "93b963d9aacc2d13da6dc77335a2e6ef97167109e0a9082b9671a98267ec8290"
+    },
+    {
+      "path": "configs/eval/pusht.yaml",
+      "sha256": "ded12a588b0765cc9eb10a10689b72ce14aa4e712732125a953f691939d0a64e"
+    },
+    {
+      "path": "configs/eval/puzzle.yaml",
+      "sha256": "685761a2fad93ed937a7d400d8d83a89f7b3779e246e8e9fff917c4d54167ee4"
+    },
+    {
+      "path": "configs/eval/reacher.yaml",
+      "sha256": "335b3d3892786f06647de34eb85c3ee932924131075477b128def5ad90fb32b7"
+    },
+    {
+      "path": "configs/eval/scene.yaml",
+      "sha256": "8a624745c57732e8be98eca0c8d39a093597b476c8e392524ea6980edea9da17"
+    },
+    {
+      "path": "configs/eval/toolhang.yaml",
+      "sha256": "47dcdbcdf8c111ee50d2550048b21d8e49c66e530a86ca9d7a33bc51b775ca66"
+    },
+    {
+      "path": "configs/eval/transport.yaml",
+      "sha256": "9daaaba3aeb5c5daed6d968ae1ab1ce6a82e4db0f36f920bc5dec7274917da95"
+    },
+    {
+      "path": "configs/eval/tworoom.yaml",
+      "sha256": "da6c7cc4b17c38c8605f364c8ccc227b012fe10d9d0a5bb68d0b0026ae39ebb5"
+    },
+    {
+      "path": "configs/train/base.yaml",
+      "sha256": "aca6b2678ca75892f34f81388cba176bfd41b926635cf950b1613fbe51c29a62"
+    },
+    {
+      "path": "configs/train/gr.yaml",
+      "sha256": "9f5aeb3a8060d7983e587fdabed3db023fac299fbd51b97312975c722b116e76"
+    },
+    {
+      "path": "configs/train/tc.yaml",
+      "sha256": "95b3b750bc7a08bf44db1f02072871e1eab7899494260f6df5dc21e5c829646c"
+    },
+    {
+      "path": "lewam/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lewam/envs/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lewam/envs/cube_env.py",
+      "sha256": "eef86a8c6e6f111479cff15a799ca81e960c9f088d0b079e9bbee7e8b0e0e242"
+    },
+    {
+      "path": "lewam/envs/dexmimicgen_env.py",
+      "sha256": "93d95f6c4a7134ce574195beda16eec9f0780d4a17b042231e8294259f8e43ae"
+    },
+    {
+      "path": "lewam/envs/pointmaze_env.py",
+      "sha256": "9ae329e7f2116d00ec81ef64568f8e9ca7c784a06aa1b6022f52f734877f5278"
+    },
+    {
+      "path": "lewam/envs/puzzle_env.py",
+      "sha256": "015f6d00070660eee847ac939484a87ff7e5331637cc2dba3bbd05bf565ded9b"
+    },
+    {
+      "path": "lewam/envs/reacher_visible_target_env.py",
+      "sha256": "7e5488cf4ecd19b7fe063808c084b048cb7aa63396d37db1fed6f82036297396"
+    },
+    {
+      "path": "lewam/envs/robomimic_gc_env.py",
+      "sha256": "a46db9bd935a3db5179ac16de83de33797fba118968eef677af690e2df46d577"
+    },
+    {
+      "path": "lewam/envs/scene_env.py",
+      "sha256": "d1fd5e99137d4ccf3538ba8b52ebbbdca51c2d2f20e5768257dbcb50017a62c2"
+    },
+    {
+      "path": "lewam/eval/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lewam/eval/build.py",
+      "sha256": "7d36d82d935c2f758bf76d36db6cbf7e4758a13072c29784ca42763b9303d417"
+    },
+    {
+      "path": "lewam/eval/episodes.py",
+      "sha256": "ad88b337a3c7024368487505b59dedd78915956866f631ba6819e3f9868462a2"
+    },
+    {
+      "path": "lewam/eval/loaders.py",
+      "sha256": "9a489147ba707ea885405aaea0ad971cc868c673bc3e8ba00972c1c56be2e066"
+    },
+    {
+      "path": "lewam/eval/planners.py",
+      "sha256": "c1221c994dd6abd9cbc26af77695c6d5d1c52a3c2e6a0513350fa2d7877822aa"
+    },
+    {
+      "path": "lewam/eval/policy.py",
+      "sha256": "d03dbf037d34ade5ff7a359c8b1ca5d05bd0f61a1a7484d8fa4c8a0aec58c738"
+    },
+    {
+      "path": "lewam/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lewam/models/encoders.py",
+      "sha256": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f"
+    },
+    {
+      "path": "lewam/models/lewam.py",
+      "sha256": "eab57177f3af581615494d8485cb13dd86e55cbea471d31195126009fb1fdd86"
+    },
+    {
+      "path": "lewam/models/module.py",
+      "sha256": "72e2cede7ee62138fe36f605f18e077d6dcc04417aaca9c3c2da31ce4b64de3d"
+    },
+    {
+      "path": "lewam/train/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lewam/train/datasets.py",
+      "sha256": "dc9d61992291b49bbdca3799036a4127a3614c051adf4194861a38e212ade75a"
+    },
+    {
+      "path": "lewam/train/utils.py",
+      "sha256": "80c150f2f83c194d9d021c9269f2afa965f73024661804caa04bdb6543a7e7a0"
+    },
+    {
+      "path": "lewam/views.py",
+      "sha256": "72f00736084153bd604883af5042f1988d0e4cf574340b4e5a9e38b7e574a873"
+    },
+    {
+      "path": "scripts/eval_lewam.py",
+      "sha256": "6623a567bcf12dd96d2f7a6eead371434219b0b0ed4f40562d3f16d362ddc9fd"
+    },
+    {
+      "path": "scripts/train_lewam.py",
+      "sha256": "6eea738b65998cf82a20f1dc377b8a538c5d84bf22e1b4aa2f826a704770377c"
+    }
+  ],
+  "historical_full_snapshot_drift": [
+    "README.md",
+    ".gitignore"
+  ],
+  "scope": "native simulator modules, model/train/eval, configs, entrypoints",
+  "status": "passed"
+}

@@ -1,6 +1,9 @@
 # Research v2 implementation validation
 
-Completed 2026-10-27. This is a local software/preparation milestone, not a
+Initial implementation completed 2026-10-27. The results below describe that
+earlier software milestone; the subsequent real-data local CUDA/simulator
+preflight is recorded separately in `LOCAL_PREFLIGHT_REPORT.md`.
+This was a local software/preparation milestone, not a
 completed research study. No paid cloud job, native simulator action, real-data
 model inference, deployable policy fit or new task-success evaluation was run.
 
@@ -29,9 +32,10 @@ scientific preflight outcome. Exact CPU test packages are recorded in
 
 ## Next executable milestone
 
-Complete the real-data native preflight and information diagnostic described in
-`FIRST_DIAGNOSTIC_RUN.md`, after preparing its exact runtime/input orchestration,
-measuring/profile-bounding its cost, and selecting a fresh concrete spend cap.
+The miniature local native preflight is now complete. Next implement and run the
+TRAIN-only feature extraction/information diagnostic in `FIRST_DIAGNOSTIC_RUN.md`,
+using the newly available local runtime where feasible. A paid execution path
+would still require an exact scope and fresh concrete spend cap.
 The current cost file intentionally reports unknown totals. Conditional branches
 and their missing integrations are listed in `registry.json`; registering an
 architecture is not evidence that a native training/evaluation campaign ran.

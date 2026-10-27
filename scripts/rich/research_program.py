@@ -58,10 +58,24 @@ def audit():
     coverage = coverage_inventory(read(records_path), original['partitions']['train'])
     if [coverage[key]['count'] for key in ('joint_success', 'all_progress_success', 'progress_only')] != [131, 190, 59]:
         raise ValueError('Historical source population differs')
+    native_path = PROGRAM/'local_preflight_evidence/summary.json'
+    native = 'not_executed'
+    if native_path.exists():
+        receipt = read(native_path)
+        if receipt['status'] != 'passed_local_native_preflight' or receipt['cloud_jobs'] != 0 or receipt['policy_optimizer_updates'] != 0:
+            raise ValueError('Invalid local native preflight receipt')
+        expected = {'features.json','gradients.json','inputs.json','invocation.json','simulator.json'}
+        if set(receipt['files']) != expected:
+            raise ValueError('Incomplete local native preflight evidence')
+        for name, sha in receipt['files'].items():
+            if file_sha256(native_path.parent/name) != sha:
+                raise ValueError(f'Local native preflight evidence changed: {name}')
+        native = dict(status=receipt['status'], receipt_sha256=file_sha256(native_path),
+            simulator_actions=receipt['simulator_actions'], limitations=receipt['limitations'])
     return dict(status='passed_local_program_audit', checked_at=utc_now(), frozen_step_1=frozen,
         variants=len(ids), coverage=coverage, adaptation_split=split,
         new_cloud_submissions=0, new_policy_fits=0, new_simulator_actions=0,
-        native_preflight='not_executed', mechanism_measurements='unmeasured',
+        native_preflight=native, mechanism_measurements='unmeasured',
         inputs={str(p.relative_to(ROOT)):file_sha256(p) for p in [PROGRAM/'registry.json', PROGRAM/'base_model.json', freeze_path, split_path, records_path]})
 
 
