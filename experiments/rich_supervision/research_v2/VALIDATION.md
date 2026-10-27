@@ -30,15 +30,17 @@ passing run. This was a test-environment setup issue, not a cloud retry or a
 scientific preflight outcome. Exact CPU test packages are recorded in
 `requirements-cpu-tests.lock`; that file is not a supported CUDA/simulator lock.
 
-## Next executable milestone
+## Feature-probe milestone
 
-The miniature local native preflight is now complete. Next implement and run the
-TRAIN-only feature extraction/information diagnostic in `FIRST_DIAGNOSTIC_RUN.md`,
-using the newly available local runtime where feasible. A paid execution path
-would still require an exact scope and fresh concrete spend cap.
-The current cost file intentionally reports unknown totals. Conditional branches
-and their missing integrations are listed in `registry.json`; registering an
-architecture is not evidence that a native training/evaluation campaign ran.
+The TRAIN-only feature producer and information probes are now complete; see
+`INFORMATION_PROBES_REPORT.md`. The standard lightweight suite passed 247 tests
+with 10 Torch-dependent skips, and 26 targeted cache/program/model tests passed
+in the native environment. A broader optional native-suite run passed 276 tests
+with one skip and one failure because its miniature environment lacks
+`stable_worldmodel`; that missing optional package is not a cache/probe failure.
+The real 72-window producer smoke and full 3,720-window cache passed schema,
+hash, causal alignment and unchanged-weight checks. No policy efficacy was tested.
+A paid execution path would still require an exact scope and fresh concrete spend cap.
 
 Keep the completed negative paper, all old source attempts, failed mechanism
 receipts and consumed authorizations unchanged. No automatic retry, sweep,

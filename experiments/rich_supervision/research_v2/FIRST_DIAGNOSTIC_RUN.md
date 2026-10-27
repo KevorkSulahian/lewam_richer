@@ -2,7 +2,7 @@
 
 Run identity: `lewam-information-diagnostic-20261027-v1`. This is a new scope,
 not another retry of any `rss-mechanism-*` run. The previous gate stays unmeasured.
-No diagnostic result, policy fit or rollout is claimed by this document.
+No policy fit or rollout is claimed by this document. The local feature-cache and geometry/stage/corrective-action readouts are now complete; see `INFORMATION_PROBES_REPORT.md`. Component-wise gradients and policy utility remain unmeasured.
 
 2026-10-27 update: a separately bounded **local** native preflight passed;
 see `LOCAL_PREFLIGHT_REPORT.md` and `local_preflight_contract.json`. It used four

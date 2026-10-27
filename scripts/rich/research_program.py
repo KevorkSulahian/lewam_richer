@@ -81,7 +81,7 @@ def audit():
 
 def probe(manifest_path):
     import numpy as np
-    from lewam.rich_supervision.research_probes import validate_cache, evaluate_features
+    from lewam.rich_supervision.research_probes import validate_cache, evaluate_classification, evaluate_features
     path = Path(manifest_path).resolve(); manifest = read(path)
     array_path = (path.parent/manifest['arrays']).resolve()
     split_path = (path.parent/manifest['split']).resolve()
@@ -91,8 +91,14 @@ def probe(manifest_path):
     with np.load(array_path, allow_pickle=False) as stored:
         arrays = {key:stored[key] for key in stored.files}
     validate_cache(manifest, arrays, split)
-    reports = {key:evaluate_features(arrays[key], arrays['targets'], arrays['valid'], arrays['episode_ids'],
-                    split, previous=arrays.get('previous_targets')) for key in manifest['features']}
+    evaluator = evaluate_classification if manifest.get('task_type') == 'classification' else evaluate_features
+    reports = {}
+    for key in manifest['features']:
+        if evaluator is evaluate_classification:
+            reports[key] = evaluator(arrays[key], arrays['targets'], arrays['valid'], arrays['episode_ids'], split)
+        else:
+            reports[key] = evaluator(arrays[key], arrays['targets'], arrays['valid'], arrays['episode_ids'],
+                                     split, previous=arrays.get('previous_targets'))
     return dict(status='completed_cached_feature_probes', evidence_kind=manifest['evidence_kind'],
                 manifest_sha256=file_sha256(path), checked_at=utc_now(), representations=reports,
                 source_pretraining_exposure=split.get('source_pretraining_exposure', 'unknown'),

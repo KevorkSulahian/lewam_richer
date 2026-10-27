@@ -10,7 +10,8 @@ from lewam.rich_supervision.research_program import (
     screen_candidates, validate_variant, verify_frozen_paper,
 )
 from lewam.rich_supervision.research_probes import (
-    evaluate_features, fit_mlp, predict, representation_summary, validate_cache,
+    classification_metrics, evaluate_classification, evaluate_features, fit_mlp, predict,
+    representation_summary, validate_cache,
 )
 from lewam.rich_supervision.provenance import file_sha256
 from lewam.rich_supervision.splits import grouped_split
@@ -173,3 +174,26 @@ def test_paper_changes_and_receipt_overwrites_fail_closed(tmp_path):
     with pytest.raises(ValueError): verify_frozen_paper(tmp_path,frozen)
     write_new(tmp_path/'receipt.json',dict(status='failed'))
     with pytest.raises(ValueError): write_new(tmp_path/'receipt.json',dict(status='passed'))
+
+
+def test_classification_probes_calibrate_on_development_and_score_audit_separately():
+    s, a = synthetic_cache()
+    x = a['features']
+    labels = (x[:, 0]+.2*x[:, 1] > 0).astype(float)[:, None]
+    result = evaluate_classification(x, labels, np.ones(labels.shape, bool), a['episode_ids'], s)
+    assert result['readouts']['linear']['audit']['accuracy'] > .95
+    assert result['readouts']['linear']['audit']['macro_f1'] > .95
+    assert result['readouts']['linear']['audit']['log_loss'] < result['readouts']['linear']['fit_prior_baseline_audit']['log_loss']
+    changed = labels.copy()
+    changed[np.isin(a['episode_ids'], s['partitions']['audit'])] = 1-changed[np.isin(a['episode_ids'], s['partitions']['audit'])]
+    other = evaluate_classification(x, changed, np.ones(labels.shape, bool), a['episode_ids'], s)
+    for key in ('selected_weight_decay', 'temperature', 'development_episode_log_loss'):
+        assert other['readouts']['linear'][key] == result['readouts']['linear'][key]
+
+
+def test_classification_metrics_include_probability_quality_and_class_support():
+    metrics = classification_metrics(np.asarray([0, 1, 1]), np.asarray([[.9, .1], [.2, .8], [.6, .4]]))
+    assert metrics['accuracy'] == pytest.approx(2/3)
+    assert metrics['support'] == {'0': 1, '1': 2}
+    assert metrics['log_loss'] > 0 and metrics['brier'] > 0
+    with pytest.raises(ValueError): classification_metrics(np.asarray([0]), np.asarray([[2., -1.]]))

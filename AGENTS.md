@@ -1,5 +1,19 @@
 # Project collaboration preferences
 
+- Local research-v2 feature cache/information probes COMPLETE (2026-10-27 user
+  roadmap/step-1 request): read `experiments/rich_supervision/research_v2/INFORMATION_PROBES_REPORT.md`.
+  Exactly 3,720 TRAIN-only windows (120 ordinary episodes plus all190 successful
+  corrections, including59 progress-only) were cached locally across72/24/24
+  fit/development/audit episodes. Geometry/stage/corrective-action probes used
+  development-only selection and grouped audit. Best visual geometry ridge MSE
+  was0.1644 (keypoint maps); best visual corrective-action ridge was0.4269
+  (transformer0), while previous-action persistence was0.1486. Best visual stage
+  nonlinear accuracy/macro-F1 was0.9388/0.9138 (keypoint maps). Spatial averaging
+  lost stage information. These are readouts, not task-success/causal findings.
+  Zero policy updates, scored rollouts, extraction simulator actions or cloud jobs.
+  Component gradients, targeted fits, fresh confirmation and Tool Hang remain
+  pending. Evidence is under `artifacts/research_v2/`; paid compute stays on hold.
+
 - Local research-v2 native preflight COMPLETE (2026-10-27 user “do next”):
   read `experiments/rich_supervision/research_v2/LOCAL_PREFLIGHT_REPORT.md`.
   A local RTX 4090 Laptop GPU is available. Isolated Python 3.11/CUDA 12.8/

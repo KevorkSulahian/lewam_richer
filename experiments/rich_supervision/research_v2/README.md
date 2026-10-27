@@ -1,6 +1,6 @@
 # Step 2 onward: making extra information useful in LeWAM
 
-**Status: local native preflight passed; information probes still pending. No new paid experiment.**
+**Status: local feature extraction and information probes complete; policy efficacy still unmeasured. No paid experiment.**
 The completed RSS manuscript is **Step 1 — negative result**, frozen at
 `1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c`, PDF SHA-256
 `e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504`.
@@ -15,21 +15,23 @@ explicit distinction between real sensor inputs and privileged simulator fields.
 Start on Square; require Tool Hang replication for a broader claim.
 
 [Research steps](ROADMAP.md) · [First diagnostic contract](FIRST_DIAGNOSTIC_RUN.md) ·
-[Evidence ledger](EVIDENCE_LEDGER.md) · [Machine-readable registry](registry.json) ·
-[Local source audit](local_audit_after_native.json) · [Native preflight](LOCAL_PREFLIGHT_REPORT.md) · [Cost template](first_stage_estimate.json)
+[Measured information probes](INFORMATION_PROBES_REPORT.md) · [Evidence ledger](EVIDENCE_LEDGER.md) ·
+[Machine-readable registry](registry.json) · [Local source audit](local_audit_after_native.json) ·
+[Native preflight](LOCAL_PREFLIGHT_REPORT.md) · [Cost template](first_stage_estimate.json)
 
 ## Implemented now
 
 - A versioned registry of 23 variants, ordinary/rich matched-pair generation,
   architecture identity, source-grouped fit/development/audit partitions and
   read-only verification of the frozen Step 1 package.
-- An audit of the saved 131 shared-success, 190 all-progress-success and 59
-  progress-only cases. These are measured collection counts, not a new efficacy
-  result. The extra cases have not yet been materialized into a new training set.
-- Cached-feature analysis with fit-only normalization, ridge and trained nonlinear
-  probes, development-only hyperparameter selection, per-episode audit errors,
-  paired intervals, effective rank and variance. Hashes bind data, model,
-  normalization, preprocessing, views, history and feature stage.
+- A measured cache of 3,720 TRAIN-only windows covering all 120 ordinary episodes
+  and all 190 successful corrections, including the 59 progress-only cases. The
+  producer captures trunk/keypoint/projected/transformer features with causal
+  checks and fixed-noise deployment conditioning; no training set or policy was created.
+- Fit-only normalization, ridge/nonlinear regression and calibrated classification
+  probes with development-only selection and episode-grouped audit scoring. Geometry
+  and stage information is strong relative to mean/prior baselines; corrective-action
+  readouts remain behind previous-action persistence. See the measured report.
 - Optional Torch adapters for ResNet keypoints/channel pooling/spatial grid tokens,
   frozen/tail/full encoder training, projector normalization, causal sensor fusion,
   geometry heads and versioned checkpoint loading. Existing native configs supply
@@ -43,18 +45,16 @@ Start on Square; require Tool Hang replication for a broader claim.
 
 ## What is still pending
 
-The local native preflight passed on four real TRAIN windows, including one
-recorded simulator action and exact restoration. Source predictions, capture
-gradients, loader masks and unchanged weights were checked on a local CUDA GPU.
-See the report for its miniature-loader and renderer limitations. No new real-data
-information probe, model fit, scored rollout, confirmation or task-success result
-has been produced. CPU tests on synthetic inputs remain software checks. The previous mechanism gate
-remains unmeasured, and its consumed no-retry authorization is not reopened.
+No matched ordinary/rich policy fit, scored rollout, fresh confirmation or
+task-success improvement has been produced. Component-wise ordinary/corrective
+gradient measurements, data-label quality analysis, targeted architecture/supervision
+changes and Tool Hang replication remain pending. The previous mechanism gate remains
+unmeasured, and its consumed no-retry authorization is not reopened.
 
 Conditional implementations are explicit in `registry.json`: video encoders,
 DINO patch tokens, structured task/residual latents, transformer-attached labels,
 semantic distillation, action residuals, new camera/depth streams, stage-balanced
-sampling, all-190 materialization and new native training/evaluation orchestration.
+sampling, all-190 training-set materialization and new native training/evaluation orchestration.
 These branches follow diagnosis and a selected stage, rather than an automatic
 full grid. DINO/ViT pretrained/native configurations still need their own pinned
 runtime and preprocessing validation. Existing models are not silently converted.
@@ -69,6 +69,9 @@ replaced. The examples write outside Git to keep repeated local checks separate.
 .venv/bin/python scripts/rich/research_program.py audit --output ../artifacts/research_v2/audit.json
 .venv/bin/python scripts/rich/research_program.py pair keypoints_64 --supervision geometry --output ../artifacts/research_v2/pair.json
 .venv/bin/python scripts/rich/research_program.py estimate --profile experiments/rich_supervision/research_v2/profile_template.json --scope experiments/rich_supervision/research_v2/first_stage_scope.json --output ../artifacts/research_v2/estimate.json
+/tmp/lewam-native-preflight/bin/python scripts/rich/research_cache.py plan --mode full --contract /path/to/new_contract.json
+/tmp/lewam-native-preflight/bin/python scripts/rich/research_cache.py fetch --mode full --contract /path/to/new_contract.json --assets /path/to/assets
+MUJOCO_GL=egl /tmp/lewam-native-preflight/bin/python scripts/rich/research_cache.py run --mode full --contract /path/to/new_contract.json --assets /path/to/assets --dataset /path/to/demo_v15.hdf5 --output /path/to/new_cache --device cuda
 .venv/bin/python scripts/rich/research_program.py probe --manifest /path/to/feature_manifest.json --output ../artifacts/research_v2/probes.json
 .venv/bin/python scripts/rich/research_program.py shortlist --results /path/to/development_results.json --output ../artifacts/research_v2/shortlist.json
 .venv/bin/python -m pytest tests/rich_supervision/test_research_program.py -q
