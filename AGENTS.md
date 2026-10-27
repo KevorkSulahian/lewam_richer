@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Submission preparation completed locally (2026-10-27 user “do them all”). Read
+  `docs/rss2027/SUBMISSION_REVIEW.md` and `SUBMISSION_FIELDS.md`. The RSS Stage 1
+  candidate has five content pages plus one reference page; no new experiment.
+  Sole author Kevork Sulahian, Independent, profile ~Kevork_Sulahian1; author
+  confirmed no concurrent submission/publication and agreement. Upload is
+  authorized, but no authenticated OpenReview connector is available here;
+  **unsubmitted**, no submission receipt. Do not claim upload or invent conflicts.
+  Paid compute remains on hold; failed mechanism gate stays unmeasured.
+
 - User "finish the research before we spend more" (2026-10-27) authorizes local
   saved-evidence closeout, manuscript/report revision and verified commit/push,
   not paid execution. Read `experiments/rich_supervision/RESEARCH_CLOSEOUT.md`.

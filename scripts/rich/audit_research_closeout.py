@@ -4,6 +4,7 @@ This is an independent arithmetic and provenance check, not a repeat of native
 simulator validation. It imports no training, simulator, or Modal entrypoints.
 """
 from pathlib import Path
+import argparse
 import json
 import sys
 
@@ -18,7 +19,7 @@ EVIDENCE = EXP / 'evidence/modal/rss-progress-20261024-v1'
 OUTPUT = EXP / 'evidence/research-closeout-20261027/validation.json'
 
 
-def main():
+def main(output=OUTPUT):
     sources = {}
 
     def read(path):
@@ -164,7 +165,7 @@ def main():
     for path in documents:
         sources[str(path.relative_to(ROOT))] = file_sha256(path)
     sources[str(Path(__file__).resolve().relative_to(ROOT))] = file_sha256(__file__)
-    atomic_json(OUTPUT, dict(
+    atomic_json(output, dict(
         status='passed_saved_evidence_closeout', checked_at=utc_now(),
         evidence_cutoff='2026-10-26', assessment='Share with caveats',
         frozen=dict(successes=int(frozen.sum()), rollouts=frozen.size, success=float(frozen.mean())),
@@ -185,8 +186,11 @@ def main():
         ]))
     print(json.dumps(dict(status='passed', confirmation_records=1900,
                           frozen_success=float(frozen.mean()), primary=recomputed['D'],
-                          output=str(OUTPUT.relative_to(ROOT))), indent=2))
+                          output=str(output)), indent=2))
 
 
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=OUTPUT,
+                        help='Write a new dated receipt without replacing a prior audit')
+    main(parser.parse_args().output.resolve())

@@ -1,9 +1,12 @@
 # RSS 2027 manuscript with completed confirmation
 
-**Research closeout, 2026-10-27:** [final handoff](../../experiments/rich_supervision/RESEARCH_CLOSEOUT.md).
-The manuscript now states the missing mechanism evidence and an explicit
-conclusion. The completed negative result is ready for author review with the
-reported limitations. No new experiment or paid cloud work was performed.
+**Submission preparation, 2026-10-27:** [review and remaining upload step](SUBMISSION_REVIEW.md)
+and [submission fields](SUBMISSION_FIELDS.md). Scientific revisions, source and
+citation checks, numerical audit, PDF build and visual review are complete.
+The anonymous candidate has five content pages and one reference page. The
+sole author supplied metadata and confirmed agreement/no concurrent publication.
+Upload is authorized but unavailable without an authenticated OpenReview
+connection; **not submitted**. No new experiment or paid cloud work was performed.
 
 [Anonymous manuscript](paper.pdf) · [Source figure](source.png) ·
 [Confirmation figure](confirmation.png) · [PDF checks](validation.json) ·
@@ -21,27 +24,23 @@ Preservation mitigates degradation descriptively, while all continued-policy
 means remain below frozen. Three fitting seeds share one pretrained source;
 uncertainty conditions on these fitted policies and50 independent initializations.
 
-This is an empirically completed, compiled **author-review manuscript**, not an
-uploaded submission or a guarantee of publication. Scientific novelty,
-comparison strength, authorship and the intended submission decision need author
-review. No model was automatically promoted and no further experiment launched.
+This is a **submission candidate**, not an uploaded paper or an acceptance
+prediction. The contribution is a matched negative experiment. Its single task,
+single pretrained source and unresolved mechanism remain material limitations.
+No model was promoted and no further experiment launched.
 
-The [official RSS2027 call](https://roboticsconference.org/information/cfp/) was
-recorded as checked October24,2026 in the original run contract. That historical
-record is not a fresh venue/deadline verification. Check the current official
-requirements when choosing whether and where to submit. The official IEEEtran
-class is used without changes to font sizes,
-margins, line spacing or page dimensions. The PDF contains anonymous author
-metadata, Type-1 fonts, no page numbers and no external identifying links.
-Authorship, conflicts, declarations, submission ID and upload remain author tasks.
-Repository links and local reports must not be added to a blinded PDF.
+The [official RSS 2027 call](https://roboticsconference.org/information/cfp/),
+rechecked October 27, 2026, allows five content pages plus one reference page for
+Stage 1, due December 4, 2026 at 23:59 AoE. The unmodified IEEEtran class is used.
+The PDF has anonymous metadata, Type-1 fonts, no page numbers and no external
+links. Keep submission metadata and repository links out of the blinded PDF.
 
 ## Rebuild
 
 ```sh
 .venv/bin/python scripts/rich/build_rss_paper.py --confirmed --reuse-assets --offline
 python scripts/rich/check_rss_paper.py  # use a local environment with PyMuPDF
-.venv/bin/python scripts/rich/audit_research_closeout.py
+.venv/bin/python scripts/rich/audit_research_closeout.py --output experiments/rich_supervision/evidence/submission-20261027/evidence_validation.json
 ```
 
 For a prose-only revision, `--reuse-assets` verifies every previously recorded
@@ -82,3 +81,6 @@ Primary sources used by the directly relevant bibliography:
 - [Sirius](https://www.roboticsproceedings.org/rss19/p005.pdf)
 - [Learning without Forgetting](https://arxiv.org/abs/1606.09282)
 - [Statistical Precipice](https://papers.nips.cc/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html)
+
+- [FlowCorrect](https://arxiv.org/abs/2602.22056)
+- [ReTVL](https://arxiv.org/abs/2606.24633)

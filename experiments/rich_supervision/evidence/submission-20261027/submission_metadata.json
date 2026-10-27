@@ -1,0 +1,40 @@
+{
+  "status": "prepared_not_submitted",
+  "prepared_at": "2026-10-27T00:20:03.208052+00:00",
+  "venue": "RSS 2027 Stage 1",
+  "portal": "https://openreview.net/group?id=roboticsfoundation.org/RSS/2027/Conference",
+  "title": "Corrective Data Quality and Policy Preservation in Visual Manipulation",
+  "abstract": "Can corrections that preserve manipulation progress teach better visual control than corrections that restart the same task? We study correction content at matched policy-visited states, independently varying frozen-policy preservation during continuation of a world-and-action model. Privileged progress-preserving and reset controllers complete 190/224 and 131/224 unfinished TRAIN interventions; a blinded human audit judges progress preserved in 35/40 versus 23/40 clips. Learning uses their 131 jointly successful pairs, deliberately excluding the extra coverage of the stronger controller. Following development selection, locked confirmation compares six continuation arms at three fitting seeds with one frozen source on 50 fresh initializations and two action-noise seeds. Frozen completion is 82.0%, compared with 75.0% for progress corrections plus preservation and 80.0% for ordinary continuation. The primary difference is -7.0 percentage points, with paired 95% case interval [-15.7,1.3]. Preservation reduces degradation descriptively, but no continuation arm exceeds frozen on average. This controlled negative result separates source-controller success from policy utility: changing corrective behavior on joint-success states, even with output preservation, does not establish better image-only control under the tested recipe. The cause and the benefit of the excluded coverage remain unresolved.",
+  "authors": [
+    {
+      "name": "Kevork Sulahian",
+      "affiliation": "Independent",
+      "openreview_id": "~Kevork_Sulahian1",
+      "profile_url": "https://openreview.net/profile?id=%7EKevork_Sulahian1"
+    }
+  ],
+  "suggested_keywords": [
+    "imitation learning",
+    "corrective supervision",
+    "policy preservation",
+    "visual manipulation",
+    "negative results"
+  ],
+  "author_confirmations": {
+    "source": "User replies in this conversation, 2026-10-27",
+    "sole_author": true,
+    "all_authors_agree": true,
+    "other_submission_or_publication": false,
+    "upload_authorized": true,
+    "final_pdf_read_attested": false
+  },
+  "profile_conflicts_verified": false,
+  "portal_declarations_completed": false,
+  "authenticated_access_available": false,
+  "submitted": false,
+  "submission_id": null,
+  "pdf": "docs/rss2027/paper.pdf",
+  "pdf_sha256": "e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504",
+  "ai_assistance_disclosure_if_requested": "AI assistance was used for code development, evidence analysis, manuscript drafting and editing. The author is responsible for the scientific claims and final submission.",
+  "scope": "Prepared field values, not a captured portal form or submission receipt. Portal-specific fields may differ."
+}
