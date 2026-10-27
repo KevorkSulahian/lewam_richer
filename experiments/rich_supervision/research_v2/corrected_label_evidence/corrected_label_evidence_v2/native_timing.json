@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "case_id": "demo_0",
+      "current_stage": 0,
+      "current_state_sha256": "3bd16fe480b970a8f0ba8fbfe945667f3688a91de77cc9d1e1554e029ae7fc27",
+      "episode_id": "demo_0",
+      "geometry_previous_equals_current": true,
+      "kind": "timestep_zero",
+      "previous_stage": 0,
+      "previous_state_sha256": "3bd16fe480b970a8f0ba8fbfe945667f3688a91de77cc9d1e1554e029ae7fc27",
+      "source": "ordinary",
+      "step": 0
+    },
+    {
+      "case_id": "demo_0",
+      "current_stage": 0,
+      "current_state_sha256": "75af2600fdf673be8a56fd3af6ae648d881785f887a75de8990f25ec39cfc481",
+      "episode_id": "demo_0",
+      "geometry_previous_equals_current": false,
+      "kind": "stable",
+      "previous_stage": 0,
+      "previous_state_sha256": "051f3cfab3e83f6e8b736a7e3f73f1464fe0069cbd35a6177ed005fbb0419cf0",
+      "repeat_restore_image_sha256": "1df129823928e3a144ca82499e604863d25b512e3f7b71d3d7ce0f34750b669c",
+      "repeat_restore_pixel_equal": true,
+      "source": "ordinary",
+      "step": 11
+    },
+    {
+      "case_id": "demo_0",
+      "current_stage": 0,
+      "current_state_sha256": "9196325e2b3de1c0406fa60ca6d364631ba0ca921dcb28da65add8e567d856e7",
+      "episode_id": "demo_0",
+      "geometry_previous_equals_current": false,
+      "kind": "transition",
+      "previous_stage": 1,
+      "previous_state_sha256": "323c8d57afe9cfb12f99293d6ba143b4cb010895aa64779a65979652493ffef6",
+      "source": "ordinary",
+      "step": 121
+    }
+  ],
+  "simulator_actions": 0,
+  "status": "passed"
+}

@@ -1,8 +1,8 @@
 # Step 2 onward: making extra information useful in LeWAM
 
-Concrete next-item plans: [1. Action-history robustness](next_steps/01_ACTION_HISTORY_ROBUSTNESS.md) · [2. Corrected geometry/stage evidence](next_steps/02_CORRECTED_LABEL_EVIDENCE.md).
+Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
-**Status: local feature extraction and information probes complete; policy efficacy still unmeasured. No paid experiment.**
+**Status: both local diagnostic plans complete; policy efficacy still unmeasured. No paid experiment.**
 The completed RSS manuscript is **Step 1 — negative result**, frozen at
 `1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c`, PDF SHA-256
 `e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504`.
@@ -20,23 +20,24 @@ Start on Square; require Tool Hang replication for a broader claim.
 [Measured information probes](INFORMATION_PROBES_REPORT.md) · [Evidence ledger](EVIDENCE_LEDGER.md) ·
 [Incremental action results and next steps](INCREMENTAL_ACTION_REPORT.md) ·
 [Transition audit and timing correction](ACTION_TRANSITION_REPORT.md) ·
+[History robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) ·
+[Corrected label evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md) ·
 [Machine-readable registry](registry.json) · [Local source audit](local_audit_after_native.json) ·
 [Native preflight](LOCAL_PREFLIGHT_REPORT.md) · [Cost template](first_stage_estimate.json)
 
 ## Implemented now
 
-Latest qualification: the [transition audit](ACTION_TRANSITION_REPORT.md) separates
-277 policy-prefix rows from 167 actual corrective rows. Post-takeover gains against
-matched ridge/persistence are smaller and uncertain. It also found and repaired
-previous/current geometry-stage target reversal; the old geometry/stage report
-now carries a correction notice. Action targets and scores are unchanged.
+Latest measurements: the [history robustness report](ACTION_HISTORY_ROBUSTNESS_REPORT.md)
+reuses all saved readouts on 167 actual corrective rows. Noise preserves a descriptive
+visual advantage, but missing/delayed history causes large errors and the history-only
+MLP is better at t−4. The [corrected label report](CORRECTED_LABEL_EVIDENCE_REPORT.md)
+uses native-validated current-state targets with byte-identical features: best visual
+geometry ridge MSE is 0.1698 versus causal persistence 0.0038; best visual nonlinear
+stage accuracy/macro-F1 is 0.9399/0.9273. Fit/development only; audit was not rescored.
 
-Earlier pooled result: development-only incremental probes found previous action plus
-transformer features reduced normalized action error to 0.0895, versus 0.1236
-for the best learned previous-action-only control. Audit was not rescored;
-task-success improvement remains unmeasured. Prioritize transition analysis,
-robustness to imperfect action history and component gradients before a matched
-policy comparison. See the visual report linked above for all results and limits.
+Next measure fixed-TRAIN component gradients before writing a matched policy contract.
+No result yet establishes a task-success improvement over ordinary training or the
+frozen reference.
 
 - A versioned registry of 23 variants, ordinary/rich matched-pair generation,
   architecture identity, source-grouped fit/development/audit partitions and

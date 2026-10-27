@@ -1,0 +1,404 @@
+{
+  "audit_rows_scored": 0,
+  "clean_parity": {
+    "history": 8.881784197001252e-16,
+    "matched": 2.220446049250313e-16,
+    "persistence": 0.0,
+    "visual": 1.5543122344752192e-15
+  },
+  "clipping": {
+    "noise_0.10": [
+      {
+        "action_clip_rate": 0.07625482625482626,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 0
+      },
+      {
+        "action_clip_rate": 0.07722007722007722,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 1
+      },
+      {
+        "action_clip_rate": 0.08172458172458172,
+        "noise_clip_rate": 0.04568854568854569,
+        "seed": 2
+      },
+      {
+        "action_clip_rate": 0.07625482625482626,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 3
+      },
+      {
+        "action_clip_rate": 0.07368082368082368,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 4
+      },
+      {
+        "action_clip_rate": 0.07303732303732303,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 5
+      },
+      {
+        "action_clip_rate": 0.07528957528957529,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 6
+      },
+      {
+        "action_clip_rate": 0.07722007722007722,
+        "noise_clip_rate": 0.04826254826254826,
+        "seed": 7
+      },
+      {
+        "action_clip_rate": 0.08301158301158301,
+        "noise_clip_rate": 0.05148005148005148,
+        "seed": 8
+      },
+      {
+        "action_clip_rate": 0.07722007722007722,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 9
+      }
+    ],
+    "noise_0.25": [
+      {
+        "action_clip_rate": 0.07754182754182753,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 0
+      },
+      {
+        "action_clip_rate": 0.08011583011583012,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 1
+      },
+      {
+        "action_clip_rate": 0.08397683397683398,
+        "noise_clip_rate": 0.04568854568854569,
+        "seed": 2
+      },
+      {
+        "action_clip_rate": 0.07882882882882883,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 3
+      },
+      {
+        "action_clip_rate": 0.07561132561132561,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 4
+      },
+      {
+        "action_clip_rate": 0.074002574002574,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 5
+      },
+      {
+        "action_clip_rate": 0.07786357786357787,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 6
+      },
+      {
+        "action_clip_rate": 0.07915057915057915,
+        "noise_clip_rate": 0.04826254826254826,
+        "seed": 7
+      },
+      {
+        "action_clip_rate": 0.0859073359073359,
+        "noise_clip_rate": 0.05148005148005148,
+        "seed": 8
+      },
+      {
+        "action_clip_rate": 0.08108108108108109,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 9
+      }
+    ],
+    "noise_0.50": [
+      {
+        "action_clip_rate": 0.08075933075933076,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 0
+      },
+      {
+        "action_clip_rate": 0.08236808236808237,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 1
+      },
+      {
+        "action_clip_rate": 0.0871943371943372,
+        "noise_clip_rate": 0.04568854568854569,
+        "seed": 2
+      },
+      {
+        "action_clip_rate": 0.08301158301158301,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 3
+      },
+      {
+        "action_clip_rate": 0.0814028314028314,
+        "noise_clip_rate": 0.043758043758043756,
+        "seed": 4
+      },
+      {
+        "action_clip_rate": 0.07657657657657657,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 5
+      },
+      {
+        "action_clip_rate": 0.08075933075933076,
+        "noise_clip_rate": 0.045366795366795366,
+        "seed": 6
+      },
+      {
+        "action_clip_rate": 0.08333333333333333,
+        "noise_clip_rate": 0.04826254826254826,
+        "seed": 7
+      },
+      {
+        "action_clip_rate": 0.08848133848133848,
+        "noise_clip_rate": 0.05148005148005148,
+        "seed": 8
+      },
+      {
+        "action_clip_rate": 0.08397683397683398,
+        "noise_clip_rate": 0.04279279279279279,
+        "seed": 9
+      }
+    ]
+  },
+  "cloud_jobs": 0,
+  "comparisons": {
+    "clean": {
+      "history_minus_visual": {
+        "episodes_visual_better": 21,
+        "interval": [
+          0.015210583002723483,
+          0.06941628681468219
+        ],
+        "mean": 0.03965242302132721
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 17,
+        "interval": [
+          -0.0012124298829731153,
+          0.016983571858511126
+        ],
+        "mean": 0.007239648393131317
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "delayed_2": {
+      "history_minus_visual": {
+        "episodes_visual_better": 15,
+        "interval": [
+          -0.007148190084542021,
+          0.047507251463692564
+        ],
+        "mean": 0.01936336570378729
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 19,
+        "interval": [
+          0.004155312839910119,
+          0.0328189933348083
+        ],
+        "mean": 0.018233864902617528
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "delayed_4": {
+      "history_minus_visual": {
+        "episodes_visual_better": 16,
+        "interval": [
+          -0.05763175857300943,
+          0.026251358039267467
+        ],
+        "mean": -0.01316281334508608
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 22,
+        "interval": [
+          0.0343349309861027,
+          0.08255703083182503
+        ],
+        "mean": 0.05801460298463984
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "missing": {
+      "history_minus_visual": {
+        "episodes_visual_better": 24,
+        "interval": [
+          0.5810324250555627,
+          0.8048353286512218
+        ],
+        "mean": 0.6925523507754813
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 20,
+        "interval": [
+          0.04667715998799913,
+          0.12282473599542824
+        ],
+        "mean": 0.08155577474381286
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "noise_0.10": {
+      "history_minus_visual": {
+        "episodes_visual_better": 23,
+        "interval": [
+          0.02047156225508064,
+          0.07149358663944626
+        ],
+        "mean": 0.04337142900146009
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 18,
+        "interval": [
+          -0.0003254087532075109,
+          0.018285959117515328
+        ],
+        "mean": 0.008316768261600957
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "noise_0.25": {
+      "history_minus_visual": {
+        "episodes_visual_better": 24,
+        "interval": [
+          0.046670504079990655,
+          0.09134964494135057
+        ],
+        "mean": 0.06666251123463421
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 20,
+        "interval": [
+          0.005355883753619611,
+          0.02452699837444819
+        ],
+        "mean": 0.014243976050962911
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "noise_0.50": {
+      "history_minus_visual": {
+        "episodes_visual_better": 24,
+        "interval": [
+          0.12281279266753353,
+          0.1605484801142606
+        ],
+        "mean": 0.14061212802796422
+      },
+      "matched_minus_visual": {
+        "episodes_visual_better": 23,
+        "interval": [
+          0.025886713470556405,
+          0.0463904834872146
+        ],
+        "mean": 0.035454287530713245
+      },
+      "visual_minus_visual": {
+        "episodes_visual_better": 0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    }
+  },
+  "conditions": {
+    "clean": {
+      "history": 0.12250966940534887,
+      "matched": 0.09009689477715298,
+      "persistence": 0.09361862231031777,
+      "visual": 0.08285724638402164
+    },
+    "delayed_2": {
+      "history": 0.29582293660613806,
+      "matched": 0.2946934358049683,
+      "persistence": 0.3292276318921175,
+      "visual": 0.2764595709023508
+    },
+    "delayed_4": {
+      "history": 0.7325498661300047,
+      "matched": 0.8037272824597307,
+      "persistence": 0.8907731291554088,
+      "visual": 0.7457126794750909
+    },
+    "missing": {
+      "history": 1.861869023812037,
+      "matched": 1.2508724477803685,
+      "persistence": 1.2534045249980548,
+      "visual": 1.1693166730365556
+    },
+    "noise_0.10": {
+      "history": 0.1341345932975679,
+      "matched": 0.09907993255770876,
+      "persistence": 0.10303286155988872,
+      "visual": 0.0907631642961078
+    },
+    "noise_0.25": {
+      "history": 0.19798319128187666,
+      "matched": 0.14556465609820535,
+      "persistence": 0.1559412163495757,
+      "visual": 0.13132068004724243
+    },
+    "noise_0.50": {
+      "history": 0.4152143782887547,
+      "matched": 0.31005653779150366,
+      "persistence": 0.3462203794060268,
+      "visual": 0.2746022502607904
+    }
+  },
+  "created_at": "2026-10-27T20:35:08.333460+00:00",
+  "feature_extraction": 0,
+  "improved_task_success_established": false,
+  "policy_updates": 0,
+  "primary_episodes": 24,
+  "primary_rows": 167,
+  "simulator_actions": 0,
+  "status": "completed"
+}

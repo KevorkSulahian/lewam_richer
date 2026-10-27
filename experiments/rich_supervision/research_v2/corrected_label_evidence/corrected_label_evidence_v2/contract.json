@@ -1,0 +1,90 @@
+{
+  "audit_rows_relabeled": 0,
+  "audit_rows_scored": 0,
+  "cloud_jobs": 0,
+  "created_at": "2026-10-27T20:42:41.233483+00:00",
+  "development_rows": 732,
+  "episodes": {
+    "development": 24,
+    "fit": 72
+  },
+  "execution": "local saved-state restoration and readout fitting only",
+  "feature_arrays_sha256": "6b25b2cf44c80232e19e7e30ec68825f2cef4b3246fa34015e2c86a503503217",
+  "feature_extraction": 0,
+  "feature_reference": "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/geometry.npz",
+  "fit_rows": 2220,
+  "fitting": "original pooled fit rows; no corrective-only variant",
+  "geometry_schedule": {
+    "mlp": {
+      "epochs": 200,
+      "hidden": 64,
+      "learning_rate": 0.01,
+      "seed": 7
+    },
+    "ridge_alphas": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selection": "development pooled episode-mean normalized MSE within each readout kind"
+  },
+  "inputs": {
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_contract_v1.json": "99c6d4915ec041afba6419b356432aa342df7bdd09ff7095766999f35830ba29",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/geometry.npz": "6b25b2cf44c80232e19e7e30ec68825f2cef4b3246fa34015e2c86a503503217",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/split.json": "0bc3e9f501a3db74219b5a7b9d4c667711fef64cb9c40f1cc4d66d40c6ac0a49",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/stage.npz": "0bfba4016f02545d167041c7c77ec8f95eb0f4c217bfab194101f5ed690be56a",
+    "/home/hero/lewam_richer/lewam/lewam/rich_supervision/corrected_labels.py": "b959334fcf38eb5c597ae50d7a74ad5c5b73314fa2adcf1f428d5581f4d8346c",
+    "/home/hero/lewam_richer/lewam/lewam/rich_supervision/research_cache.py": "7a5a09c67f9c213a72a1734a4c665b6cd8c70c4836b97f476321e75d7a9d3f71",
+    "/home/hero/lewam_richer/lewam/lewam/rich_supervision/research_probes.py": "770fa53c821211f68ef76cb384f937dc65c4aa3e4bc38e9795ae47ec018eb091",
+    "/home/hero/lewam_richer/lewam/scripts/rich/corrected_label_evidence.py": "ea32dbe8b49484ce9b613050a5fbdb875b736f91a44980083edb48daee9b9928"
+  },
+  "policy_updates": 0,
+  "populations": [
+    "pooled",
+    "ordinary",
+    "corrective_prefix",
+    "post_takeover"
+  ],
+  "representations": [
+    "trunk_mean",
+    "trunk_grid_2x2",
+    "keypoint_mean",
+    "keypoint_maps",
+    "preprojector",
+    "latent",
+    "transformer_0",
+    "transformer_1",
+    "transformer_2",
+    "transformer_3",
+    "privileged_state"
+  ],
+  "rows": 2952,
+  "simulator_actions": 0,
+  "split_sha256": "d8ce23e9b359afa45946d2421c07a1cba57c3f9b66174c1ae77dcad485920641",
+  "stage_schedule": {
+    "linear_weight_decays": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "mlp": {
+      "epochs": 200,
+      "hidden": 64,
+      "learning_rate": 0.01,
+      "seed": 7,
+      "weight_decay": 0.001
+    },
+    "selection": "development pooled episode-mean log loss within each kind",
+    "temperatures": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0
+    ]
+  },
+  "target_timing": "geometry/stage at t; geometry persistence at max(0,t-1)",
+  "version": "lewam-corrected-label-evidence-v1"
+}

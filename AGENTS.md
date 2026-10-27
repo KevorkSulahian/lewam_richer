@@ -1,5 +1,18 @@
 # Project collaboration preferences
 
+- Research-v2 history robustness and corrected labels COMPLETE (2026-10-28 user
+  "do this two plans"): read `research_v2/ACTION_HISTORY_ROBUSTNESS_REPORT.md`
+  and `CORRECTED_LABEL_EVIDENCE_REPORT.md`. On167 post-takeover development rows,
+  visual+history MSE .0829 clean/.1313 at.25 noise/.2746 at.50 noise; error is
+  large under missing/delay and history MLP wins at t-4 (.7325 vs.7457). Corrected
+  current-state best visual geometry ridge .1698 vs causal persistence .0038;
+  best visual nonlinear stage accuracy/macro-F1 .9399/.9273. Fit/development only,
+  no audit rescoring, feature extraction, policy updates, simulator actions or
+  cloud jobs. Original features byte-identical; historical results/paper frozen.
+  Suite259 passed/10 skipped;10 native targeted tests and independent receipts
+  passed. Next fixed-TRAIN component gradients, then one matched pilot contract.
+  Paid compute hold and Step1 freeze remain; no task-success gain established.
+
 - Corrective transition/source audit COMPLETE (2026-10-28 user “do the next step”):
   read `experiments/rich_supervision/research_v2/ACTION_TRANSITION_REPORT.md`.
   Prior444 development windows contained277 frozen-policy prefix rows; only167

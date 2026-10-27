@@ -1,0 +1,40 @@
+{
+  "audit_rows_scored": 0,
+  "clean_parity_tolerance": 1e-10,
+  "cloud_jobs": 0,
+  "created_at": "2026-10-27T20:52:22.846996+00:00",
+  "figure_sha256": "ab06fef34ff0eff2690dd273662309a8af930af4fad0546cc0bf1741e28c2c26",
+  "files": {
+    "contract.json": "1708b8cbf14f8bf26293869f420be293fee69d774763fa6f81ca5d92ecda1a2e",
+    "predictions.npz": "7cd7d55dc834f41699d141ce420920be9be3826fc4a331c7f5162709bcf3966f",
+    "results.json": "b7f85c2177cb523cdd867931995ab3fe9202a11dad54b5d83a28aeb33382460f",
+    "subgroup_errors.npz": "b9b1e9ef02610c68b85c601df97b863e5e86b831a16f38ba763027f203448ca3"
+  },
+  "parameter_layouts": {
+    "bias": [
+      7
+    ],
+    "weights": [
+      7,
+      7
+    ],
+    "xm": [
+      7
+    ],
+    "xs": [
+      7
+    ],
+    "ym": [
+      7
+    ],
+    "ys": [
+      7
+    ]
+  },
+  "policy_updates": 0,
+  "primary_episodes": 24,
+  "primary_rows": 167,
+  "shared_noise_and_residual_addback_verified": true,
+  "simulator_actions": 0,
+  "status": "passed"
+}

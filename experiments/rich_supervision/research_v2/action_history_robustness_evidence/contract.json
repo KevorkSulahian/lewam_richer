@@ -1,0 +1,120 @@
+{
+  "aggregation": "average ten draws within rows, then equal-weight source episodes; shared episode bootstrap draws",
+  "audit_rows_scored": 0,
+  "cloud_jobs": 0,
+  "conditions": [
+    "clean",
+    "missing",
+    "delayed_2",
+    "delayed_4",
+    "noise_0.10",
+    "noise_0.25",
+    "noise_0.50"
+  ],
+  "created_at": "2026-10-27T20:33:46.966048+00:00",
+  "feature_extraction": 0,
+  "fit_previous_action_std": [
+    0.3758830129289144,
+    0.24253148889571766,
+    0.48817258239514844,
+    0.04127668950617867,
+    0.07480338249997245,
+    0.21945611840985704,
+    0.989100027903279
+  ],
+  "initial_history": "zero raw action for negative delay indices",
+  "inputs": {
+    "/home/hero/lewam_richer/artifacts/research_v2/action_transition_v2/predictions.npz": "5d81cf5b87d33b42f0c9c58389606fff4afbb2e3c138f43d78cb01f613d0cb2b",
+    "/home/hero/lewam_richer/artifacts/research_v2/action_transition_v2/readout_parameters.npz": "b601501614fdc5e670a3d0e6e36318f8f00106df67e737e6d3d949abf188422a",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/corrective_action.npz": "6a543f2e1c3dc0e2eff14b5485d387acc09048729443330a45c49b6e6797b15d"
+  },
+  "models": {
+    "history": {
+      "kind": "mlp",
+      "xm": [
+        7
+      ],
+      "xs": [
+        7
+      ],
+      "ym": [
+        7
+      ],
+      "ys": [
+        7
+      ]
+    },
+    "matched": {
+      "bias": [
+        7
+      ],
+      "kind": "ridge",
+      "weights": [
+        7,
+        7
+      ],
+      "xm": [
+        7
+      ],
+      "xs": [
+        7
+      ],
+      "ym": [
+        7
+      ],
+      "ys": [
+        7
+      ]
+    },
+    "visual": {
+      "bias": [
+        7
+      ],
+      "kind": "ridge",
+      "weights": [
+        199,
+        7
+      ],
+      "xm": [
+        199
+      ],
+      "xs": [
+        199
+      ],
+      "ym": [
+        7
+      ],
+      "ys": [
+        7
+      ]
+    }
+  },
+  "no_refit": true,
+  "noise": "independent standard normal per row/dimension/seed, clipped to +/-2 before scaling; actions clipped to [-1,1]",
+  "noise_multipliers": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "policy_updates": 0,
+  "primary_episodes": 24,
+  "primary_identity_sha256": "82f53bac142c5764b79f2fc4be22fa378e8f1a373cbf793b8a82ae03c4e5b812",
+  "primary_rows": 167,
+  "residual": "add supplied perturbed/delayed action",
+  "scope": "167 post-takeover development rows from 24 episodes; clean prefix separately; no audit",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "simulator_actions": 0,
+  "target_scale": "original fit-derived absolute-action scale",
+  "version": "lewam-action-history-robustness-v1"
+}

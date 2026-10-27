@@ -6,8 +6,10 @@ Consequently the geometry/stage numbers below must not be interpreted as correct
 aligned current-state probes or a causal geometry-persistence comparison.
 Action targets/features are unaffected, but corrective-trace windows include
 frozen-policy prefixes before takeover. See [the timing and subgroup audit](ACTION_TRANSITION_REPORT.md).
-The cache producer is repaired and versioned v2; no corrected full cache or
-geometry/stage probe rerun is claimed. Historical arrays and scores are retained.
+The cache producer is repaired and versioned v2. A separate fit/development-only
+[corrected-label analysis](CORRECTED_LABEL_EVIDENCE_REPORT.md) now supersedes the
+misaligned interpretation; no full cache rebuild or audit rescore was performed.
+Historical arrays and scores below are retained unchanged.
 
 **Status: feature extraction and readout probes complete. No policy fit, scored rollout or paid cloud job.**
 The separate component-wise gradient analysis remains unmeasured. These results do not establish task-success improvement, causal bottlenecks or universal unlearnability.

@@ -1,7 +1,7 @@
 # Next item 1: action-history robustness
 
-Status: planned, not executed. Local saved-data analysis only; this document
-creates no paid authorization. Preserve the Step 1 paper and every existing result.
+Status: **completed locally**; see the [measured report](../ACTION_HISTORY_ROBUSTNESS_REPORT.md).
+No paid execution occurred. Preserve the Step 1 paper and every existing result.
 
 ## Question
 

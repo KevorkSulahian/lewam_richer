@@ -1,18 +1,16 @@
 # Research roadmap after the negative result
 
-Concrete next-item plans: [1. Action-history robustness](next_steps/01_ACTION_HISTORY_ROBUSTNESS.md) · [2. Corrected geometry/stage evidence](next_steps/02_CORRECTED_LABEL_EVIDENCE.md).
+Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
-Current next step: [post-takeover history robustness](ACTION_TRANSITION_REPORT.md),
-followed by correctly timed geometry/stage evidence and component gradients.
-The completed subgroup audit found prefix-dominated sampling and a v1 physical
-target timing error; its corrections and narrower conclusions take precedence
-over earlier pooled probe interpretations.
+Current next step: fixed-TRAIN component-wise ordinary/corrective/dynamics/
+auxiliary gradients with matched flow noise and unchanged policy weights. Only
+after that evidence should a bounded matched policy-pilot contract be written.
+Keep the existing audit closed to further adaptive scoring.
 
-Latest completed increment: [action-history-conditioned information probes](INCREMENTAL_ACTION_REPORT.md).
-Development results support useful visual action information beyond history;
-they do not establish policy gains. Immediate work is transition/source-population
-analysis, history robustness and component gradients, followed by one matched
-policy contract. Keep the existing audit closed to further adaptive scoring.
+Latest completed increments: saved-readout history perturbations show large
+absolute degradation and a mixed four-step-delay ranking; corrected labels show
+strong stage readability but visual geometry remains far behind causal persistence.
+Both are development-only diagnostics, not policy gains or fresh confirmation.
 
 ## Fixed success criterion
 

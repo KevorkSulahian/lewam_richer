@@ -1,7 +1,8 @@
 # Next item 2: corrected geometry/stage evidence
 
-Status: planned, not executed. The producer fix exists; corrected real-data
-labels and probe evidence do not. Local saved-data work only; no paid authorization.
+Status: **completed locally**; see the [measured report](../CORRECTED_LABEL_EVIDENCE_REPORT.md).
+Corrected fit/development labels and probes now exist; audit was not rescored.
+No paid execution occurred.
 
 ## Question
 
