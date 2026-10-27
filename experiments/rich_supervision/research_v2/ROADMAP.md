@@ -1,5 +1,11 @@
 # Research roadmap after the negative result
 
+Latest completed increment: [action-history-conditioned information probes](INCREMENTAL_ACTION_REPORT.md).
+Development results support useful visual action information beyond history;
+they do not establish policy gains. Immediate work is transition/source-population
+analysis, history robustness and component gradients, followed by one matched
+policy contract. Keep the existing audit closed to further adaptive scoring.
+
 ## Fixed success criterion
 
 Keep Step 1's paper and all old results unchanged. Retain LeWAM's world/action

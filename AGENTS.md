@@ -1,5 +1,20 @@
 # Project collaboration preferences
 
+- Incremental action-information probes COMPLETE (2026-10-28 user requests
+  next step, visual results and written next steps): read
+  `experiments/rich_supervision/research_v2/INCREMENTAL_ACTION_REPORT.md`.
+  Reused saved cache:1356 fit windows/68 source episodes and444 development
+  windows/24 episodes; audit excluded before calculations, zero audit scoring.
+  Previous action + transformer0 residual ridge development MSE .089526 versus
+  persistence .160465 and best learned previous-only .123629:27.6% lower error,
+  improved21/24 development episodes. Development-selected exploration, not
+  fresh confirmation, causal evidence or task success. Recorded previous actions
+  may differ from a learner's own executed actions. All48 comparisons retained;
+  do not rerun completed probes as pending. Next: transition/source-population
+  analysis, history-perturbation robustness, component gradients, then a bounded
+  matched policy contract. Zero policy updates/simulator actions/cloud jobs;
+  paid compute hold and frozen Step1 remain. Suite249 passed/10 skipped.
+
 - Local research-v2 feature cache/information probes COMPLETE (2026-10-27 user
   roadmap/step-1 request): read `experiments/rich_supervision/research_v2/INFORMATION_PROBES_REPORT.md`.
   Exactly 3,720 TRAIN-only windows (120 ordinary episodes plus all190 successful

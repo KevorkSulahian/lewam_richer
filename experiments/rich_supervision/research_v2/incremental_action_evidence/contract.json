@@ -1,0 +1,41 @@
+{
+  "features": [
+    "keypoint_maps",
+    "keypoint_mean",
+    "latent",
+    "preprojector",
+    "privileged_state",
+    "transformer_0",
+    "transformer_1",
+    "transformer_2",
+    "transformer_3",
+    "trunk_grid_2x2",
+    "trunk_mean"
+  ],
+  "mlp": {
+    "epochs": 200,
+    "hidden": 64,
+    "lr": 0.01,
+    "seed": 7
+  },
+  "normalization": "fit only; common absolute-action target scale for all comparisons",
+  "objectives": [
+    "absolute",
+    "residual"
+  ],
+  "ridge_alphas": [
+    1,
+    10,
+    100
+  ],
+  "scope": "fit/development only; no audit evaluation",
+  "selection": "minimum episode-mean development MSE",
+  "source_arrays_sha256": "6a543f2e1c3dc0e2eff14b5485d387acc09048729443330a45c49b6e6797b15d",
+  "source_manifest_sha256": "eae66d3cb752e0f5279f46df3b8780f2960a1023f49b999bf389ddffe8b6c571",
+  "sources": {
+    "lewam/rich_supervision/incremental_probes.py": "cbcf02564cf9ff8fdd54b35f674cca9f49568e7c6f2eb871672a45dfc15f2530",
+    "lewam/rich_supervision/research_probes.py": "770fa53c821211f68ef76cb384f937dc65c4aa3e4bc38e9795ae47ec018eb091",
+    "scripts/rich/incremental_action_probes.py": "c72b98d8662bcdc96aa7c547c4bd874774de733ee69e278a573c921cfb90ee0c"
+  },
+  "split_sha256": "d8ce23e9b359afa45946d2421c07a1cba57c3f9b66174c1ae77dcad485920641"
+}
