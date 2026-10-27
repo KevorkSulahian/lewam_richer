@@ -1,0 +1,40 @@
+{
+  "audit_scores": 0,
+  "cache_fix_status": "unit-tested target timing and v2 contract; corrected full cache not executed",
+  "cloud_jobs": 0,
+  "created_at": "2026-10-27T20:10:34.887526+00:00",
+  "figures_reviewed": "PNG inspected, all four controls shown, zero-based axes, explicit subgroup row/episode counts",
+  "files": {
+    "comparisons.json": "01285b4763f38011ecedcc650c7568cb0b3f0dfbf4f832c3bb808ef5b0fe223f",
+    "contract.json": "dd1504efaf3f31262aadb512ed9ee65abd3d2353e0de8df6752b0c3b6342622f",
+    "labels.json": "f3e86777fc4c58a0d115a2389b0c4fb4874f08286e0f3fe14358c9d40aaf79f3",
+    "reconstruction_v1_failure.json": "126baeed2a555091660045016b9983d077594fa856f84bacc1339f4b759ee295",
+    "results.json": "8b5e5f2780057b82ec2d5fc400587ab5b26050b99966a706f8e5a5f7e9ab1cc7",
+    "stage_timing_audit.json": "3de5f999803e700f2c572c01df976c244212d1c9bdff8087a14231e6ae61320a",
+    "tests.txt": "29c2ded116d47bc10c8a3cb42ad4fb8f979133ba60c35210a815786b230f1a75",
+    "transition_results.png": "12abfbe3872bba6fcf3b11c97deff6a2440c0a4959b94f9c80f6fc37301f1026"
+  },
+  "frozen_paper_status": "verified_frozen_negative_result",
+  "large_artifacts": {
+    "/home/hero/lewam_richer/artifacts/research_v2/action_transition_v1/source.py": {
+      "bytes": 8165,
+      "sha256": "e7984a1c356348c99e8aa3fa3cdb4d7360fda7ef88d13a3711f440ed120619ae"
+    },
+    "/home/hero/lewam_richer/artifacts/research_v2/action_transition_v2/predictions.npz": {
+      "bytes": 95658,
+      "sha256": "5d81cf5b87d33b42f0c9c58389606fff4afbb2e3c138f43d78cb01f613d0cb2b"
+    },
+    "/home/hero/lewam_richer/artifacts/research_v2/action_transition_v2/readout_parameters.npz": {
+      "bytes": 26420,
+      "sha256": "b601501614fdc5e670a3d0e6e36318f8f00106df67e737e6d3d949abf188422a"
+    }
+  },
+  "policy_updates": 0,
+  "simulator_actions": 0,
+  "source_hash_matches_run": true,
+  "status": "passed",
+  "tests": {
+    "passed": 251,
+    "skipped": 10
+  }
+}

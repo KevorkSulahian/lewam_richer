@@ -1,5 +1,14 @@
 # Local information probes — measured
 
+**2026-10-28 correction:** this preserved v1 cache assigned geometry and physical
+stage from **t−1**, while its geometry “previous” baseline came from **t**.
+Consequently the geometry/stage numbers below must not be interpreted as correctly
+aligned current-state probes or a causal geometry-persistence comparison.
+Action targets/features are unaffected, but corrective-trace windows include
+frozen-policy prefixes before takeover. See [the timing and subgroup audit](ACTION_TRANSITION_REPORT.md).
+The cache producer is repaired and versioned v2; no corrected full cache or
+geometry/stage probe rerun is claimed. Historical arrays and scores are retained.
+
 **Status: feature extraction and readout probes complete. No policy fit, scored rollout or paid cloud job.**
 The separate component-wise gradient analysis remains unmeasured. These results do not establish task-success improvement, causal bottlenecks or universal unlearnability.
 

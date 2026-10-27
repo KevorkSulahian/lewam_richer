@@ -1,5 +1,12 @@
 # Evidence ledger: tested, restricted and unmeasured
 
+Latest v2 correction: [the transition/source audit](ACTION_TRANSITION_REPORT.md)
+qualifies the pooled action gains (277/444 development rows precede takeover).
+Actual corrective gains over matched ridge/persistence remain uncertain. It also
+identifies v1 geometry/stage labels at t−1 with a reversed geometry baseline;
+current-state and causal-persistence interpretations are withdrawn pending a
+versioned correction. Action targets and the frozen Step 1 study are unaffected.
+
 This ledger describes scientific evidence before v2. New software does not change
 an unmeasured question into a negative finding. Older A/B/C/D identifiers refer to
 different studies; do not combine their scores.

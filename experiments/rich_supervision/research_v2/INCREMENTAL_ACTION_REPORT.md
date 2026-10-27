@@ -1,5 +1,11 @@
 # Incremental action information — development exploration complete
 
+**2026-10-28 scope clarification:** these pooled scores include frozen-policy
+prefixes: 277 of 444 development rows precede correction takeover. Action values
+and scores are unchanged. The [post-takeover and transition breakdown](ACTION_TRANSITION_REPORT.md)
+finds a smaller, uncertain benefit against matched ridge/persistence on the 167
+actual corrective rows. Use that breakdown when assessing corrective learning.
+
 **Visual representations add useful predictive information when previous action
 is included.** The best combined probe achieved **0.0895** normalized action MSE,
 versus **0.1605** for persistence and **0.1236** for the best learned previous-action

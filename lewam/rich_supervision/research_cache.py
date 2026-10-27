@@ -12,7 +12,7 @@ from .splits import content_hash
 from .square import DATASET_SHA256
 from .square_corrections import CONFIG_SHA, SOURCE_SHA
 
-VERSION = 'lewam-information-cache-v1'
+VERSION = 'lewam-information-cache-v2'
 RSS = 'results/rich_supervision/modal/rss-progress-20261024-v1/collection-v1'
 SOURCE = 'checkpoints/square_vanilla_square-from-scratch-20261022-v1'
 STAGE_NAMES = ('ungrasped', 'grasped', 'raised', 'on_peg')
@@ -27,6 +27,17 @@ FEATURE_DEFINITIONS = {
        for i in range(4)},
     'privileged_state': 'saved packed simulator state at the current step; privileged diagnostic only',
 }
+
+
+def causal_target_labels(start, read_scene):
+    """Bind geometry and stage to t, and the persistence baseline to t-1."""
+    if type(start) is not int or start < 0:
+        raise ValueError('Nonnegative integer timestep required')
+    previous = read_scene(max(0, start-1))
+    current = read_scene(start)
+    geometry, grasp, raised, on_peg = current
+    return dict(geometry=geometry, previous_geometry=previous[0],
+                stage=stage_index(grasp=grasp, raised=raised, on_peg=on_peg))
 
 
 def evenly_spaced_starts(length, count=12):
@@ -115,7 +126,7 @@ def prepare_contract(root, *, mode='full'):
         **{case['case_id']+'.npz': dict(volume_path=case['volume_path'], sha256=case['trace_sha256'])
            for case in corrections.values()},
     }
-    result = dict(version=VERSION, run_id='lewam-information-diagnostic-20261027-v1', mode=mode,
+    result = dict(version=VERSION, run_id='lewam-information-diagnostic-20261028-v2', mode=mode,
         execution='local_only', cloud_jobs=0, paid_execution_authorized=False,
         policy_optimizer_updates=0, scored_rollouts=0, simulator_actions=0,
         dataset_sha256=DATASET_SHA256, split=split, coverage={k: v['count'] for k, v in coverage.items()},

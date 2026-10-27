@@ -240,9 +240,8 @@ def run(contract, assets, dataset, output, device):
                     torch.testing.assert_close(loaded[2][i, :valid], normalized[start:start+valid].float(), rtol=0, atol=0)
                     torch.testing.assert_close(loaded[3][i].bool(), torch.arange(10) < valid, rtol=0, atol=0)
                     torch.testing.assert_close(loaded[4][i], frames[[start+5]], rtol=0, atol=0)
-                    labels = []
-                    for previous in (False, True):
-                        step = max(0, start-1) if previous else start
+                    from lewam.rich_supervision.research_cache import causal_target_labels
+                    def read_scene(step):
                         runtime.restore(states[step])
                         task = runtime.env.env
                         geometry = runtime.geometry()
@@ -250,10 +249,9 @@ def run(contract, assets, dataset, output, device):
                         height = float(task.sim.data.body_xpos[nut_id][2])
                         raised = grasp and height-initial_height >= .04
                         on_peg = bool(task._check_success())
-                        labels.append((geometry, grasp, raised, on_peg))
-                    geometry, grasp, raised, on_peg = labels[1]
-                    row = dict(row, geometry=labels[1][0], previous_geometry=labels[0][0],
-                        stage=3 if on_peg else 2 if raised else 1 if grasp else 0,
+                        return geometry, grasp, raised, on_peg
+                    labels = causal_target_labels(int(start), read_scene)
+                    row = dict(row, **labels,
                         action=np.asarray(actions[start], dtype=np.float32),
                         previous_action=np.asarray(actions[start-1] if start else np.zeros(7), dtype=np.float32),
                         privileged_state=np.asarray(states[start], dtype=np.float32))

@@ -1,5 +1,22 @@
 # Project collaboration preferences
 
+- Corrective transition/source audit COMPLETE (2026-10-28 user “do the next step”):
+  read `experiments/rich_supervision/research_v2/ACTION_TRANSITION_REPORT.md`.
+  Prior444 development windows contained277 frozen-policy prefix rows; only167
+  were post-takeover. Post-takeover visual residual ridge MSE .0829 vs matched
+  history ridge .0901 and persistence .0936; paired descriptive intervals include
+  zero. Sharp changes are promising but only16 rows; smooth changes favor
+  persistence. Retain all controls; do not imply broad physical-transition gains.
+  Found v1 geometry/stage targets at t-1 and geometry baseline at t:444/444 native
+  stage checks confirm previous-step labels (13 differ from current). Old reports
+  carry correction notices; action targets/features are unaffected. Cache producer
+  fixed/versioned v2 with tests; full corrected cache not run. Three readouts were
+  reconstructed with exact per-episode parity; initial float32 reconstruction failure
+  preserved. Row predictions/readout parameters saved for reuse. No audit scoring,
+  policy updates, simulator actions or cloud jobs. Suite251 passed/10 skipped.
+  Next: post-takeover history robustness, corrected label evidence, fixed-TRAIN
+  component gradients, then one matched pilot contract. Paid hold/Step1 freeze remain.
+
 - Incremental action-information probes COMPLETE (2026-10-28 user requests
   next step, visual results and written next steps): read
   `experiments/rich_supervision/research_v2/INCREMENTAL_ACTION_REPORT.md`.

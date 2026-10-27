@@ -17,12 +17,19 @@ Start on Square; require Tool Hang replication for a broader claim.
 [Research steps](ROADMAP.md) · [First diagnostic contract](FIRST_DIAGNOSTIC_RUN.md) ·
 [Measured information probes](INFORMATION_PROBES_REPORT.md) · [Evidence ledger](EVIDENCE_LEDGER.md) ·
 [Incremental action results and next steps](INCREMENTAL_ACTION_REPORT.md) ·
+[Transition audit and timing correction](ACTION_TRANSITION_REPORT.md) ·
 [Machine-readable registry](registry.json) · [Local source audit](local_audit_after_native.json) ·
 [Native preflight](LOCAL_PREFLIGHT_REPORT.md) · [Cost template](first_stage_estimate.json)
 
 ## Implemented now
 
-Latest result: development-only incremental probes found previous action plus
+Latest qualification: the [transition audit](ACTION_TRANSITION_REPORT.md) separates
+277 policy-prefix rows from 167 actual corrective rows. Post-takeover gains against
+matched ridge/persistence are smaller and uncertain. It also found and repaired
+previous/current geometry-stage target reversal; the old geometry/stage report
+now carries a correction notice. Action targets and scores are unchanged.
+
+Earlier pooled result: development-only incremental probes found previous action plus
 transformer features reduced normalized action error to 0.0895, versus 0.1236
 for the best learned previous-action-only control. Audit was not rescored;
 task-success improvement remains unmeasured. Prioritize transition analysis,

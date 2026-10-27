@@ -1,5 +1,11 @@
 # Research roadmap after the negative result
 
+Current next step: [post-takeover history robustness](ACTION_TRANSITION_REPORT.md),
+followed by correctly timed geometry/stage evidence and component gradients.
+The completed subgroup audit found prefix-dominated sampling and a v1 physical
+target timing error; its corrections and narrower conclusions take precedence
+over earlier pooled probe interpretations.
+
 Latest completed increment: [action-history-conditioned information probes](INCREMENTAL_ACTION_REPORT.md).
 Development results support useful visual action information beyond history;
 they do not establish policy gains. Immediate work is transition/source-population

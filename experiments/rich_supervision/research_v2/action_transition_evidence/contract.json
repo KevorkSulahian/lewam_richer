@@ -1,0 +1,17 @@
+{
+  "audit_rows_scored": 0,
+  "cloud_jobs": 0,
+  "model_reconstruction": "Prior run retained errors but not weights; reconstruct only these three and require per-episode score parity",
+  "models": [
+    "transformer0 residual ridge alpha100",
+    "previous residual ridge alpha100",
+    "previous absolute MLP64 seed7 epochs200"
+  ],
+  "policy_updates": 0,
+  "scope": "development only; fixed previously selected probes, no search",
+  "sharp_change": "action-change norm in fit-standardized coordinates above fit 75th percentile",
+  "source_cache_contract_sha256": "99c6d4915ec041afba6419b356432aa342df7bdd09ff7095766999f35830ba29",
+  "source_sha256": "5f2caed3a1707f0802a15345f318c3255077b9ff058dc94bbdd52dc361aeb9ff",
+  "temporal": "prefix < takeover; onset takeover through takeover+10 inclusive; continuation thereafter",
+  "transition": "any native physical-stage change in [t-2,t+2], clamped to saved trace bounds"
+}
