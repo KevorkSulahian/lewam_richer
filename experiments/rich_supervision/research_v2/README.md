@@ -1,0 +1,137 @@
+# Step 2 onward: making extra information useful in LeWAM
+
+**Status: local implementation and preparation; no new paid experiment.**
+The completed RSS manuscript is **Step 1 — negative result**, frozen at
+`1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c`, PDF SHA-256
+`e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504`.
+Its complete submission-candidate manifest is checked by the new audit; none of
+its files are rewritten. The paper remains unsubmitted.
+
+The objective is to establish that extra information improves task success
+against the **same architecture and deployment inputs without that information**,
+and also improves over the frozen reference. A better encoder alone is a different
+finding. Keep the LeWAM joint world/action core. Sensors are allowed, with an
+explicit distinction between real sensor inputs and privileged simulator fields.
+Start on Square; require Tool Hang replication for a broader claim.
+
+[Research steps](ROADMAP.md) · [First diagnostic contract](FIRST_DIAGNOSTIC_RUN.md) ·
+[Evidence ledger](EVIDENCE_LEDGER.md) · [Machine-readable registry](registry.json) ·
+[Local source audit](local_audit_final.json) · [Cost template](first_stage_estimate.json)
+
+## Implemented now
+
+- A versioned registry of 23 variants, ordinary/rich matched-pair generation,
+  architecture identity, source-grouped fit/development/audit partitions and
+  read-only verification of the frozen Step 1 package.
+- An audit of the saved 131 shared-success, 190 all-progress-success and 59
+  progress-only cases. These are measured collection counts, not a new efficacy
+  result. The extra cases have not yet been materialized into a new training set.
+- Cached-feature analysis with fit-only normalization, ridge and trained nonlinear
+  probes, development-only hyperparameter selection, per-episode audit errors,
+  paired intervals, effective rank and variance. Hashes bind data, model,
+  normalization, preprocessing, views, history and feature stage.
+- Optional Torch adapters for ResNet keypoints/channel pooling/spatial grid tokens,
+  frozen/tail/full encoder training, projector normalization, causal sensor fusion,
+  geometry heads and versioned checkpoint loading. Existing native configs supply
+  DINOv3/ViT, width/depth, latent/history/horizon and action/state-head variations.
+- A LeWAM wrapper retains joint action/world/SIGReg objectives, converts spatial
+  cells into explicitly ordered logical views, and exposes representation hooks.
+  Disabled auxiliary loss bypasses auxiliary targets completely.
+- Cost estimation from measured timings and dated prices; unknown costs stay null.
+  Deterministic development shortlisting retains at most two candidates per family.
+  None of these tools submits cloud jobs or treats a shortlist as permission.
+
+## What is still pending
+
+No new real-data information probe, native simulator preflight, model fit, rollout,
+confirmation or task-success result has been produced. CPU tests on synthetic
+inputs are software checks, not scientific evidence. The previous mechanism gate
+remains unmeasured, and its consumed no-retry authorization is not reopened.
+
+Conditional implementations are explicit in `registry.json`: video encoders,
+DINO patch tokens, structured task/residual latents, transformer-attached labels,
+semantic distillation, action residuals, new camera/depth streams, stage-balanced
+sampling, all-190 materialization and new native training/evaluation orchestration.
+These branches follow diagnosis and a selected stage, rather than an automatic
+full grid. DINO/ViT pretrained/native configurations still need their own pinned
+runtime and preprocessing validation. Existing models are not silently converted.
+
+## Local commands
+
+Run from the repository root. Each output path must be new; receipts are never
+replaced. The examples write outside Git to keep repeated local checks separate.
+
+```sh
+.venv/bin/python scripts/rich/research_program.py list
+.venv/bin/python scripts/rich/research_program.py audit --output ../artifacts/research_v2/audit.json
+.venv/bin/python scripts/rich/research_program.py pair keypoints_64 --supervision geometry --output ../artifacts/research_v2/pair.json
+.venv/bin/python scripts/rich/research_program.py estimate --profile experiments/rich_supervision/research_v2/profile_template.json --scope experiments/rich_supervision/research_v2/first_stage_scope.json --output ../artifacts/research_v2/estimate.json
+.venv/bin/python scripts/rich/research_program.py probe --manifest /path/to/feature_manifest.json --output ../artifacts/research_v2/probes.json
+.venv/bin/python scripts/rich/research_program.py shortlist --results /path/to/development_results.json --output ../artifacts/research_v2/shortlist.json
+.venv/bin/python -m pytest tests/rich_supervision/test_research_program.py -q
+# With Torch/torchvision/stable-pretraining available:
+python -m pytest tests/rich_supervision/test_research_models.py -q
+```
+
+`base_model.json` is an explicit construction recipe, not a replacement for the
+historical checkpoint's configuration bytes. Use `example_matched_pair.json` for
+the concrete pair schema; geometry pairs include the same 12D auxiliary head
+in both arms, disabled in the ordinary objective. Schedules remain unexecuted
+and must be profiled/locked.
+
+## Cached-feature interface
+
+An NPZ has `episode_ids`, `case_ids`, `steps`, `targets[N,D]`, boolean `valid[N,D]`
+and one `[N,F]` array per feature stage. Optional `previous_targets[N,D]` supplies
+a causal persistence baseline. String identities use NumPy string arrays, not
+pickled objects. Repeated takeovers remain grouped by their original episode;
+duplicate episode/case/step rows are rejected.
+
+Its JSON manifest declares version `lewam-feature-cache-v2`, `evidence_kind`
+(`real` or `synthetic`), relative `arrays`/`split` paths and their file SHA-256s.
+`features` maps each NPZ feature key to all `CACHE_FIELDS` from
+`lewam/rich_supervision/research_program.py`, plus `cache_key=cache_identity(...)`. Explicit `conditioning` distinguishes
+observations-only features, fixed-noise deployment forwards, privileged diagnostics
+and action-conditioned world diagnostics. Future images/target actions are rejected
+as feature inputs; transformer probes cannot silently use teacher-forced actions.
+The split is the `adaptation_split` in `local_audit_final.json` written as its own JSON.
+No legacy validation/test or fresh confirmation row is permitted. Probes are
+readouts of existing TRAIN representations and disclose source-pretraining exposure.
+Each feature producer must verify causal image/state alignment before caching;
+metadata cannot prove that a mislabeled array was actually produced correctly.
+
+## Model interface and compatibility
+
+`resolve_config(base, variant)` validates and hashes an architecture;
+`ResearchLeWAM(resolved)` builds it without changing native source files.
+`encode_images` accepts normalized `[batch, physical_view, time, channel, H, W]`
+images; `encode_history` additionally accepts a boolean history mask and, when
+configured, aligned normalized `[batch,time,sensor_dim]` sensor history.
+`predict_actions` takes only causal observations and delegates to native inference.
+`loss_terms` requires explicit image/future/action tensors and validity masks;
+world/SIGReg objectives remain active by default. Sensor fields are only fused
+into history, never drawn from future targets. Auxiliary targets are training-only.
+
+Spatial cells have stable row-major positions and become logical views in native
+attention, future targets and masks. The current grid adapter supports ResNet;
+DINO patch-token support is a separate pending implementation. Sensor token
+attention is a per-timestep cross-attention adapter before the joint transformer,
+not new temporal tokens inserted into the native attention layout.
+
+Research checkpoints include the resolved configuration and architecture hash;
+loading incompatible shapes/configuration fails before loading weights. Legacy
+checkpoints keep the native loader. A source-to-research initialization map must
+be explicitly reviewed when preparing a real continuation; no `strict=False`
+partial load is provided.
+
+The proposed proprioception vector is arm joint positions (7), joint velocities
+(7) and gripper positions (2). This dimension is a proposed robot-specific contract,
+not evidence that every stored dataset has those channels. Exact object poses,
+native contact/success and controller phases remain privileged diagnostics.
+
+## Funding boundary
+
+The user selected **costed stages, cap later**. There is no new spend cap, cloud
+launcher or automatic continuation. The first estimate deliberately has an unknown
+total until measured timing, current rates and overhead are supplied. Existing
+unused reservations and consumed diagnostic approvals do not fund this program.

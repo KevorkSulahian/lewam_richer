@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- Research v2 implementation (2026-10-27 user “Implement the plan”): preserve the
+  current RSS paper as Step 1, completed negative result. Read
+  `experiments/rich_supervision/research_v2/README.md` and `ROADMAP.md`.
+  Keep LeWAM core; test richer information against matched ordinary controls;
+  sensors allowed with privileged diagnostics distinguished; Square then Tool Hang.
+  Local contracts/probes/model adapters and checks are implemented; real-data
+  native preflight and all new efficacy experiments remain unexecuted. User chose
+  costed stages, cap later: no new paid scope/cap, no old retry authorization.
+  Do not equate CPU synthetic checks, variant registration or a shortlist with
+  native validation, scientific results or launch permission. Step 1 hashes stay
+  frozen. Conditional extensions and execution gaps are listed in the registry.
+
 - Submission preparation completed locally (2026-10-27 user “do them all”). Read
   `docs/rss2027/SUBMISSION_REVIEW.md` and `SUBMISSION_FIELDS.md`. The RSS Stage 1
   candidate has five content pages plus one reference page; no new experiment.

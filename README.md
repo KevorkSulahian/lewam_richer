@@ -21,6 +21,11 @@
 
 ## Rich-supervision research closeout
 
+The next research program is [Step 2 onward: making extra information useful](experiments/rich_supervision/research_v2/README.md).
+It preserves the paper below as Step 1 and adds matched experiment contracts,
+representation probes and optional model adapters. New experiments have not run;
+paid compute remains on hold pending stage-specific scope and cost caps.
+
 The workspace research extension is closed for reporting as of 2026-10-27.
 The completed Square correction study did not improve over frozen (82% frozen,
 80% ordinary continuation, 75% primary corrections + preservation).

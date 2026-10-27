@@ -1,0 +1,116 @@
+{
+  "status": "prepared_unexecuted",
+  "pairs": [
+    {
+      "version": "lewam-information-v2",
+      "variant_id": "keypoints_64",
+      "seed": 7,
+      "model": {
+        "img_size": 224,
+        "action_raw_dim": 7,
+        "fs": 5,
+        "history_len": 2,
+        "history_stride": 1,
+        "num_views": 1,
+        "num_actions_pred": 10,
+        "num_states_pred": 1,
+        "goal_type": "none",
+        "goal_view_indices": [
+          0
+        ],
+        "encoder_backbone": "resnet18dp",
+        "encoder_size": "tiny",
+        "z_dim": 192,
+        "proj_hidden": 384,
+        "d_model": 192,
+        "n_heads": 4,
+        "depth": 4,
+        "dropout": 0.1,
+        "n_flow_steps": 8,
+        "action_head": "flow",
+        "state_head": "mse",
+        "sigreg_grouped": true,
+        "sigreg_proj_dim": 0
+      },
+      "extension": {
+        "version": "lewam-information-v2",
+        "pooling": "keypoints",
+        "keypoints": 64,
+        "grid_size": 1,
+        "projector_norm": "native",
+        "encoder_trainability": "native",
+        "sensor_dim": 0,
+        "sensor_fusion": "none",
+        "auxiliary_dim": 12
+      },
+      "physical_views": 1,
+      "tokens_per_view": 1,
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "claim_scope": "sensor_available",
+      "architecture_sha256": "d96f8df16f3fa7c2787b0fbb153a83677bf056220ddf56240c5ea798608645a3",
+      "optimization_status": "schedule_must_be_profiled_and_locked",
+      "evaluation_partition": "development",
+      "paid_execution_authorized": false,
+      "arm": "ordinary",
+      "supervision": "none"
+    },
+    {
+      "version": "lewam-information-v2",
+      "variant_id": "keypoints_64",
+      "seed": 7,
+      "model": {
+        "img_size": 224,
+        "action_raw_dim": 7,
+        "fs": 5,
+        "history_len": 2,
+        "history_stride": 1,
+        "num_views": 1,
+        "num_actions_pred": 10,
+        "num_states_pred": 1,
+        "goal_type": "none",
+        "goal_view_indices": [
+          0
+        ],
+        "encoder_backbone": "resnet18dp",
+        "encoder_size": "tiny",
+        "z_dim": 192,
+        "proj_hidden": 384,
+        "d_model": 192,
+        "n_heads": 4,
+        "depth": 4,
+        "dropout": 0.1,
+        "n_flow_steps": 8,
+        "action_head": "flow",
+        "state_head": "mse",
+        "sigreg_grouped": true,
+        "sigreg_proj_dim": 0
+      },
+      "extension": {
+        "version": "lewam-information-v2",
+        "pooling": "keypoints",
+        "keypoints": 64,
+        "grid_size": 1,
+        "projector_norm": "native",
+        "encoder_trainability": "native",
+        "sensor_dim": 0,
+        "sensor_fusion": "none",
+        "auxiliary_dim": 12
+      },
+      "physical_views": 1,
+      "tokens_per_view": 1,
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "claim_scope": "sensor_available",
+      "architecture_sha256": "d96f8df16f3fa7c2787b0fbb153a83677bf056220ddf56240c5ea798608645a3",
+      "optimization_status": "schedule_must_be_profiled_and_locked",
+      "evaluation_partition": "development",
+      "paid_execution_authorized": false,
+      "arm": "rich",
+      "supervision": "geometry"
+    }
+  ],
+  "paid_execution_authorized": false
+}

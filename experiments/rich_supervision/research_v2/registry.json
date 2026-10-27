@@ -1,0 +1,460 @@
+{
+  "version": "lewam-information-v2",
+  "step_1": {
+    "status": "completed_negative_result",
+    "freeze": "experiments/rich_supervision/evidence/submission-20261027/candidate.json"
+  },
+  "paid_execution_authorized": false,
+  "stages": [
+    {
+      "step": 2,
+      "title": "Foundation and preflight",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 3,
+      "title": "Information bottleneck diagnostics",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 4,
+      "title": "Data and target quality",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 5,
+      "title": "Visual encoders and spatial representations",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 6,
+      "title": "Embedding and world objectives",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 7,
+      "title": "Capacity, sensors and fusion",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 8,
+      "title": "Combination and ablation",
+      "status": "prepared_not_executed"
+    },
+    {
+      "step": 9,
+      "title": "Fresh Square confirmation and Tool Hang replication",
+      "status": "prepared_not_executed"
+    }
+  ],
+  "variants": [
+    {
+      "id": "reference",
+      "family": "control",
+      "hypothesis": "Matched native LeWAM reference",
+      "model": {},
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "keypoints_64",
+      "family": "encoder",
+      "hypothesis": "Does less aggressive keypoint compression retain useful information?",
+      "model": {},
+      "extension": {
+        "pooling": "keypoints",
+        "keypoints": 64
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "average_features",
+      "family": "encoder",
+      "hypothesis": "Does retaining pooled channel information help?",
+      "model": {},
+      "extension": {
+        "pooling": "average"
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "grid_4",
+      "family": "spatial",
+      "hypothesis": "Does retaining four spatial tokens help?",
+      "model": {},
+      "extension": {
+        "pooling": "grid",
+        "grid_size": 2
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "grid_16",
+      "family": "spatial",
+      "hypothesis": "Does retaining sixteen spatial tokens help?",
+      "model": {},
+      "extension": {
+        "pooling": "grid",
+        "grid_size": 4
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "dinov3_small",
+      "family": "pretraining",
+      "hypothesis": "Do pretrained image features improve supervision utility?",
+      "model": {
+        "encoder_backbone": "dinov3",
+        "encoder_size": "small"
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "dinov3_base",
+      "family": "encoder_scale",
+      "hypothesis": "Does the larger pretrained encoder help?",
+      "model": {
+        "encoder_backbone": "dinov3",
+        "encoder_size": "base"
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "dinov3_tail",
+      "family": "encoder_adaptation",
+      "hypothesis": "Does adapting the last pretrained block help?",
+      "model": {
+        "encoder_backbone": "dinov3",
+        "encoder_size": "small"
+      },
+      "extension": {
+        "encoder_trainability": "last_block"
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "vit_tiny",
+      "family": "encoder",
+      "hypothesis": "Does a from-scratch transformer encoder help?",
+      "model": {
+        "encoder_backbone": "vit",
+        "encoder_size": "tiny"
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "latent_384",
+      "family": "latent",
+      "hypothesis": "Does latent width help with transformer width fixed?",
+      "model": {
+        "z_dim": 384
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "projector_layernorm",
+      "family": "latent",
+      "hypothesis": "Does projector normalization change supervision utility?",
+      "model": {},
+      "extension": {
+        "projector_norm": "layernorm"
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "encoder_frozen",
+      "family": "encoder_adaptation",
+      "hypothesis": "Does preserving the visual backbone help?",
+      "model": {},
+      "extension": {
+        "encoder_trainability": "frozen"
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "encoder_tail",
+      "family": "encoder_adaptation",
+      "hypothesis": "Does visual-tail adaptation differ from full adaptation?",
+      "model": {},
+      "extension": {
+        "encoder_trainability": "last_block"
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "width_384",
+      "family": "capacity",
+      "hypothesis": "Does transformer width help?",
+      "model": {
+        "d_model": 384,
+        "n_heads": 8
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "depth_8",
+      "family": "capacity",
+      "hypothesis": "Does transformer depth help?",
+      "model": {
+        "depth": 8
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "history_4",
+      "family": "history",
+      "hypothesis": "Does longer causal context expose corrective state?",
+      "model": {
+        "history_len": 4
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "history_8",
+      "family": "history",
+      "hypothesis": "Does eight-frame causal context help?",
+      "model": {
+        "history_len": 8
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "future_2",
+      "family": "world",
+      "hypothesis": "Does two-step future prediction help?",
+      "model": {
+        "num_states_pred": 2
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "state_flow",
+      "family": "world",
+      "hypothesis": "Does a flow state head help?",
+      "model": {
+        "state_head": "flow"
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "action_mse",
+      "family": "action",
+      "hypothesis": "Does deterministic action regression expose an action-decoding issue?",
+      "model": {
+        "action_head": "mse"
+      },
+      "extension": {},
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "proprio_concat",
+      "family": "fusion",
+      "hypothesis": "Does robot proprioception improve the same-supervision comparison?",
+      "model": {},
+      "extension": {
+        "sensor_dim": 16,
+        "sensor_fusion": "concat"
+      },
+      "deployment_inputs": [
+        "rgb",
+        "proprioception"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "proprio_tokens",
+      "family": "fusion",
+      "hypothesis": "Does dedicated sensor-token fusion help?",
+      "model": {},
+      "extension": {
+        "sensor_dim": 16,
+        "sensor_fusion": "token_attention"
+      },
+      "deployment_inputs": [
+        "rgb",
+        "proprioception"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    },
+    {
+      "id": "geometry_auxiliary",
+      "family": "supervision",
+      "hypothesis": "Does aligned 12D geometry supervision help?",
+      "model": {},
+      "extension": {
+        "auxiliary_dim": 12
+      },
+      "deployment_inputs": [
+        "rgb"
+      ],
+      "software": "optional_adapter_available",
+      "native_preflight": "unmeasured",
+      "experiment_status": "not_run"
+    }
+  ],
+  "deferred_implementations": [
+    "video encoder integration",
+    "native DINO patch-token extraction",
+    "structured task/residual latent factorization",
+    "transformer-attached auxiliary heads",
+    "validated semantic teacher/student pipeline",
+    "residual action adaptation branch",
+    "additional cameras/depth acquisition and sensor alignment",
+    "stage-balanced corrective dataset sampling",
+    "all-190 corrective dataset materialization",
+    "full native training/evaluation orchestration for new variants"
+  ],
+  "screening": {
+    "training_seeds": [
+      7
+    ],
+    "development_initializations": 30,
+    "noise_repetitions": 2,
+    "minimum_gain": 0.05,
+    "maximum_per_family": 2,
+    "second_seed": 0
+  },
+  "confirmation": {
+    "independent_training_seeds": [
+      0,
+      1,
+      7
+    ],
+    "fresh_initializations_required": true,
+    "sample_size": "prospective_power_calculation_before_lock",
+    "positive_every_training_seed": true,
+    "minimum_gain_vs_matched_control": 0.05,
+    "paired_interval_lower_bound_above_zero": true,
+    "also_compare_frozen_reference": true
+  },
+  "sensor_contract": {
+    "proprioception": [
+      "arm_qpos[7]",
+      "arm_qvel[7]",
+      "gripper_qpos[2]"
+    ],
+    "dimension": 16,
+    "availability": "requires_native_alignment_validation",
+    "simulator_object_poses": "diagnostic_only"
+  },
+  "cost_policy": {
+    "cap_usd": null,
+    "automatic_retry": false,
+    "automatic_next_stage": false,
+    "maximum_candidates_per_family": 2
+  }
+}

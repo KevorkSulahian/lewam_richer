@@ -1,0 +1,27 @@
+{
+  "img_size": 224,
+  "action_raw_dim": 7,
+  "fs": 5,
+  "history_len": 2,
+  "history_stride": 1,
+  "num_views": 1,
+  "num_actions_pred": 10,
+  "num_states_pred": 1,
+  "goal_type": "none",
+  "goal_view_indices": [
+    0
+  ],
+  "encoder_backbone": "resnet18dp",
+  "encoder_size": "tiny",
+  "z_dim": 192,
+  "proj_hidden": 384,
+  "d_model": 192,
+  "n_heads": 4,
+  "depth": 4,
+  "dropout": 0.1,
+  "n_flow_steps": 8,
+  "action_head": "flow",
+  "state_head": "mse",
+  "sigreg_grouped": true,
+  "sigreg_proj_dim": 0
+}

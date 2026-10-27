@@ -1,5 +1,10 @@
 # Rich-supervision experiment workspace
 
+**Research v2:** [implementation, roadmap and evidence ledger](research_v2/README.md).
+Step 1 is the frozen negative-result paper. The next program studies perception,
+embedding, information quality, capacity and sensor fusion within LeWAM. Local
+software is prepared; new scientific measurements and paid execution are pending.
+
 **Current handoff, 2026-10-27:** [final research closeout](RESEARCH_CLOSEOUT.md).
 The completed RSS study did not improve over frozen (82% frozen, 80% ordinary,
 75% primary correction method). The [revised manuscript](../../docs/rss2027/paper.pdf)

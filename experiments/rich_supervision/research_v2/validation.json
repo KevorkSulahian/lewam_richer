@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-10-27T14:54:27.750551+00:00",
+  "frozen_step_1": {
+    "candidate_commit": "1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c",
+    "files": 18,
+    "pdf_sha256": "e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504",
+    "status": "verified_frozen_negative_result"
+  },
+  "isolated_cpu_suite": {
+    "command": "/tmp/lewam-research-tests/bin/python -m pytest tests/rich_supervision/test_research_program.py tests/rich_supervision/test_research_models.py -q",
+    "passed": 21,
+    "scope": "12 contract/probe tests plus 9 real-Torch/native-model tests on synthetic tensors; 12 overlap with lightweight suite",
+    "skipped": 0
+  },
+  "lightweight_suite": {
+    "command": ".venv/bin/python -m pytest tests/rich_supervision -q",
+    "passed": 234,
+    "skipped": 9
+  },
+  "native_gpu_simulator_preflight": "not_executed",
+  "new_policy_fits": 0,
+  "new_real_data_model_inference": 0,
+  "new_simulator_actions": 0,
+  "paid_cloud_jobs_launched": 0,
+  "scientific_results": "No new efficacy or mechanism measurements",
+  "source_hashes": {
+    "experiments/rich_supervision/research_v2/EVIDENCE_LEDGER.md": "d3ceea2e6b7a93e58946e4c026eeaa75859e0cdc7e6439800c906655f660472b",
+    "experiments/rich_supervision/research_v2/FIRST_DIAGNOSTIC_RUN.md": "93c1fd0cb4e2bd7a27b22ca672f8504243204da6a7459eed693d7b7f9d8fa543",
+    "experiments/rich_supervision/research_v2/README.md": "76952491f159def371c7482cdf3ae26dd241e86811bb025dbd6b32eeadf11b8d",
+    "experiments/rich_supervision/research_v2/ROADMAP.md": "2f5737fa3e3cd76d1ef47a49b8eb2a1c98b3c21382a720fc5d1e8d44e2b1df24",
+    "experiments/rich_supervision/research_v2/VALIDATION.md": "dc54715c86cc01d93d2a0ede015eb44bb22a49ea6cb6b1b743c8e472a55155ff",
+    "experiments/rich_supervision/research_v2/base_model.json": "720f0848efbd189a0a13ec9f074ffd7e3c734526d1ff88cc1d305d9cde9408ca",
+    "experiments/rich_supervision/research_v2/example_matched_pair.json": "d92b528bd8d6ed074d45dd35970b77ceaf1d2d8348c8953f9b3cce0ac9ec793e",
+    "experiments/rich_supervision/research_v2/first_stage_estimate.json": "081d657e319f6bc9f424a7cbc58c9e3894c10185d16ba7a429178672fcac02d2",
+    "experiments/rich_supervision/research_v2/first_stage_scope.json": "ad24576c6a3f15a144d6910a8aef674be9da6023beaa6f0646a6c97276bc2591",
+    "experiments/rich_supervision/research_v2/local_audit.json": "b14a6c2f2f2176179b7eff1e590308ace6ada6c8f3838003a448c4a35b7eb2cd",
+    "experiments/rich_supervision/research_v2/local_audit_final.json": "21556263026bb1cee4d67719130f87eda64f6354e8196dd26e765a10864e1b33",
+    "experiments/rich_supervision/research_v2/profile_template.json": "43c1dc229bb904de48a737c32a7b823037a758183fb808cbed091dcab79cc02d",
+    "experiments/rich_supervision/research_v2/registry.json": "5a4e883fc1e056a46600f48c5fe6c08c6d3c7d8139a22976cd1e208d862e61ac",
+    "experiments/rich_supervision/research_v2/requirements-cpu-tests.lock": "200ee507c90a0c8d904f3fe0bb8446880ef1b256fb80acec03dc8c54dbc26a93",
+    "lewam/rich_supervision/research_models.py": "bd6a98b1fe766ec68e2348a3e4fc79c81d17f76d44d4be1b11f539a348d3f3a9",
+    "lewam/rich_supervision/research_probes.py": "0f16bb379583dcd5618c0e3a0edb11305ff6d6dcb073452eff1f05701e4c6ff0",
+    "lewam/rich_supervision/research_program.py": "1052ceeca1e419fdf404f50db1a9ea78ee1f20a6754b710dc404c98b35816d2e",
+    "scripts/rich/research_program.py": "fe5d72539fb99133e11aed8e4f1d6756277c7dc23d81363a231f524b26677abc",
+    "tests/rich_supervision/test_research_models.py": "9d27dbf4798262bdffcf1d52c1a2f0d8092801b9ef1a0fa9648f67161e958e26",
+    "tests/rich_supervision/test_research_program.py": "b53a5a97e624122fe56969b622201351bce56538ac107a75aae9154651fb5dba"
+  },
+  "status": "passed_local_implementation_checks"
+}
