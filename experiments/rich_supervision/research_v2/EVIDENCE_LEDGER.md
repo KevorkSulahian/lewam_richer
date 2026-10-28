@@ -1,5 +1,13 @@
 # Evidence ledger: tested, restricted and unmeasured
 
+2026-10-28: [local component gradients](COMPONENT_GRADIENT_REPORT.md) measured on
+12 fixed fit episodes. Corrective/ordinary action norm ratios are 7.6–10.8x, with
+weakly positive median cosines. This new scope does not reopen the old incomplete
+mechanism audit or establish causal interference. Current-state geometry/stage
+evidence is now separately corrected and measured; see
+[corrected labels](CORRECTED_LABEL_EVIDENCE_REPORT.md). All policy-efficacy claims
+remain unmeasured for these new candidates.
+
 Latest v2 correction: [the transition/source audit](ACTION_TRANSITION_REPORT.md)
 qualifies the pooled action gains (277/444 development rows precede takeover).
 Actual corrective gains over matched ridge/persistence remain uncertain. It also

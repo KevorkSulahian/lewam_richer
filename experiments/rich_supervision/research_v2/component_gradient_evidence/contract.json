@@ -1,0 +1,529 @@
+{
+  "batch_size": 4,
+  "cloud_jobs": 0,
+  "components": [
+    "action",
+    "world",
+    "regularization",
+    "geometry"
+  ],
+  "counts": {
+    "corrective_windows": 24,
+    "flow_repeats": 2,
+    "ordinary_windows": 24,
+    "paired_batches": 6,
+    "source_episodes": 12
+  },
+  "created_at": "2026-10-28T09:13:42.149579+00:00",
+  "flow_seeds": [
+    20261028,
+    20261029
+  ],
+  "geometry_head": "Frozen ridge alpha100 on all 2220 corrected fit latent/geometry rows; standardized MSE, unit weight diagnostic only",
+  "input_hashes": {
+    "/home/hero/lewam_richer/artifacts/research_v2/corrected_label_evidence_v2/labels.npz": "b7a7be4547bab59d32ba6e1a036a88f76de0462ae60579050feabbbfc0d25afb",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_contract_v1.json": "99c6d4915ec041afba6419b356432aa342df7bdd09ff7095766999f35830ba29",
+    "/home/hero/lewam_richer/artifacts/research_v2/information_cache_output_v1/geometry.npz": "6b25b2cf44c80232e19e7e30ec68825f2cef4b3246fa34015e2c86a503503217"
+  },
+  "maximum_seconds": 900,
+  "model_mode": "eval, deterministic CUDA, frozen running buffers, no random crops; not dropout/train-mode replay",
+  "native_weights": {
+    "action": 1.0,
+    "regularization": 0.04,
+    "world": 1.0
+  },
+  "no_audit_or_development_batches": true,
+  "pairs": [
+    {
+      "corrective": {
+        "case_id": "demo_70_t120_s7007002",
+        "episode_id": "demo_70",
+        "length": 272,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 121,
+        "takeover_step": 120
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_70",
+        "episode_id": "demo_70",
+        "length": 172,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 45
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_70_t120_s7007002",
+        "episode_id": "demo_70",
+        "length": 272,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 266,
+        "takeover_step": 120
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_70",
+        "episode_id": "demo_70",
+        "length": 172,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 121
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_194_t80_s7007001",
+        "episode_id": "demo_194",
+        "length": 114,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 88,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_194",
+        "episode_id": "demo_194",
+        "length": 125,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 32
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_194_t80_s7007001",
+        "episode_id": "demo_194",
+        "length": 114,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 108,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_194",
+        "episode_id": "demo_194",
+        "length": 125,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 87
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_96_t80_s7007001",
+        "episode_id": "demo_96",
+        "length": 308,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 82,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_96",
+        "episode_id": "demo_96",
+        "length": 145,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 38
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_96_t80_s7007001",
+        "episode_id": "demo_96",
+        "length": 308,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 302,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_96",
+        "episode_id": "demo_96",
+        "length": 145,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 101
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_68_t80_s7007001",
+        "episode_id": "demo_68",
+        "length": 242,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 86,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_68",
+        "episode_id": "demo_68",
+        "length": 158,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 41
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_68_t80_s7007001",
+        "episode_id": "demo_68",
+        "length": 242,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 236,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_68",
+        "episode_id": "demo_68",
+        "length": 158,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 111
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_108_t80_s7007001",
+        "episode_id": "demo_108",
+        "length": 130,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 90,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_108",
+        "episode_id": "demo_108",
+        "length": 145,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 38
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_108_t80_s7007001",
+        "episode_id": "demo_108",
+        "length": 130,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 124,
+        "takeover_step": 80
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_108",
+        "episode_id": "demo_108",
+        "length": 145,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 101
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_23_t120_s7007002",
+        "episode_id": "demo_23",
+        "length": 179,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 126,
+        "takeover_step": 120
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_23",
+        "episode_id": "demo_23",
+        "length": 176,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 46
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_23_t120_s7007002",
+        "episode_id": "demo_23",
+        "length": 179,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 173,
+        "takeover_step": 120
+      },
+      "joint_success": true,
+      "ordinary": {
+        "case_id": "demo_23",
+        "episode_id": "demo_23",
+        "length": 176,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 124
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_51_t120_s7007002",
+        "episode_id": "demo_51",
+        "length": 147,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 128,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_51",
+        "episode_id": "demo_51",
+        "length": 127,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 33
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_51_t120_s7007002",
+        "episode_id": "demo_51",
+        "length": 147,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 141,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_51",
+        "episode_id": "demo_51",
+        "length": 127,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 88
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_10_t120_s7007002",
+        "episode_id": "demo_10",
+        "length": 149,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 130,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_10",
+        "episode_id": "demo_10",
+        "length": 134,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 35
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_10_t120_s7007002",
+        "episode_id": "demo_10",
+        "length": 149,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 143,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_10",
+        "episode_id": "demo_10",
+        "length": 134,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 93
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_40_t120_s7007002",
+        "episode_id": "demo_40",
+        "length": 148,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 129,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_40",
+        "episode_id": "demo_40",
+        "length": 140,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 37
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_40_t120_s7007002",
+        "episode_id": "demo_40",
+        "length": 148,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 142,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_40",
+        "episode_id": "demo_40",
+        "length": 140,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 97
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_128_t80_s7007001",
+        "episode_id": "demo_128",
+        "length": 109,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 84,
+        "takeover_step": 80
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_128",
+        "episode_id": "demo_128",
+        "length": 143,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 37
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_128_t80_s7007001",
+        "episode_id": "demo_128",
+        "length": 109,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 103,
+        "takeover_step": 80
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_128",
+        "episode_id": "demo_128",
+        "length": 143,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 100
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_167_t120_s7007002",
+        "episode_id": "demo_167",
+        "length": 172,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 121,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_167",
+        "episode_id": "demo_167",
+        "length": 194,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 51
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_167_t120_s7007002",
+        "episode_id": "demo_167",
+        "length": 172,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 166,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_167",
+        "episode_id": "demo_167",
+        "length": 194,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 137
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_149_t120_s7007002",
+        "episode_id": "demo_149",
+        "length": 150,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 131,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_149",
+        "episode_id": "demo_149",
+        "length": 134,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 35
+      }
+    },
+    {
+      "corrective": {
+        "case_id": "demo_149_t120_s7007002",
+        "episode_id": "demo_149",
+        "length": 150,
+        "partition": "fit",
+        "source": "corrective",
+        "step": 144,
+        "takeover_step": 120
+      },
+      "joint_success": false,
+      "ordinary": {
+        "case_id": "demo_149",
+        "episode_id": "demo_149",
+        "length": 134,
+        "partition": "fit",
+        "source": "ordinary",
+        "step": 93
+      }
+    }
+  ],
+  "policy_updates": 0,
+  "run_id": "component_gradients_v1",
+  "simulator_actions": 0,
+  "source_hashes": {
+    "lewam/models/encoders.py": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f",
+    "lewam/models/lewam.py": "eab57177f3af581615494d8485cb13dd86e55cbea471d31195126009fb1fdd86",
+    "lewam/rich_supervision/component_gradients.py": "0236f4aa8381cc133b7d2111d49f0c2fd33d9a09227c5b56f277135a0b1ba596",
+    "lewam/rich_supervision/research_models.py": "bd6a98b1fe766ec68e2348a3e4fc79c81d17f76d44d4be1b11f539a348d3f3a9",
+    "lewam/rich_supervision/research_probes.py": "770fa53c821211f68ef76cb384f937dc65c4aa3e4bc38e9795ae47ec018eb091",
+    "scripts/rich/measure_component_gradients.py": "314078a974ae6d27234d697d597e03549310d9e56a898f507a6eb14618ab61c9"
+  }
+}

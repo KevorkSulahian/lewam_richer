@@ -1,5 +1,11 @@
 # Step 2 onward: making extra information useful in LeWAM
 
+Latest: [fixed-TRAIN component gradients](COMPONENT_GRADIENT_REPORT.md) are complete;
+prior robustness/corrected-label evidence was independently revalidated. Corrective
+gradients are larger but not broadly opposed to ordinary gradients in the small
+selected sample. Next: [prepare a matched pilot](next_steps/03_MATCHED_PILOT_PREPARATION.md),
+including causal action-history wiring and native tests before any policy fit.
+
 Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
 **Status: both local diagnostic plans complete; policy efficacy still unmeasured. No paid experiment.**

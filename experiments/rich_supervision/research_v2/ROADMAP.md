@@ -1,5 +1,11 @@
 # Research roadmap after the negative result
 
+Current milestone: [component-gradient measurement](COMPONENT_GRADIENT_REPORT.md)
+complete, with source weights unchanged. History robustness and corrected-label
+evidence are complete and revalidated. The next item is
+[matched policy-pilot preparation](next_steps/03_MATCHED_PILOT_PREPARATION.md);
+earlier "next" paragraphs below are historical ordering, not queued reruns.
+
 Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
 Current next step: fixed-TRAIN component-wise ordinary/corrective/dynamics/

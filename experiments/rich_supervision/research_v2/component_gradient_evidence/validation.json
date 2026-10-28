@@ -1,0 +1,41 @@
+{
+  "audited_data_used": false,
+  "checkpoint_unchanged": true,
+  "cloud_jobs": 0,
+  "created_at": "2026-10-28T09:21:47.264793+00:00",
+  "files": {
+    "completion.json": "1d03c5a739394ad31ff48d0e82487896aae56935bf1c624cd8ce1f225eb5efb9",
+    "component_gradient_alignment.png": "2f1cd6f93df8e20134f499d955184fe70d1ab8e622373490a2fcc190161f0d76",
+    "component_gradient_norms.png": "af4249e7a49275d58d69052761dfed40428a89d16d1192c4ad7fa36f26f9c563",
+    "contract.json": "086dd6fbcc236ea0636b34c0a91820c09871df4916f725344899d5b630056ba2",
+    "data_checks.json": "e099964806ba9f2e8c0cca1915f6880abb9d7e5a1712274956e26bdaa18a8c8e",
+    "geometry_readout.json": "18aba8235c99872fa67ef156c92e443bff252496f808ac8376483fa80252c48d",
+    "native_tests.txt": "0c9ccb22065d567efaeca25952fb107d18e0318cc3903260f8bfa20b821cc953",
+    "prerequisite_validation.json": "552e197f7159dae8fe6eb4b040444ad0e7c67ba102c634a2d634d11d705bc691",
+    "results.json": "44489a15003295c1e047a6757cf7ab6c76c0aff4d3e49e4730b79e24e44e0d2f",
+    "summary.json": "1c0c9d7232f4b1d00c33c1bed1e885972323589bedc50be0381b28ba6929d8a0",
+    "tests.txt": "b8b35adb7ea76fabf74ba4b219d5d3399a2989af0fa200b8c3ea41bcfa9d18e5"
+  },
+  "frozen_paper": {
+    "candidate_commit": "1d55a0e5d7d1829f0139d3e08802cf2e2613bc3c",
+    "files": 18,
+    "pdf_sha256": "e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504",
+    "status": "verified_frozen_negative_result"
+  },
+  "gradient_group_comparisons_verified": 840,
+  "large_artifact": {
+    "path": "/home/hero/lewam_richer/artifacts/research_v2/component_gradients_v1/geometry_readout.npz",
+    "sha256": "33ae3b5a33f8e5b10bb9cb94ba072ba6b9e71b681bdd97a25bbfb9be55d9fb30"
+  },
+  "matched_rng_verified": true,
+  "policy_updates": 0,
+  "simulator_actions": 0,
+  "source_and_input_hashes_verified": true,
+  "status": "passed",
+  "tests": {
+    "native_targeted_passed": 4,
+    "passed": 261,
+    "skipped": 10
+  },
+  "visuals": "Both PNGs visually inspected; signed cosine scale and zero-based norm ratios, missing gradient paths labeled"
+}

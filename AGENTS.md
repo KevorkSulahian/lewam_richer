@@ -1,5 +1,22 @@
 # Project collaboration preferences
 
+- Fixed-TRAIN component gradients COMPLETE (2026-10-28 user "validate and then
+  resume"): read `experiments/rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md`.
+  Prior492d127 robustness/label evidence, hashes, native timing receipts, clean
+  parity and paper independently revalidated. New local run:12 fit episodes,
+  24 ordinary +24 strictly post-takeover corrective windows,6 paired batches,
+  2 matched flow seeds. Corrective action norms7.6–10.8x ordinary across groups;
+  median cosines weakly positive, no broad systematic opposition established.
+  Frozen fit-only geometry ridge is a diagnostic head, not historical RSS head.
+  Source weights/buffers unchanged; no optimizer updates, simulator actions,
+  rollouts, development/audit gradients or cloud jobs. Runtime92.4s;261 tests
+  passed/10 skipped plus4 native targeted checks. Restored pinned native runtime
+  now lives at `../artifacts/research_v2/native_runtime/` (old /tmp env vanished).
+  Next prepare/test causal executed-action history and a matched pilot contract;
+  see `research_v2/next_steps/03_MATCHED_PILOT_PREPARATION.md`. No pilot launched
+  or paid scope approved; Step1 freeze and paid hold remain. Do not repeat this
+  completed gradient run as pending work or reopen consumed old mechanism scopes.
+
 - Research-v2 history robustness and corrected labels COMPLETE (2026-10-28 user
   "do this two plans"): read `research_v2/ACTION_HISTORY_ROBUSTNESS_REPORT.md`
   and `CORRECTED_LABEL_EVIDENCE_REPORT.md`. On167 post-takeover development rows,
