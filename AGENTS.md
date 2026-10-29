@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Current status (2026-10-30): local history pilot COMPLETE, negative. Four fits
+  and all 240 development rollouts finished; no paid jobs. Frozen43/48; original
+  ordinary34/48, rich16/48; history ordinary35/48, rich11/48. Neither rich arm
+  passed the development screen. Independent saved-artifact and frozen-paper
+  audits passed. Read experiments/rich_supervision/research_v2/
+  HISTORY_PILOT_RESULTS_REPORT.md and next_steps/04_POST_PILOT_DIAGNOSIS.md.
+  No experiment is queued: next is saved-artifact diagnosis only. Never rerun
+  completed fits/evaluations. Earlier preparation/execution notes below are
+  historical and superseded by this completion. Step1 freeze and paid hold remain.
+
 - Local history pilot EXECUTION AUTHORIZED (2026-10-29 latest user "do it"):
   exact HISTORY_PILOT_CONTRACT.json, four fixed10-pass fits then five48-case
   development evaluations, local GPU only,2h per call plus600s startup/shutdown

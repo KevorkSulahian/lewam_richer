@@ -1,0 +1,109 @@
+{
+  "completed": [
+    {
+      "arm": "original_ordinary",
+      "seconds": 1543.4736008644104,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "89ad4fc6e40a804e9a01f406e0d2705c6d6284d1267806fcebc1f5f46a0afd80",
+        "counts": {
+          "corrective": 0,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "original_rich",
+      "seconds": 3101.178504228592,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "415c02432b9b6853289b1d47a450198f8378fc6ba63b98c7b248b3392c34eed2",
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "history_ordinary",
+      "seconds": 1526.8330707550049,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "b71d15996b32a78890ba40f77e0239de15b3f8547aa7b43bded67d1091d5ca39",
+        "counts": {
+          "corrective": 0,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "history_rich",
+      "seconds": 2426.1669199466705,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "ae44600017b6268586179c392403539915c042601b1d8f49c7438c86fc9878b5",
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "frozen",
+      "seconds": 723.8801398277283,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 43,
+        "summary_sha256": "38c1db32f775e26274d2db7d56680f80ea505af5a92ed0582b8f9de435b20984"
+      }
+    },
+    {
+      "arm": "original_ordinary",
+      "seconds": 999.5775058269501,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 34,
+        "summary_sha256": "d28ab3689948aadcf39f66bc1c5ea9f704e50ec6918d71fda5473ae852ad0cfc"
+      }
+    },
+    {
+      "arm": "original_rich",
+      "seconds": 1410.496550321579,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 16,
+        "summary_sha256": "90c2fd94047d452a0df3a3c0d52a55997c5beb0a42c4a5f74a6448ce57632e47"
+      }
+    },
+    {
+      "arm": "history_ordinary",
+      "seconds": 962.9643926620483,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 35,
+        "summary_sha256": "1101ad9cc916639f8ef46e98c4a4a380dfbe5b41a7fd208fefbe2552ba18c339"
+      }
+    },
+    {
+      "arm": "history_rich",
+      "seconds": 1509.6656539440155,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 11,
+        "summary_sha256": "dcbc8e7f3ad2a67b8ebc5e4f9f282235e101e74e53738f6dba20a2b083af2897"
+      }
+    }
+  ],
+  "contract_sha256": "e8e12ab24574bf64bc88ba0877cd265f2c25a17a5ff69ebbca0ba47befa7d48f",
+  "paid_jobs": 0,
+  "status": "complete"
+}

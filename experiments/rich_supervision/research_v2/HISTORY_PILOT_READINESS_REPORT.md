@@ -1,5 +1,7 @@
 # Matched action-history pilot: preparation complete
 
+**Execution completed on 30 October 2026:** see the [negative pilot results](HISTORY_PILOT_RESULTS_REPORT.md). The preparation account below is historical; do not repeat completed work.
+
 29 October 2026. The local training/evaluation entrypoints, complete-pass schedule,
 recovery checks, fit-only image cache and bounded simulator engineering check are
 implemented. **No research policy fit or scored evaluation has run.** The frozen

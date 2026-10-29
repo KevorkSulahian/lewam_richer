@@ -1,0 +1,148 @@
+{
+  "architecture_supervision_interaction": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261029,
+    "difference": -0.125,
+    "episodes": 24,
+    "improved_episodes": 6,
+    "interval": [
+      -0.3125,
+      0.0625
+    ],
+    "worsened_episodes": 10
+  },
+  "arms": {
+    "frozen": {
+      "cases": 48,
+      "noise_successes": {
+        "20261101": 21,
+        "20261102": 22
+      },
+      "rate": 0.8958333333333334,
+      "successes": 43
+    },
+    "history_ordinary": {
+      "cases": 48,
+      "noise_successes": {
+        "20261101": 15,
+        "20261102": 20
+      },
+      "rate": 0.7291666666666666,
+      "successes": 35
+    },
+    "history_rich": {
+      "cases": 48,
+      "noise_successes": {
+        "20261101": 4,
+        "20261102": 7
+      },
+      "rate": 0.22916666666666666,
+      "successes": 11
+    },
+    "original_ordinary": {
+      "cases": 48,
+      "noise_successes": {
+        "20261101": 15,
+        "20261102": 19
+      },
+      "rate": 0.7083333333333334,
+      "successes": 34
+    },
+    "original_rich": {
+      "cases": 48,
+      "noise_successes": {
+        "20261101": 8,
+        "20261102": 8
+      },
+      "rate": 0.3333333333333333,
+      "successes": 16
+    }
+  },
+  "contract_sha256": "e8e12ab24574bf64bc88ba0877cd265f2c25a17a5ff69ebbca0ba47befa7d48f",
+  "contrasts": {
+    "history_ordinary_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.16666666666666666,
+      "episodes": 24,
+      "improved_episodes": 3,
+      "interval": [
+        -0.3541666666666667,
+        0.020833333333333332
+      ],
+      "worsened_episodes": 9
+    },
+    "history_rich_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.6666666666666666,
+      "episodes": 24,
+      "improved_episodes": 0,
+      "interval": [
+        -0.7916666666666666,
+        -0.5208333333333334
+      ],
+      "worsened_episodes": 21
+    },
+    "history_rich_minus_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.5,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.6458333333333334,
+        -0.3333333333333333
+      ],
+      "worsened_episodes": 18
+    },
+    "original_ordinary_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.1875,
+      "episodes": 24,
+      "improved_episodes": 3,
+      "interval": [
+        -0.375,
+        0.020833333333333332
+      ],
+      "worsened_episodes": 9
+    },
+    "original_rich_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.5625,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.7291666666666666,
+        -0.375
+      ],
+      "worsened_episodes": 18
+    },
+    "original_rich_minus_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.375,
+      "episodes": 24,
+      "improved_episodes": 0,
+      "interval": [
+        -0.5416666666666666,
+        -0.20833333333333334
+      ],
+      "worsened_episodes": 12
+    }
+  },
+  "limitations": [
+    "One adaptation seed; no independent pretraining replicas",
+    "24 reused development episodes with source-pretraining exposure; not fresh confirmation",
+    "Paired descriptive bootstrap intervals are conditional, unadjusted for multiple comparisons"
+  ],
+  "sources": {
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/frozen/summary.json": "38c1db32f775e26274d2db7d56680f80ea505af5a92ed0582b8f9de435b20984",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/history_ordinary/summary.json": "1101ad9cc916639f8ef46e98c4a4a380dfbe5b41a7fd208fefbe2552ba18c339",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/history_rich/summary.json": "dcbc8e7f3ad2a67b8ebc5e4f9f282235e101e74e53738f6dba20a2b083af2897",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/original_ordinary/summary.json": "d28ab3689948aadcf39f66bc1c5ea9f704e50ec6918d71fda5473ae852ad0cfc",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/original_rich/summary.json": "90c2fd94047d452a0df3a3c0d52a55997c5beb0a42c4a5f74a6448ce57632e47"
+  }
+}
