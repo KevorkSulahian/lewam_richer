@@ -1,15 +1,14 @@
 # Research roadmap after the negative result
 
-Current milestone: [matched local pilot completed, negative](HISTORY_PILOT_RESULTS_REPORT.md).
-All four fits and 240 development rollouts completed. Frozen: 43/48; original
-ordinary/rich: 34/48 and 16/48; history ordinary/rich: 35/48 and 11/48.
-Neither richer-data arm passed the development screen. Independent saved-artifact
-verification passed. No paid jobs ran; do not relaunch completed arms.
+Current milestone: [saved-artifact diagnosis complete](HISTORY_PILOT_DIAGNOSIS_REPORT.md).
+The history pilot remains negative. Projector running-variance drift was 27–30%
+for ordinary arms versus 58–73% for rich arms; learned weights also changed.
+These are mechanism candidates, not causal findings. No new rollouts or fits ran.
 
-Next: [saved-artifact diagnosis and conditional follow-up steps](next_steps/04_POST_PILOT_DIAGNOSIS.md).
-Investigate adaptation drift and existing failure trajectories before another fit
-or a larger architecture. Earlier next-step paragraphs are historical ordering,
-not queued reruns. Keep the existing audit closed; paid compute remains on hold.
+Next: [prospective projector-buffer diagnostic](next_steps/05_PROJECTOR_BUFFER_DIAGNOSTIC.md),
+a controlled inference-only intervention on copies of the four saved endpoints.
+It is not launched. Keep prior outcomes and the audit closed; paid compute remains
+on hold. Earlier next-step paragraphs describe historical ordering, not queued reruns.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show

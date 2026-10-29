@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Latest (2026-10-30): saved-artifact history-pilot diagnosis COMPLETE. Read
+  experiments/rich_supervision/research_v2/HISTORY_PILOT_DIAGNOSIS_REPORT.md.
+  Projector variance drift ordinary27–30%, rich58–73%; weight drift also present.
+  No causal explanation established. No new policy updates, inference, simulator
+  actions or paid jobs. Next proposal: next_steps/05_PROJECTOR_BUFFER_DIAGNOSTIC.md
+  under research_v2; four derived-buffer evaluation arms are NOT launched.
+  Preserve original checkpoints/scores; no automatic reruns or paid scope.
+
 - Current status (2026-10-30): local history pilot COMPLETE, negative. Four fits
   and all 240 development rollouts finished; no paid jobs. Frozen43/48; original
   ordinary34/48, rich16/48; history ordinary35/48, rich11/48. Neither rich arm
