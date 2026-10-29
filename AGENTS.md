@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Local history pilot EXECUTION AUTHORIZED (2026-10-29 latest user "do it"):
+  exact HISTORY_PILOT_CONTRACT.json, four fixed10-pass fits then five48-case
+  development evaluations, local GPU only,2h per call plus600s startup/shutdown
+  grace, no retry/expansion/paid jobs. Single-use controller
+  scripts/rich/execute_history_pilot.py writes ../artifacts/research_v2/
+  history_pilot_execution_v1/status.json and per-call receipts. Inspect those
+  before any continuation; never launch a duplicate controller or completed arm.
+  Preserve all outcomes and stop dependents on any failed/incomplete fit.
+  Contract-bound sources must remain unchanged while work is running.
+
 - Matched history pilot PREPARED (2026-10-29 user "do it"): read research_v2/
   HISTORY_PILOT_READINESS_REPORT.md and HISTORY_PILOT_CONTRACT.json under
   experiments/rich_supervision. Four arms, seed7,10completepasses,26600updates each;
