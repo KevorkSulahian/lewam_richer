@@ -178,17 +178,21 @@ class ResearchLeWAM(nn.Module):
         # Preserve view -> spatial cell -> time order, matching native mask repeats.
         return z.reshape(b, v, t, k, -1).permute(0, 1, 3, 2, 4).reshape(b, v*k, t, -1)
 
+    def condition_history(self, visual, history_pad, sensors=None):
+        if self.fusion is not None:
+            if sensors is None: raise ValueError('Configured sensors are required at deployment too')
+            return self.fusion(visual, sensors, history_pad)
+        if sensors is not None:
+            raise ValueError('Unexpected sensor inputs')
+        return visual
+
     def encode_history(self, images, history_pad, sensors=None):
         if images.shape[2] != self.native.history_len:
             raise ValueError('Wrong history length')
         if history_pad.shape != (images.shape[0], self.native.history_len) or history_pad.dtype != torch.bool:
             raise ValueError('Boolean aligned history mask required')
         visual = self.encode_images(images)
-        if self.fusion is not None:
-            if sensors is None: raise ValueError('Configured sensors are required at deployment too')
-            visual = self.fusion(visual, sensors, history_pad)
-        elif sensors is not None:
-            raise ValueError('Unexpected sensor inputs')
+        visual = self.condition_history(visual, history_pad, sensors)
         return visual.flatten(1, 2)
 
     def predict_actions(self, images, history_pad, sensors=None, **kwargs):
@@ -221,11 +225,7 @@ class ResearchLeWAM(nn.Module):
         def arrange(values, time):
             return values.reshape(b, time, v, k, z_dim).permute(0, 2, 3, 1, 4).reshape(b, v*k, time, z_dim)
         history = arrange(z[:b*t*v], t)
-        if self.fusion is not None:
-            if 'sensors' not in batch: raise ValueError('Configured sensors are required')
-            history = self.fusion(history, batch['sensors'], batch['history_pad'])
-        elif batch.get('sensors') is not None:
-            raise ValueError('Unexpected sensor inputs')
+        history = self.condition_history(history, batch['history_pad'], batch.get('sensors'))
         history = history.flatten(1, 2)
         future = arrange(z[b*t*v:], self.native.num_states_pred).flatten(1, 2)
         valid = batch['future_valid'].repeat(1, self.native.num_views)

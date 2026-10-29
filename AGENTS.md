@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Executed-action preparation milestone (2026-10-29): separate blog draft saved
+  under `docs/blog_drafts/01_teaching_a_robot_to_recover.md`. Causal per-environment
+  executed-command tracker/reference producer and opt-in versioned model adapter
+  implemented; native synthetic output/loss parity, adapter gradients, masks and
+  reload pass. Suite266 passed/10 skipped;15 native targeted tests; frozen audit
+  passed. Read `research_v2/ACTION_HISTORY_PREPARATION_REPORT.md` under experiments.
+  Real loader/evaluator acknowledgment wiring, saved-TRAIN native alignment,
+  resource profile and full pilot contract remain pending. No policy updates,
+  simulator actions, rollouts or cloud jobs. Paid hold and frozen paper remain.
+
 - Fixed-TRAIN component gradients COMPLETE (2026-10-28 user "validate and then
   resume"): read `experiments/rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md`.
   Prior492d127 robustness/label evidence, hashes, native timing receipts, clean

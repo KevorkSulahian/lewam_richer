@@ -3,6 +3,12 @@
 Status: preparation only. No policy fit, rollout, compute purchase or paid
 authorization follows from this document. The completed negative paper stays frozen.
 
+29 October implementation update: the causal command tracker, reference producer
+and versioned zero-initialized model adapter are implemented and tested. Native
+synthetic prediction/loss parity, gradients and reload pass. Real loader/evaluator
+wiring and resource/evaluation contracts remain pending; see the
+[implementation report](../ACTION_HISTORY_PREPARATION_REPORT.md).
+
 ## Candidate and decision boundary
 
 The measured diagnostics favor testing whether the existing visual representation

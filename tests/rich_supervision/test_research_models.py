@@ -38,6 +38,43 @@ def batch():
         actions=torch.randn(2,10,7), action_valid=torch.ones(2,10,dtype=torch.bool))
 
 
+def test_executed_history_native_parity_gradients_masks_and_reload():
+    from lewam.rich_supervision.action_history_model import ActionHistoryLeWAM
+    original = build().eval()
+    model = ActionHistoryLeWAM(original.resolved, 7).eval()
+    model.native.load_state_dict(original.native.state_dict(), strict=True)
+    data = batch()
+    executed = torch.randn(2, 2, 7)
+    valid = torch.tensor([[False, True], [True, True]])
+    noise = torch.randn(2, 10, 7)
+    expected = original.predict_actions(data['images'], data['history_pad'], action_noise=noise)
+    actual = model.predict_actions(data['images'], data['history_pad'],
+        executed_history=(executed, valid), action_noise=noise)
+    torch.testing.assert_close(actual, expected, atol=0, rtol=0)
+    weights = dict(action=1, world=1, regularization=0)
+    torch.manual_seed(19)
+    baseline, _ = original.loss_terms(data, sigreg=None, weights=weights)
+    torch.manual_seed(19)
+    loss, _ = model.loss_terms(dict(data, executed_history=(executed, valid)), sigreg=None, weights=weights)
+    torch.testing.assert_close(loss, baseline, atol=0, rtol=0)
+    loss.backward()
+    assert model.action_projection.weight.grad.abs().sum() > 0
+    with torch.no_grad(): model.action_projection.weight.fill_(.1)
+    visual = torch.randn(2, 1, 2, model.native.z_dim)
+    reference = model.condition_history(visual, data['history_pad'], (executed, valid))
+    changed = executed.clone(); changed[0, 0] = float('nan')
+    torch.testing.assert_close(reference, model.condition_history(visual, data['history_pad'], (changed, valid)), atol=0, rtol=0)
+    changed = executed.clone(); changed[:, 1] += 10
+    altered = model.condition_history(visual, data['history_pad'], (changed, valid))
+    torch.testing.assert_close(reference[:, :, 0], altered[:, :, 0], atol=0, rtol=0)
+    assert not torch.equal(reference[:, :, 1], altered[:, :, 1])
+    restored = ActionHistoryLeWAM(original.resolved, 7).eval()
+    restored.load_research_checkpoint(model.checkpoint())
+    torch.testing.assert_close(model.predict_actions(data['images'], data['history_pad'], executed_history=(executed, valid), action_noise=noise),
+        restored.predict_actions(data['images'], data['history_pad'], executed_history=(executed, valid), action_noise=noise), atol=0, rtol=0)
+    with pytest.raises(ValueError): restored.load_research_checkpoint(original.checkpoint())
+
+
 @pytest.mark.parametrize('mode,tokens,width', [('keypoints',1,8),('average',1,3),('grid',4,3)])
 def test_spatial_readout_shapes_order_and_gradients(mode,tokens,width):
     pool=SpatialReadout(3,mode=mode,keypoints=4,grid_size=2)
