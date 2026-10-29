@@ -1,0 +1,63 @@
+{
+  "backward_repetitions": 4,
+  "batch_size": 4,
+  "cloud_jobs": 0,
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "indexed_reference_parity": true,
+  "initial_final_state_sha256": "027e67997d99f06ac52b1a0bfaddffeaecbb22cd9c98ba3347ee85ddddf1e3c8",
+  "limitations": [
+    "Saved-state rendering and recorded-command replay, not closed-loop simulator evaluation",
+    "Eval-mode backward profile excludes optimizer state, data loading, augmentation, checkpoint I/O and rollout cost",
+    "No task-success inference or paid cost estimate"
+  ],
+  "native_tuple_unchanged": true,
+  "peak_allocated_bytes": 430057472,
+  "policy_updates": 0,
+  "recorded_prefix_policy_parity": true,
+  "rows": [
+    {
+      "case_id": "demo_70",
+      "episode_id": "demo_70",
+      "length": 172,
+      "partition": "fit",
+      "source": "ordinary",
+      "step": 45
+    },
+    {
+      "case_id": "demo_70_t120_s7007002",
+      "episode_id": "demo_70",
+      "length": 272,
+      "partition": "fit",
+      "source": "corrective",
+      "step": 121,
+      "takeover_step": 120
+    },
+    {
+      "case_id": "demo_51",
+      "episode_id": "demo_51",
+      "length": 127,
+      "partition": "fit",
+      "source": "ordinary",
+      "step": 33
+    },
+    {
+      "case_id": "demo_51_t120_s7007002",
+      "episode_id": "demo_51",
+      "length": 147,
+      "partition": "fit",
+      "source": "corrective",
+      "step": 128,
+      "takeover_step": 120
+    }
+  ],
+  "seconds": [
+    0.1933060100000148,
+    0.045431914000005236,
+    0.04661930000003167,
+    0.04630612399995471
+  ],
+  "simulator_actions": 0,
+  "status": "passed_saved_train_history_preflight",
+  "steady_median_seconds": 0.04630612399995471,
+  "warmup_iterations": 1
+}

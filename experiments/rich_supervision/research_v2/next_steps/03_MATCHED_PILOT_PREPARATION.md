@@ -9,6 +9,12 @@ synthetic prediction/loss parity, gradients and reload pass. Real loader/evaluat
 wiring and resource/evaluation contracts remain pending; see the
 [implementation report](../ACTION_HISTORY_PREPARATION_REPORT.md).
 
+Further 29 October update: indexed native loader and acknowledgment-policy
+adapter now pass saved-TRAIN alignment and a small no-update backward profile.
+See [native integration report](../ACTION_HISTORY_NATIVE_REPORT.md). Four-arm
+runner, exact sampling/recovery/evaluation contract and full resource estimate
+remain pending; closed-loop integration has not been exercised.
+
 ## Candidate and decision boundary
 
 The measured diagnostics favor testing whether the existing visual representation

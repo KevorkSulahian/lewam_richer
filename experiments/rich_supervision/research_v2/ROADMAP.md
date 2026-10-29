@@ -1,16 +1,16 @@
 # Research roadmap after the negative result
 
-Current milestone: [component-gradient measurement](COMPONENT_GRADIENT_REPORT.md)
-complete, with source weights unchanged. History robustness and corrected-label
-evidence are complete and revalidated. The next item is
+Current milestone: [native action-history integration](ACTION_HISTORY_NATIVE_REPORT.md)
+passed saved-TRAIN alignment and a bounded local backward profile, with model
+weights unchanged. Next implement the deterministic matched pilot runner,
+coverage/recovery checks and exact execution contract under
 [matched policy-pilot preparation](next_steps/03_MATCHED_PILOT_PREPARATION.md);
 earlier "next" paragraphs below are historical ordering, not queued reruns.
 
 Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
-Current next step: fixed-TRAIN component-wise ordinary/corrective/dynamics/
-auxiliary gradients with matched flow noise and unchanged policy weights. Only
-after that evidence should a bounded matched policy-pilot contract be written.
+Component gradients and the history input path are completed diagnostics.
+The full pilot remains unexecuted and its total resource budget unmeasured.
 Keep the existing audit closed to further adaptive scoring.
 
 Latest completed increments: saved-readout history perturbations show large

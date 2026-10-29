@@ -1,0 +1,9 @@
+# Additive native-policy dependencies; retain the original native runtime pins.
+-c requirements-local-native.lock
+stable-worldmodel[format,train]==0.1.1
+decord==0.6.0
+deprecation==2.1.0
+einops==0.8.2
+imageio-ffmpeg==0.7.0
+lancedb==0.40.0
+overrides==7.7.0

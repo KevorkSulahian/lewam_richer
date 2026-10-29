@@ -1,5 +1,18 @@
 # Project collaboration preferences
 
+- Native history integration (2026-10-29): indexed native dataset wrapper and
+  explicit execution-acknowledgment policy implemented. Read research_v2/
+  ACTION_HISTORY_NATIVE_REPORT.md under experiments/rich_supervision. Four saved
+  fit windows pass history/tuple/policy parity; source weights unchanged. Four
+  no-update backward repetitions: steady median46.3ms B4,410.1MiB peak allocated;
+  excludes optimizer/loading/rollouts, not a total training cost. Fit inventory:
+  72ordinary episodes/10640starts,113corrections/68episodes/7791starts (76joint,
+  37progress-only). Proposed use all113 fit corrections, never global190 across
+  partitions. Suite266passed/11skipped;17native targeted;frozen audit passed.
+  No simulator steps, policy updates, scored rollouts or cloud jobs. Next exact
+  matched runner/coverage/recovery/scope contract; closed-loop acknowledgment
+  integration remains unexercised. Paid hold and Step1 freeze remain.
+
 - Executed-action preparation milestone (2026-10-29): separate blog draft saved
   under `docs/blog_drafts/01_teaching_a_robot_to_recover.md`. Causal per-environment
   executed-command tracker/reference producer and opt-in versioned model adapter

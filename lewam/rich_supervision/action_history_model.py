@@ -20,6 +20,8 @@ class ActionHistoryLeWAM(ResearchLeWAM):
         super().__init__(resolved)
         if type(action_dim) is not int or action_dim <= 0:
             raise ValueError('Positive action dimension required')
+        if action_dim != resolved['model']['action_raw_dim']:
+            raise ValueError('History action dimension must match the native command dimension')
         self.action_dim = action_dim
         self.action_projection = nn.Linear(action_dim+1, self.native.z_dim, bias=False)
         nn.init.zeros_(self.action_projection.weight)
