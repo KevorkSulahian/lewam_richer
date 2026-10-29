@@ -1,16 +1,18 @@
 # Research roadmap after the negative result
 
-Current milestone: [native action-history integration](ACTION_HISTORY_NATIVE_REPORT.md)
-passed saved-TRAIN alignment and a bounded local backward profile, with model
-weights unchanged. Next implement the deterministic matched pilot runner,
-coverage/recovery checks and exact execution contract under
-[matched policy-pilot preparation](next_steps/03_MATCHED_PILOT_PREPARATION.md);
+Current milestone: [matched local pilot preparation](HISTORY_PILOT_READINESS_REPORT.md)
+complete: deterministic runner, coverage/recovery checks, fit-only cached images,
+six unscored simulator engineering actions and a prospective execution contract.
+No policy fit or scored rollout has run. Next execute the bounded local comparison
+specified in [HISTORY_PILOT_CONTRACT.json](HISTORY_PILOT_CONTRACT.json);
 earlier "next" paragraphs below are historical ordering, not queued reruns.
 
 Completed next-item reports: [1. Action-history robustness](ACTION_HISTORY_ROBUSTNESS_REPORT.md) · [2. Corrected geometry/stage evidence](CORRECTED_LABEL_EVIDENCE_REPORT.md).
 
 Component gradients and the history input path are completed diagnostics.
-The full pilot remains unexecuted and its total resource budget unmeasured.
+The full pilot remains unexecuted. Local memory/input/backward measurements and
+explicit per-invocation limits are available; total fit/evaluation duration is
+still an estimate, and paid compute remains on hold.
 Keep the existing audit closed to further adaptive scoring.
 
 Latest completed increments: saved-readout history perturbations show large

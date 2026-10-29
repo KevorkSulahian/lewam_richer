@@ -1,0 +1,33 @@
+{
+  "batch_size_per_source": 4,
+  "corrective_indices": [
+    5622,
+    293,
+    4923,
+    3623
+  ],
+  "corrective_load_seconds": 4.082004832000052,
+  "limitations": [
+    "Only first shuffled batch per source; loading is not a population throughput estimate",
+    "Two zero moment tensors per trainable parameter model Adam memory; optimizer kernels not timed",
+    "Three train-mode forward/backward/clip repetitions; first warmup; no data augmentation"
+  ],
+  "modeled_adam_moment_bytes": 127134008,
+  "optimizer_updates": 0,
+  "ordinary_indices": [
+    10084,
+    2478,
+    1431,
+    8259
+  ],
+  "ordinary_load_seconds": 4.655377451000049,
+  "peak_allocated_bytes": 593466880,
+  "rich_train_mode_seconds": [
+    0.6653632700000571,
+    0.09000203800007966,
+    0.08820077199993648
+  ],
+  "snapshot_bytes": 190851068,
+  "snapshot_seconds": 0.15576371199995265,
+  "source_state_restored": true
+}

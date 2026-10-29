@@ -1,5 +1,21 @@
 # Project collaboration preferences
 
+- Matched history pilot PREPARED (2026-10-29 user "do it"): read research_v2/
+  HISTORY_PILOT_READINESS_REPORT.md and HISTORY_PILOT_CONTRACT.json under
+  experiments/rich_supervision. Four arms, seed7,10completepasses,26600updates each;
+  ordinary106400examples per arm and rich77910extra corrective examples. All113fit
+  corrections included, development/audit excluded. Runner/recovery/coverage,
+  single-use evaluator and fit-only185shard/29616frame cache implemented. Cache
+  complete at ../artifacts/research_v2/history_pilot_fit_cache_v1 (3.63GB); don't
+  repeat rendering. Six unscored local simulator engineering actions completed,
+  reset/executed-history verified; no research policy update or scored rollout.
+  Train-mode backward89ms rich update, cached input~3.5ms/B4,566MiB with modeled
+  Adam moments; full duration remains extrapolated. Suite268passed/16skipped;
+  17native history/model checks plus7pilot checks passed;paper audit passed.
+  Local contract has2h per fit invocation/evaluation arm and50GiB free-space
+  gate; no execution started, no paid authorization. Next bounded local pilot;
+  do not rerun completed preparation checks as pending or use old confirmation.
+
 - Native history integration (2026-10-29): indexed native dataset wrapper and
   explicit execution-acknowledgment policy implemented. Read research_v2/
   ACTION_HISTORY_NATIVE_REPORT.md under experiments/rich_supervision. Four saved

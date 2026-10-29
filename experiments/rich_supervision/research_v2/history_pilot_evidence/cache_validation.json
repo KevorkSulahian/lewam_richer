@@ -1,0 +1,344 @@
+{
+  "all_shard_hashes_verified": true,
+  "cloud_jobs": 0,
+  "exact_native_provider_parity": [
+    {
+      "indices": [
+        10084,
+        2478,
+        1431,
+        8259
+      ],
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5622,
+        293,
+        4923,
+        3623
+      ],
+      "source": "corrective"
+    }
+  ],
+  "limitations": [
+    "Two passes of eight fixed schedule updates; hot OS cache, not end-to-end training throughput",
+    "Pixel/native tensor parity sampled on one four-window batch of each source"
+  ],
+  "manifest_sha256": "b69a443c7a2d982304cba2c8bb4f0d2c3881dafc9d48bbeb189a291bc4162436",
+  "policy_updates": 0,
+  "shards": 185,
+  "simulator_actions": 0,
+  "status": "passed_fit_cache_validation",
+  "timings": [
+    {
+      "indices": [
+        10084,
+        2478,
+        1431,
+        8259
+      ],
+      "repeat": 0,
+      "seconds": 0.09754752000003464,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5622,
+        293,
+        4923,
+        3623
+      ],
+      "repeat": 0,
+      "seconds": 0.04854473600016718,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        9041,
+        3883,
+        8969,
+        9221
+      ],
+      "repeat": 0,
+      "seconds": 0.04432687000007718,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        1228,
+        1483,
+        5699,
+        5213
+      ],
+      "repeat": 0,
+      "seconds": 0.05936214500002279,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        3111,
+        4120,
+        3177,
+        9942
+      ],
+      "repeat": 0,
+      "seconds": 0.04362806000017372,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        2902,
+        6190,
+        4577,
+        3904
+      ],
+      "repeat": 0,
+      "seconds": 0.04275272000018049,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        4801,
+        4253,
+        6953,
+        3382
+      ],
+      "repeat": 0,
+      "seconds": 0.04475905300000704,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5856,
+        8603,
+        8780,
+        2418
+      ],
+      "repeat": 0,
+      "seconds": 0.04436937399987073,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5198,
+        5851,
+        4044,
+        2120
+      ],
+      "repeat": 0,
+      "seconds": 0.0458834339999612,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        4757,
+        184,
+        1743,
+        4368
+      ],
+      "repeat": 0,
+      "seconds": 0.043885344000045734,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        6747,
+        1159,
+        3372,
+        6871
+      ],
+      "repeat": 0,
+      "seconds": 0.06847248300005049,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        9695,
+        3646,
+        3333,
+        5869
+      ],
+      "repeat": 0,
+      "seconds": 0.02494994200014844,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5860,
+        2452,
+        1722,
+        6768
+      ],
+      "repeat": 0,
+      "seconds": 0.027217871999937415,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        3887,
+        8227,
+        3330,
+        5981
+      ],
+      "repeat": 0,
+      "seconds": 0.01707318400008262,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        10084,
+        2478,
+        1431,
+        8259
+      ],
+      "repeat": 1,
+      "seconds": 0.0049627570001575805,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5622,
+        293,
+        4923,
+        3623
+      ],
+      "repeat": 1,
+      "seconds": 0.0035352560000774247,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        9041,
+        3883,
+        8969,
+        9221
+      ],
+      "repeat": 1,
+      "seconds": 0.003732962999947631,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        1228,
+        1483,
+        5699,
+        5213
+      ],
+      "repeat": 1,
+      "seconds": 0.003974532000029285,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        3111,
+        4120,
+        3177,
+        9942
+      ],
+      "repeat": 1,
+      "seconds": 0.003413988000147583,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        2902,
+        6190,
+        4577,
+        3904
+      ],
+      "repeat": 1,
+      "seconds": 0.003262863000145444,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        4801,
+        4253,
+        6953,
+        3382
+      ],
+      "repeat": 1,
+      "seconds": 0.003472346000080506,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5856,
+        8603,
+        8780,
+        2418
+      ],
+      "repeat": 1,
+      "seconds": 0.004079521999983626,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5198,
+        5851,
+        4044,
+        2120
+      ],
+      "repeat": 1,
+      "seconds": 0.004066010999849823,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        4757,
+        184,
+        1743,
+        4368
+      ],
+      "repeat": 1,
+      "seconds": 0.0031283549999443494,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        6747,
+        1159,
+        3372,
+        6871
+      ],
+      "repeat": 1,
+      "seconds": 0.0029030599998804973,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        9695,
+        3646,
+        3333,
+        5869
+      ],
+      "repeat": 1,
+      "seconds": 0.003258132999917507,
+      "source": "ordinary"
+    },
+    {
+      "indices": [
+        5860,
+        2452,
+        1722,
+        6768
+      ],
+      "repeat": 1,
+      "seconds": 0.00329134100002193,
+      "source": "corrective"
+    },
+    {
+      "indices": [
+        3887,
+        8227,
+        3330,
+        5981
+      ],
+      "repeat": 1,
+      "seconds": 0.0036913029998686397,
+      "source": "ordinary"
+    }
+  ],
+  "total_bytes": 3626530336
+}

@@ -1,5 +1,11 @@
 # Next item: prepare one matched policy pilot
 
+Latest status (29 October): preparation is complete; see the
+[readiness report](../HISTORY_PILOT_READINESS_REPORT.md) and
+[fixed local contract](../HISTORY_PILOT_CONTRACT.json). Earlier progress notes below
+are historical. Native policy fits and scored rollouts remain unexecuted; paid
+execution is not authorized.
+
 Status: preparation only. No policy fit, rollout, compute purchase or paid
 authorization follows from this document. The completed negative paper stays frozen.
 

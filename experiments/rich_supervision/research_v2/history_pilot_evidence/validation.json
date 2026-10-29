@@ -1,0 +1,35 @@
+{
+  "status": "verified_local_readback",
+  "native_tests": "17 native history/model checks plus 7 pilot checks passed",
+  "lightweight_tests": "268 passed, 16 skipped",
+  "frozen_paper_audit": "passed",
+  "policy_fits": 0,
+  "simulator_actions": 6,
+  "scored_rollouts": 0,
+  "cloud_jobs": 0,
+  "source_note": "Profile recorded runner before later locking and coverage-ledger checks; exact matching earlier source retained under profile_sources. Final runner tested separately.",
+  "files": {
+    "contract.json": "ae50944bf987ba9cd41903043e74e7b1649e0084670adb0ce294485ea8691a09",
+    "action_intent_1.json": "669108eb0a546838dad1e021b31dcf615856edff729047a27cc660374cb0fed9",
+    "completion.json": "7d1727a6a4ccd547b9a4bbe03a2866de37630ba478e77563f3b5d3dc5f8311b0",
+    "cache_validation.json": "7a4582e2e6d666931c725ed17cbc91e4f878b0400643c7f89f172609d3f5a124",
+    "action_intent_5.json": "db3a9975e1faa96aac7c0f82b42537db32291dae15410ca26b04fe5c1f5db88e",
+    "action_intent_3.json": "33429ab97e38406ea579a40821fb97e89515a593b7d4204e051fd391e33da68e",
+    "cache_manifest.json": "b69a443c7a2d982304cba2c8bb4f0d2c3881dafc9d48bbeb189a291bc4162436",
+    "simulator.json": "6916c64fdef16f05bbf7d122e9f052318cbc2e2d805a8bcdebf96728e4c4cc49",
+    "action_intent_4.json": "42ba64fd330f181df404c7f1e79bac3999882affe5700b5ac78e9b57eba1488b",
+    "action_intent_2.json": "d5ac772c9a327d5572df97fe5f0c51df135b9426048dcd7a231fd098879c614e",
+    "action_intent_6.json": "a7291520834f659b375bbf73a7890571024d2d34df0ecab364b606cf76a80b0b",
+    "profile.json": "737b3f2f16417444ea8f9d2cb4ea727f88df09100dbb9b3a8ec69623a886b002",
+    "frozen_audit.json": "5271972b790df35257f8bb9a65dd55dbd13723825630f93ccaecba1b8e7bce7e",
+    "initial_contract_before_failure_hardening.json": "37148d3a7a9deabe1a3c0f16ad3f04deac6dd18c84becdc352993320639c41d3",
+    "profile_sources/history_pilot_runner.py": "c9250303cf81aae5244561f41f2970b972586b3d25ef091bd55e0642b86f766f"
+  },
+  "external_artifacts": {
+    "history_pilot_engineering_v1": "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_engineering_v1",
+    "history_pilot_fit_cache_v1": "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_fit_cache_v1",
+    "history_pilot_cache_validation_v1": "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_cache_validation_v1"
+  },
+  "final_contract_sha256": "e8e12ab24574bf64bc88ba0877cd265f2c25a17a5ff69ebbca0ba47befa7d48f",
+  "explicit_execution_guards": "passed; no output directories created"
+}

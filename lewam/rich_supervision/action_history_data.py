@@ -36,7 +36,7 @@ class ActionHistoryDataset:
         actions = torch.zeros(n.history_len, self.mean.numel(), dtype=torch.float32)
         for i, p in enumerate(previous):
             if valid[i]:
-                value = torch.as_tensor(self.raw_actions[p], dtype=torch.float32)
+                value = torch.tensor(self.raw_actions[p], dtype=torch.float32)
                 if value.shape != self.mean.shape or not torch.isfinite(value).all():
                     raise ValueError('Invalid executed command')
                 actions[i] = (value-self.mean)/self.std
