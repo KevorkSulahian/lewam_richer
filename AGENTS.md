@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Projector-buffer diagnostic AUTHORIZED (2026-10-30 user "do"): exact
+  research_v2/PROJECTOR_BUFFER_CONTRACT.json, four derived endpoints ×48
+  development cases, local only, zero paid spend, no fitting or retries.
+  Controller scripts/rich/execute_projector_buffer_diagnostic.py; inspect
+  ../artifacts/research_v2/projector_buffer_execution_v1/status.json before
+  continuation.60min per arm plus10min grace. Never duplicate a started arm.
+  All four two-buffer/native-eval preflights must pass before any rollout.
+  Preserve parent checkpoints, all five original scores and frozen Step1 paper.
+
 - Latest (2026-10-30): saved-artifact history-pilot diagnosis COMPLETE. Read
   experiments/rich_supervision/research_v2/HISTORY_PILOT_DIAGNOSIS_REPORT.md.
   Projector variance drift ordinary27–30%, rich58–73%; weight drift also present.
