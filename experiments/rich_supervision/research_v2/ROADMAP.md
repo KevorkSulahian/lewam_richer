@@ -1,14 +1,15 @@
 # Research roadmap after the negative result
 
-Current milestone: [saved-artifact diagnosis complete](HISTORY_PILOT_DIAGNOSIS_REPORT.md).
-The history pilot remains negative. Projector running-variance drift was 27–30%
-for ordinary arms versus 58–73% for rich arms; learned weights also changed.
-These are mechanism candidates, not causal findings. No new rollouts or fits ran.
+Current milestone: [projector-buffer attempt interrupted; evidence reconciled](PROJECTOR_BUFFER_RESULTS_REPORT.md).
+Original ordinary completed: source-buffer restoration25/48 versus adapted34/48.
+Original rich saved40/48 cases; case040 interrupted; both history arms unstarted.
+No owned processes remain. All88 complete artifacts and four derived checkpoints
+were verified. Do not use the stale running receipt as proof of an active job.
 
-Next: [prospective projector-buffer diagnostic](next_steps/05_PROJECTOR_BUFFER_DIAGNOSTIC.md),
-a controlled inference-only intervention on copies of the four saved endpoints.
-It is not launched. Keep prior outcomes and the audit closed; paid compute remains
-on hold. Earlier next-step paragraphs describe historical ordering, not queued reruns.
+Next: [explicit recovery proposal](next_steps/06_BUFFER_DIAGNOSTIC_RECOVERY.md).
+Preserve88 completed cases; at most104 additional attempts would be needed,
+including one explicit retry of case040. No retry is authorized by the old
+contract, and no recovery has launched. Step1 remains frozen; paid hold remains.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show

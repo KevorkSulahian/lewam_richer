@@ -1,6 +1,6 @@
 # Proposed next diagnostic: projector running-statistic restoration
 
-Status: prospective only; not launched. Motivation: [saved-artifact diagnosis](../HISTORY_PILOT_DIAGNOSIS_REPORT.md). This document does not authorize compute or replace a machine-readable run contract.
+Status: executed but interrupted; see the [partial result and reconciliation](../PROJECTOR_BUFFER_RESULTS_REPORT.md). Original ordinary complete; original rich40/48; history arms unstarted. Do not relaunch this consumed no-retry scope. The proposal below is historical. Motivation: [saved-artifact diagnosis](../HISTORY_PILOT_DIAGNOSIS_REPORT.md). This document does not authorize compute or replace a machine-readable run contract.
 
 **Question:** How sensitive are the four final policies to their adapted projector running statistics, with every learned weight held fixed?
 

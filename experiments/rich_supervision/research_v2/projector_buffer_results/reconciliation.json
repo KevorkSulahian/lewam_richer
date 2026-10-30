@@ -1,0 +1,36 @@
+{
+  "active_owned_processes": [],
+  "arms": {
+    "history_ordinary": {
+      "completed_cases": 0,
+      "partial_case_indices": [],
+      "status": "not_started"
+    },
+    "history_rich": {
+      "completed_cases": 0,
+      "partial_case_indices": [],
+      "status": "not_started"
+    },
+    "original_ordinary": {
+      "completed_cases": 48,
+      "partial_case_indices": [],
+      "status": "complete"
+    },
+    "original_rich": {
+      "completed_cases": 40,
+      "partial_case_indices": [
+        40
+      ],
+      "status": "interrupted"
+    }
+  },
+  "completed_case_artifacts_verified": 88,
+  "contract_sha256": "b088698555381be412cbad2ef6ec254f01b04c4f4da986c131e5057b32128776",
+  "new_simulator_actions": 0,
+  "observed_at_utc": "2026-10-30T22:20:47.687607+00:00",
+  "paid_jobs": 0,
+  "retries": 0,
+  "stale_status_sha256": "6c46faab2a05f41c2f48b6de120d4f69712ba64701f3fb27ca4fb61d52e7b94e",
+  "status": "interrupted_incomplete",
+  "termination_reason": "Unknown: saved running status has no live owned controller/evaluator and no completion/failure receipt"
+}

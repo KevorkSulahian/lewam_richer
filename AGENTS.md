@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Latest status (2026-10-31 local): projector-buffer attempt INTERRUPTED;
+  reconciliation COMPLETE. No owned controller/evaluator remains. Original
+  ordinary25/48 vs prior34/48; original rich40/48 saved, case040 partial;
+  history arms unstarted. See research_v2/PROJECTOR_BUFFER_RESULTS_REPORT.md
+  under experiments/rich_supervision and run reconciliation.json; status.json
+  is preserved stale history, NOT proof of a live job. All88 complete artifacts
+  and four derived checkpoints verified. No retries, training or paid jobs
+  during reconciliation. next_steps/06_BUFFER_DIAGNOSTIC_RECOVERY.md proposes
+  at most104 remaining attempts including one explicit retry; NOT authorized
+  or launched. Preserve88 completed cases, all partial evidence and Step1 paper.
+
 - Projector-buffer diagnostic AUTHORIZED (2026-10-30 user "do"): exact
   research_v2/PROJECTOR_BUFFER_CONTRACT.json, four derived endpoints ×48
   development cases, local only, zero paid spend, no fitting or retries.
