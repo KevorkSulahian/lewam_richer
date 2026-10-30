@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Recovery AUTHORIZED (2026-10-31 user "do next st eps"): exact
+  research_v2/PROJECTOR_BUFFER_RECOVERY_CONTRACT.json,104 new attempts only:
+  original-rich040–047 (040 explicitly retried),48 per history arm. Preserve88
+  completed cases; no other retries, fitting or paid compute. Supervisor
+  lewam-buffer-recovery-v1.service; synthetic lifecycle check passed. Inspect
+  ../artifacts/research_v2/projector_buffer_recovery_v1/status.json heartbeat
+  and buffer_recovery_supervisor_v1/recovery_exit.json before continuation.
+  Never duplicate a started case; failed arm stops dependents.60min per arm
+  plus10min grace,50GiB disk gate. Original interrupted evidence stays immutable.
+
 - Latest status (2026-10-31 local): projector-buffer attempt INTERRUPTED;
   reconciliation COMPLETE. No owned controller/evaluator remains. Original
   ordinary25/48 vs prior34/48; original rich40/48 saved, case040 partial;
