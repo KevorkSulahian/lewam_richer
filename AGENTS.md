@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Latest (2026-10-31): paired collection qualification COMPLETE, gate FAILED.
+  Four fixed FIT episodes,857 simulator actions,487 independently aligned pairs;
+  zero handbacks;3teacher-assisted completions,1timeout. This is engineering
+  evidence, not policy improvement. Read research_v2/PAIRED_COLLECTION_QUALIFICATION_REPORT.md.
+  Native preference surrogate check passed with no optimizer update; preserve
+  earlier numerical-tolerance failures. Suite278passed/20skipped,5native tests.
+  No full collection, research fit, evaluation or fresh confirmation launched.
+  Stop dependent stages; next version must address intended release versus loss
+  and state-based handback on separate fixed FIT cases. No retry of these four.
+  No owned qualification process remains; paid hold and frozen Step1 persist.
+
 - Paired correction program AUTHORIZED (user "do them all",2026-10-31): local
   qualification first under PAIRED_COLLECTION_QUALIFICATION_CONTRACT.json, four
   fixed FIT episodes,1600actions maximum,30minutes,no retries,$0paid. Preserve

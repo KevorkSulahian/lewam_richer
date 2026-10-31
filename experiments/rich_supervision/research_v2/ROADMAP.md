@@ -1,25 +1,18 @@
 # Research roadmap after the negative result
 
-Current milestone: [buffer diagnostic recovered and COMPLETE](PROJECTOR_BUFFER_RECOVERY_REPORT.md).
-All192 unique cases complete:88 preserved plus104 recovery cases, with one
-explicitly authorized interrupted-case retry. Supervisor clean exit; no paid jobs.
-Restoration success: original ordinary25/48 (prior34), original rich11/48 (16),
-history ordinary23/48 (35), history rich0/48 (11). No tested arm was rescued.
-The original-rich uncertainty interval includes zero; this is development evidence.
+Current milestone: [paired correction logging qualification complete; collection gate failed](PAIRED_COLLECTION_QUALIFICATION_REPORT.md).
+All 487 same-observation pairs passed the independent alignment audit across four
+fixed FIT episodes. No handback occurred; dependent collection/training/confirmation
+were not launched. No paid work. Next is a versioned trigger/handback design on
+separate fixed fit cases, not a bypass or retrospective threshold change.
 
-Latest review: [31 October primary-source literature and gap review](literature/2026_10_31_RESEARCH_GAP_REVIEW.md).
-Saved-data audit is now [complete](SAVED_CORRECTION_SIGNAL_AUDIT.md): all 113 fit
-traces verified, no archived rejected proposals/controller memory, 490 sampled
-post-takeover rows cover all four physical stages. No observability cause proved.
-The [next specified control](next_steps/08_SOURCE_REPRESENTATION_LOCK.md) locks
-the entire source visual encoder with matched ordinary/rich arms. Native preparation passed and local execution is now authorized/running under
-[SOURCE_ENCODER_LOCK_CONTRACT.json](SOURCE_ENCODER_LOCK_CONTRACT.json). Two fits
-and two48-case evaluations only; no paid jobs or retries. Persistent services
-`lewam-source-encoder-lock-v1` and `lewam-source-encoder-lock-finish-v1` own
-execution and completion reporting respectively. Check workspace artifacts
-`source_encoder_lock_execution_v1/status.json` and supervisor exit/finish receipts
-before continuing; do not duplicate work. The finisher launches no experiments.
-Weight 0.1 and spatial-token alternatives remain deferred. Step 1 stays frozen.
+The [encoder-lock experiment is complete](SOURCE_ENCODER_LOCK_REPORT.md): ordinary
+43/48, rich41/48, frozen43/48. It reduced earlier degradation but failed the
+added-benefit screen. This variant is closed; no repeated endpoints or sweep.
+The [paired program](next_steps/09_PAIRED_CORRECTION_PROGRAM.md) defines the new
+recording semantics, experimental preference objective, matched controls and
+conditional confirmation. Its first real qualification exposed a collection
+problem before any new research training. Earlier reports remain preserved.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show

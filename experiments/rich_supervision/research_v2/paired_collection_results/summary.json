@@ -1,0 +1,131 @@
+{
+  "collection_gate_passed": false,
+  "contract_sha256": "33336feda405a1b79c5a091fd6f555f647251f482e3c2c7a3556bc45a4ca1ff2",
+  "details": [
+    {
+      "command_agreement_rows": 0,
+      "episode": "demo_0",
+      "handbacks": 0,
+      "longest_agreement_streak": 0,
+      "median_max_command_difference": 1.0532789900898933,
+      "steps": 125,
+      "success": true,
+      "teacher_phase_counts": {
+        "open_raise": 2
+      },
+      "teacher_steps": 2,
+      "trigger": "lost_stable_grasp"
+    },
+    {
+      "command_agreement_rows": 4,
+      "episode": "demo_10",
+      "handbacks": 0,
+      "longest_agreement_streak": 2,
+      "median_max_command_difference": 0.6877276003360748,
+      "steps": 199,
+      "success": true,
+      "teacher_phase_counts": {
+        "approach": 38,
+        "carry": 32,
+        "lower": 8,
+        "open_raise": 27,
+        "pregrasp": 16,
+        "release": 7,
+        "secure_lift": 11
+      },
+      "teacher_steps": 139,
+      "trigger": "stagnation_heuristic"
+    },
+    {
+      "command_agreement_rows": 0,
+      "episode": "demo_101",
+      "handbacks": 0,
+      "longest_agreement_streak": 0,
+      "median_max_command_difference": 0.43791256099939346,
+      "steps": 400,
+      "success": false,
+      "teacher_phase_counts": {
+        "open_raise": 54,
+        "pregrasp": 290
+      },
+      "teacher_steps": 344,
+      "trigger": "stagnation_heuristic"
+    },
+    {
+      "command_agreement_rows": 0,
+      "episode": "demo_103",
+      "handbacks": 0,
+      "longest_agreement_streak": 0,
+      "median_max_command_difference": 0.8345846235752106,
+      "steps": 133,
+      "success": true,
+      "teacher_phase_counts": {
+        "open_raise": 2
+      },
+      "teacher_steps": 2,
+      "trigger": "lost_stable_grasp"
+    }
+  ],
+  "elapsed_seconds": 154.67300712399992,
+  "files": {
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_0/outcome.json": "764ce7eeda31f5fb57f416f678d63841934f79dda20132ed9b8b3d6d0bb1650f",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_0/paired_rows.json": "2656f01beb4fe65315e5535f66f10714abf998b9275f2722fa05f614665771bf",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_0/teacher_reference.npz": "60450388a9914b3c1412bb928df2acadf52a28d19b4177fa06f9f637b268ab2f",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_0/trace.npz": "cfd60e3dbc9ab22eca15c0c3c63e5f99c0cfdfabf09e4318b6544450e8516363",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_10/outcome.json": "7c11419db5bdd7e44f5da02444c6b8bb47b7b98fa482d5cf0387fcdfe0e6ca56",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_10/paired_rows.json": "814d2dab814890d3c67447877c175c91fd3186cb32feac427b40d1a2818690e2",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_10/teacher_reference.npz": "336a37565134e5b58eaab08a5232af1ee8e16ba97ae72f5b1d279fa205522f90",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_10/trace.npz": "6cf9ff003e881603d34bd78582a2da0420ed6927eb5d6f26f0f68bdcf2b46f30",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_101/outcome.json": "26156657c1b22b714583443c85eb0975bf9cd8efc3b8af99fca972c043acd7e1",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_101/paired_rows.json": "486369daf809a88138d211f360a84fb91a7253506e417b16851700a4d5ec4e21",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_101/teacher_reference.npz": "c13d5203d0cbec089fb0647f6d1ce2dfa230ef176593f929ee5d991786ce01c3",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_101/trace.npz": "2c955fe9352564d602ef5a83c2f7663b153d96bbb505cde6565c766e4fd7472f",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_103/outcome.json": "2180e7e2879923365e03e9703e910cc24a246bb08aef013e526edcdb86bfb636",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_103/paired_rows.json": "5ce5a9aafe2ebfb027de18f31fa19743edd414a0aa5edd1770277852de45afea",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_103/teacher_reference.npz": "abc004421907e8989b2aea1bfa2c9b29e8ca01a15f05bc3d6a5c140169ab6288",
+    "/home/hero/lewam_richer/artifacts/research_v2/paired_collection_qualification_v1/demo_103/trace.npz": "38ad2a66f8638f4f8b1f71cdbaa73f39db3802d1bccf29170739bea8d590ef45"
+  },
+  "gate": "at least20 pairs in2episodes and at least1 actual handback in each intervened episode",
+  "independently_verified_pairs": 487,
+  "no_training": true,
+  "outcomes": [
+    {
+      "episode": "demo_0",
+      "handbacks": 0,
+      "steps": 125,
+      "success": true,
+      "teacher_steps": 2,
+      "trigger": "lost_stable_grasp"
+    },
+    {
+      "episode": "demo_10",
+      "handbacks": 0,
+      "steps": 199,
+      "success": true,
+      "teacher_steps": 139,
+      "trigger": "stagnation_heuristic"
+    },
+    {
+      "episode": "demo_101",
+      "handbacks": 0,
+      "steps": 400,
+      "success": false,
+      "teacher_steps": 344,
+      "trigger": "stagnation_heuristic"
+    },
+    {
+      "episode": "demo_103",
+      "handbacks": 0,
+      "steps": 133,
+      "success": true,
+      "teacher_steps": 2,
+      "trigger": "lost_stable_grasp"
+    }
+  ],
+  "paid_jobs": 0,
+  "pair_episodes": 4,
+  "paired_rows": 487,
+  "status": "complete",
+  "training_gate_passed": false,
+  "training_gate_reason": "Engineering qualification only; matched experiment requires a full fit-only collection and frozen training contract"
+}
