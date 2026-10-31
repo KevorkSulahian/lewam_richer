@@ -7,10 +7,15 @@ Restoration success: original ordinary25/48 (prior34), original rich11/48 (16),
 history ordinary23/48 (35), history rich0/48 (11). No tested arm was rescued.
 The original-rich uncertainty interval includes zero; this is development evidence.
 
-Next: [prepare one corrective-loss-weight control](next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md).
-Proposed coefficient0.1, unchanged normalization and data exposure, with ordinary
-controls and frozen-reference retention guardrail. Not launched. No more buffer
-runs are pending; keep all historical evidence and Step1 frozen. Paid hold remains.
+Latest review: [31 October primary-source literature and gap review](literature/2026_10_31_RESEARCH_GAP_REVIEW.md).
+Recommended next is a saved-data correction/observability/coverage audit, then one
+justified retention or spatial-representation control. Correction-aware paired
+supervision, targeted collection and spatial-token encoders remain materially
+untested. Prior RSS preservation/frozen statistics are already tested and must
+not be advertised as new ideas. The [weight0.1 proposal](next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md)
+remains an optional ablation, not the uniquely justified next experiment.
+No new fitting, inference, feature extraction, simulator actions or paid work
+were launched by the review. Step1 and all historical results remain frozen.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show

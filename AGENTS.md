@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Latest review (2026-10-31): primary-source literature gap review COMPLETE.
+  Read research_v2/literature/2026_10_31_RESEARCH_GAP_REVIEW.md under experiments/
+  rich_supervision. Next recommended saved-data correction/observability/coverage
+  audit before choosing a retention or spatial-token control. Weight0.1 remains
+  optional and unlaunched, not an established fix. Existing RSS preservation and
+  frozen-statistics arms already tested; do not relabel as untested. Only one
+  fit trace schema spot-checked; no full-corpus audit or new inference/fits/
+  simulator actions/paid jobs. Step1 freeze and paid hold remain.
+
 - Latest (2026-10-31): buffer recovery COMPLETE. All192 unique outcomes:
   88 preserved +104 recovery; exactly one authorized interrupted-case retry.
   Restored scores original ordinary25/48 (prior34), original rich11/48 (16),

@@ -1,0 +1,44 @@
+{
+  "review_date": "2026-10-31",
+  "scope": "Targeted primary-source literature review and read-only repository/schema inspection",
+  "primary_urls": [
+    "https://arxiv.org/abs/2601.20130",
+    "https://arxiv.org/abs/2606.00537",
+    "https://arxiv.org/abs/2607.09825",
+    "https://arxiv.org/abs/2610.12818",
+    "https://arxiv.org/html/2412.09149v2",
+    "https://arxiv.org/html/2512.08333v3",
+    "https://arxiv.org/html/2603.09056v1",
+    "https://arxiv.org/html/2606.01865v1",
+    "https://arxiv.org/html/2607.18236v1",
+    "https://arxiv.org/html/2608.07065v1",
+    "https://arxiv.org/html/2610.08183v1",
+    "https://arxiv.org/html/2610.13578v2",
+    "https://arxiv.org/html/2610.32093v1",
+    "https://roboticsproceedings.org/rss19/p005.pdf",
+    "https://www.pi.website/blog/pistar06"
+  ],
+  "local_evidence_sha256": {
+    "experiments/rich_supervision/research_v2/HISTORY_PILOT_RESULTS_REPORT.md": "322b9210d252c524f90ab3b5cdb6fd04e5e071bbfef20090e0722cad5a5cd229",
+    "experiments/rich_supervision/research_v2/PROJECTOR_BUFFER_RECOVERY_REPORT.md": "6ee7f756a1f3ca8154ad385a571a212c8410a7164e42a37f4516a4f2431c1fd4",
+    "experiments/rich_supervision/RSS_RESULTS_SUMMARY.md": "5f08e5d8e84385accc92fde7a3a7e7b45cfdcac53eacc7f9897fd57fd194696b",
+    "experiments/rich_supervision/research_v2/next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md": "2708a6f382557fdc514ce63d8a87369d75cefa0373f0d49c4afc500b2e2c7913",
+    "lewam/rich_supervision/rss_training.py": "cce09ff00ae23162ece82112886113cb19895cfd45876809be5a20fd6a9f59a7",
+    "scripts/rich/collect_rss_corrections.py": "952b65c446f459b5e9d963ca1440616df41d59a1fded24205b3c7c2fde062360",
+    "lewam/rich_supervision/rss_corrections.py": "c85ce5060fc8ac546d47439fd09ac57908464b34d0c792b5721aa90101f9aedb",
+    "lewam/models/encoders.py": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f",
+    "lewam/rich_supervision/history_pilot_data.py": "51b16b28493bd9da62ba1e5deb236d673aab1338b45993b5dff35cc065c53717",
+    "lewam/rich_supervision/research_models.py": "dcc61711849f2ca3e110e98f48b822354d21bb81eb35f6a83c69e98bce9fe6e6",
+    "experiments/rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md": "e044a0760504cb3aca66ef3c896efee23833d9500d9f09418be87d540eb146b9",
+    "experiments/rich_supervision/research_v2/CORRECTED_LABEL_EVIDENCE_REPORT.md": "757783e4a4dfa32a80633b2eea90763b176bed213e0fad28e80c527d46ed529b"
+  },
+  "fit_schema_spotcheck": {
+    "path": "../artifacts/research_v2/information_cache_inputs_v1/demo_0_t120_s7007002.npz",
+    "sha256": "86600f4b2076bc5439b56531de9703271c1a77dfefbc074b20b6f153ba5362b0"
+  },
+  "frozen_paper_sha256": "e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504",
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_simulator_actions": 0,
+  "paid_jobs": 0
+}
