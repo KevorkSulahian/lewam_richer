@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Latest (2026-11-01): full paired collection V1 STOPPED, no retry. Two of64
+  untouched FIT episodes completed (410 actions,125 pairs,2 handbacks) before
+  the runner incorrectly reused write-once `write_new` for `progress.json`.
+  Read research_v2/PAIRED_COLLECTION_FULL_V1_REPORT.md and preserved failure.json.
+  Full collection/audit/three-arm fitting remain blocked; no paid work/training.
+  Any continuation needs a new versioned contract and explicit authorization;
+  never silently repeat demo_118/demo_120. Preparation commit fc16267.
+
 - Latest: revised paired qualification V2 COMPLETE; operational gate PASSED.
   Four separate FIT episodes,1035actions,331verified pairs,4handbacks; subsequent
   student actions73/236/9/65. Three teacher-assisted successes,one timeout.
