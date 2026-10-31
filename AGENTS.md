@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Paired qualification V2 AUTHORIZED (user "DO IT AND ... update the paper"):
+  PAIRED_COLLECTION_V2_CONTRACT.json; four separate fixed FIT episodes,1600actions
+  maximum,30minutes,no retries,$0paid. Release-aware takeover and stable-grasp/lift
+  state-based handback; require actual subsequent student execution. Inspect
+  paired_collection_qualification_v2 and its supervisor receipts; never repeat
+  old/new cases. Revised manuscript goes in docs/research_update_20261031;
+  preserve docs/rss2027 frozen source/PDF and distinguish exploratory findings.
+
 - Latest (2026-10-31): paired collection qualification COMPLETE, gate FAILED.
   Four fixed FIT episodes,857 simulator actions,487 independently aligned pairs;
   zero handbacks;3teacher-assisted completions,1timeout. This is engineering
