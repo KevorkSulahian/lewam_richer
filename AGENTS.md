@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Source encoder lock AUTHORIZED (2026-10-31 user "do it", "continue"): two
+  original-architecture local fits and two48-case evaluations under
+  research_v2/SOURCE_ENCODER_LOCK_CONTRACT.json. Full encoder weights/buffers
+  locked; no retries/expansion/paid work. Native3disposable-update preflight passed;
+  suite275passed/18skipped,9native targeted passed. Inspect
+  ../artifacts/research_v2/source_encoder_lock_execution_v1/status.json and
+  source_encoder_lock_supervisor_v1/exit.json before continuing. Never duplicate
+  started/completed arms. Contract sources immutable during execution.
+
 - Latest (2026-10-31): saved correction signal audit COMPLETE. Read
   experiments/rich_supervision/research_v2/SAVED_CORRECTION_SIGNAL_AUDIT.md.
   All113 fit traces/68episodes/7791starts hash-verified; no rejected-proposal or
