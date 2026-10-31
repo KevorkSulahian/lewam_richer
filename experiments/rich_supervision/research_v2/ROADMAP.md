@@ -8,14 +8,13 @@ history ordinary23/48 (35), history rich0/48 (11). No tested arm was rescued.
 The original-rich uncertainty interval includes zero; this is development evidence.
 
 Latest review: [31 October primary-source literature and gap review](literature/2026_10_31_RESEARCH_GAP_REVIEW.md).
-Recommended next is a saved-data correction/observability/coverage audit, then one
-justified retention or spatial-representation control. Correction-aware paired
-supervision, targeted collection and spatial-token encoders remain materially
-untested. Prior RSS preservation/frozen statistics are already tested and must
-not be advertised as new ideas. The [weight0.1 proposal](next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md)
-remains an optional ablation, not the uniquely justified next experiment.
-No new fitting, inference, feature extraction, simulator actions or paid work
-were launched by the review. Step1 and all historical results remain frozen.
+Saved-data audit is now [complete](SAVED_CORRECTION_SIGNAL_AUDIT.md): all 113 fit
+traces verified, no archived rejected proposals/controller memory, 490 sampled
+post-takeover rows cover all four physical stages. No observability cause proved.
+The [next specified control](next_steps/08_SOURCE_REPRESENTATION_LOCK.md) locks
+the entire source visual encoder with matched ordinary/rich arms. Preparation and
+execution remain pending; no fit, inference, simulator action or paid job launched.
+Weight 0.1 and spatial-token alternatives remain deferred. Step 1 stays frozen.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show

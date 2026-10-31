@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Latest (2026-10-31): saved correction signal audit COMPLETE. Read
+  experiments/rich_supervision/research_v2/SAVED_CORRECTION_SIGNAL_AUDIT.md.
+  All113 fit traces/68episodes/7791starts hash-verified; no rejected-proposal or
+  controller-memory fields.1038 post-first-success actions;38 duplicate RGB excess.
+  Corrected stage sample490fitrows; observability unresolved, not proven causal.
+  Next specification next_steps/08_SOURCE_REPRESENTATION_LOCK.md: full encoder
+  lock, matched original ordinary/rich; runner/preflights/execution pending.
+  No new fits/inference/simulation/paid work; preserve old contracts and Step1.
+
 - Latest review (2026-10-31): primary-source literature gap review COMPLETE.
   Read research_v2/literature/2026_10_31_RESEARCH_GAP_REVIEW.md under experiments/
   rich_supervision. Next recommended saved-data correction/observability/coverage

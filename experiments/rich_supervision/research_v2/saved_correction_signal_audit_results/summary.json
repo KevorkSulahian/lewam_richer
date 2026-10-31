@@ -1,0 +1,51 @@
+{
+  "continuation_quantiles": {
+    "max": 252.0,
+    "median": 41.0,
+    "min": 22.0,
+    "q25": 29.0,
+    "q75": 94.0
+  },
+  "controller_internal_state_fields_present": false,
+  "episodes": 68,
+  "exact_current_rgb_duplicate_excess": 38,
+  "exact_current_rgb_unique": 7753,
+  "joint_success_traces": 76,
+  "limitations": [
+    "No inference, training, simulation or sealed scoring",
+    "Successful progress-controller traces only; not all attempted corrections",
+    "Physical stage is not controller phase; sampled stage counts are not full-corpus counts",
+    "Nearest-neighbor feature distance cannot prove visual ambiguity or impossibility",
+    "No effective sample size or successful solution-mode count inferred from unique frames"
+  ],
+  "nearest_neighbor_action_mse_median": 0.1604363317849427,
+  "nearest_neighbor_feature_mse_median": 0.10840458675831072,
+  "nearest_neighbor_rows": 490,
+  "onset_action_mse_median": 2.2110252994350956,
+  "paired_rejected_proposal_fields_present": false,
+  "progress_only_traces": 37,
+  "sampled_episodes": 68,
+  "sampled_post_takeover_rows": 490,
+  "sampled_stage_counts": {
+    "0": 101,
+    "1": 61,
+    "2": 208,
+    "3": 120
+  },
+  "schemas": {
+    "actions,pixels,post_states,states,success": 113
+  },
+  "scope": "All 113 fit correction traces; cached fit-only post-takeover stage/feature subset",
+  "starts": 7791,
+  "takeover_counts": {
+    "80": 64,
+    "120": 49
+  },
+  "total_post_first_success_actions": 1038,
+  "traces": 113,
+  "traces_per_episode": {
+    "1": 23,
+    "2": 45
+  },
+  "traces_with_native_success": 113
+}
