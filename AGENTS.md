@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Latest (2026-11-01): full paired collection COMPLETE, operational gate FAILED.
+  64 untouched FIT episodes,15050 actions,5208 independently verified pairs in45
+  episodes,34 handbacks,49 teacher-assisted successes. Eleven intervened episodes
+  had no handback, so matched three-arm fitting/evaluation is STOPPED. Read
+  research_v2/PAIRED_COLLECTION_FULL_REPORT.md and paired_collection_full_results/
+  summary.json. V1 stopped on progress overwrite; authorized V2 fixed only that
+  bookkeeping and ran the62 unattempted episodes. No paid work/training/retries.
+
 - Latest (2026-11-01): full paired collection V1 STOPPED, no retry. Two of64
   untouched FIT episodes completed (410 actions,125 pairs,2 handbacks) before
   the runner incorrectly reused write-once `write_new` for `progress.json`.

@@ -1,12 +1,11 @@
 # Research roadmap after the negative result
 
-Current milestone: [revised paired qualification V2 passed](PAIRED_COLLECTION_V2_REPORT.md).
-Four separate fixed FIT episodes produced331 verified pairs and4 handbacks, with
-73/236/9/65 subsequent student actions. Three teacher-assisted completions and
-one timeout are engineering outcomes, not learned-policy improvement.
-The [first qualification failure](PAIRED_COLLECTION_QUALIFICATION_REPORT.md) remains
-preserved; no old cases were repeated. Next is a fixed full fit-only collection
-contract and matched three-arm data/runner preflight; those stages have not run.
+Current milestone: [full paired collection completed but failed its operational gate](PAIRED_COLLECTION_FULL_REPORT.md).
+The 64 untouched FIT episodes produced5,208 independently verified pairs across45
+episodes and34 handbacks. Eleven intervened episodes did not hand back, so the
+matched three-arm fits are stopped. The49 teacher-assisted successes are collection
+outcomes, not learned-policy improvement. Earlier qualification and stopped-V1
+records remain preserved; no completed episodes were repeated in V2.
 
 [Extended manuscript](../../../docs/research_update_20261031/paper.pdf) and
 [complete evidence ledger](../../../docs/research_update_20261031/RESEARCH_LEDGER.md)
