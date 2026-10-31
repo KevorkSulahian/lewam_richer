@@ -8,6 +8,9 @@
   ../artifacts/research_v2/source_encoder_lock_execution_v1/status.json and
   source_encoder_lock_supervisor_v1/exit.json before continuing. Never duplicate
   started/completed arms. Contract sources immutable during execution.
+  Persistent finish service lewam-source-encoder-lock-finish-v1 waits for clean
+  exit, validates/reports and commits/pushes only result files. Check supervisor
+  finish_complete.json or finish_failure.json; never duplicate report writes.
 
 - Latest (2026-10-31): saved correction signal audit COMPLETE. Read
   experiments/rich_supervision/research_v2/SAVED_CORRECTION_SIGNAL_AUDIT.md.

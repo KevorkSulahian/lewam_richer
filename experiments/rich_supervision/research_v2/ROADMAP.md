@@ -12,8 +12,13 @@ Saved-data audit is now [complete](SAVED_CORRECTION_SIGNAL_AUDIT.md): all 113 fi
 traces verified, no archived rejected proposals/controller memory, 490 sampled
 post-takeover rows cover all four physical stages. No observability cause proved.
 The [next specified control](next_steps/08_SOURCE_REPRESENTATION_LOCK.md) locks
-the entire source visual encoder with matched ordinary/rich arms. Preparation and
-execution remain pending; no fit, inference, simulator action or paid job launched.
+the entire source visual encoder with matched ordinary/rich arms. Native preparation passed and local execution is now authorized/running under
+[SOURCE_ENCODER_LOCK_CONTRACT.json](SOURCE_ENCODER_LOCK_CONTRACT.json). Two fits
+and two48-case evaluations only; no paid jobs or retries. Persistent services
+`lewam-source-encoder-lock-v1` and `lewam-source-encoder-lock-finish-v1` own
+execution and completion reporting respectively. Check workspace artifacts
+`source_encoder_lock_execution_v1/status.json` and supervisor exit/finish receipts
+before continuing; do not duplicate work. The finisher launches no experiments.
 Weight 0.1 and spatial-token alternatives remain deferred. Step 1 stays frozen.
 
 Latest completed increments: saved-readout history perturbations show large
