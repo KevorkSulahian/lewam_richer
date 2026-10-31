@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Latest: revised paired qualification V2 COMPLETE; operational gate PASSED.
+  Four separate FIT episodes,1035actions,331verified pairs,4handbacks; subsequent
+  student actions73/236/9/65. Three teacher-assisted successes,one timeout.
+  Read research_v2/PAIRED_COLLECTION_V2_REPORT.md. No policy learning gain claimed.
+  Full collection/three-arm fitting/fresh confirmation remain unexecuted.
+  Extended nine-page paper in docs/research_update_20261031 includes all steps
+  and failures; original docs/rss2027 source/assets/PDF stay hash-identical.
+  Review RESEARCH_LEDGER.md and build_receipt.json in the revised directory.
+  Suite282passed/20skipped;9native targeted passed. No paid work.
+
 - Paired qualification V2 AUTHORIZED (user "DO IT AND ... update the paper"):
   PAIRED_COLLECTION_V2_CONTRACT.json; four separate fixed FIT episodes,1600actions
   maximum,30minutes,no retries,$0paid. Release-aware takeover and stable-grasp/lift

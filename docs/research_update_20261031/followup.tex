@@ -1,0 +1,82 @@
+\section{Exploratory follow-up: scope and sequence}
+This extended research version preserves the original confirmed experiment and adds the subsequent local research program. It is not a claim that every diagnostic was prospectively specified before the original result. Later steps were chosen after inspecting earlier development findings. The original submission candidate remains separately archived; this expanded document is not certified to meet a conference page limit.
+
+The follow-up uses the original TRAIN population, subdivided by source episode into 72 fit, 24 development, and 24 audit episodes. Corrections sharing a source episode remain in its partition. The frozen source checkpoint has prior pretraining exposure; grouping does not make those images unseen to the source. The initial information-probe audit was scored once. Later corrected-label and action-history analyses use fit/development only, without rescoring that audit. Policy pilots repeatedly reuse 24 development initializations with two flow seeds. These are 24 episode groups, not 48 independent initializations, and are distinct from the original 50-initialization confirmation.
+
+The local runtime preflight checked native source/wrapper parity, real TRAIN-window loading and simulator restoration before extraction. Versioned contracts, source/configuration/data hashes, per-call receipts and failed/partial artifacts remain in the evidence ledger. A failed earlier paid mechanism attempt remains closed and unmeasured; local follow-ups are separate studies. The original full Tool Hang study, hardware validation, larger-model comparison and cross-task replication remain incomplete or unexecuted.
+
+\subsection{Representation cache and initial readouts}
+The first cache contains 3,720 causal windows: 12 sampled starts from each of 120 ordinary TRAIN demonstrations and all 190 successful progress-controller traces, including 59 progress-only successes excluded from the original joint-success study. It extracts trunk summaries, keypoint maps, pre-projector coordinates, projected latents and four transformer-layer representations. Privileged simulator state is diagnostic only. Fit/development/audit contain 2,220/732/768 rows.
+
+Initial audit results reported geometry ridge MSE 0.1644 from keypoint maps versus 1.0161 mean baseline and 0.0044 persistence; visual corrective-action ridge MSE 0.4269 at transformer 0 versus 0.1486 previous-action persistence; stage accuracy/macro-F 1 0.9388/0.9138 from keypoint maps. Geometry and stage labels were subsequently found to describe the previous state, while the geometry persistence baseline used the current state. Those geometry/stage values are historical, superseded evidence, not valid current-state claims. Action targets were unaffected. No favorable audit rescore replaced the old record.
+
+\subsection{Incremental action information and the prefix correction}
+On 444 development rows, visual-plus-previous-action residual ridge reached normalized MSE 0.0895, versus 0.1605 persistence and 0.1236 for the best learned history-only control, improving 21/24 episode averages against that selected control. This initially pooled frozen-policy prefixes with expert suffixes. The source audit found that 277 rows precede takeover and only 167 contain actual corrective actions.
+
+On those 167 corrective rows, visual-plus-history MSE is 0.0829, versus 0.0901 matched history ridge and 0.0936 persistence. Paired descriptive intervals for both improvements include zero. Sharp action changes comprise only 16 rows; their promising readout differences are not robust evidence of a causal bottleneck. A probe using recorded previous actions also need not behave similarly when conditioned on a learned policy's own commands.
+
+\subsection{Robustness and corrected physical labels}
+The fixed visual-plus-history readout degrades from MSE 0.0829 with clean history to 0.1313 and 0.2746 under the declared 0.25 and 0.50 noise conditions. Missing and delayed commands also degrade predictions. At a four-step delay, history-only MLP is better: 0.7325 versus 0.7457. This is offline input sensitivity, not closed-loop robustness.
+
+Current-state geometry/stage labels were reconstructed on fit/development while preserving the original feature bytes. Corrected development visual geometry ridge MSE is 0.1698 versus 0.0038 for causal previous geometry; nonlinear visual stage accuracy/macro-F 1 is 0.9399/0.9273. Strong four-stage readability does not establish that the learner observes precise control geometry or the teacher's internal phase and memory. Spatial averaging loses useful information, but this is not a controlled spatial-token policy comparison.
+
+\subsection{Component gradients}
+A frozen-source diagnostic used 24 ordinary and 24 strictly post-takeover corrective windows from 12 fit episodes, arranged in six paired batches with two matched flow draws. Corrective-action gradient norms were 7.6--10.8 times ordinary norms across the backbone, projector and transformer blocks. Median cosines were weakly positive, approximately 0.014--0.068 for these groups; broad systematic gradient opposition was not established. Ordinary and corrective windows were not state/stage matched. Norm differences therefore do not prove a causal explanation or calibrate an optimal loss coefficient. No optimizer updates were made by this diagnostic.
+
+\section{Native action-history pilot and adaptation controls}
+A causal executed-command tracker and opt-in history adapter were implemented with explicit acknowledgment after simulator execution. Synthetic/native parity, history masks, reset behavior and source checkpoint loading were checked. The complete fit inventory contains 72 ordinary episodes with 10,640 starts and 113 progress corrections from 68 fit episodes with 7,791 starts (76 joint-success and 37 progress-only traces). The global 190-trace corpus was not used indiscriminately for fitting. A fit-only cache retained 185 shards/29,616 frames; preparation and engineering checks are not efficacy results.
+
+Four arms---original/history architecture crossed with ordinary/rich data---started from the same source with adaptation seed 7. Each trained for 10 complete passes, 26,600 updates and 106,400 ordinary examples. Rich arms additionally received 77,910 corrective examples at unit weight. Only the fixed pass 10 endpoints were scored, with the same 48 development cases per arm and frozen reference. Table~\ref{tab:followup-controls} includes all outcomes, including subsequent controls.
+
+\begin{table}[t]
+\caption{Exploratory adaptation controls: successes/48 reused development cases. The frozen reference scores 43/48. Buffer restoration modifies the final checkpoint only; full encoder lock is a separate training intervention.}
+\label{tab:followup-controls}
+\centering\begin{tabular}{lrrr}\toprule
+Arm & Full adaptation & Restore buffers & Encoder lock\\\midrule
+Original ordinary &34&25&43\\
+Original rich &16&11&41\\
+History ordinary &35&23&---\\
+History rich &11&0&---\\\bottomrule
+\end{tabular}
+\end{table}
+
+Neither rich pilot passed the added-benefit screen. Training objectives declined despite lower task success. Saved-artifact analysis found every update clipped at norm 1 and projector running-variance drift of approximately 27--30\% for ordinary and 58--73\% for rich adaptation. Learned weights also changed. The trunk uses GroupNorm; the relevant running statistics are in the projector BatchNorm, so a blanket trunk-BatchNorm explanation would be incorrect.
+
+\subsection{Inference-only buffer restoration}
+Restoring the two projector running-statistic buffers from the source did not rescue any tested point estimate (Table~\ref{tab:followup-controls}). The original-rich restoration difference had an interval including zero. An interrupted first execution preserved 88 complete outcomes; an explicitly bounded recovery completed 104 remaining cases, including one declared interrupted-case retry. The final diagnostic contains 192 unique cases, not 280 independent outcomes. Partial artifacts and the interruption are preserved. This intervention does not test freezing normalization throughout training. Earlier RSS arms already used frozen running statistics and output preservation; those are not newly untested mechanisms.
+
+\subsection{Full source visual-encoder lock}
+A subsequent two-arm experiment froze every visual-encoder parameter and buffer, including keypoint/readout/projector parameters, excluded them from AdamW and held the encoder in evaluation mode. The downstream model retained the original optimizer/objective recipe. Native checks covered three disposable optimizer updates, parent mode changes and reload; those engineering weights were discarded. Both research endpoints exactly preserve all 71 encoder state tensors.
+
+Locked ordinary completion is 43/48 and locked rich 41/48. Rich minus locked ordinary is $-4.17$ percentage points, with episode-grouped descriptive 95\% interval $[-14.58,+6.25]$. Relative to the historical full-adaptation endpoints, differences are $+18.75$ points for ordinary (interval $[0,+39.58]$) and $+52.08$ for rich ($[+39.58,+64.58]$). These intervals use 10,000 paired episode bootstrap replicates with both flow seeds grouped; they condition on one adaptation seed and one pretrained source and are not multiplicity-adjusted.
+
+The intervention substantially reduces prior degradation on this panel, but does not demonstrate additional benefit from corrections. Its predeclared screen required at least 41 rich successes and at least three more than matched ordinary; the second condition fails. Encoder weights, buffers and forward-mode semantics were restricted together, so the result does not isolate a single causal component. The variant is closed without an endpoint, coefficient or frozen-subset sweep, and without new confirmation.
+
+\section{Correction-signal audit and paired recording}
+A targeted primary-source literature review motivated distinguishing representation structure, teacher observability, paired correction information, retention and collection coverage. It did not reproduce external methods or justify claiming an optimal larger architecture. Spatial-token, alternative embedding, larger-capacity and retrieval/alignment comparisons remain unexecuted hypotheses. A proposed correction weight 0.1 was not run and must not be counted as evidence.
+
+A saved-data audit verified all 113 fit correction trace hashes, 68 source episodes and 7,791 starts. There are 64 takeovers at step 80 and 49 at step 120; 45 episodes contribute two traces and 23 one. Continuation length has median 41 and range 22--252 actions. There are 1,038 actions strictly after first native success (13.32\%) and 38 exact current-RGB duplicate excess frames (0.49\%). Post-success retreat may be useful; neither it nor correlated windows were silently removed.
+
+None of these 113 archived schemas contains a separate same-observation student proposal or the teacher's internal phase, timers and targets. Among 490 corrected post-takeover fit rows, physical stages comprise 101 ungrasped, 61 grasped, 208 raised and 120 on-peg samples. These are a sparse cache sample, not full trajectory-stage counts. Same-stage, cross-episode keypoint nearest neighbors have median standardized action disagreement 0.1604; lossy feature proximity and differing histories do not prove perceptual aliasing or contradictory labels. The median adjacent-action jump at takeover is 2.2110, but it compares different states and controllers, not a validated preference pair.
+
+\subsection{Transactional paired pipeline and first qualification}
+The new recorder writes intent before execution and acknowledgment only after the exact applied command returns. Student and teacher commands share an observation identifier and RGB/state hashes. It retains source checkpoint identity, base flow seed and draw index, teacher memory before/after, execution owner, intervention reason and handback. Unexecuted student commands are explicitly counterfactual, not observed failures. The teacher reference trajectory is saved separately. Student-owned execution uses two-action prefixes; during teacher ownership, pending student commands are cleared and a new proposal is queried at each current observation. Thus query cadence during intervention differs from student-owned execution.
+
+The first bounded qualification used four fixed fit episodes, at most 400 actions each. After 40 observations, takeover used lost stable grasp or less than 5 mm best distance improvement over 20 observations with unchanged grasp status. Handback required five consecutive commands agreeing within 0.1 in every dimension plus physical recovery. The gate required 20 acknowledged pairs in at least two episodes and handback in every intervened episode.
+
+All 487 pairs passed independent image/state/post-state hashes and action/acknowledgment alignment. Across 857 actions, three teacher-assisted episodes completed and one timed out; none handed control back. Two takeovers occurred only two actions before success, possibly reflecting normal release rather than a recovery need. One failed trajectory spent 290 teacher actions in pregrasp. These observations expose a collection-design problem, not a learned-policy comparison. The gate failed and dependent full collection, training and confirmation did not run.
+
+\subsection{Experimental paired flow objective}
+Only one teacher command is observed at each decision. Future closed-loop teacher commands are not fabricated into a same-observation open-loop chunk. For first-command candidates $T,S$, use shared flow noise/time and mean squared velocity errors $e_\theta(a)$. With frozen source $\theta_0$, define
+\begin{align}
+m &= [e_\theta(S)-e_\theta(T)]-\operatorname{sg}[e_{\theta_0}(S)-e_{\theta_0}(T)],\\
+L_{\rm pair}&=\operatorname{softplus}(-m).
+\end{align}
+This is a proposed reference-relative error surrogate, not exact log likelihood or a claimed implementation of another preference algorithm. Teacher designation is a preference assumption. Unobserved future action endpoints are identical zero placeholders and excluded from the error. Four deterministic evaluation-mode forwards share noise/time; the source receives no gradients, and the current model retains downstream gradients. The intended comparison adds this term to an identical teacher-imitation anchor, with matched ordinary and conventional-correction controls.
+
+Native engineering checks on real fit histories with synthetic candidate differences passed reference detachment, finite downstream gradients, unchanged weights/buffers and identical-candidate cancellation. Two earlier checks failed a $10^{-6}$ equal-source scalar tolerance; observed deviation from $\log 2$ was $1.43\times 10^{-6}$. Disabling attention fastpath did not resolve it and was reverted. The final check uses 64 float32 eps ($7.63\times 10^{-6}$). All failures remain visible. No optimizer update, learned-policy result or preference-quality validation follows from these tests.
+
+\input{qualification_v2}
+
+\section{What remains unestablished}
+The confirmed result remains negative. Probes measure predictability, encoder locking improves development retention, and recording qualifications test engineering behavior; none establishes added corrective-policy benefit. Full paired collection, three-arm fitting, fresh confirmation, spatial/embedding alternatives, larger models, Tool Hang replication and hardware tests remain incomplete. Future gains require a prospectively locked screen and separate confirmation; the original confirmation cannot validate a later-selected method.

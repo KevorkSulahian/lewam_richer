@@ -1,0 +1,33 @@
+# Research-step and evidence ledger
+
+This maps every completed research phase and material failed or deferred step discussed in the extended manuscript to its controlling report. The older paper remains frozen. Engineering checks do not establish policy improvement.
+
+| Step | Controlling evidence | Manuscript treatment |
+|---|---|---|
+| Original matched source and confirmed negative policy study | [RSS_RESULTS_SUMMARY](../../experiments/rich_supervision/research_v2/../RSS_RESULTS_SUMMARY.md) | Original core paper |
+| Earlier paid mechanism attempt closed unmeasured | [RSS_MECHANISM_REPORT](../../experiments/rich_supervision/research_v2/../RSS_MECHANISM_REPORT.md) | Appendix A; not retroactively completed |
+| Original Tool Hang program incomplete | [IMPLEMENTATION_STATUS](../../experiments/rich_supervision/research_v2/../IMPLEMENTATION_STATUS.md) | Scope and remaining work |
+| Native local runtime preflight | [LOCAL_PREFLIGHT_REPORT](../../experiments/rich_supervision/research_v2/LOCAL_PREFLIGHT_REPORT.md) | Appendix A engineering scope |
+| Information cache and initial probes | [INFORMATION_PROBES_REPORT](../../experiments/rich_supervision/research_v2/INFORMATION_PROBES_REPORT.md) | Appendix A; historical geometry/stage values superseded |
+| Incremental visual/history probes | [INCREMENTAL_ACTION_REPORT](../../experiments/rich_supervision/research_v2/INCREMENTAL_ACTION_REPORT.md) | Appendix A pooled result |
+| Prefix audit and timestep misalignment | [ACTION_TRANSITION_REPORT](../../experiments/rich_supervision/research_v2/ACTION_TRANSITION_REPORT.md) | Appendix A corrective-only subgroup |
+| History noise/missing/delay sensitivity | [ACTION_HISTORY_ROBUSTNESS_REPORT](../../experiments/rich_supervision/research_v2/ACTION_HISTORY_ROBUSTNESS_REPORT.md) | Appendix A offline robustness |
+| Corrected current geometry/stage labels | [CORRECTED_LABEL_EVIDENCE_REPORT](../../experiments/rich_supervision/research_v2/CORRECTED_LABEL_EVIDENCE_REPORT.md) | Appendix A; no audit rescore |
+| Fixed-fit component gradients | [COMPONENT_GRADIENT_REPORT](../../experiments/rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md) | Appendix A; not state/stage matched |
+| Executed-command adapter preparation | [ACTION_HISTORY_PREPARATION_REPORT](../../experiments/rich_supervision/research_v2/ACTION_HISTORY_PREPARATION_REPORT.md) | Appendix B engineering |
+| Native history integration and inventory | [ACTION_HISTORY_NATIVE_REPORT](../../experiments/rich_supervision/research_v2/ACTION_HISTORY_NATIVE_REPORT.md) | Appendix B engineering |
+| Matched cache and pilot readiness | [HISTORY_PILOT_READINESS_REPORT](../../experiments/rich_supervision/research_v2/HISTORY_PILOT_READINESS_REPORT.md) | Appendix B engineering |
+| Four-arm history policy pilot | [HISTORY_PILOT_RESULTS_REPORT](../../experiments/rich_supervision/research_v2/HISTORY_PILOT_RESULTS_REPORT.md) | Appendix B; all five scores |
+| Saved-checkpoint drift diagnosis | [HISTORY_PILOT_DIAGNOSIS_REPORT](../../experiments/rich_supervision/research_v2/HISTORY_PILOT_DIAGNOSIS_REPORT.md) | Appendix B; associations |
+| Interrupted buffer diagnostic | [PROJECTOR_BUFFER_RESULTS_REPORT](../../experiments/rich_supervision/research_v2/PROJECTOR_BUFFER_RESULTS_REPORT.md) | Appendix B; preserved partial work |
+| Completed bounded buffer recovery | [PROJECTOR_BUFFER_RECOVERY_REPORT](../../experiments/rich_supervision/research_v2/PROJECTOR_BUFFER_RECOVERY_REPORT.md) | Appendix B;192 unique cases |
+| Literature gaps | [2026_10_31_RESEARCH_GAP_REVIEW](../../experiments/rich_supervision/research_v2/literature/2026_10_31_RESEARCH_GAP_REVIEW.md) | Appendix C research agenda; no external reproduction |
+| Saved correction signal audit | [SAVED_CORRECTION_SIGNAL_AUDIT](../../experiments/rich_supervision/research_v2/SAVED_CORRECTION_SIGNAL_AUDIT.md) | Appendix C;113 traces |
+| Full source encoder lock | [SOURCE_ENCODER_LOCK_REPORT](../../experiments/rich_supervision/research_v2/SOURCE_ENCODER_LOCK_REPORT.md) | Abstract/conclusion and Appendix B; screen failed |
+| Paired recorder and native loss qualification | [PAIRED_COLLECTION_QUALIFICATION_REPORT](../../experiments/rich_supervision/research_v2/PAIRED_COLLECTION_QUALIFICATION_REPORT.md) | Appendix C; v1 gate failed and numerical-check failures |
+| Revised release/handback qualification | [PAIRED_COLLECTION_V2_REPORT](../../experiments/rich_supervision/research_v2/PAIRED_COLLECTION_V2_REPORT.md) | Appendix C; operational gate passed |
+| Paired full collection/training/confirmation program | [09_PAIRED_CORRECTION_PROGRAM](../../experiments/rich_supervision/research_v2/next_steps/09_PAIRED_CORRECTION_PROGRAM.md) | Unexecuted conditional stages; no positive learning claim |
+
+The0.1 correction coefficient, spatial-token replacements, larger architectures and retrieval/alignment methods remain proposals. The original RSS confirmation and repeated local development panel are separate populations and must not be pooled. V1 and V2 logging qualifications use different fit episodes, so their success counts are not a controlled comparison.
+
+Current next step: freeze a full fit-only paired collection contract and implement the matched three-arm training data path/preflight. Proceed to fresh confirmation only after the declared policy screen passes. No such execution was launched by the manuscript revision.

@@ -1,10 +1,18 @@
 # Research roadmap after the negative result
 
-Current milestone: [paired correction logging qualification complete; collection gate failed](PAIRED_COLLECTION_QUALIFICATION_REPORT.md).
-All 487 same-observation pairs passed the independent alignment audit across four
-fixed FIT episodes. No handback occurred; dependent collection/training/confirmation
-were not launched. No paid work. Next is a versioned trigger/handback design on
-separate fixed fit cases, not a bypass or retrospective threshold change.
+Current milestone: [revised paired qualification V2 passed](PAIRED_COLLECTION_V2_REPORT.md).
+Four separate fixed FIT episodes produced331 verified pairs and4 handbacks, with
+73/236/9/65 subsequent student actions. Three teacher-assisted completions and
+one timeout are engineering outcomes, not learned-policy improvement.
+The [first qualification failure](PAIRED_COLLECTION_QUALIFICATION_REPORT.md) remains
+preserved; no old cases were repeated. Next is a fixed full fit-only collection
+contract and matched three-arm data/runner preflight; those stages have not run.
+
+[Extended manuscript](../../../docs/research_update_20261031/paper.pdf) and
+[complete evidence ledger](../../../docs/research_update_20261031/RESEARCH_LEDGER.md)
+now cover all completed steps, corrections, failures and remaining proposals.
+The original Step1 manuscript remains frozen. The extended paper is not certified
+as a venue-length submission and no upload occurred.
 
 The [encoder-lock experiment is complete](SOURCE_ENCODER_LOCK_REPORT.md): ordinary
 43/48, rich41/48, frozen43/48. It reduced earlier degradation but failed the
