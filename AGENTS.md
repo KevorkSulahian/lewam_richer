@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Latest (2026-10-31): buffer recovery COMPLETE. All192 unique outcomes:
+  88 preserved +104 recovery; exactly one authorized interrupted-case retry.
+  Restored scores original ordinary25/48 (prior34), original rich11/48 (16),
+  history ordinary23/48 (35), history rich0/48 (11); no rescue. Systemd clean
+  exit verified. All192 traces/videos and four derived checkpoints audited;
+  suite275passed/17skipped,6native targeted, frozen paper audit passed. Read
+  experiments/rich_supervision/research_v2/PROJECTOR_BUFFER_RECOVERY_REPORT.md.
+  Next proposed next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md is preparation only;
+  no new fits/rollouts launched or paid scope authorized. Never rerun completed
+  recovery cases. Historical interrupted receipts remain preserved.
+
 - Recovery AUTHORIZED (2026-10-31 user "do next st eps"): exact
   research_v2/PROJECTOR_BUFFER_RECOVERY_CONTRACT.json,104 new attempts only:
   original-rich040–047 (040 explicitly retried),48 per history arm. Preserve88

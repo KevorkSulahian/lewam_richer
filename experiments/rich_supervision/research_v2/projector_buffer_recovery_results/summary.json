@@ -1,0 +1,1720 @@
+{
+  "arms": {
+    "history_ordinary": {
+      "prior_successes": 35,
+      "restored_successes": 23,
+      "total": 48
+    },
+    "history_rich": {
+      "prior_successes": 11,
+      "restored_successes": 0,
+      "total": 48
+    },
+    "original_ordinary": {
+      "prior_successes": 34,
+      "restored_successes": 25,
+      "total": 48
+    },
+    "original_rich": {
+      "prior_successes": 16,
+      "restored_successes": 11,
+      "total": 48
+    }
+  },
+  "contract_sha256": "7ded11ac9158c2a54a2fff1c4a0a403fe93bae48a94fe65ab5df894d2b6085f5",
+  "explicit_interrupted_case_retries": 1,
+  "files": {
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_000/intent.json": "d0f024aeffbf49989ac956a95b720acf4aaa3d6f39d73db8ee8aaf762ea9e978",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_000/outcome.json": "d9341b1fd9e22e8fba6459d05221f502510b24be01adf38cfde4105756704ecb",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_000/trace.npz": "3f4dde338a65eba8d68164b5c0239e1c9b0a1a3f57d8a03ae71881885333b9e0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_000/video.mp4": "cae81721e45c2837dd0ae019c4e2970bd7d6789637678d0146087f64b71fe264",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_001/intent.json": "efec3c511cd83b6912d6c0c79058971969824d44538de2b7db40355059b4a93f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_001/outcome.json": "1252f8041067d283ff975caf0b404390f02f6d0b7983a9d97bbb15b444dab41b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_001/trace.npz": "572aa24f1d1436279c9cedf0786e6958b4cd3882bcceb2aa7c62dcd59cdcf3f8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_001/video.mp4": "c29295c9f78e7319c6f1c319e9c53dbb48283b64a4c0720ef9252f294b42f210",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_002/intent.json": "c9261f10137e7485f39df08fef0b2492970b0597bd96f82dfdc0358b2d66c2b1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_002/outcome.json": "acb373e82e01e06c191d2aa0a6200108299a27d3e5d82fffc4b71b136d1d8a8b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_002/trace.npz": "94a6d41b3630075a21ba93a461735dbe432f6de8946d8d0f79aca455c613dd3e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_002/video.mp4": "7a76818878e401b81e701e5b065d2b96ef458f15665a282919b437a4c337caf6",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_003/intent.json": "4c6e0c9c07e5485af644a2c8701d56a11f1a069c7eb37e6b1e76f4084e92e418",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_003/outcome.json": "3536d6b20d9c052811492b6880128d6c0abae3f0be9391a99137008eee9c6a99",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_003/trace.npz": "e6e64c1b9092e299fb09c60c0d756eb8363a580920c57452759203b8fee65af1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_003/video.mp4": "c0acef62faf7391d1522a7541785a7d2f22d54747a15a327f386fb4be8552742",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_004/intent.json": "2d931906184f02023bfcea6ebd513e9cb1e914a687e5316f153c9b0ee9cba9e3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_004/outcome.json": "de43c5fc42dd9d4dd2382afe6ef2b43c25d0b6975dcc20e945e55458bd478a4d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_004/trace.npz": "58fff42da5ff004ec5dcaecf29c61d6c355a413df42604e226735a7a60e1d59d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_004/video.mp4": "d098ba4e2bb83003afe774b24b7aaf556206350929e71264be2305344cdf045a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_005/intent.json": "b689b957e1d8885841de95c27b59fc4cffba1fca979a3f3cae0c2c5f5276d447",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_005/outcome.json": "e7b97c9cd77b599586086585af119639826066a688a53aaf2cbd6d74d7f341e3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_005/trace.npz": "c36658a4a1f7559d6efd04a13c525d9a9310915b2802c5d9aba95bc5601fa778",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_005/video.mp4": "2fe562009d8b49df2bc741e5f05b3b84ca73780d51f08014007b137769c83e22",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_006/intent.json": "cb10470642ba6a71f76f871d717736d45e4a32437e7159dc6d4af3b0271b5eed",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_006/outcome.json": "a602a1d694be3539c033836e9fba3effb6f51a8258ed2286fd0a0a566cff2d3b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_006/trace.npz": "fea989c31939556535ecdd0d01b430379db078b63065ade40bac34a4bc40b64a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_006/video.mp4": "fe5a9bbe3237114af718b04a4db6d67409c5a899a0595ebc5b30ef1c8c9e7c5a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_007/intent.json": "06b6e9a185eee83454ef66a4f1940b45aff800ebc7f43668c9a369b9979a6f6c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_007/outcome.json": "cb5e05b0c38467d806fae29de6f1dbff32dd0ebc84ac38bcca7a4a216f15bcc9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_007/trace.npz": "3446f99bbaaa01105f6014841b0236ad5462035176cd6f5b7ac5f87f6b5d13e2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_007/video.mp4": "86f07dcb7f0d6b5386f1ccf3278a7197eefe2fc23c90598ecf4f6b5f45c749cd",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_008/intent.json": "5a08461f2cb9fc9217e03c9dcb6b3f25a02fa23b7cf7d1602d1c2795bc4e9f7f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_008/outcome.json": "f251f1c3892cac84fbf5d3aac1b3b2b8626f9501744a0e804528f6555f31de09",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_008/trace.npz": "49b77213599cbd55ea9d57118b459080b78f264720a91387b15757b80bc0f65e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_008/video.mp4": "56ac130ec4d4c50f986bdc9acbc7928c382af236a8910c0a31197621446b9a5d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_009/intent.json": "c6fe80a17f188ebfb03a74643bd97dcc6f82ba8227b1ca4633dc6ffd351c6e24",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_009/outcome.json": "5f1b3e93b8769f0ef08792467125e360a6c887b8d6a876805a4ef7eb63874783",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_009/trace.npz": "d49f746dfb53cddf09ffd86299b5ba0c25147d086122cf0740012e6f6de5c595",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_009/video.mp4": "84a0782e7805f62f7aab72c8493c1504cd41384c812d91000145298aeafcbb63",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_010/intent.json": "91fc2b15e4997d80f75e3a09007223c4048510e6a9824d02f9e2529afcfede7f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_010/outcome.json": "9bfdb79ba81372c4f61940c24d202f6ae23e251b63d190c81993bf693534ef41",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_010/trace.npz": "a601341f48b62878f6706e2b614670d6995cf108d1b58b3fdddc85d5c8e2baa3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_010/video.mp4": "b69da12dda9167d78808b3929f1d7ee6e21b65ee42a2a56648be094316eedcc3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_011/intent.json": "0e02f7b63a4492537056976d07875be06e499e0e8f737d980b3e9c7cdf31be98",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_011/outcome.json": "1a439e6a8a0ebecb9cca0969925882a77c3f0a56ba348ea01de574666c0f38b2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_011/trace.npz": "bd573c01ebaa11fe1ad6249985fdb68d6a53ad147025411992287a2c377c9b14",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_011/video.mp4": "ade5d31ce9226e8186be24ade5e4c3edbb0356d26b498c522725e70b9843bdaa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_012/intent.json": "30feb561d52970da88953bf0d738598af0f43c02afa3ad6f1137072684e14ad5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_012/outcome.json": "fd629f974dbd3503f8a68c116799696f36106f2b853d88143141a0b58430c3a5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_012/trace.npz": "04ad84e0e7949f75c516d55184f3c6323b6015a055ad8a86f210f4f06bc882ee",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_012/video.mp4": "99193b30eccb8ab6c3f18a65b2e4618811b0ad9a99fccdcddd2b101496fe5b5e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_013/intent.json": "d0ee8351538efa47266b60a8546142c04666ca821161644d9777c43ef67e87aa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_013/outcome.json": "7a2f4af4a87e6e7b203a4879582874f89335705fb30c42778bfeaf03ef5cc32b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_013/trace.npz": "9783dfac42de8f078796496ec61755af85c28e2a4a5f681c08eaefcda4e6a6d0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_013/video.mp4": "02b2ad71f3426975ef822986e181c24cc2f411115cb123fa636e458904585b60",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_014/intent.json": "90765a64505e39f28028e47847b18346181e3c3c1d86cb16f71a8da49a1da660",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_014/outcome.json": "002fd5b933728ce7cb492b82d02f3b12137d57b0a99423ac15bc3ba21ef4d638",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_014/trace.npz": "881776a4eb7859b0a5b7602de1a83823435b505a78d76bb611801bd575c460d4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_014/video.mp4": "9f7ffc8a632353a039cc9527928a003e5b5e34d3f903f57a8a0e662b3223702f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_015/intent.json": "b4a81fb0a72f4684ca6a710272628bd3f269c5c4ad9a2918d9dc3cf3d09ecb4d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_015/outcome.json": "b7f0a792b5ee96a537f0f6be2d742fd2bc161590e568a3aa981df85550a81bed",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_015/trace.npz": "3cbdb0ba7b4808787e111df92e232bef67b43b850144c41204cb9334f01d9240",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_015/video.mp4": "6495423b7e15b6a508769f4268655466c50dc2e9acf074d5385fee7135cc7096",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_016/intent.json": "3346b3ee57bfd5ff921ae3ed6672895dac3ba5bf8e707e1820aa40a8f060cc15",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_016/outcome.json": "d2d3fe89dd0e125a5e2149e88fd84bb61f2df10d5d12661dd498a9428d0d2298",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_016/trace.npz": "57e3d18f370fa2305d32f04c206c536c80062f39ed175435efb29d0a9fb4dc03",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_016/video.mp4": "b4d56d8b085412b5b3f8f3a08461524a2ca408015a0e380c75b4ff01d7af01a0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_017/intent.json": "da3fe21e38ca2c592d3e7e9190a251a8570502d74b16b028741249d1b549cb0a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_017/outcome.json": "2a48b4d56fe0122654c24ca77b023c7ff1c3d63f967e12743ed0853ee16c4527",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_017/trace.npz": "d47f0784fd1520b4274752c06e7240d7f6a50785ff8e80cb46eeb49e2951cac7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_017/video.mp4": "83f4bb2e86092eba7a9169bbc6b9726629050fa2feb5b7cf74b112054014b383",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_018/intent.json": "b880fd03ca92932f98b44b90339869696d8c88d8efd47b6ec8f0ced7e4cd6f0c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_018/outcome.json": "af2ec5ce9e311f3ada80c72c1e49b4742c692bfcd81e798413205bb27469eec8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_018/trace.npz": "ea14544e9f63f9b33f27553c5a7c270cc24fd113cba80b4665c7284d9994309b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_018/video.mp4": "9122ac2c562879e9d626bb6f18682bdff1f4c587b181fb1047aee3d6f160c333",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_019/intent.json": "b7d9aa50292436b1ecbc7d7d244b56d1e37eb5914357978b939a4c3ae344515e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_019/outcome.json": "d5e608e2d200724efce9b4269b3a6300f2e7dc9c2a90c801f534fc1ba7fd68c4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_019/trace.npz": "eafa6cc0b03a9a3ba928cba3135f96e87e665738bd5e7e703d6c0362a3a25ca8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_019/video.mp4": "42a4974916a0cc8822afed7768b0ea992c2e3dba47a85230f9ee91ca3896b0f2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_020/intent.json": "d41188e69cd0dd012b76ba1d8f22b6987442f4738b8cd5d4bdc265ca1bff32d0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_020/outcome.json": "6eb8619b976ef995308b09394e5b98a51e7c8c0fe9468c36ba914fa1566d57c9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_020/trace.npz": "eecf551885eec4b249905538454e2e0713bee814d4bde6f81bc872ac01aafe55",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_020/video.mp4": "8fb09eb2ddcafd01d47601defbd426e818e7bc4f0d019017a4024a929032fe7a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_021/intent.json": "9daeb77c02e8c962c9f61c229ff16a1e6d3294f4be0d22d5b93edea4150bc25f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_021/outcome.json": "b019e844b025eedab8371b9045108dbb2b93d7c2ca5afd755de70633e2937417",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_021/trace.npz": "37a0e683ac0224e73c50a20879068f0791fcc88cb45076d7b08b86e5346efcde",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_021/video.mp4": "fd9ba673bb3b029d4a9fcca5a7d05123e2524a0eb93ec146ea525da96ded7627",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_022/intent.json": "5efdac50d7aa84a4a9263d659658fc77454237ba0a1848b8e3ebb657c3349dc1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_022/outcome.json": "f72a81ce4b1c0135cd1fe49eb8f6b59b0af30e9fcca9eb366d176cfccfb4c288",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_022/trace.npz": "319ae4a8728663f0aecc7f86825897120994e34f75fae2799e86ff793a4bce90",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_022/video.mp4": "624bdec675b2d6756c1682b64e8b32a8e8323ae9e43c9dde18d9c1154f7945da",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_023/intent.json": "3f2eb1095f6515daca863b0d7c8c49c27e9ca0fb1bb502d7c84eceafe8b4610c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_023/outcome.json": "bbca3e3fff2152ebf3085a1c39eb950bfded7742d28a71758aad1be9f5e11a9e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_023/trace.npz": "ae77a14560cacb3bf715976cc604ed6c2fd04d4e26505b53ac9320247f204c48",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_023/video.mp4": "5184aae68cc45166956033ba70d878cd383435a186758ea786494b92ef4f9cc9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_024/intent.json": "f409d0faac831fe3d915892ae97e29b1fc3b815bd7abdfad41427b58be019c85",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_024/outcome.json": "3c8f688823c8fc94e751945c7109a66a6ca6bc81397f765145f7d3f05433c3be",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_024/trace.npz": "e09090912f27e71b589cafe15a69d9392b666dc76b61a59ac8f6ae4cadcfddde",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_024/video.mp4": "a6700f33a0a5d24acd6d9936248f81fd1899201e2dff0d6d51ff9e8c1f6df61d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_025/intent.json": "4e1dc9b10f561bc38c9dbfd4392016c5bb569e6e001302bae26b9240876af075",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_025/outcome.json": "b1a7b16d3d53a9a7832975ce11875a97bc0abb9209620ba852b693086da24dbb",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_025/trace.npz": "33c451fb56fbc00f828877d9a6a0a3eae0acb224369f6c15dd6036104237d24e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_025/video.mp4": "b7d58de83ec73fdd2955cfe567344f1e4d7bc5360172acf60a869f03b481f5aa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_026/intent.json": "ae703aded98fb1aef9a2936ff6b3257b8090ed673d46c0a56d523a0b8205112b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_026/outcome.json": "a791e7ff4a8260a2b1e2532637b8bc4d1be30a5209213cb8abf92dd5c6ea024d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_026/trace.npz": "dea78b4731314ece4e0b4b994724b4545f4f950179fa72a7b786511e23ade832",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_026/video.mp4": "37e1ed3d3c2d7d38b629c6dbd3f436fbce17980d7feee99b439cae88d2faf0ae",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_027/intent.json": "753679ea34063ab5a5023afde5960809130ae03e145f639d3bfadaac1ba6caf7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_027/outcome.json": "35b4c49305127d9f79b37d6bc3c6cd1262e9fee07ccff49d655e261b0b30c0e4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_027/trace.npz": "ccd0ae102ea488a4604f6b7938f7404fd82e4a12b43265a8bdc853b4a5d594b0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_027/video.mp4": "79c60160411afae9a502f47623ce701225cee3c4c077fcf6aaf57557f0b550e6",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_028/intent.json": "ea569fda78abd06f2653ef01d426a071ea3f1c658246631f92b5c0c51b40e2b2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_028/outcome.json": "502103c6701c5c6285f1335f1ec45a0dba8c1db3ec5cb72cf58ea1ab6d4b2ec5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_028/trace.npz": "49e8f0694f41de43e5e15b0854d09c56c61585b779a8376c7b945139e6fc1169",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_028/video.mp4": "af2e371b4bcce15417cd8ebe661a7a3f12e8016e55d71a2c41428ca9d9dd0e1c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_029/intent.json": "d86110fc3bff14232a7299b0658a897678759dca68241758f4a4d5c3b11d4e0f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_029/outcome.json": "e3250056f17e85ffc3177e53dbd62c4eaf6004281a25ee8114ced8798118d20c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_029/trace.npz": "387ad77bdedec42a24cd6b3e795ba60485fb2a6a33a9a61ccae7dc3616112b44",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_029/video.mp4": "8c5c515c49151ec20a08732eb93f7550ee9f67e2a045f49fb7272919ab7e1e43",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_030/intent.json": "bb27f6735d253ef1453440131e3b87719e17f0089f8a058521f74ea7b28398e4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_030/outcome.json": "a6a723d75013980464690090000e57f34f12980dd3f3be48a78d3cceb52870ba",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_030/trace.npz": "1667fcbed1b603b3d470e6159923de9ae21a02306a470450f77a61c469d1d2e7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_030/video.mp4": "1397571ab67c2576895a772298952fb0857ca8808acea5ec1613f6ccc4123221",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_031/intent.json": "97bcdba8dc8bcaf252daa131cd14f5858c06847aa229015aaae57149fb437cef",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_031/outcome.json": "5bdf73ba1b08157c91e0b993b4e79ad1301c192d3da1dd7c95383844b94bc489",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_031/trace.npz": "1e5a52024e0114062367af929a7a1c8ff075b2a8759465469c78c9419067a3a0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_031/video.mp4": "e5e6b8e51b77cdd57c068eb04aa4edd3ee9817dfa29da59fe03645e441c3af8a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_032/intent.json": "27b5e77b61e400d73d8571812c4e5df9841e7a0f33fedc2e47d2d6463b4c103d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_032/outcome.json": "2ffc847c9e2c89ec7402ff2e82fc8089efca15da715bed123177862c1d99456c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_032/trace.npz": "d8db559766ca79f6ca5609b5b6a39efcb065999ad52ff7f86a4fe02af7369a13",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_032/video.mp4": "699559292226f24d9e290c126b2a523bf467cff0e80eae7aa5fe38c44f7103ed",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_033/intent.json": "1e6df3b5a663d6f181c5ddbbadac5f2ee9629a69a79b3a29487e7a3b599adc3d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_033/outcome.json": "fe6012a5e627ecb4e5c45d8efc99aa0865e443f7ae1f46295a82296aeabd27c4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_033/trace.npz": "f3fe0dc9cac2f63f99ffba6e6254c51b700104eb25fe96703da74341b43f8300",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_033/video.mp4": "df37b5221a76667dfe90914d7011d2111ebde3199eb617c3a6e81e4999d2bc05",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_034/intent.json": "9f72fd29de439696a1c54cd367f4145aee727c2d3735931e0a0195298545c04f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_034/outcome.json": "23939d66acc839bd7a0b4750a11498413eea67dd4c5722759f69260b9ad28f5c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_034/trace.npz": "1079524bfced944dbafcf68be4db874c3b8f406374f124add30865a795d9d9ac",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_034/video.mp4": "096ade2f6f31c75eae7c21b17e7f9bc9d977a984a2955d28289d005b659bd656",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_035/intent.json": "71913ccb9651adaa52139c9ccdb86e0e004a3744ff5c6fa8e1a3e98cc6cb3d40",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_035/outcome.json": "f662b0aa0087a0fd7857caff9f6cb586f7c0a5f4131087403e255f04d25b279c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_035/trace.npz": "50286df6a729c0b79cf1b9b863bf4e4c4b183f895c2a121e82d81813c10f86da",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_035/video.mp4": "4386b98d4f3fc002008301d95db580001b8aba00d80f8c86572963dbc134cf63",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_036/intent.json": "ea927192b50d5795983f00dcd0a3c504edde2e0e7aa7755e81678ec66d77dba5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_036/outcome.json": "52ceb73d551031507b074e55cfe0bc75b43ba2e1338f190f1e898f2794b9bbf6",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_036/trace.npz": "7333d8c1b1b82a6b559c56afbd3f20d84ad74fa117ae5b93ff422b78c6c1181f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_036/video.mp4": "8920f6d4a7679574251425aebffb04239fcf8591adb35f2e44bed1ef45b9b072",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_037/intent.json": "5376b3f1b4a80de1ac1774274626059fa55686fa6b39784928fac59eb8ddbdc2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_037/outcome.json": "94f057d0f469375f5571681f67115dd9d848df0c4ea079e7d68450402f03d53b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_037/trace.npz": "ee99c29fa403f19cd7202fc01f492d2771b70358f7f3170bd18ac1021dfa9421",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_037/video.mp4": "1ffa71dd7743be6b337198c4a0ea6b76efda7a2ddde331ac9c8604e436710c9d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_038/intent.json": "d2bdd31ce7f6656b672b0c8688458fda5eeb434059bf0623cab4c1a447a4ff08",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_038/outcome.json": "d469f7d8d3f90c786bb12adbcd34830a6b187d0d4d4addc854fdc669dff14ba2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_038/trace.npz": "45c34b3f99970a69ba594e2f3b395ba37bfb86e594f32d60f6239bc340ecc2b9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_038/video.mp4": "fb1cca67709f1e914e156b4d190512fbd1a767e845b01235556beb24ce9b1d04",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_039/intent.json": "32bbbfd0efc7e9d420395b393c9bee2d81f5d8596666fa8c521ae2e519f7e237",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_039/outcome.json": "9a91c5d7e44f5154a33b012e6c9900352af317405059f451d348f6b00724dcce",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_039/trace.npz": "89eb1678ce42fb601fb4b90aeb07804dc2726d2778018e98814b1aaa0eb492d0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_039/video.mp4": "eabbddfb0ff89d729f26d83966389cbbe85f588bcd945cca95a5e9192884554c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_040/intent.json": "b34368c4255749ec62aa7c495fa128fdee15388a97d018baef84d428a506c591",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_040/outcome.json": "437c3691944d08367e437c2e29b59f12bcedc894c24e6cbf5f9deda334d148fa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_040/trace.npz": "10eed9a0bd6c87d92b1ee4f20d2b8ec0a73b63105d2f40b7170fce0b79697f0f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_040/video.mp4": "0afdbbb8987b4acc21aae9a1820d45ee6a93160e473882f2988ecbc6e968722f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_041/intent.json": "87d8c711aad73db1f619fc49e3c4ffc509bd2fa37255b094b178931c7fe0d428",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_041/outcome.json": "bb85ddf50e61211289475ad56427bfbcf0f50a20a877dec27a9b23d247434377",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_041/trace.npz": "2d13f1bbb3f66f0789a028e1c442bba6e70fd0e2c4191e0ecf35cbd82c082c97",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_041/video.mp4": "cf489630c587074e57381aaaca57f37e6529aaf3eb4619eae71f52b7ba10640f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_042/intent.json": "3cd21a8e35a107cadaa6a994508da40b9434b415e90e41c88c36da8755042178",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_042/outcome.json": "bb50304915b3671dd795844d0f867146a2f14033273b81d6d2ae1ad213da2d32",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_042/trace.npz": "069970e367333c61d95594047587aac07efcafa71cefa7ae7d3f05b484317a9a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_042/video.mp4": "480535ae8f1b1b93a75759104b8e737cf63d2f6f2a4577155e24f9d7c307cc9c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_043/intent.json": "725a1e621b3f70e0b4ecf4845456de892c6a90f515416297636684e54a7b3ab8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_043/outcome.json": "ad173416e1f20a9184332e8e7d9f94b19e37a889c6b8e68960df74ae2119180e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_043/trace.npz": "e0a2e956283fb7fdd05e6efa1a9550946199b805ab7e08bb4aa5947fcec4a48c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_043/video.mp4": "980b91ba6440641242b45ef32abe2dc1b660eacb333b9a0f166f2da515e32db5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_044/intent.json": "a5bdeeb5125fc6f6bca1b064e5de5131148218d157621261e43a18fb4639fcc7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_044/outcome.json": "9f9490c01487a668930b147df9567c75086906c1b1e1cd1bb85a0d3c09e31f43",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_044/trace.npz": "1caa5b5d6a923079274c3f17110f708335f4a432ba7329419ec1ce1fc39fe59f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_044/video.mp4": "4c8826417d72975d016319641f3b528406211c546a54a3b6d78741b3a784cf0f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_045/intent.json": "4bbb0ea34cd130a43a92ab6760c5f20f7f23c99846cdb54c98b4a635153849a3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_045/outcome.json": "0af5f6cef8b507d25bd3b3a5feb4fb3707d62a6c343d0c7fe4847f4d39272cd7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_045/trace.npz": "85b36ede3f1193fcd9d0590810b18e8296fde375028d6f620bcdb58584913fdb",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_045/video.mp4": "95bb4b4243d217e7c9e540bff1d137997ffe053c4b66c2a76151016414149890",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_046/intent.json": "99f88309e213058775fee13e0ff86f241d0213c42435e20837e3c5e7f9d63ece",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_046/outcome.json": "82aee12ec854ae0aba4af6c3cb50c9c4b1cb4d3eb21c0dcf27f1217cab0fd5cd",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_046/trace.npz": "bb30288f27addd8d5738266445519404ef8a84b3f01125dde1b9bc51611f6d0d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_046/video.mp4": "a2c7d895296faf9eef9723241e254e95ee24fcd64d1e22aa18e944d1d996baf0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_047/intent.json": "fdb149c2cbd590f69e87dad61bfa44ddb4347af4c473a352fea0c8c2eaff6af8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_047/outcome.json": "0d85816aa6f3de3ada5f1f27243efb25bf520de409afd4556449afc6decd1168",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_047/trace.npz": "684d8224e530b414b0f955f26376a4fe0c42dbdaca9eeb053f06f8832b556b8f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_047/video.mp4": "083e5db66c2e57f809f420f8dd266be30dc080d8854fccfc7f8ec74b60203dff",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_000/intent.json": "d0f024aeffbf49989ac956a95b720acf4aaa3d6f39d73db8ee8aaf762ea9e978",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_000/outcome.json": "cddcdb5f24c755f6b6f6fbcde787b2b56064cb77a4128f722ffb8089227d0099",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_000/trace.npz": "62714f1a20479b9a36ecaa7ab5177e61534457792ae801185dfffffe469e9b0e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_000/video.mp4": "254e66bb63bdd94b8287e838fa926af3608196f79ea6860f2be9abdd102762d1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_001/intent.json": "efec3c511cd83b6912d6c0c79058971969824d44538de2b7db40355059b4a93f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_001/outcome.json": "b5bc61d0fe570c07da8f82e3c7b00a92465e7809b8f60e9549ffe09a8ec6f2cb",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_001/trace.npz": "32304dd5e349d5341ff5a26699d4a79c00881217b35e12de453f7e48f1b86733",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_001/video.mp4": "64df1b936c5efa21389f87d1b10a03508de3a5cc77bf5d25c873c5ffcd7f970e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_002/intent.json": "c9261f10137e7485f39df08fef0b2492970b0597bd96f82dfdc0358b2d66c2b1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_002/outcome.json": "a1f6a3f2154c94e448a72a0521fb32344ab2e88fb383bbe41b8c9a87189f8d38",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_002/trace.npz": "d3531c3ef46f8ca6fc20103ffea7051cf9aadb248dcddae5d6ec0df450980738",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_002/video.mp4": "9c178e53dae840cd24871861144c4005b054d99ea9e165f2c8824a181d233bbe",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_003/intent.json": "4c6e0c9c07e5485af644a2c8701d56a11f1a069c7eb37e6b1e76f4084e92e418",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_003/outcome.json": "89b4796345a19eff60f151607ea4674a1bcc46cc44af3d2003a8c6b34596d3ef",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_003/trace.npz": "db8f2d99157a75055a9426a7f31ef3c314ceac44855b2d8d3e2ea0fd702118dd",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_003/video.mp4": "bae2c918e263a18381469ff22236e6ca3f0ddad7b5527c7bb408b2e9cb8a7d7f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_004/intent.json": "2d931906184f02023bfcea6ebd513e9cb1e914a687e5316f153c9b0ee9cba9e3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_004/outcome.json": "4fd61fa011e506f28aa374427b9f3fc1d9f048eb9c28a51bdafd9e2623e8cf18",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_004/trace.npz": "895c6a9178506dda34c64d3efa5fbac6abc7dfdda6c0f3d51f8494287e3ce3cb",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_004/video.mp4": "b014338c27441bebe0f16591742e8cdcdce42373df73f2d55c64e12717b841de",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_005/intent.json": "b689b957e1d8885841de95c27b59fc4cffba1fca979a3f3cae0c2c5f5276d447",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_005/outcome.json": "22904945321395d5c27d09b0dd24f3b1b3718d828a4ff081aa43e6e9c89beb48",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_005/trace.npz": "adb4cc5de51a6920a65e2d04adf6e44dba9ee056f257f3b131e6c1f28be15dc5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_005/video.mp4": "1fb8c4ab815135f50dfbdaba501d7eafb5ad93986cec27f6cfa18729e36f1145",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_006/intent.json": "cb10470642ba6a71f76f871d717736d45e4a32437e7159dc6d4af3b0271b5eed",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_006/outcome.json": "a602a1d694be3539c033836e9fba3effb6f51a8258ed2286fd0a0a566cff2d3b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_006/trace.npz": "4e01e1517d063a121c21f1bace951f3d70a2a8cbc8bd37fe136e7a570f1255b3",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_006/video.mp4": "80d5589d92822f3dbd26f1b1d04ed80cfff3e3920e1ceb2c75bc9a05b69b12c7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_007/intent.json": "06b6e9a185eee83454ef66a4f1940b45aff800ebc7f43668c9a369b9979a6f6c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_007/outcome.json": "607468e2f8b0145553e20cff01f0da0ddcae5574a68dadb0243a6be2dde53788",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_007/trace.npz": "23c118fa7c55a38181afbdec6e50270a881f9c49d47bc588c2355d1cef3371e9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_007/video.mp4": "623ffcd2da3338c824f810d62aa25d3b2c22dddf697b63aa36632cead043c59f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_008/intent.json": "5a08461f2cb9fc9217e03c9dcb6b3f25a02fa23b7cf7d1602d1c2795bc4e9f7f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_008/outcome.json": "f251f1c3892cac84fbf5d3aac1b3b2b8626f9501744a0e804528f6555f31de09",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_008/trace.npz": "6bf90115d1411799bf463766829839588ee76d123746516ddbe32ab44ea58481",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_008/video.mp4": "f7c7c1e5d247f145221f7090fa0638f84823bade08e179a701653dda017f111d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_009/intent.json": "c6fe80a17f188ebfb03a74643bd97dcc6f82ba8227b1ca4633dc6ffd351c6e24",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_009/outcome.json": "5f1b3e93b8769f0ef08792467125e360a6c887b8d6a876805a4ef7eb63874783",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_009/trace.npz": "770baffada3a0caffb4fb333ab9552233360c5538f7acd3eb38a664b1e763b62",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_009/video.mp4": "ac2413b9f5fc54baf659c44bda401b7332e6e9c8c6b5e6254a6a691a2033648e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_010/intent.json": "91fc2b15e4997d80f75e3a09007223c4048510e6a9824d02f9e2529afcfede7f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_010/outcome.json": "9bfdb79ba81372c4f61940c24d202f6ae23e251b63d190c81993bf693534ef41",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_010/trace.npz": "5e72a34e16087dc0e12255f1ecf899611babf0800eb6cf65eeccd94dd1547035",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_010/video.mp4": "31fd43c0b7cbe0b7c27a224e3a9751d46b5d00fc46f00804ea24ab6af2771028",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_011/intent.json": "0e02f7b63a4492537056976d07875be06e499e0e8f737d980b3e9c7cdf31be98",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_011/outcome.json": "7890bff11e2a3c5767c4c2a772ee6cf530a0325d1a8c09c2b3df54b685494990",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_011/trace.npz": "0842dfbd735363c3a2a4476850aff37c04dcc1b79a33135dbc5e64bd84bd116e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_011/video.mp4": "a4be024ca564b1a55526bd44d15e2ff6a4b350ab0f2e37eecfd114a4fed985b8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_012/intent.json": "30feb561d52970da88953bf0d738598af0f43c02afa3ad6f1137072684e14ad5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_012/outcome.json": "4d740f0cb4807efe68b5562a2c479727690612c17af635e997b9ba3cd06f4447",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_012/trace.npz": "221775c8295b6717b8b663cf76ca0a6886dcbadc96270543db2402db91fe1faa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_012/video.mp4": "61ca62464a66df0f2aa85ac7042cb067d43bdaac30dbac1785e3ba9ab118b26d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_013/intent.json": "d0ee8351538efa47266b60a8546142c04666ca821161644d9777c43ef67e87aa",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_013/outcome.json": "021bf6a88fb2e2a281a35db3e35ae08aa95a51dacf27eeb96ce57a21ac7837f1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_013/trace.npz": "bcbe04ff713b4f0d50a3e8057b0d802b6378b6056b7182fe99865465e05ef391",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_013/video.mp4": "71e4dc8ed7321f4b7040453e6bd65f6e4a153d2ff57618d707137ba4d92e5cb5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_014/intent.json": "90765a64505e39f28028e47847b18346181e3c3c1d86cb16f71a8da49a1da660",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_014/outcome.json": "9d794a4e3fb21c109963d1b9cc16b2c666f079cfd8f5b989c6a00acdc4e8ea97",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_014/trace.npz": "78427438f34e4d6b628a4d509e36d4075915b5a73d4f1c3eb4dbc403ca40e803",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_014/video.mp4": "5c7d6ba2fc058f56a91a00fb06426f0166c793cf9d3f2f3216ca793f37ef55f7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_015/intent.json": "b4a81fb0a72f4684ca6a710272628bd3f269c5c4ad9a2918d9dc3cf3d09ecb4d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_015/outcome.json": "5a81f56d4013bd0dc287ee92ed0f350e061d40122c5012000ec01beffd73e1ab",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_015/trace.npz": "ffdfa0ed5760a75fa3232681e46c28bd88aa5e2f20cbe5dc4bbb089a83cd06b2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_015/video.mp4": "b759c916f9f45e47c7f4d50b84168c2b4842abf595d4cc48480240f58b15b572",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_016/intent.json": "3346b3ee57bfd5ff921ae3ed6672895dac3ba5bf8e707e1820aa40a8f060cc15",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_016/outcome.json": "8ec07e40a00243bcf8ad08ae86546590121d3b991ae846a04bae98b79a0d190a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_016/trace.npz": "92a6c4ccbf01564dd62658f1952084cdd25d19261f873119356dca7ac319b9c7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_016/video.mp4": "77f5e4d02e27d32faa1ad20440146e6bf27d2bd08454631e82d5f73762e981b4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_017/intent.json": "da3fe21e38ca2c592d3e7e9190a251a8570502d74b16b028741249d1b549cb0a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_017/outcome.json": "2a48b4d56fe0122654c24ca77b023c7ff1c3d63f967e12743ed0853ee16c4527",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_017/trace.npz": "307dc24e7ebf9ba98b3efc9cbeeee0b3360aa9771c6442871fcd6b80867b361f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_017/video.mp4": "29e9c7e8987b20e644377be3d96ef5b38bf272e51d7021e83f2a6342813d8f25",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_018/intent.json": "b880fd03ca92932f98b44b90339869696d8c88d8efd47b6ec8f0ced7e4cd6f0c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_018/outcome.json": "af2ec5ce9e311f3ada80c72c1e49b4742c692bfcd81e798413205bb27469eec8",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_018/trace.npz": "721f3f1d6023324e1d16802fc39addb03befd7582477aa4f974ca1153e6f5a04",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_018/video.mp4": "2f1193ff25933c804dcda946d35d62f03b3f2db22f6f924472cd4a5e90325a38",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_019/intent.json": "b7d9aa50292436b1ecbc7d7d244b56d1e37eb5914357978b939a4c3ae344515e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_019/outcome.json": "d66bb7673d6c5caabc4bcb917c087858c27d6801d0094c44dff1ee0da5af6994",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_019/trace.npz": "0534b7964205502b981b6399ed32ba6a6af20e104150575c7d6b90cdd6500b33",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_019/video.mp4": "521d0ca1dbedfe7044024fb5f9bcc815fcaf0497fe012e4998143141cdb678ae",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_020/intent.json": "d41188e69cd0dd012b76ba1d8f22b6987442f4738b8cd5d4bdc265ca1bff32d0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_020/outcome.json": "6eb8619b976ef995308b09394e5b98a51e7c8c0fe9468c36ba914fa1566d57c9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_020/trace.npz": "1fbfefb875c8ada2a44e6752580ed66c39f216b215a0368f24824225674f13c1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_020/video.mp4": "945dde323b4aacf1ef32f9907940cc0b7aec5b877b5a65036cdccfc9e6d9f29e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_021/intent.json": "9daeb77c02e8c962c9f61c229ff16a1e6d3294f4be0d22d5b93edea4150bc25f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_021/outcome.json": "ccbc4c27ca8dcce748dc2690354b7fd904da869b1764256c8bc2cef4d618b73b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_021/trace.npz": "0727c3a5b7d655ff2844cfb9f8e6efcb82bc50cfc6fc5ac921f669b3be0436b4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_021/video.mp4": "fdec3eac7e0f36772f1fadd7b9e527b9cc574152c796178d2b7206c156f5dc68",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_022/intent.json": "5efdac50d7aa84a4a9263d659658fc77454237ba0a1848b8e3ebb657c3349dc1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_022/outcome.json": "45a749a1d3c23d0371df18ae7ed533bd24e19e06d2653e9958466c9023ae5d67",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_022/trace.npz": "1cac786cfdfc28403dba8b45f3b83d8e2a47410e7db8a3ee4927272a360e9531",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_022/video.mp4": "36c81c48cd5dae20140c34fbb9b33d9579e9ce5d3fe718c8d480d4900d067675",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_023/intent.json": "3f2eb1095f6515daca863b0d7c8c49c27e9ca0fb1bb502d7c84eceafe8b4610c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_023/outcome.json": "bbca3e3fff2152ebf3085a1c39eb950bfded7742d28a71758aad1be9f5e11a9e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_023/trace.npz": "a9d267ad80ab23c479a9f6f70955282f0485a0d9df249c61a1d4babaa3c041b2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_023/video.mp4": "b6ccbfa6884c1394c293dc8eaa10b56ddffcc4bccb7fb89432429d5c64db666f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_024/intent.json": "f409d0faac831fe3d915892ae97e29b1fc3b815bd7abdfad41427b58be019c85",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_024/outcome.json": "3fbddaa7fdca756f6bc1748c699d63d61539d2236d68cebcf6ae56b99ccb4d45",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_024/trace.npz": "72e869c33d29fad087a5ffa0e13f108df31c85248cd9240939f16c9584e23956",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_024/video.mp4": "7984ba1c352feb9830b14a1edc097ee416a94e45f501920eb7ff79e83bdf149f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_025/intent.json": "4e1dc9b10f561bc38c9dbfd4392016c5bb569e6e001302bae26b9240876af075",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_025/outcome.json": "48a5b3a41b3de0aff0914f88dc5ece41725e1cc444a050092f98b3c68ade7042",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_025/trace.npz": "b1fb7d7d59510e1a5273f1ce0355956b81394149f5de7ffb35bba83f0916a87d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_025/video.mp4": "b1300f58f31f7f5294d99cf98523c55c2490e6ca1e5249a7081ba7edf909f81e",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_026/intent.json": "ae703aded98fb1aef9a2936ff6b3257b8090ed673d46c0a56d523a0b8205112b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_026/outcome.json": "b9b1e154d746680a6482ac8d92435357f7cfbec51f4c2c5b9bd5f2b7fb0802e0",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_026/trace.npz": "feb490a18cdc19f604c9030af209792505a1083366dbf876ac2aea5cdc239eb2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_026/video.mp4": "03c20b86ff6e07bc0a73901fb8115961cc65723c8ed50e7cdfe6117a704c5eff",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_027/intent.json": "753679ea34063ab5a5023afde5960809130ae03e145f639d3bfadaac1ba6caf7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_027/outcome.json": "9921f1cfeebeb976fbd50e020c46a2955f245fc7f032f329a92478e6c7b3e096",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_027/trace.npz": "6d39b2fb7eb1832c0a3734d2b886418455665950eedae03b81f55498fe84f53a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_027/video.mp4": "121e0dfc09949ad2351fa3147be9f954119cafd5dfa026dab09b263772049e19",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_028/intent.json": "ea569fda78abd06f2653ef01d426a071ea3f1c658246631f92b5c0c51b40e2b2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_028/outcome.json": "502103c6701c5c6285f1335f1ec45a0dba8c1db3ec5cb72cf58ea1ab6d4b2ec5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_028/trace.npz": "c97602dfc9a4c23c0134d05679b21ee476d85866ca18ba9c5a6cd886f4196f70",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_028/video.mp4": "ad3afe4d41d7ee3ba5f285c5bd32bb93b9542fe7967edf8bcdf20b472ac3f432",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_029/intent.json": "d86110fc3bff14232a7299b0658a897678759dca68241758f4a4d5c3b11d4e0f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_029/outcome.json": "ca6f720f66bcb2850bbbb23f01c808980c9ef2c8e06e7f8d09d65595e7261884",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_029/trace.npz": "2ae7b317160ecb2c8d370d40fa1ba45b90d997982d12fc35f9bac18b51283b48",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_029/video.mp4": "ee211476a547f91b810166a8176a09aa832576120e036a35688bacfb72cec605",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_030/intent.json": "bb27f6735d253ef1453440131e3b87719e17f0089f8a058521f74ea7b28398e4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_030/outcome.json": "cc7eed6934f6c86e82f31970762d61c29d3349934c4f1b66e3700e6567531843",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_030/trace.npz": "5750e714cc1b7be6d395689e0354eee3bb3fa40933574716c15f5accf04881e2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_030/video.mp4": "550f62b31347cefc63d512b0678948459aae2668c512ca3b318470bff19f4911",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_031/intent.json": "97bcdba8dc8bcaf252daa131cd14f5858c06847aa229015aaae57149fb437cef",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_031/outcome.json": "5bdf73ba1b08157c91e0b993b4e79ad1301c192d3da1dd7c95383844b94bc489",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_031/trace.npz": "a5b41d684a559cfbda88937716b93652c8779c0e1ff44b080412361bf74e4c4a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_031/video.mp4": "2394b002dd2e991f65e38df012a5a242426f5d169a387e02acbc228a5422eede",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_032/intent.json": "27b5e77b61e400d73d8571812c4e5df9841e7a0f33fedc2e47d2d6463b4c103d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_032/outcome.json": "2ffc847c9e2c89ec7402ff2e82fc8089efca15da715bed123177862c1d99456c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_032/trace.npz": "810a1c41f6f726d9f0b0bf7a6b3d17b967e5585b4177b4dc6034372c6a7f7ef7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_032/video.mp4": "6c28e7fde5a42635e483c98334df1c85c2027f54de91aca5df3552262eaf857f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_033/intent.json": "1e6df3b5a663d6f181c5ddbbadac5f2ee9629a69a79b3a29487e7a3b599adc3d",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_033/outcome.json": "1a273e9e05ab4625d5d2a761105b11840bd25394f19590b4eae26c863cf3026a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_033/trace.npz": "a84117b848425216d4e81b59eb86f4b45511b4f09e5d482e5cc07bb9d163f896",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_033/video.mp4": "c4b33fad94f3fc6bb27d51493831d6a5e03cf459263ea5a9b61d8200064d94c9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_034/intent.json": "9f72fd29de439696a1c54cd367f4145aee727c2d3735931e0a0195298545c04f",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_034/outcome.json": "23939d66acc839bd7a0b4750a11498413eea67dd4c5722759f69260b9ad28f5c",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_034/trace.npz": "3f34c1add50dc7fe4349199ea59fd19463e1690cb206be1837f7f8d01bff7892",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_034/video.mp4": "a6f0890a9988230f1c3a4bea865240045ad61a0eb1a0dfa397763081478e7615",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_035/intent.json": "71913ccb9651adaa52139c9ccdb86e0e004a3744ff5c6fa8e1a3e98cc6cb3d40",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_035/outcome.json": "d02e98f97e3832c01ded6441e66e474e911586131ca425c3c64a5148aa7e56dc",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_035/trace.npz": "4447c0f68cf3033f725f9a9643650b9d0e1f1853b4d773f025f9067e391f47b5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_035/video.mp4": "a7a92c8b9f94e58a025f4e75e50b2c068cc1675ab22575c6a60da6edee4f3e76",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_036/intent.json": "ea927192b50d5795983f00dcd0a3c504edde2e0e7aa7755e81678ec66d77dba5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_036/outcome.json": "52ceb73d551031507b074e55cfe0bc75b43ba2e1338f190f1e898f2794b9bbf6",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_036/trace.npz": "227145f2fbe2ed754f2ace1ec79f130ce8476d8d3f30f92944d7f0c160a935e4",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_036/video.mp4": "6948dfc95830837969d8d934a7b1453d903e71cc365bae2838dc9aeb8cef9bd5",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_037/intent.json": "5376b3f1b4a80de1ac1774274626059fa55686fa6b39784928fac59eb8ddbdc2",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_037/outcome.json": "94f057d0f469375f5571681f67115dd9d848df0c4ea079e7d68450402f03d53b",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_037/trace.npz": "dc221627a92719d5f4aa64f23510f9cc00bc86a16dbd07ea7658c4c3a598b689",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_037/video.mp4": "390fbf17a6c47eb05f22ddeb36d258b647fa6b24bc45c30636c8a9b2202109a7",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_038/intent.json": "d2bdd31ce7f6656b672b0c8688458fda5eeb434059bf0623cab4c1a447a4ff08",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_038/outcome.json": "16430759de364d444e43d790f5c34bcf4da09e679454df5058030cbc44b81e87",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_038/trace.npz": "83042b7033dec05c384bff91558b0857bdff4c02544d7ed08ac4638d7dbdba49",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_038/video.mp4": "108175b0ea810b66a8035ac28ffc198b9fbba34168367f0fe4e5e83d6ba20bc9",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_039/intent.json": "32bbbfd0efc7e9d420395b393c9bee2d81f5d8596666fa8c521ae2e519f7e237",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_039/outcome.json": "3e13aa74e4f55217c9aa087b5cc99b1f0868b4c4da64d3b634da4afb8df3d2f1",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_039/trace.npz": "1d27b37fdd5aee75c9cd2e487da82c271808810e771fcd0b712783dfe432f12a",
+    "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_039/video.mp4": "7aba8490c6a5b980ddb3dd4790cd0ff154f518e6b05836d6e695da7939ca5514",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_000/intent.json": "d0f024aeffbf49989ac956a95b720acf4aaa3d6f39d73db8ee8aaf762ea9e978",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_000/outcome.json": "cddcdb5f24c755f6b6f6fbcde787b2b56064cb77a4128f722ffb8089227d0099",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_000/trace.npz": "21f44c36a9b359c7fa7d0f847a38f3b36710a0623252a7dc7e11bdda7491df41",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_000/video.mp4": "b6cfd178748c7a6925fb26fd5405931990fed1f40450bc8eaefb62c0f062c5a1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_001/intent.json": "efec3c511cd83b6912d6c0c79058971969824d44538de2b7db40355059b4a93f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_001/outcome.json": "b5bc61d0fe570c07da8f82e3c7b00a92465e7809b8f60e9549ffe09a8ec6f2cb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_001/trace.npz": "ab3c2617fb9f00237f3daf8f68be49467523929397582b81711592798da5474e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_001/video.mp4": "7448a6797da42eaf59b7ab9a92bf8cf1f21770002baabdb5bdc30e2aa3e80e76",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_002/intent.json": "c9261f10137e7485f39df08fef0b2492970b0597bd96f82dfdc0358b2d66c2b1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_002/outcome.json": "a1f6a3f2154c94e448a72a0521fb32344ab2e88fb383bbe41b8c9a87189f8d38",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_002/trace.npz": "2f8fa3a79d9688a31069d828480b18c33376d92b002f6478846224dc2c5d9772",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_002/video.mp4": "12884836ecd6833018991e15d0f0e3df4dde7f04c65117ec4d8c45cb8b7d9f4c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_003/intent.json": "4c6e0c9c07e5485af644a2c8701d56a11f1a069c7eb37e6b1e76f4084e92e418",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_003/outcome.json": "9c33e890bfe739682090e74a1bdcc7ebe6e96ed0ebf84067893b4aea10a8334f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_003/trace.npz": "5fd7ab0e22c5e4415ea360836b8d78182239c63c34a54dafffed98059b587c98",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_003/video.mp4": "86e51bbf9ad70090668402715241f397e3f07c3d6fb7bc12f0e2dc09aeaf6f6f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_004/intent.json": "2d931906184f02023bfcea6ebd513e9cb1e914a687e5316f153c9b0ee9cba9e3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_004/outcome.json": "4fd61fa011e506f28aa374427b9f3fc1d9f048eb9c28a51bdafd9e2623e8cf18",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_004/trace.npz": "b00ac68b6f6b6f6ef64c462192104313d135f17af29e8e203285a2d22cea0163",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_004/video.mp4": "6e11c28aeeef5b0d0838951927ab616153674f10d54682fef5bea9db4c5b8af1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_005/intent.json": "b689b957e1d8885841de95c27b59fc4cffba1fca979a3f3cae0c2c5f5276d447",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_005/outcome.json": "5e747f76812bfa3f8681625aadb0e324eda79269bc4d04ef7ba349e850ffc222",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_005/trace.npz": "befeb55a00916541ef9e1d57c3f4f9cec23dc3e8dee486618ae30458a0ed8271",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_005/video.mp4": "fa83b149a42ac1e1f05c3707937efba03dcaef07e2cd964e53566db0a0f266b9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_006/intent.json": "cb10470642ba6a71f76f871d717736d45e4a32437e7159dc6d4af3b0271b5eed",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_006/outcome.json": "a602a1d694be3539c033836e9fba3effb6f51a8258ed2286fd0a0a566cff2d3b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_006/trace.npz": "8242c0bb96ae1744cb557cc40a6c080f33f4cd08f5ef1fe8f355be7d5c986439",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_006/video.mp4": "40bdb1608123130e8b046d5d59e98fd0e8812bd2f7768f871ac901a82356be60",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_007/intent.json": "06b6e9a185eee83454ef66a4f1940b45aff800ebc7f43668c9a369b9979a6f6c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_007/outcome.json": "0bc33fe30f3e223d2f4225d7688b89ceee3dc3d4341ecfb5c8db15cbfb59d04b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_007/trace.npz": "e1f8e5acd61d63b5a9a1302733368701cdd0e586a1d06d12f21c478d67a1b5e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_007/video.mp4": "36961f9c894410427ce6d4540bd9b0888bbac22b1e19ec5fe579066801ab72fa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_008/intent.json": "5a08461f2cb9fc9217e03c9dcb6b3f25a02fa23b7cf7d1602d1c2795bc4e9f7f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_008/outcome.json": "f251f1c3892cac84fbf5d3aac1b3b2b8626f9501744a0e804528f6555f31de09",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_008/trace.npz": "42b5b17f67948167a05a1d46c3835bb3ca20ec12371322cf06f324d1f191ac2f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_008/video.mp4": "5568bed6b1b69f0f291f45ca065c29d6afb9f43634981944bfee78321bef2b44",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_009/intent.json": "c6fe80a17f188ebfb03a74643bd97dcc6f82ba8227b1ca4633dc6ffd351c6e24",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_009/outcome.json": "5f1b3e93b8769f0ef08792467125e360a6c887b8d6a876805a4ef7eb63874783",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_009/trace.npz": "5b7b5d7b662f6fe8ac2fcd651bf4847d2f3c8a70d22bda5e461eace964583671",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_009/video.mp4": "f0468cbb0c60513eb8a55e58e8569bd821fde586758ed41d50db347c72e914c4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_010/intent.json": "91fc2b15e4997d80f75e3a09007223c4048510e6a9824d02f9e2529afcfede7f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_010/outcome.json": "9bfdb79ba81372c4f61940c24d202f6ae23e251b63d190c81993bf693534ef41",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_010/trace.npz": "badeda5283d5fc5b23e526cd0cf9aad125a1633b1464f510005990d52a06036e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_010/video.mp4": "c15d3e6922fc5ab33906c1fa4907c1d4e1cd45f4c1cbe0532717839f3808ba84",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_011/intent.json": "0e02f7b63a4492537056976d07875be06e499e0e8f737d980b3e9c7cdf31be98",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_011/outcome.json": "7890bff11e2a3c5767c4c2a772ee6cf530a0325d1a8c09c2b3df54b685494990",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_011/trace.npz": "b194f20ef657fe2fbd77f452b73eebe474b38022909bf5da9a87d34c211715a7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_011/video.mp4": "bbbf95c8dfcbb058496add9220abbef456a23f5064a2567121230fd214018e4a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_012/intent.json": "30feb561d52970da88953bf0d738598af0f43c02afa3ad6f1137072684e14ad5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_012/outcome.json": "4d740f0cb4807efe68b5562a2c479727690612c17af635e997b9ba3cd06f4447",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_012/trace.npz": "1d1ffa1726bc85c8d977039722b87ca01ab16050efc2cb2b8cd3c5f1d196ce9f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_012/video.mp4": "7f89db90136ebfe554a4193a18dce10403dde8e09e50f8e339838e167bd274f6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_013/intent.json": "d0ee8351538efa47266b60a8546142c04666ca821161644d9777c43ef67e87aa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_013/outcome.json": "03aa738d5109ac130563b46d232e734a845a2ab3859cd92cea4eadabcb07b8ee",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_013/trace.npz": "a9fd137b71399bba39b4124059ff22c530a0f9e2153bb96d89afd2e705d01f66",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_013/video.mp4": "e400cea4f04ce62ee9fcac49beb9bc08593dd469f8a1bdf31b35faf2dc1a2b7b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_014/intent.json": "90765a64505e39f28028e47847b18346181e3c3c1d86cb16f71a8da49a1da660",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_014/outcome.json": "9d794a4e3fb21c109963d1b9cc16b2c666f079cfd8f5b989c6a00acdc4e8ea97",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_014/trace.npz": "c148bf8f75cbb57c606ed758b2970a944164040182ce97e9ddd6792ab38d9300",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_014/video.mp4": "ceb9e4849538a9603cb7d36d4f0e104a22e4e21f973077f35dc6b84f7e8bb5eb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_015/intent.json": "b4a81fb0a72f4684ca6a710272628bd3f269c5c4ad9a2918d9dc3cf3d09ecb4d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_015/outcome.json": "cfc842db661304b539e9ac3c81718bb724c6a8170df4c3e68d4ea925bf38f942",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_015/trace.npz": "d07fd618cbbe89b1260a4f8ca45661d639f686be3186bfb5611ffa578c395876",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_015/video.mp4": "0a1ede3af61f66927a0422ebfbff2fd6cc8bb3a588f1969345512dd0d25e91ed",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_016/intent.json": "3346b3ee57bfd5ff921ae3ed6672895dac3ba5bf8e707e1820aa40a8f060cc15",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_016/outcome.json": "37f4fcb4ac4c8ed6ac2190be3ffd3141f037681379933567994dee9daad511a9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_016/trace.npz": "651acc224866b68879d5c21329372ee74a3aee4f027130ef2f6ded660130e3da",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_016/video.mp4": "b8cf9cbc687645c69d82580f85afabb34b8c32cc03afcdf02812dc0a94f7c6bb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_017/intent.json": "da3fe21e38ca2c592d3e7e9190a251a8570502d74b16b028741249d1b549cb0a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_017/outcome.json": "2a48b4d56fe0122654c24ca77b023c7ff1c3d63f967e12743ed0853ee16c4527",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_017/trace.npz": "2627897931f66b118991d80183881a8d9e870602d399f8f485773bcaea0889a3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_017/video.mp4": "023eb38e40a0d25b9887219781254fc78a9681d54999a2a009c86e98078b3383",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_018/intent.json": "b880fd03ca92932f98b44b90339869696d8c88d8efd47b6ec8f0ced7e4cd6f0c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_018/outcome.json": "6467af2ab52ccf80a1adee9bcb615a18e1c2621d4b6dd4e6f1379a9fdf93eb12",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_018/trace.npz": "381b0e848e960667e11776eed135a7a94e0af9e2f542aab33d3e2f487254e2e1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_018/video.mp4": "8c740c949a2081cd62dfb137935d2368e3279327325b48c6056da35543391f72",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_019/intent.json": "b7d9aa50292436b1ecbc7d7d244b56d1e37eb5914357978b939a4c3ae344515e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_019/outcome.json": "8a42cacde54ee2488e5d3582df63f8a58467da6c877869cd2b1002b10638317b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_019/trace.npz": "210c372d52894045488e8330aa62ae14e1fca9d7d9c76dd05053915b6a431c57",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_019/video.mp4": "9f1018b91e8b66f8a83725e8871770e23508e6e799d5ac4ce5f2f5d203f1251c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_020/intent.json": "d41188e69cd0dd012b76ba1d8f22b6987442f4738b8cd5d4bdc265ca1bff32d0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_020/outcome.json": "6eb8619b976ef995308b09394e5b98a51e7c8c0fe9468c36ba914fa1566d57c9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_020/trace.npz": "7b96efb3a322c927d35f4aba42e8d69d33f9d40dc456257e012480d09729af2a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_020/video.mp4": "a343e4297fa1d99452839df973f79c2f24408c02a197048cd498c506c573fb87",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_021/intent.json": "9daeb77c02e8c962c9f61c229ff16a1e6d3294f4be0d22d5b93edea4150bc25f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_021/outcome.json": "2d836b8737265bbf0f3ad9fae12a9fa55ca68e83775f50cc9ca73867a7aff4e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_021/trace.npz": "428d0a8bc4aa91776d926c1d75a442ed24d7ec86c769003e7324e425a98fc820",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_021/video.mp4": "51732fc7642eaf39f847f963cb48cee1a3564be519cc9979a50065ac365c6f0b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_022/intent.json": "5efdac50d7aa84a4a9263d659658fc77454237ba0a1848b8e3ebb657c3349dc1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_022/outcome.json": "45a749a1d3c23d0371df18ae7ed533bd24e19e06d2653e9958466c9023ae5d67",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_022/trace.npz": "477ff7c85579be60318dd2ee33886f78618e21b59d3feeba6f0fc83804b042a8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_022/video.mp4": "a77be4be7b174e8530e1e0460a30f60c79015fc8a5089e509fe2496925ab02e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_023/intent.json": "3f2eb1095f6515daca863b0d7c8c49c27e9ca0fb1bb502d7c84eceafe8b4610c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_023/outcome.json": "cd30413a00f444440648ba4bcbeb4eb8a65ca391b812928f81bb92acb6f3c653",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_023/trace.npz": "7849179ace69c5d00cc9c38d1d59e3a7dfb8ddc6722834cd18fff1091d03efd6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_023/video.mp4": "e928d6d461f164cbbfc27a025db3c9821a0cc7f590a143909207ef90c7a9e2c8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_024/intent.json": "f409d0faac831fe3d915892ae97e29b1fc3b815bd7abdfad41427b58be019c85",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_024/outcome.json": "0098c198e7edd17078f0bd551bd598f44ef06b9955e613d4722583d468740b7d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_024/trace.npz": "977cdad7331cce6d6f0ae04a6c4bed1499b65684464b5a051fd4bf65faaa223b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_024/video.mp4": "f36423ae2c391ca12955a088a6cee4d96045db7dabc3579e36d8f89723589b52",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_025/intent.json": "4e1dc9b10f561bc38c9dbfd4392016c5bb569e6e001302bae26b9240876af075",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_025/outcome.json": "48a5b3a41b3de0aff0914f88dc5ece41725e1cc444a050092f98b3c68ade7042",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_025/trace.npz": "78e45a166698b49dc511b7d6f8d7536268f5bc346cfe16b691a7d478856014e7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_025/video.mp4": "b8012d6e77b71819485ca9779002feade6b487d69f85b13da86d1c4d8a07f84a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_026/intent.json": "ae703aded98fb1aef9a2936ff6b3257b8090ed673d46c0a56d523a0b8205112b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_026/outcome.json": "6d3faf2abde7f0e2acf16eadca07167faa26d33b3739859fd08442114dcc0d95",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_026/trace.npz": "b184658b43b516a9e5b5c80c7351b5eaa6f9ace4b1ae2d8885551379e10cdd0d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_026/video.mp4": "55838cf51569e8373bc41fcb2ed1c7138dc9d7df6657e2728a3a3ca6eb5e7963",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_027/intent.json": "753679ea34063ab5a5023afde5960809130ae03e145f639d3bfadaac1ba6caf7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_027/outcome.json": "8c87e1f3dac8b471f6563349c913657c5738db26f6da7a7ed81cf13660c656a9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_027/trace.npz": "6a9df3fd40aea177bea37a2122b34f9ab734acdea284265fbcc9341243216bf6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_027/video.mp4": "2b33d1683329c5619be3318129ee2a9f943d71ed341911434e0cfe8ec20f8e28",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_028/intent.json": "ea569fda78abd06f2653ef01d426a071ea3f1c658246631f92b5c0c51b40e2b2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_028/outcome.json": "502103c6701c5c6285f1335f1ec45a0dba8c1db3ec5cb72cf58ea1ab6d4b2ec5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_028/trace.npz": "3ba71514a4509d7c9ded8c1fc6344e1d3307acae43d1b42ab221e982d8da0f71",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_028/video.mp4": "8994256e440aa01d84287a81af73a2c193cc2736912b55d2371f99c58ffa416a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_029/intent.json": "d86110fc3bff14232a7299b0658a897678759dca68241758f4a4d5c3b11d4e0f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_029/outcome.json": "e3250056f17e85ffc3177e53dbd62c4eaf6004281a25ee8114ced8798118d20c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_029/trace.npz": "10bc2f045a979dc0fbac0316e43b00155b55e75524d5af617d7144faf826ef5b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_029/video.mp4": "1b5ad2a5a19581a03615d531d2731068633aae9f1391315f545631c0313b7538",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_030/intent.json": "bb27f6735d253ef1453440131e3b87719e17f0089f8a058521f74ea7b28398e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_030/outcome.json": "cc7eed6934f6c86e82f31970762d61c29d3349934c4f1b66e3700e6567531843",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_030/trace.npz": "bc9a72083f54fbd8737e7a04817eb32e73301d96bb3c61376ae4d49b71c26e14",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_030/video.mp4": "ee6df23b7b4d5708ebf4e544cb56ac3f5fcf2dcadaaae3b1bb0828e284521764",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_031/intent.json": "97bcdba8dc8bcaf252daa131cd14f5858c06847aa229015aaae57149fb437cef",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_031/outcome.json": "5bdf73ba1b08157c91e0b993b4e79ad1301c192d3da1dd7c95383844b94bc489",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_031/trace.npz": "c9e01921ccd54a8d5b6fdc94ffe18256041708339b8947dc404dd4fa22f9f3b3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_031/video.mp4": "c2f546911c397e755fbbc1e2fc9cba97ca3db48996db6db850d95a3d63ff8bb8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_032/intent.json": "27b5e77b61e400d73d8571812c4e5df9841e7a0f33fedc2e47d2d6463b4c103d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_032/outcome.json": "c1ee35a0a19c968803086478e35d99bd0a24473c378c1a707d1a1fc29fa6ee0d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_032/trace.npz": "d30bbdf88411f9b826c02132c427cebb615fdeeabb9c34c33be41c7da479c0e6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_032/video.mp4": "ede822b8cf2abafe03496b6a79c8eaf8cf2d6f598b3c27b781658586edc35f37",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_033/intent.json": "1e6df3b5a663d6f181c5ddbbadac5f2ee9629a69a79b3a29487e7a3b599adc3d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_033/outcome.json": "fef60d45a6ca8c923cd0f6cd3b1377a914ed0962e9e532d34774cd2630d84695",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_033/trace.npz": "654c6b9fcde4ec72d3ffc0f58d9dd1cc1bfb712439dca17d1c135bb63d91c990",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_033/video.mp4": "79545e482b628a35165479850378e3a9c38ee65481e2ceecb8b24293ab1d6f28",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_034/intent.json": "9f72fd29de439696a1c54cd367f4145aee727c2d3735931e0a0195298545c04f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_034/outcome.json": "23939d66acc839bd7a0b4750a11498413eea67dd4c5722759f69260b9ad28f5c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_034/trace.npz": "d32b9fdb531e8f7a20e83bf4421298160e39441b8a5a3ae84d326ac701cb93e6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_034/video.mp4": "5a2c62e774ef010b63d30ccb2389a8de39f5ae4785fd82dd057b22a45448c9b6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_035/intent.json": "71913ccb9651adaa52139c9ccdb86e0e004a3744ff5c6fa8e1a3e98cc6cb3d40",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_035/outcome.json": "e89596ae601bd0a0bc402b1688899cbbdac0365874b2601248483d6d79fbcb69",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_035/trace.npz": "725cb4077ad801e0f2b2bd59d6c3a92e4c750b4fbcd3da0048aa94ae516c0590",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_035/video.mp4": "2272fc709349cfd3cc1ddee29dd709c0ae1f2132a31935a9d3c89177c9ea1954",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_036/intent.json": "ea927192b50d5795983f00dcd0a3c504edde2e0e7aa7755e81678ec66d77dba5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_036/outcome.json": "52ceb73d551031507b074e55cfe0bc75b43ba2e1338f190f1e898f2794b9bbf6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_036/trace.npz": "8d5ef6093937ed50f7e39ea503885cc2149be78553e025da8bbc3f32242466f5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_036/video.mp4": "400defda93a572d08ac721de352b8bca2231d8a0a19c7b59dcb582a5770ba8b4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_037/intent.json": "5376b3f1b4a80de1ac1774274626059fa55686fa6b39784928fac59eb8ddbdc2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_037/outcome.json": "94f057d0f469375f5571681f67115dd9d848df0c4ea079e7d68450402f03d53b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_037/trace.npz": "4579577a7c2073ec9294bff92f973c30e6331603eb34814f24d927cd1b494764",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_037/video.mp4": "2f390d3c38a3369918da5fff65408be36707636055e6f57479520cb815cece86",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_038/intent.json": "d2bdd31ce7f6656b672b0c8688458fda5eeb434059bf0623cab4c1a447a4ff08",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_038/outcome.json": "625c159d988f226dc573cb63ead0a84691adc25e3c77fb73679aef27d0d87220",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_038/trace.npz": "3fb95d50e81cfae854d4fa7ec2386aab8df956f91939b233cac7eb2ebd5aad89",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_038/video.mp4": "968d6a6e4504d2296b5bd0eb735980ad3f8ae10c162d129f85310836c6bf9cbb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_039/intent.json": "32bbbfd0efc7e9d420395b393c9bee2d81f5d8596666fa8c521ae2e519f7e237",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_039/outcome.json": "ef6af58c325b97bf5f3d72c00180f2db40d89e0d746f1d47d62f9b2de1571005",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_039/trace.npz": "518bdc3f7e6ad40f77c3b61bb88e722ea31a284f0270f1b10fcbd350b1a9c06f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_039/video.mp4": "fc5c1c2ff0aa190b85adad3376b12b573cea7da25b4fc7f041525eb6b08ea1c9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_040/intent.json": "b34368c4255749ec62aa7c495fa128fdee15388a97d018baef84d428a506c591",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_040/outcome.json": "437c3691944d08367e437c2e29b59f12bcedc894c24e6cbf5f9deda334d148fa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_040/trace.npz": "126bf1ff98fce8bb61b938dbaeb0cf3e9fb8c054271701df872bd57eebabfa38",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_040/video.mp4": "a5abe8038bea17aa0eaab78c5ca882f5fcb9e712b5bcc21c836e77803574aaa6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_041/intent.json": "87d8c711aad73db1f619fc49e3c4ffc509bd2fa37255b094b178931c7fe0d428",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_041/outcome.json": "3b42e22fee9f56e22d3949ca52274ff9e4facc7961f8998dfc1160599500e664",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_041/trace.npz": "5e8a0594c93875ce13ba9d3da4d1c4a74e1faa6b913867d6b634243f3b78c072",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_041/video.mp4": "dfc9cd682ca96707f4ec685d0ff6776ec84448bc552aada8aef99a06c37afa1e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_042/intent.json": "3cd21a8e35a107cadaa6a994508da40b9434b415e90e41c88c36da8755042178",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_042/outcome.json": "f8223f722df38629e6a1e1a52b2515f304ccd631d74169e8818e4e60fc539808",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_042/trace.npz": "4f732eae91979ba8a05b1e6792b591d9ef072f7f2318b28dad434be436ec26c9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_042/video.mp4": "8049c492debfae7b127e6b03c1872398d68c864e62c79fff33bfc9f8629072c4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_043/intent.json": "725a1e621b3f70e0b4ecf4845456de892c6a90f515416297636684e54a7b3ab8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_043/outcome.json": "0ccce1461be84fbef5cb11c74f67cb9f5f5ccaa6c1a9b0ae8d1699e0650d3144",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_043/trace.npz": "a7ca47179ec1e358c6bcf43479df96cf766e76ceb5606babdd16ef0140c24354",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_043/video.mp4": "7bac42e536e725e0328c2e7a6bf82164873743927377c798130dfb8e6c22c7a2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_044/intent.json": "a5bdeeb5125fc6f6bca1b064e5de5131148218d157621261e43a18fb4639fcc7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_044/outcome.json": "9f9490c01487a668930b147df9567c75086906c1b1e1cd1bb85a0d3c09e31f43",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_044/trace.npz": "7dfa7628edcb27d584b802646f4c8ed08306f21394066988a5dd1b2ada4acb6a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_044/video.mp4": "bc634959e2afe6671b5fc39c2ce3ffd6892c0189cc9073699ece07b7a173eadb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_045/intent.json": "4bbb0ea34cd130a43a92ab6760c5f20f7f23c99846cdb54c98b4a635153849a3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_045/outcome.json": "8228b16d456b34fecd757c1649fa24804a382bb43f98dc76405b7da1c8afb38c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_045/trace.npz": "768906b604e8f8defac4469246d4459f579805990930404b8d4a7a819adc467f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_045/video.mp4": "bdf34770d3550eba5cd8214bd020b88a9dd6fd62e6f662904590a6597ca8432b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_046/intent.json": "99f88309e213058775fee13e0ff86f241d0213c42435e20837e3c5e7f9d63ece",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_046/outcome.json": "f3382f0ead88a59c5a6d554f9b638add061f18a1afb501aa392e8b9c0d22a5f3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_046/trace.npz": "45422986d634521b1187ec7c67553deb042d20699aa237dfe154e2c1bd27bbfa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_046/video.mp4": "4e9ed1136a3d0d88bf778c4b1d67869cc9efc1ea7f4b836ac4a8e8794760fcb0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_047/intent.json": "fdb149c2cbd590f69e87dad61bfa44ddb4347af4c473a352fea0c8c2eaff6af8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_047/outcome.json": "eebc6355382edeb00bb7d92f574333c81de8722e33c080289a3f22b606520c32",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_047/trace.npz": "6372bb05c266e922a29dabb3887758c0709b113d79030ad51c7d7690d16db568",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_047/video.mp4": "f66940cda1ac5c09fbe7f17be4065e0563d7bae1f36dc9dd2202103a6bbe14d9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_000/intent.json": "d0f024aeffbf49989ac956a95b720acf4aaa3d6f39d73db8ee8aaf762ea9e978",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_000/outcome.json": "cddcdb5f24c755f6b6f6fbcde787b2b56064cb77a4128f722ffb8089227d0099",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_000/trace.npz": "20e7975cb7404129bc53a107dab0487b174dc4f7120c4b945a16a710b3501095",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_000/video.mp4": "bbdf7d41e5234b892e9b2a97dae5d4e8a1a5cc2305d63b7dd7429cf6d24184e1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_001/intent.json": "efec3c511cd83b6912d6c0c79058971969824d44538de2b7db40355059b4a93f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_001/outcome.json": "b5bc61d0fe570c07da8f82e3c7b00a92465e7809b8f60e9549ffe09a8ec6f2cb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_001/trace.npz": "8c65baa1158fe565f6f8507e35a167e0e2f90a15831abb0be741190761ceb856",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_001/video.mp4": "3266b1e57978e68b490d8f5d0001f93aca2a71cf5a1cf18d4153248e48960139",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_002/intent.json": "c9261f10137e7485f39df08fef0b2492970b0597bd96f82dfdc0358b2d66c2b1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_002/outcome.json": "a1f6a3f2154c94e448a72a0521fb32344ab2e88fb383bbe41b8c9a87189f8d38",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_002/trace.npz": "fe82d24f67013c38d15d04575e41b4467c5c1274b168fe0f9eb2ed5a0f6f0de5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_002/video.mp4": "d49a88fec1fe1302ded63694a9115fbcb892f47fc88828b677ff69686262b1bb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_003/intent.json": "4c6e0c9c07e5485af644a2c8701d56a11f1a069c7eb37e6b1e76f4084e92e418",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_003/outcome.json": "89b4796345a19eff60f151607ea4674a1bcc46cc44af3d2003a8c6b34596d3ef",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_003/trace.npz": "6e1698df073fce89de7a8454b06add88a11d7288f6525a115d7e75337c55d229",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_003/video.mp4": "b129b971db1a5eafbfe5835d4533b5421837a6bb5714d4d7e218458af45c3335",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_004/intent.json": "2d931906184f02023bfcea6ebd513e9cb1e914a687e5316f153c9b0ee9cba9e3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_004/outcome.json": "4fd61fa011e506f28aa374427b9f3fc1d9f048eb9c28a51bdafd9e2623e8cf18",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_004/trace.npz": "0a5a18cb5fd3221602ed0534185c3b9475cfc887b020ac320636c269ac07d658",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_004/video.mp4": "178ded1a2245558682459d8370907273f159ca5cf11e8b45b74db1dc9d1814ea",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_005/intent.json": "b689b957e1d8885841de95c27b59fc4cffba1fca979a3f3cae0c2c5f5276d447",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_005/outcome.json": "e7b97c9cd77b599586086585af119639826066a688a53aaf2cbd6d74d7f341e3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_005/trace.npz": "c69df20f47d96feae9953a0007e6f8f337febfd9558919f4077ef6a5781681dd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_005/video.mp4": "299790332192ca96479b25f65ec19b586eba3c470a5f6b41958e11031855fc4e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_006/intent.json": "cb10470642ba6a71f76f871d717736d45e4a32437e7159dc6d4af3b0271b5eed",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_006/outcome.json": "a602a1d694be3539c033836e9fba3effb6f51a8258ed2286fd0a0a566cff2d3b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_006/trace.npz": "03572070a81fce9b42669c3b7cfcdca44d84aeafbcadab1c7c698139f2b7d216",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_006/video.mp4": "10031ea7aa8add1f24bbb0741a2f212c50af89ef3e27487bc7e19f3059e75972",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_007/intent.json": "06b6e9a185eee83454ef66a4f1940b45aff800ebc7f43668c9a369b9979a6f6c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_007/outcome.json": "0bc33fe30f3e223d2f4225d7688b89ceee3dc3d4341ecfb5c8db15cbfb59d04b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_007/trace.npz": "7d3814cbd22197b33f7beb9428d035a89c8f95cc40f4d2c6f2915dc567cffd66",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_007/video.mp4": "aa8b75be93fe44dd247d9348b0564e64abdc86ddb972659cc878a65269d0b55a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_008/intent.json": "5a08461f2cb9fc9217e03c9dcb6b3f25a02fa23b7cf7d1602d1c2795bc4e9f7f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_008/outcome.json": "f251f1c3892cac84fbf5d3aac1b3b2b8626f9501744a0e804528f6555f31de09",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_008/trace.npz": "00a5bbd594f814e56705b8419fad6c8a32d578bd29843b63926b4fcc52ed0da2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_008/video.mp4": "49f97d77f744db93c3d641dde1127fd91d4aec068b86fd5a9281550a9291811a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_009/intent.json": "c6fe80a17f188ebfb03a74643bd97dcc6f82ba8227b1ca4633dc6ffd351c6e24",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_009/outcome.json": "5f1b3e93b8769f0ef08792467125e360a6c887b8d6a876805a4ef7eb63874783",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_009/trace.npz": "c2a8de3c8a4d2611f7480e50e511416a806ca6662b8ae7f6e640d41240a49829",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_009/video.mp4": "e7e787f8867d7fd09d9dfb66aec16d8637358253a46c419a1277ffc555724c4f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_010/intent.json": "91fc2b15e4997d80f75e3a09007223c4048510e6a9824d02f9e2529afcfede7f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_010/outcome.json": "9bfdb79ba81372c4f61940c24d202f6ae23e251b63d190c81993bf693534ef41",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_010/trace.npz": "e82b5be4883f990a01b7d94f6a34fac8f1ee82c7cf58b00c605309d1c925ad07",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_010/video.mp4": "b7189a6ecf8b67ed9fc9c6ab995f6b4ce08bb1f78098be2710a0e92f7ef2c1df",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_011/intent.json": "0e02f7b63a4492537056976d07875be06e499e0e8f737d980b3e9c7cdf31be98",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_011/outcome.json": "7890bff11e2a3c5767c4c2a772ee6cf530a0325d1a8c09c2b3df54b685494990",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_011/trace.npz": "a8de41227c75c07ec7af55c466b524ff292d98672797fe2f6285f840f7f5ef08",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_011/video.mp4": "ef9705d1f52d4e31fe260e549b74f69a0626f3752e73260cfde4163b554329a7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_012/intent.json": "30feb561d52970da88953bf0d738598af0f43c02afa3ad6f1137072684e14ad5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_012/outcome.json": "4d740f0cb4807efe68b5562a2c479727690612c17af635e997b9ba3cd06f4447",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_012/trace.npz": "39fbcd578389149585ef133046a5e2e8116a6127191e2f75624453e27335c2df",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_012/video.mp4": "d619c94f208ccbf4f640ed7163e1447bd23c62d5990d2a1e1c2895949a16d40e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_013/intent.json": "d0ee8351538efa47266b60a8546142c04666ca821161644d9777c43ef67e87aa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_013/outcome.json": "021bf6a88fb2e2a281a35db3e35ae08aa95a51dacf27eeb96ce57a21ac7837f1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_013/trace.npz": "4f6b74f4578464b7ce7d455940143d4931a62568bce8362a50eda3c10746f4c8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_013/video.mp4": "f2d0ad58d3a2f71f600236261d07a0d26609e132a63276d509e924fe2275f1b5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_014/intent.json": "90765a64505e39f28028e47847b18346181e3c3c1d86cb16f71a8da49a1da660",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_014/outcome.json": "9d794a4e3fb21c109963d1b9cc16b2c666f079cfd8f5b989c6a00acdc4e8ea97",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_014/trace.npz": "d7d47364d60a333d7b225e7cc7756715116c249160b63a38e8a286ff9a334894",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_014/video.mp4": "47e8d48f44f6da7097a60b75cc90b131a6873ffbd3ec0fb05e259806a6722585",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_015/intent.json": "b4a81fb0a72f4684ca6a710272628bd3f269c5c4ad9a2918d9dc3cf3d09ecb4d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_015/outcome.json": "28ea129df6fd0f7081e76d35162fa77c69afb401f445f8ca40097b636abfef48",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_015/trace.npz": "4d15b4f8ad758bb5c9a254d0bc989cb892dc4d72811014f0e628ec4f0aa6d408",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_015/video.mp4": "5515a24a1f01eb194a6767fe2214237102bdf3c75b3bd0265c14e5bc2eb423af",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_016/intent.json": "3346b3ee57bfd5ff921ae3ed6672895dac3ba5bf8e707e1820aa40a8f060cc15",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_016/outcome.json": "d2d3fe89dd0e125a5e2149e88fd84bb61f2df10d5d12661dd498a9428d0d2298",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_016/trace.npz": "f1612c7739559d794c1f51561e1bf59762c60b179d971ed7f05639bf957ed3f3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_016/video.mp4": "b9a413b576784ded8acd8c1d060604dc47449b55503a00e6e6f1a77e9ffdf127",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_017/intent.json": "da3fe21e38ca2c592d3e7e9190a251a8570502d74b16b028741249d1b549cb0a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_017/outcome.json": "2a48b4d56fe0122654c24ca77b023c7ff1c3d63f967e12743ed0853ee16c4527",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_017/trace.npz": "2940c5f27458479270f5c941f2e7a25a43fc3b4fcb4041c6bbb5ca4056dcbb1a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_017/video.mp4": "3eeaf2999fde7f1d2a7e6c152e2598133d0ed644281fcbdf562d6e80a57b52a5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_018/intent.json": "b880fd03ca92932f98b44b90339869696d8c88d8efd47b6ec8f0ced7e4cd6f0c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_018/outcome.json": "af2ec5ce9e311f3ada80c72c1e49b4742c692bfcd81e798413205bb27469eec8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_018/trace.npz": "53c1f84bfa6d18b2726858b712590713058f4ef9c3f0b42be882ef4cf0418ce9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_018/video.mp4": "acdc48058b7dcd324bf3977f64ddd5af2683cec576b23a27a5085fcc3a7ba3cc",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_019/intent.json": "b7d9aa50292436b1ecbc7d7d244b56d1e37eb5914357978b939a4c3ae344515e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_019/outcome.json": "d66bb7673d6c5caabc4bcb917c087858c27d6801d0094c44dff1ee0da5af6994",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_019/trace.npz": "c392516ec514395e0900c191a5f4d893ed0d6a85103e4c73ca6ce4a43d2a8ec7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_019/video.mp4": "3c4be6e8c2c9fe6f558866f6be73b3d7cc6ea8c38e0657b98c1bf8416ddafeb8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_020/intent.json": "d41188e69cd0dd012b76ba1d8f22b6987442f4738b8cd5d4bdc265ca1bff32d0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_020/outcome.json": "6eb8619b976ef995308b09394e5b98a51e7c8c0fe9468c36ba914fa1566d57c9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_020/trace.npz": "8a803253eb28d6d0286859212bbceade55d896fe90b8038d10fbdb665a6d2f22",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_020/video.mp4": "571dc1d34148c426e6068b52fc989eaef5b0f96e8d8a29629e4e64f582a0fe4e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_021/intent.json": "9daeb77c02e8c962c9f61c229ff16a1e6d3294f4be0d22d5b93edea4150bc25f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_021/outcome.json": "ccbc4c27ca8dcce748dc2690354b7fd904da869b1764256c8bc2cef4d618b73b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_021/trace.npz": "bc453ad6afe9016dc546e91daae0a7e564e26f6d95b013a9f873bdc81352bcce",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_021/video.mp4": "c9afd1f6475658e1cf0f2dc9980995c9e97f901b61a9a233de08c0cc58b2470b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_022/intent.json": "5efdac50d7aa84a4a9263d659658fc77454237ba0a1848b8e3ebb657c3349dc1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_022/outcome.json": "45a749a1d3c23d0371df18ae7ed533bd24e19e06d2653e9958466c9023ae5d67",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_022/trace.npz": "fa8caa83b5003599a09e7c80fb0a7b2c42881fa815e8c5d62b7262091336f5aa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_022/video.mp4": "0905c3f52d7f6a2379d7ea8f76180640e06052612a96e8829d7ea28b9b38ada6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_023/intent.json": "3f2eb1095f6515daca863b0d7c8c49c27e9ca0fb1bb502d7c84eceafe8b4610c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_023/outcome.json": "bbca3e3fff2152ebf3085a1c39eb950bfded7742d28a71758aad1be9f5e11a9e",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_023/trace.npz": "37cd6dbe7859b7cea64f0a3ad3d5b3a5209a807f870932b5f09e9d9cdbb09ee6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_023/video.mp4": "1ab286e0ad7e355eed0542da0fc00f3e4f54166262500fdfefb7c93a1a5307c1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_024/intent.json": "f409d0faac831fe3d915892ae97e29b1fc3b815bd7abdfad41427b58be019c85",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_024/outcome.json": "3fbddaa7fdca756f6bc1748c699d63d61539d2236d68cebcf6ae56b99ccb4d45",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_024/trace.npz": "13399ad513f5d42e817b8750128e5802f0d6d580c56308dbffc39baeb7d4b64b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_024/video.mp4": "80b94ccd46be318ffc15f2cc1d750f35a781e043d7124d836d84f7254264f4dd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_025/intent.json": "4e1dc9b10f561bc38c9dbfd4392016c5bb569e6e001302bae26b9240876af075",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_025/outcome.json": "48a5b3a41b3de0aff0914f88dc5ece41725e1cc444a050092f98b3c68ade7042",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_025/trace.npz": "4c77e186ab3a599d695dfa81facbbaad547178592d50bcc0b8c0d55faf5022ee",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_025/video.mp4": "19ca60c596ed523330d0372bb2c17ac22f73e42505a564d24a9019b8a917746a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_026/intent.json": "ae703aded98fb1aef9a2936ff6b3257b8090ed673d46c0a56d523a0b8205112b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_026/outcome.json": "16f6e95e29476163f1c0aee73183c3e931eac7098c76ce3bc239a26929b7752a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_026/trace.npz": "2ed72030d7513ba5fcd80e0b14a6f525f6720ddc5aed3f62712c3b6db9662dbd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_026/video.mp4": "0dbeb6fa425fc7da8a2240571ed6124c5490b5edd711961a86be957427bfc83b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_027/intent.json": "753679ea34063ab5a5023afde5960809130ae03e145f639d3bfadaac1ba6caf7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_027/outcome.json": "35b4c49305127d9f79b37d6bc3c6cd1262e9fee07ccff49d655e261b0b30c0e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_027/trace.npz": "f615d9a8ad45774ab254fdff6dfaf9d63bcf18c40725b33873b8f53a26ab6b98",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_027/video.mp4": "0c663aacb9d8980aa61e6f742068a422da7a5cbf2d797e03697d3fd64f690e31",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_028/intent.json": "ea569fda78abd06f2653ef01d426a071ea3f1c658246631f92b5c0c51b40e2b2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_028/outcome.json": "502103c6701c5c6285f1335f1ec45a0dba8c1db3ec5cb72cf58ea1ab6d4b2ec5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_028/trace.npz": "501113ddd623b41c5ef19503829a3193ec7ec7323384078c1a59a90420a83262",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_028/video.mp4": "38f5ff79447d19e9d68a79051939da51c0177494deed60d179bef80132dc5acd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_029/intent.json": "d86110fc3bff14232a7299b0658a897678759dca68241758f4a4d5c3b11d4e0f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_029/outcome.json": "e3250056f17e85ffc3177e53dbd62c4eaf6004281a25ee8114ced8798118d20c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_029/trace.npz": "da9b5ec8140d39f4fc95508076ec8b8c36d155d54a859667df7fc1a8b9f1f45f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_029/video.mp4": "7ecf06249e612d5964b5686df89e222b2f9986c835e4d5f80ca072aefee25c94",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_030/intent.json": "bb27f6735d253ef1453440131e3b87719e17f0089f8a058521f74ea7b28398e4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_030/outcome.json": "cc7eed6934f6c86e82f31970762d61c29d3349934c4f1b66e3700e6567531843",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_030/trace.npz": "34c2a7ec1645cd8290ac319dd625a4f6e5a74d3a82f36292d8c4a8c7df1f38ed",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_030/video.mp4": "ed408fb9f494b1671194fbdc1f756d4c88b22ee73bc60c953663913161d46b74",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_031/intent.json": "97bcdba8dc8bcaf252daa131cd14f5858c06847aa229015aaae57149fb437cef",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_031/outcome.json": "5bdf73ba1b08157c91e0b993b4e79ad1301c192d3da1dd7c95383844b94bc489",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_031/trace.npz": "35e5c34838432d02c0d2e260efe0d61fc0c0e06d4c9ebe3f2f68f5a33a25c040",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_031/video.mp4": "3e6cd78cdbd58b0bf96c91b19a6192cc2a847d97172489c8e8a76214b0e2c1d5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_032/intent.json": "27b5e77b61e400d73d8571812c4e5df9841e7a0f33fedc2e47d2d6463b4c103d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_032/outcome.json": "2ffc847c9e2c89ec7402ff2e82fc8089efca15da715bed123177862c1d99456c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_032/trace.npz": "6cc56e4ecfaed1bc1c2e7342e777553764b59a3b66dc2d91fb5e691d5711ca72",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_032/video.mp4": "dbbf4e05d4448b7e9880c424dbd2ba9660affb77b6d1996989b5a9797cf2f247",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_033/intent.json": "1e6df3b5a663d6f181c5ddbbadac5f2ee9629a69a79b3a29487e7a3b599adc3d",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_033/outcome.json": "fe6012a5e627ecb4e5c45d8efc99aa0865e443f7ae1f46295a82296aeabd27c4",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_033/trace.npz": "288917923d8383ed434a863ed3078376ce06ff0e0f918ed34b937c0a56008296",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_033/video.mp4": "242ff601fb3b23c2571f774c977dab6bea91e7723baffe2d1fdea562d277739c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_034/intent.json": "9f72fd29de439696a1c54cd367f4145aee727c2d3735931e0a0195298545c04f",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_034/outcome.json": "23939d66acc839bd7a0b4750a11498413eea67dd4c5722759f69260b9ad28f5c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_034/trace.npz": "2877a256225a5bcb7b6525d2b35a7f11e6bbbfff8d518b911337a6e5b9165b06",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_034/video.mp4": "67eb1b7b7e06d4d74121fdf0ebb0579a41b319c7e7f90273aea99ec1814eaa07",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_035/intent.json": "71913ccb9651adaa52139c9ccdb86e0e004a3744ff5c6fa8e1a3e98cc6cb3d40",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_035/outcome.json": "d02e98f97e3832c01ded6441e66e474e911586131ca425c3c64a5148aa7e56dc",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_035/trace.npz": "0da2de190b82773027de503a08b1c45b842dd1292ba57cf29016efcb0116f365",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_035/video.mp4": "dd727466197d2605c92eb51cafa38ec0980396e9beddac11a847f20374c3af14",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_036/intent.json": "ea927192b50d5795983f00dcd0a3c504edde2e0e7aa7755e81678ec66d77dba5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_036/outcome.json": "52ceb73d551031507b074e55cfe0bc75b43ba2e1338f190f1e898f2794b9bbf6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_036/trace.npz": "5c1c4a2f00e0d2da73c2d115a8f19da610f23ec948b65dc7e3d437efabd82568",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_036/video.mp4": "e4a01cc46dd4f3e19757e70be09f08f60c93e61bcab5642ae620c4103e2ebf32",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_037/intent.json": "5376b3f1b4a80de1ac1774274626059fa55686fa6b39784928fac59eb8ddbdc2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_037/outcome.json": "94f057d0f469375f5571681f67115dd9d848df0c4ea079e7d68450402f03d53b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_037/trace.npz": "b40221167fd88a6a1dac98afceaf62895f59c0e59c2eb40ac741986f56ea6dc0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_037/video.mp4": "7ae6cda32dc79c353b291cb97006c8760f846d9f37807c006ccb0f0eba6810e0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_038/intent.json": "d2bdd31ce7f6656b672b0c8688458fda5eeb434059bf0623cab4c1a447a4ff08",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_038/outcome.json": "d469f7d8d3f90c786bb12adbcd34830a6b187d0d4d4addc854fdc669dff14ba2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_038/trace.npz": "b891253c7f95352ed3a6780d73dbc3515d07891f47eee23c3a32fc055af9c997",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_038/video.mp4": "309bf5fe68bcd4ab0e7ee573948514d21701ffa2ef01e8338dbd99e5c6129073",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_039/intent.json": "32bbbfd0efc7e9d420395b393c9bee2d81f5d8596666fa8c521ae2e519f7e237",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_039/outcome.json": "23c929e458d67b95e4b26aa9b8d75de0f0e97d5374e7efe1081d2464625e878a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_039/trace.npz": "3fc47eaa78c4a39482566251a3629ce1b404dd940c7bcb067847b1b3a0031a24",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_039/video.mp4": "7cbc1bc26cafc30043bbb95db3916d914ac420ea11dedd3a537feb911826bd1c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_040/intent.json": "b34368c4255749ec62aa7c495fa128fdee15388a97d018baef84d428a506c591",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_040/outcome.json": "437c3691944d08367e437c2e29b59f12bcedc894c24e6cbf5f9deda334d148fa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_040/trace.npz": "4167d388d4c157bf792101beb0964a505c8b86fd898ac92b1918853e5927266a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_040/video.mp4": "56b26468f3103d2fadbbca377eca279f7443624cecfe5c9c11853ab408d16c10",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_041/intent.json": "87d8c711aad73db1f619fc49e3c4ffc509bd2fa37255b094b178931c7fe0d428",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_041/outcome.json": "2d725e5dcbfe6eecf2a3a36521cc149ca075b7e446324c7ae0d5ab57225e45f2",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_041/trace.npz": "0e9102c6d98ae2e2fe877d22d9a27236308ed8162a2d29ea8239498de390480b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_041/video.mp4": "a47f4a18c7a39a78f67abe7e3976d384190f3db659937229f81988224662ab8c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_042/intent.json": "3cd21a8e35a107cadaa6a994508da40b9434b415e90e41c88c36da8755042178",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_042/outcome.json": "705f4e4193406a3b80de41037b709bc7eb81983a145e6017bfc1139e531ea264",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_042/trace.npz": "c94cff4a4456c4ac0151cefe625ddf13ce7fcc128b8bf7f1bfe6ccfc093463a5",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_042/video.mp4": "c4f4e63c7c3a88b9a7e839841e05cc98dcffc131ad833380ee2ccc61c6bb4d05",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_043/intent.json": "725a1e621b3f70e0b4ecf4845456de892c6a90f515416297636684e54a7b3ab8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_043/outcome.json": "12e337953c6025926f669437c475197f5f66e7061c25134228dbbdaaac323c7a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_043/trace.npz": "7aceb76225c59cceff57b50e312ebff00bc444fa64949fb43c4db4305f46c382",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_043/video.mp4": "98b6fa6854070e28cf0a67d59cee4914d929a493517b48578d5f6972d5767939",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_044/intent.json": "a5bdeeb5125fc6f6bca1b064e5de5131148218d157621261e43a18fb4639fcc7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_044/outcome.json": "2f72dbc0ff41e3750b85142ffa861ced96a0580d21e96922aa98e45ce5240f72",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_044/trace.npz": "7dd70a3b2bc365a1f96db49728565ac29529c66f508f4cd060ca125cdff13cc7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_044/video.mp4": "1950ff1bbd2b3f4a41056c5f11192543cdb52604975777da6f836550e50d1486",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_045/intent.json": "4bbb0ea34cd130a43a92ab6760c5f20f7f23c99846cdb54c98b4a635153849a3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_045/outcome.json": "8228b16d456b34fecd757c1649fa24804a382bb43f98dc76405b7da1c8afb38c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_045/trace.npz": "0c884a3caf616f769219c24b23916185f5c034b5d58c575331c61e2c04e08207",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_045/video.mp4": "95312684c45d14110f9f57b5eb9fa74509bc79aa25788e3bd7b706de3ae96204",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_046/intent.json": "99f88309e213058775fee13e0ff86f241d0213c42435e20837e3c5e7f9d63ece",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_046/outcome.json": "82aee12ec854ae0aba4af6c3cb50c9c4b1cb4d3eb21c0dcf27f1217cab0fd5cd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_046/trace.npz": "21556608b202d520c0444ee21e96deb7837c2a90504ca2e02934209353ed78f1",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_046/video.mp4": "5a5dbf36f980add035165d6898b71be771fcf952d79b4010abe72b0587dec6fb",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_047/intent.json": "fdb149c2cbd590f69e87dad61bfa44ddb4347af4c473a352fea0c8c2eaff6af8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_047/outcome.json": "0d85816aa6f3de3ada5f1f27243efb25bf520de409afd4556449afc6decd1168",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_047/trace.npz": "20190ef9c5b6f22afd18a99811083d17e0254efa09d56cd2566246566c1632d7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_047/video.mp4": "9d3f3c9bc36ee7d750fe2989ed744c3f627ce409b137d36988c7b6d1cc5259a6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_040/intent.json": "b34368c4255749ec62aa7c495fa128fdee15388a97d018baef84d428a506c591",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_040/outcome.json": "437c3691944d08367e437c2e29b59f12bcedc894c24e6cbf5f9deda334d148fa",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_040/trace.npz": "54b6639c112c9915387f7d29cddb64acc69b6e82ab22df7eb1c552c09bf3d276",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_040/video.mp4": "4496f7d5098b75d5ed46da1b3d321c1dc89471519aae0e0da0f2108f16ebbbb0",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_041/intent.json": "87d8c711aad73db1f619fc49e3c4ffc509bd2fa37255b094b178931c7fe0d428",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_041/outcome.json": "11e24ad8d8d92601aac208a705c5dde0772d9720fc0bed7284416c4b226a520b",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_041/trace.npz": "06ec79fb0147af1fa86b7ab0f5e4bfb32aa48ffbf5d8072422a9471781c292bf",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_041/video.mp4": "3d5d97cafd60b9b01e188f3a95146673c68b1536d7ef7a71a7e3071180c6e334",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_042/intent.json": "3cd21a8e35a107cadaa6a994508da40b9434b415e90e41c88c36da8755042178",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_042/outcome.json": "705f4e4193406a3b80de41037b709bc7eb81983a145e6017bfc1139e531ea264",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_042/trace.npz": "ddd97bd2c3bc64bf2966da57d080de9e0221bfdc0fead4cbe1473ab88ac28217",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_042/video.mp4": "543ba117c9543a3f57d12acbc91c6a4608cb9b99d425f0accfa7fb0f4010b855",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_043/intent.json": "725a1e621b3f70e0b4ecf4845456de892c6a90f515416297636684e54a7b3ab8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_043/outcome.json": "12e337953c6025926f669437c475197f5f66e7061c25134228dbbdaaac323c7a",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_043/trace.npz": "2ca48efce39a726955cbdc027f45db3ca72060fa65f478933c231f748d9716c9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_043/video.mp4": "2b6dc02f5b643a63ef201dbc08388eadb9f1a6489bab22ef36912e46dc6600ef",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_044/intent.json": "a5bdeeb5125fc6f6bca1b064e5de5131148218d157621261e43a18fb4639fcc7",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_044/outcome.json": "2f72dbc0ff41e3750b85142ffa861ced96a0580d21e96922aa98e45ce5240f72",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_044/trace.npz": "9ca58c58774f7728e4f6bae05cd17538bc9c69be27c70e49a521d37cc47577b9",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_044/video.mp4": "3b1b32f192ed417e038377cd80151e9aba061a7942ace3d0cff0f34369f37683",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_045/intent.json": "4bbb0ea34cd130a43a92ab6760c5f20f7f23c99846cdb54c98b4a635153849a3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_045/outcome.json": "8228b16d456b34fecd757c1649fa24804a382bb43f98dc76405b7da1c8afb38c",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_045/trace.npz": "aca2951a18a4233b80086e009b04ea5d9a7145067e1898de483518cc3702d235",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_045/video.mp4": "b8548d354c126b56d5a02e5164d8201c1f11e2bbe989536287d35eaca5c1b8f6",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_046/intent.json": "99f88309e213058775fee13e0ff86f241d0213c42435e20837e3c5e7f9d63ece",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_046/outcome.json": "82aee12ec854ae0aba4af6c3cb50c9c4b1cb4d3eb21c0dcf27f1217cab0fd5cd",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_046/trace.npz": "6f7e0d994b93d026ca203c2e06a56a5cc069c6899eabaa6a27658b00fa840fd3",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_046/video.mp4": "52149e014ebfdac563b4571d1a076ce1387db65cef84ae28c6f962524ab9a909",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_047/intent.json": "fdb149c2cbd590f69e87dad61bfa44ddb4347af4c473a352fea0c8c2eaff6af8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_047/outcome.json": "0d85816aa6f3de3ada5f1f27243efb25bf520de409afd4556449afc6decd1168",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_047/trace.npz": "390305e8292493c0aae6e132a8fccd8eac3ecd7c59dc586621d5f272e51b11c8",
+    "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_047/video.mp4": "cda478a6262fe98fd1ef7e38e764cca4458b5fad931d1d2adc23a598ec9e026b"
+  },
+  "frozen_successes": 43,
+  "limitations": [
+    "One adaptation seed; reused development starts; not fresh confirmation",
+    "Original-rich case040 retried once after interruption, not because of an observed outcome",
+    "Recorded success verified, not independently rescored; not every video frame visually inspected"
+  ],
+  "optimizer_updates": 0,
+  "origins": {
+    "history_ordinary": [
+      {
+        "case_index": 0,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_000"
+      },
+      {
+        "case_index": 1,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_001"
+      },
+      {
+        "case_index": 2,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_002"
+      },
+      {
+        "case_index": 3,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_003"
+      },
+      {
+        "case_index": 4,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_004"
+      },
+      {
+        "case_index": 5,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_005"
+      },
+      {
+        "case_index": 6,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_006"
+      },
+      {
+        "case_index": 7,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_007"
+      },
+      {
+        "case_index": 8,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_008"
+      },
+      {
+        "case_index": 9,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_009"
+      },
+      {
+        "case_index": 10,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_010"
+      },
+      {
+        "case_index": 11,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_011"
+      },
+      {
+        "case_index": 12,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_012"
+      },
+      {
+        "case_index": 13,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_013"
+      },
+      {
+        "case_index": 14,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_014"
+      },
+      {
+        "case_index": 15,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_015"
+      },
+      {
+        "case_index": 16,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_016"
+      },
+      {
+        "case_index": 17,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_017"
+      },
+      {
+        "case_index": 18,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_018"
+      },
+      {
+        "case_index": 19,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_019"
+      },
+      {
+        "case_index": 20,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_020"
+      },
+      {
+        "case_index": 21,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_021"
+      },
+      {
+        "case_index": 22,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_022"
+      },
+      {
+        "case_index": 23,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_023"
+      },
+      {
+        "case_index": 24,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_024"
+      },
+      {
+        "case_index": 25,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_025"
+      },
+      {
+        "case_index": 26,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_026"
+      },
+      {
+        "case_index": 27,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_027"
+      },
+      {
+        "case_index": 28,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_028"
+      },
+      {
+        "case_index": 29,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_029"
+      },
+      {
+        "case_index": 30,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_030"
+      },
+      {
+        "case_index": 31,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_031"
+      },
+      {
+        "case_index": 32,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_032"
+      },
+      {
+        "case_index": 33,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_033"
+      },
+      {
+        "case_index": 34,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_034"
+      },
+      {
+        "case_index": 35,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_035"
+      },
+      {
+        "case_index": 36,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_036"
+      },
+      {
+        "case_index": 37,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_037"
+      },
+      {
+        "case_index": 38,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_038"
+      },
+      {
+        "case_index": 39,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_039"
+      },
+      {
+        "case_index": 40,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_040"
+      },
+      {
+        "case_index": 41,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_041"
+      },
+      {
+        "case_index": 42,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_042"
+      },
+      {
+        "case_index": 43,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_043"
+      },
+      {
+        "case_index": 44,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_044"
+      },
+      {
+        "case_index": 45,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_045"
+      },
+      {
+        "case_index": 46,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_046"
+      },
+      {
+        "case_index": 47,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_ordinary/case_047"
+      }
+    ],
+    "history_rich": [
+      {
+        "case_index": 0,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_000"
+      },
+      {
+        "case_index": 1,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_001"
+      },
+      {
+        "case_index": 2,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_002"
+      },
+      {
+        "case_index": 3,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_003"
+      },
+      {
+        "case_index": 4,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_004"
+      },
+      {
+        "case_index": 5,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_005"
+      },
+      {
+        "case_index": 6,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_006"
+      },
+      {
+        "case_index": 7,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_007"
+      },
+      {
+        "case_index": 8,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_008"
+      },
+      {
+        "case_index": 9,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_009"
+      },
+      {
+        "case_index": 10,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_010"
+      },
+      {
+        "case_index": 11,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_011"
+      },
+      {
+        "case_index": 12,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_012"
+      },
+      {
+        "case_index": 13,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_013"
+      },
+      {
+        "case_index": 14,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_014"
+      },
+      {
+        "case_index": 15,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_015"
+      },
+      {
+        "case_index": 16,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_016"
+      },
+      {
+        "case_index": 17,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_017"
+      },
+      {
+        "case_index": 18,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_018"
+      },
+      {
+        "case_index": 19,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_019"
+      },
+      {
+        "case_index": 20,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_020"
+      },
+      {
+        "case_index": 21,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_021"
+      },
+      {
+        "case_index": 22,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_022"
+      },
+      {
+        "case_index": 23,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_023"
+      },
+      {
+        "case_index": 24,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_024"
+      },
+      {
+        "case_index": 25,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_025"
+      },
+      {
+        "case_index": 26,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_026"
+      },
+      {
+        "case_index": 27,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_027"
+      },
+      {
+        "case_index": 28,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_028"
+      },
+      {
+        "case_index": 29,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_029"
+      },
+      {
+        "case_index": 30,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_030"
+      },
+      {
+        "case_index": 31,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_031"
+      },
+      {
+        "case_index": 32,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_032"
+      },
+      {
+        "case_index": 33,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_033"
+      },
+      {
+        "case_index": 34,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_034"
+      },
+      {
+        "case_index": 35,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_035"
+      },
+      {
+        "case_index": 36,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_036"
+      },
+      {
+        "case_index": 37,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_037"
+      },
+      {
+        "case_index": 38,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_038"
+      },
+      {
+        "case_index": 39,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_039"
+      },
+      {
+        "case_index": 40,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_040"
+      },
+      {
+        "case_index": 41,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_041"
+      },
+      {
+        "case_index": 42,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_042"
+      },
+      {
+        "case_index": 43,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_043"
+      },
+      {
+        "case_index": 44,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_044"
+      },
+      {
+        "case_index": 45,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_045"
+      },
+      {
+        "case_index": 46,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_046"
+      },
+      {
+        "case_index": 47,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/history_rich/case_047"
+      }
+    ],
+    "original_ordinary": [
+      {
+        "case_index": 0,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_000"
+      },
+      {
+        "case_index": 1,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_001"
+      },
+      {
+        "case_index": 2,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_002"
+      },
+      {
+        "case_index": 3,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_003"
+      },
+      {
+        "case_index": 4,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_004"
+      },
+      {
+        "case_index": 5,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_005"
+      },
+      {
+        "case_index": 6,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_006"
+      },
+      {
+        "case_index": 7,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_007"
+      },
+      {
+        "case_index": 8,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_008"
+      },
+      {
+        "case_index": 9,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_009"
+      },
+      {
+        "case_index": 10,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_010"
+      },
+      {
+        "case_index": 11,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_011"
+      },
+      {
+        "case_index": 12,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_012"
+      },
+      {
+        "case_index": 13,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_013"
+      },
+      {
+        "case_index": 14,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_014"
+      },
+      {
+        "case_index": 15,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_015"
+      },
+      {
+        "case_index": 16,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_016"
+      },
+      {
+        "case_index": 17,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_017"
+      },
+      {
+        "case_index": 18,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_018"
+      },
+      {
+        "case_index": 19,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_019"
+      },
+      {
+        "case_index": 20,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_020"
+      },
+      {
+        "case_index": 21,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_021"
+      },
+      {
+        "case_index": 22,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_022"
+      },
+      {
+        "case_index": 23,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_023"
+      },
+      {
+        "case_index": 24,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_024"
+      },
+      {
+        "case_index": 25,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_025"
+      },
+      {
+        "case_index": 26,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_026"
+      },
+      {
+        "case_index": 27,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_027"
+      },
+      {
+        "case_index": 28,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_028"
+      },
+      {
+        "case_index": 29,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_029"
+      },
+      {
+        "case_index": 30,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_030"
+      },
+      {
+        "case_index": 31,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_031"
+      },
+      {
+        "case_index": 32,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_032"
+      },
+      {
+        "case_index": 33,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_033"
+      },
+      {
+        "case_index": 34,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_034"
+      },
+      {
+        "case_index": 35,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_035"
+      },
+      {
+        "case_index": 36,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_036"
+      },
+      {
+        "case_index": 37,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_037"
+      },
+      {
+        "case_index": 38,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_038"
+      },
+      {
+        "case_index": 39,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_039"
+      },
+      {
+        "case_index": 40,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_040"
+      },
+      {
+        "case_index": 41,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_041"
+      },
+      {
+        "case_index": 42,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_042"
+      },
+      {
+        "case_index": 43,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_043"
+      },
+      {
+        "case_index": 44,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_044"
+      },
+      {
+        "case_index": 45,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_045"
+      },
+      {
+        "case_index": 46,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_046"
+      },
+      {
+        "case_index": 47,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_ordinary/case_047"
+      }
+    ],
+    "original_rich": [
+      {
+        "case_index": 0,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_000"
+      },
+      {
+        "case_index": 1,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_001"
+      },
+      {
+        "case_index": 2,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_002"
+      },
+      {
+        "case_index": 3,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_003"
+      },
+      {
+        "case_index": 4,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_004"
+      },
+      {
+        "case_index": 5,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_005"
+      },
+      {
+        "case_index": 6,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_006"
+      },
+      {
+        "case_index": 7,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_007"
+      },
+      {
+        "case_index": 8,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_008"
+      },
+      {
+        "case_index": 9,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_009"
+      },
+      {
+        "case_index": 10,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_010"
+      },
+      {
+        "case_index": 11,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_011"
+      },
+      {
+        "case_index": 12,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_012"
+      },
+      {
+        "case_index": 13,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_013"
+      },
+      {
+        "case_index": 14,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_014"
+      },
+      {
+        "case_index": 15,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_015"
+      },
+      {
+        "case_index": 16,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_016"
+      },
+      {
+        "case_index": 17,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_017"
+      },
+      {
+        "case_index": 18,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_018"
+      },
+      {
+        "case_index": 19,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_019"
+      },
+      {
+        "case_index": 20,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_020"
+      },
+      {
+        "case_index": 21,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_021"
+      },
+      {
+        "case_index": 22,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_022"
+      },
+      {
+        "case_index": 23,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_023"
+      },
+      {
+        "case_index": 24,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_024"
+      },
+      {
+        "case_index": 25,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_025"
+      },
+      {
+        "case_index": 26,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_026"
+      },
+      {
+        "case_index": 27,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_027"
+      },
+      {
+        "case_index": 28,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_028"
+      },
+      {
+        "case_index": 29,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_029"
+      },
+      {
+        "case_index": 30,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_030"
+      },
+      {
+        "case_index": 31,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_031"
+      },
+      {
+        "case_index": 32,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_032"
+      },
+      {
+        "case_index": 33,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_033"
+      },
+      {
+        "case_index": 34,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_034"
+      },
+      {
+        "case_index": 35,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_035"
+      },
+      {
+        "case_index": 36,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_036"
+      },
+      {
+        "case_index": 37,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_037"
+      },
+      {
+        "case_index": 38,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_038"
+      },
+      {
+        "case_index": 39,
+        "directory": "artifacts/research_v2/projector_buffer_execution_v1/evaluate/original_rich/case_039"
+      },
+      {
+        "case_index": 40,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_040"
+      },
+      {
+        "case_index": 41,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_041"
+      },
+      {
+        "case_index": 42,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_042"
+      },
+      {
+        "case_index": 43,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_043"
+      },
+      {
+        "case_index": 44,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_044"
+      },
+      {
+        "case_index": 45,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_045"
+      },
+      {
+        "case_index": 46,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_046"
+      },
+      {
+        "case_index": 47,
+        "directory": "artifacts/research_v2/projector_buffer_recovery_v1/evaluate/original_rich/case_047"
+      }
+    ]
+  },
+  "paid_jobs": 0,
+  "preserved_completed_cases": 88,
+  "recovery_completed_cases": 104,
+  "restoration_effects": {
+    "history_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.25,
+      "episodes": 24,
+      "improved_episodes": 2,
+      "interval": [
+        -0.3958333333333333,
+        -0.10416666666666667
+      ],
+      "worsened_episodes": 12
+    },
+    "history_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.22916666666666666,
+      "episodes": 24,
+      "improved_episodes": 0,
+      "interval": [
+        -0.375,
+        -0.10416666666666667
+      ],
+      "worsened_episodes": 9
+    },
+    "original_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.1875,
+      "episodes": 24,
+      "improved_episodes": 4,
+      "interval": [
+        -0.375,
+        -0.020833333333333332
+      ],
+      "worsened_episodes": 10
+    },
+    "original_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.10416666666666667,
+      "episodes": 24,
+      "improved_episodes": 4,
+      "interval": [
+        -0.2708333333333333,
+        0.0625
+      ],
+      "worsened_episodes": 9
+    }
+  },
+  "restored_minus_frozen": {
+    "history_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.4166666666666667,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.5625,
+        -0.25
+      ],
+      "worsened_episodes": 16
+    },
+    "history_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.8958333333333334,
+      "episodes": 24,
+      "improved_episodes": 0,
+      "interval": [
+        -0.9791666666666666,
+        -0.7916666666666666
+      ],
+      "worsened_episodes": 23
+    },
+    "original_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.375,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.5416666666666666,
+        -0.20833333333333334
+      ],
+      "worsened_episodes": 13
+    },
+    "original_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.6666666666666666,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.8333333333333334,
+        -0.4791666666666667
+      ],
+      "worsened_episodes": 20
+    }
+  },
+  "restored_rich_minus_ordinary": {
+    "history": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.4791666666666667,
+      "episodes": 24,
+      "improved_episodes": 0,
+      "interval": [
+        -0.625,
+        -0.3333333333333333
+      ],
+      "worsened_episodes": 17
+    },
+    "original": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.2916666666666667,
+      "episodes": 24,
+      "improved_episodes": 5,
+      "interval": [
+        -0.5,
+        -0.08333333333333333
+      ],
+      "worsened_episodes": 13
+    }
+  },
+  "status": "complete_combined_diagnostic",
+  "unique_completed_cases": 192,
+  "validation": {
+    "changed_keys_reverified": true,
+    "completed_videos_verified": 192,
+    "exact_initial_states": 192,
+    "original_summaries_unchanged": true,
+    "supervisor_clean_exit": true,
+    "video_frames": 63295
+  }
+}

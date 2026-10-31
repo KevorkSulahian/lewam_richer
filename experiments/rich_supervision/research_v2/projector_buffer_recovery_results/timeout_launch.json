@@ -1,0 +1,17 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=lewam-buffer-supervisor-timeout-v1",
+    "--property=Restart=no",
+    "--property=RuntimeMaxSec=2",
+    "--property=TimeoutStopSec=3",
+    "--property=KillMode=control-group",
+    "--property=ExecStopPost=/home/hero/lewam_richer/lewam/.venv/bin/python /home/hero/lewam_richer/lewam/scripts/rich/record_local_service_exit.py --output /home/hero/lewam_richer/artifacts/research_v2/buffer_recovery_supervisor_v1/timeout_exit.json --unit lewam-buffer-supervisor-timeout-v1",
+    "/home/hero/lewam_richer/lewam/.venv/bin/python",
+    "-c",
+    "import time; time.sleep(60)"
+  ],
+  "stdout": "",
+  "stderr": "Running as unit: lewam-buffer-supervisor-timeout-v1.service; invocation ID: 047a6cdd0af34abaa5932b862703f97a\n"
+}

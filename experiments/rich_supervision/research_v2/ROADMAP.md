@@ -1,15 +1,16 @@
 # Research roadmap after the negative result
 
-Current milestone: [projector-buffer attempt interrupted; evidence reconciled](PROJECTOR_BUFFER_RESULTS_REPORT.md).
-Original ordinary completed: source-buffer restoration25/48 versus adapted34/48.
-Original rich saved40/48 cases; case040 interrupted; both history arms unstarted.
-No owned processes remain. All88 complete artifacts and four derived checkpoints
-were verified. Do not use the stale running receipt as proof of an active job.
+Current milestone: [buffer diagnostic recovered and COMPLETE](PROJECTOR_BUFFER_RECOVERY_REPORT.md).
+All192 unique cases complete:88 preserved plus104 recovery cases, with one
+explicitly authorized interrupted-case retry. Supervisor clean exit; no paid jobs.
+Restoration success: original ordinary25/48 (prior34), original rich11/48 (16),
+history ordinary23/48 (35), history rich0/48 (11). No tested arm was rescued.
+The original-rich uncertainty interval includes zero; this is development evidence.
 
-Next: [explicit recovery proposal](next_steps/06_BUFFER_DIAGNOSTIC_RECOVERY.md).
-Preserve88 completed cases; at most104 additional attempts would be needed,
-including one explicit retry of case040. No retry is authorized by the old
-contract, and no recovery has launched. Step1 remains frozen; paid hold remains.
+Next: [prepare one corrective-loss-weight control](next_steps/07_CORRECTIVE_WEIGHT_CONTROL.md).
+Proposed coefficient0.1, unchanged normalization and data exposure, with ordinary
+controls and frozen-reference retention guardrail. Not launched. No more buffer
+runs are pending; keep all historical evidence and Step1 frozen. Paid hold remains.
 
 Latest completed increments: saved-readout history perturbations show large
 absolute degradation and a mixed four-step-delay ranking; corrected labels show
