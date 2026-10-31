@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Paired correction program AUTHORIZED (user "do them all",2026-10-31): local
+  qualification first under PAIRED_COLLECTION_QUALIFICATION_CONTRACT.json, four
+  fixed FIT episodes,1600actions maximum,30minutes,no retries,$0paid. Preserve
+  intent/ack pairs and teacher memory; unexecuted proposals are not failures.
+  Read next_steps/09_PAIRED_CORRECTION_PROGRAM.md. Dependent full collection,
+  three-arm training and fresh confirmation are gated, never launch on failed
+  qualification. Inspect paired_collection_qualification_v1 and its supervisor
+  before continuation; no duplicate cases. Encoder-lock study complete:43/48
+  ordinary,41/48rich, screen failed; original study closed and frozen.
+
 - Source encoder lock AUTHORIZED (2026-10-31 user "do it", "continue"): two
   original-architecture local fits and two48-case evaluations under
   research_v2/SOURCE_ENCODER_LOCK_CONTRACT.json. Full encoder weights/buffers
