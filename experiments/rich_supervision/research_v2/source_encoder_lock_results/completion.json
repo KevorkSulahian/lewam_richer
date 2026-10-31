@@ -1,0 +1,53 @@
+{
+  "completed": [
+    {
+      "arm": "original_ordinary",
+      "seconds": 1253.3039741516113,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "912ccd6c335940274e2baa32cf94d3dc98c4199c1d8d5edd7ad10acf193b7ea0",
+        "counts": {
+          "corrective": 0,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "original_rich",
+      "seconds": 2117.8751587867737,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "b69e1e3ae11b96bd985027e2c48c643f0fbb7dd71cfc48127e5e5dd656591a07",
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        },
+        "updates": 26600
+      }
+    },
+    {
+      "arm": "original_ordinary",
+      "seconds": 848.607325553894,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 43,
+        "summary_sha256": "5b3b4ee3ac06f604948511401c8c834271099c4e40ec40373b6d678f56d50798"
+      }
+    },
+    {
+      "arm": "original_rich",
+      "seconds": 866.4845187664032,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 41,
+        "summary_sha256": "27080113d52a09d34b424e42d224b963f90ee2edd59899cc108b9be2d2641da9"
+      }
+    }
+  ],
+  "contract_sha256": "1daa4998fd1a1a21102eb5cd659cf77045d5dee22bfed483c8b4e5ffb91a7d14",
+  "paid_jobs": 0,
+  "status": "complete"
+}

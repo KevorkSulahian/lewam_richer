@@ -1,0 +1,101 @@
+{
+  "contract_sha256": "1daa4998fd1a1a21102eb5cd659cf77045d5dee22bfed483c8b4e5ffb91a7d14",
+  "contrasts": {
+    "locked_ordinary_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.0,
+      "episodes": 24,
+      "improved_episodes": 2,
+      "interval": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "worsened_episodes": 2
+    },
+    "locked_ordinary_minus_historical_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.1875,
+      "episodes": 24,
+      "improved_episodes": 10,
+      "interval": [
+        0.0,
+        0.3958333333333333
+      ],
+      "worsened_episodes": 5
+    },
+    "locked_rich_minus_frozen": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.041666666666666664,
+      "episodes": 24,
+      "improved_episodes": 3,
+      "interval": [
+        -0.16666666666666666,
+        0.10416666666666667
+      ],
+      "worsened_episodes": 6
+    },
+    "locked_rich_minus_historical_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.5208333333333334,
+      "episodes": 24,
+      "improved_episodes": 19,
+      "interval": [
+        0.3958333333333333,
+        0.6458333333333334
+      ],
+      "worsened_episodes": 0
+    },
+    "locked_rich_minus_locked_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.041666666666666664,
+      "episodes": 24,
+      "improved_episodes": 3,
+      "interval": [
+        -0.14583333333333334,
+        0.0625
+      ],
+      "worsened_episodes": 5
+    }
+  },
+  "development_screen_passed": false,
+  "encoder_exactly_preserved": true,
+  "limitations": [
+    "One adaptation seed; 24 reused development episodes with two flow seeds",
+    "Conditional descriptive bootstrap; not fresh confirmation; source pretraining exposure persists"
+  ],
+  "scores": {
+    "frozen": {
+      "cases": 48,
+      "successes": 43
+    },
+    "historical_ordinary": {
+      "cases": 48,
+      "successes": 34
+    },
+    "historical_rich": {
+      "cases": 48,
+      "successes": 16
+    },
+    "locked_ordinary": {
+      "cases": 48,
+      "successes": 43
+    },
+    "locked_rich": {
+      "cases": 48,
+      "successes": 41
+    }
+  },
+  "sources": {
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/frozen/summary.json": "38c1db32f775e26274d2db7d56680f80ea505af5a92ed0582b8f9de435b20984",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/original_ordinary/summary.json": "d28ab3689948aadcf39f66bc1c5ea9f704e50ec6918d71fda5473ae852ad0cfc",
+    "/home/hero/lewam_richer/artifacts/research_v2/history_pilot_execution_v1/evaluate/original_rich/summary.json": "90c2fd94047d452a0df3a3c0d52a55997c5beb0a42c4a5f74a6448ce57632e47",
+    "/home/hero/lewam_richer/artifacts/research_v2/source_encoder_lock_execution_v1/evaluate/original_ordinary/summary.json": "5b3b4ee3ac06f604948511401c8c834271099c4e40ec40373b6d678f56d50798",
+    "/home/hero/lewam_richer/artifacts/research_v2/source_encoder_lock_execution_v1/evaluate/original_rich/summary.json": "27080113d52a09d34b424e42d224b963f90ee2edd59899cc108b9be2d2641da9"
+  },
+  "validation": "96 new outcomes and saved traces/videos checked; two endpoint encoder states equal source"
+}
