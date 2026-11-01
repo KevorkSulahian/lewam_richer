@@ -1,6 +1,6 @@
 # Bounded continuation after the spatial screen interruption
 
-Status: specification prepared on 2026-11-02; not launched. The user requested diagnosis, partial reporting, paper update and preparation of unfinished work. This document does not alter the original no-retry contract or authorize paid compute.
+Status: user authorized this local continuation on 2026-11-02 with “do it”. Implementation and exact replay/native-load checks passed; scope is locked in [SPATIAL_RECOVERY_CONTRACT.json](../SPATIAL_RECOVERY_CONTRACT.json). The new explicit recovery authorization leaves the original no-retry contract and failure evidence unchanged. Check recovery execution/supervisor receipts for live state before any continuation. Paid cap is $0; no further retries. Sleep inhibition was denied by the host; watchdog limitations remain explicit.
 
 ## Inputs and immutable evidence
 

@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Spatial recovery AUTHORIZED (2026-11-02 user "do it"): one local resume
+  from5000 to26600 and two previously unstarted48-case rich evaluations under
+  research_v2/SPATIAL_RECOVERY_CONTRACT.json. No paid work/further retries.
+  Check spatial_recovery_execution_v1 status and spatial_recovery_supervisor_v1
+  exit/finish receipts before continuation. Never duplicate started work.
+  Exact synthetic replay and native no-update model/optimizer load passed.
+  Progress watchdog stops after10minutes stale; sleep inhibition unavailable.
+  Existing original checkpoints, scores and timeout evidence stay immutable.
+
 - Latest (2026-11-02): spatial screen STOPPED INCOMPLETE on wall-clock timeout.
   Independent partial audit: pooled/spatial ordinary both45/48; pooled-rich fit
   complete, spatial-rich checkpoint at5000/26600; no rich evaluation. Read
