@@ -3,7 +3,7 @@ import hashlib,json,os,re,shutil,subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 PAPER=ROOT/'docs/research_update_20261101'
-BUILD=ROOT.parent/'artifacts/research_v2/paper_update_build_v3'
+BUILD=ROOT.parent/'artifacts/research_v2/paper_update_build_v4'
 
 
 def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -17,6 +17,9 @@ def main():
     # Preserve exact confirmed measurements/figures and bibliography in the copy.
     for name in ['measured.tex','confirmed.tex','references.bib','source.pdf','confirmation.pdf']:
         assert sha(PAPER/name)==sha(ROOT/'docs/rss2027'/name)
+    partial=json.loads((ROOT/'experiments/rich_supervision/research_v2/spatial_residual_partial_results/summary.json').read_text())
+    assert partial['scores']==dict(pooled_ordinary=45,spatial_ordinary=45)
+    assert partial['fits']['spatial_rich']['cursor']==5000 and partial['screen_passed'] is None
     evidence=[]
     for link in re.findall(r'\]\(([^)]+)\)',(PAPER/'RESEARCH_LEDGER.md').read_text()):
         path=(PAPER/link).resolve();assert path.exists();evidence.append(path)
@@ -46,7 +49,7 @@ def main():
     text='\n'.join(p.get_text() for p in document)
     assert all(len(p.get_text().strip())>200 for p in document),'Mostly empty/orphan page'
     assert document.metadata['author']=='Anonymous'
-    assert all(word in text for word in ['43/48','41/48','0.1698','0.0038','0.0829','487','331','73','236'])
+    assert all(word in text for word in ['43/48','41/48','0.1698','0.0038','0.0829','487','331','73','236','45/48','5,000'])
     assert not any(word in text for word in ['/home/hero','127.0.0.1','Kevork','Sulahian'])
     font_types=sorted({f[2] for p in document for f in p.get_fonts()});assert font_types==['Type1']
     for p in document:

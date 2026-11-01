@@ -33,3 +33,7 @@ This maps every completed research phase and material failed or deferred step di
 The0.1 correction coefficient, spatial-token replacements, larger architectures and retrieval/alignment methods remain proposals. The original RSS confirmation and repeated local development panel are separate populations and must not be pooled. V1 and V2 logging qualifications use different fit episodes, so their success counts are not a controlled comparison.
 
 Current status: full collection produced5208 verified pairs but failed the operational handback gate in11 intervened episodes. The matched three-arm fits and fresh confirmation were not launched. See the consolidated findings for the four terminal successes and seven genuine recovery failures.
+
+## Spatial screen interruption (2026-11-02)
+
+[Audited partial report](../../experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md) and [evidence](../../experiments/rich_supervision/research_v2/spatial_residual_partial_results/summary.json): both ordinary controls45/48; pooled-rich trained but unscored; spatial-rich saved at5000/26600. Main efficacy screen remains unmeasured. [Continuation specification](../../experiments/rich_supervision/research_v2/next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md) is prepared, not launched.

@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Latest (2026-11-02): spatial screen STOPPED INCOMPLETE on wall-clock timeout.
+  Independent partial audit: pooled/spatial ordinary both45/48; pooled-rich fit
+  complete, spatial-rich checkpoint at5000/26600; no rich evaluation. Read
+  research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md and next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md
+  under experiments/rich_supervision. Recovery specification only; no automatic
+  retry, no paid jobs. Preserve all existing checkpoints/results/failures.
+
 - Spatial residual screen AUTHORIZED (user "ok do all4",2026-11-01): fixed
   SPATIAL_RESIDUAL_CONTRACT.json. Same source backbone, zero-initialized residual
   readout, same90,624parameter pooled control. Two ordinary fits/evaluations first;

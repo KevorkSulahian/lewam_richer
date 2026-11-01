@@ -15,3 +15,5 @@ Rebuild the manuscript with:
 ```
 
 The build verifies the original frozen-paper hashes and saved full-collection totals, compiles with cached TeX resources and checks PDF text/fonts/layout. Rendered previews remain outside Git.
+
+Latest update (2026-11-02): the spatial screen stopped incomplete. Both ordinary controls scored45/48; correction-trained arms remain unscored. The PDF now includes these partial results, timeout qualifications and pending continuation. No spatial corrective-data gain is claimed.

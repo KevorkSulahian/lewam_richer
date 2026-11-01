@@ -130,3 +130,7 @@ No further rerun was needed for this closeout: the complete saved histories alre
 A future paired experiment would need a newly frozen protocol that treats terminal native success separately from handback, addresses failed acquisition and sustained post-lift progress, and qualifies any revised controller on new cases before collection. It would still need independent data validation, matched ordinary controls, a native three-arm preflight and fresh confirmation after a useful development screen. These are proposals, not completed work.
 
 All work in the final collection and documentation cycle was local, with zero paid compute and no research training updates.
+
+## Spatial screen partial update — 2026-11-02
+
+Both ordinary controls scored45/48; the spatial control gained one case and lost one. Pooled-rich training finished, while spatial-rich stopped at a saved5000/26600 updates after a supervisor timeout. Neither rich arm was evaluated. The efficacy screen remains unmeasured. See the [audited partial report](../../experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md) and [continuation specification](../../experiments/rich_supervision/research_v2/next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). No continuation was launched.

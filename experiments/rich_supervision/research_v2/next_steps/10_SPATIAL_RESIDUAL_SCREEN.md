@@ -1,6 +1,6 @@
 # One spatial-information experiment
 
-Status: native ordinary-data preparation passed; prospective staged local screen. The paired-controller variant stays closed. The 5,208 counterfactual pairs are not used for this experiment.
+Current status: interrupted during spatial-rich fitting; ordinary controls both45/48, pooled-rich fit complete. See [partial report](../SPATIAL_RESIDUAL_PARTIAL_REPORT.md) and [continuation specification](11_SPATIAL_INTERRUPTION_CONTINUATION.md). The design below is the original fixed specification. The paired-controller variant stays closed. The 5,208 counterfactual pairs are not used for this experiment.
 
 ## Choice and isolation
 

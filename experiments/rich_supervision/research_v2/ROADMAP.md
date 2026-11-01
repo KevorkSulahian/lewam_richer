@@ -5,10 +5,11 @@ The manuscript now includes all64 collection episodes,5,208 verified pairs,
 four terminal successes and seven genuine recovery failures. The paired three-arm
 training never ran; no completed cases are reopened.
 
-Next active direction: [one staged spatial residual screen](next_steps/10_SPATIAL_RESIDUAL_SCREEN.md).
+Current interruption: [audited partial results](SPATIAL_RESIDUAL_PARTIAL_REPORT.md); [bounded continuation specification](next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). No run is active.
+
+Original direction: [one staged spatial residual screen](next_steps/10_SPATIAL_RESIDUAL_SCREEN.md).
 Native preparation passed exact initial source parity and source-encoder locking.
-Pooled/spatial modes each add90,624 parameters. Both ordinary controls must first
-reach41/48 before rich stages run. See [contract](SPATIAL_RESIDUAL_CONTRACT.json).
+Pooled/spatial modes each add90,624 parameters. Both ordinary controls reached45/48, passing the41/48 gate; rich comparison remains incomplete. See [contract](SPATIAL_RESIDUAL_CONTRACT.json).
 Persistent execution/reporting receipts live in workspace artifacts/research_v2/
 spatial_residual_execution_v1 and spatial_residual_supervisor_v1; never duplicate.
 No paid scope, architecture sweep or automatic fresh confirmation is authorized.
