@@ -28,3 +28,7 @@ Combine the preserved ordinary results with the new rich results only after chec
 The original screen requires spatial-rich >=41/48 and at least three net successes over BOTH spatial-ordinary and pooled-rich. With ordinary=45/48, that means spatial-rich=48/48 and pooled-rich<=45/48. A failure closes this readout without tuning thresholds, endpoints, capacity or correction weight. An incomplete continuation stays incomplete, not negative.
 
 Only a completed passing screen supports a separate prospective confirmation design: independent adaptation seeds and new initializations, a matched pooled control, a minimum useful effect, episode-clustered power calculation and a concrete compute cap before scoring. No confirmation, larger model, alternative backbone or new collection is included here.
+
+## Corrected startup authorization
+
+V1 stopped before fit output: optional nvidia-smi monitoring was absent from the systemd PATH. No research update or evaluation occurred. The user explicitly authorized one corrected attempt. [V2 contract](../SPATIAL_RECOVERY_V2_CONTRACT.json) preserves the exact model/data/endpoint/evaluation scope and adds nonfatal telemetry with a WSL absolute fallback. V1 receipts remain in [startup failure evidence](../spatial_recovery_startup_failure/failure.json); V2 has separate execution/supervisor directories. No further retry is authorized.

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=lewam-spatial-recovery-v1",
+    "--working-directory=/home/hero/lewam_richer/lewam",
+    "--property=Restart=no",
+    "--property=RuntimeMaxSec=16400",
+    "--property=TimeoutStopSec=45",
+    "--property=KillMode=control-group",
+    "--property=StandardOutput=append:/home/hero/lewam_richer/artifacts/research_v2/spatial_recovery_supervisor_v1/execution.log",
+    "--property=StandardError=inherit",
+    "--property=ExecStopPost=/home/hero/lewam_richer/lewam/.venv/bin/python /home/hero/lewam_richer/lewam/scripts/rich/record_local_service_exit.py --output /home/hero/lewam_richer/artifacts/research_v2/spatial_recovery_supervisor_v1/exit.json --unit lewam-spatial-recovery-v1",
+    "--setenv=MUJOCO_GL=egl",
+    "--setenv=PYOPENGL_PLATFORM=egl",
+    "--setenv=OPENBLAS_NUM_THREADS=4",
+    "--setenv=OMP_NUM_THREADS=4",
+    "/home/hero/lewam_richer/artifacts/research_v2/native_runtime/bin/python",
+    "/home/hero/lewam_richer/lewam/scripts/rich/execute_spatial_recovery.py"
+  ],
+  "source_commit": "c53f42c88c865153480ada825a9538f456a6c84d"
+}

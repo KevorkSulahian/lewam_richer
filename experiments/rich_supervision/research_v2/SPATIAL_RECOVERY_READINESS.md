@@ -11,3 +11,7 @@ A suspend-inhibitor probe returned access denied. The controller records both wa
 The independent finishing service requires a successful actual service-exit receipt, audits all four arms, reports paired contrasts and the original screen, appends the recovery outcomes to the extended manuscript, compiles the PDF, and commits/pushes only milestone files. A compilation/reporting failure stops publication and preserves results; it never reruns experiments. Automated PDF checks do not substitute for final visual review; that receipt remains pending until inspected.
 
 [Recovery contract](SPATIAL_RECOVERY_CONTRACT.json) · [Native preflight](SPATIAL_RECOVERY_PREFLIGHT.json) · [Execution scope](next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). Live artifacts: workspace `artifacts/research_v2/spatial_recovery_execution_v1/` and `spatial_recovery_supervisor_v1/`. Check actual receipts before any continuation; never duplicate a started stage.
+
+## V2 startup repair
+
+V1 failed before any fit output because the service PATH omitted nvidia-smi. All failure/exit receipts are retained. The user explicitly authorized one corrected attempt. Four telemetry regression tests passed (WSL fallback, missing executable, timeout and removal after lookup); the corrected probe also passed inside an actual systemd user service. The original two native recovery tests passed again. V2 preserves original training/evaluation code and isolates outputs. Optional telemetry failures are now nonfatal. V2 contract/source/input hashes verified before launch.

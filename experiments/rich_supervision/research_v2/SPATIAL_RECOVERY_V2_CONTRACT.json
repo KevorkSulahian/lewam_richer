@@ -1,0 +1,50 @@
+{
+  "experiment": "spatial_recovery_v2",
+  "status": "ready_local_continuation",
+  "authorization": "Explicit user reply Authorize one corrected attempt (2026-11-02). One replacement invocation after V1 telemetry startup failure before fit output: same5000 checkpoint,21600 remaining updates,two48-case evaluations,$0paid,no further retries.",
+  "original_contract_sha256": "4cf0000ebb80d69f12bfda485f6031d2c7f597c18d3474b1e05acc76acac9ab5",
+  "source_hashes": {
+    "scripts/rich/spatial_recovery_common_v2.py": "b13e421be23cedfc25d0e864d939c7f37d8c5b248735c26da6f4e43fc38ed7c3",
+    "scripts/rich/resume_spatial_recovery_v2.py": "c82f166f2ac09b02ae6387add140002279a9b21242372dfa9d26a6ff2c484e75",
+    "scripts/rich/execute_spatial_recovery_v2.py": "017008a5a553925c46bcdbd6c600bbdcce6417234f342b794670acdc3fb6bb38",
+    "scripts/rich/report_spatial_recovery_v2.py": "fa088b863d0d314cf7937ad601c21bf52e3b9ea405bf07320b8445ff908b190a",
+    "scripts/rich/finish_spatial_recovery_v2.py": "1277f9b26cc2a7711a8347dbaf9e64e9ade33f356d562808aa2ff356924c2036",
+    "scripts/rich/local_gpu_telemetry.py": "950142e78546d38833fde0cd38365c2e8488bd0da649b00e5ae084a90383f229",
+    "scripts/rich/build_research_closeout_paper.py": "eb2bbeb6cde49956c08cde4ae57a885fcf9e36df014a0a05e210f5ae2f415d88",
+    "scripts/rich/record_local_service_exit.py": "4f346ee74b4fcfe7c0d7f76314de5cfb7a9af5f7cb7b135d0a0aff3601289c72",
+    "tests/rich_supervision/test_local_gpu_telemetry.py": "ceed9ef6554980bf6c20fa84d99375809785f5b0d8e68be32f40806f19d3ae61",
+    "tests/rich_supervision/test_spatial_recovery.py": "762ada39bbb4fe8be624d0c11de64e15bd3f22741e69c11c2708bfee43c1b7ef",
+    "scripts/rich/update_spatial_recovery_paper_v2.py": "6403ca3e94337fbd49e8a8dfa5e5250cc1dc331074c499dfcf35bc22e278c077"
+  },
+  "input_hashes": {
+    "artifacts/research_v2/spatial_residual_execution_v1/fit/pooled_ordinary/latest.pt": "13c69ed3364158bb405f2cc2ce3b93a3c5eabc24684044e5f683a3e6d537b05e",
+    "artifacts/research_v2/spatial_residual_execution_v1/fit/spatial_ordinary/latest.pt": "aa88914d366f27d46760ce41553cec9cc586e003d07943bf1b6dd15acb1bddc4",
+    "artifacts/research_v2/spatial_residual_execution_v1/fit/pooled_rich/latest.pt": "0eabc8cba15fe0b4cb74b293b8a387cbf4c329d5028a6f4772bea8cb42569c5c",
+    "artifacts/research_v2/spatial_residual_execution_v1/fit/spatial_rich/latest.pt": "b654aba09c363b607b46b532f9058e71aceb2b49fbc355b5360c79fc3b5a1ca6",
+    "artifacts/research_v2/spatial_residual_execution_v1/evaluate/pooled_ordinary/summary.json": "f85de43df52d77264064654a3bbb67d5ee98275930df8866709e47e49d4cf1dd",
+    "artifacts/research_v2/spatial_residual_execution_v1/evaluate/spatial_ordinary/summary.json": "c76e443c66aa05ca4149dcc5b0f733a64147e87b39c72576ad16eefb9f124588",
+    "artifacts/research_v2/spatial_residual_execution_v1/failure.json": "f17a9dfeea3264907819dec3195d3541bd692d54546c967758ac2cccc12f18dd",
+    "artifacts/research_v2/spatial_residual_execution_v1/ordinary_gate.json": "7a4019e69a70cd81fa7e5fe4fca5a0f081f6802b856df92ab04cd1195cf67b1a",
+    "artifacts/research_v2/spatial_recovery_preflight_v1/passed.json": "818b3cdcc78d09409eca4cc271fb50da377d3d98851226bac02c06342e12f892",
+    "artifacts/research_v2/spatial_recovery_execution_v1/failure.json": "37d6f85ed1845e2200afb1c3a17422dd2ac2b4e272061dfbbb95af57b83bbd6e",
+    "artifacts/research_v2/spatial_recovery_supervisor_v1/exit.json": "9a13aeb7769a2e5925ba438647d77fef1e48e3eaa66c0f2fb7bcff5167daedbd"
+  },
+  "limits": {
+    "paid_usd": 0,
+    "resume_invocations": 1,
+    "additional_committed_updates": 21600,
+    "fit_seconds": 7200,
+    "evaluation_arms": 2,
+    "cases_per_arm": 48,
+    "evaluation_seconds_per_arm": 3600,
+    "grace_seconds": 600,
+    "stale_progress_stop_seconds": 600,
+    "minimum_free_bytes": 53687091200,
+    "retries": 0
+  },
+  "host_sleep_inhibitor": "Unavailable: systemd-inhibit access denied; wall and monotonic watchdogs cannot execute while host is suspended",
+  "native_preflight": "Strict real model/optimizer load passed, no updates or simulator actions",
+  "synthetic_tests": "Exact split/uninterrupted spatial model, optimizer and coverage parity; completed-fit rejection; failed-resume blocks evaluations and duplicate launch rejection:2 passed",
+  "prior_failure": "V1 nvidia-smi lookup failed in systemd before fit output directory/optimizer updates; original source and receipts retained",
+  "telemetry": "Best effort, WSL absolute fallback; unavailable/timeout telemetry cannot abort training"
+}

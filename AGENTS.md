@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Spatial recovery V2 AUTHORIZED by explicit reply "Authorize one corrected
+  attempt" (2026-11-02). V1 stopped before fit output because systemd lacked
+  nvidia-smi on PATH; no research updates/evaluations. Preserve its failure.
+  V2 fixes only optional telemetry with a nonfatal WSL path fallback; exact
+  scope in SPATIAL_RECOVERY_V2_CONTRACT.json under research_v2. Check
+  spatial_recovery_execution_v2 and spatial_recovery_supervisor_v2 receipts.
+  One resume from5000, then two48-case evaluations; no further retry/$0paid.
+
 - Spatial recovery AUTHORIZED (2026-11-02 user "do it"): one local resume
   from5000 to26600 and two previously unstarted48-case rich evaluations under
   research_v2/SPATIAL_RECOVERY_CONTRACT.json. No paid work/further retries.
