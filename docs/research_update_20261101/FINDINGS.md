@@ -134,3 +134,7 @@ All work in the final collection and documentation cycle was local, with zero pa
 ## Spatial screen partial update — 2026-11-02
 
 Both ordinary controls scored45/48; the spatial control gained one case and lost one. Pooled-rich training finished, while spatial-rich stopped at a saved5000/26600 updates after a supervisor timeout. Neither rich arm was evaluated. The efficacy screen remains unmeasured. See the [audited partial report](../../experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md) and [continuation specification](../../experiments/rich_supervision/research_v2/next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). No continuation was launched.
+
+## Spatial recovery completion
+
+The separately authorized continuation completed. pooled ordinary 45/48, pooled rich 43/48, spatial ordinary 45/48, spatial rich 44/48. Original screen failed; tested readout closed. [Verified report](../../experiments/rich_supervision/research_v2/SPATIAL_RECOVERY_REPORT.md). The earlier interruption remains preserved.

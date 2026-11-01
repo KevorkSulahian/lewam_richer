@@ -17,3 +17,7 @@ Rebuild the manuscript with:
 The build verifies the original frozen-paper hashes and saved full-collection totals, compiles with cached TeX resources and checks PDF text/fonts/layout. Rendered previews remain outside Git.
 
 Latest update (2026-11-02): the spatial screen stopped incomplete. Both ordinary controls scored45/48; correction-trained arms remain unscored. The PDF now includes these partial results, timeout qualifications and pending continuation. No spatial corrective-data gain is claimed.
+
+## Spatial recovery completion
+
+The separately authorized continuation completed. pooled ordinary 45/48, pooled rich 43/48, spatial ordinary 45/48, spatial rich 44/48. Original screen failed; tested readout closed. [Verified report](../../experiments/rich_supervision/research_v2/SPATIAL_RECOVERY_REPORT.md). The earlier interruption remains preserved.

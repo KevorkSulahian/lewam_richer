@@ -37,3 +37,7 @@ Current status: full collection produced5208 verified pairs but failed the opera
 ## Spatial screen interruption (2026-11-02)
 
 [Audited partial report](../../experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md) and [evidence](../../experiments/rich_supervision/research_v2/spatial_residual_partial_results/summary.json): both ordinary controls45/48; pooled-rich trained but unscored; spatial-rich saved at5000/26600. Main efficacy screen remains unmeasured. [Continuation specification](../../experiments/rich_supervision/research_v2/next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md) is prepared, not launched.
+
+## Spatial recovery completion
+
+The separately authorized continuation completed. pooled ordinary 45/48, pooled rich 43/48, spatial ordinary 45/48, spatial rich 44/48. Original screen failed; tested readout closed. [Verified report](../../experiments/rich_supervision/research_v2/SPATIAL_RECOVERY_REPORT.md). The earlier interruption remains preserved.

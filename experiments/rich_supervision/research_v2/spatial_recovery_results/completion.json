@@ -1,0 +1,96 @@
+{
+  "completed": [
+    {
+      "arm": "pooled_ordinary",
+      "seconds": 1641.8150203227997,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "13c69ed3364158bb405f2cc2ce3b93a3c5eabc24684044e5f683a3e6d537b05e",
+        "counts": {
+          "corrective": 0,
+          "ordinary": 106400
+        }
+      }
+    },
+    {
+      "arm": "spatial_ordinary",
+      "seconds": 1343.1063525676727,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "aa88914d366f27d46760ce41553cec9cc586e003d07943bf1b6dd15acb1bddc4",
+        "counts": {
+          "corrective": 0,
+          "ordinary": 106400
+        }
+      }
+    },
+    {
+      "arm": "pooled_ordinary",
+      "seconds": 835.0798344612122,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 45,
+        "summary_sha256": "f85de43df52d77264064654a3bbb67d5ee98275930df8866709e47e49d4cf1dd"
+      }
+    },
+    {
+      "arm": "spatial_ordinary",
+      "seconds": 758.4320876598358,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 45,
+        "summary_sha256": "c76e443c66aa05ca4149dcc5b0f733a64147e87b39c72576ad16eefb9f124588"
+      }
+    },
+    {
+      "arm": "pooled_rich",
+      "seconds": 1686.6002976894379,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "0eabc8cba15fe0b4cb74b293b8a387cbf4c329d5028a6f4772bea8cb42569c5c",
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        }
+      }
+    },
+    {
+      "arm": "spatial_rich",
+      "seconds": 1593.9062508120005,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "dcc09c3cd15f1e033e5edc7c4cbfef783a4fa722ac6b0f3ea567b3c543b26518",
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        }
+      }
+    },
+    {
+      "arm": "pooled_rich",
+      "seconds": 758.0505969339974,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 43,
+        "summary_sha256": "22434e2c8733238a40dc6a8d9a971610cf3d4bc5e7bd3fed1eb3ef85276cd151"
+      }
+    },
+    {
+      "arm": "spatial_rich",
+      "seconds": 846.988732515998,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 44,
+        "summary_sha256": "c90762875cd05ad11946f4451270c3fc5af16574595940bb79709906b409a068"
+      }
+    }
+  ],
+  "contract_sha256": "4cf0000ebb80d69f12bfda485f6031d2c7f597c18d3474b1e05acc76acac9ab5",
+  "paid_jobs": 0,
+  "recovery_contract_sha256": "a15c7698eb535518ee59eb5920bf37a099d6ba43dfd9b4917989bc8b7a2864bc",
+  "status": "complete"
+}

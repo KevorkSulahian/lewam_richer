@@ -1,0 +1,94 @@
+{
+  "contract_sha256": "4cf0000ebb80d69f12bfda485f6031d2c7f597c18d3474b1e05acc76acac9ab5",
+  "contrasts": {
+    "pooled_rich_minus_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.041666666666666664,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.125,
+        0.041666666666666664
+      ],
+      "worsened_episodes": 3
+    },
+    "spatial_minus_pooled_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.0,
+      "episodes": 24,
+      "improved_episodes": 1,
+      "interval": [
+        -0.0625,
+        0.0625
+      ],
+      "worsened_episodes": 1
+    },
+    "spatial_minus_pooled_rich": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.020833333333333332,
+      "episodes": 24,
+      "improved_episodes": 2,
+      "interval": [
+        -0.041666666666666664,
+        0.10416666666666667
+      ],
+      "worsened_episodes": 1
+    },
+    "spatial_rich_minus_ordinary": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": -0.020833333333333332,
+      "episodes": 24,
+      "improved_episodes": 2,
+      "interval": [
+        -0.10416666666666667,
+        0.0625
+      ],
+      "worsened_episodes": 3
+    },
+    "supervision_interaction": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029,
+      "difference": 0.020833333333333332,
+      "episodes": 24,
+      "improved_episodes": 3,
+      "interval": [
+        -0.0625,
+        0.10416666666666667
+      ],
+      "worsened_episodes": 2
+    }
+  },
+  "development_screen_passed": false,
+  "limitations": [
+    "One adaptation seed; reused24development starts with2noise seeds; no fresh confirmation",
+    "Same parameter count, but pooled repeated values reduce functional information access",
+    "Failed paired-collection data not used; source pretraining exposure persists"
+  ],
+  "ordinary_gate": {
+    "passed": true,
+    "scores": {
+      "pooled_ordinary": 45,
+      "spatial_ordinary": 45
+    },
+    "threshold": 41
+  },
+  "paid_jobs": 0,
+  "scores": {
+    "pooled_ordinary": 45,
+    "pooled_rich": 43,
+    "spatial_ordinary": 45,
+    "spatial_rich": 44
+  },
+  "source_encoder_preserved": true,
+  "sources": {
+    "/home/hero/lewam_richer/artifacts/research_v2/spatial_recovery_execution_v2/evaluate/pooled_rich/summary.json": "22434e2c8733238a40dc6a8d9a971610cf3d4bc5e7bd3fed1eb3ef85276cd151",
+    "/home/hero/lewam_richer/artifacts/research_v2/spatial_recovery_execution_v2/evaluate/spatial_rich/summary.json": "c90762875cd05ad11946f4451270c3fc5af16574595940bb79709906b409a068",
+    "/home/hero/lewam_richer/artifacts/research_v2/spatial_residual_execution_v1/evaluate/pooled_ordinary/summary.json": "f85de43df52d77264064654a3bbb67d5ee98275930df8866709e47e49d4cf1dd",
+    "/home/hero/lewam_richer/artifacts/research_v2/spatial_residual_execution_v1/evaluate/spatial_ordinary/summary.json": "c76e443c66aa05ca4149dcc5b0f733a64147e87b39c72576ad16eefb9f124588"
+  },
+  "status": "complete"
+}
