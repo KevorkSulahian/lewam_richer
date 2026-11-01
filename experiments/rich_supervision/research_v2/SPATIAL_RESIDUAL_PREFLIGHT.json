@@ -1,0 +1,37 @@
+{
+  "limitation": "Real fit ordinary batch; three disposable updates per mode, not retained learning or task-success evidence",
+  "modes": {
+    "pooled": {
+      "adapter_parameters": 90624,
+      "disposable_ordinary_updates": 3,
+      "exact_initial_prediction_and_loss_parity": true,
+      "optimizer_exclusion": true,
+      "ordinary_update_seconds": [
+        0.21948611100015114,
+        0.042602676000115025,
+        0.03963353199969788
+      ],
+      "peak_allocated_bytes": 322162688,
+      "reload": true,
+      "source_encoder_unchanged": true
+    },
+    "spatial": {
+      "adapter_parameters": 90624,
+      "disposable_ordinary_updates": 3,
+      "exact_initial_prediction_and_loss_parity": true,
+      "optimizer_exclusion": true,
+      "ordinary_update_seconds": [
+        0.05896646299970598,
+        0.047371894999741926,
+        0.055755536999640753
+      ],
+      "peak_allocated_bytes": 340926976,
+      "reload": true,
+      "source_encoder_unchanged": true
+    }
+  },
+  "paid_jobs": 0,
+  "passed": true,
+  "research_fits": 0,
+  "simulator_actions": 0
+}

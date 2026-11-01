@@ -1,16 +1,22 @@
 # Research roadmap after the negative result
 
-Current milestone: [full paired collection completed but failed its operational gate](PAIRED_COLLECTION_FULL_REPORT.md).
-The 64 untouched FIT episodes produced5,208 independently verified pairs across45
-episodes and34 handbacks. Eleven intervened episodes did not hand back, so the
-matched three-arm fits are stopped. The49 teacher-assisted successes are collection
-outcomes, not learned-policy improvement. Earlier qualification and stopped-V1
-records remain preserved; no completed episodes were repeated in V2.
+Current milestone: [full paired variant closed](../../../docs/research_update_20261101/FINDINGS.md).
+The manuscript now includes all64 collection episodes,5,208 verified pairs,
+four terminal successes and seven genuine recovery failures. The paired three-arm
+training never ran; no completed cases are reopened.
 
-[Extended manuscript](../../../docs/research_update_20261031/paper.pdf) and
-[complete evidence ledger](../../../docs/research_update_20261031/RESEARCH_LEDGER.md)
-now cover all completed steps, corrections, failures and remaining proposals.
-The original Step1 manuscript remains frozen. The extended paper is not certified
+Next active direction: [one staged spatial residual screen](next_steps/10_SPATIAL_RESIDUAL_SCREEN.md).
+Native preparation passed exact initial source parity and source-encoder locking.
+Pooled/spatial modes each add90,624 parameters. Both ordinary controls must first
+reach41/48 before rich stages run. See [contract](SPATIAL_RESIDUAL_CONTRACT.json).
+Persistent execution/reporting receipts live in workspace artifacts/research_v2/
+spatial_residual_execution_v1 and spatial_residual_supervisor_v1; never duplicate.
+No paid scope, architecture sweep or automatic fresh confirmation is authorized.
+
+[Updated manuscript](../../../docs/research_update_20261101/paper.pdf) and
+[evidence ledger](../../../docs/research_update_20261101/RESEARCH_LEDGER.md)
+separate original confirmation, exploratory development and engineering results.
+The original Step1 manuscript remains frozen; the extended paper is not certified
 as a venue-length submission and no upload occurred.
 
 The [encoder-lock experiment is complete](SOURCE_ENCODER_LOCK_REPORT.md): ordinary

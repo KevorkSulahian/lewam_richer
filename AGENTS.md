@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- Spatial residual screen AUTHORIZED (user "ok do all4",2026-11-01): fixed
+  SPATIAL_RESIDUAL_CONTRACT.json. Same source backbone, zero-initialized residual
+  readout, same90,624parameter pooled control. Two ordinary fits/evaluations first;
+  BOTH must reach41/48 before two rich fits/evaluations. Max4fits(2h each),
+  4evaluations(1h each),10min grace/call,$0paid,no retries. Never duplicate calls.
+  Native6disposable-update preflight passed exact source prediction/loss parity
+  and encoder immutability. Check spatial_residual_execution_v1/status.json and
+  spatial_residual_supervisor_v1 exit/finish receipts. Contract sources frozen
+  during execution. Confirmation requires separate locked design after a pass.
+  Paired variant stays closed; failed5,208pair corpus not used. Updated10page
+  manuscript now lives in docs/research_update_20261101/paper.pdf.
+
 - Latest (2026-11-01): consolidated research closeout COMPLETE. Read
   docs/research_update_20261101/FINDINGS.md. No rerun was needed: four no-handback
   cases were terminal successes, five never established stable lift, one made

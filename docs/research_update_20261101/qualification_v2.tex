@@ -1,0 +1,17 @@
+\subsection{Release-aware takeover and state-based handback}
+The revised qualification used four separate, prospectively fixed fit episodes; none of the four earlier cases was repeated. A recent opening command after grasp suppresses grasp-loss and stagnation triggers for the declared release grace. This is a command-history proxy for intended release, not a perfect intent classifier. Handback requires three stable grasp observations, nut lift at least 4 cm, at least five teacher actions, and either acquisition from an ungrasped takeover or at least 2 cm nut--peg improvement if takeover began grasped. Distances from different grasp modes are not compared. At most one intervention is allowed per episode.
+
+\begin{table}[t]
+\caption{Revised recording qualification on separate fit cases. Success is teacher-assisted native completion, not learned-policy evaluation.}
+\centering\begin{tabular}{lrrrr}\toprule
+Case & Actions & Pairs & Student after & Success\\\midrule
+demo\_107 & 228 & 85 & 73 & 1\\
+demo\_108 & 400 & 98 & 236 & 0\\
+demo\_109 & 159 & 36 & 9 & 1\\
+demo\_111 & 248 & 112 & 65 & 1\\
+\bottomrule\end{tabular}
+\end{table}
+
+Across 1,035 actions, all four episodes handed back, producing 331 verified pairs. The student subsequently executed 73, 236, 9 and 65 actions respectively; three episodes completed and one exhausted its horizon. Independent checks verified the pair joins, state transitions, every handback predicate and subsequent student execution. The operational gate passed: at least 20 pairs in two episodes, with every intervened episode returning to the student for at least five actions or reaching success after at least one student action.
+
+This establishes functioning recording and handback on the four checked cases, not improved recovery or preference-label quality. Version 1 and version 2 use different episodes and rules, so their outcomes are not a randomized treatment comparison. This small qualification was followed by the separate full collection described below; it did not establish a learned-policy benefit.
