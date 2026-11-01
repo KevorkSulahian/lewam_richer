@@ -26,8 +26,10 @@ This maps every completed research phase and material failed or deferred step di
 | Full source encoder lock | [SOURCE_ENCODER_LOCK_REPORT](../../experiments/rich_supervision/research_v2/SOURCE_ENCODER_LOCK_REPORT.md) | Abstract/conclusion and Appendix B; screen failed |
 | Paired recorder and native loss qualification | [PAIRED_COLLECTION_QUALIFICATION_REPORT](../../experiments/rich_supervision/research_v2/PAIRED_COLLECTION_QUALIFICATION_REPORT.md) | Appendix C; v1 gate failed and numerical-check failures |
 | Revised release/handback qualification | [PAIRED_COLLECTION_V2_REPORT](../../experiments/rich_supervision/research_v2/PAIRED_COLLECTION_V2_REPORT.md) | Appendix C; operational gate passed |
-| Paired full collection/training/confirmation program | [09_PAIRED_CORRECTION_PROGRAM](../../experiments/rich_supervision/research_v2/next_steps/09_PAIRED_CORRECTION_PROGRAM.md) | Unexecuted conditional stages; no positive learning claim |
+| Paired full collection/training/confirmation program | [09_PAIRED_CORRECTION_PROGRAM](../../experiments/rich_supervision/research_v2/next_steps/09_PAIRED_CORRECTION_PROGRAM.md) | Collection failed; training/confirmation unexecuted |
+| Full64-episode paired collection and failed handback gate | [PAIRED_COLLECTION_FULL_REPORT](../../experiments/rich_supervision/research_v2/PAIRED_COLLECTION_FULL_REPORT.md) | Final paired-collection result |
+| Consolidated findings and closeout | [FINDINGS](../research_update_20261101/FINDINGS.md) | Current research summary |
 
 The0.1 correction coefficient, spatial-token replacements, larger architectures and retrieval/alignment methods remain proposals. The original RSS confirmation and repeated local development panel are separate populations and must not be pooled. V1 and V2 logging qualifications use different fit episodes, so their success counts are not a controlled comparison.
 
-Current next step: freeze a full fit-only paired collection contract and implement the matched three-arm training data path/preflight. Proceed to fresh confirmation only after the declared policy screen passes. No such execution was launched by the manuscript revision.
+Current status: full collection produced5208 verified pairs but failed the operational handback gate in11 intervened episodes. The matched three-arm fits and fresh confirmation were not launched. See the consolidated findings for the four terminal successes and seven genuine recovery failures.

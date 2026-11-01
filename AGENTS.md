@@ -1,5 +1,11 @@
 # Project collaboration preferences
 
+- Latest (2026-11-01): consolidated research closeout COMPLETE. Read
+  docs/research_update_20261101/FINDINGS.md. No rerun was needed: four no-handback
+  cases were terminal successes, five never established stable lift, one made
+  insufficient grasped progress and one dropped the nut. Current paired variant
+  closed; three-arm fits never ran. No paid work or research training updates.
+
 - Latest (2026-11-01): full paired collection COMPLETE, operational gate FAILED.
   64 untouched FIT episodes,15050 actions,5208 independently verified pairs in45
   episodes,34 handbacks,49 teacher-assisted successes. Eleven intervened episodes
