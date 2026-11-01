@@ -1,5 +1,18 @@
 # Project collaboration preferences
 
+- Correction-weight screen AUTHORIZED (2026-11-02 user "do them all").
+  CORRECTIVE_WEIGHT_CONTRACT.json locks one local encoder-locked rich fit
+  at coefficient0.1 and48evaluations; preserve ordinary43/48 and weight1
+  rich41/48 controls. No paid jobs/retries/extra coefficients/confirmation.
+  Native unit-weight exact model/optimizer/metric parity passed;6disposable
+  engineering updates, no research endpoints or simulator actions. Inspect
+  corrective_weight_execution_v1 and corrective_weight_supervisor_v1 receipts
+  before continuation; never duplicate started work.
+
+- Spatial screen COMPLETE, closed: ordinary45/48 each, pooled rich43/48,
+  spatial rich44/48. Original screen failed; no correction benefit established.
+  Report SPATIAL_RECOVERY_REPORT.md; extended11-page paper visually reviewed.
+
 - Spatial recovery V2 AUTHORIZED by explicit reply "Authorize one corrected
   attempt" (2026-11-02). V1 stopped before fit output because systemd lacked
   nvidia-smi on PATH; no research updates/evaluations. Preserve its failure.

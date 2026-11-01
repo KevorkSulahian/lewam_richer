@@ -1,3 +1,11 @@
+# Current direction: one encoder-locked correction-weight comparison
+
+Spatial screen complete and closed: pooled ordinary45/48, spatial ordinary45/48, pooled rich43/48, spatial rich44/48. [Report](SPATIAL_RECOVERY_REPORT.md). Extended11-page manuscript visually reviewed; original frozen paper unchanged.
+
+Next authorized scope: [correction-weight0.1 comparison](next_steps/12_ENCODER_LOCKED_CORRECTIVE_WEIGHT.md), one new fit/evaluation using preserved locked ordinary43/48 and unit-weight41/48 controls. No larger-model or confirmation run is queued.
+
+---
+
 # Research roadmap after the negative result
 
 Current milestone: [full paired variant closed](../../../docs/research_update_20261101/FINDINGS.md).
@@ -5,7 +13,7 @@ The manuscript now includes all64 collection episodes,5,208 verified pairs,
 four terminal successes and seven genuine recovery failures. The paired three-arm
 training never ran; no completed cases are reopened.
 
-Current interruption: [audited partial results](SPATIAL_RESIDUAL_PARTIAL_REPORT.md); [bounded continuation specification](next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). No run is active.
+Historical interruption: [audited partial results](SPATIAL_RESIDUAL_PARTIAL_REPORT.md); [bounded continuation specification](next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md). This historical attempt is closed; see current status above.
 
 Original direction: [one staged spatial residual screen](next_steps/10_SPATIAL_RESIDUAL_SCREEN.md).
 Native preparation passed exact initial source parity and source-encoder locking.
