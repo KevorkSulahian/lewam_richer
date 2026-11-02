@@ -2,7 +2,7 @@
 
 Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. No improvement established by the predeclared criterion.
 
-[Full report and figure](FRESH_CHECKPOINT_CONFIRMATION_REPORT.md). Both papers rebuilt; automated checks passed, new pages await visual review. Single candidate training seed only; no rich-supervision or replicated-method claim. Next: review the updated pages and submission; no further run queued.
+[Full report and figure](FRESH_CHECKPOINT_CONFIRMATION_REPORT.md). Both papers rebuilt; automated checks passed and changed pages/chart visually reviewed2026-11-03. Single candidate training seed only; no rich-supervision or replicated-method claim. Next: submission; no further run queued.
 
 ---
 

@@ -3,7 +3,7 @@
 - Fresh paired checkpoint confirmation COMPLETE. Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879.
   No improvement established by the predeclared criterion. Read research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md.
   No training/paid work;400rollouts saved. Papers rebuilt with automated
-  checks; updated pages await visual review. No automatic expansion.
+  checks; updated pages and result chart visually reviewed2026-11-03. No automatic expansion.
   Earlier running/authorized entries below are historical.
 
 

@@ -30,3 +30,5 @@ RSS rules were checked against the [official call](https://roboticsconference.or
 The completed offline teacher-information diagnostic is included on page5: long history0.5313, plus memory0.4710, persistence0.2896 action MSE. No privileged block passed its predeclared screen. These are linear readouts on reused FIT records, not policy training or fresh task-success confirmation. Saved-score/model reconstruction audit passed. The extended record now has12pages.
 
 Fresh paired checkpoint comparison completed: Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. No improvement established by the predeclared criterion. Both papers were rebuilt and their automated checks passed; the newly changed pages require visual review before upload. One checkpoint, not a training-method claim.
+
+2026-11-03 closeout: submission page5, extended page12 and the paired-result chart were visually reviewed; result text, intervals and tables are readable with no clipping. PDF and bound-source hashes verified. No upload occurred.
