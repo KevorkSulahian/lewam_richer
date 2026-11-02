@@ -1,3 +1,5 @@
+**Completed 2026-11-02.** [Results and visual report](../TEACHER_GAP_REPORT.md). No privileged block passed; close this diagnostic without a sweep. The design below is retained as the prospective specification.
+
 # Next experiment specification: separate teacher memory from physical state
 
 Status: designed from the completed saved-data audit; **not executed**. No new policy training or collection is authorized by this specification. Existing failed collection gate remains failed. The paper can proceed independently of this diagnostic.

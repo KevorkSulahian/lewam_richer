@@ -1,0 +1,117 @@
+{
+  "observable_winner": "long",
+  "candidates": {
+    "short": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 5.9780120897635545
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 4.523692261689174
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.985551029004684
+      }
+    ],
+    "long": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 0.7845474509731488
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 1.6214360223665631
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.6893906323532035
+      }
+    ],
+    "observable": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 0.7845474509731488
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 1.6214360223665631
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.6893906323532035
+      }
+    ],
+    "physical": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 0.832747132345962
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 1.6618652380146728
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.692200423707191
+      }
+    ],
+    "memory": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 0.9000321048706227
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 1.5972748369062262
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.6613722321176443
+      }
+    ],
+    "both": [
+      {
+        "alpha": 0.01,
+        "development_episode_mse": 0.9193695611270122
+      },
+      {
+        "alpha": 1.0,
+        "development_episode_mse": 1.5980592066251238
+      },
+      {
+        "alpha": 100.0,
+        "development_episode_mse": 3.665311901511532
+      }
+    ]
+  },
+  "selected": {
+    "short": {
+      "alpha": 100.0,
+      "development_episode_mse": 3.985551029004684
+    },
+    "long": {
+      "alpha": 0.01,
+      "development_episode_mse": 0.7845474509731488
+    },
+    "observable": {
+      "alpha": 0.01,
+      "development_episode_mse": 0.7845474509731488
+    },
+    "physical": {
+      "alpha": 0.01,
+      "development_episode_mse": 0.832747132345962
+    },
+    "memory": {
+      "alpha": 0.01,
+      "development_episode_mse": 0.9000321048706227
+    },
+    "both": {
+      "alpha": 0.01,
+      "development_episode_mse": 0.9193695611270122
+    }
+  },
+  "evaluation_scored": false,
+  "contract_sha256": "822e5999bd76cadefe431b142948c24494fa85ea9e0db4be99e28ec6bc0963f8"
+}

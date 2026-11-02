@@ -49,3 +49,7 @@ ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficie
 ## Saved teacher-information audit
 
 [Report](../../experiments/rich_supervision/research_v2/TEACHER_OBSERVABILITY_REPORT.md), [full-pair metrics](../../experiments/rich_supervision/research_v2/teacher_observability_results/summary.json), and [independent raw-pixel collision checks](../../experiments/rich_supervision/research_v2/teacher_observability_results/exact_history_collisions.json). No training/inference/simulator actions. Memory and privileged state remain confounded.
+
+## Offline teacher-information diagnostic complete
+
+[Report](../../experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md), [scores and strata](../../experiments/rich_supervision/research_v2/teacher_gap_results/summary.json), [all development candidates](../../experiments/rich_supervision/research_v2/teacher_gap_results/selection.json), and [independent prediction verification](../../experiments/rich_supervision/research_v2/teacher_gap_results/validation.json). No privileged block passed. Persistence is strongest by point estimate; no policy-success conclusion.

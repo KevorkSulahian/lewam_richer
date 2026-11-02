@@ -1,8 +1,8 @@
-# Current status: submission candidate and information-gap audit complete
+# Current status: teacher information-gap experiment complete
 
-[Six-page submission candidate](../../../docs/submission_20261102/README.md) is prepared, not uploaded. [Extended working paper](../../../docs/research_update_20261101/paper.pdf) preserves the full history. All spatial and correction-weight runs are complete and closed.
+[Report and figure](TEACHER_GAP_REPORT.md): long-history action MSE0.5313; adding memory0.4710; previous-action persistence0.2896. No privileged-information block passed the fixed screen. Saved predictions and fitted readouts were independently recomputed; no policy training or task-success claim.
 
-[Saved-data audit and figure](TEACHER_OBSERVABILITY_REPORT.md) verified16larger-difference exact-history groups across15episodes, but both teacher memory and simulator state change. The [next specified diagnostic](next_steps/14_TEACHER_INFORMATION_GAP.md) separates observable history, privileged state and pre-action memory. It is not executed; no training/collection/paid job is queued. Submission need not await this diagnostic.
+This linear diagnostic is closed without a feature/penalty sweep. Next is submission of the [updated six-page candidate](../../../docs/submission_20261102/README.md), with the [12-page extended record](../../../docs/research_update_20261101/paper.pdf) preserving all follow-ups. No training, collection or paid job is queued. Actual portal submission remains incomplete.
 
 ---
 

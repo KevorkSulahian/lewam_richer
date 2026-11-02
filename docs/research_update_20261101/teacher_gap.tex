@@ -1,0 +1,18 @@
+\section{Completed offline teacher-information diagnostic}
+The specified diagnostic used all 5,208 teacher pairs from 45 original-FIT episodes, with the fixed 27/9/9 episode split: 3,781 fit, 584 development and 843 evaluation rows. These records had already been explored, so the new split is diagnostic, not fresh confirmation. The encoder remained immutable. No policy update, simulator action or paid job occurred.
+
+Features are the native 64 expected keypoint coordinates, not unpooled maps. Short input uses the two current history frames; long input uses current plus eight past frames and eight past executed commands. Thus the long comparison does not isolate image history from action continuity. Current physical state excludes simulator time; memory uses only before-action fields with missing-value masks. All linear readouts share 756 input slots, with absent blocks masked. Fit normalizers and ridge objectives give equal mass to each fit episode. Development selects penalties from $\{0.01,1,100\}$ and the observable baseline before evaluation.
+
+\begin{center}\begin{tabular}{lr}\hline
+Input or baseline & Action MSE\\\hline
+Two-frame keypoints & 2.1695\\
+Long observable history & 0.5313\\
+Long plus physical state & 0.6585\\
+Long plus teacher memory & 0.4710\\
+Long plus both & 0.5904\\
+Previous-action persistence & 0.2896\\\hline
+\end{tabular}\end{center}
+
+The selected long-history ridge improves 75.5\% over short-history ridge, but persistence has the lowest point error. Memory improves long-history ridge by 11.3\%, with absolute-reduction interval $[-0.0942,0.2591]$; memory beyond physical state improves 10.3\%, interval $[-0.0969,0.2293]$. Neither passes the fixed requirement of at least 10\% reduction and a positive lower confidence bound. Physical state worsens this selected linear readout; that is not evidence that physical information is intrinsically harmful.
+
+All evaluation phase/grasp bins occur in fit, but their proportions shift and some evaluation episodes contain only three or six teacher actions. Intervals use 10,000 paired episode bootstrap replicates over nine episodes, seed 20261102, with no multiplicity adjustment. Frozen feature quality, ridge expressiveness and finite-sample uncertainty limit interpretation. Every chosen readout and development score was reconstructed from saved parameters; every evaluation score was independently recomputed. The diagnostic is closed without another feature or penalty sweep. It does not justify larger-policy training or reopening the failed paired collection.

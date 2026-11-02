@@ -146,3 +146,7 @@ ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficie
 ## Submission and teacher-information audit closeout
 
 A separate six-page RSS candidate now includes the completed follow-up scores while preserving the original confirmed study. The extended paper retains all steps. The new saved-data audit finds16larger-difference exact-history groups across15episodes, with teacher memory and simulator state both changing. It motivates a crossed offline information diagnostic, not a causal explanation or policy improvement. [Audit](../../experiments/rich_supervision/research_v2/TEACHER_OBSERVABILITY_REPORT.md) · [Submission package](../submission_20261102/README.md).
+
+## Completed offline teacher-information diagnostic
+
+On9episode-held-out diagnostic episodes, action MSE: short2.1695, long0.5313, long+state0.6585, long+memory0.4710, both0.5904, previous-action persistence0.2896. Memory gives an11.3%point reduction versus the learned long baseline, but its interval crosses zero; no privileged block passes. Linear oracle diagnostic closed without a sweep. No policy training, simulator actions or paid jobs. [Report](../../experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md).

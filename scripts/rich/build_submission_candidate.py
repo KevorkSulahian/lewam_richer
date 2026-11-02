@@ -15,6 +15,10 @@ def main():
     for name,scores in expected.items():
         r=json.loads((base/name).read_text());assert not r['development_screen_passed']
         for key,v in scores.items():assert (r['scores'][key]['successes'] if isinstance(r['scores'][key],dict) else r['scores'][key])==v
+    gap=json.loads((base/'teacher_gap_results/summary.json').read_text())
+    assert not gap['comparisons']['memory_vs_observable']['screen_passed']
+    assert abs(gap['scores']['memory']-.47102792147970457)<1e-12
+    assert gap['scores']['persistence']<gap['scores']['memory']
     tools=ROOT.parent/'artifacts/rss_progress/paper_tools';BUILD.mkdir(exist_ok=True)
     run=subprocess.run([str(tools/'tectonic'),'--only-cached','--keep-logs','--outdir',str(BUILD),str(PAPER/'paper.tex')],cwd=PAPER,env=dict(os.environ,TEXINPUTS=str(tools)+os.pathsep),capture_output=True,text=True)
     (BUILD/'build.log').write_text(run.stdout+run.stderr);run.check_returncode();log=(BUILD/'paper.log').read_text()

@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Latest teacher information-gap diagnostic COMPLETE (2026-11-02). See
+  experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md. All5208 saved
+  pairs analyzed with frozen27/9/9 episode split. Long-history MSE0.5313,
+  plus-memory0.4710, persistence0.2896; no privileged block passed its screen.
+  Saved-score/model reconstruction audit passed. Diagnostic closed without
+  sweeps; no policy training, simulator actions or paid jobs. Submission PDF
+  updated (6pages), extended record12pages; original frozen paper unchanged.
+  Earlier authorized/unexecuted statuses below are historical, superseded.
+
+
 - Teacher information-gap diagnostic AUTHORIZED (2026-11-02 user start and
   finish next experiment). TEACHER_GAP_CONTRACT.json: existing5208FIT pairs,
   frozen64keypoint coordinates,27/9/9episode split; observable short/long
