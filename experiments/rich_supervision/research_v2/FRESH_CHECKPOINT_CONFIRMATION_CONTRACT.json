@@ -1,0 +1,59 @@
+{
+  "experiment": "fresh_checkpoint_confirmation_v1",
+  "authorization": "User do that bad boi after proposed fixed fresh paired checkpoint confirmation; local only, no paid compute",
+  "paid_cap_usd": 0,
+  "initializations": 200,
+  "rollouts": 400,
+  "maximum_seconds": 21600,
+  "retries": 0,
+  "model_seed": 20261102,
+  "constructor_seed_base": 301102000,
+  "flow_seed_base": 401102000,
+  "assets": "artifacts/research_v2/information_cache_inputs_v1",
+  "dataset": "artifacts/square/source/demo_v15.hdf5",
+  "checkpoint": "artifacts/research_v2/spatial_residual_execution_v1/fit/pooled_ordinary/latest.pt",
+  "original_contract": "experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_CONTRACT.json",
+  "output": "artifacts/research_v2/fresh_checkpoint_confirmation_v1",
+  "previous_initialization_manifests": [
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development.json",
+    "experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fresh-evaluation-v2/confirmation.json"
+  ],
+  "hashes": {
+    "artifacts/research_v2/information_cache_inputs_v1/lewam_best.pt": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+    "artifacts/research_v2/information_cache_inputs_v1/lewam_config.json": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+    "artifacts/square/source/demo_v15.hdf5": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+    "artifacts/research_v2/spatial_residual_execution_v1/fit/pooled_ordinary/latest.pt": "13c69ed3364158bb405f2cc2ce3b93a3c5eabc24684044e5f683a3e6d537b05e",
+    "lewam/scripts/rich/run_fresh_checkpoint_confirmation.py": "816c7f9abd2098e65e1af930d59328904395c22711840b443cc416a8c9e575b2",
+    "lewam/lewam/rich_supervision/history_pilot_eval.py": "ce085591d8912ec6f87ce3839f067bf98e15a72f56872d97afa926177a3f7b86",
+    "lewam/lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+    "lewam/lewam/rich_supervision/spatial_residual.py": "2f2cca4a89aba7f4624fbb8d8c31aa1ff3ef213f07e4d88f2d27d5c304f40eaa",
+    "lewam/lewam/eval/policy.py": "d03dbf037d34ade5ff7a359c8b1ca5d05bd0f61a1a7484d8fa4c8a0aec58c738",
+    "lewam/lewam/rich_supervision/replay.py": "40cddeb6353f72449a5e9a105d60cd3372eae7335c5d62d492fd8441e9c7ddc8",
+    "lewam/experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fresh-evaluation-v2/development.json": "48e8881dce6d3aafda8e8691d64153109a4065c17caae5e0c41db01501c8d1b6",
+    "lewam/experiments/rich_supervision/evidence/modal/rss-progress-20261024-v1/fresh-evaluation-v2/confirmation.json": "dda0d205979b6d20dd8f6a1cfd647652f6b1af032cc41f375eddd8b9fa043994",
+    "lewam/scripts/rich/report_fresh_checkpoint_confirmation.py": "4a1cb1c5c323b09a6bf31fe15dbd57ddbfd92d202b62e399c5d5821c36980e6e",
+    "lewam/lewam/rich_supervision/paired_confirmation.py": "f71dab53f5506475a91705d066f2723d666fb91982438767eae56599587f905a",
+    "lewam/experiments/rich_supervision/research_v2/next_steps/15_FRESH_CHECKPOINT_CONFIRMATION.md": "ae079f9e18e895f0f717cf5ff3320d8895199678380ff99a9cca7bd3400724ed"
+  },
+  "candidate_selection": "Pooled ordinary, fixed endpoint26600. Both ordinary arms tied45/48; pooled chosen prospectively without fresh outcomes.",
+  "protocol": {
+    "horizon": 400,
+    "frameskip": 5,
+    "num_exec_actions": 2,
+    "crop": "11:213",
+    "action_clipping": [
+      -1,
+      1
+    ],
+    "flow": "source config; independent fixed seed per initialization, shared across arms",
+    "success": "native simulator success at any action; stop on first success"
+  },
+  "analysis": {
+    "primary": "candidate minus frozen success fraction, paired by200independent initialization/noise draws",
+    "interval": "100000 paired bootstrap replicates, seed20261103, percentile95%",
+    "test": "two-sided exact McNemar/binomial discordant pairs, alpha0.05",
+    "improvement": "positive difference, lower95% bound>0 and exact p<0.05",
+    "scope": "fixed checkpoints only, one candidate training seed; not a replicated training-method claim",
+    "sample_size": "200 pairs: approximate80%power for10pp gain with25%discordance; not powered for4pp; no sequential expansion"
+  }
+}

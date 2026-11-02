@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Fresh paired checkpoint confirmation AUTHORIZED (2026-11-02 user do that).
+  FRESH_CHECKPOINT_CONFIRMATION_CONTRACT.json locks pooled ordinary26600 vs
+  original frozen,200new factory starts/400rollouts,local6h,$0paid,no training
+  or retries. Check artifacts/research_v2/fresh_checkpoint_confirmation_v1 and
+  exact user service lewam-fresh-confirmation-v1 before continuing. Never
+  duplicate. No method-level claim from this single candidate checkpoint.
+
+
 - Latest teacher information-gap diagnostic COMPLETE (2026-11-02). See
   experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md. All5208 saved
   pairs analyzed with frozen27/9/9 episode split. Long-history MSE0.5313,
