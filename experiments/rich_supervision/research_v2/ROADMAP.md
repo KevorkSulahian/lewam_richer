@@ -1,3 +1,9 @@
+# Current status: fresh paired checkpoint confirmation running
+
+[Locked protocol](next_steps/15_FRESH_CHECKPOINT_CONFIRMATION.md): pooled ordinary checkpoint versus original frozen LeWAM on200new native-factory initializations,400paired rollouts,$0paid. All starts are prepared before inference; no training or outcome-based changes. Exact service lewam-fresh-confirmation-v1 and workspace artifacts/research_v2/fresh_checkpoint_confirmation_v1 hold current status. Do not duplicate. Paper results remain unchanged until this new comparison completes and is verified.
+
+---
+
 # Current status: teacher information-gap experiment complete
 
 [Report and figure](TEACHER_GAP_REPORT.md): long-history action MSE0.5313; adding memory0.4710; previous-action persistence0.2896. No privileged-information block passed the fixed screen. Saved predictions and fitted readouts were independently recomputed; no policy training or task-success claim.
