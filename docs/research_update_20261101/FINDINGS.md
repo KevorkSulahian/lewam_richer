@@ -138,3 +138,7 @@ Both ordinary controls scored45/48; the spatial control gained one case and lost
 ## Spatial recovery completion
 
 The separately authorized continuation completed. pooled ordinary 45/48, pooled rich 43/48, spatial ordinary 45/48, spatial rich 44/48. Original screen failed; tested readout closed. [Verified report](../../experiments/rich_supervision/research_v2/SPATIAL_RECOVERY_REPORT.md). The earlier interruption remains preserved.
+
+## Correction-weight screen complete
+
+ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficient/recipe closed. [Verified report](../../experiments/rich_supervision/research_v2/CORRECTIVE_WEIGHT_REPORT.md).

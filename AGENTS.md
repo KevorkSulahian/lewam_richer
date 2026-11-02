@@ -1,5 +1,9 @@
 # Project collaboration preferences
 
+- Latest correction-weight screen COMPLETE. Read research_v2/CORRECTIVE_WEIGHT_REPORT.md
+  under experiments/rich_supervision. All fitting/evaluation/reporting completed;
+  screen failed, tested coefficient/recipe closed. No automatic new work.
+
 - Correction-weight recovery AUTHORIZED (2026-11-02 user "do it"). Original
   host environment restarted; no owned services/processes or exit receipt.
   Saved checkpoint6800 verified with optimizer/coverage/source encoder intact.

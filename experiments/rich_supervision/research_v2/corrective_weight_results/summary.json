@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "scores": {
+    "ordinary": 43,
+    "weight1": 41,
+    "weight01": 42
+  },
+  "contrasts": {
+    "weight01_minus_ordinary": {
+      "difference": -0.020833333333333332,
+      "interval": [
+        -0.10416666666666667,
+        0.0625
+      ],
+      "episodes": 24,
+      "improved_episodes": 2,
+      "worsened_episodes": 3,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029
+    },
+    "weight01_minus_weight1": {
+      "difference": 0.020833333333333332,
+      "interval": [
+        -0.10416666666666667,
+        0.14583333333333334
+      ],
+      "episodes": 24,
+      "improved_episodes": 5,
+      "worsened_episodes": 4,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261029
+    }
+  },
+  "development_screen_passed": false,
+  "contract_sha256": "159ebd129a7bc030dd564991c0d1ec11fa323d8adcebb257cefc0d16db11722a",
+  "sources": {
+    "/home/hero/lewam_richer/artifacts/research_v2/source_encoder_lock_execution_v1/evaluate/original_ordinary/summary.json": "5b3b4ee3ac06f604948511401c8c834271099c4e40ec40373b6d678f56d50798",
+    "/home/hero/lewam_richer/artifacts/research_v2/source_encoder_lock_execution_v1/evaluate/original_rich/summary.json": "27080113d52a09d34b424e42d224b963f90ee2edd59899cc108b9be2d2641da9",
+    "/home/hero/lewam_richer/artifacts/research_v2/corrective_weight_recovery_execution_v1/evaluate/original_rich/summary.json": "af2f914e110a5f9e1c156c8af50efd3e6f0021e181512f15496d41e6286d5794"
+  },
+  "paid_jobs": 0,
+  "limitations": [
+    "One adaptation seed;24 reused development episodes with2flow seeds; source-pretraining exposure",
+    "Preserved controls reused after unit-weight parity and identity checks; no fresh confirmation"
+  ]
+}

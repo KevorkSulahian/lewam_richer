@@ -1,0 +1,21 @@
+\section{Encoder-locked correction-weight control}
+
+A subsequent one-factor screen reduces the entire corrective native objective coefficient from 1.0 to 0.1 while preserving the locked source encoder, source initialization, fit data, optimizer, per-update seeds and fixed ten-pass endpoint. The earlier gradient ratio concerned the action component, so it motivates this coefficient without calibrating the full objective. Unit-weight native model, optimizer and metric parity was checked using disposable updates before execution. The completed encoder-locked ordinary and unit-weight controls were reused after identity and artifact checks; they were not rerun.
+
+\begin{center}\begin{tabular}{lr}\hline Arm & Successes /48 \\ \hline
+
+ordinary & 43 \\
+
+weight1 & 41 \\
+
+weight01 & 42 \\
+
+\hline\end{tabular}\end{center}
+
+weight01 minus ordinary: -2.08 percentage points, descriptive episode-grouped 95\% interval $[-10.42,+6.25]$.
+
+weight01 minus weight1: +2.08 percentage points, descriptive episode-grouped 95\% interval $[-10.42,+14.58]$.
+
+The prospective screen failed; this coefficient/recipe screen is closed without a sweep.
+
+The fit was interrupted when the host environment restarted; the precise shutdown trigger is unknown. A separately authorized continuation resumed model and optimizer state from saved update6,800, preserving the original checkpoint and schedule. Up to99 uncommitted updates may have been replayed. The single new fit used 26,600 updates, 106,400 ordinary examples and 77,910 corrective examples, followed by 48 development evaluations. Bootstrap intervals use 10,000 paired episode replicates, seed 20261029. One adaptation seed, 24 reused development episodes with two flow seeds and source-pretraining exposure limit interpretation. No fresh confirmation or paid job was included.

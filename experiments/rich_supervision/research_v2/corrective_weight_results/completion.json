@@ -1,0 +1,31 @@
+{
+  "completed": [
+    {
+      "arm": "original_rich",
+      "seconds": 1630.9714681280002,
+      "stage": "fit",
+      "verification": {
+        "checkpoint_sha256": "87b6cee80640a88738b8e53911b73e7595b2760b5c5c921134829b1df5b6aaee",
+        "corrective_weight": 0.1,
+        "counts": {
+          "corrective": 77910,
+          "ordinary": 106400
+        }
+      }
+    },
+    {
+      "arm": "original_rich",
+      "seconds": 1282.393173028,
+      "stage": "evaluate",
+      "verification": {
+        "cases": 48,
+        "successes": 42,
+        "summary_sha256": "af2f914e110a5f9e1c156c8af50efd3e6f0021e181512f15496d41e6286d5794"
+      }
+    }
+  ],
+  "contract_sha256": "159ebd129a7bc030dd564991c0d1ec11fa323d8adcebb257cefc0d16db11722a",
+  "paid_jobs": 0,
+  "recovery_contract_sha256": "5a6062e0d805a203504789de5a58b6012a7d9cbac24b37f5ef44bbe8b5f4b4f3",
+  "status": "complete"
+}

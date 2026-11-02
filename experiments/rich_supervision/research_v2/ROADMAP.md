@@ -1,3 +1,7 @@
+# Current result: correction-weight screen complete
+
+[Verified results](CORRECTIVE_WEIGHT_REPORT.md). Close this tested coefficient/recipe. Next: saved-data planning for correction content or missing teacher state; no new model or collection is queued.
+
 # Current continuation: correction-weight recovery
 
 The original host environment restarted at saved update6800. Check [recovery plan](next_steps/13_CORRECTIVE_WEIGHT_RECOVERY.md) and recovery execution/supervisor receipts. One authorized resume and one48-case evaluation; no control reruns or paid work.
