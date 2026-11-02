@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Teacher information-gap diagnostic AUTHORIZED (2026-11-02 user start and
+  finish next experiment). TEACHER_GAP_CONTRACT.json: existing5208FIT pairs,
+  frozen64keypoint coordinates,27/9/9episode split; observable short/long
+  histories then crossed privileged state/pre-action memory ridge readouts.
+  Local extraction30min/readouts20min,$0paid,no simulator/policy updates/retries.
+  Check artifacts/research_v2/teacher_gap_execution_v1 before continuation.
+  Preserve development selection before evaluation;not fresh confirmation.
+
 - Latest (2026-11-02): submission/read-only audit/design milestone COMPLETE.
   New six-page RSS Stage1 candidate docs/submission_20261102/paper.pdf; original
   frozen paper unchanged. Extended11-page record includes all follow-ups/audit.

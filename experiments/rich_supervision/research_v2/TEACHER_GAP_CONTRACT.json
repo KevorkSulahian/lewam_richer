@@ -1,0 +1,54 @@
+{
+  "experiment": "teacher_gap_v1",
+  "authorization": "User do the next experiment start it and finish it: one offline diagnostic on saved FIT pairs,local frozen keypoint extraction plus readouts,zero policy updates/simulator actions/paid jobs,no retries",
+  "source_hashes": {
+    "scripts/rich/run_teacher_gap.py": "afddcdfc18003685441bb19e8d6b421863e43b6638dd2ca986db0ccf8f6220fc",
+    "lewam/rich_supervision/teacher_gap.py": "d644d6c05b6b39c642d390f66642fc50d726642439c7aeb66aa69b43037e5c3c",
+    "tests/rich_supervision/test_teacher_gap.py": "77694f70e15105b2c2dc0629ee5e78986bed64ae785fe6511cdca8dbdcc01411",
+    "lewam/models/encoders.py": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f",
+    "lewam/rich_supervision/source_encoder_lock.py": "b10dbd568c5f36a1af9d6d6c759294c68f3cc99f0f701e3a81f5d0b5990a80bf"
+  },
+  "input_hashes": {
+    "lewam/experiments/rich_supervision/research_v2/teacher_observability_results/next_diagnostic_split.json": "5ec73eef54e66b017e4d56706a1e10ca1e9954f4aa6ee17f04fc5e5e900fa60c",
+    "lewam/experiments/rich_supervision/research_v2/paired_collection_full_results/summary.json": "dfe55633127d0be6c95f1257f6f315c75d96dfc25c8a26b3a20ae97a1ed0b5ca",
+    "artifacts/research_v2/information_cache_inputs_v1/lewam_config.json": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+    "artifacts/research_v2/information_cache_inputs_v1/lewam_best.pt": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae"
+  },
+  "feature_schema": {
+    "keypoints": "Native source64expected-coordinate features,not unpooled maps;202center crop,immutable encoder eval",
+    "observable_short": "t-1,t;common9frame slots,unused past slots masked",
+    "observable_long": "t-8 through t plus executedcommands t-8 through t-1,explicit masks",
+    "physical": "Current flattened simulator state excluding first clock value;no post-state",
+    "memory": "Before-action8category phase+initialphase;9scalar fields with masks;4x4target and3x3placementrotation with masks",
+    "normalization": "Fit-episode-weighted feature means/scales only;target uses original checkpoint normalization"
+  },
+  "readouts": {
+    "type": "ridge with unpenalized intercept",
+    "penalties": [
+      0.01,
+      1.0,
+      100.0
+    ],
+    "objective": "equal episode mass weighted squared error plus alpha L2",
+    "selection": "development episode macro MSE;fixed tie lower alpha,observable tie lexical"
+  },
+  "evaluation": {
+    "split": [
+      27,
+      9,
+      9
+    ],
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261102,
+    "screen": ">=10percentrelative reduction and paired95percentabsolute-reduction lower bound>0",
+    "interpretation": "Already explored original FIT records;not fresh confirmation;failed collection diagnostic only"
+  },
+  "limits": {
+    "extraction_seconds": 1800,
+    "readout_seconds": 1200,
+    "paid_usd": 0,
+    "policy_updates": 0,
+    "simulator_actions": 0,
+    "retries": 0
+  }
+}
