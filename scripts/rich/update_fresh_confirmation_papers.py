@@ -60,6 +60,7 @@ power for a10point effect at25\%discordance, not a4point effect.
     anchor="no task-success benefit follows."
     assert s.count(anchor)==1
     sentence=rf" A subsequent fixed-checkpoint comparison on200new simulator initializations gave frozen/ordinary {f:.1f}\%/{c:.1f}\%, a paired difference of{d:+.1f}points (95\% interval [{lo:+.1f},{hi:+.1f}]; exact McNemar $p={r['exact_mcnemar_p']:.3g}$). This tests one selected ordinary checkpoint, not rich supervision or a replicated training method."
+    s=s.replace("The completed result supports retaining the frozen reference and reporting the source-to-policy transfer gap.", "The original corrective-learning confirmation supports retaining the frozen reference for that comparison and reporting the source-to-policy transfer gap.")
     p.write_text(s.replace(anchor,anchor+sentence))
     py=ROOT.parent/"artifacts/research_v2/paper_review_runtime/bin/python"
     subprocess.run([str(py),"scripts/rich/build_research_closeout_paper.py"],cwd=ROOT,check=True)
