@@ -1,27 +1,13 @@
-# Research closeout and next controlled experiment — 1 November 2026
+# Extended research record — current through 2 November 2026
 
-[Updated ten-page manuscript](paper.pdf) · [Consolidated findings](FINDINGS.md) · [Evidence ledger](RESEARCH_LEDGER.md) · [Build receipt](build_receipt.json)
+[Extended working paper (11pages)](paper.pdf) · [Submission candidate (6pages)](../submission_20261102/paper.pdf) · [Evidence ledger](RESEARCH_LEDGER.md) · [Consolidated findings](FINDINGS.md).
 
-The manuscript now includes the full64-episode collection,5,208 verified pairs, four terminal successes versus seven genuine recovery failures, the bookkeeping interruption and no-repeat continuation. The paired variant is closed; paired-objective training and fresh confirmation never ran. The original frozen RSS paper and its confirmed numbers remain unchanged. This extended working paper is not a venue-length submission or an upload receipt.
+The original confirmed study remains negative. The later encoder-lock, spatial-readout and correction-weight screens are complete and failed their improvement targets. Full paired collection is complete with a failed recovery gate; paired-objective policy training never ran. Every interruption and authorized recovery remains documented.
 
-The next direction is one source-preserving spatial residual readout, with a same-parameter pooled control. Both retain the original backbone and policy token layout. Native preparation passed exact initial prediction/loss parity and source-encoder immutability during three disposable ordinary updates per mode.
+The latest saved-data audit found16groups of identical two-frame cropped histories with larger teacher-command differences across15episodes. All16also differ in teacher memory and simulator state, so the cause remains unresolved. These are records from the failed paired collection, not the old policy-training corpus. See [audit and figure](../../experiments/rich_supervision/research_v2/TEACHER_OBSERVABILITY_REPORT.md).
 
-The [staged screen](../../experiments/rich_supervision/research_v2/next_steps/10_SPATIAL_RESIDUAL_SCREEN.md) uses new matched ordinary/rich controls. The two ordinary arms must first retain41/48 on the fixed development panel before rich fits run. No bigger-model sweep, failed paired-corpus fitting or automatic confirmation is queued. Read the [execution contract](../../experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_CONTRACT.json) for bounds; zero paid spend.
+Next research is a [specified offline information-gap diagnostic](../../experiments/rich_supervision/research_v2/next_steps/14_TEACHER_INFORMATION_GAP.md), not launched. No training, simulator run or paid job is queued.
 
-Rebuild the manuscript with:
+This extended paper preserves the full history and is **not the RSS Stage1 upload**. Use the separate [submission package](../submission_20261102/README.md), which contains the anonymous five-content-page/one-reference-page candidate. Neither document has been submitted. The original frozen docs/rss2027 sources/PDF remain byte-identical.
 
-```bash
-../artifacts/research_v2/paper_review_runtime/bin/python scripts/rich/build_research_closeout_paper.py
-```
-
-The build verifies the original frozen-paper hashes and saved full-collection totals, compiles with cached TeX resources and checks PDF text/fonts/layout. Rendered previews remain outside Git.
-
-Latest update (2026-11-02): the spatial screen stopped incomplete. Both ordinary controls scored45/48; correction-trained arms remain unscored. The PDF now includes these partial results, timeout qualifications and pending continuation. No spatial corrective-data gain is claimed.
-
-## Spatial recovery completion
-
-The separately authorized continuation completed. pooled ordinary 45/48, pooled rich 43/48, spatial ordinary 45/48, spatial rich 44/48. Original screen failed; tested readout closed. [Verified report](../../experiments/rich_supervision/research_v2/SPATIAL_RECOVERY_REPORT.md). The earlier interruption remains preserved.
-
-## Correction-weight screen complete
-
-ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficient/recipe closed. [Verified report](../../experiments/rich_supervision/research_v2/CORRECTIVE_WEIGHT_REPORT.md).
+Rebuild this extended record with the paper-review runtime and scripts/rich/build_research_closeout_paper.py. Build receipts distinguish automated checks from visual review.

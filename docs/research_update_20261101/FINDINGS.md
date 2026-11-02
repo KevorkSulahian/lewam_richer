@@ -142,3 +142,7 @@ The separately authorized continuation completed. pooled ordinary 45/48, pooled 
 ## Correction-weight screen complete
 
 ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficient/recipe closed. [Verified report](../../experiments/rich_supervision/research_v2/CORRECTIVE_WEIGHT_REPORT.md).
+
+## Submission and teacher-information audit closeout
+
+A separate six-page RSS candidate now includes the completed follow-up scores while preserving the original confirmed study. The extended paper retains all steps. The new saved-data audit finds16larger-difference exact-history groups across15episodes, with teacher memory and simulator state both changing. It motivates a crossed offline information diagnostic, not a causal explanation or policy improvement. [Audit](../../experiments/rich_supervision/research_v2/TEACHER_OBSERVABILITY_REPORT.md) · [Submission package](../submission_20261102/README.md).

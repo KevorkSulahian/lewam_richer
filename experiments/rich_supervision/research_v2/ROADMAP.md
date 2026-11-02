@@ -1,3 +1,13 @@
+# Current status: submission candidate and information-gap audit complete
+
+[Six-page submission candidate](../../../docs/submission_20261102/README.md) is prepared, not uploaded. [Extended working paper](../../../docs/research_update_20261101/paper.pdf) preserves the full history. All spatial and correction-weight runs are complete and closed.
+
+[Saved-data audit and figure](TEACHER_OBSERVABILITY_REPORT.md) verified16larger-difference exact-history groups across15episodes, but both teacher memory and simulator state change. The [next specified diagnostic](next_steps/14_TEACHER_INFORMATION_GAP.md) separates observable history, privileged state and pre-action memory. It is not executed; no training/collection/paid job is queued. Submission need not await this diagnostic.
+
+---
+
+Historical roadmap entries below remain for provenance; their proposed/active statuses are superseded by the current summary.
+
 # Current result: correction-weight screen complete
 
 [Verified results](CORRECTIVE_WEIGHT_REPORT.md). Close this tested coefficient/recipe. Next: saved-data planning for correction content or missing teacher state; no new model or collection is queued.

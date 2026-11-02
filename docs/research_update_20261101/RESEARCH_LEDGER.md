@@ -45,3 +45,7 @@ The separately authorized continuation completed. pooled ordinary 45/48, pooled 
 ## Correction-weight screen complete
 
 ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficient/recipe closed. [Verified report](../../experiments/rich_supervision/research_v2/CORRECTIVE_WEIGHT_REPORT.md).
+
+## Saved teacher-information audit
+
+[Report](../../experiments/rich_supervision/research_v2/TEACHER_OBSERVABILITY_REPORT.md), [full-pair metrics](../../experiments/rich_supervision/research_v2/teacher_observability_results/summary.json), and [independent raw-pixel collision checks](../../experiments/rich_supervision/research_v2/teacher_observability_results/exact_history_collisions.json). No training/inference/simulator actions. Memory and privileged state remain confounded.

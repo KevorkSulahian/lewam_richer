@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- Latest (2026-11-02): submission/read-only audit/design milestone COMPLETE.
+  New six-page RSS Stage1 candidate docs/submission_20261102/paper.pdf; original
+  frozen paper unchanged. Extended11-page record includes all follow-ups/audit.
+  Original1900confirmation records independently rechecked. Saved paired-data
+  audit:16exact two-frame-history groups with standardized action MSE>=.01,
+  across15episodes; all also change teacher phase AND simulator state, so no
+  isolated mechanism or policy improvement. Read TEACHER_OBSERVABILITY_REPORT.md
+  and next_steps/14_TEACHER_INFORMATION_GAP.md under research_v2. Next offline
+  crossed state/memory diagnostic is SPECIFIED, NOT EXECUTED. Failed paired
+  corpus remains barred from policy training. No jobs queued/no paid work.
+  Candidate not uploaded: authenticated OpenReview access is unavailable.
+
 - Latest correction-weight screen COMPLETE. Read research_v2/CORRECTIVE_WEIGHT_REPORT.md
   under experiments/rich_supervision. All fitting/evaluation/reporting completed;
   screen failed, tested coefficient/recipe closed. No automatic new work.
