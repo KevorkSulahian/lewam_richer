@@ -1,3 +1,11 @@
+# Current status: fresh paired checkpoint confirmation complete
+
+Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. No improvement established by the predeclared criterion.
+
+[Full report and figure](FRESH_CHECKPOINT_CONFIRMATION_REPORT.md). Both papers rebuilt; automated checks passed, new pages await visual review. Single candidate training seed only; no rich-supervision or replicated-method claim. Next: review the updated pages and submission; no further run queued.
+
+---
+
 # Current status: fresh paired checkpoint confirmation running
 
 [Locked protocol](next_steps/15_FRESH_CHECKPOINT_CONFIRMATION.md): pooled ordinary checkpoint versus original frozen LeWAM on200new native-factory initializations,400paired rollouts,$0paid. All starts are prepared before inference; no training or outcome-based changes. Exact service lewam-fresh-confirmation-v1 and workspace artifacts/research_v2/fresh_checkpoint_confirmation_v1 hold current status. Do not duplicate. Paper results remain unchanged until this new comparison completes and is verified.

@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Fresh paired checkpoint confirmation COMPLETE. Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879.
+  No improvement established by the predeclared criterion. Read research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md.
+  No training/paid work;400rollouts saved. Papers rebuilt with automated
+  checks; updated pages await visual review. No automatic expansion.
+  Earlier running/authorized entries below are historical.
+
+
 - Fresh paired checkpoint confirmation AUTHORIZED (2026-11-02 user do that).
   FRESH_CHECKPOINT_CONFIRMATION_CONTRACT.json locks pooled ordinary26600 vs
   original frozen,200new factory starts/400rollouts,local6h,$0paid,no training

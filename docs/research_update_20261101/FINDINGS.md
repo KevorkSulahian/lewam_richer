@@ -150,3 +150,7 @@ A separate six-page RSS candidate now includes the completed follow-up scores wh
 ## Completed offline teacher-information diagnostic
 
 On9episode-held-out diagnostic episodes, action MSE: short2.1695, long0.5313, long+state0.6585, long+memory0.4710, both0.5904, previous-action persistence0.2896. Memory gives an11.3%point reduction versus the learned long baseline, but its interval crosses zero; no privileged block passes. Linear oracle diagnostic closed without a sweep. No policy training, simulator actions or paid jobs. [Report](../../experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md).
+
+## Fresh paired checkpoint confirmation
+
+Frozen 148/200 (74.0%), selected pooled ordinary 142/200 (71.0%). Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. The fixed checkpoint does not meet the predeclared improvement criterion. One candidate training seed, fresh native-factory draws, no rich-supervision or method-level claim. [Full result](../../experiments/rich_supervision/research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md).

@@ -42,7 +42,7 @@ AI assistance was used for code development, evidence analysis, manuscript draft
    conflicts and any required portal declarations accurately; those were not
    inferred or answered here.
 3. Upload `paper.pdf`. Its SHA-256 is
-   `f55e96248e321e71a81fde5fb4b072c0eccb8ea6599e38a688687999692c6745`.
+   `14e4a1d56beee0e79034f191b1a89d1b1adf84cffe7110636e457e00d51f890e`.
    Do not upload this file, the repository or a supplementary package at Stage 1.
 4. Submit, retain the actual paper ID and receipt, and download the stored PDF to
    check that it matches the uploaded version. Record the portal timestamp and

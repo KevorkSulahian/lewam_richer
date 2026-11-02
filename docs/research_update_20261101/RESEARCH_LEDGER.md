@@ -53,3 +53,5 @@ ordinary 43/48, weight1 41/48, weight01 42/48. Original screen failed; coefficie
 ## Offline teacher-information diagnostic complete
 
 [Report](../../experiments/rich_supervision/research_v2/TEACHER_GAP_REPORT.md), [scores and strata](../../experiments/rich_supervision/research_v2/teacher_gap_results/summary.json), [all development candidates](../../experiments/rich_supervision/research_v2/teacher_gap_results/selection.json), and [independent prediction verification](../../experiments/rich_supervision/research_v2/teacher_gap_results/validation.json). No privileged block passed. Persistence is strongest by point estimate; no policy-success conclusion.
+
+- [Fresh paired checkpoint confirmation](../../experiments/rich_supervision/research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md), [contract](../../experiments/rich_supervision/research_v2/FRESH_CHECKPOINT_CONFIRMATION_CONTRACT.json), [results](../../experiments/rich_supervision/research_v2/fresh_checkpoint_confirmation_results/summary.json), [every paired outcome](../../experiments/rich_supervision/research_v2/fresh_checkpoint_confirmation_results/outcomes.json).
