@@ -1,3 +1,7 @@
+# Current continuation: correction-weight recovery
+
+The original host environment restarted at saved update6800. Check [recovery plan](next_steps/13_CORRECTIVE_WEIGHT_RECOVERY.md) and recovery execution/supervisor receipts. One authorized resume and one48-case evaluation; no control reruns or paid work.
+
 # Current direction: one encoder-locked correction-weight comparison
 
 Spatial screen complete and closed: pooled ordinary45/48, spatial ordinary45/48, pooled rich43/48, spatial rich44/48. [Report](SPATIAL_RECOVERY_REPORT.md). Extended11-page manuscript visually reviewed; original frozen paper unchanged.

@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Correction-weight recovery AUTHORIZED (2026-11-02 user "do it"). Original
+  host environment restarted; no owned services/processes or exit receipt.
+  Saved checkpoint6800 verified with optimizer/coverage/source encoder intact.
+  CORRECTIVE_WEIGHT_RECOVERY_CONTRACT.json: one local resume to26600, one
+  unstarted48-case evaluation,$0paid,no further retry. Check
+  corrective_weight_recovery_execution_v1 and its supervisor receipts.
+  Original checkpoint/evidence immutable; no control reruns or confirmation.
+
 - Correction-weight screen AUTHORIZED (2026-11-02 user "do them all").
   CORRECTIVE_WEIGHT_CONTRACT.json locks one local encoder-locked rich fit
   at coefficient0.1 and48evaluations; preserve ordinary43/48 and weight1

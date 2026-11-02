@@ -1,0 +1,37 @@
+{
+  "experiment": "corrective_weight_recovery_v1",
+  "authorization": "User do it (2026-11-02) after interrupted status and bounded-resume proposal: one local resume from6800 to26600, then one previously unstarted48-case evaluation and reporting/paper update; $0paid,no further retry or expansion",
+  "original_contract_sha256": "159ebd129a7bc030dd564991c0d1ec11fa323d8adcebb257cefc0d16db11722a",
+  "source_hashes": {
+    "scripts/rich/corrective_weight_recovery_common.py": "0fb902981472d0475aad3f371d3c78624fe46ed1c103f3f0a2a0466568c06a76",
+    "scripts/rich/resume_corrective_weight.py": "c3254d5d1c7a4b4171e9c40fcab4e0e4a3039ee1cf45bb55f0e466e1f9114fda",
+    "scripts/rich/execute_corrective_weight_recovery.py": "b1c2df411024c3a8c9b67a8d7c0e872ac5aeef32918bf7eb37b6fc2a05bf6238",
+    "scripts/rich/report_corrective_weight_recovery.py": "a66eb9bf2a8552982e138d09b3833b92e39e6869675bbff6a979ff7501497d5b",
+    "scripts/rich/update_corrective_weight_recovery_paper.py": "f97ff7513a6da28a4fb3ace5106139938e7e9c4f16504e322e1faaa6481731bb",
+    "scripts/rich/finish_corrective_weight_recovery.py": "96f5b77f2245c436e5bc889f6efa08aa8e2eb13fe27f7b0952431f72e6f3d4f0",
+    "scripts/rich/local_gpu_telemetry.py": "950142e78546d38833fde0cd38365c2e8488bd0da649b00e5ae084a90383f229",
+    "scripts/rich/record_local_service_exit.py": "4f346ee74b4fcfe7c0d7f76314de5cfb7a9af5f7cb7b135d0a0aff3601289c72",
+    "tests/rich_supervision/test_corrective_weight_recovery.py": "9739eb30fcca71e226606a278a2734f3dc00b025c23430d963c2e11af88c8e54"
+  },
+  "input_hashes": {
+    "artifacts/research_v2/corrective_weight_execution_v1/fit/original_rich/latest.pt": "e359ef4ad94b338a5163b6d812d9561c47b0dbf52845772832a9776e4b1870aa",
+    "artifacts/research_v2/corrective_weight_execution_v1/status.json": "0b44efe13fdb4be67882ed170a39226a195de52abf564f5c168cd1068548e9f2",
+    "artifacts/research_v2/corrective_weight_execution_v1/authorization.json": "7577cf0d491f38248eb145b9e0a63938101d34cfb39221ce52533102a84dca85",
+    "artifacts/research_v2/corrective_weight_recovery_preflight_v1/passed.json": "4ded7d7092928955b302cbe96e04685a2092fcd903f9fd51f7398256e9214f66"
+  },
+  "limits": {
+    "paid_usd": 0,
+    "resume_invocations": 1,
+    "remaining_committed_updates": 19800,
+    "fit_seconds": 7200,
+    "evaluation_invocations": 1,
+    "evaluation_cases": 48,
+    "evaluation_seconds": 3600,
+    "grace_seconds_per_invocation": 600,
+    "stale_progress_stop_seconds": 600,
+    "minimum_free_bytes": 53687091200,
+    "retries": 0
+  },
+  "resume_semantics": "Preserve original specification and optimizer; copy saved checkpoint into new output directory. Per-update seeds and schedule replay deterministic; at most99unsaved updates may be replayed.",
+  "host_limit": "No restart/suspend protection; service dies with host and does not automatically relaunch. Explicit status reconciliation required."
+}
