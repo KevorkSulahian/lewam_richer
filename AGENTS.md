@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Final saved-failure/coverage audit COMPLETE (2026-11-03). Read
+  research_v2/FRESH_FAILURE_COVERAGE_REPORT.md under experiments/rich_supervision.
+  All110failed+48successful-counterpart trajectories restored; all7791FIT
+  correction starts audited. No actions/inference/training/paid jobs. Ordinary
+  candidate did not use corrective data. No new fit selected from this audit;
+  close this paper campaign and submit. Native-factory source qualification
+  remains a separate future hypothesis. Fresh200panel now diagnostically used;
+  never reuse as untouched confirmation for a newly designed method.
+
+
 - Fresh paired checkpoint confirmation COMPLETE. Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879.
   No improvement established by the predeclared criterion. Read research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md.
   No training/paid work;400rollouts saved. Papers rebuilt with automated

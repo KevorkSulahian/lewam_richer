@@ -1,15 +1,15 @@
 {
   "status": "compiled_extended_working_paper",
-  "pages": 12,
+  "pages": 13,
   "font_types": [
     "Type1"
   ],
   "frozen_original_unchanged": true,
   "original_pdf_sha256": "e8ff53f3e8bf620990bb12c1895bc05c6d0cb03ec5f06ea9b74b9717644b5504",
-  "pdf_sha256": "8527d625544f1a67be7dd56b6dfde59065763a828bf7dce90e38fcff734fdd93",
+  "pdf_sha256": "df942a78e60bed59b3633c44ccd03a5a1067fc7a210646adccb8d45df4ecca95",
   "sources": {
     "docs/research_update_20261101/fresh_checkpoint_confirmation.tex": "46cec955255e92aba91d663c3a40ec68617cf88c551bac5b382a650828e9f7cf",
-    "docs/research_update_20261101/followup.tex": "ff1aab8f6dc64aa0e3a2bb99891928f2d8877808e32d3445f86068dcd2136ea6",
+    "docs/research_update_20261101/followup.tex": "af0d9d53dfa995306ff87cc12bc9fa63d24fe17e81a4f8b505b0a90436b37a38",
     "docs/research_update_20261101/full_collection.tex": "d2f94bab040251bd01cdd1ebed08acb96c3f927d871d7e98ac6260455b76bf87",
     "docs/research_update_20261101/spatial_recovery.tex": "d1f78da619a09c87ed2f470504e58bdc44b00545c02d7c5347b7c94dea087ad5",
     "docs/research_update_20261101/measured.tex": "3efc8f441d859e3ab3aca01ce43b0543abc0ff1667f6f9473ce0ea55a624e354",
@@ -19,11 +19,12 @@
     "docs/research_update_20261101/teacher_observability.tex": "dcb74b3eb1f6cac58f36c03cb89d8995d6568d8a43eb1e3c67b73ce648764872",
     "docs/research_update_20261101/corrective_weight.tex": "c15f3a5be0f4c7d7c466d4205b3ae2374de4c596c3be2db7e3d5579d828884e7",
     "docs/research_update_20261101/confirmed.tex": "cb151ce95be635bac993c4efb6d3350c42a1f1aa41ac371e643c57e4cec6b43d",
+    "docs/research_update_20261101/failure_coverage.tex": "aaa78f2ef1dc631ec0ac2394a44d1672124cdbb3ee07061e45b6824caf9c62b5",
     "docs/research_update_20261101/paper.tex": "fdfe5ba4fa1136bf21b1cc9f8f831eaae60b15da1b45ad9e56eca6993cdab405",
     "docs/research_update_20261101/references.bib": "b26086594eb4b4d0426ee08e210bcbf77a64471b54db95c6a49843821662f78d",
     "docs/research_update_20261101/source.pdf": "9baec524eb693901870c6c9a99007705beaa0e538c1b197edeb5ccdde79005c2",
     "docs/research_update_20261101/confirmation.pdf": "67ede9d738dbf38acbeece2b28122a089cea32c92676ab8a2be13e61dc1de488",
-    "docs/research_update_20261101/RESEARCH_LEDGER.md": "bb79943dd66d6d9b7b5a0fc22ceaa9fffa962ec254ee952ebfc7b200b8fb2f07",
+    "docs/research_update_20261101/RESEARCH_LEDGER.md": "192c890cce08af1ffdd19ac462388b76c9ebe7476cb3aa3c311de64cf5920050",
     "experiments/rich_supervision/RSS_RESULTS_SUMMARY.md": "5f08e5d8e84385accc92fde7a3a7e7b45cfdcac53eacc7f9897fd57fd194696b",
     "experiments/rich_supervision/RSS_MECHANISM_REPORT.md": "5426a5932e81752400c7777b1a31ca45bcb960d5937d3c8d78c76807bcfb2555",
     "experiments/rich_supervision/IMPLEMENTATION_STATUS.md": "f2c9405e6d33ab985c816335a40f5e26a6c541369a2f04558e1881f99da12892",
@@ -48,7 +49,7 @@
     "experiments/rich_supervision/research_v2/PAIRED_COLLECTION_V2_REPORT.md": "417ab955d17495ac6ba96eff0f22f129887a26ffd341176d7337ffdd705887f1",
     "experiments/rich_supervision/research_v2/next_steps/09_PAIRED_CORRECTION_PROGRAM.md": "7e7970c2b0dc47c2828a83db59c5450b96f9f76fb213b2f7ac00afca237c3b59",
     "experiments/rich_supervision/research_v2/PAIRED_COLLECTION_FULL_REPORT.md": "5f3a269b37aef8cff8529eb23d12be9959969d16cf7904e7b4df5aafb514b0da",
-    "docs/research_update_20261101/FINDINGS.md": "a96f93baf931afa5b269807fd8dcaaab73ae3d43e4324bb3d305e46067b52df9",
+    "docs/research_update_20261101/FINDINGS.md": "c47d95eb30c339e6f55b0496e61288148167f4de2744ddd600e624b4e31ae5a2",
     "experiments/rich_supervision/research_v2/SPATIAL_RESIDUAL_PARTIAL_REPORT.md": "b36736b7df432ac264ffd39603ad5fc1b9987002576b553ecd8418c9ada51330",
     "experiments/rich_supervision/research_v2/spatial_residual_partial_results/summary.json": "6fd91d570bc0026bb07e022caa61f15583e1f028be4bb306c5f0982c3253c4cf",
     "experiments/rich_supervision/research_v2/next_steps/11_SPATIAL_INTERRUPTION_CONTINUATION.md": "86db6c9b729d9d33b5100bf2030ab2cd0d1d4b16cea4b6597e67642d0c2c86d7",
@@ -65,6 +66,10 @@
     "experiments/rich_supervision/research_v2/FRESH_CHECKPOINT_CONFIRMATION_CONTRACT.json": "d8c3cfc5b33ee560d8f6e76fd26d78c4707b8d282b10045c4bc108339ca0d845",
     "experiments/rich_supervision/research_v2/fresh_checkpoint_confirmation_results/summary.json": "af9f32d664fde9b6c75d7c0a5b162b65dac5edb47c27258c4b80636a998747be",
     "experiments/rich_supervision/research_v2/fresh_checkpoint_confirmation_results/outcomes.json": "22edce0ed0e63194dc181561dcba60b505b536e6bfcd9fb2d85f8ed30714aa2e",
+    "experiments/rich_supervision/research_v2/FRESH_FAILURE_COVERAGE_REPORT.md": "eb27dd56854c767565e243f92cfe817106c52312536def6a4c064d8600d2e903",
+    "experiments/rich_supervision/research_v2/fresh_failure_coverage_results/summary.json": "ca7f2c904bac5c087c89cef587600e526bad36cb671b61dc78b4da4428799cd6",
+    "experiments/rich_supervision/research_v2/fresh_failure_coverage_results/successful_counterpart_control.json": "8b0775fba40a6a96868b2bb5103bd4a3e0942a5214fcab6c234c99a9d3195dd6",
+    "experiments/rich_supervision/research_v2/fresh_failure_coverage_results/validation.json": "29b8f90cc3f8f84b51f2a32c89932aa29ff31f62a028b8929ac9590d96b7cee9",
     "experiments/rich_supervision/research_v2/paired_collection_full_results/summary.json": "dfe55633127d0be6c95f1257f6f315c75d96dfc25c8a26b3a20ae97a1ed0b5ca"
   },
   "compiler_sha256": "a98aa59ad5c1df39a6c9e56cbfc5088f2b11d6c179c0130b97998e4bd46a46da",
@@ -74,6 +79,6 @@
   "underfull_warnings_present": true,
   "submitted": false,
   "venue_page_limit_checked": false,
-  "visual_review": "2026-11-03: changed submission page5 and extended page12 reviewed; readable results and intervals, no clipping. Result chart reviewed.",
+  "visual_review": "2026-11-03: submission page5, extended pages12/13, audit overview and all6endpoint sheets reviewed; readable text and figures, no clipping.",
   "limitation": "Extended appendix; not certified as a short-paper submission. Development and engineering results are not confirmation."
 }

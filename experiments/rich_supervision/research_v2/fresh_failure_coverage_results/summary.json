@@ -1,0 +1,274 @@
+{
+  "failed_rollouts": 110,
+  "discordant_pairs": 48,
+  "phase_counts": {
+    "gain": {
+      "contact_without_raise": 6,
+      "no_sustained_grasp_or_raise": 6,
+      "raised_near_peg_unfinished": 8,
+      "hold_lost_returned_low": 1
+    },
+    "loss": {
+      "contact_without_raise": 8,
+      "raised_near_peg_unfinished": 8,
+      "no_sustained_grasp_or_raise": 8,
+      "raised_never_near_peg": 2,
+      "hold_lost_returned_low": 1
+    },
+    "both_fail": {
+      "no_sustained_grasp_or_raise": 31,
+      "raised_near_peg_unfinished": 11,
+      "contact_without_raise": 14,
+      "hold_lost_returned_low": 6
+    }
+  },
+  "correction_stage_counts": {
+    "grasped": 1265,
+    "placed": 971,
+    "raised": 3210,
+    "ungrasped": 2345
+  },
+  "correction_stage_episodes": {
+    "grasped": 68,
+    "placed": 68,
+    "raised": 68,
+    "ungrasped": 68
+  },
+  "correction_stage_traces": {
+    "grasped": 113,
+    "placed": 113,
+    "raised": 113,
+    "ungrasped": 113
+  },
+  "coverage": {
+    "gain": {
+      "rollouts": 21,
+      "sampled_states": 420,
+      "mean_rollout_covered_fraction": {
+        "0.5": 0.09523809523809526,
+        "1": 0.2285714285714286,
+        "2": 0.48095238095238085
+      },
+      "terminal_covered_fraction": {
+        "0.5": 0.047619047619047616,
+        "1": 0.14285714285714285,
+        "2": 0.23809523809523808
+      },
+      "median_nearest_distance": 2.1179961262616125
+    },
+    "loss": {
+      "rollouts": 27,
+      "sampled_states": 540,
+      "mean_rollout_covered_fraction": {
+        "0.5": 0.0685185185185185,
+        "1": 0.29444444444444445,
+        "2": 0.6555555555555554
+      },
+      "terminal_covered_fraction": {
+        "0.5": 0.0,
+        "1": 0.1111111111111111,
+        "2": 0.4444444444444444
+      },
+      "median_nearest_distance": 1.455633503861176
+    },
+    "both_fail": {
+      "rollouts": 62,
+      "sampled_states": 1240,
+      "mean_rollout_covered_fraction": {
+        "0.5": 0.06451612903225806,
+        "1": 0.2588709677419355,
+        "2": 0.521774193548387
+      },
+      "terminal_covered_fraction": {
+        "0.5": 0.06451612903225806,
+        "1": 0.12903225806451613,
+        "2": 0.3064516129032258
+      },
+      "median_nearest_distance": 1.809622806425994
+    },
+    "all": {
+      "rollouts": 110,
+      "sampled_states": 2200,
+      "mean_rollout_covered_fraction": {
+        "0.5": 0.07136363636363638,
+        "1": 0.26181818181818184,
+        "2": 0.5468181818181819
+      },
+      "terminal_covered_fraction": {
+        "0.5": 0.045454545454545456,
+        "1": 0.12727272727272726,
+        "2": 0.32727272727272727
+      },
+      "median_nearest_distance": 1.7148300850348164
+    }
+  },
+  "action_changes": {
+    "gain": {
+      "pairs": 21,
+      "equal_prefix_min": 100,
+      "translation_change_mean": {
+        "frozen_mean": 0.19793920644692012,
+        "candidate_mean": 0.18368851357982272,
+        "mean_paired_difference": -0.0142506928670974
+      },
+      "rotation_change_mean": {
+        "frozen_mean": 0.030103050349723725,
+        "candidate_mean": 0.026259765472440494,
+        "mean_paired_difference": -0.0038432848772832324
+      },
+      "gripper_sign_changes": {
+        "frozen_mean": 2.8095238095238093,
+        "candidate_mean": 1.9523809523809523,
+        "mean_paired_difference": -0.8571428571428571
+      }
+    },
+    "loss": {
+      "pairs": 27,
+      "equal_prefix_min": 100,
+      "translation_change_mean": {
+        "frozen_mean": 0.1866696024382556,
+        "candidate_mean": 0.1783029928251549,
+        "mean_paired_difference": -0.008366609613100687
+      },
+      "rotation_change_mean": {
+        "frozen_mean": 0.028713576633621146,
+        "candidate_mean": 0.024597622385179554,
+        "mean_paired_difference": -0.00411595424844159
+      },
+      "gripper_sign_changes": {
+        "frozen_mean": 2.037037037037037,
+        "candidate_mean": 2.185185185185185,
+        "mean_paired_difference": 0.14814814814814814
+      }
+    },
+    "both_fail": {
+      "pairs": 31,
+      "equal_prefix_min": 100,
+      "translation_change_mean": {
+        "frozen_mean": 0.18253452691339678,
+        "candidate_mean": 0.17116182465707103,
+        "mean_paired_difference": -0.011372702256325752
+      },
+      "rotation_change_mean": {
+        "frozen_mean": 0.02743673009136992,
+        "candidate_mean": 0.02445215194095527,
+        "mean_paired_difference": -0.0029845781504146515
+      },
+      "gripper_sign_changes": {
+        "frozen_mean": 3.4193548387096775,
+        "candidate_mean": 1.8387096774193548,
+        "mean_paired_difference": -1.5806451612903225
+      }
+    },
+    "both_success": {
+      "pairs": 121,
+      "equal_prefix_min": 100,
+      "translation_change_mean": {
+        "frozen_mean": 0.1865916094504112,
+        "candidate_mean": 0.17907120410568458,
+        "mean_paired_difference": -0.007520405344726626
+      },
+      "rotation_change_mean": {
+        "frozen_mean": 0.028694594055722077,
+        "candidate_mean": 0.025954202972044628,
+        "mean_paired_difference": -0.0027403910836774456
+      },
+      "gripper_sign_changes": {
+        "frozen_mean": 2.115702479338843,
+        "candidate_mean": 2.2975206611570247,
+        "mean_paired_difference": 0.18181818181818182
+      }
+    },
+    "all": {
+      "pairs": 200,
+      "equal_prefix_min": 100,
+      "translation_change_mean": {
+        "frozen_mean": 0.1871647883951664,
+        "candidate_mean": 0.1782263592630625,
+        "mean_paired_difference": -0.00893842913210392
+      },
+      "rotation_change_mean": {
+        "frozen_mean": 0.028650075700134038,
+        "candidate_mean": 0.02557033074554056,
+        "mean_paired_difference": -0.0030797449545934795
+      },
+      "gripper_sign_changes": {
+        "frozen_mean": 2.38,
+        "candidate_mean": 2.175,
+        "mean_paired_difference": -0.205
+      }
+    }
+  },
+  "category_sensitivity_changes": {
+    "2": 4,
+    "6": 1
+  },
+  "validation": {
+    "all_terminal_success_reproduced": true,
+    "corrective_states": 7791,
+    "failed_rollouts": 110,
+    "fraction_render_mae_below8": 1.0,
+    "hashes": {
+      "action_pairs.json": "5f7499b443502fab414bfd3aa288bed23be2ae2407080dc33bd118d542e50204",
+      "correction_rows.json": "a491781c259241c51e1ea8dda24adceb8ffd5ef7c06eb7df110a86d251c57e73",
+      "coverage_matches.json": "649bb9d42e42b561433b0a817aeb9a967684762e063859386235d1580fd89cf4",
+      "design.json": "d0fa2955774cfc3655e3170e34b42666a61fe9d864e750b33e0d6bd056251bc6",
+      "render_checks.json": "4a777ccb189463d1a92d0599486c6e0b9131a0b7bf7c5b18d5ca71ffe8e2bffc",
+      "rollouts.json": "2fa7bdf6352335d6d088a64b7eb1a0bebecf1f4c4d7d6fb5ec208e8eb0aa7fd7"
+    },
+    "median_render_mae": 2.2582708864795915,
+    "paid_jobs": 0,
+    "policy_inference": 0,
+    "render_checks": 24,
+    "rollouts": 158,
+    "seconds": 286.7127149299995,
+    "simulator_actions": 0,
+    "status": "complete"
+  },
+  "decision": "No further fit recommended for this paper: matched failure-stage profiles, all stages represented, no excess candidate command jitter, and geometry support is imperfect even for successes. Native-factory correction-source qualification remains a future hypothesis, not an established fix.",
+  "fresh_set_use": "Post-hoc diagnostic set from now on; retain original locked result, do not reuse as untouched confirmation for any new method.",
+  "successful_counterpart_control": {
+    "all": {
+      "0.5": {
+        "successful": 0.14166666666666666,
+        "failed": 0.10312499999999998
+      },
+      "1": {
+        "successful": 0.5458333333333334,
+        "failed": 0.44062500000000004
+      },
+      "2": {
+        "successful": 0.9,
+        "failed": 0.85
+      }
+    },
+    "gain": {
+      "0.5": {
+        "successful": 0.1619047619047619,
+        "failed": 0.10238095238095239
+      },
+      "1": {
+        "successful": 0.5547619047619048,
+        "failed": 0.42619047619047623
+      },
+      "2": {
+        "successful": 0.8952380952380953,
+        "failed": 0.8261904761904763
+      }
+    },
+    "loss": {
+      "0.5": {
+        "successful": 0.1259259259259259,
+        "failed": 0.10370370370370371
+      },
+      "1": {
+        "successful": 0.538888888888889,
+        "failed": 0.45185185185185184
+      },
+      "2": {
+        "successful": 0.9037037037037038,
+        "failed": 0.8685185185185185
+      }
+    }
+  }
+}

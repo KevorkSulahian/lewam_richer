@@ -154,3 +154,7 @@ On9episode-held-out diagnostic episodes, action MSE: short2.1695, long0.5313, lo
 ## Fresh paired checkpoint confirmation
 
 Frozen 148/200 (74.0%), selected pooled ordinary 142/200 (71.0%). Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. The fixed checkpoint does not meet the predeclared improvement criterion. One candidate training seed, fresh native-factory draws, no rich-supervision or method-level claim. [Full result](../../experiments/rich_supervision/research_v2/FRESH_CHECKPOINT_CONFIRMATION_REPORT.md).
+
+## Final saved-failure and correction-coverage audit
+
+All 110 failed rollouts and 48 successful counterparts were reconstructed; 73 failures never reached a 4cm relative raise and 27 raised near the peg without finishing. Gain/loss stage mixes are similar. All 7,791 FIT correction starts were audited: every physical stage occurs in every one of the 68 source episodes. Fixed geometric coverage is 26.2% over failed trajectories; a post-hoc matched early-prefix control gives 54.6% for successes versus 44.1% for failures. These are descriptive associations, not action-quality or causal evidence. The fresh candidate was ordinary-only and did not use these corrections. No specific new intervention is selected for another fit in this paper; native-factory recovery-source qualification remains future work. [Report, charts and all48endpoint pairs](../../experiments/rich_supervision/research_v2/FRESH_FAILURE_COVERAGE_REPORT.md).

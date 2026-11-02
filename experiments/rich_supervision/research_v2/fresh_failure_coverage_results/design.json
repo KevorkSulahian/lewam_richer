@@ -1,0 +1,16 @@
+{
+  "causal": false,
+  "coverage": "All7791fit correction action-start states; four native stage bins;8Dphysical context; max normalized coordinate distance",
+  "fresh_records_sha256": "2cccf530be0c06006ef19a3fd2fb6d19735a8bc2d147249cf2ba7dd96d3cf458",
+  "gate": "All recorded terminal success flags reproduced; video restoration medianRGBMAE<5,90%<8 on first6gains+first6losses,both arms",
+  "geometry_tolerances": "3cm each nut-peg/eef-nut XYZ coordinate,15degrees tilt/symmetry-aware yaw;half/double sensitivity",
+  "inventory_sha256": "d4bcdde61383d5cd4146e12c95e9581d371058e118293c528da71ebfb3dff2e7",
+  "key_limitation": "Fresh candidate trained on ordinary data only; correction coverage cannot explain its treatment effect",
+  "labels": "Existing square_failure.classify rules,4cm raise with2/6cm sensitivity",
+  "paid_jobs": 0,
+  "policy_inference": 0,
+  "population": "All110failed rollouts plus48discordant successful comparators; action statistics all200pairs",
+  "query": "20evenly spaced post-action states per failed rollout, separately terminal; per-rollout equal weight",
+  "simulator_actions": 0,
+  "source_script_sha256": "3f45caf960c0f04610391baebba8695fc82d030c981a2ea73980a465e779a689"
+}

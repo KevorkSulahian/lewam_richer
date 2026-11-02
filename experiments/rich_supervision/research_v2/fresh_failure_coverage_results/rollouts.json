@@ -1,0 +1,4988 @@
+[
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 5,
+    "max_raise_cm": 11.310885157928563,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 24,
+      "placed": 1,
+      "raised": 35,
+      "ungrasped": 71
+    },
+    "steps": 131,
+    "success": true,
+    "terminal_geometry": [
+      -0.004993280391221211,
+      0.0012838542733087238,
+      0.009548274500488119,
+      -0.011721036122508188,
+      -0.058640391167524925,
+      0.05853233546108294,
+      2.209764011597362,
+      0.8895604240120966
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 5,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 18,
+      "ungrasped": 382
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2600687343200121,
+      0.1063653136770854,
+      -0.02003417825461762,
+      0.05363709250755241,
+      -0.08206208028079853,
+      0.06414877996098434,
+      0.02248473574816047,
+      37.05316571177489
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 7,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3338061752297583,
+      0.10979327502558286,
+      -0.020010527071112283,
+      0.38043579473459854,
+      -0.016865043851041567,
+      0.029737535097421053,
+      6.36448025585037e-05,
+      10.966636899199612
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 7,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3436164807214214,
+      0.11813487953034432,
+      -0.020010527071112283,
+      0.3767805719565268,
+      0.023208646589176207,
+      0.03210541310063697,
+      6.365052884422841e-05,
+      15.70902807866419
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 10,
+    "max_raise_cm": 0.7203743473827351,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34080974956713034,
+      0.0334540289429667,
+      -0.020010527071112283,
+      -0.007251798337706686,
+      0.6013288705966344,
+      0.027387267396345893,
+      6.360470412349768e-05,
+      22.512675352037064
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 10,
+    "max_raise_cm": 0.5326204138299429,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33641935313704685,
+      0.032211057858003184,
+      -0.020010527071112283,
+      0.3656296680786297,
+      0.09223301471867229,
+      0.009888001583237216,
+      6.361616339827285e-05,
+      21.61778999453215
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 12,
+    "max_raise_cm": 11.11005057708926,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 20,
+      "placed": 1,
+      "raised": 50,
+      "ungrasped": 97
+    },
+    "steps": 168,
+    "success": true,
+    "terminal_geometry": [
+      0.002287747816213992,
+      0.004255072170148297,
+      0.01707668203751489,
+      -0.08006230537257455,
+      0.0038716118120535603,
+      0.058041709015972276,
+      5.737969436038478,
+      0.12656063658675018
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 12,
+    "max_raise_cm": 10.113878077736205,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 17,
+      "raised": 283,
+      "ungrasped": 100
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.02326440447694869,
+      0.004268913918578393,
+      0.1328042453738041,
+      -0.04917092688155,
+      -0.0039010236601607906,
+      -0.057552574037167625,
+      33.11865217852937,
+      2.434993086571924
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 13,
+    "max_raise_cm": 11.759846735562018,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 16,
+      "raised": 53,
+      "ungrasped": 331
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.028428337234928658,
+      -0.003009259634099329,
+      0.07913663582799624,
+      0.05829292490917573,
+      0.15846947040480597,
+      -0.06906199992404094,
+      82.99035459775062,
+      16.077761496028945
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 13,
+    "max_raise_cm": 12.973515905102062,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 14,
+      "raised": 58,
+      "ungrasped": 328
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.15660231379016282,
+      -0.03461506752230935,
+      0.013732439883117342,
+      -0.9414879339830542,
+      0.7585460505396201,
+      0.06141974958662666,
+      89.99999999999989,
+      29.672304481822522
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 16,
+    "max_raise_cm": 12.017382789347863,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 23,
+      "placed": 1,
+      "raised": 94,
+      "ungrasped": 65
+    },
+    "steps": 183,
+    "success": true,
+    "terminal_geometry": [
+      -0.0006784237705469709,
+      0.0008131980147938755,
+      -0.0039038548079263213,
+      -0.020835328799186315,
+      0.07618847758627945,
+      0.03511347487415284,
+      5.156087288056205,
+      14.720538138709832
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 16,
+    "max_raise_cm": 11.677501377022981,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 16,
+      "raised": 275,
+      "ungrasped": 109
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.011269634206714146,
+      -0.005662410781328592,
+      0.08764069943612662,
+      0.018659172894155446,
+      0.10867238162741755,
+      -0.09367776101323044,
+      54.4037892536084,
+      1.3230262946443212
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 21,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 358,
+      "ungrasped": 42
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3326237962066099,
+      0.1290343186924506,
+      -0.01936655415601307,
+      -0.04148541505048718,
+      0.0041802854293895575,
+      0.0033728281429413753,
+      5.384737646178424,
+      11.139192163680203
+    ],
+    "terminal_stage": "grasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 21,
+    "max_raise_cm": 10.841209700876897,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 17,
+      "placed": 1,
+      "raised": 59,
+      "ungrasped": 57
+    },
+    "steps": 134,
+    "success": true,
+    "terminal_geometry": [
+      0.0029790087405291987,
+      0.0014355267698313995,
+      -0.004647969398751117,
+      -0.06515491516092675,
+      -0.0006054442424584805,
+      0.0618473672107831,
+      8.65166001991612,
+      1.2303275059216174
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 23,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 331,
+      "ungrasped": 69
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2964894074281357,
+      0.10769023253122001,
+      -0.009840983823563465,
+      0.028749939614199492,
+      -0.025562177420717175,
+      0.0003691795753955063,
+      6.88521541931332,
+      14.963527544676642
+    ],
+    "terminal_stage": "grasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 23,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 335,
+      "ungrasped": 65
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3353921012032807,
+      0.10355676495368155,
+      -0.021064679068752534,
+      0.03453358759214849,
+      -0.030218960850844495,
+      0.0029072483060296195,
+      0.9459427429039228,
+      8.737839997082057
+    ],
+    "terminal_stage": "grasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 25,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 11,
+      "ungrasped": 389
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33185485448977775,
+      0.037601283793025214,
+      -0.020010527071112283,
+      0.4443491620423513,
+      -0.07328688955085674,
+      0.1564796456616835,
+      6.376494656886831e-05,
+      12.999123582761392
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 25,
+    "max_raise_cm": 11.65197258176337,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 41,
+      "placed": 1,
+      "raised": 50,
+      "ungrasped": 86
+    },
+    "steps": 178,
+    "success": true,
+    "terminal_geometry": [
+      3.351317798575004e-05,
+      -0.0035247975556011307,
+      -0.022887927703390987,
+      -0.0524812560050022,
+      -0.04650828183577481,
+      0.10052085764500063,
+      1.913898731763221,
+      5.098481821945415
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 26,
+    "max_raise_cm": 12.195481480847182,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 20,
+      "placed": 1,
+      "raised": 52,
+      "ungrasped": 58
+    },
+    "steps": 131,
+    "success": true,
+    "terminal_geometry": [
+      0.0031988658683507476,
+      0.004610767954463843,
+      -0.0037673946397082103,
+      -0.07115279587609938,
+      0.003026326014857597,
+      0.0648370208114174,
+      6.051595747896167,
+      1.2009049211623368
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 26,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33727172340348827,
+      0.0976297551488173,
+      -0.01965060818895914,
+      -0.041853883350071244,
+      -0.04703392509763574,
+      -0.0008894352391926041,
+      0.2462378370551677,
+      40.960681444627845
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 29,
+    "max_raise_cm": 11.691467176498039,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 21,
+      "placed": 1,
+      "raised": 28,
+      "ungrasped": 54
+    },
+    "steps": 104,
+    "success": true,
+    "terminal_geometry": [
+      0.001443058418584886,
+      0.0008762988211002964,
+      -0.007012794767966679,
+      -0.0325888540650171,
+      0.08326229943135005,
+      0.05475437866961208,
+      3.6372604034133857,
+      18.4644040150022
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 29,
+    "max_raise_cm": 12.414762947293834,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 13,
+      "raised": 47,
+      "ungrasped": 340
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.03307285429784099,
+      -0.05029233054326149,
+      0.01373308677801044,
+      -0.06620510580990174,
+      0.4500329815426376,
+      -0.017152106211961837,
+      90.06314735116018,
+      6.059510704991294
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 31,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 5,
+      "ungrasped": 395
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.26118362193027606,
+      0.07523012435654383,
+      -0.020010527071112283,
+      0.2660186637179266,
+      -0.11144582858404826,
+      0.11575060377516155,
+      6.365052884422841e-05,
+      0.9117068583920885
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 31,
+    "max_raise_cm": 10.700411664690467,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 20,
+      "placed": 1,
+      "raised": 41,
+      "ungrasped": 100
+    },
+    "steps": 162,
+    "success": true,
+    "terminal_geometry": [
+      -0.001328767744444792,
+      -0.002324518857030375,
+      -0.0038835420052538705,
+      -0.0019341431514881546,
+      0.05967251291533278,
+      0.07408355350976314,
+      6.908296027588031,
+      2.6440163390984663
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 38,
+    "max_raise_cm": 11.123033546432504,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 216,
+      "placed": 1,
+      "raised": 35,
+      "ungrasped": 65
+    },
+    "steps": 317,
+    "success": true,
+    "terminal_geometry": [
+      -0.0023751747597776374,
+      0.0012856170457850313,
+      0.007626999712044169,
+      -0.03187706758353201,
+      0.06855093004150795,
+      0.022941812219383628,
+      8.286816128185814,
+      9.819543117689378
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 38,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 200,
+      "ungrasped": 200
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33264625787635344,
+      0.1210606131834728,
+      -0.020010527071112283,
+      0.04671652960209602,
+      0.018698505431766266,
+      0.0010993140282913316,
+      6.362189226166401e-05,
+      0.5840589652700309
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 41,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32217434152861996,
+      0.026511846214388568,
+      -0.020010527071112283,
+      0.40119217830631093,
+      -0.1167629632173826,
+      0.0541768837411013,
+      6.367342883735797e-05,
+      21.57167729176836
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 41,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32604430772490145,
+      0.03022573007608534,
+      -0.020010527071112283,
+      0.4140698722163056,
+      -0.18002985900855256,
+      0.08090261072306004,
+      6.365052884422841e-05,
+      27.90398689871985
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 45,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34274130004747816,
+      0.11965048823403918,
+      -0.020010527071112283,
+      -0.07203921490045594,
+      0.03940587147102029,
+      0.0002193301005439796,
+      6.365052884422841e-05,
+      31.09682649949949
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 45,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34274130004747816,
+      0.11965048823403918,
+      -0.020010527071112283,
+      -0.07455049628740955,
+      0.04190389241367351,
+      0.00026629986707693565,
+      6.365052884422841e-05,
+      31.09682649949949
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 48,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3433393796509808,
+      0.09655479942647205,
+      -0.020010527071112283,
+      -1.2461749175255203,
+      0.23822827839495261,
+      0.18219066828939967,
+      6.370204225220145e-05,
+      21.147772427184
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 48,
+    "max_raise_cm": 13.579202227212084,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 19,
+      "placed": 1,
+      "raised": 50,
+      "ungrasped": 78
+    },
+    "steps": 148,
+    "success": true,
+    "terminal_geometry": [
+      0.000517383074649963,
+      -0.0008625640441159294,
+      -0.020815470220594157,
+      -0.051269679011885116,
+      0.08751573509263404,
+      0.06786426844524618,
+      2.9761115167283156,
+      25.6133964803533
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 50,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.31249680516633993,
+      0.1124284881862718,
+      -0.020010527071112283,
+      0.3698991775843554,
+      -0.15654473831913218,
+      0.03932668459008082,
+      6.375351403689497e-05,
+      23.87432667053573
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 50,
+    "max_raise_cm": 11.159234179643828,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 16,
+      "placed": 1,
+      "raised": 53,
+      "ungrasped": 109
+    },
+    "steps": 179,
+    "success": true,
+    "terminal_geometry": [
+      0.0015915222643299587,
+      0.0005775176966756473,
+      -0.009886538538413037,
+      -0.08164090659514009,
+      -0.0014084722774610897,
+      0.09339930161631593,
+      5.116383982937929,
+      1.4100785103129168
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 51,
+    "max_raise_cm": 9.552966939745843,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 61,
+      "placed": 1,
+      "raised": 72,
+      "ungrasped": 80
+    },
+    "steps": 214,
+    "success": true,
+    "terminal_geometry": [
+      -0.004866812658709974,
+      0.0025161952499756363,
+      -0.014096378763841177,
+      -0.10287566157010819,
+      0.07021442853931058,
+      0.09511420752151822,
+      9.34873984398966,
+      3.3311278617289766
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 51,
+    "max_raise_cm": -0.5659456053148215,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 40,
+      "ungrasped": 360
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.27634087360638004,
+      0.04023285905925708,
+      -0.020010527071112283,
+      0.3644884607065786,
+      -0.1352040439167574,
+      0.07684547847291745,
+      6.363907575752405e-05,
+      11.430482474840465
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 54,
+    "max_raise_cm": 18.46428431134347,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 12,
+      "placed": 1,
+      "raised": 82,
+      "ungrasped": 162
+    },
+    "steps": 257,
+    "success": true,
+    "terminal_geometry": [
+      0.003901343049351552,
+      0.004054659249798032,
+      -0.02541627521716594,
+      0.010498343243755093,
+      -0.06969678475249211,
+      0.12512036019746087,
+      0.21081641647116153,
+      7.88139518670945
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 54,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34607715736185274,
+      0.06730546739661267,
+      -0.020010527071112283,
+      -0.013345258485139788,
+      -0.06300099847620942,
+      -9.422945522852277e-05,
+      6.355884636402245e-05,
+      4.724549336501969
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 55,
+    "max_raise_cm": 13.35895606540628,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 19,
+      "placed": 1,
+      "raised": 66,
+      "ungrasped": 102
+    },
+    "steps": 188,
+    "success": true,
+    "terminal_geometry": [
+      -0.0009352808542079927,
+      -0.0014015318879327526,
+      0.019334946106061568,
+      -0.014080333576745874,
+      0.07817466426172696,
+      0.016209513366010064,
+      7.73409652105053,
+      8.869653495040751
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 55,
+    "max_raise_cm": 14.523323052176684,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 11,
+      "raised": 48,
+      "ungrasped": 341
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.06801380115713343,
+      -0.08990887132147024,
+      0.013732439883117342,
+      0.10512699929466746,
+      0.2457029840940255,
+      0.023142940710174087,
+      89.9999999999999,
+      30.64132873466938
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 57,
+    "max_raise_cm": 12.301432355004039,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 33,
+      "placed": 1,
+      "raised": 50,
+      "ungrasped": 114
+    },
+    "steps": 198,
+    "success": true,
+    "terminal_geometry": [
+      -0.0012698079129727646,
+      -0.0008717284977205614,
+      0.016883557066887933,
+      -0.04913618063208919,
+      0.1279797709582997,
+      0.0011781384148360496,
+      3.7703086790797884,
+      24.496493896026912
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 57,
+    "max_raise_cm": 12.474194191901288,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 15,
+      "raised": 55,
+      "ungrasped": 330
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.03476123117645466,
+      -0.09275287850076032,
+      0.013732439883117342,
+      0.058979789514202796,
+      0.2467990607446603,
+      -0.01632726146694341,
+      89.99999999999993,
+      3.611726843068138
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 58,
+    "max_raise_cm": 9.741516925676375,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 21,
+      "raised": 87,
+      "ungrasped": 292
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.0271606326528864,
+      -0.003140713904402931,
+      0.0793034885678029,
+      -0.10637333417092867,
+      0.11001457119639296,
+      -0.02508556100363113,
+      79.82604467939159,
+      13.008581275200946
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 58,
+    "max_raise_cm": 11.833081809959689,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 26,
+      "placed": 1,
+      "raised": 42,
+      "ungrasped": 88
+    },
+    "steps": 157,
+    "success": true,
+    "terminal_geometry": [
+      0.004629486331511695,
+      0.0008396219347826805,
+      0.012936124432605056,
+      0.011590923801960196,
+      0.060813524782558304,
+      0.07918281621400292,
+      2.7455286350486645,
+      2.5207737381304836
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 63,
+    "max_raise_cm": 11.706047192283508,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 92,
+      "raised": 240,
+      "ungrasped": 68
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.023978099303257894,
+      0.015898698623081006,
+      0.10759580455579243,
+      -0.008118901310989385,
+      -0.05078613062605426,
+      -0.023831307181061745,
+      0.6142501338189216,
+      8.999288536835682
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 63,
+    "max_raise_cm": 9.931445015767505,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 65,
+      "placed": 1,
+      "raised": 34,
+      "ungrasped": 72
+    },
+    "steps": 172,
+    "success": true,
+    "terminal_geometry": [
+      -0.0025061545992747514,
+      -0.00013037195497801746,
+      0.019890516558497495,
+      -0.030940023170059866,
+      -0.05072546852699247,
+      0.06448326841549068,
+      5.864824596412737,
+      15.949783616156614
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 66,
+    "max_raise_cm": 9.19701693073317,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 219,
+      "raised": 10,
+      "ungrasped": 171
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.13071551182750787,
+      0.025964286950180715,
+      -0.020010527071112283,
+      0.21248664571063458,
+      -0.0636683049272116,
+      0.06688826091015909,
+      6.363334844115036e-05,
+      13.19402235237203
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 66,
+    "max_raise_cm": 2.8277185387241777,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 291,
+      "ungrasped": 109
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.21351225288076472,
+      0.08337658055803496,
+      -0.020010527071112283,
+      0.2717563810132545,
+      -0.15707101659262804,
+      0.20290249687570427,
+      6.359897371183475e-05,
+      19.234014228575518
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 67,
+    "max_raise_cm": 11.83406541036195,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 29,
+      "raised": 73,
+      "ungrasped": 298
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.053384438181883515,
+      0.014163820283510625,
+      0.013732439883117342,
+      -0.06988352964750846,
+      -0.02474059549438906,
+      0.08033349379340604,
+      90.00000000000006,
+      4.081627074079237
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 67,
+    "max_raise_cm": 12.347166562415735,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 21,
+      "raised": 295,
+      "ungrasped": 84
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.022032916372072192,
+      -0.011295199521039093,
+      0.08197136508970371,
+      -0.4554751459301469,
+      0.06865718705683892,
+      -0.09771595197937655,
+      75.05028506224318,
+      23.476814366399033
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 71,
+    "max_raise_cm": 8.205746044537076,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 14,
+      "raised": 65,
+      "ungrasped": 321
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.040022332997154186,
+      -0.03348554320716264,
+      0.013732439883117342,
+      -1.1559920223494298,
+      0.7366475838441825,
+      0.11448913266619687,
+      89.99999999999993,
+      15.349746916079415
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 71,
+    "max_raise_cm": 7.153209612464629,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 15,
+      "raised": 24,
+      "ungrasped": 361
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.11475747482074895,
+      0.019828193421740165,
+      -0.020010527071112283,
+      -0.4609629591857506,
+      0.7366233146818344,
+      0.0971232655566977,
+      6.363907575752405e-05,
+      38.97739645103245
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 72,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.341913887225063,
+      0.05421944349712127,
+      -0.020010527071112283,
+      -0.3304424130554099,
+      0.3924361529028765,
+      0.4392564778671313,
+      6.371348402009834e-05,
+      44.97535605311718
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 72,
+    "max_raise_cm": 13.021755326587526,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 13,
+      "raised": 55,
+      "ungrasped": 332
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.0859627501837322,
+      -0.06826810600929487,
+      -0.020010527071112283,
+      0.13460333595480717,
+      0.1543603803981503,
+      0.03074847891711019,
+      6.369632059752136e-05,
+      32.95864783385915
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 75,
+    "max_raise_cm": 12.210975617339026,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 29,
+      "raised": 252,
+      "ungrasped": 119
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.022753403550179324,
+      0.013338547120843897,
+      0.08034930417105424,
+      -0.027991684042413145,
+      0.07647670673172641,
+      -0.006836295890570554,
+      77.61662599424861,
+      27.03059712589357
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 75,
+    "max_raise_cm": 10.097714628872689,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 42,
+      "placed": 1,
+      "raised": 204,
+      "ungrasped": 114
+    },
+    "steps": 361,
+    "success": true,
+    "terminal_geometry": [
+      -0.0015242508020220924,
+      -0.0019406411079105762,
+      0.01853649546406988,
+      -0.035234030927429605,
+      0.07124249670111314,
+      0.00866666772329383,
+      5.056310621845472,
+      14.072703992726193
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 77,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34294016560977003,
+      0.05409912734322275,
+      -0.020010527071112283,
+      -0.3587764851605246,
+      0.7248630473353906,
+      0.09060999775504364,
+      6.37077633930143e-05,
+      38.4156882669624
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 77,
+    "max_raise_cm": 8.822757505291035,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 19,
+      "raised": 39,
+      "ungrasped": 342
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.10028874548877223,
+      0.046575797891664716,
+      -0.020010527071112283,
+      0.18799551510833185,
+      -0.12384802204326156,
+      0.08165527496577374,
+      6.366197987046916e-05,
+      26.738091812445838
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 81,
+    "max_raise_cm": 7.219310318286032,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 43,
+      "raised": 99,
+      "ungrasped": 258
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.08484287018149159,
+      -0.038434324607991316,
+      -0.020010527071112283,
+      -0.7091368318437605,
+      0.8112859144365334,
+      0.06337029549898865,
+      6.362189226166401e-05,
+      31.884900223227397
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 81,
+    "max_raise_cm": 19.11769101699753,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 61,
+      "raised": 122,
+      "ungrasped": 217
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.014694686689737557,
+      0.00257775007359122,
+      0.0418268840453494,
+      -0.007636760018847055,
+      0.0671872348538675,
+      -0.010638502245051917,
+      12.551350875409977,
+      16.60297985711413
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 84,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3326505727436823,
+      0.049273015275195065,
+      -0.020010527071112283,
+      0.30769498789219574,
+      -0.08560056621544887,
+      0.09623431103375557,
+      6.363907575752405e-05,
+      3.282370705170734
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 84,
+    "max_raise_cm": 8.859765155243126,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 22,
+      "placed": 1,
+      "raised": 40,
+      "ungrasped": 104
+    },
+    "steps": 167,
+    "success": true,
+    "terminal_geometry": [
+      -0.000789706253920025,
+      -0.003288056244975357,
+      -0.011936376903741164,
+      -0.009316901973133451,
+      0.06984313527551625,
+      0.0902492282441375,
+      3.376314493175555,
+      7.128759646565921
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 85,
+    "max_raise_cm": 14.221385018595434,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 26,
+      "placed": 1,
+      "raised": 56,
+      "ungrasped": 84
+    },
+    "steps": 167,
+    "success": true,
+    "terminal_geometry": [
+      -5.338996807666141e-05,
+      0.0029950605371592,
+      -0.014173423077607605,
+      0.00674181112275446,
+      -0.057474778058004966,
+      0.09093176347082244,
+      6.790429217406296,
+      5.54511859089072
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 85,
+    "max_raise_cm": 12.132444284680888,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 17,
+      "raised": 301,
+      "ungrasped": 82
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.01441687158206198,
+      0.004627397566607905,
+      0.08498253445204029,
+      -0.2717622349458359,
+      0.002371923807147708,
+      -0.10214204210272682,
+      60.65383599842856,
+      4.768309001747716
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 86,
+    "max_raise_cm": 2.6823299832512526,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 34,
+      "ungrasped": 366
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.29455619791372734,
+      0.09474516641570224,
+      -0.020010527071112283,
+      0.32317832821619374,
+      -0.13539584214259143,
+      0.11093451973384572,
+      6.370204225220145e-05,
+      41.262719000077446
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 86,
+    "max_raise_cm": 2.86132488868861,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 44,
+      "ungrasped": 356
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.18221251441238098,
+      0.06207416802639387,
+      -0.020010527071112283,
+      0.19622232526726374,
+      0.053311111350282464,
+      0.04835562087662704,
+      6.362762060924342e-05,
+      24.368987391288886
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 87,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3362271044064917,
+      0.10561719953879598,
+      -0.019768909492198783,
+      0.04435861490787972,
+      0.03039515384326652,
+      0.0029396679594351216,
+      0.4026801507986414,
+      26.260534749892805
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 87,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3348768348411535,
+      0.12081430018255321,
+      -0.020010527071112283,
+      0.04579833875147874,
+      0.03442144744713588,
+      -0.0007162217953859962,
+      6.359324278380223e-05,
+      26.109460971989183
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 90,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 9,
+      "ungrasped": 391
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2944595414499581,
+      0.11945305584416685,
+      -0.020010527071112283,
+      0.3947608795971061,
+      -0.14499840114834095,
+      0.11934009916229438,
+      6.360470412349768e-05,
+      31.69472360069584
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 90,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 13,
+      "ungrasped": 387
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.29114174458019554,
+      0.1154485681331911,
+      -0.020010527071112283,
+      0.3746143231855056,
+      -0.2396426897567316,
+      0.06565880460527684,
+      6.373064282036098e-05,
+      28.40589551507745
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 92,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.28624474780093195,
+      0.024609397388248577,
+      -0.020010527071112283,
+      0.3735544333578437,
+      -0.06732831185387919,
+      0.08130439011877799,
+      6.370204225220145e-05,
+      1.9907831423567883
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 92,
+    "max_raise_cm": 0.5074636976576397,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3470330545125432,
+      0.03974880337800746,
+      -0.020010527071112283,
+      0.42611869600481644,
+      -0.14081515395714905,
+      0.07392695100563462,
+      6.359324278380223e-05,
+      2.354012728407547
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 97,
+    "max_raise_cm": 11.951558374646664,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 20,
+      "raised": 159,
+      "ungrasped": 221
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.0007955138291896591,
+      0.0028448120989152392,
+      0.07392759251330416,
+      -0.06554244155597005,
+      -0.07747269825018183,
+      0.000595459087700978,
+      20.57985407979041,
+      39.72876157718015
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 97,
+    "max_raise_cm": 11.6841955269802,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 24,
+      "placed": 1,
+      "raised": 93,
+      "ungrasped": 91
+    },
+    "steps": 209,
+    "success": true,
+    "terminal_geometry": [
+      -0.0022903387094573013,
+      -0.0023708067415180584,
+      -0.010889354303199261,
+      0.005084326292630198,
+      -0.06240528960362843,
+      0.09939699840014593,
+      7.426607538241239,
+      4.891442069866803
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 99,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 286,
+      "ungrasped": 114
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32376714135965184,
+      0.12747291596018764,
+      -0.02053009042789644,
+      -0.04192803151967993,
+      0.008779108529693075,
+      0.0054733375623651215,
+      2.978784947235766,
+      17.79516688464852
+    ],
+    "terminal_stage": "grasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 99,
+    "max_raise_cm": 12.345754529803655,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 13,
+      "raised": 314,
+      "ungrasped": 73
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.004830809424665322,
+      -0.011092631250034748,
+      0.09128724762398766,
+      0.09612024725431867,
+      0.006308243421707549,
+      0.13520859518513173,
+      56.83195091682566,
+      1.711348783639268
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 104,
+    "max_raise_cm": 0.7492490921097272,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3338386334495094,
+      -0.00891909717123747,
+      -0.020010527071112283,
+      0.46087689074142824,
+      -0.0028852976325848545,
+      0.22300341589239747,
+      6.365625461483725e-05,
+      40.080971261154836
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 104,
+    "max_raise_cm": 13.832287208643635,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 12,
+      "placed": 1,
+      "raised": 55,
+      "ungrasped": 67
+    },
+    "steps": 135,
+    "success": true,
+    "terminal_geometry": [
+      -0.006908889869778279,
+      -0.0024871883579244414,
+      0.01879131788330346,
+      0.013036630286574424,
+      0.07702735543194753,
+      -0.022942278933475002,
+      10.120419196846388,
+      9.388812740486523
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 105,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3378924831360088,
+      0.06119510328909619,
+      -0.020010527071112283,
+      -0.5386899357006474,
+      0.6764295589837646,
+      -0.003933989985686059,
+      6.36791525488925e-05,
+      0.815959083720883
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 105,
+    "max_raise_cm": 11.45949232198763,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 22,
+      "placed": 1,
+      "raised": 81,
+      "ungrasped": 60
+    },
+    "steps": 164,
+    "success": true,
+    "terminal_geometry": [
+      -0.003726714801289721,
+      0.0022094982728175505,
+      -0.014177657886369599,
+      -0.00013500012253908622,
+      0.06803229645798489,
+      0.03041134332168638,
+      7.743683876406471,
+      2.9941877739436915
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 106,
+    "max_raise_cm": 10.438035462894668,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 18,
+      "placed": 1,
+      "raised": 57,
+      "ungrasped": 83
+    },
+    "steps": 159,
+    "success": true,
+    "terminal_geometry": [
+      -0.000298549845613727,
+      -0.001568923409526482,
+      -0.012663700427216207,
+      -0.08701946500907334,
+      -0.002813642737042002,
+      0.08804881496744743,
+      5.404249581499504,
+      0.32479887113845235
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 106,
+    "max_raise_cm": 2.494662130785963,
+    "sensitivity": {
+      "2": "raised_never_near_peg",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 93,
+      "ungrasped": 307
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33299581399429484,
+      0.05384653792064903,
+      -0.02072687904545889,
+      -0.02134175561006102,
+      0.02094755549430044,
+      0.0032728769581992223,
+      8.37657174047735,
+      20.52960434388084
+    ],
+    "terminal_stage": "grasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 111,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34224157143412676,
+      0.10495096947103938,
+      -0.020010527071112283,
+      -0.39471843820211505,
+      0.7099571887206408,
+      0.4588607622806531,
+      6.366770461126312e-05,
+      7.98581248505374
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 111,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34224157143412676,
+      0.10495096947103938,
+      -0.020010527071112283,
+      0.283430168898239,
+      -0.06363669419850052,
+      0.0036769409506709483,
+      6.366770461126312e-05,
+      7.98581248505374
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 116,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 32,
+      "ungrasped": 368
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3127952809565115,
+      0.10655952467068555,
+      -0.020010527071112283,
+      0.39882625225796814,
+      -0.1254453414787306,
+      0.08095147275292547,
+      6.368487574600548e-05,
+      12.959559913332276
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 116,
+    "max_raise_cm": 10.812230539686219,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 44,
+      "placed": 1,
+      "raised": 31,
+      "ungrasped": 65
+    },
+    "steps": 141,
+    "success": true,
+    "terminal_geometry": [
+      -0.0025217454634879066,
+      -0.0006891681942828576,
+      -0.027328602722303308,
+      -0.02819609883083235,
+      -0.048560609582704216,
+      0.11207940654988147,
+      1.2821065469493649,
+      17.724158515167986
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 119,
+    "max_raise_cm": 11.067381872624493,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 45,
+      "placed": 1,
+      "raised": 61,
+      "ungrasped": 107
+    },
+    "steps": 214,
+    "success": true,
+    "terminal_geometry": [
+      -0.0013455532781623813,
+      -0.0012052546276762194,
+      0.010242086176566856,
+      -0.023697633486893382,
+      0.07570383831122475,
+      0.005026852626699441,
+      9.521066779656179,
+      12.022454670831422
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 119,
+    "max_raise_cm": 0.5614811507943296,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 91,
+      "ungrasped": 309
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32793720625874095,
+      0.04923623212390982,
+      -0.020010527071112283,
+      0.19498478348868392,
+      0.11615166921107387,
+      0.08725864158239893,
+      6.368487574600548e-05,
+      0.4463641289136794
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 124,
+    "max_raise_cm": 10.534397071686508,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 21,
+      "placed": 1,
+      "raised": 39,
+      "ungrasped": 136
+    },
+    "steps": 197,
+    "success": true,
+    "terminal_geometry": [
+      0.005743576247679794,
+      0.002614798496920978,
+      -0.008253767318575078,
+      -0.09313276392189185,
+      -0.0013786516291756368,
+      0.08404091430543825,
+      2.641990840516756,
+      1.040021852722733
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 124,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.30124757893467713,
+      0.12027853904915875,
+      -0.020011317989619637,
+      -0.029447437702949164,
+      0.04097660635618147,
+      0.0010058249158947374,
+      0.000807129536898861,
+      16.834359944822197
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 134,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 4,
+      "ungrasped": 396
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.30830584908166386,
+      0.02234770938373258,
+      -0.020010527071112283,
+      0.40201373073675783,
+      -0.010607802124578167,
+      0.11140121120311064,
+      6.360470412349768e-05,
+      37.7869389199455
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 134,
+    "max_raise_cm": 14.048682197844354,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 39,
+      "placed": 1,
+      "raised": 43,
+      "ungrasped": 60
+    },
+    "steps": 143,
+    "success": true,
+    "terminal_geometry": [
+      -0.005020347901125988,
+      0.0003644288591373307,
+      -0.00122676342793826,
+      -0.001929949061673597,
+      0.06549305255003855,
+      0.07223783872573275,
+      4.728131542072575,
+      1.018830624509461
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 135,
+    "max_raise_cm": 1.500500371350788,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 20,
+      "ungrasped": 380
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.20152910583311065,
+      0.046804877722470745,
+      -0.020010527071112283,
+      0.3025853094604324,
+      -0.0602790767521241,
+      0.12495518983017262,
+      6.367342883735797e-05,
+      38.044546863747215
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 135,
+    "max_raise_cm": 7.936209007084871,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 30,
+      "placed": 1,
+      "raised": 25,
+      "ungrasped": 57
+    },
+    "steps": 113,
+    "success": true,
+    "terminal_geometry": [
+      -0.0005975825682023872,
+      0.0048018217706670835,
+      -0.023478581189701253,
+      -0.06054094058543233,
+      0.0001683027104345397,
+      0.07542171432186551,
+      0.9142686557837636,
+      0.5036130979303786
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 138,
+    "max_raise_cm": 10.968848072175541,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 22,
+      "placed": 1,
+      "raised": 38,
+      "ungrasped": 80
+    },
+    "steps": 141,
+    "success": true,
+    "terminal_geometry": [
+      -0.0038692527906312446,
+      0.0005280652147621467,
+      -0.025090413380452592,
+      -0.00819095042589879,
+      0.06137255504962749,
+      0.08628652773712442,
+      0.6502913460823163,
+      8.242802679986365
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_never_near_peg",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 138,
+    "max_raise_cm": 10.897618242703711,
+    "sensitivity": {
+      "2": "raised_never_near_peg",
+      "4": "raised_never_near_peg",
+      "6": "raised_never_near_peg"
+    },
+    "stages": {
+      "grasped": 20,
+      "raised": 11,
+      "ungrasped": 369
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.09656501914019242,
+      -0.010753196600234036,
+      0.14897618242703714,
+      -0.007199883102019244,
+      0.04971420911900891,
+      0.007510283226635828,
+      4.423592409702384,
+      3.4238924456743964
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 139,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 13,
+      "ungrasped": 387
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32523742590201526,
+      0.05696314274465647,
+      -0.020010527071112283,
+      -0.2025532472744428,
+      0.5467346503540553,
+      0.5133563106076615,
+      6.355884636402245e-05,
+      18.194525629514562
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 139,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 32,
+      "ungrasped": 368
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2965711340692209,
+      0.053872245585328105,
+      -0.020010527071112283,
+      -0.6159218390988974,
+      0.7622775443337472,
+      0.24004475502688227,
+      6.369059842883556e-05,
+      10.879526113774185
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 140,
+    "max_raise_cm": 6.160678530077934,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 19,
+      "raised": 5,
+      "ungrasped": 376
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.09673373587174108,
+      0.029780313272835285,
+      -0.020010527071112283,
+      0.20947646137485698,
+      -0.046504687100177425,
+      0.2155848382887795,
+      6.355884636402245e-05,
+      22.26225165558271
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 140,
+    "max_raise_cm": 8.386340905229684,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 25,
+      "placed": 1,
+      "raised": 25,
+      "ungrasped": 54
+    },
+    "steps": 105,
+    "success": true,
+    "terminal_geometry": [
+      -0.004876532963412061,
+      0.004850376538141937,
+      0.017620313680913657,
+      -0.05602810061837091,
+      -0.0006430481618184547,
+      0.04289739763507605,
+      1.4734252033605637,
+      1.8622100288879064
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 141,
+    "max_raise_cm": 13.060324540273271,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 85,
+      "placed": 1,
+      "raised": 66,
+      "ungrasped": 66
+    },
+    "steps": 218,
+    "success": true,
+    "terminal_geometry": [
+      -0.002844493824555039,
+      0.0014243198439821692,
+      0.004324339581672332,
+      -0.015821914615772592,
+      -0.057579461955441405,
+      0.06126164238721987,
+      1.6688897585311935,
+      9.99880243195165
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 141,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3162394335059437,
+      0.13649013807516627,
+      -0.020010527071112283,
+      0.30833889799867,
+      -0.17882980796504108,
+      0.13165080490631798,
+      6.369632059752136e-05,
+      35.99874673416324
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 143,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3424854695295134,
+      0.11463576196634137,
+      -0.020010527071112283,
+      -0.8589295736625533,
+      0.5543279215362464,
+      0.06249601111237224,
+      6.362189226166401e-05,
+      24.308816920967715
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 143,
+    "max_raise_cm": 14.265677430211465,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 21,
+      "placed": 1,
+      "raised": 102,
+      "ungrasped": 68
+    },
+    "steps": 192,
+    "success": true,
+    "terminal_geometry": [
+      0.00035923955991445933,
+      0.003575420475656385,
+      0.01827794827320317,
+      -0.02762700145864172,
+      0.0798981166357166,
+      0.004245514827938557,
+      11.705212399162818,
+      10.325909161405873
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 144,
+    "max_raise_cm": 14.587861973790506,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 17,
+      "placed": 1,
+      "raised": 70,
+      "ungrasped": 214
+    },
+    "steps": 302,
+    "success": true,
+    "terminal_geometry": [
+      -0.00353807093354494,
+      0.002335414966875393,
+      -0.000269467208192542,
+      -0.01511732601039592,
+      0.07411433455313216,
+      0.03577087227688569,
+      3.032080176779947,
+      10.464372904964085
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 144,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3406471504450926,
+      0.11172230183098442,
+      -0.020010527071112283,
+      0.05525744728552408,
+      0.03736986937692349,
+      -0.000673581573462867,
+      6.369632059752136e-05,
+      39.30613074860284
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 145,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 128,
+      "ungrasped": 272
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.23344383298457497,
+      0.10041000842401715,
+      -0.020010527071112283,
+      0.322758912403303,
+      -0.14526278331591644,
+      0.09158497628920748,
+      6.367342883735797e-05,
+      0.9947366225126285
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 145,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3220451016700486,
+      0.10333807443063694,
+      -0.020010527071113504,
+      -0.03917274274927604,
+      0.009767408738134364,
+      0.0038572831860499424,
+      6.369632059752136e-05,
+      2.262996302252947
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 146,
+    "max_raise_cm": 21.003673432355107,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 13,
+      "raised": 142,
+      "ungrasped": 245
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.04481748160058921,
+      -0.008323634572830876,
+      0.014352033993343283,
+      -0.8254620070949745,
+      0.00034325723112192674,
+      1.0249346099565586,
+      68.63571351899466,
+      7.8141579019743395
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 146,
+    "max_raise_cm": 11.119661904687506,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 22,
+      "placed": 1,
+      "raised": 81,
+      "ungrasped": 70
+    },
+    "steps": 174,
+    "success": true,
+    "terminal_geometry": [
+      -0.006623040151060383,
+      -0.004842514822786789,
+      0.01786604773702405,
+      0.006028831509294397,
+      0.07362689975827492,
+      -0.03136426805771919,
+      19.572349367568673,
+      6.607273286136823
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 150,
+    "max_raise_cm": 13.291712531481236,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 11,
+      "placed": 1,
+      "raised": 66,
+      "ungrasped": 90
+    },
+    "steps": 168,
+    "success": true,
+    "terminal_geometry": [
+      -0.005436203374366039,
+      -0.0043133471542973895,
+      0.01609932793407498,
+      0.016155769965023936,
+      -0.05871185257160507,
+      0.07616977536582781,
+      4.756921774542196,
+      4.0382983084301465
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 150,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3246320502157851,
+      0.07829152100652761,
+      -0.020010527071112283,
+      0.29921324808955535,
+      -0.11127965095115497,
+      0.09361366858789943,
+      6.363907575752405e-05,
+      11.650942337330111
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 151,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 294,
+      "ungrasped": 106
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2672474026399683,
+      0.04059753659093557,
+      -0.020010527071112283,
+      0.2756179434114446,
+      -0.07355801227734339,
+      0.2342540647336968,
+      6.366197987046916e-05,
+      5.410007730156042
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 151,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34239744959435514,
+      0.04995204828068808,
+      -0.020010527071112283,
+      -0.05595222340666198,
+      -0.0032299667676636834,
+      -0.0002766853727829144,
+      6.374207945442709e-05,
+      1.4030003616460074
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 153,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34533844303520655,
+      0.22220092811022332,
+      -0.020010527071112283,
+      0.43236239032109813,
+      -0.2713879790272859,
+      0.08037082863380751,
+      6.359324278380223e-05,
+      3.730456052129959
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 153,
+    "max_raise_cm": 0.7661172039066244,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3323187488204471,
+      0.24099141793540305,
+      -0.020010527071112283,
+      0.35459096815523733,
+      -0.14330743633906318,
+      0.219641557190841,
+      6.362762060924342e-05,
+      1.1295234905736422
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 156,
+    "max_raise_cm": 12.577696869584509,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 24,
+      "placed": 1,
+      "raised": 35,
+      "ungrasped": 58
+    },
+    "steps": 118,
+    "success": true,
+    "terminal_geometry": [
+      -0.002996185199787782,
+      0.0034674626488015725,
+      -0.022309646521547988,
+      -0.017433262715259107,
+      -0.060199912934824996,
+      0.08994506156066373,
+      1.76055331673161,
+      0.06787757448027025
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 156,
+    "max_raise_cm": 6.332714106832182,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 18,
+      "raised": 4,
+      "ungrasped": 378
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.15641362937534192,
+      0.07131632242909583,
+      -0.020010527071112283,
+      0.25329933445373953,
+      -0.20423030146280338,
+      0.10203826384580117,
+      6.360470412349768e-05,
+      34.89988274912949
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 159,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.339686374985665,
+      0.11124365028846775,
+      -0.020010527071112283,
+      0.42295021241211683,
+      -0.15798307489463043,
+      0.07445980028581045,
+      6.365052884422841e-05,
+      3.204022463158764
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 159,
+    "max_raise_cm": 13.003155243878684,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 9,
+      "raised": 176,
+      "ungrasped": 215
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.009705564230049063,
+      0.02212300599610753,
+      0.09125001977942437,
+      -0.19812519359319283,
+      0.05863444618446417,
+      -0.043932521430996796,
+      59.882278188112856,
+      39.52793114802099
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 162,
+    "max_raise_cm": 12.57839757520457,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 16,
+      "raised": 125,
+      "ungrasped": 259
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.10037100015348527,
+      -0.012500991002570128,
+      -0.020010527071112283,
+      0.16752326142330284,
+      0.08126740839114846,
+      0.0651448073557922,
+      179.99993632657117,
+      18.518832764718425
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 162,
+    "max_raise_cm": 10.65010049976437,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 26,
+      "placed": 1,
+      "raised": 75,
+      "ungrasped": 57
+    },
+    "steps": 159,
+    "success": true,
+    "terminal_geometry": [
+      0.000774023391582418,
+      0.0002520936837889509,
+      0.0060675650937759285,
+      -0.03661108191759832,
+      0.07461860607355408,
+      0.04249884115265867,
+      0.14036266524931967,
+      28.97342697713239
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 164,
+    "max_raise_cm": 9.646668637146117,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 67,
+      "placed": 1,
+      "raised": 83,
+      "ungrasped": 192
+    },
+    "steps": 343,
+    "success": true,
+    "terminal_geometry": [
+      -0.00032248183565683486,
+      -0.005134656046089606,
+      0.012652329019912312,
+      -0.07204813416804556,
+      0.11948704298194822,
+      0.04466084849563012,
+      5.751435629324304,
+      1.223724477325426
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_never_near_peg",
+    "final_grasp": true,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 164,
+    "max_raise_cm": 8.388970352598513,
+    "sensitivity": {
+      "2": "raised_never_near_peg",
+      "4": "raised_never_near_peg",
+      "6": "raised_never_near_peg"
+    },
+    "stages": {
+      "grasped": 48,
+      "raised": 294,
+      "ungrasped": 58
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.04854275927778218,
+      -0.05488051317095376,
+      0.12015795890640335,
+      0.01863792834312661,
+      0.060557054704214935,
+      -0.01361211555212849,
+      13.562606288006123,
+      2.9601715174661285
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 165,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34270285593647276,
+      0.1141272457987064,
+      -0.020010527071112283,
+      -0.056214105727437014,
+      0.06580811570646483,
+      -0.00011502791776663024,
+      6.363907575752405e-05,
+      43.3749396703071
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 165,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34270285593647276,
+      0.1141272457987064,
+      -0.020010527071112283,
+      -0.07223424259881259,
+      0.07044275419316343,
+      -0.00018777790834922925,
+      6.363907575752405e-05,
+      43.3749396703071
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 166,
+    "max_raise_cm": 12.585553531741855,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 14,
+      "placed": 1,
+      "raised": 122,
+      "ungrasped": 66
+    },
+    "steps": 203,
+    "success": true,
+    "terminal_geometry": [
+      -0.0028541116361893437,
+      -0.0036035323817004,
+      0.015550025656409394,
+      -0.02077974949129449,
+      0.07151712709119369,
+      0.03891633959070029,
+      1.9547136204131292,
+      9.420921980054315
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 166,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 5,
+      "ungrasped": 395
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3259434176004998,
+      0.1209115537616037,
+      -0.020010527071112283,
+      -0.5410830319382571,
+      0.5298827616129884,
+      0.5835556836640168,
+      6.359897371183475e-05,
+      39.51585361661678
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 167,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 38,
+      "ungrasped": 362
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.25726462708634473,
+      0.015480617724548243,
+      -0.020010527071112283,
+      0.3776019066353184,
+      -0.01439760613464526,
+      0.200633828698922,
+      6.365625461483725e-05,
+      37.12964970651762
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 167,
+    "max_raise_cm": 14.529065853195899,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 19,
+      "raised": 17,
+      "ungrasped": 364
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.06143636345943712,
+      0.01762465993603249,
+      -0.00482668531135666,
+      0.14618004270322482,
+      -0.10127423196405555,
+      0.055184485107698245,
+      21.2279873154857,
+      14.894099708287165
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 170,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3449961890768664,
+      0.09191016130241961,
+      -0.020010527071112283,
+      0.43320377669808074,
+      -0.13263964708994444,
+      0.08406791652046608,
+      6.368487574600548e-05,
+      0.4532774401793315
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 170,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.32086613584714463,
+      0.0979282622790694,
+      -0.020010527071112283,
+      0.24223238997478003,
+      -0.08957213523477804,
+      0.11944212843515267,
+      6.357031390518282e-05,
+      1.2531878765092739
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 172,
+    "max_raise_cm": 10.00481465166777,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 12,
+      "raised": 326,
+      "ungrasped": 62
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.02057779973236709,
+      0.0003944354959868196,
+      0.08208900860265733,
+      -0.03405189128364644,
+      0.054027456111092706,
+      0.07140103475858328,
+      69.49342574673909,
+      11.70290735662527
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 172,
+    "max_raise_cm": 13.137787479218844,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 19,
+      "placed": 1,
+      "raised": 64,
+      "ungrasped": 63
+    },
+    "steps": 147,
+    "success": true,
+    "terminal_geometry": [
+      0.001358071326394955,
+      0.0015465812380927868,
+      0.009742279033163048,
+      -0.07330267542854785,
+      0.006874567582271465,
+      0.05799867262507907,
+      9.927923303348322,
+      5.117889198872946
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 174,
+    "max_raise_cm": 11.66844113915232,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 24,
+      "placed": 1,
+      "raised": 45,
+      "ungrasped": 99
+    },
+    "steps": 169,
+    "success": true,
+    "terminal_geometry": [
+      0.00010572945507827947,
+      -2.472931430766434e-05,
+      -0.01553877073486476,
+      -0.005048987651446124,
+      0.059620469661122,
+      0.08105359719234428,
+      4.109712346988203,
+      1.4084017616086286
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 174,
+    "max_raise_cm": 11.429757271417785,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 13,
+      "raised": 133,
+      "ungrasped": 254
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.016485910740456522,
+      -0.0013727140646765806,
+      0.08503306535197264,
+      -0.08628247188374832,
+      0.05917036392787993,
+      0.15997641581715738,
+      63.85192172213526,
+      5.4094829116871015
+    ],
+    "terminal_stage": "raised"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "gain",
+    "index": 175,
+    "max_raise_cm": 7.459379235334451,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 102,
+      "raised": 101,
+      "ungrasped": 197
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.01265736749382651,
+      0.0020341332744560764,
+      0.039968252299861895,
+      -0.021556746868338722,
+      0.07278201041435063,
+      -0.014437476485804734,
+      7.986925190554518,
+      13.063084243098123
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "gain",
+    "index": 175,
+    "max_raise_cm": 13.572498867059457,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 31,
+      "placed": 1,
+      "raised": 33,
+      "ungrasped": 62
+    },
+    "steps": 127,
+    "success": true,
+    "terminal_geometry": [
+      3.9279831648530994e-05,
+      -0.0003514346387621242,
+      -0.0035180904011494762,
+      -0.027916216047535275,
+      0.08139625901083337,
+      0.05912321429017797,
+      4.4376121134858755,
+      17.103836742951525
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 176,
+    "max_raise_cm": 12.667630283632525,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 27,
+      "placed": 1,
+      "raised": 66,
+      "ungrasped": 84
+    },
+    "steps": 178,
+    "success": true,
+    "terminal_geometry": [
+      0.0010302774875050047,
+      0.0007580892972603448,
+      -0.022413237199331637,
+      -0.03855246636079904,
+      -0.05885314485528785,
+      0.08946109904269905,
+      2.589713938556377,
+      25.11231212503592
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 176,
+    "max_raise_cm": 0.8382882582069207,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 40,
+      "ungrasped": 360
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.19367067003000876,
+      0.020395955687905615,
+      -0.020010527071112283,
+      0.31205474124490656,
+      -0.04975712232462769,
+      0.17952663064440122,
+      6.371920413359194e-05,
+      16.99143192544009
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 178,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3333642295851765,
+      0.08263895207609348,
+      -0.020010527071112283,
+      0.43929689695386653,
+      -0.0897938421783888,
+      0.26122283358987985,
+      6.37077633930143e-05,
+      0.28773329356397587
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 178,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.33660758005638636,
+      0.0789619297702768,
+      -0.020010527071112283,
+      0.29818139467460103,
+      0.0064050437514799885,
+      0.13391160164183313,
+      6.368487574600548e-05,
+      2.987490951581724
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 179,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 3,
+      "ungrasped": 397
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.2975192102165578,
+      0.0688731115874491,
+      -0.020010527071112283,
+      0.39969534184863825,
+      -0.09905050222382256,
+      0.12616401887361706,
+      6.36448025585037e-05,
+      33.41893368947684
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 179,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3439184326797643,
+      0.08638744464783626,
+      -0.020010527071112283,
+      -0.05023721779674396,
+      0.043764863203117926,
+      0.007259712237104088,
+      6.366197987046916e-05,
+      37.01688307750015
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 181,
+    "max_raise_cm": 11.343161628284248,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 32,
+      "raised": 32,
+      "ungrasped": 336
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.08025260828335687,
+      0.04751823793196269,
+      0.013732439883117342,
+      -0.1497510317788569,
+      0.5139073705163856,
+      0.015273938494681283,
+      90.00000000000014,
+      1.6167761586370102
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "hold_lost_returned_low",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 181,
+    "max_raise_cm": 11.081991350386888,
+    "sensitivity": {
+      "2": "hold_lost_returned_low",
+      "4": "hold_lost_returned_low",
+      "6": "hold_lost_returned_low"
+    },
+    "stages": {
+      "grasped": 34,
+      "raised": 12,
+      "ungrasped": 354
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.1022156462544529,
+      -0.03806897207352473,
+      -0.019546337794279944,
+      0.14637717326843977,
+      0.12422930507498625,
+      0.020805693760897026,
+      0.8923427277402658,
+      33.68738259384983
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 187,
+    "max_raise_cm": 11.289655055828096,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 37,
+      "placed": 1,
+      "raised": 36,
+      "ungrasped": 66
+    },
+    "steps": 140,
+    "success": true,
+    "terminal_geometry": [
+      -0.001461036917749181,
+      -0.0017955237759880172,
+      0.013575821656442333,
+      -0.023552087330852456,
+      0.07907981156285629,
+      0.04391015109288987,
+      5.093712133684538,
+      8.169010479581546
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "contact_without_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 187,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "contact_without_raise",
+      "4": "contact_without_raise",
+      "6": "contact_without_raise"
+    },
+    "stages": {
+      "grasped": 32,
+      "ungrasped": 368
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3392011002565958,
+      0.12011156946009585,
+      -0.020010864249864202,
+      0.04445483709096637,
+      0.021179548290824995,
+      0.00015679152415293274,
+      0.00016556385944668884,
+      4.151184643091907
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 189,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.30029885466808365,
+      0.1267319604661774,
+      -0.020010527071112283,
+      -0.31294686403798605,
+      0.6897611697924846,
+      0.29504662112863,
+      6.354737675346909e-05,
+      18.58562756303721
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 189,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34195063731594966,
+      0.11607149884344548,
+      -0.020010527071112283,
+      0.04830969152805005,
+      0.03028250929556986,
+      0.0014062720781895521,
+      6.367342883735797e-05,
+      12.310467175427654
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 193,
+    "max_raise_cm": 11.881955282369027,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 19,
+      "placed": 1,
+      "raised": 41,
+      "ungrasped": 122
+    },
+    "steps": 183,
+    "success": true,
+    "terminal_geometry": [
+      0.003701372943577752,
+      0.0045353316033059365,
+      0.010904249320201398,
+      -0.002767622436241318,
+      0.07185874688463476,
+      0.07843362533822518,
+      2.3590917878706024,
+      3.8240075657973285
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 193,
+    "max_raise_cm": -1.0446865737021693,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34572022410556474,
+      0.007463545336407765,
+      -0.020010527071112283,
+      0.4327765309749616,
+      -0.05225825997822987,
+      0.07842190924762205,
+      6.368487574600548e-05,
+      22.91910875217249
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 194,
+    "max_raise_cm": 9.653285163984382,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 41,
+      "placed": 1,
+      "raised": 67,
+      "ungrasped": 151
+    },
+    "steps": 260,
+    "success": true,
+    "terminal_geometry": [
+      0.0002752176523304062,
+      0.000451763091633528,
+      -0.026863301070348955,
+      -0.07357201345271522,
+      0.20394303227390123,
+      0.19960666888838252,
+      0.28262299806500507,
+      33.51476539550092
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 194,
+    "max_raise_cm": 0.0435905686195337,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.3460350120031426,
+      0.014358466851297089,
+      -0.020010527071112283,
+      -0.0026751508978816174,
+      0.34696781314633646,
+      0.26227021088054125,
+      6.363907575752405e-05,
+      17.188852168734115
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "success",
+    "final_grasp": false,
+    "final_on_peg": true,
+    "group": "loss",
+    "index": 196,
+    "max_raise_cm": 10.07452589263228,
+    "sensitivity": {
+      "2": "success",
+      "4": "success",
+      "6": "success"
+    },
+    "stages": {
+      "grasped": 23,
+      "placed": 1,
+      "raised": 49,
+      "ungrasped": 154
+    },
+    "steps": 227,
+    "success": true,
+    "terminal_geometry": [
+      0.001333232193180045,
+      -0.002509786831333946,
+      -0.021808026739812636,
+      -0.01682254353673257,
+      0.06321342202399462,
+      0.10876936425129857,
+      5.509153812579046,
+      11.63486304961376
+    ],
+    "terminal_stage": "placed"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "loss",
+    "index": 196,
+    "max_raise_cm": 11.323351681749038,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 18,
+      "raised": 28,
+      "ungrasped": 354
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      0.04567558209791292,
+      -0.041298980655460844,
+      0.011681039081865241,
+      0.013615160509721336,
+      -0.09544177191333326,
+      0.16823829110099253,
+      55.485136531280425,
+      8.210728261033951
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "frozen",
+    "category": "no_sustained_grasp_or_raise",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 199,
+    "max_raise_cm": -1.1747661149616895,
+    "sensitivity": {
+      "2": "no_sustained_grasp_or_raise",
+      "4": "no_sustained_grasp_or_raise",
+      "6": "no_sustained_grasp_or_raise"
+    },
+    "stages": {
+      "ungrasped": 400
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.34053413979529845,
+      0.11463535371446226,
+      -0.020010527071112283,
+      -0.9145463697982238,
+      0.3298761844925159,
+      0.4164765525006815,
+      6.368487574600548e-05,
+      25.561414279528055
+    ],
+    "terminal_stage": "ungrasped"
+  },
+  {
+    "arm": "candidate",
+    "category": "raised_near_peg_unfinished",
+    "final_grasp": false,
+    "final_on_peg": false,
+    "group": "both_fail",
+    "index": 199,
+    "max_raise_cm": 15.523713109331682,
+    "sensitivity": {
+      "2": "raised_near_peg_unfinished",
+      "4": "raised_near_peg_unfinished",
+      "6": "raised_near_peg_unfinished"
+    },
+    "stages": {
+      "grasped": 18,
+      "raised": 250,
+      "ungrasped": 132
+    },
+    "steps": 400,
+    "success": false,
+    "terminal_geometry": [
+      -0.014039296457032335,
+      0.0007693495695185876,
+      0.08832077020707241,
+      0.007861346799177577,
+      0.2447692035175023,
+      -0.0829765591539463,
+      51.62760423049022,
+      17.164682990587615
+    ],
+    "terminal_stage": "raised"
+  }
+]

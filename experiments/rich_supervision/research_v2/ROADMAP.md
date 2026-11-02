@@ -1,3 +1,11 @@
+# Current status: final failure/coverage audit complete
+
+[Report, chart and all48discordant endpoint pairs](FRESH_FAILURE_COVERAGE_REPORT.md). All110failures and7791FIT correction starts audited. Similar gain/loss stage profiles; all stages represented; geometry support remains imperfect even for successful counterparts. No sufficiently specific new intervention selected for another fit. This is a research-priority judgment, not proof that improvement is impossible.
+
+Next: submit the bounded negative paper. Any future native-factory correction-source feasibility belongs to a separate prospective project with new TRAIN starts and independent confirmation; no job queued.
+
+---
+
 # Current status: fresh paired checkpoint confirmation complete
 
 Frozen 148/200; pooled ordinary 142/200. Paired difference -3.0pp,95%CI [-10.0,+4.0], exact McNemar p=0.470879. No improvement established by the predeclared criterion.

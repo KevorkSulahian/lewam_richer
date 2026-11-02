@@ -1,0 +1,44 @@
+\section{Post-hoc failure and correction-coverage audit}
+We subsequently inspected the fresh comparison diagnostically. The candidate
+uses ordinary data only: its 21 gains and 27 regressions cannot identify a
+corrective-supervision effect. We restored all 110 failed trajectories and
+their 48 successful discordant counterparts from saved states, without policy
+inference or simulator actions. Native success outcomes reproduced exactly;
+24 preselected endpoint render comparisons passed the existing image-error
+criteria. All 48 discordant endpoint pairs were visually reviewed, without
+claiming independent human causal annotation of complete videos.
+
+Existing descriptive stage rules classify 73 of 110 failures as not reaching
+a 4\,cm relative raise, 27 as raised near the peg but unfinished, eight as
+lost-hold/returned-low, and two as raised without reaching the peg window.
+Among discordant cases, the no-raise counts are 12/21 frozen failures versus
+16/27 candidate failures; eight in each group raised near the peg without
+finishing. Changing the raise threshold to 2 or 6\,cm changes four or one
+failure labels, respectively. These are stage observations, not causal
+diagnoses of grasping or insertion. Candidate translation-command changes
+over matched 100-action prefixes average 0.1782 versus 0.1872 for frozen,
+including lower changes in the regression group; this does not support
+excess command jitter as the simple explanation.
+
+A full census of the prior rich pilots' 7,791 eligible correction starts
+across 113 FIT traces and 68 source episodes finds 2,345 ungrasped, 1,265
+grasped, 3,210 raised and 971 placed states. Every stage appears in all 68
+episodes. These corrections did not train the ordinary-only candidate.
+We compare up to 20 evenly spaced states per failed rollout with same-stage
+correction states using nut--peg and hand--nut XYZ offsets, tilt and
+symmetry-aware yaw. A neighbor must be within 3\,cm in each positional
+coordinate and 15 degrees in each angular coordinate. Mean per-rollout
+coverage is 26.2\%; half/double tolerances give 7.1\%/54.7\%.
+This geometric proxy omits velocities, contact dynamics, visual similarity,
+teacher memory and action quality.
+
+After observing low failure coverage, a post-hoc control compares the same
+20 indices in the first 100 actions of both members of every discordant pair.
+Coverage is 54.6\% for successes versus 44.1\% for failures; half tolerances
+give 14.2\%/10.3\%, double tolerances 90.0\%/85.0\%. Imperfect support remains
+a hypothesis, not evidence that adding corrections will improve success.
+These observations do not select a sufficiently specific new intervention
+for another fit in this paper. Any later native-factory correction-source
+qualification requires new TRAIN starts and preserved failures. This
+diagnostically reused panel cannot serve as untouched confirmation for a
+newly designed method; the original locked comparison remains valid.
