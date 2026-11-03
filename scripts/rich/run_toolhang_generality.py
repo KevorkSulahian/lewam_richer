@@ -190,13 +190,20 @@ def preflight(args, contract, storage):
     model, config, directory, checkpoint_sha = load_model(storage)
     env = make_env(contract["constructor_seed_base"])
     try:
+        raw_state = np.asarray(env.env.get_state()["states"]).copy()
+        raw_image = np.ascontiguousarray(env.render())
+        env.set_state(raw_state)
         state = np.asarray(env.env.get_state()["states"]).copy()
         image = np.ascontiguousarray(env.render())
         env.set_state(state)
         if not np.array_equal(np.asarray(env.env.get_state()["states"]), state):
-            raise ValueError("Native state restoration differs")
+            raise ValueError("Canonical native state restoration differs")
         if not np.array_equal(np.ascontiguousarray(env.render()), image):
-            raise ValueError("Native RGB restoration differs")
+            raise ValueError("Canonical native RGB restoration differs")
+        canonicalization = dict(raw_state_sha256=array_sha256(raw_state), raw_rgb_sha256=array_sha256(raw_image),
+                                state_sha256=array_sha256(state), rgb_sha256=array_sha256(image),
+                                raw_to_canonical_state_max_error=float(np.max(np.abs(raw_state-state))),
+                                raw_to_canonical_rgb_mae=float(np.abs(raw_image.astype(float)-image.astype(float)).mean()))
         noise = []
         case = dict(episode_id="preflight", flow_seed=70007)
         policy = policy_for(model, config, case, noise)
@@ -205,8 +212,8 @@ def preflight(args, contract, storage):
             raise ValueError("Nonfinite preflight proposal")
     finally:
         env.close()
-    receipt = dict(status="passed", created_at=utc_now(), mode="no_update_preflight",
-                   simulator_actions=0, optimizer_updates=0, checkpoint_sha256=checkpoint_sha,
+    receipt = dict(status="passed", created_at=utc_now(), mode="canonical_no_update_preflight",
+                   canonicalization=canonicalization, simulator_actions=0, optimizer_updates=0, checkpoint_sha256=checkpoint_sha,
                    dataset_sha256=split["dataset_sha256"], split_sha256=file_sha256(storage / contract["assets"]["split"]),
                    config_sha256=file_sha256(directory / "lewam_config.json"),
                    contract_sha256=file_sha256(args.contract), source_sha256=file_sha256(__file__))
@@ -243,8 +250,14 @@ def collect(args, contract, storage):
             seed = contract["constructor_seed_base"] + index
             env = make_env(seed)
             try:
+                raw_state = np.asarray(env.env.get_state()["states"]).copy()
+                raw_rgb = np.ascontiguousarray(env.render())
+                env.set_state(raw_state)
                 state = np.asarray(env.env.get_state()["states"]).copy()
                 rgb = np.ascontiguousarray(env.render())
+                env.set_state(state)
+                if not np.array_equal(np.asarray(env.env.get_state()["states"]), state) or not np.array_equal(np.ascontiguousarray(env.render()), rgb):
+                    raise ValueError("Canonical initialization is not exactly repeatable")
                 if array_sha256(state) in old_states:
                     raise ValueError("New initialization duplicates an original demonstration")
                 xml = env.env.env.sim.model.get_xml()
@@ -317,9 +330,10 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--mode", choices=("preflight", "collect"), required=True)
     args = parser.parse_args()
-    contract = load_contract(ROOT)
-    if args.contract.resolve() != (ROOT / "experiments/rich_supervision/research_v2/TOOL_HANG_GENERALITY_CONTRACT.json").resolve():
-        raise ValueError("Only the frozen Tool Hang contract is accepted")
+    contract = load_contract(args.contract)
+    expected_output = (ROOT.parent / contract["output"]).resolve()
+    if args.output.resolve() != expected_output:
+        raise ValueError("Output differs from the frozen Tool Hang contract")
     os.environ["STABLEWM_HOME"] = str(args.storage.resolve())
     os.environ.setdefault("MUJOCO_GL", "egl")
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")

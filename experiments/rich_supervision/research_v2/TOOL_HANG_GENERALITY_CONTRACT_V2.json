@@ -1,0 +1,65 @@
+{
+  "experiment": "toolhang_generality_v2",
+  "stage": "paired_source_qualification_only",
+  "authorization": "User retries are fine if it is on the local gpu (2026-11-03)",
+  "supersedes": "TOOL_HANG_GENERALITY_CONTRACT.json preflight only; its failure is preserved",
+  "paid_cap_usd": 0,
+  "local_gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "runtime": "artifacts/research_v2/native_runtime",
+  "storage": "artifacts/research_v2/toolhang_generality_v1/storage",
+  "output": "artifacts/research_v2/toolhang_generality_v2",
+  "maximum_seconds": 21600,
+  "shutdown_grace_seconds": 600,
+  "engineering_retries": "Local preflight/infrastructure retries allowed; no scored-case or outcome-based retries",
+  "training": false,
+  "scored_policy_evaluation": false,
+  "initializations": 8,
+  "takeover_actions": [80, 120],
+  "flow_seeds": [70007, 170007],
+  "constructor_seed_base": 421103000,
+  "model_seed": 431103000,
+  "maximum_prefixes": 16,
+  "maximum_source_attempts": 32,
+  "native_action_budget": 400,
+  "execute_actions": 5,
+  "history_frames": 2,
+  "history_stride": 1,
+  "flow_steps": 8,
+  "canonicalization": "Apply one state/XML reset, freeze the resulting canonical state/RGB, then require a second reset to reproduce both exactly. Raw and canonical RGB may differ; record their hashes and error.",
+  "completed_prefixes": "Retain without source correction; plan both sources only for unfinished takeover states",
+  "source_success": {
+    "consecutive_native_success": 3,
+    "open_gripper": true,
+    "eef_object_separation": true
+  },
+  "qualification_gate": {
+    "minimum_distinct_initializations_with_joint_source_success": 4,
+    "case_replacement": false,
+    "outcome_based_selection": false
+  },
+  "data_boundary": "New native-factory cases are TRAIN-collection only. No original validation/test corrections. No reuse of previous development or confirmation panels.",
+  "assets": {
+    "dataset": "datasets/toolhang.h5",
+    "split": "q/q-prepare-20261019-v4/split.json",
+    "phase_labels": "results/rich_supervision/modal/coverage-duration-20261020-v1/coverage_duration/labels/episodes.json",
+    "checkpoint_policy": "frozen",
+    "checkpoint_sha256": "f6656e2cddeaf3879bad42fffff585238f1896347b8a46ba0d4f76627ac4c7e0"
+  },
+  "source_hashes": {
+    "scripts/rich/run_toolhang_generality.py": "b507e483b3563331dff541167e3f28bd52e43123274c3b676904fbdc5a73339e",
+    "lewam/rich_supervision/toolhang_generality.py": "e0d3cd8114083fbf27ddfde2567b8136ba98cabfd4ed6699df95ca6ec04a903e",
+    "tests/rich_supervision/test_toolhang_generality.py": "415f770d9689c6888a1a4c9afd9ecc599faa68be606ec6878969cfbbeca0b099"
+  },
+  "local_asset_hashes": {
+    "dataset_sha256": "98a2578938aae6175a1ab1d28ce308bee45ecda1d662f4109998dfe6e04fca0b",
+    "split_sha256": "7a756920335af6bbbaefcccca11196b0d906bfb0bd6f06dc2549e9c008c8298c",
+    "phase_labels_sha256": "0862956a7f549ae05649db861f45e4afef440bc1166b47f41fe132e9481b8ea4",
+    "config_sha256": "006e323ec9c763bf66a0b572f85954191ab5b66f7d59e0a1cb42d68a463119bd"
+  },
+  "stop_rules": [
+    "Failed canonical repeatability or asset identity stops collection until an engineering repair is defined",
+    "Failed source gate stops dependent fitting",
+    "No scored-case retries or outcome-based expansion",
+    "Preserve partial traces and all failures"
+  ]
+}

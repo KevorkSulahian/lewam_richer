@@ -23,9 +23,13 @@ def test_plan_covers_every_unfinished_state_with_both_sources():
         (*key, source) for key in expected for source in ("reset", "progress")}
 
 
-def test_plan_rejects_missing_prefix_inventory():
+def test_plan_skips_completed_prefixes_and_rejects_unknown_cases():
+    subset = {("train_000", 80, 70007)}
+    assert len(qualification_plan(contract(), subset)) == 2
     with pytest.raises(ValueError, match="inventory"):
-        qualification_plan(contract(), {("train_000", 80, 70007)})
+        qualification_plan(contract(), set())
+    with pytest.raises(ValueError, match="inventory"):
+        qualification_plan(contract(), {("train_999", 80, 70007)})
 
 
 def pair(episode="train_000", reset=True, progress=True):

@@ -5,13 +5,12 @@ from pathlib import Path
 import numpy as np
 
 
-RUN_ID = "toolhang_generality_v1"
+RUN_IDS = {"toolhang_generality_v1", "toolhang_generality_v2"}
 
 
-def load_contract(root: Path):
-    path = root / "experiments/rich_supervision/research_v2/TOOL_HANG_GENERALITY_CONTRACT.json"
+def load_contract(path: Path):
     contract = json.loads(path.read_text())
-    if contract["experiment"] != RUN_ID or contract["stage"] != "paired_source_qualification_only":
+    if contract["experiment"] not in RUN_IDS or contract["stage"] != "paired_source_qualification_only":
         raise ValueError("Unexpected Tool Hang qualification contract")
     return contract
 
@@ -20,8 +19,8 @@ def qualification_plan(contract, unfinished):
     expected = {(f"train_{index:03d}", takeover, seed)
                 for index in range(contract["initializations"])
                 for takeover, seed in zip(contract["takeover_actions"], contract["flow_seeds"])}
-    if set(unfinished) != expected:
-        raise ValueError("Unfinished-state inventory differs from the frozen prefix plan")
+    if not set(unfinished) or not set(unfinished) <= expected:
+        raise ValueError("Unfinished-state inventory is empty or differs from the frozen prefix plan")
     rows = []
     for episode_id, takeover, seed in sorted(unfinished):
         for source in ("reset", "progress"):
