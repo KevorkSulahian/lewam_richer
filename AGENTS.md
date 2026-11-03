@@ -1,5 +1,7 @@
 # Project collaboration preferences
 
+- Tool Hang generality qualification PREPARED (2026-11-03 user start with Tool Hang/local GPU). Read research_v2/next_steps/17_TOOL_HANG_GENERALITY.md and TOOL_HANG_GENERALITY_CONTRACT.json. New eight-case TRAIN-only native-factory paired reset/progress source qualification; local RTX4090, $0 paid, six-hour cap, no retries/training/scored evaluation. Assets fetched read-only to artifacts/research_v2/toolhang_generality_v1/storage and hash-verified. No native preflight or source action has run yet. Preserve all outcomes; failed source gate stops dependent fits. Do not reuse old opened panels.
+
 - Final submission handoff (2026-11-03): docs/submission_20261102/FINAL_HANDOFF.md.
   Final upload PDF is docs/submission_20261102/paper.pdf (6pages), NOT the13page
   extended record or original frozen manuscript. Submit current bounded negative
