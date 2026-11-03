@@ -21,19 +21,20 @@
 
 ## Rich-supervision research closeout
 
-The next research program is [Step 2 onward: making extra information useful](experiments/rich_supervision/research_v2/README.md).
-It preserves the paper below as Step 1 and adds matched experiment contracts,
-representation probes and optional model adapters. New experiments have not run;
-paid compute remains on hold pending stage-specific scope and cost caps.
+**Final prepared paper, 3 November 2026: [anonymous submission PDF](docs/submission_20261102/paper.pdf).**
+See the [final handoff](docs/submission_20261102/FINAL_HANDOFF.md) and
+[submission fields](docs/submission_20261102/SUBMISSION_FIELDS.md). The paper has
+five content pages plus one reference page and has **not been submitted**.
 
-The workspace research extension is closed for reporting as of 2026-10-27.
-The completed Square correction study did not improve over frozen (82% frozen,
-80% ordinary continuation, 75% primary corrections + preservation).
-Read the [final research handoff](experiments/rich_supervision/RESEARCH_CLOSEOUT.md)
-and [author-review manuscript](docs/rss2027/paper.pdf). The mechanism follow-up
-remains incomplete, the original Tool Hang semantic study is deferred, and paid
-compute remains on hold. These results are separate from the upstream benchmarks
-documented below.
+The tested corrective-supervision methods did not demonstrate improvement over
+frozen LeWAM. The original confirmation, later screens, fresh paired comparison
+and final failure/coverage audit are complete and documented. Further correction
+collection from new simulator starts is future work, not a submission prerequisite.
+No experiment is queued.
+
+The [13-page extended record](docs/research_update_20261101/paper.pdf) preserves
+the full history; it is not the Stage 1 upload. These workspace research results
+are separate from the upstream LeWAM benchmarks documented below.
 
 ## Using the code
 

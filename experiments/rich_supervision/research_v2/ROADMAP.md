@@ -1,3 +1,7 @@
+**Final handoff — 3 November 2026:** [Final paper and submission status](../../../docs/submission_20261102/FINAL_HANDOFF.md). Proceed with the prepared negative study; new simulator-start corrections remain future work. No submission has occurred and no experiment is queued. Historical statuses below are preserved and superseded by this handoff.
+
+---
+
 # Current status: final failure/coverage audit complete
 
 [Report, chart and all48discordant endpoint pairs](FRESH_FAILURE_COVERAGE_REPORT.md). All110failures and7791FIT correction starts audited. Similar gain/loss stage profiles; all stages represented; geometry support remains imperfect even for successful counterparts. No sufficiently specific new intervention selected for another fit. This is a research-priority judgment, not proof that improvement is impossible.

@@ -1,3 +1,7 @@
+**Final handoff — 3 November 2026:** [Final paper and submission status](../../docs/submission_20261102/FINAL_HANDOFF.md). Proceed with the prepared negative study; new simulator-start corrections remain future work. No submission has occurred and no experiment is queued. Historical statuses below are preserved and superseded by this handoff.
+
+---
+
 # Better corrective controllers did not produce a better learned policy
 
 **Research closeout, 2026-10-27. Evidence through 2026-10-26.**

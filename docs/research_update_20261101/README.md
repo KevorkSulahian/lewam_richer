@@ -1,4 +1,8 @@
-# Extended research record — current through 2 November 2026
+# Extended research record — current through 3 November 2026
+
+**Research campaign closed for submission.** Use the [final six-page paper](../submission_20261102/paper.pdf) and [handoff](../submission_20261102/FINAL_HANDOFF.md). No new simulator-start corrections are required for this submission; that direction remains future work. Neither PDF has been submitted.
+
+The final fresh comparison scored frozen 148/200 versus ordinary 142/200. The subsequent failure/coverage audit found no sufficiently specific new intervention for another fit in this paper. All completed results and limitations are retained here.
 
 [Extended working paper (13pages)](paper.pdf) · [Submission candidate (6pages)](../submission_20261102/paper.pdf) · [Evidence ledger](RESEARCH_LEDGER.md) · [Consolidated findings](FINDINGS.md).
 

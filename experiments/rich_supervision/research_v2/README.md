@@ -1,3 +1,7 @@
+**Final handoff — 3 November 2026:** [Final paper and submission status](../../../docs/submission_20261102/FINAL_HANDOFF.md). Proceed with the prepared negative study; new simulator-start corrections remain future work. No submission has occurred and no experiment is queued. Historical statuses below are preserved and superseded by this handoff.
+
+---
+
 # Step 2 onward: making extra information useful in LeWAM
 
 Latest: [fixed-TRAIN component gradients](COMPONENT_GRADIENT_REPORT.md) are complete;

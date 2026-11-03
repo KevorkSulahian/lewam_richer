@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Final submission handoff (2026-11-03): docs/submission_20261102/FINAL_HANDOFF.md.
+  Final upload PDF is docs/submission_20261102/paper.pdf (6pages), NOT the13page
+  extended record or original frozen manuscript. Submit current bounded negative
+  study without new simulator-start corrections; those remain future work.
+  Paper prepared and reviewed, NOT submitted. No experiment queued.
+
+
 - Final saved-failure/coverage audit COMPLETE (2026-11-03). Read
   research_v2/FRESH_FAILURE_COVERAGE_REPORT.md under experiments/rich_supervision.
   All110failed+48successful-counterpart trajectories restored; all7791FIT
