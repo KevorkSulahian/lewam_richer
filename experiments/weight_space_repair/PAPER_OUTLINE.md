@@ -1,0 +1,82 @@
+# Preliminary Paper 2 outline
+
+**Working title:** Mechanistic Failure Localization and Sparse Weight-Space
+Repair in Visual Robot Policies
+
+This is a proposed structure, not a report of completed experiments or a claim
+that LLM-guided editing works for LeWAM.
+
+## Proposed argument
+
+The paper should test whether interventions on a pretrained visual policy can
+move a specified failure behavior while preserving previously successful
+behavior, and whether causal diagnostics make such edits more reliable than
+unstructured or conventional adaptation. A mechanism is not established by a
+weight pattern, an LLM explanation, or an offline prediction change alone.
+
+The completed Paper 1 result is motivation only: under its tested protocols,
+corrective continuation did not demonstrate improvement over frozen LeWAM.
+Gradient-scale and failure-coverage reports are exploratory leads, not causes.
+
+## Section outline
+
+1. **Introduction.** Define failure localization, targeted weight repair, and
+   behavioral preservation. State the three separate evidence levels:
+   association, prediction-level intervention, and closed-loop task effect.
+2. **Related work.** Review robotic policy interpretability and causal
+   interventions, activation patching/steering, model editing, sparse parameter
+   interventions, policy adaptation and preservation, and LLM-guided weight
+   editing. Compare access assumptions, intervention units, feedback budgets,
+   evaluation splits, and regression measures. Cite only primary sources after
+   a focused literature audit; the weight-space-programming blog and released
+   logs are motivating artifacts, not peer-reviewed robotics evidence.
+3. **LeWAM and edit interface.** Describe direct `predict_actions`, action-flow
+   integration, action/state streams, normalization, eligible parameters, and
+   the executable-free edit schema. Explain the `state_out` negative control
+   specifically for direct policy execution.
+4. **Failure corpus and protocol.** Define TRAIN-only mechanism discovery,
+   development edit selection, independent confirmation, fresh native starts,
+   shared action noise, source/checkpoint hashes, and blinded confirmation
+   handling. Exclude the previously exposed 200-start panel from confirmation.
+5. **Mechanistic localization.** Report failure-stage and activation
+   associations separately from matched-input interventions and causal effects.
+   Include component ablations, activation interventions, and negative controls.
+6. **Repair methods.** Compare frozen policy, random sparse edits, deterministic
+   action-bias calibration, matched-budget gradient adaptation, LLM-proposed
+   edits without diagnostics, and diagnostic-informed LLM edits. Lock edit,
+   inference, and selection budgets before comparing outcomes.
+7. **Results.** First show prediction-level specificity; then paired closed-loop
+   success, repairs among baseline failures, regressions among baseline
+   successes, clustered uncertainty, edit sparsity/magnitude, latency, and cost.
+   Preserve unsuccessful proposals and all losing controls.
+8. **Discussion and limitations.** Separate mechanism evidence from edit
+   effectiveness, quantify development selection, disclose one-checkpoint and
+   simulator limits, and compare the actual LeWAM evidence to language-model
+   weight-edit demonstrations without assuming transfer.
+9. **Conclusion.** Make a positive repair claim only if the independent
+   confirmation and replication gates pass; otherwise report the bounded
+   negative or inconclusive result.
+
+## Minimum evidence for a main claim
+
+- Independent confirmation starts frozen before proposal selection and never
+  passed to the LLM/editor.
+- A causal localization effect on matched inputs, with fixed flow noise and
+  appropriate random and architecture-specific negative controls.
+- Closed-loop paired success improvement over both frozen LeWAM and a matched
+  adaptation control, with uncertainty clustered by initialization and all
+  regressions retained.
+- At least one independent replication across training seeds; report
+  unsuccessful edits, selection attempts, changed-parameter fraction, edit
+  magnitude, total evaluation/LLM budget, and wall time.
+- A venue-compliant, double-blind account of the relationship to Paper 1 and
+  its shared checkpoints, data, and infrastructure. Confirm the conference's
+  concurrent-submission rules before submitting either paper.
+
+## Current state
+
+Only strict checkpoint inspection, bounded sparse edit application, a
+deterministic bias-calibration proposal, and fixed-noise synthetic-input
+preflight are implemented and exercised. No failure mechanism has been
+localized, no development repair has been selected, no LLM backend is wired,
+and no Paper 2 task result exists. Paper 1 remains prepared but unsubmitted.

@@ -3,7 +3,8 @@
 This is Paper 2's isolated implementation area. It does not alter Paper 1's
 manuscript, frozen results, experiment contracts, or checkpoints. The current
 implementation is an engineering foundation, not evidence that any LeWAM
-mechanism has been localized or any policy repaired.
+mechanism has been localized or any policy repaired. A non-empirical structure
+and minimum-claim gate are in [`PAPER_OUTLINE.md`](PAPER_OUTLINE.md).
 
 ## What exists
 
