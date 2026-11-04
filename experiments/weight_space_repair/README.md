@@ -24,6 +24,12 @@ and minimum-claim gate are in [`PAPER_OUTLINE.md`](PAPER_OUTLINE.md).
 - `weight_space_repair/preflight.py` runs a deterministic synthetic-input
   preflight: independent strict reloads, exact shared-noise prediction parity,
   a state-output negative control, and one bounded copied-checkpoint edit.
+- `weight_space_repair/activation_interventions.py` captures per-flow-call
+  action-stream module outputs and independently zeroes each selected module
+  under the same encoded history and initial flow noise.
+- `weight_space_repair/saved_trajectory_diagnostic.py` runs that instrumentation
+  on a deterministic, outcome-stratified sample of already exposed Square
+  confirmation videos. It does not step the simulator or change the checkpoint.
 
 The default editable set is limited to `action_out` and action-stream projections
 and MLPs (`blocks.<i>.qkv_action`, `out_action`, `mlp_action`). `state_out` is a
@@ -104,10 +110,33 @@ bounded edit validator, copied-checkpoint writer, shared-noise action comparison
 utility, deterministic bias-calibration proposal, and a synthetic-input
 preflight validated on the preserved local checkpoint.
 
-Not completed: task-data calibration/evaluation, activation/attention
-instrumentation, closed-loop causal tests, LLM backend, development experiment,
-or fresh confirmation. The earlier 200-start panel is already exposed and
-cannot serve as untouched confirmation. Before a local development run, pin the
-exact checkpoint/config/data hashes, choose genuinely development-only cases,
-freeze arm budgets and metrics, verify native reset/render reproducibility, and
-obtain explicit authorization for any substantial simulator or LLM spend.
+Not completed: task-data-selected repair evaluation, attention diagnostics,
+closed-loop causal tests, LLM backend, a prospective development experiment, or
+fresh confirmation. The exploratory saved-video intervention is implemented as
+a separate command below; its H.264 image inputs are lossy and do not support
+closed-loop claims. The earlier 200-start panel is already exposed and cannot
+serve as untouched confirmation.
+
+Run the saved-trajectory exploratory diagnostic from the workspace root with
+the preserved native runtime:
+
+```bash
+MUJOCO_GL=egl PYTHONPATH=lewam:lewam/experiments/weight_space_repair \
+  artifacts/research_v2/native_runtime/bin/python \
+  -m weight_space_repair.saved_trajectory_diagnostic \
+  --checkpoint artifacts/research_v2/preflight_inputs/lewam_best.pt \
+  --config artifacts/research_v2/preflight_inputs/lewam_config.json \
+  --panel artifacts/research_v2/fresh_checkpoint_confirmation_v1 \
+  --output artifacts/research_v2/weight_space_repair_activation_v1
+```
+
+The script requires the saved panel's completion and trace/video hashes, takes
+the first three case indices in each already-known frozen/candidate outcome
+group, and analyzes frames 0, 20, and 50. It captures the four-block action
+QKV, attention-output, and MLP outputs, then zeros each branch independently
+while holding the encoded frame history and action-flow noise fixed. These
+outcome-conditioned development diagnostics are explicitly exploratory; do not
+use them to claim success or choose a final method based on apparent effects.
+The completed run and its limitations are documented in
+[`ACTIVATION_DIAGNOSTIC.md`](ACTIVATION_DIAGNOSTIC.md); result files remain
+outside Git.
