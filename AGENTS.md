@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Fresh user “do it” (2026-11-08) authorizes the bounded diagnosis pilot in
+  experiments/weight_space_repair/DIAGNOSIS_PILOT_20261108_CONTRACT.json:
+  one tool-free gpt-6-astra/high attempt per blinded original/new FIT-rich model,
+  followed by fixed-input random controls for at most two nominated modules/model.
+  Local/subscription CLI only, $0 paid API/Modal, no retries, weight edits, training
+  or simulator actions. Abstention is valid. Earlier no-live-call notes are
+  historical; completed training/replay/zero-ablation runs must not be repeated.
+
 - New FIT-rich replay and LLM preparation COMPLETE (2026-11-08). Read
   experiments/weight_space_repair/NEW_RICH_RESULTS.md and receipt. New checkpoint
   SHA8c489405:11/16 vs original10/16;2gains/1loss,9shared successes/4shared failures.

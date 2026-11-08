@@ -1,0 +1,28 @@
+{
+  "attempts_per_network": 1,
+  "automatic_retries": 0,
+  "bootstrap_replicates": 4000,
+  "controls_scope": "own 48 snapshots per network; no hypothesis means no targeted intervention",
+  "counterbalancing": "order 1 only; order 2 is not executed",
+  "effort": "high",
+  "evidence_sha256": "0906af416fcaf101b5be64bb6714f8e1e4af9f4f52ff06d3295dc68e2561b968",
+  "hypothesis_limit_per_network": 2,
+  "labels": {
+    "X": "original",
+    "Y": "new FIT-rich s7 pass5"
+  },
+  "model": "gpt-6-astra",
+  "optimizer_updates": 0,
+  "paid_api_modal_cap_usd": 0,
+  "prompts": {
+    "X": "79e8f21a3f8a06d130871315beb284ae20c1f0d2866a94759df6f10e2b07731d",
+    "Y": "b80cee54a42beebe016403fbccba2efcc8371104a28e273e8182eff43a7e161c"
+  },
+  "random_draws": 3,
+  "random_seed": 20261108,
+  "simulator_actions": 0,
+  "source_root": "../artifacts/research_v2/weight_space_repair_llm_ready_20261108_v2",
+  "status": "prepared",
+  "timeout_seconds_per_attempt": 600,
+  "weight_edits": 0
+}
