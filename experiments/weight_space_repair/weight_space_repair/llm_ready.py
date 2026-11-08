@@ -51,6 +51,7 @@ def counterbalanced_prompts(evidence, budget):
         for label, identity in mapping.items():
             model = evidence["models"][identity]
             common = json.dumps(dict(network_label=label, partition="discovery",
+                task=evidence.get("task", "Square nut assembly: grasp and lift the nut, align it with the peg, lower, release and retreat. Native success requires placement and hand retreat."),
                 architecture=evidence["architecture"], limitations=evidence["limitations"],
                 execution=evidence.get("execution", {}),
                 self_trajectory_slot=model["self_trajectory_slot"],
@@ -84,12 +85,16 @@ def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config
     atomic_json(output / "intent.json", dict(partition="discovery", paired_counts=pairs,
         budget=vars(budget), sampling="first/middle/last actual replans in each of both policies' trajectories",
         llm_calls=0, policy_updates=0, simulator_actions=0))
-    evidence = dict(partition="discovery", architecture={k: cfg.get(k) for k in
+    evidence = dict(partition="discovery",
+        task="Square nut assembly: grasp and lift the nut, align its hole with the square peg, lower, release and retreat. Native success requires placement and hand retreat. Deployment observes agent-view RGB only.",
+        architecture={k: cfg.get(k) for k in
         ("history_len", "history_stride", "z_dim", "depth", "n_heads", "num_actions_pred", "n_flow_steps",
-         "encoder_backbone", "action_head", "state_head", "goal_type")},
+         "encoder_backbone", "encoder_size", "d_model", "proj_hidden", "action_raw_dim", "num_states_pred",
+         "action_head", "state_head", "goal_type")},
         execution=dict(action_mean=cfg["action_mean"], action_std=cfg["action_std"], crop="RGB 11:213, ImageNet normalized",
             chunk_units="z-scored action commands; unnormalize using mean/std, clip to [-1,1], execute first2",
             dimensions="OSC xyz translation, xyz rotation, gripper; commands are not physical displacement",
+            control_timing="20Hz actions; two executed actions per replan; history stride one action; frameskip5 future target spacing",
             direct_path="state_out is not fed back into direct predict_actions; encoder and action stream determine commands"),
         limitations=["Small, exposed discovery panel; not confirmation or repair evidence",
             "Matched snapshots use identical RGB/noise but each model's own encoder",

@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- New FIT-rich replay and LLM preparation COMPLETE (2026-11-08). Read
+  experiments/weight_space_repair/NEW_RICH_RESULTS.md and receipt. New checkpoint
+  SHA8c489405:11/16 vs original10/16;2gains/1loss,9shared successes/4shared failures.
+  Discovery only,pairedCI[-12.5,+25]pp,p=1,oneFTseed; no improvement/repair claim.
+  Rich3528actions/375.20s,original16recordings reused without reruns. LLMpackv2
+  has96matched snapshots/model,2304zero effects,192exact state-output controls,
+  eight counterbalanced plain/diagnostic prompts. No live LLM call. Packs under
+  artifacts/research_v2/weight_space_repair_llm_ready_20261108_v2; budgets unfrozen.
+  Viewers original4195/rich4196/paired4197 passed desktop/mobile/dark/playback.
+  No ML process queued/active; never repeat completed training/replay/diagnostics.
+  Historical D checkpoint still unavailable; Paper1 unchanged.
+
 - New FIT-rich training COMPLETE (2026-11-08): see experiments/weight_space_repair/
   RETRAIN_RESULTS.md. New checkpoint SHA8c489405,1665updates,5 exact complete
   passes:53200ordinary/31325joint-corrective presentations. BN buffers/native

@@ -19,8 +19,8 @@ raw traces survive locally, but held-out development/audit episodes were not use
 
 The independent audit recomputed row coverage from the update ledger, compared
 native and optimizer checkpoints, verified finite values and source BN buffers,
-and checked the archived implementation against its pre-run hashes. Source
-weights and action normalization were preserved. Encoder affine/backbone and
+and checked the archived implementation against its pre-run hashes. The original source checkpoint
+and action normalization were preserved. Encoder affine/backbone and
 transformer weights changed under full native adaptation; running BN statistics
 remain exact. Teacher gradients were absent and preservation was zero at source.
 

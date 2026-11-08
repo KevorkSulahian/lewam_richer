@@ -1,0 +1,32 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261108,
+  "candidate_rate": 0.6875,
+  "candidate_successes": 11,
+  "counts": {
+    "both_failure": 4,
+    "both_success": 9,
+    "original_only_success": 1,
+    "rich_only_success": 2
+  },
+  "difference": 0.0625,
+  "exact_mcnemar_p": 1.0,
+  "frozen_rate": 0.625,
+  "frozen_successes": 10,
+  "gains": 2,
+  "inference_scope": "descriptive paired checkpoint comparison, not confirmation",
+  "initializations": 16,
+  "llm_calls": 0,
+  "losses": 1,
+  "original_checkpoint": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+  "original_rollouts_reused": 16,
+  "paid_usd": 0,
+  "paired_interval95": [
+    -0.125,
+    0.25
+  ],
+  "partition": "discovery",
+  "rich_checkpoint": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+  "rich_label": "New FIT-rich LeWAM s7 pass5",
+  "rich_training_seed_replications": 1
+}

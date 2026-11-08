@@ -1,6 +1,10 @@
 # Paper 2 next steps (handoff for a new session)
 
-Updated 2026-11-08. Read ENGINEERING_STATUS.md and PIPELINE.md first. Native GPU,
+Updated 2026-11-08. Read NEW_RICH_RESULTS.md first: new FIT-rich training and
+16-start paired replay are complete (original10/16, newrich11/16, not confirmation).
+Eight counterbalanced LLM prompt packs are prepared, with no live LLM call.
+The historical rich checkpoint remains unavailable; the new checkpoint has its
+own identity. Then read ENGINEERING_STATUS.md and PIPELINE.md. Native GPU,
 EGL and Square prefix replay now pass. The A/B/C/D native evaluator ran only short
 engineering prefixes with synthetic targets. No closed-loop repair is established.
 Historical results remain exploratory, prediction-level, exposed-data/proxy-target work.
