@@ -38,6 +38,8 @@ are separate from the upstream LeWAM benchmarks documented below.
 
 ## Using the code
 
+For step-by-step instructions to [run LeWAM and push changes to GitHub](docs/MODEL_AND_GITHUB_GUIDE.md), see the saved workflow guide.
+
 **Installation:**
 ```bash
 bash install.sh lewam cu128

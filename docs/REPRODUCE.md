@@ -1,5 +1,7 @@
 # Reproducing the results
 
+For an end-to-end walkthrough of environment setup, running a checkpoint, optional training, and publishing code changes, see [MODEL_AND_GITHUB_GUIDE.md](MODEL_AND_GITHUB_GUIDE.md).
+
 Evaluation needs a checkpoint under `$STABLEWM_HOME/checkpoints/<run_name>/`: download one of ours, or train
 your own. Datasets are set up as in [DATA.md](DATA.md).
 
