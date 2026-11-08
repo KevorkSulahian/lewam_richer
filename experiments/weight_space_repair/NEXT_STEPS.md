@@ -1,5 +1,11 @@
 # Paper 2 next steps
 
+Four WSP setups are now **prepared, research execution disabled** (2026-11-09).
+Read [run plan](WSP_RUN_PLAN.md), [prompt alignment](WSP_PROMPT_ALIGNMENT.md) and
+[setup status](WSP_SETUP_STATUS.json).62 scoped tests pass. No new model call,
+native prediction, rollout or training. Do not start under the preparation scope;
+freeze actual budgets/patch limits/partitions and native qualification first.
+
 Latest source preference (2026-11-09): Weight-Space Programming itself and direct
 follow-ups. Start with [retained WSP methods](WSP_METHOD_NOTES.md), especially
 OpenWSP and the original Experiment8 prompt. General editing papers are background.

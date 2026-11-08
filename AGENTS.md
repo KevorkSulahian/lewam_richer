@@ -1,5 +1,19 @@
 # Project collaboration preferences
 
+- Four WSP setups PREPARED ONLY (2026-11-09 user: plan all, make setups
+  available before any runs). Read experiments/weight_space_repair/WSP_RUN_PLAN.md,
+  WSP_PROMPT_ALIGNMENT.md and WSP_SETUP_STATUS.json. Full tensor sandbox/store,
+  direct-edit session/launcher, direction/dose/random grid, observational attention
+  + head interventions, blind copy/injection/localization helpers implemented.
+  MainX/Y and six blind audit prompts, inventories/catalogs/keys/diffs are under
+  artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v3.62 scoped tests
+  pass including real OS-isolated SYNTHETIC kernel and mocked three-turn session.
+  No new LLM/LeWAM prediction/rollout/training/real checkpoint edit or paid job.
+  Launchers reject prepared contracts. Native adapter qualification, actual budgets,
+  patch limits, minimum validation and final partitions/locks remain to freeze.
+  Candidate identity binds validation: an earlier patch cannot qualify a later one.
+  This instruction authorizes preparation, not research execution; no job queued.
+
 - User narrowed literature to Weight-Space Programming and direct follow-ups
   (2026-11-09); retain useful techniques, avoid substituting generic editing papers.
   Read experiments/weight_space_repair/WSP_METHOD_NOTES.md first. OpenWSP is a
