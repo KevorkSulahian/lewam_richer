@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- New Paper 2 training AUTHORIZED (2026-11-08 user: recheck Modal, then train).
+  Name/ID readbacks again failed. RETRAIN_20261108_CONTRACT.json under
+  experiments/weight_space_repair locks one NEW FIT-rich checkpoint from original
+  source, seed7,5 complete passes over10640ordinary/7791corrective FIT rows,
+  policy-preservation5, full native weights with source BN buffers fixed,
+  batch32,1665updates, local3600s/$0paid. Explicitly differs from historicalD.
+  Original131 joint correction traces survive but this run preserves the72FIT
+  episode boundary and113FIT correction traces. Read RETRAIN_RUN.md before
+  continuing; never overwrite old artifacts or claim the deleted checkpoint was
+  recovered. No live LLM call is authorized. This fresh user authorization
+  supersedes the earlier no-retraining note for this separately named new run.
+
 - Paper 2 rich replay PREPARED, ASSET UNAVAILABLE (2026-11-08). User authorized
   rich-only same16 discovery replay and LLM preparation. Read
   experiments/weight_space_repair/RICH_RUN_STATUS.md and RICH_RUN_READINESS.json.
