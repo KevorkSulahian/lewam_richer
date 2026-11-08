@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Paper 2 discovery COMPLETE (2026-11-08): 16 new locked Square starts, frozen
+  policy 10 successes/6 failures, 4,091 actions in477.66s, local/$0paid/no retries.
+  Read experiments/weight_space_repair/DISCOVERY_RESULTS.md and receipt. Native
+  outcomes and sampled saved-noise predictions reproduced; source model and27
+  hash-pinned implementation files verified unchanged. Raw exact RGB/noise/states
+  and all16 videos stay under artifacts/research_v2/weight_space_repair_discovery_20261108_v1.
+  Viewer localhost:4195 checked desktop/mobile/dark, playback/seeking/all cases.
+  Discovery only, no repair/mechanism/confirmation claim. Do not rerun collection,
+  extend to40/40, invoke LLM or fit under this completed scope. Next exact-input
+  causal controls require their own locked diagnostic scope. Paper1 unchanged.
+
 - Paper 2 engineering milestone (2026-11-08): CUDA/EGL and native Square prefix
   replay verified locally; exact copied-checkpoint state/RGB/action/noise parity.
   B/C/D generation, A-F checkpoint evaluator, paired failure-evidence prompts and

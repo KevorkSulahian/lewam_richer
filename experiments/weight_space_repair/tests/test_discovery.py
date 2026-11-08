@@ -5,6 +5,7 @@ import pytest
 import torch
 
 from weight_space_repair.discovery import validate_contract, verify_trace
+from weight_space_repair.discovery_viewer import wilson, load_verified
 
 
 def test_discovery_scope_and_hash_gates(tmp_path):
@@ -43,3 +44,15 @@ def test_saved_native_noise_replays_and_bad_lengths_stop():
         verify_trace(model, bad, dict(steps=2))
     with pytest.raises(ValueError, match="unaligned"):
         verify_trace(model, trace, dict(steps=3))
+
+
+def test_discovery_interval_and_incomplete_reporting(tmp_path):
+    import json
+    lo, hi = wilson(8, 16)
+    assert lo == pytest.approx(.2799956, abs=1e-6)
+    assert hi == pytest.approx(.7200044, abs=1e-6)
+    with pytest.raises(ValueError):
+        wilson(0, 0)
+    (tmp_path / "completion.json").write_text(json.dumps(dict(status="incomplete", partition="discovery")))
+    with pytest.raises(ValueError, match="completed discovery"):
+        load_verified(tmp_path)

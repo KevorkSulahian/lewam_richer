@@ -72,7 +72,11 @@ Historical results remain exploratory, prediction-level, exposed-data/proxy-targ
   initialization-clustered comparisons and confirmation lock requirements.
 - Add established editing baselines "when feasible" (spec section 6).
 
-### 4. Fresh TRAIN failure corpus (needs rollouts)
+### 4. Initial fresh discovery collection COMPLETE; mechanism analysis pending
+- DISCOVERY_RESULTS.md: 16 locked new starts, 10 successes/6 failures, 4,091
+  actions, exact evidence and native checks; no retries or automatic extension.
+  Preserve this discovery partition; do not rerun it or treat it as confirmation.
+  The 40/40 quota below remains an unfrozen proposal, not a failed collection gate.
 - New seeds disjoint from 301102000-301102199 and Paper 1 seeds; save exact RGB and
   per-step flow noise; native reset and renderer consistency checks.
 - Gate (our choice, unfrozen): at least 40 failures and 40 successes.
