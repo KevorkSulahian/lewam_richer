@@ -40,6 +40,13 @@ Historical results remain exploratory, prediction-level, exposed-data/proxy-targ
 
 ## Steps
 
+### New direction: compare original and rich fine-tuned policies
+- See ORIGINAL_VS_RICH.md. The user wants to test whether LLM-guided diagnosis
+  identifies different mechanisms after rich fine-tuning. Keep original and rich
+  identities explicit, use matched discovery evidence and counterbalanced prompts,
+  and validate hypotheses causally. Proposed rich checkpoint: primary D_s7_w5,
+  pass5; verify its bytes before use. No new experiment launched by this note.
+
 ### 1. Local runtime verified; full research qualification remains
 - CUDA and EGL work on this host as of 2026-11-08. Native Square reset and
   copied-checkpoint replay passed exactly on two four-action prefixes (8 actions).

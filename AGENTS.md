@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Paper 2 direction (2026-11-08): user wants original-versus-rich fine-tuned
+  mechanistic/LLM comparison. See experiments/weight_space_repair/ORIGINAL_VS_RICH.md.
+  Keep training origin and checkpoint identity explicit; both are frozen during
+  diagnosis. Proposed first rich checkpoint is primary D_s7_w5/pass5, expected
+  SHA2fa4eefc; verify bytes before use. Reuse original16 discovery recordings,
+  separately encode shared RGB with each model, counterbalance model labels,
+  and causally test LLM hypotheses. Design only; no new rollout or LLM call.
+
 - Paper 2 discovery COMPLETE (2026-11-08): 16 new locked Square starts, frozen
   policy 10 successes/6 failures, 4,091 actions in477.66s, local/$0paid/no retries.
   Read experiments/weight_space_repair/DISCOVERY_RESULTS.md and receipt. Native
