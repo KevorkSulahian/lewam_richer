@@ -1,5 +1,15 @@
 # New rich continuation — 2026-11-08
 
+**V2 is the current contract.** V1 stopped in the data audit before output
+creation or optimizer updates: the 113 cached progress successes include 37
+progress-only cases. V2 retains the joint-success criterion, selecting 76 joint
+FIT corrections across 57 episodes (6,265 starts), with the same 10,640 ordinary
+starts and 1,665 updates. Historical native qualification receipts and raw trace
+hashes verify membership. No failed model update or evaluation was repeated.
+Use `RETRAIN_20261108_V2_CONTRACT.json` and output suffix `_v2`. The original V1
+contract and zero-update failure receipt remain preserved. Counts below describe
+the initial V1 proposal and are superseded by this correction.
+
 The user explicitly authorized checking Modal again and starting training if the
 old checkpoint was unavailable. Both Volume-name and historical-ID readbacks again
 returned NotFoundError. Their receipt is outside Git at
@@ -44,7 +54,7 @@ From `lewam/`, only when no output for this run exists:
 MUJOCO_GL=egl PYTHONPATH=.:experiments/weight_space_repair \
   ../artifacts/research_v2/native_runtime/bin/python -u \
   -m weight_space_repair.retrain --execute-local \
-  --contract experiments/weight_space_repair/RETRAIN_20261108_CONTRACT.json
+  --contract experiments/weight_space_repair/RETRAIN_20261108_V2_CONTRACT.json
 ```
 
 Output: `artifacts/research_v2/weight_space_repair_retrain_20261108_v1/` outside

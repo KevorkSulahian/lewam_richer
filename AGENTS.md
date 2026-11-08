@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Training preflight correction (2026-11-08): V1 stopped before any optimizer
+  update because113cached progress successes include37progress-only cases.
+  RETRAIN_20261108_V2_CONTRACT.json preserves the joint-success criterion and
+  selects76joint FIT corrections/6265starts,57episodes, alongside10640ordinary
+  FIT starts. New output weight_space_repair_retrain_20261108_v2. V1 receipt
+  retained; no source/score gate relaxed, no model update repeated.
+
 - New Paper 2 training AUTHORIZED (2026-11-08 user: recheck Modal, then train).
   Name/ID readbacks again failed. RETRAIN_20261108_CONTRACT.json under
   experiments/weight_space_repair locks one NEW FIT-rich checkpoint from original

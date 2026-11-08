@@ -13,7 +13,7 @@ import torch
 
 from lewam.models.lewam import build_model
 from lewam.models.module import SIGReg
-from lewam.rich_supervision.history_pilot import epoch_schedule
+from lewam.rich_supervision.history_pilot import epoch_schedule, population
 from lewam.rich_supervision.history_pilot_cache import CachedPilotData
 from lewam.rich_supervision.history_pilot_runner import atomic_checkpoint
 from lewam.rich_supervision.provenance import atomic_json
@@ -43,6 +43,8 @@ def audit(c):
     if manifest["status"] != "complete_fit_cache" or manifest["config"] != cfg:
         raise ValueError("cache/config mismatch")
     counts = dict(ordinary=0, corrective=0)
+    checks = json.loads(Path(c["trace_checks"]).read_text())
+    source_checks = {(r["takeover_id"], r["arm"]): r for r in checks}
     for row in manifest["inventory"]:
         if row["episode_id"] not in fit:
             raise ValueError("held-out episode in training inventory")
@@ -51,11 +53,17 @@ def audit(c):
             if sha256_file(root / case / name) != expected:
                 raise ValueError(f"FIT shard corrupted: {case}/{name}")
         if row["source"] == "corrective":
-            if not row["joint_success"] or row["first_start"] != int(case.split("_t")[1].split("_")[0]):
-                raise ValueError("unqualified correction or learner-prefix target")
+            if row["first_start"] != int(case.split("_t")[1].split("_")[0]):
+                raise ValueError("learner-prefix target")
             raw = Path(c["raw_corrections"]) / (case + ".npz")
             if sha256_file(raw) != row["trace_sha256"]:
                 raise ValueError("corrective source trace identity mismatch")
+            if not row["joint_success"]:
+                continue  # Explicitly excluded by the new joint-success-only contract.
+            if any(not source_checks[(case, arm)]["strict_completion"] for arm in ("reset", "progress")):
+                raise ValueError("joint-success metadata disagrees with native qualification receipt")
+            if source_checks[(case, "progress")]["trace_sha256"] != row["trace_sha256"]:
+                raise ValueError("joint-success progress receipt hash mismatch")
         counts[row["source"]] += row["starts"]
     if counts != c["rows"]:
         raise ValueError("FIT population differs from fixed contract")
@@ -126,6 +134,10 @@ def train(contract_path):
         dest = output / "source" / Path(path).relative_to(Path(c["repository"]))
         dest.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(path, dest)
     data = CachedPilotData(c["cache"], cfg)
+    data.inventory = [r for r in data.inventory if r["source"] == "ordinary" or r["joint_success"]]
+    data.rows = {s: population(data.inventory, s) for s in ("ordinary", "corrective")}
+    if {s: len(rows) for s, rows in data.rows.items()} != c["rows"]:
+        raise ValueError("filtered training population differs from contract")
     model, teacher, source = make_models(cfg, c["checkpoint"])
     bn_hash = state_hash(bn_state(model.native)); sigreg = SIGReg().cuda()
     started = time.monotonic(); cursor = 0; history = []; ledger = []
