@@ -75,8 +75,12 @@ Gradient-scale and failure-coverage reports are exploratory leads, not causes.
 
 ## Current state
 
-Only strict checkpoint inspection, bounded sparse edit application, a
-deterministic bias-calibration proposal, and fixed-noise synthetic-input
-preflight are implemented and exercised. No failure mechanism has been
-localized, no development repair has been selected, no LLM backend is wired,
-and no Paper 2 task result exists. Paper 1 remains prepared but unsubmitted.
+Implemented and exercised: strict checkpoint inspection, bounded sparse edit
+application, deterministic bias calibration, fixed-noise preflight, action-stream
+activation ablations with random-replacement controls, and prediction-level
+sparse-edit arms. On exposed Square data these found no failure-specific component
+and no edit with prediction-level specificity (`OFFLINE_SPECIFICITY.md`). No
+repair has been selected, no LLM backend is wired, and no closed-loop Paper 2 result
+exists. The next stage is an unfrozen draft (`PROTOCOL_DRAFT.md`) blocked on rollout
+hardware, spend authorization and design sign-off. Paper 1 remains prepared but
+unsubmitted.

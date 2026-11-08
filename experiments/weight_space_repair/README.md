@@ -65,10 +65,10 @@ values, and a rationale. Use `--allow-negative-control` only for the explicit
 and writes `<output>.manifest.json` beside the copied state dict.
 
 The defaults are intentionally conservative and should be frozen per prospective
-experiment, not loosened in response to a failed proposal. LLM prompting,
-provider integration, activation capture, native rollout harnessing, and final
-confirmation locks remain unimplemented; no LLM calls, model fits, simulator
-actions, or new evaluations are part of this milestone.
+experiment, not loosened in response to a failed proposal. Native rollout
+harnessing and final confirmation locks remain unimplemented. Earlier exploratory
+LLM calls are documented in `LLM_PILOT.md`; the updated harness has not yet been
+tested end-to-end with a live model.
 
 ## Research framing and provenance
 
@@ -111,8 +111,8 @@ utility, deterministic bias-calibration proposal, and a synthetic-input
 preflight validated on the preserved local checkpoint.
 
 Not completed: task-data-selected repair evaluation, attention diagnostics,
-closed-loop causal tests, LLM backend, a prospective development experiment, or
-fresh confirmation. The exploratory saved-video intervention is implemented as
+closed-loop causal tests, an end-to-end test of the updated LLM harness, a prospective
+development experiment, or fresh confirmation. The exploratory saved-video intervention is implemented as
 a separate command below; its H.264 image inputs are lossy and do not support
 closed-loop claims. The earlier 200-start panel is already exposed and cannot
 serve as untouched confirmation.
@@ -140,3 +140,12 @@ use them to claim success or choose a final method based on apparent effects.
 The completed run and its limitations are documented in
 [`ACTIVATION_DIAGNOSTIC.md`](ACTIVATION_DIAGNOSTIC.md); result files remain
 outside Git.
+
+Additional exploratory results (descriptive, exposed data, no closed-loop claim):
+[`OFFLINE_SPECIFICITY.md`](OFFLINE_SPECIFICITY.md) (ablation random-controls and
+sparse-edit arms; run with `python -m weight_space_repair.offline_specificity`)
+and the unfrozen next-stage plan in [`PROTOCOL_DRAFT.md`](PROTOCOL_DRAFT.md).
+
+`weight_space_repair/llm_harness.py` and `harness/` provide the tool-less LLM
+proposer (prompt builder with plain/diagnostic arms, JSON-only validated parsing,
+append-only attempt log). Offline pilot results are in [`LLM_PILOT.md`](LLM_PILOT.md) (`python -m weight_space_repair.llm_pilot`).

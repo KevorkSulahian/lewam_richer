@@ -35,6 +35,8 @@ class EditProposal:
     intended_effect: str
     predicted_tradeoffs: str
     edits: tuple[WeightEdit, ...]
+    diagnostic_justification: str | None = None
+    max_modification_budget: tuple[tuple[str, float], ...] | None = None
 
 
 @dataclass(frozen=True)
@@ -71,14 +73,30 @@ def _text(value: Any, where: str) -> str:
     return value
 
 
-def parse_proposal(data: Any, *, allow_negative_control: bool = False) -> EditProposal:
-    """Parse a JSON-like object without permitting code or implicit operations."""
-    data = _object(
-        data,
-        {"schema_version", "proposal_id", "hypothesis", "intended_effect", "predicted_tradeoffs", "edits"},
-        set(),
-        "proposal",
-    )
+_BUDGET_FIELDS = ("max_changed_parameters", "max_abs_delta", "max_l2_delta")
+
+
+def _declared_budget(value: Any) -> tuple[tuple[str, float], ...]:
+    value = _object(value, set(_BUDGET_FIELDS), set(), "max_modification_budget")
+    for name in _BUDGET_FIELDS:
+        number = value[name]
+        if isinstance(number, bool) or not isinstance(number, (int, float)) or not math.isfinite(number) or number <= 0:
+            raise ValueError(f"max_modification_budget.{name} must be a finite positive number")
+    return tuple((name, float(value[name])) for name in _BUDGET_FIELDS)
+
+
+def parse_proposal(
+    data: Any, *, allow_negative_control: bool = False, require_declared_fields: bool = False
+) -> EditProposal:
+    """Parse a JSON-like object without permitting code or implicit operations.
+
+    The diagnostic justification and declared modification budget are optional for deterministic proposals and
+    required (``require_declared_fields``) for LLM proposals.
+    """
+    required = {"schema_version", "proposal_id", "hypothesis", "intended_effect", "predicted_tradeoffs", "edits"}
+    declared = {"diagnostic_justification", "max_modification_budget"}
+    data = _object(data, required | (declared if require_declared_fields else set()),
+                   set() if require_declared_fields else declared, "proposal")
     if data["schema_version"] != 1:
         raise ValueError("unsupported proposal schema_version")
     if not isinstance(data["edits"], list) or not data["edits"]:
@@ -133,6 +151,13 @@ def parse_proposal(data: Any, *, allow_negative_control: bool = False) -> EditPr
         intended_effect=_text(data["intended_effect"], "intended_effect"),
         predicted_tradeoffs=_text(data["predicted_tradeoffs"], "predicted_tradeoffs"),
         edits=tuple(edits),
+        diagnostic_justification=(
+            _text(data["diagnostic_justification"], "diagnostic_justification")
+            if "diagnostic_justification" in data else None
+        ),
+        max_modification_budget=(
+            _declared_budget(data["max_modification_budget"]) if "max_modification_budget" in data else None
+        ),
     )
 
 

@@ -145,6 +145,10 @@ def apply_proposal(
     if requested_count > budget.max_changed_parameters or requested_count / total_parameters > budget.max_fraction:
         raise ValueError("proposal exceeds changed-parameter budget")
 
+    if proposal.max_modification_budget is not None:
+        declared = dict(proposal.max_modification_budget)
+        if requested_count > declared["max_changed_parameters"]:
+            raise ValueError("proposal exceeds its own declared changed-parameter budget")
     edited = {name: tensor.clone() for name, tensor in state.items()}
     coordinate_rows: dict[str, list[dict[str, Any]]] = defaultdict(list)
     deltas = []
@@ -173,6 +177,10 @@ def apply_proposal(
                 {"index": list(coordinate), "before": current, "after": actual_value, "delta": actual_delta}
             )
     delta_l2 = math.sqrt(sum(delta * delta for delta in deltas))
+    if proposal.max_modification_budget is not None:
+        declared = dict(proposal.max_modification_budget)
+        if any(abs(d) > declared["max_abs_delta"] for d in deltas) or delta_l2 > declared["max_l2_delta"]:
+            raise ValueError("proposal exceeds its own declared magnitude budget")
     if _exceeds_budget(delta_l2, budget.max_l2_delta):
         raise ValueError("proposal exceeds total L2 edit budget")
 
@@ -184,6 +192,10 @@ def apply_proposal(
         "hypothesis": proposal.hypothesis,
         "intended_effect": proposal.intended_effect,
         "predicted_tradeoffs": proposal.predicted_tradeoffs,
+        "diagnostic_justification": proposal.diagnostic_justification,
+        "declared_max_modification_budget": (
+            dict(proposal.max_modification_budget) if proposal.max_modification_budget else None
+        ),
         "source_checkpoint": str(checkpoint_path.resolve()),
         "source_checkpoint_sha256": sha256_file(checkpoint_path),
         "config": str(config_path.resolve()),
