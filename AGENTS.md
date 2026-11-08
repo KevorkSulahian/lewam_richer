@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- Paper 2 rich replay PREPARED, ASSET UNAVAILABLE (2026-11-08). User authorized
+  rich-only same16 discovery replay and LLM preparation. Read
+  experiments/weight_space_repair/RICH_RUN_STATUS.md and RICH_RUN_READINESS.json.
+  Exact primary D_s7_w5/pass5 SHA2fa4eefc was absent from all67 local pt files;
+  current Modal profile rsb-research/main exposes no Volumes and both historical
+  name/ID lookups failed. Repo and older conversations establish path/identity
+  only. Rich runner and matched own-encoder/counterbalanced LLM-preparation tools
+  implemented;42 tests pass. No rich inference, new simulator action, model fit,
+  live LLM call or paid job occurred. Never substitute another checkpoint or
+  retrain to recreate the missing artifact. Restore verified bytes to continue
+  the committed RICH_DISCOVERY_20261108_CONTRACT.json. Paper1/results unchanged.
+
 - Paper 2 direction (2026-11-08): user wants original-versus-rich fine-tuned
   mechanistic/LLM comparison. See experiments/weight_space_repair/ORIGINAL_VS_RICH.md.
   Keep training origin and checkpoint identity explicit; both are frozen during

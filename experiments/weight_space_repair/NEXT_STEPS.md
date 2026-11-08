@@ -40,6 +40,13 @@ Historical results remain exploratory, prediction-level, exposed-data/proxy-targ
 
 ## Steps
 
+### Original versus rich replay: prepared, checkpoint access unresolved
+- User authorized rich replay and LLM preparation. RICH_RUN_STATUS.md and
+  RICH_RUN_READINESS.json record the exact asset gap and executable commands.
+  The selected primary D checkpoint is not locally present and its historical
+  Modal Volume is not visible to current credentials. No rich run occurred.
+  Rich runner and balanced LLM bundle tooling are implemented and tested.
+
 ### New direction: compare original and rich fine-tuned policies
 - See ORIGINAL_VS_RICH.md. The user wants to test whether LLM-guided diagnosis
   identifies different mechanisms after rich fine-tuning. Keep original and rich
