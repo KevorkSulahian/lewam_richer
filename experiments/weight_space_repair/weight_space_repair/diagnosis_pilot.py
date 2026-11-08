@@ -132,6 +132,39 @@ def invoke(output, home):
         print(json.dumps({k:v for k,v in result.items() if k not in {"diagnosis", "audit"}}), flush=True)
 
 
+def retain_exploratory_replies(output):
+    """Separate post-hoc recovery, never rewrite the original strict-failure receipts.
+
+    Codex 0.167 emits this fail-closed startup error before turn.started even
+    with code_mode=false. Its exact presence is not a successful strict run.
+    Retaining schema-valid text for exploratory controls consumes no new call.
+    """
+    warning = ("Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; "
+               "enable `features.code_mode_host` and install `codex-code-mode-host`.")
+    intent = json.loads((output/"intent.json").read_text())
+    source = json.loads((Path(intent["source_root"])/"evidence.json").read_text())
+    recovery = output/"exploratory_replies.json"
+    if recovery.exists():
+        raise ValueError("exploratory recovery already recorded")
+    results = []
+    for label, identity in (("X", "original"), ("Y", "rich")):
+        raw = json.loads((output/f"{label}_raw.json").read_text())
+        parsed = parse_codex_events(raw["stdout"])
+        events = [json.loads(line) for line in raw["stdout"].splitlines() if line.strip()]
+        error_positions = [i for i,e in enumerate(events) if e.get("item", {}).get("type") == "error"]
+        start_positions = [i for i,e in enumerate(events) if e.get("type") == "turn.started"]
+        if (raw["returncode"] or not parsed["tool_free"] or parsed["item_errors"] != [warning]
+                or len(start_positions) != 1 or not error_positions
+                or max(error_positions) >= start_positions[0]
+                or any(parsed["event_types"].get(k) for k in ("turn.failed", "error"))):
+            raise ValueError("not the exact fail-closed pre-turn startup condition")
+        results.append(dict(label=label, valid=True, strict_run_valid=False,
+            diagnosis=validate_reply(extract_json(parsed["text"]), label, source["models"][identity]["observations"])))
+    atomic_json(recovery, dict(status="post_hoc_exploratory_only", strict_results_unchanged=True,
+        reason=warning, no_retry=True, results=results,
+        receipt_hashes={label:sha256_file(output/f"{label}_result.json") for label in ("X", "Y")}))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("prepare", "invoke"))

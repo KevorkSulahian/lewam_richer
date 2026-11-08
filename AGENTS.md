@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Diagnosis pilot COMPLETE (2026-11-08). Read
+  experiments/weight_space_repair/DIAGNOSIS_PILOT_RESULTS.md. Two blinded
+  gpt-6-astra/high subscription attempts returned no justified edit and nominated
+  original block0 out_action / new FIT-rich block1 out_action. Strict calls0/2
+  valid due to pre-turn disabled-Code-Mode error, despite no tool use/completed
+  replies. Original failures retained; separately schema/citation-checked replies
+  received exploratory controls:96 exact baselines,288 random predictions,
+  both contrast intervals include0. No mechanism/repair,weight update,rollout,
+  paid job or retry. Scope consumed; never repeat these calls/controls as pending.
+
 - Fresh user “do it” (2026-11-08) authorizes the bounded diagnosis pilot in
   experiments/weight_space_repair/DIAGNOSIS_PILOT_20261108_CONTRACT.json:
   one tool-free gpt-6-astra/high attempt per blinded original/new FIT-rich model,

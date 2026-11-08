@@ -1,10 +1,19 @@
 # Draft confirmation protocol (user-approved as proposed 2026-11-04; not yet frozen)
 
-Status: DRAFT for sign-off. Nothing here has been executed. Freezing requires an
+Status: DRAFT for sign-off. The confirmation study has not been executed. Freezing requires an
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
 
-## Runtime/implementation update — 2026-11-08
+## Latest bounded pilot — 2026-11-08
+
+See [DIAGNOSIS_PILOT_RESULTS.md](DIAGNOSIS_PILOT_RESULTS.md). Original/new FIT-rich
+training/replay/evidence preparation and two adapted diagnosis attempts are complete.
+Both replies declined edits; strict harness0/2 valid due to pre-turn disabled-Code-Mode
+errors. Exploratory recovery/control results remain separate: both case-bootstrap
+intervals include zero, no repair demonstrated. These completed bounded runs do not
+execute or freeze this confirmation protocol. No retry or further model job is queued.
+
+## Earlier runtime/implementation update — 2026-11-08
 
 Basic CUDA/EGL and native Square reset/prefix parity are now verified. A shared
 A-F native evaluator, B/C/D checkpoint generator, paired evidence bundle and

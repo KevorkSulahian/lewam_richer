@@ -1,0 +1,294 @@
+{
+  "config_startup_error": "Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`.",
+  "contrasts": [
+    {
+      "cases": [
+        {
+          "case_index": 0,
+          "random": 0.4661141445743686,
+          "success": false,
+          "zero": 0.440097385347926
+        },
+        {
+          "case_index": 1,
+          "random": 0.19315594529885882,
+          "success": true,
+          "zero": 0.15653101295485572
+        },
+        {
+          "case_index": 2,
+          "random": 0.37305388452262406,
+          "success": false,
+          "zero": 0.3541155820884984
+        },
+        {
+          "case_index": 3,
+          "random": 0.22272066502465285,
+          "success": false,
+          "zero": 0.19866302919786583
+        },
+        {
+          "case_index": 4,
+          "random": 0.2897454778915682,
+          "success": true,
+          "zero": 0.2644110175901307
+        },
+        {
+          "case_index": 5,
+          "random": 0.19145938156475295,
+          "success": true,
+          "zero": 0.16486058528634812
+        },
+        {
+          "case_index": 6,
+          "random": 0.192692332440793,
+          "success": true,
+          "zero": 0.16605252997464967
+        },
+        {
+          "case_index": 7,
+          "random": 0.2573456339849774,
+          "success": true,
+          "zero": 0.24184774350564875
+        },
+        {
+          "case_index": 8,
+          "random": 0.22317254168299586,
+          "success": true,
+          "zero": 0.2035892802957586
+        },
+        {
+          "case_index": 9,
+          "random": 0.16304153288387455,
+          "success": true,
+          "zero": 0.1376135761182665
+        },
+        {
+          "case_index": 10,
+          "random": 0.2171568001115518,
+          "success": true,
+          "zero": 0.18742868374571772
+        },
+        {
+          "case_index": 11,
+          "random": 0.30543746395240395,
+          "success": false,
+          "zero": 0.277811898962899
+        },
+        {
+          "case_index": 12,
+          "random": 0.2137498567839238,
+          "success": true,
+          "zero": 0.18745123403395525
+        },
+        {
+          "case_index": 13,
+          "random": 0.33993821417140263,
+          "success": false,
+          "zero": 0.3607787314119845
+        },
+        {
+          "case_index": 14,
+          "random": 0.22028707088332067,
+          "success": true,
+          "zero": 0.2027959274024627
+        },
+        {
+          "case_index": 15,
+          "random": 0.25055609750598984,
+          "success": false,
+          "zero": 0.22764981549573873
+        }
+      ],
+      "ci95_case_bootstrap": [
+        -0.002271382367047359,
+        0.024219035735220655
+      ],
+      "claim": "Removing this module's output may produce failure-enriched prediction sensitivity beyond that caused by norm-matched random replacement. Zero effects are elevated at several middle/last snapshots of X's failed trajectories relative to successful examples, but the pattern is not universal.",
+      "component": "blocks.0.out_action",
+      "descriptive_direction_check": "unresolved",
+      "difference_of_contrasts": 0.008471827054127419,
+      "failure_cases": 6,
+      "identity": "original",
+      "label": "X",
+      "limitation": "Same exposed discovery cases; selection on seen zero effects; CI is descriptive, not confirmatory. Random replacement is an off-manifold sensitivity control, not a corrective intervention.",
+      "llm_prediction": "positive",
+      "random_failure_minus_success": 0.11012275427257867,
+      "success_cases": 10,
+      "zero_failure_minus_success": 0.11859458132670606
+    },
+    {
+      "cases": [
+        {
+          "case_index": 0,
+          "random": 0.3254112856817746,
+          "success": true,
+          "zero": 0.2822337710544262
+        },
+        {
+          "case_index": 1,
+          "random": 0.24792753776850493,
+          "success": true,
+          "zero": 0.1961473949569359
+        },
+        {
+          "case_index": 2,
+          "random": 0.3984246806700152,
+          "success": false,
+          "zero": 0.3502859486408525
+        },
+        {
+          "case_index": 3,
+          "random": 0.39634957063682613,
+          "success": false,
+          "zero": 0.3321563920375955
+        },
+        {
+          "case_index": 4,
+          "random": 0.30427894920741716,
+          "success": true,
+          "zero": 0.27203086691899514
+        },
+        {
+          "case_index": 5,
+          "random": 0.28688242034733963,
+          "success": true,
+          "zero": 0.2493753181804812
+        },
+        {
+          "case_index": 6,
+          "random": 0.3523864075381458,
+          "success": true,
+          "zero": 0.23354045940238952
+        },
+        {
+          "case_index": 7,
+          "random": 0.3013982831486142,
+          "success": true,
+          "zero": 0.24792482149243825
+        },
+        {
+          "case_index": 8,
+          "random": 0.37676681255439437,
+          "success": true,
+          "zero": 0.33237913124328733
+        },
+        {
+          "case_index": 9,
+          "random": 0.3527205748518336,
+          "success": true,
+          "zero": 0.33582288229931834
+        },
+        {
+          "case_index": 10,
+          "random": 0.2374312346356651,
+          "success": true,
+          "zero": 0.1917948674057682
+        },
+        {
+          "case_index": 11,
+          "random": 0.4672083519260939,
+          "success": false,
+          "zero": 0.4869633566315663
+        },
+        {
+          "case_index": 12,
+          "random": 0.3763815390279209,
+          "success": false,
+          "zero": 0.3177411354393326
+        },
+        {
+          "case_index": 13,
+          "random": 0.3506135310355622,
+          "success": true,
+          "zero": 0.3225388948698698
+        },
+        {
+          "case_index": 14,
+          "random": 0.5116627399157272,
+          "success": true,
+          "zero": 0.5246384910868684
+        },
+        {
+          "case_index": 15,
+          "random": 0.3699879828383627,
+          "success": false,
+          "zero": 0.3043300303765663
+        }
+      ],
+      "ci95_case_bootstrap": [
+        -0.03128426121176357,
+        0.03495054661788071
+      ],
+      "claim": "Removing this module's output may produce failure-associated prediction sensitivity beyond generic output disruption. This is a candidate sensitivity mechanism, not an established cause of failure.",
+      "component": "blocks.1.out_action",
+      "descriptive_direction_check": "no directional claim",
+      "difference_of_contrasts": -0.001642972597006527,
+      "failure_cases": 5,
+      "identity": "rich",
+      "label": "Y",
+      "limitation": "Same exposed discovery cases; selection on seen zero effects; CI is descriptive, not confirmatory. Random replacement is an off-manifold sensitivity control, not a corrective intervention.",
+      "llm_prediction": "uncertain",
+      "random_failure_minus_success": 0.07008135441211844,
+      "success_cases": 11,
+      "zero_failure_minus_success": 0.0684383818151118
+    }
+  ],
+  "controls": {
+    "causal_repair_demonstrated": false,
+    "exact_saved_predictions": 96,
+    "optimizer_updates": 0,
+    "random_forward_predictions": 288,
+    "seconds": 121.37609438100117,
+    "simulator_actions": 0,
+    "status": "complete",
+    "weight_edits": 0,
+    "zero_effects_reused": 96
+  },
+  "edit_justified": {
+    "X": false,
+    "Y": false
+  },
+  "effort": "high",
+  "inputs": {
+    "X_prompt.txt": "79e8f21a3f8a06d130871315beb284ae20c1f0d2866a94759df6f10e2b07731d",
+    "X_raw.json": "9d7230748153d323e6aa2cf2025715617b9eb4e6142c05b18444515a9454ea5b",
+    "X_reply.txt": "37eb6002798497d304f8c147ad630d185064f665deb1cad4a2a60380cc35ee43",
+    "X_result.json": "ad9db5fb1ef6ef1effd536caeaecba315a67d0d0ec9f80b4ff3869f40ecd8eed",
+    "X_started.json": "94b1ac09dfbc838ff811f842dec50cf7641367baae4f2f584c35daba061250c9",
+    "Y_prompt.txt": "b80cee54a42beebe016403fbccba2efcc8371104a28e273e8182eff43a7e161c",
+    "Y_raw.json": "a2f64e794814661a601fc7aad5f99b5a54d53d71594fd8c06981d4ba8f9a5b7f",
+    "Y_reply.txt": "155d44496ce32ffc2ad2f2a2a644a7c291e44bca0e8c0bc5f1b80d24778c9cd4",
+    "Y_result.json": "7b5a376110c491a794ace733df78adff5742129e71c6e5b0a11eb62259c2fc2d",
+    "Y_started.json": "9cfbd4124f056c662fe2eba36e968f6d806b4b02a9343ddfb654ce1b1b2df6cb",
+    "control_observations.json": "49b9b4662f15221160fbde6f39f93a3aba6e6d509bf4207e7ce3478bd3c14aa2",
+    "controls_X_blocks.0.out_action.json": "e06d7315c6b694e2fcec999d7abe3df6d1687034702acf9f2c89dfcaba7c2e6f",
+    "controls_Y_blocks.1.out_action.json": "56bcb9c9a6c1a0277e2e482e3a6585fd6d894ca31068e232434127eeb8ab63b3",
+    "controls_completion.json": "f49f8f4861e54289859da0322b3d0b91e6b4652a35dfe631d3eac6e950aceaa6",
+    "controls_started.json": "ae69a4ef83c19bec1fe5b7632540dbc52c1efba13486c50fc9d2108b8b33bf95",
+    "exploratory_replies.json": "c653426523892d3a947dfa94b686fa5799983717084395648aa05bba66acff7c",
+    "intent.json": "f6f6ce3053fc251bc4b17a0d4492446062e977f8b7e83c02db8f1e344605db17"
+  },
+  "live_attempts": 2,
+  "model": "gpt-6-astra",
+  "source_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_diagnosis_20261108_v1",
+  "status": "complete_exploratory_strict_calls_invalid",
+  "strict_valid_calls": 0,
+  "usage": {
+    "X": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 2432,
+      "input_tokens": 189449,
+      "output_tokens": 608,
+      "reasoning_output_tokens": 135
+    },
+    "Y": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 2432,
+      "input_tokens": 189455,
+      "output_tokens": 542,
+      "reasoning_output_tokens": 134
+    }
+  },
+  "validation": "96 exact saved predictions; independent case-weighted contrast recomputation; 3 draws/observation"
+}
