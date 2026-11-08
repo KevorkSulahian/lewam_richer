@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- User requested reference-matched actual repair, then steered: check larger-model
+  literature FIRST (2026-11-08). Review: experiments/weight_space_repair/
+  LARGE_MODEL_METHOD_REVIEW.md. ReferenceExp8 uses full tensor kernel + counted
+  inference,max effort,no gradients/training; independent WeightLoop restricts
+  editing to128 readout weights. No new model call/rollout/update. Repair request
+  remains open; do not call diagnosis-only/top-entry summaries an exact replication.
+  Original has15,891,308 stored entries including buffers; no full serialization
+  tokenizer preflight was measured. Large-model/subnetwork protocol choice not frozen.
+
 - Reference audit CORRECTION (2026-11-08): published Experiment4 explicitly
   accepts the identical disabled-Code-Mode startup notice. Our0/2 strict-valid
   count is an extra local gate, not failed LLM calls/reference violations. Both

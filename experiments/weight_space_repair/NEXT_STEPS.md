@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Latest research-first steer: read [larger-model method review](LARGE_MODEL_METHOD_REVIEW.md).
+The user wants actual reference-matched repair; full tensor access is unresolved
+for a one-shot text prompt. Recommended referenceExp8 adaptation is not yet chosen,
+implemented or executed. No new LLM call during the review.
+
 Reference-audit correction: the disabled-Code-Mode notice is expected and accepted
 by the reference. Both calls completed tool-free; local strict0/2 is our extra
 gate, not a model-call failure. See diagnosis_results/reference_audit.json.
