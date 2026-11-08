@@ -64,6 +64,7 @@ def build(run, output):
 
     run, output = map(Path, (run, output))
     done, rows = load_verified(run)
+    model_label = done.get("model_label", "Original LeWAM")
     output.mkdir(parents=True, exist_ok=False)
     (output / "videos").mkdir(); (output / "posters").mkdir()
     colors = ["#9aa5b1", "#2878b5", "#d58a28", "#21875b"]
@@ -122,7 +123,7 @@ def build(run, output):
                    loc="upper center", bbox_to_anchor=(.5, -.12), ncol=2, frameon=False)
     for ax in axes:
         ax.spines[["top", "right"]].set_visible(False)
-    fig.suptitle("Frozen LeWAM · new Square discovery starts", x=.02, ha="left", fontsize=17, fontweight="bold")
+    fig.suptitle(f"{model_label} · Square discovery starts", x=.02, ha="left", fontsize=17, fontweight="bold")
     fig.text(.02, .015, "Descriptive discovery only. Native stage labels are not causal mechanisms; no weights were edited.", fontsize=10)
     fig.tight_layout(rect=[0, .06, 1, .94])
     fig.savefig(output / "overview.png", dpi=160)
@@ -137,7 +138,7 @@ def build(run, output):
     atomic_json(output / "summary.json", summary)
     table = "\n".join(f"| {r['index']:02d} | {'Success' if r['success'] else 'Failure'} | {LABELS[r['category']]} | {r['steps']} |"
                       for r in rows)
-    markdown = f"""# Frozen LeWAM discovery — 2026-11-08
+    markdown = f"""# {model_label} discovery — 2026-11-08
 
 **{wins}/{n} successes; {n-wins} failures** on fixed new Square discovery starts.
 Observed completion {100*wins/n:.1f}% (95% Wilson interval {100*interval[0]:.1f}–{100*interval[1]:.1f}%).
@@ -182,7 +183,7 @@ norm-matched random controls; no mechanistic conclusion follows from these count
 <div class="note">Native stage labels describe what happened; they do not identify its cause. Videos are display derivatives of lossless RGB. Source weights stayed fixed. No LLM calls, fitting or paid compute occurred.</div>
 <p><a href="REPORT.md">Research notes</a> · <a href="summary.json">Counts and source hashes</a> · <a href="all_cases.png">Every case in four frames</a> · <a href="overview.svg">Export figure</a></p>
 <script>const rows=ROWS;function selectCase(i){const row=rows.find(r=>r.index===i),id=String(i).padStart(3,'0'),p=document.getElementById('player');p.src='videos/'+id+'.mp4';p.poster='posters/'+id+'.jpg';document.getElementById('selected').textContent='Case '+id+' · '+(row.success?'Success':'Failure');document.getElementById('caption').textContent=row.category.replaceAll('_',' ')+' · '+row.steps+' executed actions';document.querySelectorAll('.case').forEach(b=>b.classList.toggle('active',Number(b.dataset.index)===i));}function filterCases(f){document.querySelectorAll('.case').forEach(b=>b.hidden=f!=='all'&&b.dataset.success!==f)}selectCase(rows[0].index);</script></main></html>"""
-    page = page.replace("COUNTS", f"<b>{wins}/{n} successes</b> · {n-wins} failures · {done['simulator_actions']:,} actions")
+    page = page.replace("COUNTS", f"<b>{html.escape(model_label)}: {wins}/{n} successes</b> · {n-wins} failures · {done['simulator_actions']:,} actions")
     page = page.replace("ENTRIES", entries).replace("ROWS", json.dumps([dict(index=r["index"],success=r["success"],category=r["category"],steps=r["steps"]) for r in rows]))
     (output / "index.html").write_text(page)
     atomic_json(output / "completion.json", dict(status="complete", run_completion_sha256=summary["run_completion_sha256"],

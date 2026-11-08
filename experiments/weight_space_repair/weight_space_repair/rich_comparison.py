@@ -20,6 +20,7 @@ from .checkpoints import load_state_dict, sha256_file
 from .discovery import verify_trace
 from .discovery_viewer import load_verified
 from .native import configure, digest, rollout
+from .lineage import validate_rich_lineage
 
 RICH_SHA = "2fa4eefcc8cc668808ee0e0b9f3c2c5b170bd0e48a0442a7da8429a0c3f57f2e"
 ORIGINAL_SHA = "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae"
@@ -28,8 +29,7 @@ ORIGINAL_SHA = "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae
 def validate(c):
     if c["partition"] != "discovery" or c["paid_cap_usd"] != 0 or c["retries"] != 0:
         raise ValueError("only no-retry, local discovery is authorized")
-    if c["hashes"][c["checkpoint"]] != RICH_SHA or c["original_checkpoint_sha256"] != ORIGINAL_SHA:
-        raise ValueError("wrong rich or original checkpoint identity")
+    validate_rich_lineage(c)
     if c["maximum_seconds"] > 1200 or c["maximum_case_seconds"] > 90:
         raise ValueError("rich replay exceeds the 20-minute/90-second scope")
     if min(c["maximum_seconds"], c["maximum_case_seconds"]) <= 0:
@@ -61,6 +61,8 @@ def paired_counts(original, rich):
 
 def run(contract_path):
     c = json.loads(Path(contract_path).read_text()); validate(c)
+    model_label = validate_rich_lineage(c)
+    checkpoint_sha = c["hashes"][c["checkpoint"]]
     original = Path(c["original_run"])
     original_done, original_rows = load_verified(original)
     cases = json.loads((original / "initializations.json").read_text())["records"]
@@ -74,7 +76,7 @@ def run(contract_path):
     model.load_state_dict(state_dict, strict=True)
     output = Path(c["output"]); output.mkdir(parents=True, exist_ok=False)
     atomic_json(output / "intent.json", dict(contract=c, contract_sha256=sha256_file(contract_path),
-        model_label="Rich LeWAM D_s7_w5 pass5", original_rollouts_reused=16,
+        model_label=model_label, original_rollouts_reused=16,
         original_rollouts_executed=0, policy_updates=0, llm_calls=0, paid_usd=0))
     for source in c["source_files"]:
         dest = output / "source" / Path(source).relative_to(Path(c["repository"]))
@@ -119,7 +121,7 @@ def run(contract_path):
             if bool(features["flags"][:, 3].any()) != outcome["success"]:
                 raise ValueError("rich outcome does not reproduce from native states")
             np.savez_compressed(directory / "stages.npz", **features)
-            row = dict(index=i, partition="discovery", model_label="Rich D_s7_w5 pass5", **outcome,
+            row = dict(index=i, partition="discovery", model_label=model_label, **outcome,
                 category=classify(features["flags"], features["height"], features["near"]),
                 max_raise_cm=float(features["height"].max()*100), stages_sha256=sha256_file(directory / "stages.npz"),
                 prediction_replay_exact=True, terminal_success_reproduced=True, paired_noise_prefix_exact=True)
@@ -132,8 +134,8 @@ def run(contract_path):
                 raise ValueError("rich model state mutated")
         counts = paired_counts(original_rows, rows)
         atomic_json(output / "paired_counts.json", counts)
-        result=dict(status="complete", partition="discovery", model_label="Rich LeWAM D_s7_w5 pass5",
-            checkpoint_sha256=RICH_SHA, episodes=16, successes=sum(r["success"] for r in rows),
+        result=dict(status="complete", partition="discovery", model_label=model_label,
+            checkpoint_sha256=checkpoint_sha, episodes=16, successes=sum(r["success"] for r in rows),
             simulator_actions=sum(r["steps"] for r in rows), seconds=time.monotonic()-started,
             source_immutable=True, original_rollouts_executed=0, original_rollouts_reused=16,
             paired_counts=counts, policy_updates=0, llm_calls=0, paid_usd=0,

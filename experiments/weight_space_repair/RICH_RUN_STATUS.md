@@ -1,5 +1,10 @@
 # Rich LeWAM replay and LLM preparation — 2026-11-08
 
+Update: a separately authorized **new FIT-rich checkpoint has been trained and
+verified**; see [RETRAIN_RESULTS.md](RETRAIN_RESULTS.md). Use its explicit
+NEW_RICH_DISCOVERY_20261108_CONTRACT.json for replay. The historical-checkpoint
+availability record below remains unchanged; its weights were not recovered.
+
 **Prepared; execution stopped before inference because the selected checkpoint
 is unavailable. No rich run or live LLM call has occurred.**
 

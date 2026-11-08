@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- New FIT-rich training COMPLETE (2026-11-08): see experiments/weight_space_repair/
+  RETRAIN_RESULTS.md. New checkpoint SHA8c489405,1665updates,5 exact complete
+  passes:53200ordinary/31325joint-corrective presentations. BN buffers/native
+  reload/source snapshot/row ledger independently verified;588.06s local/$0paid.
+  This is NEW FIT-rich s7/pass5, not historical D. NEW_RICH_DISCOVERY_20261108_CONTRACT.json
+  pins rich-only same16 replay; original rollouts reused. All live LLM calls
+  remain outside scope. Never relaunch this completed fit.
+
 - Training preflight correction (2026-11-08): V1 stopped before any optimizer
   update because113cached progress successes include37progress-only cases.
   RETRAIN_20261108_V2_CONTRACT.json preserves the joint-success criterion and

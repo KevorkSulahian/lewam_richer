@@ -24,6 +24,7 @@ from .native import configure
 from .offline_specificity import _eligible
 from .proposals import EditBudget
 from .rich_comparison import paired_counts, RICH_SHA, ORIGINAL_SHA
+from .lineage import validate_rich_lineage
 
 
 def encode_history(model, rgb, step, cfg):
@@ -63,8 +64,11 @@ def counterbalanced_prompts(evidence, budget):
 def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config, output, budget):
     original_run, rich_run, output = map(Path, (original_run, rich_run, output))
     # All availability/provenance gates precede creating a deliverable directory.
-    if sha256_file(original_checkpoint) != ORIGINAL_SHA or sha256_file(rich_checkpoint) != RICH_SHA:
-        raise ValueError("LLM preparation requires the selected original and rich checkpoints")
+    rich_contract = json.loads((rich_run / "intent.json").read_text())["contract"]
+    validate_rich_lineage(rich_contract)
+    rich_sha = rich_contract["hashes"][rich_contract["checkpoint"]]
+    if sha256_file(original_checkpoint) != ORIGINAL_SHA or sha256_file(rich_checkpoint) != rich_sha:
+        raise ValueError("LLM preparation requires the explicitly selected original and rich checkpoints")
     _, original_rows = load_verified(original_run); _, rich_rows = load_verified(rich_run)
     pairs = paired_counts(original_rows, rich_rows)
     for run in (original_run, rich_run):
@@ -91,6 +95,8 @@ def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config
             "Matched snapshots use identical RGB/noise but each model's own encoder",
             "Snapshots from each policy's visited states are supplied symmetrically as trajectory slots 0 and 1",
             "Zero ablation changes predictions; it does not establish beneficial control or failure specificity",
+            "Native state/geometry is diagnostic context only, not deployment input; encoder and downstream changes are not isolated here",
+            "Activation RMS and module-zero effects are supplied; attention maps are not",
             "No norm-matched random control or corrective activation intervention has been run in this preparation",
             "Proposed diagnoses require independent causal tests; compact weights omit most entries"], models={})
     for slot, (identity, model) in enumerate(models.items()):
@@ -106,7 +112,7 @@ def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config
         for slot, (run, records) in enumerate(((original_run, original_rows), (rich_run, rich_rows))):
             for row in records:
                 directory = run / "episodes" / f"{row['index']:03d}"
-                with np.load(directory / "trace.npz") as trace:
+                with np.load(directory / "trace.npz") as trace, np.load(directory / "stages.npz") as stages:
                     for i in np.unique(np.linspace(0, len(trace["replan_step"])-1, 3, dtype=int)):
                         step = int(trace["replan_step"][i])
                         for identity, model in models.items():
@@ -117,7 +123,11 @@ def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config
                             result = compare_component_ablations(model, action_component_paths(model), z, pad, noise)
                             negative = compare_state_output_negative_control(model, z, pad, noise)
                             common = dict(case_index=row["index"], trajectory_slot=slot, step=step,
-                                trajectory_outcome=row["success"], native_stage=row["category"],
+                                trajectory_outcome=row["success"], trajectory_failure_category=row["category"],
+                                observed_stage_before_action=str(stages["stage"][step-1]) if step else "initial",
+                                geometry_before_action=stages["geometry"][step-1].tolist() if step else None,
+                                geometry_units="nut-to-peg XYZ/eef-to-nut XYZ in meters; tilt and symmetry-aware yaw in degrees",
+                                encoded_history_rms=float(z.square().mean().sqrt()),
                                 action_chunk=chunk.cpu().tolist(), input_trace_sha256=row["trace_sha256"])
                             # The supplied outcome belongs to the trajectory slot, not automatically to both models.
                             common["outcome_scope"] = "trajectory-generating policy only; matched-input prediction is not a rollout outcome"
@@ -131,7 +141,7 @@ def prepare(original_run, rich_run, original_checkpoint, rich_checkpoint, config
                                 state_out_negative_control=negative))
         atomic_json(output / "evidence.json", evidence)
         atomic_json(output / "model_identity_key.json", dict(original=dict(checkpoint_sha256=ORIGINAL_SHA),
-            rich=dict(checkpoint_sha256=RICH_SHA, fit="D_s7_w5", passes=5),
+            rich=dict(checkpoint_sha256=rich_sha, identity=rich_contract["checkpoint_identity"], passes=5),
             order_1=dict(X="original", Y="rich"), order_2=dict(X="rich", Y="original")))
         for name, prompt in counterbalanced_prompts(evidence, budget).items():
             (output / f"{name}.txt").write_text(prompt)

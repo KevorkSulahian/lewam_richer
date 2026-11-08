@@ -1,0 +1,40 @@
+{
+  "bn_buffers_exact": true,
+  "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+  "counts": {
+    "corrective": {
+      "maximum": 5,
+      "minimum": 5,
+      "presentations": 31325
+    },
+    "ordinary": {
+      "maximum": 5,
+      "minimum": 5,
+      "presentations": 53200
+    }
+  },
+  "exact_per_row_coverage_verified": true,
+  "native_checkpoint_matches_optimizer": true,
+  "passes": 5,
+  "run_completion_sha256": "c597b1f6210930d5b69a1b0fa6f75782b021502f4b7e3475109d5a9e87b038bb",
+  "status": "verified",
+  "training_curve_sha256": "759098217a7d095ec83b327ed4d39add3e553db40aa318690cd7bb46d83574f9",
+  "updates": 1665,
+  "weight_changes": {
+    "encoder": {
+      "changed": 11292552,
+      "delta_l2": 1.6605818967533428,
+      "elements": 11292576
+    },
+    "heads_and_embeddings": {
+      "changed": 118278,
+      "delta_l2": 0.20222323180671448,
+      "elements": 155851
+    },
+    "transformer": {
+      "changed": 4442099,
+      "delta_l2": 1.709190722238089,
+      "elements": 4442112
+    }
+  }
+}
