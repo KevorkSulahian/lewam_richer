@@ -155,7 +155,10 @@ def prepare(workspace,output):
             "freeze minimum native validation and final submission contract",
             "approve a concrete run scope; setup instruction does not authorize a run"],
         source_hashes={str(p.relative_to(repo)):sha256_file(p) for p in
-            [*implementation_files,*sorted(Path(__file__).parent.glob('wsp_*.py'))]},
+            [*implementation_files,*sorted(Path(__file__).parent.glob('wsp_*.py')),
+             *(Path(__file__).parent/name for name in ('llm_harness.py','checkpoints.py','proposals.py')),
+             repo/'experiments/weight_space_repair/harness/codex_config.toml',
+             repo/'experiments/weight_space_repair/harness/instructions_neutral.md']},
         reference_prompt_sha256=sha256_file(reference),preparation_activity=dict(llm_calls=0,
             model_predictions=0,simulator_actions=0,optimizer_updates=0,real_checkpoint_edits=0))
     atomic_json(output/"SETUP_CONTRACT.json",contract)

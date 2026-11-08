@@ -6,7 +6,7 @@
   direct-edit session/launcher, direction/dose/random grid, observational attention
   + head interventions, blind copy/injection/localization helpers implemented.
   MainX/Y and six blind audit prompts, inventories/catalogs/keys/diffs are under
-  artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v3.62 scoped tests
+  artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4.63 scoped tests
   pass including real OS-isolated SYNTHETIC kernel and mocked three-turn session.
   No new LLM/LeWAM prediction/rollout/training/real checkpoint edit or paid job.
   Launchers reject prepared contracts. Native adapter qualification, actual budgets,

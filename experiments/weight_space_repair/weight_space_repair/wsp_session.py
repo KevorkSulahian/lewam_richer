@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 import re
 import uuid
+import subprocess
 
 from .checkpoints import sha256_file
 from .llm_harness import HARNESS_DIR,parse_codex_events,run_proposer
@@ -65,12 +66,18 @@ class CodexTransport:
     def complete(self,prompt,thread_id=None):
         if sha256_file(self.home/"config.toml")!=sha256_file(HARNESS_DIR/"codex_config.toml"):
             raise ValueError("private no-tools config differs from inspected source")
+        if sha256_file(self.home/"instructions_neutral.md")!=sha256_file(HARNESS_DIR/"instructions_neutral.md"):
+            raise ValueError("private neutral instructions differ from inspected source")
+        version=subprocess.run(("codex","--version"),capture_output=True,text=True,timeout=10,check=True).stdout.strip()
         prefix=("codex","exec") if thread_id is None else ("codex","exec","resume")
         options=("--strict-config","--skip-git-repo-check","--json","-m","gpt-6-astra",
                  "-c",'model_reasoning_effort="max"')
         command=prefix+options+((thread_id,"-") if thread_id else ("-",))
         # No --ephemeral: later turns resume this exact saved UUID, never --last.
-        return run_proposer(prompt,command=command,codex_home=self.home,timeout=self.timeout)
+        raw=run_proposer(prompt,command=command,codex_home=self.home,timeout=self.timeout)
+        return {**raw,"command":list(command),"codex_version":version,
+            "config_sha256":sha256_file(self.home/"config.toml"),
+            "instructions_sha256":sha256_file(self.home/"instructions_neutral.md")}
 
 
 def run_session(contract,output,*,prompt,kernel,service,transport):

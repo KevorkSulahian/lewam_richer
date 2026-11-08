@@ -29,9 +29,9 @@
     "network_005_audit_prompt.txt": "09467b06b391d4221e060b0c5cad1a0183c23a475498fd4b6914b113e545686d"
   },
   "research_execution_enabled": false,
-  "setup_contract_sha256": "c542b2b4f4eb12074b23d03126afbdd1683b297a5372225bdd99364c9efb63e3",
-  "setup_receipt_sha256": "9af0a9a6e0429864ce32c0e3f263b90c7268d093d96af4b159344ec524689a91",
-  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v3",
+  "setup_contract_sha256": "9039175e20244a5ee97b932fd0c06a6c1e44219246796184690ab5ee0b2f71dd",
+  "setup_receipt_sha256": "5f074bf1c4a35bc1b76baaee16041db72341252a1e98dcceb27633ab69d8e38f",
+  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4",
   "setups": {
     "attention": "implemented_tiny_MoT_verified_native_pending",
     "blind_controls": "six_plans_and_audit_prompts_synthetic_verified",
@@ -55,11 +55,18 @@
       "total_state_tensors": 166
     }
   },
+  "source_hash_count": 20,
   "status": "prepared_disabled",
   "tests": {
     "evidence": "CPU synthetic tests plus actual namespace-isolated synthetic tensor kernel; not native LeWAM inference",
-    "passed": 62,
+    "passed": 63,
     "scope": "experiments/weight_space_repair/tests",
     "skipped": 0
-  }
+  },
+  "transport_checks": [
+    "exact no-tools config and neutral-instruction hashes checked before calls",
+    "actual CLI command/version preserved in raw receipt",
+    "exact conversation UUID continuation",
+    "known startup notice accepted; genuine errors/tools rejected"
+  ]
 }

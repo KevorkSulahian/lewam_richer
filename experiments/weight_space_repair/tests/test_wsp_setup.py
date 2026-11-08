@@ -290,3 +290,28 @@ def test_submission_cannot_reuse_validation_of_a_different_patch(tmp_path):
     with pytest.raises(ValueError,match="required native validation"):
         run_session(contract,tmp_path/"session",prompt="task",kernel=SimpleNamespace(submission=current[0]),
                     service=service,transport=Transport())
+
+
+def test_transport_records_exact_command_and_rejects_instruction_drift(tmp_path,monkeypatch):
+    import shutil
+    from types import SimpleNamespace
+    import weight_space_repair.wsp_session as module
+    from weight_space_repair.llm_harness import HARNESS_DIR
+    for source,target in (("codex_config.toml","config.toml"),("instructions_neutral.md","instructions_neutral.md")):
+        shutil.copyfile(HARNESS_DIR/source,tmp_path/target)
+    calls=[]
+    monkeypatch.setattr(module.subprocess,"run",lambda *a,**k:SimpleNamespace(stdout="codex-cli synthetic-version"))
+    def fake(prompt,**kwargs):
+        calls.append(kwargs)
+        return dict(returncode=0,stdout="synthetic",stderr="",seconds=0)
+    monkeypatch.setattr(module,"run_proposer",fake)
+    transport=module.CodexTransport(tmp_path)
+    result=transport.complete("synthetic prompt","00000000-0000-0000-0000-000000000001")
+    assert result["command"][:3]==["codex","exec","resume"]
+    assert 'model_reasoning_effort="max"' in result["command"]
+    assert "--ephemeral" not in result["command"] and result["instructions_sha256"]
+    assert result["codex_version"]=="codex-cli synthetic-version" and len(calls)==1
+    (tmp_path/"instructions_neutral.md").write_text("changed")
+    with pytest.raises(ValueError,match="neutral instructions"):
+        transport.complete("synthetic prompt")
+    assert len(calls)==1
