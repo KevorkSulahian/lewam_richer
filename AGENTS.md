@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- User narrowed literature to Weight-Space Programming and direct follow-ups
+  (2026-11-09); retain useful techniques, avoid substituting generic editing papers.
+  Read experiments/weight_space_repair/WSP_METHOD_NOTES.md first. OpenWSP is a
+  relevant independent Exp8 implementation, not the original unpublished harness;
+  its new live edit and replayed author edit have different results. Retain full
+  tensor kernel, direction/column edits, dose-response, paired native behavior,
+  attention probes, healthy/planted-fault controls and versioned dtype-exact patches.
+  All LeWAM transfers remain proposed; no new call/job/install during this review.
+
 - User requested reference-matched actual repair, then steered: check larger-model
   literature FIRST (2026-11-08). Review: experiments/weight_space_repair/
   LARGE_MODEL_METHOD_REVIEW.md. ReferenceExp8 uses full tensor kernel + counted

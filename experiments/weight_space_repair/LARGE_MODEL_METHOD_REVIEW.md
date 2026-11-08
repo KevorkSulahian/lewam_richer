@@ -1,5 +1,10 @@
 # Larger-model weight editing: source review, 2026-11-08
 
+User narrowed scope on2026-11-09: use [WSP_METHOD_NOTES.md](WSP_METHOD_NOTES.md)
+for the current shortlist. Generic model-editing entries below are historical
+background. OpenWSP, identified in the narrowed search, is a direct relevant
+large-model WSP implementation.
+
 The strongest directly relevant precedent is the reference's own Experiment8:
 weights stay in a Python kernel, outside the language-model context. Independent
 work also uses executable editors or targeted numerical updates, rather than
