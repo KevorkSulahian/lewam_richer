@@ -1,7 +1,9 @@
 # Paper 2 next steps (handoff for a new session)
 
-Written 2026-11-04. Everything below is a plan, not a result. All results so far are
-exploratory, prediction-level, on already-exposed data with a proxy target.
+Updated 2026-11-08. Read ENGINEERING_STATUS.md and PIPELINE.md first. Native GPU,
+EGL and Square prefix replay now pass. The A/B/C/D native evaluator ran only short
+engineering prefixes with synthetic targets. No closed-loop repair is established.
+Historical results remain exploratory, prediction-level, exposed-data/proxy-target work.
 
 ## Read first
 
@@ -32,41 +34,42 @@ exploratory, prediction-level, on already-exposed data with a proxy target.
   replacement; no edit arm shows specificity; the LLM proposals were tiny bias nudges.
 - Test command (from `lewam/`):
   `PYTHONPATH=experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q`
-- Native runtime: `artifacts/research_v2/native_runtime/bin/python`. The checkout `.venv` is broken.
+- Native runtime: `artifacts/research_v2/native_runtime/bin/python`. Use this native runtime rather than the checkout `.venv`.
 - Codex: PATH needs `/home/hero/.nvm/versions/node/v24.21.0/bin`; private
   `CODEX_HOME=artifacts/research_v2/codex_harness_home` (config copied from `harness/`).
 
 ## Steps
 
-### 1. Unblock rollouts (GPU and rendering on WSL2)
-- This host: no root, `torch.cuda.is_available()` is False, EGL/OpenGL libraries missing,
-  `/usr/lib/wsl/lib` missing, `/dev/dxg` present, Windows libs at
-  `/mnt/c/Windows/System32/lxss/lib`.
-- On 2026-11-08, pointing `LD_LIBRARY_PATH` at that folder did not restore CUDA:
-  `nvidia-smi` could not initialize NVML, `cuInit` returned 100, and PyTorch reported
-  zero devices. EGL import also failed. Diagnose the current WSL/Windows driver and
-  graphics-library setup; the cause is not yet established.
-- Then check EGL/OSMesa for MuJoCo (`MUJOCO_GL=egl`) and `scripts/check_envs.py`.
-- If it cannot work without root, report it and ask the user (options: install the missing
-  libs themselves, or a Modal job, which needs explicit authorization and a spend cap).
-- Resource estimate: unknown until a smoke test runs; measure one episode first.
+### 1. Local runtime verified; full research qualification remains
+- CUDA and EGL work on this host as of 2026-11-08. Native Square reset and
+  copied-checkpoint replay passed exactly on two four-action prefixes (8 actions).
+- Native/capture commands, states, RGB, histories, noise and chunks match exactly.
+  See ENGINEERING_STATUS.md and its machine-readable receipt.
+- A/B/C/D also completed 16 engineering actions using synthetic targets. This is
+  not a success-rate or repair experiment. No long sweep or live LLM call ran.
+- Dataset metadata says robosuite 1.5.0; runtime is 1.5.1. Prefix equality passed;
+  full-horizon runtime qualification and per-episode timing remain pending.
 
 ### 2. Rebuild the LLM evidence bundle toward the specification
+- Implemented a reviewable paired failure-evidence bundle, compact weights and
+  activation/ablation evidence, plus both text prompts (case 21, exposed historical
+  trajectories). No image attachments or exact historical RGB/noise are available.
 - The spec (section 5C) wants a failure case/cluster plus checkpoint, architecture,
-  activation and rollout evidence. The current prompt has only text summaries. Add
-  rollout-derived evidence (failure stage, matched success/failure pair) once step 1 or saved
-  trajectories allow it.
+  activation and rollout evidence. The new prompts include rollout-derived stage,
+  same-start pair and action evidence as text. They still need fresh exact-input
+  evidence and an explicit decision on whether/how to transmit visual context.
 - Run a one-attempt test of the aligned harness before any batch.
 - Compare the prompt against the reference's Experiment 4 `prompt.txt` structure again
   after changes.
 - Optional per spec: a bounded iterative repair loop with recorded feedback.
 
 ### 3. Fill the remaining spec arms
-- Arm D: gradient-based adaptation with controlled parameter and data budgets (matched to
-  the LLM edit budget). Needs a decision on data source; Paper 1 showed corrective data
+- B/C/D checkpoint generation and a shared A-F native evaluator now exist. D is
+  a single sparse gradient-sign step; its data source and research budget matching
+  remain open. Synthetic-target checks do not qualify it as a research baseline; Paper 1 showed corrective data
   degraded policy, so state the budget explicitly.
-- Arm B (random sparse) and arm C (bias calibration) exist at prediction level; extend to
-  rollouts.
+- Use PIPELINE.md for the native evaluator, per-arm budgets, hash/partition gates,
+  initialization-clustered comparisons and confirmation lock requirements.
 - Add established editing baselines "when feasible" (spec section 6).
 
 ### 4. Fresh TRAIN failure corpus (needs rollouts)

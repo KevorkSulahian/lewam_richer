@@ -65,8 +65,9 @@ values, and a rationale. Use `--allow-negative-control` only for the explicit
 and writes `<output>.manifest.json` beside the copied state dict.
 
 The defaults are intentionally conservative and should be frozen per prospective
-experiment, not loosened in response to a failed proposal. Native rollout
-harnessing and final confirmation locks remain unimplemented. Earlier exploratory
+experiment, not loosened in response to a failed proposal. Native rollout capture, A-F checkpoint evaluation and explicit confirmation-lock
+checks are implemented; see [PIPELINE.md](PIPELINE.md). Final research protocol
+choices and independent confirmation remain pending. Earlier exploratory
 LLM calls are documented in `LLM_PILOT.md`; the updated harness has not yet been
 tested end-to-end with a live model.
 
@@ -109,6 +110,9 @@ Completed here: repository/architecture audit, tensor checkpoint inspector,
 bounded edit validator, copied-checkpoint writer, shared-noise action comparison
 utility, deterministic bias-calibration proposal, and a synthetic-input
 preflight validated on the preserved local checkpoint.
+
+Native Square parity and A/B/C/D engineering prefix evaluation now pass; see
+[ENGINEERING_STATUS.md](ENGINEERING_STATUS.md).
 
 Not completed: task-data-selected repair evaluation, attention diagnostics,
 closed-loop causal tests, an end-to-end test of the updated LLM harness, a prospective

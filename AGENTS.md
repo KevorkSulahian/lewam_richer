@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- Paper 2 engineering milestone (2026-11-08): CUDA/EGL and native Square prefix
+  replay verified locally; exact copied-checkpoint state/RGB/action/noise parity.
+  B/C/D generation, A-F checkpoint evaluator, paired failure-evidence prompts and
+  clustered analysis implemented under experiments/weight_space_repair. Read
+  ENGINEERING_STATUS.md, its receipt and PIPELINE.md there. Only 24 engineering
+  simulator actions and a synthetic-target gradient check; no repair claim, live
+  LLM rerun, fresh corpus, research sweep, confirmation or paid work. First dtype
+  and boolean-mask preflight failures retained outside Git. Numeric gates remain
+  unfrozen; Paper 1 unchanged.
+
 - Tool Hang generality v2 COMPLETE, SOURCE GATE FAILED (2026-11-03). Eight TRAIN-only starts,16prefixes,32source attempts local RTX4090/$0 paid. Reset0/16, progress0/16, joint0/8 vs required4. All32 traces independently verified. No takeover had assembled frame, so all16 reset/progress traces byte-identical; no preservation effect or learned-policy second-task result. Fits/evaluation stopped. Read research_v2/TOOL_HANG_GENERALITY_REPORT.md and STATUS. Return to mechanism decision; no job active.
 
 - Tool Hang generality v2 COLLECTION ACTIVE locally (2026-11-03). Canonical no-update preflight passed; raw-to-canonical state error0, RGB MAE9.904/255, exact canonical repeat reset. Contract ab74ed2. Local PID7255/task bash-3oyp3kuz, output artifacts/research_v2/toolhang_generality_v2. Do not edit pinned collector/module during execution or duplicate scored cases. Training/evaluation remain gated.

@@ -4,6 +4,16 @@ Status: DRAFT for sign-off. Nothing here has been executed. Freezing requires an
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
 
+## Runtime/implementation update — 2026-11-08
+
+Basic CUDA/EGL and native Square reset/prefix parity are now verified. A shared
+A-F native evaluator, B/C/D checkpoint generator, paired evidence bundle and
+confirmation-lock checks are implemented. Only engineering prefixes and synthetic
+targets were exercised; no corpus, research comparison, live aligned LLM pilot or
+confirmation was run. See ENGINEERING_STATUS.md and PIPELINE.md. Hardware blocker
+statements below describe the older host state. All proposed numerical gates stay
+our choices, unfrozen; this engineering update does not freeze the draft.
+
 ## Why this is needed
 
 The exposed 200-start panel cannot be confirmation, and the exploratory results
