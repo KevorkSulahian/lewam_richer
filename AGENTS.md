@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Reference audit CORRECTION (2026-11-08): published Experiment4 explicitly
+  accepts the identical disabled-Code-Mode startup notice. Our0/2 strict-valid
+  count is an extra local gate, not failed LLM calls/reference violations. Both
+  calls completed tool-free; original receipts preserved. See diagnosis_results/
+  reference_audit.json and DIAGNOSIS_PILOT_RESULTS.md addendum. No live rerun is
+  needed to resolve this notice. Future harness alignment should distinguish
+  this exact documented startup notice from genuine turn/model/tool failures.
+
 - Diagnosis pilot COMPLETE (2026-11-08). Read
   experiments/weight_space_repair/DIAGNOSIS_PILOT_RESULTS.md. Two blinded
   gpt-6-astra/high subscription attempts returned no justified edit and nominated

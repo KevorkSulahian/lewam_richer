@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Reference-audit correction: the disabled-Code-Mode notice is expected and accepted
+by the reference. Both calls completed tool-free; local strict0/2 is our extra
+gate, not a model-call failure. See diagnosis_results/reference_audit.json.
+
 Updated 2026-11-08. Start with [diagnosis pilot results](DIAGNOSIS_PILOT_RESULTS.md),
 then [new rich results](NEW_RICH_RESULTS.md), [training results](RETRAIN_RESULTS.md),
 and `AGENTS.md`. No ML process is queued. Completed runs must not be repeated.
@@ -33,8 +37,11 @@ and `AGENTS.md`. No ML process is queued. Completed runs must not be repeated.
 
 ## Next work, in dependency order
 
-1. Resolve the Codex CLI's disabled-Code-Mode startup error locally without enabling
-   tools. Preserve exact prompts, errors, model/effort, token usage and no-tool audit.
+1. Align the local audit with the reference: accept only its exact documented
+   disabled-Code-Mode startup notice while rejecting genuine failures/tool use.
+   Preserve original receipts and add a separately versioned audit; no model rerun
+   is needed for this correction. Revisit diagnosis-only instructions and weight
+   access before calling any later run a reference-style repair experiment.
    The two-attempt authorization is consumed; a new live attempt needs new scope.
 2. Design corrective/rescue activation interventions with matched random and
    state-output controls. Outcome-group sensitivity alone does not identify a

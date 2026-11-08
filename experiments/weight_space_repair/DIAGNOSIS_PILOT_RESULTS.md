@@ -1,5 +1,17 @@
 # Original versus FIT-rich LLM diagnosis pilot
 
+**Reference-audit correction (2026-11-08):** The reference explicitly accepts the
+same disabled-Code-Mode startup notice; its published Experiment4 event stream
+contains the identical message. Both our calls completed without tool use and
+match that reference condition. The historical **0/2 strict-valid** below describes
+our extra reject-all-error-items rule, not failed model calls or a reference
+violation. Original receipts and the historical figure are retained unchanged.
+See [verified reference audit](diagnosis_results/reference_audit.json) and the
+[reference Experiment4 README](https://github.com/RikiyaT/lm_understand-logs/blob/main/exp4_fix_car/README.md).
+The actual scientific differences are diagnosis-only instructions, incomplete
+weight access, and prediction-sensitivity evaluation instead of an applied repair
+with native task evaluation. Thus this remains an exploratory diagnosis pilot.
+
 Both blinded replies declined to justify a sparse weight edit and nominated different action-stream components. The new random controls leave both excess-sensitivity estimates unresolved. No causal mechanism or repair is established.
 
 ![Measured sensitivity contrasts and descriptive uncertainty](diagnosis_results/control_contrasts.png)
