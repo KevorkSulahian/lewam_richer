@@ -1,0 +1,46 @@
+{
+  "audited_completed_tool_free_turns": 47,
+  "charged_episode_units": 32,
+  "checkpoint_sources_unchanged": {
+    "original": true,
+    "rich": true
+  },
+  "completed_episode_actions": 6842,
+  "completed_native_episodes": 25,
+  "failed_dispatch_episode_units": 8,
+  "incomplete_sessions": 5,
+  "interpretation": "three zero-edit audit finals; one quota interruption and four runtime-cap stops; no natural edit reached final evaluation",
+  "llm_launches": 48,
+  "nonzero_final_submissions": 0,
+  "owned_driver_or_kernel_pids": [],
+  "paid_api_or_modal_jobs": 0,
+  "partial_episode_actions": 1394,
+  "partial_native_episodes": 4,
+  "segments": [
+    {
+      "intent_sha256": "6b68d940b5153c2acd9348210647e574f46c81c3bd95a0bbd6a4cf9bf3bde3e8",
+      "root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1"
+    },
+    {
+      "intent_sha256": "8052e94fdbcf6c021b4ddba91ed206242d35a8bed924aa89fbf9182038d5767a",
+      "root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1"
+    }
+  ],
+  "simulator_actions": 8236,
+  "snapshot_policy_units": 30,
+  "source_archives_match_frozen_contracts": true,
+  "status": "all_bounded_segments_terminal_no_repair_demonstrated",
+  "training_updates": 0,
+  "unopened_endpoint_seeds": [
+    1211090000,
+    1211090001,
+    1211090002,
+    1211090003,
+    1211090004,
+    1211090005,
+    1211090006,
+    1211090007
+  ],
+  "utc": "2026-11-09T12:38:53.666797+00:00",
+  "valid_final_submissions": 3
+}

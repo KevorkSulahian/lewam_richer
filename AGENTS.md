@@ -1,5 +1,21 @@
 # Project collaboration preferences
 
+- WSP bounded continuation COMPLETE (2026-11-09): read
+  experiments/weight_space_repair/WSP_CURRENT_STATUS.md and
+  WSP_CONTINUATION_RESULTS.md. All four continuation sessions stopped at the
+  frozen90s native episode cap; no natural edit or endpoint result. Combined
+  segments48 CLI launches/47 audited turns,3 zero-edit finals,5 incomplete
+  sessions (1quota/4timeouts),30snapshot units/32charged episode units.25 full
+  episodes+4partial prefixes preserved. All4 prefixes match prior references
+  byte-for-byte across9 arrays; source checkpoints unchanged.80 scoped tests pass.
+  No WSP driver/kernel remains running,no paid API/Modal,no training. No retry.
+  Earlier live/continuation authorization is consumed. WSP_NEXT_RUN_TEMPLATE.json
+  is DISABLED: proposed180s configurable cap is unit-tested but not qualified
+  natively; requires a fresh concrete scope and timing check before further runs.
+  Do not present runtime stops as task failures,negative repair evidence or a
+  completed original-versus-rich mechanism comparison. Exact used sources were
+  archived before deadline plumbing changed. Paper1 remains untouched.
+
 - WSP continuation (2026-11-09 user "continue") is frozen in
   experiments/weight_space_repair/WSP_CONTINUATION_20261109_CONTRACT.json.
   V1 stopped on subscription quota:41 launches,3 zero-edit final submissions,

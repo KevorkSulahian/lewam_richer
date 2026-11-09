@@ -20,6 +20,18 @@
     "status": "prepared_disabled"
   },
   "latest_execution_contract": "WSP_CONTINUATION_20261109_CONTRACT.json",
+  "latest_execution_state": "both bounded segments terminal; no natural edit submitted; no process queued",
+  "latest_terminal_status": "WSP_CURRENT_STATUS.md",
+  "latest_tests": {
+    "native_timing_of_proposed180s_cap": "unmeasured",
+    "scope": "experiments/weight_space_repair/tests",
+    "scoped_passed": 80
+  },
+  "next_run_template": {
+    "execution_authorized": false,
+    "path": "WSP_NEXT_RUN_TEMPLATE.json",
+    "status": "prepared_disabled"
+  },
   "outstanding": [
     "freeze actual scope, total resource and episode budgets",
     "freeze cumulative patch limits and minimum native validation",

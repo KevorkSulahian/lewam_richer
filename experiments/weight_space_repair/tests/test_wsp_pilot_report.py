@@ -25,9 +25,22 @@ def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
         np.savez(arrays/f'snapshot_000_{model}_snapshot.npz',action_chunk=np.zeros((1,10,7)))
         np.savez(arrays/f'snapshot_000_{model}_attention.npz',
             b0=np.array([.8,.2]) if model=='original' else np.array([.5,.5]))
+    save(root/'forward_requests/turn_0003.json',dict(kind='rollout',status='failed_no_retry',
+        request=dict(case_ids=['episode_001','episode_002'],model='original')))
+    completed=root/'kernel/work/forward/request_0002/episode_001_original';completed.mkdir(parents=True)
+    np.savez(completed/'trace.npz',actions=np.zeros((1,7)))
+    from weight_space_repair.checkpoints import sha256_file
+    save(completed/'outcome.json',dict(success=True,trace_sha256=sha256_file(completed/'trace.npz')))
+    partial=root/'kernel/work/forward/request_0002/episode_002_original';partial.mkdir(parents=True)
+    np.savez(partial/'partial_trace.npz',actions=np.zeros((123,7)))
+    save(partial/'failure.json',dict(steps=123,error='TimeoutError: rollout wall-time cap reached'))
     report=tmp_path/'report.md'
     summary=build(pilot,report)
-    assert summary['rollout_policy_units']==1
+    assert summary['rollout_policy_units']==3
+    assert summary['failed_dispatched_units']==2
+    assert summary['completed_native_episodes']==2
+    assert len(summary['partial_episodes'])==1 and summary['partial_episodes'][0]['task_outcome'] is None
+    assert summary['practice_trials'][1]['delivered_to_editor'] is False
     assert summary['llm_launches']==1
     assert summary['practice_trials'][0]['success']
     assert 'final_patch_stats' not in summary['sessions'][0]
@@ -49,8 +62,9 @@ def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
     save(evaluation/'plan.json',dict(jobs=[dict(profile='X',output=str(endpoint))]))
     save(evaluation/'completion.json',dict(status='finished'))
     report2=tmp_path/'with_endpoint/report.md';report2.parent.mkdir()
-    result=build(pilot,report2,evaluation)
+    result=build(pilot,report2,evaluation,assets_name='endpoint_results')
     delta=result['evaluation_results']['X']['comparisons']['F_minus_A']
     assert delta['repaired']==delta['regressed']==1 and delta['difference']==0
     assert '4/8 frozen versus 4/8 edited' in report2.read_text()
-    assert (report2.parent/'wsp_live_results/fresh_endpoint.png').exists()
+    assert (report2.parent/'endpoint_results/fresh_endpoint.png').exists()
+    assert '(endpoint_results/fresh_endpoint.png)' in report2.read_text()

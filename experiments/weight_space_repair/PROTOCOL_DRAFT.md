@@ -4,6 +4,12 @@ Status: DRAFT for sign-off. The confirmation study has not been executed. Freezi
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
 
+Latest terminal handoff: [WSP current status](WSP_CURRENT_STATUS.md). The bounded
+continuation has ended with four engineering timeouts; both natural sessions
+stopped before proposing edits. No fresh endpoint was opened. This does not pass,
+fail or execute the confirmation protocol below. The proposed larger deadline
+still needs native qualification and fresh scope; no failed session is retried.
+
 ## Current WSP pilot — 2026-11-09
 
 Native qualification is complete; read [results](WSP_QUALIFICATION_RESULTS.md).

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 from pathlib import Path
 import time
@@ -11,6 +12,16 @@ from .checkpoints import sha256_file
 from .wsp_io import atomic_json
 from .wsp_suite import check
 from .wsp_store import PatchLimits,patch_identity
+
+
+def episode_deadline(limits, remaining, units):
+    """Explicit future protocol cap; legacy frozen attempts retain 90 seconds."""
+    cap=limits.get('maximum_episode_seconds',90)
+    if (type(cap) not in (int,float) or not math.isfinite(cap) or cap<=0
+            or type(units) is not int or units<1
+            or not math.isfinite(remaining) or remaining<=0):
+        raise ValueError('positive finite episode cap, remaining time and policy units required')
+    return min(cap,remaining/units)
 from .wsp_kernel import PersistentKernel,check_code
 from .wsp_feedback import FeedbackBackend
 from .wsp_service import ForwardService
@@ -27,6 +38,7 @@ def render_prompt(draft,limits,public_catalog):
     prompt=prompt.replace('Budgets are fixed before a run.',
         f"Frozen budget: {limits['snapshot_policy_predictions']} policy-snapshot predictions and "
         f"{limits['practice_policy_episodes']} policy episodes in total. Both costs two units per input. "
+        f"Each native episode has at most {limits.get('maximum_episode_seconds',90)} seconds, within the session deadline. "
         f"At most {limits['max_llm_turns']} LLM turns. Before final submission, evaluate this exact patch "
         f"on at least {limits['minimum_native_validation_episodes']} edited-policy episodes. Budgets are maxima, not required consumption.")
     prompt=prompt.replace('No execution is authorized by this draft prompt.',
@@ -40,6 +52,8 @@ def run(contract_path,output):
         raise ValueError('frozen local/subscription-only pilot contract required')
     if any(os.environ.get(k) for k in ('OPENAI_API_KEY','OPENAI_BASE_URL')):
         raise ValueError('API key/base URL environment is not allowed for this subscription pilot')
+    for planned in c.get('sessions',[]):
+        episode_deadline(planned['limits'],planned['limits']['maximum_seconds'],1)
     qualification=Path(c['qualification_root'])
     q=json.loads((qualification/'completion.json').read_text())
     if q['status']!='complete' or sha256_file(qualification/'completion.json')!=c['qualification_sha256']:
@@ -131,7 +145,7 @@ def run(contract_path,output):
                             config=setup_c['config'],config_sha256=setup_c['config_sha256'],catalog=catalog,
                             output=root/'kernel/work/forward',editable=profile['editable'],limits=vars(patch_limits),
                             patch=kernel.submission,dataset=c['dataset'],dataset_sha256=c['dataset_sha256'],
-                            maximum_episode_seconds=min(90,remaining()/max(units,1)))
+                            maximum_episode_seconds=episode_deadline(limits,remaining(),units))
                         return backend(request)
                 class PilotService(ForwardService):
                     def dispatch(self,request_id,request):

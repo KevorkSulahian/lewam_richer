@@ -1,5 +1,12 @@
 # Four-part WSP setup and staged run plan
 
+Latest terminal status: [current evidence](WSP_CURRENT_STATUS.md). Native
+qualification passed, but the bounded live segments did not demonstrate repair.
+Three audit finals were unchanged; quota interrupted one audit and the90s episode
+cap stopped four continuation sessions, including both natural attempts. Keep
+all negatives and partials. A configurable future cap and indexed evidence are
+prepared; no retry or new run is authorized by the disabled next-run template.
+
 Execution update, 2026-11-09: [native qualification](WSP_QUALIFICATION_RESULTS.md)
 and grounded activation/geometry feedback qualification passed. The subsequent
 user “do it” starts the separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json`

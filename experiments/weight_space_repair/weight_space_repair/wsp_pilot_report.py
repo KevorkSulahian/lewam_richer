@@ -22,7 +22,7 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
-def build(pilot, report, evaluation=None):
+def build(pilot, report, evaluation=None, *, assets_name='wsp_live_results'):
     pilot, report = Path(pilot), Path(report)
     terminal = next((pilot/name for name in ('completion.json','infrastructure_stop.json','budget_stop.json')
                      if (pilot/name).exists()), None)
@@ -30,17 +30,20 @@ def build(pilot, report, evaluation=None):
         raise ValueError('terminal pilot receipt required')
     c = read(pilot/'intent.json')
     setup = Path(c['setup_root'])
+    indexed = (setup/'SETUP_CONTRACT.json').exists() and bool(read(setup/'SETUP_CONTRACT.json').get('index_amendment'))
     profiles = read(setup/'profiles_private.json')
     controls = read(Path(c['qualification_root'])/'controls/private_qualification_receipts.json')
-    assets = report.parent/'wsp_live_results'; assets.mkdir(exist_ok=False)
+    if Path(assets_name).name != assets_name or assets_name in {'.','..'}:
+        raise ValueError('asset directory must be a plain local name')
+    assets = report.parent/assets_name; assets.mkdir(exist_ok=False)
     summary = dict(pilot=str(pilot.resolve()), terminal_sha256=sha256_file(terminal),
         terminal_receipt=read(terminal),
         contract_sha256=sha256_file(pilot/'intent.json'), model=c['model'], effort=c['reasoning_effort'],
         sessions=[], llm_launches=0, completed_llm_turns=0, snapshot_policy_units=0,
         rollout_policy_units=0, failed_dispatched_units=0, paid_usd=0, training_updates=0,
         interpretation='bounded exploratory pilot; not exact reference budget or full A-F study')
-    all_trials, rows, matrix, snapshot_checks = [], [], [], []
-    table = ['| Session | Operator identity / control | Status | CLI launches | Native episodes | Final changed coordinates |',
+    all_trials, rows, matrix, snapshot_checks, partials = [], [], [], [], []
+    table = ['| Session | Operator identity / control | Status | CLI launches | Episode units charged | Final changed coordinates |',
              '|---|---|---|---:|---:|---:|']
     for planned in c['sessions']:
         name = planned['session_id']; root = pilot/name
@@ -80,6 +83,7 @@ def build(pilot, report, evaluation=None):
                 for model, outcome in models.items():
                     trial = dict(session=name, request=path.stem, case=case, model=model,
                         candidate=dispatch.get('candidate_sha256') if model=='edited' else None,
+                        delivered_to_editor=True,
                         success=bool(outcome['native_success']), failure_category=outcome['descriptive_failure_category'])
                     if 'trace_sha256' in outcome:
                         trace = root/'kernel/work/forward'/outcome['trace_result_array']
@@ -90,6 +94,29 @@ def build(pilot, report, evaluation=None):
                     grouped.setdefault(model, np.full(16, np.nan))[int(case.split('_')[-1])] = int(trial['success'])
             for model, values in grouped.items():
                 rows.append(f'{name} / {path.stem[5:]} / {model}'); matrix.append(values)
+        # A batch can finish one episode before a later case times out. Such a
+        # saved outcome is operator-only and never qualifies a final submission.
+        seen = {r.get('trace_sha256') for r in all_trials if r['session']==name}
+        for path in sorted((root/'kernel/work/forward').glob('request_*/episode*/outcome.json')):
+            outcome=read(path)
+            if outcome['trace_sha256'] in seen: continue
+            trace=path.parent/'trace.npz'
+            if sha256_file(trace)!=outcome['trace_sha256']: raise ValueError('partial-batch readback failed')
+            case,model=path.parent.name.rsplit('_',1)
+            trial=dict(session=name,request=path.parent.parent.name,case=case,model=model,
+                candidate=None,success=outcome['success'],trace_sha256=outcome['trace_sha256'],
+                failure_category='not summarized: containing batch interrupted',delivered_to_editor=False)
+            all_trials.append(trial);seen.add(outcome['trace_sha256'])
+            values=np.full(16,np.nan);values[int(case.split('_')[-1])]=int(outcome['success'])
+            rows.append(f'{name} / interrupted batch / {model}');matrix.append(values)
+        for path in sorted((root/'kernel/work/forward').glob('request_*/episode*/failure.json')):
+            trace=path.parent/'partial_trace.npz'
+            if not trace.exists(): continue
+            failure=read(path)
+            partials.append(dict(session=name,case=path.parent.name,steps=failure['steps'],
+                model_identity=profiles[planned['profile']]['identity'],
+                error=failure['error'],partial_trace_sha256=sha256_file(trace),
+                partial_trace=str(trace.resolve()),task_outcome=None))
         stats = None
         if result['status']=='submitted':
             final = read(root/'session/completion.json'); patch = Path(result['patch'])
@@ -165,6 +192,21 @@ def build(pilot, report, evaluation=None):
         ax.tick_params(axis='y',labelsize=8)
         fig.tight_layout();fig.savefig(assets/'practice.png',dpi=160);plt.close(fig)
     summary['practice_trials'] = all_trials
+    summary['completed_native_episodes'] = len(all_trials)
+    summary['partial_episodes'] = partials
+    if (pilot/'runtime_prefix_readback.json').exists():
+        summary['runtime_prefix_audit'] = read(pilot/'runtime_prefix_readback.json')
+    if partials:
+        fig,ax=plt.subplots(figsize=(10,max(3.5,len(partials)*.45+1.5)))
+        steps=[r['steps'] for r in partials]
+        labels=[f"{'Original' if r['model_identity']=='original' else 'New FIT-rich'} / {r['session']} / {r['case'].rsplit('_',1)[0]}" for r in partials]
+        ax.barh(range(len(steps)),[400]*len(steps),color='#eeeeee')
+        ax.barh(range(len(steps)),steps,color='#bc8c4e')
+        for i,n in enumerate(steps):ax.text(n,i,f' {n}/400',va='center',fontsize=9)
+        ax.set(yticks=range(len(labels)),yticklabels=labels,xlim=(0,445),
+               xlabel='Actions executed before the engineering deadline',
+               title='Saved partial episodes: no completed task outcome')
+        ax.invert_yaxis();fig.tight_layout();fig.savefig(assets/'timeouts.png',dpi=170);plt.close(fig)
     summary['paired_snapshot_checks'] = snapshot_checks
     comparable = [r for r in snapshot_checks if r['max_abs_attention_delta'] is not None]
     if comparable:
@@ -225,32 +267,44 @@ def build(pilot, report, evaluation=None):
         f"{summary['llm_launches']} CLI launches; {summary['completed_llm_turns']} audited tool-free completed turns. "
         f"{summary['snapshot_policy_units']} snapshot policy units and {summary['rollout_policy_units']} rollout policy units "
         f"(including {summary['failed_dispatched_units']} failed/uncertain units). $0 paid API/Modal; no training.", '',
-        '![Every completed practice trial](wsp_live_results/practice.png)' if matrix else 'No completed practice episodes.', '',
+        f'![Every completed practice trial]({assets_name}/practice.png)' if matrix else 'No completed practice episodes.', '',
         '## Interpretation limits', '',
         '- Original LeWAM and newly retrained FIT-rich pass5 are separate frozen sources. The historical lost Paper1 D checkpoint was not used.',
         '- Bias injections were descriptively damaging on the eight-start qualification panel. Head suppression was non-degrading; finding zero columns is localization of a change, not proof of failure causation.',
         '- Coordinate overlap measures where a submitted edit acts, not whether the diagnosis is correct. No submission means no formal final-patch score.',
         '- Exact tensor access, persistent CPU kernel, max-effort reasoning and bounded native forwards follow the larger-model reference pattern. Our action-only edit whitelist, AST restrictions, FP32 patches, episode/turn limits and numerical caps are adaptations, not thresholds from the paper.',
         '- Tool refusals consume the existing attempt. They are harness constraints and must not be presented as evidence that the model cannot reason about weights. There are no automatic retries.',
-        '- The public snapshot catalog exposes IDs/kind/partition without the ID-to-trajectory/episode/replan mapping. Natural prompts include selected-failure context separately, but targeted snapshot selection has incomplete metadata. No image/video attachment is supplied; RGB arrays and numerical geometry are available.',
+        ('- This segment uses the amended v5 neutral snapshot/episode/replan index and explicit existing API restrictions. Its audits must not be pooled with v4 as identical prompts. No image/video attachment is supplied; RGB arrays and numerical geometry are available.' if indexed else
+         '- The public snapshot catalog exposes IDs/kind/partition without the ID-to-trajectory/episode/replan mapping. Natural prompts include selected-failure context separately, but targeted snapshot selection has incomplete metadata. No image/video attachment is supplied; RGB arrays and numerical geometry are available.'),
         '- The runtime retained the dataset robosuite1.5.0 versus installed1.5.1 warning. Our native parity checks validate this matched local pipeline, not byte-identical reproduction of the original simulator environment.',
         '- Baseline attention maps are observational. Head interventions are separately logged; a changed attention map alone does not identify a failure mechanism. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
         '- This small pilot is not an exact replication of the reference budget, full A–F evaluation, or sufficient evidence for a general repair claim.', '',
-        f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary](wsp_live_results/summary.json).", '']
+        f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary]({assets_name}/summary.json).", '']
+    if partials:
+        lines += ['## Runtime stops', '',
+            f"{len(all_trials)} completed native episodes and {len(partials)} saved partial episodes are visible in this segment. "
+            'Whole failed batches remain conservatively charged; requested but undispatched cases are not completed episodes. '
+            'A completed outcome inside an interrupted batch is marked operator-only and was not delivered to the editor.', '',
+            f'![Saved timeout prefixes]({assets_name}/timeouts.png)', '',
+            'The 90-second episode cap stopped these runs before the 400-action horizon. These are engineering failures, not task failures or negative repair results.', '']
+        if summary.get('runtime_prefix_audit'):
+            audit=summary['runtime_prefix_audit']
+            lines += [f"Saved-prefix replay audit: {len(audit['rows'])} prefixes; all byte-exact against their prior full references: "
+                f"{audit['all_prefixes_exact']}. No new inference. This does not validate a proposed larger deadline.", '']
     if comparable:
         lines += ['## Paired prediction checks', '',
-            '![All attention/chunk pairs](wsp_live_results/snapshot_checks.png)', '',
+            f'![All attention/chunk pairs]({assets_name}/snapshot_checks.png)', '',
             'Each row is a shared RGB/history/noise input. Snapshot differences are not task-success measurements. '
             'Zero action change despite altered attention can be expected for an experimentally disconnected head; it does not locate the cause of a native failure.', '']
     if endpoint_lines:
         lines += ['## Fixed natural submissions on fresh starts', '', *endpoint_lines, '',
-            '![Fresh-start endpoint](wsp_live_results/fresh_endpoint.png)', '',
+            f'![Fresh-start endpoint]({assets_name}/fresh_endpoint.png)', '',
             'Eight starts and one flow draw support only an exploratory estimate. No endpoint was used to select or refine the submitted patch.', '']
     elif evaluation:
         lines += ['## Fresh-start endpoint', '', 'No valid nonzero natural submission qualified; no endpoint rollout was launched.', '']
     for record in summary['sessions']:
         if record['result']['status']=='submitted':
-            lines += [f"## {record['session']}", '',f"[Editor’s final statement](wsp_live_results/{record['session']}_final.txt) (claims require independent checks).", '']
+            lines += [f"## {record['session']}", '',f"[Editor’s final statement]({assets_name}/{record['session']}_final.txt) (claims require independent checks).", '']
             pairs = record['final_exposed_practice_pairs']
             lines += [f"Final-patch exposed practice: {len(pairs['cases'])} matched cases; "
                 f"{pairs['source_successes']} baseline successes, {pairs['edited_successes']} edited successes, "
@@ -265,4 +319,5 @@ def build(pilot, report, evaluation=None):
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--pilot',type=Path,required=True)
     parser.add_argument('--report',type=Path,required=True);parser.add_argument('--evaluation',type=Path)
-    args=parser.parse_args();build(args.pilot,args.report,args.evaluation)
+    parser.add_argument('--asset-directory',default='wsp_live_results')
+    args=parser.parse_args();build(args.pilot,args.report,args.evaluation,assets_name=args.asset_directory)

@@ -1,7 +1,26 @@
 import json
 import pytest
 
-from weight_space_repair.wsp_live_pilot import render_prompt,run
+from weight_space_repair.wsp_live_pilot import render_prompt,run,episode_deadline
+
+
+def test_episode_deadline_is_explicit_but_cannot_expand_remaining_session_time():
+    assert episode_deadline({},600,2)==90
+    assert episode_deadline(dict(maximum_episode_seconds=180),600,2)==180
+    assert episode_deadline(dict(maximum_episode_seconds=180),100,2)==50
+    for bad in (0,-1,float('nan'),float('inf'),True):
+        with pytest.raises(ValueError,match='positive finite'):
+            episode_deadline(dict(maximum_episode_seconds=bad),600,2)
+
+
+def test_invalid_episode_deadline_stops_before_runtime_or_cli(tmp_path,monkeypatch):
+    monkeypatch.delenv('OPENAI_API_KEY',raising=False);monkeypatch.delenv('OPENAI_BASE_URL',raising=False)
+    contract=tmp_path/'contract.json'
+    contract.write_text(json.dumps(dict(status='authorized_frozen',paid_cap_usd=0,
+        sessions=[dict(limits=dict(maximum_episode_seconds=0,maximum_seconds=1200))])))
+    with pytest.raises(ValueError,match='positive finite'):
+        run(contract,tmp_path/'forbidden')
+    assert not (tmp_path/'forbidden').exists()
 
 
 def test_execution_prompt_contains_actual_limits_and_cases_not_draft_instructions():

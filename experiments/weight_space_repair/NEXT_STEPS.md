@@ -1,5 +1,17 @@
 # Paper 2 next steps
 
+Current handoff: [WSP current status](WSP_CURRENT_STATUS.md),
+[continuation results/plots](WSP_CONTINUATION_RESULTS.md), and
+[aggregate receipt](wsp_current_summary.json). All bounded segments have ended.
+Both natural sessions stopped during baseline rollout at the frozen90s cap;
+there is no natural repair result or original-versus-rich mechanism comparison.
+All4 saved timeout prefixes are byte-exact against prior full references.80 scoped
+tests pass; no process or paid work is queued. The longer deadline is configurable
+and unit-tested; [future template](WSP_NEXT_RUN_TEMPLATE.json) stays disabled until
+a timing check and fresh concrete scope. No automatic retries or completed-work
+relaunches. The next scientific steps remain causal repair and full matched A–F
+evaluation, followed by independent confirmation. Statements below are history.
+
 Latest (2026-11-09 user "continue"): the first segment hit the subscription
 usage limit during audit_network_003. See [preserved results](WSP_LIVE_PILOT_RESULTS.md):
 41 launches,3 valid zero-edit submissions,24 native episodes,30 snapshot units;
