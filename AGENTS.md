@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Blinded calibration LIVE (2026-11-10 user ok lets do it): four fresh audits
+  under artifacts/research_v2/calibration_live_contract_20261110.json and output
+  calibration_live_20261110_v1.48 CLI turns/64 snapshots/32 native episode units,
+  9600s remaining cap,$0paid,0training; oracle already complete, never repeat.
+  Neutral prompts, isolated copies, guarded service and paired final validation.
+  103 scoped tests passed before launch. Inspect terminal/status receipts before
+  continuation; no silent retry or automatic natural repair.
+
 - Calibration oracle COMPLETE (2026-11-10): see calibration_preparation_20261110/
   README.md under experiments/weight_space_repair. Four restored native traces
   byte-match all9 arrays;1,339 actions/174.66s,$0paid,0LLM,0training.99 scoped

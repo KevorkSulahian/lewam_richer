@@ -123,6 +123,11 @@ def run_session(contract,output,*,prompt,kernel,service,transport):
                     if r.get("status")=="complete" and r.get("kind")=="rollout"
                     and r.get("candidate_sha256")==current
                     and r["request"]["model"] in {"edited","both"})
+                if contract.get("require_paired_native_validation"):
+                    episodes=len({case for r in completed
+                        if r.get("status")=="complete" and r.get("kind")=="rollout"
+                        and r.get("candidate_sha256")==current and r["request"]["model"]=="both"
+                        for case in r["request"]["case_ids"]})
                 if kernel.submission is None or episodes<minimum:
                     raise ValueError("final reply lacks a validated patch or required native validation")
                 atomic_json(output/"completion.json",dict(status="submitted",turns=index,thread_id=thread,
