@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Calibration format fix COMPLETE (2026-11-10): see experiments/weight_space_repair/
+  calibration_format_fix_20261110/README.md. JSON-fence alias now wired through
+  session driver only with new contract allow_json_forward=true; literal forward
+  example added to matching prompt.113 scoped tests pass, all3 rejected replies
+  parse offline;0 new calls or dispatch. Existing attempts stay incomplete.
+  New execution needs new source/setup/prompt pins and capacity; no silent retry.
+
 - Blinded calibration TERMINAL (2026-11-10): read experiments/weight_space_repair/
   calibration_results_20261110/RESULTS.md. Three audits stopped on json-vs-forward
   fence mismatch before inference; fourth hit subscription quota after noticing

@@ -47,11 +47,16 @@ def render_prompt(draft,limits,public_catalog):
     return prompt+'\nAVAILABLE PRACTICE IDS\n'+json.dumps(public_catalog,sort_keys=True)
 
 
-def activate_calibration_prompt(draft):
+def activate_calibration_prompt(draft, *, allow_json_forward=False):
     old='STATUS. Frozen preparation only; execution requires a separately authorized native-qualified launcher.'
     if draft.count(old)!=1:
         raise ValueError('unexpected calibration prompt status')
-    return draft.replace(old, 'STATUS. This bounded calibration session is active. Final validation requires model=both on at least two distinct cases with the current patch. Kernel:8GiB,300s/cell,10000 output characters. Whole-tensor-only rescaling is rejected. There is no sealed endpoint in this scope.')
+    prompt=draft.replace(old, 'STATUS. This bounded calibration session is active. Final validation requires model=both on at least two distinct cases with the current patch. Kernel:8GiB,300s/cell,10000 output characters. Whole-tensor-only rescaling is rejected. There is no sealed endpoint in this scope.')
+
+    if allow_json_forward:
+        prompt += '\nFORWARD FORMAT EXAMPLE (one block, no surrounding prose):\n```forward\n{"kind":"rollout","model":"both","case_ids":["episode_000","episode_001"],"capture_attention":false}\n```\nA json fence is also accepted ONLY for this same validated forward-request schema. It never executes Python. Case eligibility, budgets and final validation remain enforced.\n'
+    return prompt
+
 
 
 def run(contract_path,output):
@@ -118,11 +123,11 @@ def run(contract_path,output):
         else:
             prompt_path=setup/f"{planned['profile']}_repair_prompt.txt"
         limits=planned['limits'];patch_limits=PatchLimits(**limits['patch_limits'])
-        prompt=activate_calibration_prompt(prompt_path.read_text())
+        prompt=activate_calibration_prompt(prompt_path.read_text(),allow_json_forward=c.get('allow_json_forward') is True)
         (root/'prompt.txt').write_text(prompt)
         driver_contract=dict(status='authorized_frozen',execution_enabled=True,paid_cap_usd=0,
             max_llm_turns=limits['max_llm_turns'],minimum_native_validation_episodes=limits['minimum_native_validation_episodes'],
-            require_paired_native_validation=True,
+            require_paired_native_validation=True,allow_json_forward=c.get('allow_json_forward') is True,
             prompt_sha256=sha256_file(root/'prompt.txt'),feedback_character_limit=10000)
         atomic_json(root/'contract.json',dict(planned=planned,prompt_sha256=driver_contract['prompt_sha256'],
             prepared_prompt_sha256=sha256_file(prompt_path),checkpoint_sha256=profile['checkpoint_sha256'],

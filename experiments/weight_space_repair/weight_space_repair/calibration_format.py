@@ -1,6 +1,7 @@
-"""Opt-in future protocol: accept a schema-valid JSON fence as a forward block.
+"""Opt-in protocol: accept a schema-valid JSON fence as a forward block.
 
-Not connected to the frozen 2026-11-10 live attempt. No dispatch or execution.
+Enabled only by a new driver contract; the frozen first attempt stays strict.
+This parser performs no dispatch or execution.
 """
 import json
 import re

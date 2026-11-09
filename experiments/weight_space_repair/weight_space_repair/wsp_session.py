@@ -115,7 +115,11 @@ def run_session(contract,output,*,prompt,kernel,service,transport):
             thread=audit["thread_id"]
             atomic_json(directory/"audit.json",{k:v for k,v in audit.items() if k!="text"})
             (directory/"reply.txt").write_text(audit["text"])
-            kind,body=parse_action(audit["text"])
+            if contract.get("allow_json_forward") is True:
+                from .calibration_format import parse_calibration_action
+                kind,body=parse_calibration_action(audit["text"],allow_json_forward=True)
+            else:
+                kind,body=parse_action(audit["text"])
             if kind=="final":
                 current=patch_identity(kernel.submission) if kernel.submission is not None else None
                 completed=[json.loads(p.read_text()) for p in service.directory.glob("*.json")]

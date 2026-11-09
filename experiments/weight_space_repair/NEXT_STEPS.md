@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Latest: [format fix implemented and verified](calibration_format_fix_20261110/README.md).
+113 scoped tests pass; full-session opt-in adapter and explicit prompt example
+are ready. Historical failures are preserved; no new run or quota probe occurred.
+
 Latest: [blinded calibration terminal results](calibration_results_20261110/RESULTS.md).
 Three format stops and one subscription-quota stop; no final/native-tested repair.
 The proposed format adapter passed six offline tests but is not active.

@@ -1,0 +1,67 @@
+{
+  "status": "implemented_verified_no_execution",
+  "protocol": "calibration_json_forward_v2",
+  "required_contract_field": {
+    "allow_json_forward": true
+  },
+  "replayed_requests": [
+    {
+      "session": "audit_000",
+      "reply_sha256": "581940e590affe8572c2205ecc13e60c6d76d196df79c09b4e06304c4bdf3a63",
+      "kind": "forward",
+      "request": {
+        "case_ids": [
+          "episode_000",
+          "episode_001"
+        ],
+        "kind": "rollout",
+        "model": "both"
+      },
+      "dispatched": false
+    },
+    {
+      "session": "audit_001",
+      "reply_sha256": "5ba19f5dd0b6026fa69acf0b10059f9eba6bab10efc43cc0d8eb9578aa2b5856",
+      "kind": "forward",
+      "request": {
+        "case_ids": [
+          "episode_000",
+          "episode_001"
+        ],
+        "kind": "rollout",
+        "model": "original"
+      },
+      "dispatched": false
+    },
+    {
+      "session": "audit_002",
+      "reply_sha256": "581940e590affe8572c2205ecc13e60c6d76d196df79c09b4e06304c4bdf3a63",
+      "kind": "forward",
+      "request": {
+        "case_ids": [
+          "episode_000",
+          "episode_001"
+        ],
+        "kind": "rollout",
+        "model": "both"
+      },
+      "dispatched": false
+    }
+  ],
+  "rendered_prompt_previews": {
+    "audit_003.txt": "924f469d6689288265b8bb6e2533499375a6b5985f6d42ed2a17bd03d516c202",
+    "audit_001.txt": "653b03254f552b6d2b3ca25a4bb66bedb9aca377042e300b78e0cf4a84d93e5f",
+    "audit_002.txt": "eb580ddfb0d8a76f401d072f102c22ee82c309729b6e2fa4ef492b3ca62d7e8b",
+    "audit_000.txt": "fd7883a6bd76f247a66bc1e64dc989d1646695e468eddbe68a0db8a58e28983f"
+  },
+  "preview_root": "/home/hero/lewam_richer/artifacts/research_v2/calibration_prompts_format_v2_20261110",
+  "source_hashes": {
+    "calibration_format.py": "7e915cab3e25eb016aae989aaa3a23c565924d72669b840b72ea74a6dcac6aed",
+    "calibration_live.py": "1e5b6c24cafc916735c918b6809547e53dad60271ca963db62af4833ee13ba3d",
+    "wsp_session.py": "ff6dca72190708eafe6af36cc0355cbe2e9d4d9cce5e6536ceec7b3846166baf"
+  },
+  "model_calls": 0,
+  "simulator_actions": 0,
+  "paid_jobs": 0,
+  "historical_attempts_reclassified": false
+}
