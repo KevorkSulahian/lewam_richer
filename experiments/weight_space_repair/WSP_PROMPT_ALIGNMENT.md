@@ -1,5 +1,20 @@
 # Prompt and harness alignment for the prepared WSP suite
 
+Live update (2026-11-09): native and full-feedback qualification passed; the
+separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json` is active. Exact rendered
+prompts and hashes are saved per session in the live artifact root. Rendering
+replaces disabled-draft language with actual limits/authorization and appends the
+public practice-ID catalog. It preserves the remaining prepared prompt. Audits
+have12 turns/10 cells/16 snapshot units/6 episode units; natural sessions20/16/32/8.
+All require two current-patch native episodes. The8GiB kernel and FP32 caps are
+now fixed for this pilot, not reference-prescribed. Native geometry/stages and
+lossless activation/attention arrays are supplied; RGB remains available as an
+array, with no image attachment or video-viewing tool in the tool-free dialogue.
+The stricter AST also disallows `globals`/`vars` and arbitrary file access; rejected
+cells are logged and consume the cell budget. These extra restrictions may cost
+turns and must not be hidden in a capability claim. Statements below about no
+live calls / unfrozen drafts describe the earlier preparation milestone.
+
 Target: the [actual first50-pass Experiment8 prompt](https://github.com/RikiyaT/lm_understand-logs/blob/main/exp8_math/runs/p50c/turns/t001/prompt.txt),
 SHA-256 `b676831fd616c469722e7e34accec542c12a5558eb7ff62e5d4a1722d6031aac`.
 Reference authors: Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab; published

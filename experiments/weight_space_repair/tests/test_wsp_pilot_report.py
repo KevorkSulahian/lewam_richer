@@ -27,3 +27,21 @@ def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
     assert 'final_patch_stats' not in summary['sessions'][0]
     assert 'stopped_no_retry' in report.read_text()
     assert (tmp_path/'wsp_live_results/practice.png').exists()
+    # Fresh outcomes must remain separate from the successful exposed trial.
+    from weight_space_repair.checkpoints import sha256_file
+    from weight_space_repair.comparison import summarize
+    endpoint=tmp_path/'endpoint'
+    outcomes=[dict(initialization=i,flow_seed=42,outcomes=dict(A=i<4,F=i in (0,1,2,4))) for i in range(8)]
+    save(endpoint/'records.json',outcomes)
+    save(endpoint/'summary.json',dict(comparisons=summarize(outcomes,replicates=100,seed=7)))
+    save(endpoint/'completion.json',dict(status='complete',files={
+        name:sha256_file(endpoint/name) for name in ('records.json','summary.json')}))
+    evaluation=tmp_path/'evaluation'
+    save(evaluation/'plan.json',dict(jobs=[dict(profile='X',output=str(endpoint))]))
+    save(evaluation/'completion.json',dict(status='finished'))
+    report2=tmp_path/'with_endpoint/report.md';report2.parent.mkdir()
+    result=build(pilot,report2,evaluation)
+    delta=result['evaluation_results']['X']['comparisons']['F_minus_A']
+    assert delta['repaired']==delta['regressed']==1 and delta['difference']==0
+    assert '4/8 frozen versus 4/8 edited' in report2.read_text()
+    assert (report2.parent/'wsp_live_results/fresh_endpoint.png').exists()

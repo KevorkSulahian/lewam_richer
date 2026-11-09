@@ -45,6 +45,9 @@ def build(pilot, report, evaluation=None):
         name = planned['session_id']; root = pilot/name
         result = read(root/'result.json') if (root/'result.json').exists() else dict(status='not_started')
         record = dict(session=name, result=result, planned_limits=planned['limits'])
+        if (root/'prompt.txt').exists():
+            record['prompt_sha256'] = sha256_file(root/'prompt.txt')
+            record['session_contract'] = read(root/'contract.json')
         turns = sorted((root/'session').glob('turn_*'))
         record['llm_launches'] = sum((p/'intent.json').exists() for p in turns)
         record['completed_turns'] = sum((p/'audit.json').exists() for p in turns)
@@ -72,6 +75,11 @@ def build(pilot, report, evaluation=None):
                     trial = dict(session=name, request=path.stem, case=case, model=model,
                         candidate=dispatch.get('candidate_sha256') if model=='edited' else None,
                         success=bool(outcome['native_success']), failure_category=outcome['descriptive_failure_category'])
+                    if 'trace_sha256' in outcome:
+                        trace = root/'kernel/work/forward'/outcome['trace_result_array']
+                        if sha256_file(trace) != outcome['trace_sha256']:
+                            raise ValueError('practice trace readback failed')
+                        trial['trace_sha256'] = outcome['trace_sha256']
                     all_trials.append(trial)
                     grouped.setdefault(model, np.full(16, np.nan))[int(case.split('_')[-1])] = int(trial['success'])
             for model, values in grouped.items():
@@ -132,14 +140,40 @@ def build(pilot, report, evaluation=None):
         ax.tick_params(axis='y',labelsize=8)
         fig.tight_layout();fig.savefig(assets/'practice.png',dpi=160);plt.close(fig)
     summary['practice_trials'] = all_trials
+    endpoint_lines = []
     if evaluation:
         evaluation = Path(evaluation)
         summary['evaluation_plan'] = read(evaluation/'plan.json')
         summary['evaluation_completion'] = read(evaluation/'completion.json')
         summary['evaluation_results'] = {}
-        for job in summary['evaluation_plan']['jobs']:
+        jobs = summary['evaluation_plan']['jobs']
+        if jobs:
+            endpoint_figure, endpoint_axes = plt.subplots(1,len(jobs),figsize=(6*len(jobs),3.5),squeeze=False)
+        for column, job in enumerate(jobs):
             endpoint = Path(job['output'])
+            receipt = read(endpoint/'completion.json')
+            if receipt['status']!='complete' or any(sha256_file(endpoint/name)!=digest for name,digest in receipt['files'].items()):
+                raise ValueError('endpoint readback failed')
             summary['evaluation_results'][job['profile']] = read(endpoint/'summary.json')
+            outcomes = read(endpoint/'records.json')
+            comparison = summary['evaluation_results'][job['profile']]['comparisons']['F_minus_A']
+            values = np.array([[int(row['outcomes'][arm]) for row in outcomes] for arm in ('A','F')])
+            ax=endpoint_axes[0,column]
+            ax.imshow(values,cmap=ListedColormap(['#ba684e','#39836d']),vmin=0,vmax=1,aspect='auto')
+            for y,x in np.ndindex(values.shape):
+                ax.text(x,y,'S' if values[y,x] else 'F',ha='center',va='center',color='white')
+            ax.set(xticks=range(len(outcomes)),xticklabels=[row['initialization'] for row in outcomes],
+                yticks=[0,1],yticklabels=['Frozen source','Fixed LLM edit'],xlabel='Fresh initialization index',
+                title='Original LeWAM' if job['profile']=='X' else 'New FIT-rich LeWAM')
+            lo,hi=comparison['paired_interval95']
+            ax.text(.5,-.35,f"Difference {100*comparison['difference']:+.1f}pp; descriptive 95% CI [{100*lo:+.1f}, {100*hi:+.1f}]pp\n"
+                f"{comparison['repaired']} repaired / {comparison['regressed']} regressed",transform=ax.transAxes,ha='center',fontsize=9)
+            endpoint_lines += [f"- {profiles[job['profile']]['identity']}: {int(values[0].sum())}/{len(outcomes)} frozen versus "
+                f"{int(values[1].sum())}/{len(outcomes)} edited; {comparison['repaired']} repaired, {comparison['regressed']} regressed; "
+                f"difference {100*comparison['difference']:+.1f}pp, descriptive paired 95% interval [{100*lo:+.1f}, {100*hi:+.1f}]pp."]
+        if jobs:
+            endpoint_figure.suptitle('Predeclared eight-start pilot endpoint; one flow draw per start')
+            endpoint_figure.tight_layout();endpoint_figure.savefig(assets/'fresh_endpoint.png',dpi=170,bbox_inches='tight');plt.close(endpoint_figure)
     atomic_json(assets/'summary.json',summary)
     lines = ['# Bounded live Weight-Space Programming pilot', '',
         'This report records the completed attempt, including abstentions, invalid submissions and budget stops. '
@@ -159,6 +193,12 @@ def build(pilot, report, evaluation=None):
         '- Attention is observational. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
         '- This small pilot is not an exact replication of the reference budget, full A–F evaluation, or sufficient evidence for a general repair claim.', '',
         f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary](wsp_live_results/summary.json).", '']
+    if endpoint_lines:
+        lines += ['## Fixed natural submissions on fresh starts', '', *endpoint_lines, '',
+            '![Fresh-start endpoint](wsp_live_results/fresh_endpoint.png)', '',
+            'Eight starts and one flow draw support only an exploratory estimate. No endpoint was used to select or refine the submitted patch.', '']
+    elif evaluation:
+        lines += ['## Fresh-start endpoint', '', 'No valid nonzero natural submission qualified; no endpoint rollout was launched.', '']
     for record in summary['sessions']:
         if record['result']['status']=='submitted':
             lines += [f"## {record['session']}", '',f"[Editor’s final statement](wsp_live_results/{record['session']}_final.txt) (claims require independent checks).", '']
