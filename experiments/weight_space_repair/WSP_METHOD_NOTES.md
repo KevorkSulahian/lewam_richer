@@ -1,5 +1,25 @@
 # Weight-Space Programming: techniques to retain
 
+## New direct robot precedents — search2026-11-09
+
+These primary sources update the earlier shortlist:
+
+- [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/html/2611.09376v1),
+  November6 preprint: Astra, pi0.5 lexical repair, and FastWAM policy investigations.
+  Separate retained lexical improvements from declined recovery/robustness edits.
+  Public artifact links are described as forthcoming in this revision.
+- [Robotics Weight Editing](https://cuzyoung.github.io/robotics-weight-editing/en/),
+  author project report: Opus5.5, pi0.5 prefix repair and action-tempo changes,
+  with closed-form weight fitting and subsequent real-robot tests. This is a
+  different protocol from strict no-training iterative WSP.
+
+Treat results as author-reported, not independently reproduced here. Action-only
+evaluation of a world-action architecture does not demonstrate repair of its
+predictive dynamics. A generic first-application-to-robotics novelty claim is no
+longer defensible; our controlled original/rich and causal-localization questions
+still require distinct empirical evidence. No run, installation or model call was
+performed in this literature update. The previous implementation review follows.
+
 Updated2026-11-09. User preference: search Weight-Space Programming (WSP)
 and direct replications/follow-ups. General model-editing papers are background,
 not substitutes for general-purpose LLMs reasoning about and writing weights.

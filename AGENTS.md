@@ -1,5 +1,11 @@
 # Project collaboration preferences
 
+- New closest robot literature found2026-11-09: read the first section of
+  experiments/weight_space_repair/WSP_METHOD_NOTES.md before planning Paper2.
+  arXiv2611.09376 and the Robotics Weight Editing author report directly overlap
+  robot WSP. Distinguish lexical repair, motor-policy repair and predictive-world
+  dynamics; do not claim first robot/VLA WSP. No new experimental scope is implied.
+
 - Retry180 COMPLETE: read experiments/weight_space_repair/WSP_RETRY_180_RESULTS.md.
   Both17-turn sessions completed: original tested1,536-weight MLP attenuation;
   rich tested1-weight gripper-flow bias. Both preserved the selected success but
