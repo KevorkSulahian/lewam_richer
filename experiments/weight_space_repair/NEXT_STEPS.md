@@ -1,5 +1,13 @@
 # Paper 2 next steps
 
+Fresh user "then do it again": [Retry180 contract](WSP_RETRY_180_20261109_CONTRACT.json)
+is active for original/new FIT-rich natural sessions only. Both full400-action
+timing baselines passed byte-exact replay under180s before launch (39.08s/38.17s).
+Root `artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1`.
+Forty subscription CLI launches/4800s local maximum; no paid jobs/training.
+No completed control audit is repeated. Read saved receipts instead of relaunching.
+Older terminal notes below describe the preceding segments.
+
 Current handoff: [WSP current status](WSP_CURRENT_STATUS.md),
 [continuation results/plots](WSP_CONTINUATION_RESULTS.md), and
 [aggregate receipt](wsp_current_summary.json). All bounded segments have ended.

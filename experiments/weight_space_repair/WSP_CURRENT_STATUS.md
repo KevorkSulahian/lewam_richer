@@ -1,5 +1,12 @@
 # Paper 2: current WSP evidence
 
+New authorization update: the user asked "then do it again". Retry180 is active
+under `WSP_RETRY_180_20261109_CONTRACT.json`, for the two natural sessions only.
+Both exposed400-action timing checks passed byte-exact replay before launch
+(39.08s original,38.17s rich). New episode cap180s; final evaluator3600s/profile.
+The historical summary below describes the earlier stopped segments, not the
+new retry’s outcome. No control audit is repeated; no paid jobs or training.
+
 Updated 2026-11-09 after the user’s continuation. The bounded attempts have ended;
 no process or follow-on run is queued. **No natural-failure repair has been
 demonstrated.** Both natural sessions stopped during baseline measurement, before

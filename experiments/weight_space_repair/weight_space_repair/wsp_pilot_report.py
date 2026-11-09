@@ -114,6 +114,7 @@ def build(pilot, report, evaluation=None, *, assets_name='wsp_live_results'):
             if not trace.exists(): continue
             failure=read(path)
             partials.append(dict(session=name,case=path.parent.name,steps=failure['steps'],
+                episode_cap_seconds=planned['limits'].get('maximum_episode_seconds',90),
                 model_identity=profiles[planned['profile']]['identity'],
                 error=failure['error'],partial_trace_sha256=sha256_file(trace),
                 partial_trace=str(trace.resolve()),task_outcome=None))
@@ -286,7 +287,7 @@ def build(pilot, report, evaluation=None, *, assets_name='wsp_live_results'):
             'Whole failed batches remain conservatively charged; requested but undispatched cases are not completed episodes. '
             'A completed outcome inside an interrupted batch is marked operator-only and was not delivered to the editor.', '',
             f'![Saved timeout prefixes]({assets_name}/timeouts.png)', '',
-            'The 90-second episode cap stopped these runs before the 400-action horizon. These are engineering failures, not task failures or negative repair results.', '']
+            f"Frozen episode caps were {sorted({r['episode_cap_seconds'] for r in partials})} seconds. These runs stopped before the 400-action horizon. These are engineering failures, not task failures or negative repair results.", '']
         if summary.get('runtime_prefix_audit'):
             audit=summary['runtime_prefix_audit']
             lines += [f"Saved-prefix replay audit: {len(audit['rows'])} prefixes; all byte-exact against their prior full references: "

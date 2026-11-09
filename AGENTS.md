@@ -1,5 +1,11 @@
 # Project collaboration preferences
 
+- Retry180 is NOW RUNNING under WSP_RETRY_180_20261109_CONTRACT.json. Timing
+  gate passed both400-action baselines byte-exact (39.08s original,38.17s rich).
+  Root artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1.
+  Inspect exact saved status/receipts; do not duplicate or edit pinned helpers
+  while active. Fresh user authorization below governs this retry. No paid jobs.
+
 - Fresh user "then do it again" (2026-11-09) authorizes a new bounded retry of
   the TWO NATURAL sessions, not old control audits. First qualify180s native
   deadline on2 exposed400-action baselines under WSP_TIMING_180_20261109_CONTRACT.json
