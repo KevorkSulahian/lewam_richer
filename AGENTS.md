@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Blinded calibration TERMINAL (2026-11-10): read experiments/weight_space_repair/
+  calibration_results_20261110/RESULTS.md. Three audits stopped on json-vs-forward
+  fence mismatch before inference; fourth hit subscription quota after noticing
+  and editing the injected rich x-bias.13 launches/12 audited turns,8 snapshot
+  units,2 baseline episodes/519 actions,0 final submissions,0 candidate native
+  tests,$0paid,0training. No editor recovery claim. Sources unchanged; no active
+  audit. Keep all failures. An offline tested opt-in JSON-fence adapter exists
+  but is not wired into execution; no automatic retry under unused reservations.
+
 - Blinded calibration LIVE (2026-11-10 user ok lets do it): four fresh audits
   under artifacts/research_v2/calibration_live_contract_20261110.json and output
   calibration_live_20261110_v1.48 CLI turns/64 snapshots/32 native episode units,

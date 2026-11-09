@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Latest: [blinded calibration terminal results](calibration_results_20261110/RESULTS.md).
+Three format stops and one subscription-quota stop; no final/native-tested repair.
+The proposed format adapter passed six offline tests but is not active.
+No audit is running; preserve incomplete candidate and all earlier attempts.
+
 Latest: blinded prompts prepared; four native inverse checks passed byte-exact
 (1,339 actions,174.66s);99 scoped tests pass. See
 [calibration status](calibration_preparation_20261110/README.md).
