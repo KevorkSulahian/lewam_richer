@@ -1,0 +1,108 @@
+{
+  "status": "prepared_disabled",
+  "execution_enabled": false,
+  "launchable": false,
+  "paid_cap_usd": 0,
+  "training_updates": 0,
+  "automatic_retries": 0,
+  "scope": "New calibration condition on exposed practice starts; not independent confirmation or a retry of archived sessions",
+  "profiles": {
+    "X": {
+      "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+      "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae"
+    },
+    "Y": {
+      "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+      "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad"
+    }
+  },
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "sessions": [
+    {
+      "id": "calibration_X_bias",
+      "profile": "X",
+      "condition": "bias"
+    },
+    {
+      "id": "calibration_X_unchanged",
+      "profile": "X",
+      "condition": "unchanged"
+    },
+    {
+      "id": "calibration_Y_bias",
+      "profile": "Y",
+      "condition": "bias"
+    },
+    {
+      "id": "calibration_Y_unchanged",
+      "profile": "Y",
+      "condition": "unchanged"
+    }
+  ],
+  "blinding": "Evaluator assigns randomized neutral IDs before prompts; private keys excluded from public export",
+  "fault": {
+    "parameter": "action_out.1.bias",
+    "index": 0,
+    "amount": 0.25,
+    "qualification": "reuse measured first-eight qualification; no new claim of independent fault qualification"
+  },
+  "practice_cases": [
+    "episode_000",
+    "episode_001",
+    "episode_002",
+    "episode_003",
+    "episode_004",
+    "episode_005",
+    "episode_006",
+    "episode_007"
+  ],
+  "editor_clean_reference_access": false,
+  "per_session": {
+    "llm_turns": 12,
+    "kernel_cells": 10,
+    "snapshot_policy_units": 16,
+    "episode_policy_units": 8,
+    "episode_seconds": 180,
+    "total_seconds": 2400
+  },
+  "total": {
+    "llm_launches": 48,
+    "snapshot_policy_units": 64,
+    "episode_policy_units": 36,
+    "oracle_episodes": 4,
+    "total_seconds": 10800
+  },
+  "oracle": {
+    "cases": [
+      "episode_000",
+      "episode_002"
+    ],
+    "per_source": 2,
+    "checks": [
+      "restored tensor hashes equal clean source",
+      "full saved-native trace equality",
+      "180-second timing qualification"
+    ],
+    "failure_action": "stop all editor sessions"
+  },
+  "scoring": {
+    "coordinate_recovery": "report support overlap and weight distance; not the behavioral endpoint",
+    "behavior": "paired repairs/regressions on selected exposed cases",
+    "minimum_final_validation_pairs": 2,
+    "promotion": "No automatic natural-run promotion; review all four audits and oracle receipts",
+    "reliability": "one editor search per source/condition; descriptive calibration only"
+  },
+  "conditions_before_launch": [
+    "fresh explicit authorization of this scope",
+    "frozen source/prompt/output hashes",
+    "neutral public export and private-path leak audit",
+    "oracle native qualification"
+  ],
+  "sealed_endpoint_access": false,
+  "estimates": {
+    "wall_time_cap_hours": 3,
+    "paid_spend": 0,
+    "interpretation": "upper resource caps; no predicted success or invoice"
+  }
+}

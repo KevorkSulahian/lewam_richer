@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Calibration service/evidence (2026-11-10): new guarded CalibrationService,
+  eight saved-trace packs/270 temporal observations, and CALIBRATION_BOUNDED_SCOPE.json
+  are prepared.97 scoped tests pass. Scope is disabled:4 audits,48 CLI launches,
+  64 snapshot units,36 total policy episodes including4 oracle,3h cap,$0paid.
+  Needs frozen neutral exports/prompts and native oracle qualification before
+  separately authorized execution. Private packs must not enter blind prompts.
+
 - Calibration preparation (2026-11-10): see experiments/weight_space_repair/
   calibration_preparation_20261110/README.md. Initial exposure registry, temporal
   schema, private bias inverse and disabled draft contract are implemented;
