@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- WSP native qualification COMPLETE (2026-11-09): read
+  experiments/weight_space_repair/WSP_QUALIFICATION_RESULTS.md. Both full kernels,
+ 192 exact attention chunks,noop parity,prefixes and direction grid passed.224
+  predictions,4 short prefixes,32 fault episodes,8267actions/1193.23s,$0paid,no LLM.
+  First8: original5/8,rich6/8; injected bias both2/8; head suppression6/8,7/8.
+  Bias changes qualify descriptively; head changes do NOT qualify as faults.
+  Preserve all; no significance/mechanism/repair claim. New feedback qualifier
+  checks4 snapshots with full activations plus2 saved-state summaries,0newactions,
+  before bounded live WSP under the current do-it task. Earlier no-run notes
+  describe completed preparation, not a request to stop current authorized work.
+
 - Fresh user do it (2026-11-09) authorizes WSP native qualification first.
   WSP_QUALIFICATION_20261109_CONTRACT.json freezes one local hour/$0paid/no LLM:
   both models,192 matched attention snapshots,noop/kernel/prefix parity,20

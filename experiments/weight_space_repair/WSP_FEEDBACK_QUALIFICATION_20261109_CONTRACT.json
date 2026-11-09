@@ -1,0 +1,33 @@
+{
+  "status": "authorized_frozen",
+  "paid_cap_usd": 0,
+  "llm_call_cap": 0,
+  "maximum_seconds": 900,
+  "model_prediction_cap": 4,
+  "simulator_action_cap": 0,
+  "qualification_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_qualification_20261109_v1",
+  "qualification_sha256": "bfcf6d443c1970aa6d6d350788d7b6650512ad9dc6100a56ecd4bd66f9f32d9f",
+  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4",
+  "evidence": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_llm_ready_20261108_v2/evidence.json",
+  "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+  "dataset_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+  "patch_limits": {
+    "max_changed_parameters": 65536,
+    "max_fraction": 0.01,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 500.0
+  },
+  "snapshots": [
+    "snapshot_000",
+    "snapshot_001"
+  ],
+  "saved_episode_controls": [
+    "network_001",
+    "network_005"
+  ],
+  "source_hashes": {
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_feedback.py": "6bee1cb3921bf9bc2f4f6e384b2eac99c3fadea535273be14fd1609bde518bec",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_feedback_qualification.py": "ade006601af1b1dd74f3c73aa4b2833ce6a7bd8d2253f7e34ea315f1b52d6e4e"
+  },
+  "scope": "qualify full activation hooks and saved-state geometry feedback; no LLM, no additional task actions, no training"
+}
