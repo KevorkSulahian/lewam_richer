@@ -43,7 +43,15 @@ def prepare(pilot, output):
                 or result['patch_identity'] != final['candidate_sha256']):
             raise ValueError('final patch binding changed')
         profile = profiles[label]
-        limits = next(s['limits']['patch_limits'] for s in c['sessions'] if s['session_id'] == f'repair_{label}')
+        planned = next(s['limits'] for s in c['sessions'] if s['session_id'] == f'repair_{label}')
+        dispatches = [json.loads(p.read_text()) for p in (root/'forward_requests').glob('*.json')]
+        validated = sum(len(r['request']['case_ids']) for r in dispatches
+            if r.get('status')=='complete' and r.get('kind')=='rollout'
+            and r.get('candidate_sha256')==final['candidate_sha256']
+            and r['request']['model'] in {'edited','both'})
+        if validated < planned['minimum_native_validation_episodes'] or validated != final['edited_policy_validation_episodes']:
+            raise ValueError('final current-patch native validation is not supported by dispatch receipts')
+        limits = planned['patch_limits']
         store = WeightStore(Path(profile['checkpoint']), expected_sha256=profile['checkpoint_sha256'],
                             editable=profile['editable'], limits=PatchLimits(**limits))
         stats = store.import_patch(patch)

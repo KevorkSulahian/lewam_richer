@@ -86,6 +86,22 @@ def build(pilot, report, evaluation=None):
             record['final_patch_stats'] = stats
             record['final_patch_identity'] = final['candidate_sha256']
             record['final_native_validation_episodes'] = final['edited_policy_validation_episodes']
+            baseline, submitted = {}, {}
+            for trial in all_trials:
+                if trial['session'] != name:
+                    continue
+                group = baseline if trial['model']=='original' else submitted if trial['candidate']==final['candidate_sha256'] else None
+                if group is not None:
+                    if trial['case'] in group and group[trial['case']] != trial['success']:
+                        raise ValueError('same candidate/case has conflicting native outcomes')
+                    group[trial['case']] = trial['success']
+            matched = sorted(baseline.keys() & submitted.keys())
+            record['final_exposed_practice_pairs'] = dict(cases=matched,
+                source_successes=sum(baseline[k] for k in matched),
+                edited_successes=sum(submitted[k] for k in matched),
+                repaired=sum(not baseline[k] and submitted[k] for k in matched),
+                regressed=sum(baseline[k] and not submitted[k] for k in matched),
+                interpretation='audited copy is baseline; exposed practice, not independent evaluation')
             (assets/f'{name}_final.txt').write_text((root/'final.txt').read_text())
             if 'control_label' in planned:
                 truth = controls[planned['control_label']]
@@ -146,6 +162,11 @@ def build(pilot, report, evaluation=None):
     for record in summary['sessions']:
         if record['result']['status']=='submitted':
             lines += [f"## {record['session']}", '',f"[Editor’s final statement](wsp_live_results/{record['session']}_final.txt) (claims require independent checks).", '']
+            pairs = record['final_exposed_practice_pairs']
+            lines += [f"Final-patch exposed practice: {len(pairs['cases'])} matched cases; "
+                f"{pairs['source_successes']} baseline successes, {pairs['edited_successes']} edited successes, "
+                f"{pairs['repaired']} repaired and {pairs['regressed']} regressed. "
+                'For controls, baseline means the audited copy, including its injection.', '']
         elif record['result'].get('error'):
             lines += [f"## {record['session']}", '',record['result']['error'], '']
     report.write_text('\n'.join(lines))
