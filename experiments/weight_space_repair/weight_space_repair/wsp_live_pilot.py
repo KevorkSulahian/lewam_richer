@@ -54,6 +54,10 @@ def run(contract_path,output):
         raise ValueError('API key/base URL environment is not allowed for this subscription pilot')
     for planned in c.get('sessions',[]):
         episode_deadline(planned['limits'],planned['limits']['maximum_seconds'],1)
+    if c.get('timing_qualification_root'):
+        from .wsp_timing_qualification import require_timing
+        require_timing(c['timing_qualification_root'],c['timing_qualification_sha256'],
+                       max(s['limits'].get('maximum_episode_seconds',90) for s in c['sessions']))
     qualification=Path(c['qualification_root'])
     q=json.loads((qualification/'completion.json').read_text())
     if q['status']!='complete' or sha256_file(qualification/'completion.json')!=c['qualification_sha256']:

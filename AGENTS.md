@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Fresh user "then do it again" (2026-11-09) authorizes a new bounded retry of
+  the TWO NATURAL sessions, not old control audits. First qualify180s native
+  deadline on2 exposed400-action baselines under WSP_TIMING_180_20261109_CONTRACT.json
+  (600s local,$0paid,0LLM). Only after exact full replay passes: original+new FIT-rich,
+  gpt-6-astra/max subscription CLI,40 launches/4800s total,180s episodes; same
+  patch/snapshot/episode limits and unused8 endpoint seeds. Endpoint total cap
+ 3600s/profile accommodates16 episodes at180s plus setup; no extra seeds/cases.
+  No training,paid API/Modal,model fallback,old audit rerun or silent retry. Preserve
+  all previous stops. Freeze actual retry contract/hashes after timing passes.
+  Earlier consumed scopes below are history; this is fresh explicit authorization.
+
 - WSP bounded continuation COMPLETE (2026-11-09): read
   experiments/weight_space_repair/WSP_CURRENT_STATUS.md and
   WSP_CONTINUATION_RESULTS.md. All four continuation sessions stopped at the
