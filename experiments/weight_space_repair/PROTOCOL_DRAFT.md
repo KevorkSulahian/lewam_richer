@@ -4,6 +4,19 @@ Status: DRAFT for sign-off. The confirmation study has not been executed. Freezi
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
 
+## Current WSP pilot — 2026-11-09
+
+Native qualification is complete; read [results](WSP_QUALIFICATION_RESULTS.md).
+The separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json` now bounds six blind
+audits and two natural repair attempts, using full tensors, persistent numerical
+kernel, max-effort subscription reasoning and counted native forwards. Action-only
+edit scope, FP32 patch limits and much smaller budgets are disclosed adaptations.
+Bias changes qualified descriptively as damaging; suppressed heads did not.
+The predeclared eight-start endpoint is exploratory and does not freeze or execute
+this draft confirmation protocol. Numerical gates below remain our proposals,
+not requirements from the specification/reference. Earlier strict-audit0/2 was
+corrected by accepting the reference’s exact benign startup notice; no rerun.
+
 ## Latest bounded pilot — 2026-11-08
 
 See [DIAGNOSIS_PILOT_RESULTS.md](DIAGNOSIS_PILOT_RESULTS.md). Original/new FIT-rich

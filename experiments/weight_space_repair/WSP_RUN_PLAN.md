@@ -1,5 +1,13 @@
 # Four-part WSP setup and staged run plan
 
+Execution update, 2026-11-09: [native qualification](WSP_QUALIFICATION_RESULTS.md)
+and grounded activation/geometry feedback qualification passed. The subsequent
+user “do it” starts the separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json`
+under local compute and subscription CLI, no paid services or training. Its actual
+limits replace the draft limits only for that bounded pilot. The plan below
+records the original preparation milestone. Full A–F and reference-scale budgets
+are not executed by this pilot. Check `AGENTS.md` and current receipts first.
+
 2026-11-09. **Preparation only. Research execution is disabled.** The user's
 instruction authorizes making the setups available before any runs. No LLM call,
 LeWAM forward pass, simulator action, training update or real checkpoint edit is

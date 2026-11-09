@@ -1,0 +1,29 @@
+import json
+
+from weight_space_repair.wsp_pilot_report import build
+
+
+def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
+    def save(path, value):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(value))
+    pilot=tmp_path/'pilot'; setup=tmp_path/'setup'; qualification=tmp_path/'q'
+    save(pilot/'completion.json', dict(status='bounded_pilot_finished'))
+    save(pilot/'intent.json', dict(setup_root=str(setup),qualification_root=str(qualification),
+        model='gpt-6-astra',reasoning_effort='max',sessions=[dict(session_id='repair_X',profile='X',limits={})]))
+    save(setup/'profiles_private.json',dict(X=dict(identity='original')))
+    save(qualification/'controls/private_qualification_receipts.json',{})
+    root=pilot/'repair_X'
+    save(root/'result.json',dict(status='stopped_no_retry',error='turn budget exhausted'))
+    save(root/'session/turn_0001/intent.json',{})
+    save(root/'forward_requests/turn_0002.json',dict(kind='rollout',status='complete',candidate_sha256='abc',
+        request=dict(case_ids=['episode_000'],model='edited'),
+        result=dict(episode_000=dict(edited=dict(native_success=True,descriptive_failure_category='success')))))
+    report=tmp_path/'report.md'
+    summary=build(pilot,report)
+    assert summary['rollout_policy_units']==1
+    assert summary['llm_launches']==1
+    assert summary['practice_trials'][0]['success']
+    assert 'final_patch_stats' not in summary['sessions'][0]
+    assert 'stopped_no_retry' in report.read_text()
+    assert (tmp_path/'wsp_live_results/practice.png').exists()

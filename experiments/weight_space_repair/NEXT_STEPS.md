@@ -1,5 +1,21 @@
 # Paper 2 next steps
 
+Current execution (2026-11-09): native qualification is **complete**; read
+[qualification results](WSP_QUALIFICATION_RESULTS.md). Full-feedback qualification
+also passed. The user’s subsequent “do it” authorized the frozen bounded local /
+subscription pilot in `WSP_LIVE_PILOT_20261109_CONTRACT.json`: six blinded audits,
+then one natural repair attempt per source. This is currently running under
+`artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1` (workspace-relative).
+No paid API/Modal or training. Inspect saved status/receipts; never relaunch it.
+Only bias injections qualified descriptively as damaging. Head suppression is a
+non-degrading control. The eight-start post-submission endpoint is fixed before
+editing and opens only after the pilot terminates, for valid nonzero natural
+submissions. Full A–F and independent confirmation remain pending.
+
+The preparation/review/earlier-pilot statements below are historical, not the
+current execution status or authorization. The old strict0/2 diagnosis audit was
+corrected without rerunning the model; see `diagnosis_results/reference_audit.json`.
+
 Four WSP setups are now **prepared, research execution disabled** (2026-11-09).
 Read [run plan](WSP_RUN_PLAN.md), [prompt alignment](WSP_PROMPT_ALIGNMENT.md) and
 [setup status](WSP_SETUP_STATUS.json).63 scoped tests pass. No new model call,

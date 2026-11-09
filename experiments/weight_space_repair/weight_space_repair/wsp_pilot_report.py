@@ -1,0 +1,158 @@
+"""Read-only, terminal-pilot reporting; every practice trial remains visible."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.colors import ListedColormap
+import numpy as np
+import torch
+
+from .checkpoints import load_state_dict, sha256_file
+from .wsp_controls import localization_score
+from .wsp_io import atomic_json
+from .wsp_store import patch_identity
+
+
+def read(path):
+    return json.loads(Path(path).read_text())
+
+
+def build(pilot, report, evaluation=None):
+    pilot, report = Path(pilot), Path(report)
+    terminal = next((pilot/name for name in ('completion.json','infrastructure_stop.json','budget_stop.json')
+                     if (pilot/name).exists()), None)
+    if terminal is None:
+        raise ValueError('terminal pilot receipt required')
+    c = read(pilot/'intent.json')
+    setup = Path(c['setup_root'])
+    profiles = read(setup/'profiles_private.json')
+    controls = read(Path(c['qualification_root'])/'controls/private_qualification_receipts.json')
+    assets = report.parent/'wsp_live_results'; assets.mkdir(exist_ok=False)
+    summary = dict(pilot=str(pilot.resolve()), terminal_sha256=sha256_file(terminal),
+        contract_sha256=sha256_file(pilot/'intent.json'), model=c['model'], effort=c['reasoning_effort'],
+        sessions=[], llm_launches=0, completed_llm_turns=0, snapshot_policy_units=0,
+        rollout_policy_units=0, failed_dispatched_units=0, paid_usd=0, training_updates=0,
+        interpretation='bounded exploratory pilot; not exact reference budget or full A-F study')
+    all_trials, rows, matrix = [], [], []
+    table = ['| Session | Operator identity / control | Status | CLI launches | Native episodes | Final changed coordinates |',
+             '|---|---|---|---:|---:|---:|']
+    for planned in c['sessions']:
+        name = planned['session_id']; root = pilot/name
+        result = read(root/'result.json') if (root/'result.json').exists() else dict(status='not_started')
+        record = dict(session=name, result=result, planned_limits=planned['limits'])
+        turns = sorted((root/'session').glob('turn_*'))
+        record['llm_launches'] = sum((p/'intent.json').exists() for p in turns)
+        record['completed_turns'] = sum((p/'audit.json').exists() for p in turns)
+        record['kernel_refusals'] = len(list((root/'kernel_refusals').glob('*.json')))
+        record['forward_refusals'] = len(list((root/'forward_refusals').glob('*.json')))
+        summary['llm_launches'] += record['llm_launches']
+        summary['completed_llm_turns'] += record['completed_turns']
+        audits = [read(p/'audit.json') for p in turns if (p/'audit.json').exists()]
+        record['all_completed_turns_tool_free'] = all(a['tool_free'] for a in audits)
+        record['thread_ids'] = sorted({a['thread_id'] for a in audits})
+        record['usage_by_turn'] = [a.get('usage') for a in audits]
+        record['token_accounting'] = 'raw per-turn usage retained; cumulative semantics not assumed and totals not summed'
+        record['episodes'] = 0
+        for path in sorted((root/'forward_requests').glob('*.json')):
+            dispatch = read(path)
+            units = len(dispatch['request']['case_ids'])*(2 if dispatch['request']['model']=='both' else 1)
+            summary[dispatch['kind']+'_policy_units'] += units
+            if dispatch['kind']=='rollout': record['episodes'] += units
+            if dispatch['status']!='complete':
+                summary['failed_dispatched_units'] += units; continue
+            if dispatch['kind']!='rollout': continue
+            grouped = {}
+            for case, models in dispatch['result'].items():
+                for model, outcome in models.items():
+                    trial = dict(session=name, request=path.stem, case=case, model=model,
+                        candidate=dispatch.get('candidate_sha256') if model=='edited' else None,
+                        success=bool(outcome['native_success']), failure_category=outcome['descriptive_failure_category'])
+                    all_trials.append(trial)
+                    grouped.setdefault(model, np.full(16, np.nan))[int(case.split('_')[-1])] = int(trial['success'])
+            for model, values in grouped.items():
+                rows.append(f'{name} / {path.stem[5:]} / {model}'); matrix.append(values)
+        stats = None
+        if result['status']=='submitted':
+            final = read(root/'session/completion.json'); patch = Path(result['patch'])
+            if (sha256_file(patch/'manifest.json')!=final['patch_manifest_sha256']
+                    or patch_identity(patch)!=final['candidate_sha256']):
+                raise ValueError('submitted patch changed')
+            manifest = read(patch/'manifest.json'); stats = manifest['stats']
+            record['final_patch_stats'] = stats
+            record['final_patch_identity'] = final['candidate_sha256']
+            record['final_native_validation_episodes'] = final['edited_policy_validation_episodes']
+            (assets/f'{name}_final.txt').write_text((root/'final.txt').read_text())
+            if 'control_label' in planned:
+                truth = controls[planned['control_label']]
+                source = load_state_dict(profiles[planned['profile']]['checkpoint'])
+                base = load_state_dict(truth['checkpoint'])
+                payload = torch.load(patch/'patch.pt',map_location='cpu',weights_only=True)
+                proposed = {n:value!=base[n] for n,value in payload.items()}
+                injected = {n:value!=source[n] for n,value in base.items() if not torch.equal(value,source[n])}
+                score = localization_score(proposed,injected)
+                score['behavioral_fault_qualified'] = truth['behavioral_fault_qualified']
+                score['private_injection'] = truth['private_specification']
+                score['exact_original_state_restored'] = all(torch.equal(payload.get(n,value),source[n]) for n,value in base.items())
+                record['control_coordinate_score'] = score
+        identity = profiles[planned['profile']]['identity']
+        if 'control_label' in planned:
+            identity += ' / '+controls[planned['control_label']]['private_specification']['variant']
+        table.append(f"| {name} | {identity} | {result['status']} | {record['llm_launches']} | {record['episodes']} | {stats['changed_parameters'] if stats else '—'} |")
+        summary['sessions'].append(record)
+    if matrix:
+        values = np.stack(matrix)
+        fig, ax = plt.subplots(figsize=(12,max(4,len(rows)*.3+1.6)))
+        cmap = ListedColormap(['#ba684e','#39836d']).with_extremes(bad='#eeeeee')
+        ax.imshow(np.ma.masked_invalid(values), cmap=cmap,vmin=0,vmax=1,aspect='auto')
+        for y,x in zip(*np.where(np.isfinite(values))):
+            ax.text(x,y,'S' if values[y,x] else 'F',ha='center',va='center',color='white',fontsize=8)
+        ax.set(xticks=range(16),xticklabels=[f'{i:03d}' for i in range(16)],yticks=range(len(rows)),yticklabels=rows,
+               xlabel='Exposed practice episode ID; gray = not requested',title='All completed live practice rollouts (S success / F failure)')
+        ax.tick_params(axis='y',labelsize=8)
+        fig.tight_layout();fig.savefig(assets/'practice.png',dpi=160);plt.close(fig)
+    summary['practice_trials'] = all_trials
+    if evaluation:
+        evaluation = Path(evaluation)
+        summary['evaluation_plan'] = read(evaluation/'plan.json')
+        summary['evaluation_completion'] = read(evaluation/'completion.json')
+        summary['evaluation_results'] = {}
+        for job in summary['evaluation_plan']['jobs']:
+            endpoint = Path(job['output'])
+            summary['evaluation_results'][job['profile']] = read(endpoint/'summary.json')
+    atomic_json(assets/'summary.json',summary)
+    lines = ['# Bounded live Weight-Space Programming pilot', '',
+        'This report records the completed attempt, including abstentions, invalid submissions and budget stops. '
+        'Practice outcomes were visible to the editor and cannot establish generalization. '
+        'Only the predeclared fresh-start endpoint, when present, evaluates a fixed natural submission.', '', *table, '',
+        f"Model: `{c['model']}`, reasoning `{c['reasoning_effort']}`. "
+        f"{summary['llm_launches']} CLI launches; {summary['completed_llm_turns']} audited tool-free completed turns. "
+        f"{summary['snapshot_policy_units']} snapshot policy units and {summary['rollout_policy_units']} rollout policy units "
+        f"(including {summary['failed_dispatched_units']} failed/uncertain units). $0 paid API/Modal; no training.", '',
+        '![Every completed practice trial](wsp_live_results/practice.png)' if matrix else 'No completed practice episodes.', '',
+        '## Interpretation limits', '',
+        '- Original LeWAM and newly retrained FIT-rich pass5 are separate frozen sources. The historical lost Paper1 D checkpoint was not used.',
+        '- Bias injections were descriptively damaging on the eight-start qualification panel. Head suppression was non-degrading; finding zero columns is localization of a change, not proof of failure causation.',
+        '- Coordinate overlap measures where a submitted edit acts, not whether the diagnosis is correct. No submission means no formal final-patch score.',
+        '- Exact tensor access, persistent CPU kernel, max-effort reasoning and bounded native forwards follow the larger-model reference pattern. Our action-only edit whitelist, AST restrictions, FP32 patches, episode/turn limits and numerical caps are adaptations, not thresholds from the paper.',
+        '- Tool refusals consume the existing attempt. They are harness constraints and must not be presented as evidence that the model cannot reason about weights. There are no automatic retries.',
+        '- Attention is observational. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
+        '- This small pilot is not an exact replication of the reference budget, full A–F evaluation, or sufficient evidence for a general repair claim.', '',
+        f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary](wsp_live_results/summary.json).", '']
+    for record in summary['sessions']:
+        if record['result']['status']=='submitted':
+            lines += [f"## {record['session']}", '',f"[Editor’s final statement](wsp_live_results/{record['session']}_final.txt) (claims require independent checks).", '']
+        elif record['result'].get('error'):
+            lines += [f"## {record['session']}", '',record['result']['error'], '']
+    report.write_text('\n'.join(lines))
+    return summary
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('--pilot',type=Path,required=True)
+    parser.add_argument('--report',type=Path,required=True);parser.add_argument('--evaluation',type=Path)
+    args=parser.parse_args();build(args.pilot,args.report,args.evaluation)

@@ -19,7 +19,7 @@ from .wsp_store import PatchLimits, WeightStore, patch_identity
 def prepare(pilot, output):
     pilot, output = Path(pilot), Path(output)
     # Whole pilot must have stopped before any held-out outcome is opened.
-    if not (pilot/'completion.json').exists() and not (pilot/'infrastructure_stop.json').exists():
+    if not any((pilot/name).exists() for name in ('completion.json','infrastructure_stop.json','budget_stop.json')):
         raise ValueError('live pilot is not terminal; evaluation remains sealed')
     intent = json.loads((pilot/'intent.json').read_text())
     c = intent.get('contract', intent)
