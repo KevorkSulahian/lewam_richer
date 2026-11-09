@@ -1,5 +1,10 @@
 # Mechanistic Failure Localization and Weight-Space Repair
 
+Start with the [reviewer handoff (9 November 2026)](REVIEWER_HANDOFF_20261109.md)
+for the complete Paper 2 history, measured results, failed/incomplete attempts,
+reference deviations, related work and proposed next steps. No successful repair
+has been demonstrated; the latest completed sessions rejected both candidates.
+
 This is Paper 2's isolated implementation area. It does not alter Paper 1's
 manuscript, frozen results, experiment contracts, or checkpoints. The current
 implementation is an engineering foundation, not evidence that any LeWAM

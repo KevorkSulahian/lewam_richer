@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Paper2 reviewer handoff (2026-11-09): start with
+  experiments/weight_space_repair/REVIEWER_HANDOFF_20261109.md for the consolidated
+  history, checkpoint lineage, failed/incomplete attempts, reference adaptations,
+  related work and proposed next steps. Its evidence index reconciles three WSP
+  execution segments:82 launches/81 audited completed turns/94 snapshot units/
+  48 charged episode units;41 complete and4 partial episodes,3 never dispatched;
+  5 valid unchanged finals and5 incomplete sessions. No successful repair or
+  causal fine-tuning difference. This is documentation/local saved-data review
+  only; no experiment is launched or newly authorized. Earlier milestone notes
+  retain their historical scope; read the newest terminal results first.
+
 - New closest robot literature found2026-11-09: read the first section of
   experiments/weight_space_repair/WSP_METHOD_NOTES.md before planning Paper2.
   arXiv2611.09376 and the Robotics Weight Editing author report directly overlap

@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Consolidated review: [Reviewer handoff, 9 November 2026](REVIEWER_HANDOFF_20261109.md).
+It reconciles the historical notes below, distinguishes engineering stops from
+negative candidate tests, and proposes a staged plan without authorizing a run.
+
 Latest: [Retry180 results and plots](WSP_RETRY_180_RESULTS.md). Both natural
 sessions completed without errors/timeouts. The original MLP edit and FIT-rich
 gripper-bias edit repaired0 selected failures; both were reverted, with valid
