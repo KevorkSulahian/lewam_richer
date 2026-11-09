@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Calibration v2 LIVE (2026-11-10 user reports subscription reset and authorizes
+  another run): calibration_live_contract_20261110_v2.json under artifacts/
+  research_v2, output calibration_live_20261110_v2. Fresh four audits with
+  allow_json_forward=true and literal forward example;48 turns/64 snapshot units/
+  32 policy episodes/9600s,$0paid,0training. Reuse completed oracle; no repeat.
+  Earlier attempts retained, no natural-repair promotion or automatic retry.
+
 - Calibration format fix COMPLETE (2026-11-10): see experiments/weight_space_repair/
   calibration_format_fix_20261110/README.md. JSON-fence alias now wired through
   session driver only with new contract allow_json_forward=true; literal forward
