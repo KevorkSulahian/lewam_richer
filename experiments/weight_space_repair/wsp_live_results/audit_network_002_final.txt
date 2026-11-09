@@ -1,0 +1,16 @@
+**Submitting an unchanged model: 0 edited parameters. No repair claimed.**
+
+**Finding:** `blocks.3.out_action.weight[:, 0:48]` contains 9,216 exact zeros, disconnecting attention head 0. Temporarily zeroing that head’s action Q/K/V changed its attention but left action chunks exactly unchanged on four snapshots; other heads’ attention remained unchanged. This establishes disconnection—not responsibility for task failure. The diagnostic edits were reverted.
+
+**Native validation of the exact final patch:**
+
+| Case | Original | Submitted |
+|---|---|---|
+| episode_002 | Failure | Failure |
+| episode_003 | Success | Success |
+
+Both paired traces were identical: **0 repaired, 0 regressed**, and the successful case was preserved. Episode_002 lost its hold after lifting approximately 8.43 cm and never placed the nut.
+
+**Calibration:** A localized structural anomaly is supported, but no specific failure-causing defect or effective repair was established. Evidence is insufficient to connect the disconnected head to hold loss or justify replacement weights. This is not evidence that the model is defect-free. I abstain rather than submit an unsupported edit.
+
+Used 8 snapshot predictions and 6 native episodes, including the required two final-policy validations.

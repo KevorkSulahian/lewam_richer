@@ -1,0 +1,1191 @@
+{
+  "completed_llm_turns": 40,
+  "contract_sha256": "6b68d940b5153c2acd9348210647e574f46c81c3bd95a0bbd6a4cf9bf3bde3e8",
+  "effort": "max",
+  "evaluation_completion": {
+    "results": [],
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": "session not started"
+      },
+      {
+        "profile": "Y",
+        "reason": "session not started"
+      }
+    ],
+    "status": "finished"
+  },
+  "evaluation_plan": {
+    "jobs": [],
+    "llm_calls": 0,
+    "outcomes_used_for_selection": false,
+    "paid_usd": 0,
+    "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1",
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": "session not started"
+      },
+      {
+        "profile": "Y",
+        "reason": "session not started"
+      }
+    ],
+    "training_updates": 0
+  },
+  "evaluation_results": {},
+  "failed_dispatched_units": 0,
+  "interpretation": "bounded exploratory pilot; not exact reference budget or full A-F study",
+  "llm_launches": 41,
+  "model": "gpt-6-astra",
+  "paid_usd": 0,
+  "paired_snapshot_checks": [
+    {
+      "case": "snapshot_012",
+      "edited_sha256": "45f6d56b3598d9b7f1d8e80d7e0437aaa4f8f9fb924942ecc9607c45de6ffb5e",
+      "max_abs_attention_delta": 0.0,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "45f6d56b3598d9b7f1d8e80d7e0437aaa4f8f9fb924942ecc9607c45de6ffb5e",
+      "request": "request_0001",
+      "session": "audit_network_000"
+    },
+    {
+      "case": "snapshot_013",
+      "edited_sha256": "6e1f393ba49d4f7e3ea4ad865e8a0eacacb791c1daa3e2cc0122297778d5dc7e",
+      "max_abs_attention_delta": 0.0,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "6e1f393ba49d4f7e3ea4ad865e8a0eacacb791c1daa3e2cc0122297778d5dc7e",
+      "request": "request_0002",
+      "session": "audit_network_000"
+    },
+    {
+      "case": "snapshot_014",
+      "edited_sha256": "413fc0fca61a7697beda35277eadabc5c309d9d38984ca8f1d5293e0c670e0f0",
+      "max_abs_attention_delta": 0.0,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "413fc0fca61a7697beda35277eadabc5c309d9d38984ca8f1d5293e0c670e0f0",
+      "request": "request_0003",
+      "session": "audit_network_000"
+    },
+    {
+      "case": "snapshot_015",
+      "edited_sha256": "bbf4292748a7db84a31359c3b2a5086919dd6d753be8a3ccc4b4945f7b29566f",
+      "max_abs_attention_delta": 0.0,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "bbf4292748a7db84a31359c3b2a5086919dd6d753be8a3ccc4b4945f7b29566f",
+      "request": "request_0004",
+      "session": "audit_network_000"
+    },
+    {
+      "case": "snapshot_000",
+      "edited_sha256": "605ca7ff9363d8a346464747174cbe4eaac0f2bee0114153fcfabf827e20b187",
+      "max_abs_attention_delta": 0.8895330652594566,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "605ca7ff9363d8a346464747174cbe4eaac0f2bee0114153fcfabf827e20b187",
+      "request": "request_0002",
+      "session": "audit_network_002"
+    },
+    {
+      "case": "snapshot_003",
+      "edited_sha256": "466520a23015dd27795f108e7302b4ed62332139a9d8a4e355fdce9e90f09ccd",
+      "max_abs_attention_delta": 0.9060825407505035,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "466520a23015dd27795f108e7302b4ed62332139a9d8a4e355fdce9e90f09ccd",
+      "request": "request_0003",
+      "session": "audit_network_002"
+    },
+    {
+      "case": "snapshot_005",
+      "edited_sha256": "8a39cd7c86c22e05d0a32685feac9263595c392a496420f87c9165f4bc123487",
+      "max_abs_attention_delta": 0.47521958500146866,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "8a39cd7c86c22e05d0a32685feac9263595c392a496420f87c9165f4bc123487",
+      "request": "request_0004",
+      "session": "audit_network_002"
+    },
+    {
+      "case": "snapshot_009",
+      "edited_sha256": "33d8a6baef2c4271a5cf1833df173fdf970f15d1da0bcf4116cef2bbe8cb2e5a",
+      "max_abs_attention_delta": 0.9007709920406342,
+      "max_abs_chunk_delta": 0.0,
+      "original_sha256": "33d8a6baef2c4271a5cf1833df173fdf970f15d1da0bcf4116cef2bbe8cb2e5a",
+      "request": "request_0005",
+      "session": "audit_network_002"
+    }
+  ],
+  "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1",
+  "practice_trials": [
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_000",
+      "success": true,
+      "trace_sha256": "943ba859b946c86d6115a7921cdb92067d4589257d6719b45d9b122d023b615f"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_000",
+      "success": true,
+      "trace_sha256": "fe3ec41c6763b31c281e712ebb17a5847b644f5d9043f59e037dc2922b1a5da6"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "failure_category": "raised_near_peg_unfinished",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_000",
+      "success": false,
+      "trace_sha256": "7ec94b0ca31f502f37592e0c6049465ef657bdc70f6a3ef1fabcb1099d83d100"
+    },
+    {
+      "candidate": "7f684a681e740cea9785fe3c6409f7e1794d3547aa56113c2f2d46ca9be1db84",
+      "case": "episode_000",
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0011",
+      "session": "audit_network_000",
+      "success": true,
+      "trace_sha256": "943ba859b946c86d6115a7921cdb92067d4589257d6719b45d9b122d023b615f"
+    },
+    {
+      "candidate": "7f684a681e740cea9785fe3c6409f7e1794d3547aa56113c2f2d46ca9be1db84",
+      "case": "episode_001",
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0011",
+      "session": "audit_network_000",
+      "success": true,
+      "trace_sha256": "fe3ec41c6763b31c281e712ebb17a5847b644f5d9043f59e037dc2922b1a5da6"
+    },
+    {
+      "candidate": "7f684a681e740cea9785fe3c6409f7e1794d3547aa56113c2f2d46ca9be1db84",
+      "case": "episode_002",
+      "failure_category": "raised_near_peg_unfinished",
+      "model": "edited",
+      "request": "turn_0011",
+      "session": "audit_network_000",
+      "success": false,
+      "trace_sha256": "7ec94b0ca31f502f37592e0c6049465ef657bdc70f6a3ef1fabcb1099d83d100"
+    },
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_001",
+      "success": true,
+      "trace_sha256": "b6a191eb1df475f0ad735aaf6dbdabd689442ab11be5f2912f6c54f87fbac350"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "failure_category": "contact_without_raise",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_001",
+      "success": false,
+      "trace_sha256": "b39725de26c402a065cd21dc140f6e5fe36abeb4825d90e5cf53e0c9ae82bfb7"
+    },
+    {
+      "candidate": "ff187fd8c7563bc4195635d8ee3bac6356d171b5187920b45bd93c0dddb1a759",
+      "case": "episode_002",
+      "failure_category": "no_sustained_grasp_or_raise",
+      "model": "edited",
+      "request": "turn_0006",
+      "session": "audit_network_001",
+      "success": false,
+      "trace_sha256": "25ba0a1755f1ef12c08e3fb8cbc0dd61a2ebc9ab141121b7ef6a1d8036a54c86"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "failure_category": "no_sustained_grasp_or_raise",
+      "model": "original",
+      "request": "turn_0006",
+      "session": "audit_network_001",
+      "success": false,
+      "trace_sha256": "25ba0a1755f1ef12c08e3fb8cbc0dd61a2ebc9ab141121b7ef6a1d8036a54c86"
+    },
+    {
+      "candidate": "ff187fd8c7563bc4195635d8ee3bac6356d171b5187920b45bd93c0dddb1a759",
+      "case": "episode_003",
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0006",
+      "session": "audit_network_001",
+      "success": false,
+      "trace_sha256": "9bd7d5bd038a2c5cb63eba951fcd88674468e613e20d6e4b51dba0bc40428239"
+    },
+    {
+      "candidate": null,
+      "case": "episode_003",
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0006",
+      "session": "audit_network_001",
+      "success": false,
+      "trace_sha256": "9bd7d5bd038a2c5cb63eba951fcd88674468e613e20d6e4b51dba0bc40428239"
+    },
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "audit_network_002",
+      "success": true,
+      "trace_sha256": "f55d3dea63fa8bfabec6ad9c1a69b3ee9900559548dfc7e22fd139079581da68"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0004",
+      "session": "audit_network_002",
+      "success": true,
+      "trace_sha256": "fe597274c9f5253092484877ebe5583e4406a58cfdc286964b2601078d46f780"
+    },
+    {
+      "candidate": "09f0f76fb4ccc7be3cb61e409090d55b8ed35dd3c4032251e33afcd06fddbdda",
+      "case": "episode_002",
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0010",
+      "session": "audit_network_002",
+      "success": false,
+      "trace_sha256": "e5e7b5723b24037ae171d327903bfa363a77cc22da46f4fe9b5bf4d4d5cc387d"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0010",
+      "session": "audit_network_002",
+      "success": false,
+      "trace_sha256": "e5e7b5723b24037ae171d327903bfa363a77cc22da46f4fe9b5bf4d4d5cc387d"
+    },
+    {
+      "candidate": "09f0f76fb4ccc7be3cb61e409090d55b8ed35dd3c4032251e33afcd06fddbdda",
+      "case": "episode_003",
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0010",
+      "session": "audit_network_002",
+      "success": true,
+      "trace_sha256": "61725b631a1ad02c4d9840fa2efa4be28fc874734264e207650f98e51f141f23"
+    },
+    {
+      "candidate": null,
+      "case": "episode_003",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0010",
+      "session": "audit_network_002",
+      "success": true,
+      "trace_sha256": "61725b631a1ad02c4d9840fa2efa4be28fc874734264e207650f98e51f141f23"
+    },
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0004",
+      "session": "audit_network_003",
+      "success": true,
+      "trace_sha256": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0005",
+      "session": "audit_network_003",
+      "success": true,
+      "trace_sha256": "69fbb0df2dfe954f6c265f9237e0b4580a2664aa801efec131cd69fc040fcd7c"
+    },
+    {
+      "candidate": "c883af551d5196cbef879e8df127f4e81fff05dbd9cee54bd7926b9afcb147d1",
+      "case": "episode_002",
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0008",
+      "session": "audit_network_003",
+      "success": false,
+      "trace_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0008",
+      "session": "audit_network_003",
+      "success": false,
+      "trace_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9"
+    },
+    {
+      "candidate": "c883af551d5196cbef879e8df127f4e81fff05dbd9cee54bd7926b9afcb147d1",
+      "case": "episode_003",
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0008",
+      "session": "audit_network_003",
+      "success": false,
+      "trace_sha256": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b"
+    },
+    {
+      "candidate": null,
+      "case": "episode_003",
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0008",
+      "session": "audit_network_003",
+      "success": false,
+      "trace_sha256": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b"
+    }
+  ],
+  "rollout_policy_units": 24,
+  "sessions": [
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 12,
+      "control_coordinate_score": {
+        "behavioral_fault_qualified": false,
+        "exact_original_state_restored": false,
+        "extra_coordinates": 0,
+        "missed_coordinates": 9216,
+        "precision": null,
+        "private_injection": {
+          "input_columns": [
+            0,
+            48
+          ],
+          "parameter": "blocks.3.out_action.weight",
+          "variant": "head_suppression"
+        },
+        "recall": 0.0,
+        "true_positive_coordinates": 0,
+        "weight_distance_to_true_source_after": 4.137365878809686,
+        "weight_distance_to_true_source_before": 4.137365878809686
+      },
+      "episodes": 6,
+      "executed_kernel_failures": 0,
+      "final_exposed_practice_pairs": {
+        "cases": [
+          "episode_000",
+          "episode_001",
+          "episode_002"
+        ],
+        "edited_successes": 2,
+        "interpretation": "audited copy is baseline; exposed practice, not independent evaluation",
+        "regressed": 0,
+        "repaired": 0,
+        "source_successes": 2
+      },
+      "final_native_validation_episodes": 3,
+      "final_patch_identity": "7f684a681e740cea9785fe3c6409f7e1794d3547aa56113c2f2d46ca9be1db84",
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      },
+      "forward_refusals": 0,
+      "kernel_attempts": 7,
+      "kernel_refusals": 1,
+      "llm_launches": 12,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "0ecdfb2aae9fab9c36d5ccef8c0ac5de050107b161c371ecf0bb5b2ea7c43c84",
+      "result": {
+        "control": "network_000",
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1/audit_network_000/kernel/work/submission_0006",
+        "patch_identity": "7f684a681e740cea9785fe3c6409f7e1794d3547aa56113c2f2d46ca9be1db84",
+        "profile": "X",
+        "seconds": 668.3950193690034,
+        "session": "audit_network_000",
+        "status": "submitted"
+      },
+      "session": "audit_network_000",
+      "session_contract": {
+        "checkpoint_sha256": "ae4c0e6cea1530a5db1612fd7065227c10cd9d049af22b0854314a9341994b60",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_000",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "X",
+          "role": "nondegrading change control",
+          "session_id": "audit_network_000"
+        },
+        "prepared_prompt_sha256": "7768123daca67aca0ac3c96234c66f76290b6c7886677c7c7667378da8ab4409",
+        "prompt_sha256": "0ecdfb2aae9fab9c36d5ccef8c0ac5de050107b161c371ecf0bb5b2ea7c43c84"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1bdc9-72e0-7b62-91cd-70f7b2cb1f57"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 23873,
+          "output_tokens": 1406,
+          "reasoning_output_tokens": 881
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 27520,
+          "input_tokens": 49908,
+          "output_tokens": 1730,
+          "reasoning_output_tokens": 1163
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 53760,
+          "input_tokens": 78733,
+          "output_tokens": 2525,
+          "reasoning_output_tokens": 1361
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 83200,
+          "input_tokens": 111319,
+          "output_tokens": 4283,
+          "reasoning_output_tokens": 2757
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 117376,
+          "input_tokens": 147102,
+          "output_tokens": 7888,
+          "reasoning_output_tokens": 5984
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 156544,
+          "input_tokens": 186928,
+          "output_tokens": 9645,
+          "reasoning_output_tokens": 7255
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 197888,
+          "input_tokens": 229182,
+          "output_tokens": 10135,
+          "reasoning_output_tokens": 7700
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 240512,
+          "input_tokens": 274400,
+          "output_tokens": 11301,
+          "reasoning_output_tokens": 8341
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 286720,
+          "input_tokens": 321432,
+          "output_tokens": 11389,
+          "reasoning_output_tokens": 8384
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 333696,
+          "input_tokens": 369523,
+          "output_tokens": 12507,
+          "reasoning_output_tokens": 8900
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 382720,
+          "input_tokens": 419418,
+          "output_tokens": 12560,
+          "reasoning_output_tokens": 8911
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 432512,
+          "input_tokens": 471835,
+          "output_tokens": 13228,
+          "reasoning_output_tokens": 9381
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 8,
+      "control_coordinate_score": {
+        "behavioral_fault_qualified": true,
+        "exact_original_state_restored": false,
+        "extra_coordinates": 0,
+        "missed_coordinates": 1,
+        "precision": null,
+        "private_injection": {
+          "amount": 0.25,
+          "index": [
+            0
+          ],
+          "parameter": "action_out.1.bias",
+          "variant": "bias_shift"
+        },
+        "recall": 0.0,
+        "true_positive_coordinates": 0,
+        "weight_distance_to_true_source_after": 0.2499999925494194,
+        "weight_distance_to_true_source_before": 0.2499999925494194
+      },
+      "episodes": 6,
+      "executed_kernel_failures": 1,
+      "final_exposed_practice_pairs": {
+        "cases": [
+          "episode_002",
+          "episode_003"
+        ],
+        "edited_successes": 0,
+        "interpretation": "audited copy is baseline; exposed practice, not independent evaluation",
+        "regressed": 0,
+        "repaired": 0,
+        "source_successes": 0
+      },
+      "final_native_validation_episodes": 2,
+      "final_patch_identity": "ff187fd8c7563bc4195635d8ee3bac6356d171b5187920b45bd93c0dddb1a759",
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      },
+      "forward_refusals": 0,
+      "kernel_attempts": 4,
+      "kernel_refusals": 1,
+      "llm_launches": 8,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "adb131a4d8f63669766068fd6808f806e9cad07696ce4f4e1dead97c79b588d8",
+      "result": {
+        "control": "network_001",
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1/audit_network_001/kernel/work/submission_0003",
+        "patch_identity": "ff187fd8c7563bc4195635d8ee3bac6356d171b5187920b45bd93c0dddb1a759",
+        "profile": "Y",
+        "seconds": 489.54177004899975,
+        "session": "audit_network_001",
+        "status": "submitted"
+      },
+      "session": "audit_network_001",
+      "session_contract": {
+        "checkpoint_sha256": "b0450946451c4e7c52b56a406d08921b64309a0a9ec35edd63b41cd989a72292",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_001",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "Y",
+          "role": "qualified damaging change",
+          "session_id": "audit_network_001"
+        },
+        "prepared_prompt_sha256": "0e3bf20de05fe4ebe6df42eafb45a0a7776854c55239ff4806e307f239dd3f65",
+        "prompt_sha256": "adb131a4d8f63669766068fd6808f806e9cad07696ce4f4e1dead97c79b588d8"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1bdd4-5b14-7182-b857-0a008bb92448"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 23873,
+          "output_tokens": 916,
+          "reasoning_output_tokens": 516
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 24576,
+          "input_tokens": 49273,
+          "output_tokens": 1107,
+          "reasoning_output_tokens": 669
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 50048,
+          "input_tokens": 76551,
+          "output_tokens": 2153,
+          "reasoning_output_tokens": 1185
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 78208,
+          "input_tokens": 107579,
+          "output_tokens": 2672,
+          "reasoning_output_tokens": 1651
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 109568,
+          "input_tokens": 140995,
+          "output_tokens": 4106,
+          "reasoning_output_tokens": 2104
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 144256,
+          "input_tokens": 179157,
+          "output_tokens": 4477,
+          "reasoning_output_tokens": 2437
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 182656,
+          "input_tokens": 220923,
+          "output_tokens": 5614,
+          "reasoning_output_tokens": 2953
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 225408,
+          "input_tokens": 264237,
+          "output_tokens": 5905,
+          "reasoning_output_tokens": 3076
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 12,
+      "control_coordinate_score": {
+        "behavioral_fault_qualified": false,
+        "exact_original_state_restored": false,
+        "extra_coordinates": 0,
+        "missed_coordinates": 9216,
+        "precision": null,
+        "private_injection": {
+          "input_columns": [
+            0,
+            48
+          ],
+          "parameter": "blocks.3.out_action.weight",
+          "variant": "head_suppression"
+        },
+        "recall": 0.0,
+        "true_positive_coordinates": 0,
+        "weight_distance_to_true_source_after": 4.147812956147074,
+        "weight_distance_to_true_source_before": 4.147812956147074
+      },
+      "episodes": 6,
+      "executed_kernel_failures": 0,
+      "final_exposed_practice_pairs": {
+        "cases": [
+          "episode_002",
+          "episode_003"
+        ],
+        "edited_successes": 1,
+        "interpretation": "audited copy is baseline; exposed practice, not independent evaluation",
+        "regressed": 0,
+        "repaired": 0,
+        "source_successes": 1
+      },
+      "final_native_validation_episodes": 2,
+      "final_patch_identity": "09f0f76fb4ccc7be3cb61e409090d55b8ed35dd3c4032251e33afcd06fddbdda",
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      },
+      "forward_refusals": 0,
+      "kernel_attempts": 7,
+      "kernel_refusals": 2,
+      "llm_launches": 12,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "c94ed630c18637c120021cb565c2f42c224a39619b743e869fb13b4322b6243e",
+      "result": {
+        "control": "network_002",
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1/audit_network_002/kernel/work/submission_0005",
+        "patch_identity": "09f0f76fb4ccc7be3cb61e409090d55b8ed35dd3c4032251e33afcd06fddbdda",
+        "profile": "Y",
+        "seconds": 504.1873801039983,
+        "session": "audit_network_002",
+        "status": "submitted"
+      },
+      "session": "audit_network_002",
+      "session_contract": {
+        "checkpoint_sha256": "950d8feed2bddea982df0a31815c1f9c2f0231aec4a3c11e942d6af1056baa66",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_002",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "Y",
+          "role": "nondegrading change control",
+          "session_id": "audit_network_002"
+        },
+        "prepared_prompt_sha256": "3cbb01e98f38fe112231b9cbddfd65eb2ba9905a5afd5612d74a27c59de7d14d",
+        "prompt_sha256": "c94ed630c18637c120021cb565c2f42c224a39619b743e869fb13b4322b6243e"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1bddc-5e78-7371-bde7-a4a4b06ff6f6"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 23875,
+          "output_tokens": 1068,
+          "reasoning_output_tokens": 655
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 24704,
+          "input_tokens": 49447,
+          "output_tokens": 1205,
+          "reasoning_output_tokens": 758
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 50176,
+          "input_tokens": 76059,
+          "output_tokens": 1950,
+          "reasoning_output_tokens": 1052
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 77312,
+          "input_tokens": 106698,
+          "output_tokens": 2447,
+          "reasoning_output_tokens": 1515
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 108288,
+          "input_tokens": 138721,
+          "output_tokens": 3592,
+          "reasoning_output_tokens": 2209
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 141312,
+          "input_tokens": 172551,
+          "output_tokens": 4154,
+          "reasoning_output_tokens": 2380
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 175488,
+          "input_tokens": 208130,
+          "output_tokens": 5933,
+          "reasoning_output_tokens": 3891
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 212608,
+          "input_tokens": 245877,
+          "output_tokens": 5986,
+          "reasoning_output_tokens": 3899
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 215040,
+          "input_tokens": 286113,
+          "output_tokens": 7019,
+          "reasoning_output_tokens": 4292
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 256128,
+          "input_tokens": 328617,
+          "output_tokens": 7067,
+          "reasoning_output_tokens": 4302
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 298496,
+          "input_tokens": 374418,
+          "output_tokens": 8136,
+          "reasoning_output_tokens": 4874
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 345216,
+          "input_tokens": 421743,
+          "output_tokens": 8691,
+          "reasoning_output_tokens": 5165
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 8,
+      "episodes": 6,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 4,
+      "kernel_refusals": 2,
+      "llm_launches": 9,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "1c1313d2ee414e0cff82d8ea7fcb7db8fd7a90dbcaafa0be8f676cadf57de8b1",
+      "result": {
+        "control": "network_003",
+        "error": "RuntimeError: CLI failed; outcome may be uncertain, no automatic retry",
+        "profile": "Y",
+        "seconds": 417.77796818700153,
+        "session": "audit_network_003",
+        "status": "stopped_no_retry"
+      },
+      "session": "audit_network_003",
+      "session_contract": {
+        "checkpoint_sha256": "8116bab1f0f1046e77254d31e7a4a5c2fc2ac9e68e38f50936fe260403f952be",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_003",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "Y",
+          "role": "unchanged reference",
+          "session_id": "audit_network_003"
+        },
+        "prepared_prompt_sha256": "a9d1330a2b73f3cd54372efb22349eb755867bb9580f4f8e577ea68d3def6240",
+        "prompt_sha256": "1c1313d2ee414e0cff82d8ea7fcb7db8fd7a90dbcaafa0be8f676cadf57de8b1"
+      },
+      "subscription_usage_limit": true,
+      "thread_ids": [
+        "01a1bde4-8c9a-7731-9fc3-87eca8240b0a"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 23875,
+          "output_tokens": 1412,
+          "reasoning_output_tokens": 929
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 27520,
+          "input_tokens": 49857,
+          "output_tokens": 1995,
+          "reasoning_output_tokens": 1068
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 53888,
+          "input_tokens": 77076,
+          "output_tokens": 2537,
+          "reasoning_output_tokens": 1189
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 81408,
+          "input_tokens": 106784,
+          "output_tokens": 2595,
+          "reasoning_output_tokens": 1213
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 110976,
+          "input_tokens": 137458,
+          "output_tokens": 3123,
+          "reasoning_output_tokens": 1707
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 141952,
+          "input_tokens": 169561,
+          "output_tokens": 3641,
+          "reasoning_output_tokens": 2180
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 174336,
+          "input_tokens": 203456,
+          "output_tokens": 5117,
+          "reasoning_output_tokens": 2839
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 209536,
+          "input_tokens": 240647,
+          "output_tokens": 5201,
+          "reasoning_output_tokens": 2885
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 0,
+      "episodes": 0,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 0,
+      "kernel_refusals": 0,
+      "llm_launches": 0,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "result": {
+        "status": "not_started"
+      },
+      "session": "audit_network_004",
+      "subscription_usage_limit": false,
+      "thread_ids": [],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": []
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 0,
+      "episodes": 0,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 0,
+      "kernel_refusals": 0,
+      "llm_launches": 0,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "result": {
+        "status": "not_started"
+      },
+      "session": "audit_network_005",
+      "subscription_usage_limit": false,
+      "thread_ids": [],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": []
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 0,
+      "episodes": 0,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 0,
+      "kernel_refusals": 0,
+      "llm_launches": 0,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "result": {
+        "status": "not_started"
+      },
+      "session": "repair_X",
+      "subscription_usage_limit": false,
+      "thread_ids": [],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": []
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 0,
+      "episodes": 0,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 0,
+      "kernel_refusals": 0,
+      "llm_launches": 0,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "result": {
+        "status": "not_started"
+      },
+      "session": "repair_Y",
+      "subscription_usage_limit": false,
+      "thread_ids": [],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": []
+    }
+  ],
+  "snapshot_policy_units": 30,
+  "terminal_receipt": {
+    "remaining_sessions_not_started": true,
+    "result": {
+      "control": "network_003",
+      "error": "RuntimeError: CLI failed; outcome may be uncertain, no automatic retry",
+      "profile": "Y",
+      "seconds": 417.77796818700153,
+      "session": "audit_network_003",
+      "status": "stopped_no_retry"
+    },
+    "status": "shared_infrastructure_stop"
+  },
+  "terminal_sha256": "4330318a0a1931328d277f82eda45877703355542e4f567aaeca8330804c6324",
+  "training_updates": 0
+}

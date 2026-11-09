@@ -34,6 +34,7 @@ def build(pilot, report, evaluation=None):
     controls = read(Path(c['qualification_root'])/'controls/private_qualification_receipts.json')
     assets = report.parent/'wsp_live_results'; assets.mkdir(exist_ok=False)
     summary = dict(pilot=str(pilot.resolve()), terminal_sha256=sha256_file(terminal),
+        terminal_receipt=read(terminal),
         contract_sha256=sha256_file(pilot/'intent.json'), model=c['model'], effort=c['reasoning_effort'],
         sessions=[], llm_launches=0, completed_llm_turns=0, snapshot_policy_units=0,
         rollout_policy_units=0, failed_dispatched_units=0, paid_usd=0, training_updates=0,
@@ -51,6 +52,8 @@ def build(pilot, report, evaluation=None):
         turns = sorted((root/'session').glob('turn_*'))
         record['llm_launches'] = sum((p/'intent.json').exists() for p in turns)
         record['completed_turns'] = sum((p/'audit.json').exists() for p in turns)
+        record['subscription_usage_limit'] = any('usage limit' in read(p/'raw.json').get('stdout','')
+            for p in turns if (p/'raw.json').exists())
         record['kernel_refusals'] = len(list((root/'kernel_refusals').glob('*.json')))
         cells = [read(p) for p in (root/'kernel').glob('cell_*.json')]
         record['kernel_attempts'] = len(cells) + record['kernel_refusals']
@@ -172,7 +175,7 @@ def build(pilot, report, evaluation=None):
             values=[r[key] for r in comparable]
             ax.barh(range(len(values)),values,color='#607f9e');ax.set(title=title,xlabel='Maximum absolute difference')
             for i,value in enumerate(values): ax.text(value,i,f' {value:.3g}',va='center',fontsize=8)
-            ax.margins(x=.18)
+            ax.set_xlim(0,max(values)*1.25 if max(values)>0 else 1.)
         axes[0].set(yticks=range(len(labels)),yticklabels=labels);axes[0].tick_params(axis='y',labelsize=8)
         axes[0].invert_yaxis();fig.suptitle('Every same-request original/edited snapshot pair with attention arrays')
         fig.tight_layout();fig.savefig(assets/'snapshot_checks.png',dpi=160);plt.close(fig)
@@ -212,9 +215,12 @@ def build(pilot, report, evaluation=None):
             endpoint_figure.tight_layout();endpoint_figure.savefig(assets/'fresh_endpoint.png',dpi=170,bbox_inches='tight');plt.close(endpoint_figure)
     atomic_json(assets/'summary.json',summary)
     lines = ['# Bounded live Weight-Space Programming pilot', '',
-        'This report records the completed attempt, including abstentions, invalid submissions and budget stops. '
+        'This report records the terminal attempt, including abstentions, invalid submissions and budget stops. '
         'Practice outcomes were visible to the editor and cannot establish generalization. '
-        'Only the predeclared fresh-start endpoint, when present, evaluates a fixed natural submission.', '', *table, '',
+        'Only the predeclared fresh-start endpoint, when present, evaluates a fixed natural submission.', '',
+        ('The subscription usage limit interrupted this pilot. Remaining sessions were not started; the failed turn was not retried.'
+         if any(r['subscription_usage_limit'] for r in summary['sessions']) else
+         f"Terminal receipt: `{summary['terminal_receipt']['status']}`."), '', *table, '',
         f"Model: `{c['model']}`, reasoning `{c['reasoning_effort']}`. "
         f"{summary['llm_launches']} CLI launches; {summary['completed_llm_turns']} audited tool-free completed turns. "
         f"{summary['snapshot_policy_units']} snapshot policy units and {summary['rollout_policy_units']} rollout policy units "
@@ -226,6 +232,8 @@ def build(pilot, report, evaluation=None):
         '- Coordinate overlap measures where a submitted edit acts, not whether the diagnosis is correct. No submission means no formal final-patch score.',
         '- Exact tensor access, persistent CPU kernel, max-effort reasoning and bounded native forwards follow the larger-model reference pattern. Our action-only edit whitelist, AST restrictions, FP32 patches, episode/turn limits and numerical caps are adaptations, not thresholds from the paper.',
         '- Tool refusals consume the existing attempt. They are harness constraints and must not be presented as evidence that the model cannot reason about weights. There are no automatic retries.',
+        '- The public snapshot catalog exposes IDs/kind/partition without the ID-to-trajectory/episode/replan mapping. Natural prompts include selected-failure context separately, but targeted snapshot selection has incomplete metadata. No image/video attachment is supplied; RGB arrays and numerical geometry are available.',
+        '- The runtime retained the dataset robosuite1.5.0 versus installed1.5.1 warning. Our native parity checks validate this matched local pipeline, not byte-identical reproduction of the original simulator environment.',
         '- Baseline attention maps are observational. Head interventions are separately logged; a changed attention map alone does not identify a failure mechanism. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
         '- This small pilot is not an exact replication of the reference budget, full A–F evaluation, or sufficient evidence for a general repair claim.', '',
         f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary](wsp_live_results/summary.json).", '']

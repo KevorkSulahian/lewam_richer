@@ -1,5 +1,17 @@
 # Project collaboration preferences
 
+- WSP continuation (2026-11-09 user "continue") is frozen in
+  experiments/weight_space_repair/WSP_CONTINUATION_20261109_CONTRACT.json.
+  V1 stopped on subscription quota:41 launches,3 zero-edit final submissions,
+  fourth audit incomplete. Preserve that audit; never retry it. Only previously
+  unstarted audit_network_004/005 and repair_X/Y may run once,64 additional CLI
+  launches/7200s maximum,combined <=105 versus original112 cap,$0paid,no training.
+  Indexed v5 setup adds neutral snapshot/episode/replan metadata and explicit
+  existing API restrictions; v1 remains unchanged. Do not pool cross-version
+  audits as identical prompts. Both natural sessions use the same v5 protocol.
+  Original eight-start endpoint seeds remain locked and unopened.
+  See WSP_LIVE_PILOT_RESULTS.md for the preserved interrupted first segment.
+
 - WSP live pilot now frozen under the current do-it task (2026-11-09):
   WSP_LIVE_PILOT_20261109_CONTRACT.json. Native and full-feedback gates passed.
   Up to6 blinded audits +2 natural repair sessions,112 CLI launches/4h admission

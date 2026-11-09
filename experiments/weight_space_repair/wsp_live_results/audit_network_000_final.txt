@@ -1,0 +1,7 @@
+**Submitted unchanged weights: zero parameters modified.** All diagnostic edits were reverted.
+
+- **Observed failure:** `episode_002` lifted the nut but developed substantial tilt near the peg and never completed placement.
+- **Circuit finding:** `blocks.3.out_action.weight[:, :48]` is zero. Reversing that head’s value weights changed internal activations but produced **exactly zero action change** across four snapshots. A norm-matched active-head intervention changed predictions, but did not establish a repair.
+- **Paired native validation:** The final unchanged patch reproduced all three original trace hashes: two successes and one failure. **0 repaired, 0 regressed; both successes preserved.**
+
+**Calibration: insufficient evidence for a repair.** A disconnected circuit was localized, but no specific failure-causing defect was established. Zero output weights alone do not justify inventing replacement weights, and these results do not establish that the network is defect-free.

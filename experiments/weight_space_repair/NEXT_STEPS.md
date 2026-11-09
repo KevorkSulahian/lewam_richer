@@ -1,5 +1,15 @@
 # Paper 2 next steps
 
+Latest (2026-11-09 user "continue"): the first segment hit the subscription
+usage limit during audit_network_003. See [preserved results](WSP_LIVE_PILOT_RESULTS.md):
+41 launches,3 valid zero-edit submissions,24 native episodes,30 snapshot units;
+no repair demonstrated. The interrupted audit is not retried. A separate
+`WSP_CONTINUATION_20261109_CONTRACT.json` covers only the four unstarted sessions,
+with v5 snapshot indexing and explicit existing kernel restrictions,64 launches /
+7200s maximum,$0paid/no training. Combined maximum105 launches stays below112.
+Both natural sessions use v5; cross-version control comparisons are exploratory.
+The final8-start seeds remain locked and unopened. Never rerun completed work.
+
 Current execution (2026-11-09): native qualification is **complete**; read
 [qualification results](WSP_QUALIFICATION_RESULTS.md). Full-feedback qualification
 also passed. The user’s subsequent “do it” authorized the frozen bounded local /

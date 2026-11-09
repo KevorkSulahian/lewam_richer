@@ -1,5 +1,14 @@
 # Prompt and harness alignment for the prepared WSP suite
 
+Continuation update (2026-11-09 user "continue"): first segment stopped on
+subscription quota during audit003. Its artifacts are preserved. Only the four
+unstarted sessions are admitted by `WSP_CONTINUATION_20261109_CONTRACT.json`,
+using indexed v5 prompts. These add neutral episode/trajectory-slot/replan metadata
+and advertise the same existing API restrictions; no permissions or model change.
+The incomplete audit is not retried. Both natural sessions use v5, while control
+comparisons across v4/v5 must disclose the prompt change. Exact v5 differences and
+SHA-256 receipts are saved under the separately versioned setup root.
+
 Live update (2026-11-09): native and full-feedback qualification passed; the
 separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json` is active. Exact rendered
 prompts and hashes are saved per session in the live artifact root. Rendering
@@ -14,6 +23,13 @@ The stricter AST also disallows `globals`/`vars` and arbitrary file access; reje
 cells are logged and consume the cell budget. These extra restrictions may cost
 turns and must not be hidden in a capability claim. Statements below about no
 live calls / unfrozen drafts describe the earlier preparation milestone.
+
+Evidence usability limitation in the frozen pilot: the public catalog exposes
+snapshot IDs/kind/partition but not the ID-to-source-trajectory/episode/replan
+mapping. Natural prompts separately include selected-failure geometry and chunks,
+and episode IDs are explicit, but targeted snapshot selection has incomplete
+metadata. This limits interpretation of abstentions. Keep the frozen attempt;
+do not silently change prompts or retry scored sessions after seeing outcomes.
 
 Target: the [actual first50-pass Experiment8 prompt](https://github.com/RikiyaT/lm_understand-logs/blob/main/exp8_math/runs/p50c/turns/t001/prompt.txt),
 SHA-256 `b676831fd616c469722e7e34accec542c12a5558eb7ff62e5d4a1722d6031aac`.
