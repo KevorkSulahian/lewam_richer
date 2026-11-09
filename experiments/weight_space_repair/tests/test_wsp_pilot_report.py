@@ -19,6 +19,12 @@ def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
     save(root/'forward_requests/turn_0002.json',dict(kind='rollout',status='complete',candidate_sha256='abc',
         request=dict(case_ids=['episode_000'],model='edited'),
         result=dict(episode_000=dict(edited=dict(native_success=True,descriptive_failure_category='success')))))
+    import numpy as np
+    arrays=root/'kernel/work/forward/request_0001';arrays.mkdir(parents=True)
+    for model in ('original','edited'):
+        np.savez(arrays/f'snapshot_000_{model}_snapshot.npz',action_chunk=np.zeros((1,10,7)))
+        np.savez(arrays/f'snapshot_000_{model}_attention.npz',
+            b0=np.array([.8,.2]) if model=='original' else np.array([.5,.5]))
     report=tmp_path/'report.md'
     summary=build(pilot,report)
     assert summary['rollout_policy_units']==1
@@ -27,6 +33,9 @@ def test_stopped_trial_is_reported_without_becoming_a_repair(tmp_path):
     assert 'final_patch_stats' not in summary['sessions'][0]
     assert 'stopped_no_retry' in report.read_text()
     assert (tmp_path/'wsp_live_results/practice.png').exists()
+    assert (tmp_path/'wsp_live_results/snapshot_checks.png').exists()
+    assert summary['paired_snapshot_checks'][0]['max_abs_chunk_delta']==0
+    assert abs(summary['paired_snapshot_checks'][0]['max_abs_attention_delta']-.3)<1e-8
     # Fresh outcomes must remain separate from the successful exposed trial.
     from weight_space_repair.checkpoints import sha256_file
     from weight_space_repair.comparison import summarize

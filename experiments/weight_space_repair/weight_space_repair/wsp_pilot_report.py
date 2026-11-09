@@ -38,7 +38,7 @@ def build(pilot, report, evaluation=None):
         sessions=[], llm_launches=0, completed_llm_turns=0, snapshot_policy_units=0,
         rollout_policy_units=0, failed_dispatched_units=0, paid_usd=0, training_updates=0,
         interpretation='bounded exploratory pilot; not exact reference budget or full A-F study')
-    all_trials, rows, matrix = [], [], []
+    all_trials, rows, matrix, snapshot_checks = [], [], [], []
     table = ['| Session | Operator identity / control | Status | CLI launches | Native episodes | Final changed coordinates |',
              '|---|---|---|---:|---:|---:|']
     for planned in c['sessions']:
@@ -52,6 +52,9 @@ def build(pilot, report, evaluation=None):
         record['llm_launches'] = sum((p/'intent.json').exists() for p in turns)
         record['completed_turns'] = sum((p/'audit.json').exists() for p in turns)
         record['kernel_refusals'] = len(list((root/'kernel_refusals').glob('*.json')))
+        cells = [read(p) for p in (root/'kernel').glob('cell_*.json')]
+        record['kernel_attempts'] = len(cells) + record['kernel_refusals']
+        record['executed_kernel_failures'] = sum(not cell.get('ok',False) for cell in cells)
         record['forward_refusals'] = len(list((root/'forward_refusals').glob('*.json')))
         summary['llm_launches'] += record['llm_launches']
         summary['completed_llm_turns'] += record['completed_turns']
@@ -122,12 +125,31 @@ def build(pilot, report, evaluation=None):
                 score['behavioral_fault_qualified'] = truth['behavioral_fault_qualified']
                 score['private_injection'] = truth['private_specification']
                 score['exact_original_state_restored'] = all(torch.equal(payload.get(n,value),source[n]) for n,value in base.items())
+                affected = injected.keys() | payload.keys()
+                score['weight_distance_to_true_source_before'] = sum(float((base[n].double()-source[n].double()).square().sum()) for n in affected)**.5
+                score['weight_distance_to_true_source_after'] = sum(float((payload.get(n,base[n]).double()-source[n].double()).square().sum()) for n in affected)**.5
                 record['control_coordinate_score'] = score
         identity = profiles[planned['profile']]['identity']
         if 'control_label' in planned:
             identity += ' / '+controls[planned['control_label']]['private_specification']['variant']
         table.append(f"| {name} | {identity} | {result['status']} | {record['llm_launches']} | {record['episodes']} | {stats['changed_parameters'] if stats else '—'} |")
         summary['sessions'].append(record)
+        for original in sorted((root/'kernel/work/forward').glob('request_*/*_original_snapshot.npz')):
+            edited = original.with_name(original.name.replace('_original_','_edited_'))
+            if not edited.exists(): continue
+            with np.load(original) as a, np.load(edited) as b:
+                chunk_delta = float(np.max(np.abs(a['action_chunk'].astype(np.float64)-b['action_chunk'])))
+            left = original.with_name(original.name.replace('_snapshot.npz','_attention.npz'))
+            right = edited.with_name(edited.name.replace('_snapshot.npz','_attention.npz'))
+            attention_delta = None
+            if left.exists() and right.exists():
+                with np.load(left) as a, np.load(right) as b:
+                    if set(a.files)!=set(b.files): raise ValueError('attention keys differ')
+                    attention_delta = max(float(np.max(np.abs(a[k].astype(np.float64)-b[k]))) for k in a.files)
+            snapshot_checks.append(dict(session=name,request=original.parent.name,
+                case=original.name.split('_original_')[0],max_abs_chunk_delta=chunk_delta,
+                max_abs_attention_delta=attention_delta,original_sha256=sha256_file(original),
+                edited_sha256=sha256_file(edited)))
     if matrix:
         values = np.stack(matrix)
         fig, ax = plt.subplots(figsize=(12,max(4,len(rows)*.3+1.6)))
@@ -140,6 +162,20 @@ def build(pilot, report, evaluation=None):
         ax.tick_params(axis='y',labelsize=8)
         fig.tight_layout();fig.savefig(assets/'practice.png',dpi=160);plt.close(fig)
     summary['practice_trials'] = all_trials
+    summary['paired_snapshot_checks'] = snapshot_checks
+    comparable = [r for r in snapshot_checks if r['max_abs_attention_delta'] is not None]
+    if comparable:
+        fig,axes=plt.subplots(1,2,figsize=(12,max(4,len(comparable)*.26+1.3)),sharey=True)
+        labels=[f"{r['session']} / {r['case']}" for r in comparable]
+        for ax,key,title in zip(axes,('max_abs_attention_delta','max_abs_chunk_delta'),
+                ('Maximum attention-probability change','Maximum normalized action-chunk change')):
+            values=[r[key] for r in comparable]
+            ax.barh(range(len(values)),values,color='#607f9e');ax.set(title=title,xlabel='Maximum absolute difference')
+            for i,value in enumerate(values): ax.text(value,i,f' {value:.3g}',va='center',fontsize=8)
+            ax.margins(x=.18)
+        axes[0].set(yticks=range(len(labels)),yticklabels=labels);axes[0].tick_params(axis='y',labelsize=8)
+        axes[0].invert_yaxis();fig.suptitle('Every same-request original/edited snapshot pair with attention arrays')
+        fig.tight_layout();fig.savefig(assets/'snapshot_checks.png',dpi=160);plt.close(fig)
     endpoint_lines = []
     if evaluation:
         evaluation = Path(evaluation)
@@ -190,9 +226,14 @@ def build(pilot, report, evaluation=None):
         '- Coordinate overlap measures where a submitted edit acts, not whether the diagnosis is correct. No submission means no formal final-patch score.',
         '- Exact tensor access, persistent CPU kernel, max-effort reasoning and bounded native forwards follow the larger-model reference pattern. Our action-only edit whitelist, AST restrictions, FP32 patches, episode/turn limits and numerical caps are adaptations, not thresholds from the paper.',
         '- Tool refusals consume the existing attempt. They are harness constraints and must not be presented as evidence that the model cannot reason about weights. There are no automatic retries.',
-        '- Attention is observational. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
+        '- Baseline attention maps are observational. Head interventions are separately logged; a changed attention map alone does not identify a failure mechanism. The qualification dose/random grid used a fixed engineering direction, not an LLM-discovered causal mechanism.',
         '- This small pilot is not an exact replication of the reference budget, full A–F evaluation, or sufficient evidence for a general repair claim.', '',
         f"Raw artifacts: `{pilot.resolve()}`. Machine-readable trial data and patch statistics: [summary](wsp_live_results/summary.json).", '']
+    if comparable:
+        lines += ['## Paired prediction checks', '',
+            '![All attention/chunk pairs](wsp_live_results/snapshot_checks.png)', '',
+            'Each row is a shared RGB/history/noise input. Snapshot differences are not task-success measurements. '
+            'Zero action change despite altered attention can be expected for an experimentally disconnected head; it does not locate the cause of a native failure.', '']
     if endpoint_lines:
         lines += ['## Fixed natural submissions on fresh starts', '', *endpoint_lines, '',
             '![Fresh-start endpoint](wsp_live_results/fresh_endpoint.png)', '',
