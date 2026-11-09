@@ -4,6 +4,13 @@ Status: DRAFT for sign-off. The confirmation study has not been executed. Freezi
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
 
+Latest: [qualified180-second retry](WSP_RETRY_180_RESULTS.md) completed both
+natural sessions without runtime stops. Both tested edits failed to repair their
+selected failure, were reverted, and ended with validated unchanged submissions.
+The180s timing gate passed both full400-step byte-exact baselines. No fresh endpoint
+was opened, and this confirmation protocol remains unexecuted. Earlier runtime
+and pilot paragraphs below describe previous segments.
+
 Latest terminal handoff: [WSP current status](WSP_CURRENT_STATUS.md). The bounded
 continuation has ended with four engineering timeouts; both natural sessions
 stopped before proposing edits. No fresh endpoint was opened. This does not pass,

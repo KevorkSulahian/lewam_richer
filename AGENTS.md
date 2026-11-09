@@ -1,10 +1,17 @@
 # Project collaboration preferences
 
-- Retry180 is NOW RUNNING under WSP_RETRY_180_20261109_CONTRACT.json. Timing
-  gate passed both400-action baselines byte-exact (39.08s original,38.17s rich).
-  Root artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1.
-  Inspect exact saved status/receipts; do not duplicate or edit pinned helpers
-  while active. Fresh user authorization below governs this retry. No paid jobs.
+- Retry180 COMPLETE: read experiments/weight_space_repair/WSP_RETRY_180_RESULTS.md.
+  Both17-turn sessions completed: original tested1,536-weight MLP attenuation;
+  rich tested1-weight gripper-flow bias. Both preserved the selected success but
+  repaired0 failures,then reverted and validated zero-edit final patches on
+  separate paired starts. Rich failed-case grasp/lift progress deteriorated.
+ 34 CLI launches/64snapshot units/16 complete native episodes,no errors/timeouts,
+  no training/paid API/Modal.84 scoped tests pass. Timing gate passed both400-step
+  baselines byte-exact (39.08s/38.17s). Fresh8 endpoint seeds remain unopened;
+  evaluation skipped both valid zero patches. No driver/kernel is running or
+  queued. This authorization is consumed; preserve all rejected edits and prior
+  stops,no automatic retries. No successful repair or causal fine-tuning
+  difference is demonstrated. Full A-F and confirmation remain pending.
 
 - Fresh user "then do it again" (2026-11-09) authorizes a new bounded retry of
   the TWO NATURAL sessions, not old control audits. First qualify180s native

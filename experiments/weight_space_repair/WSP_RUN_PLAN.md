@@ -1,5 +1,12 @@
 # Four-part WSP setup and staged run plan
 
+Current terminal result: [Retry180 report and plots](WSP_RETRY_180_RESULTS.md).
+Both new natural sessions completed correctly; original tested an MLP edit and
+FIT-rich tested a gripper-flow bias. Neither repaired the selected failure; both
+reverted and validated unchanged weights. Timing180s passed full native replay
+before launch. No paid jobs/training or fresh endpoint outcomes. The negative
+edits are retained; all later runs need fresh scope. Notes below record history.
+
 Latest terminal status: [current evidence](WSP_CURRENT_STATUS.md). Native
 qualification passed, but the bounded live segments did not demonstrate repair.
 Three audit finals were unchanged; quota interrupted one audit and the90s episode

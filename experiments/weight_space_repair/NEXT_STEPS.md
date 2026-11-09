@@ -1,11 +1,14 @@
 # Paper 2 next steps
 
-Fresh user "then do it again": [Retry180 contract](WSP_RETRY_180_20261109_CONTRACT.json)
-is active for original/new FIT-rich natural sessions only. Both full400-action
-timing baselines passed byte-exact replay under180s before launch (39.08s/38.17s).
-Root `artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1`.
-Forty subscription CLI launches/4800s local maximum; no paid jobs/training.
-No completed control audit is repeated. Read saved receipts instead of relaunching.
+Latest: [Retry180 results and plots](WSP_RETRY_180_RESULTS.md). Both natural
+sessions completed without errors/timeouts. The original MLP edit and FIT-rich
+gripper-bias edit repaired0 selected failures; both were reverted, with valid
+unchanged final submissions.34 CLI launches/64 snapshot units/16 complete native
+episodes; no training/paid jobs.84 scoped tests pass. Both full400-step timing
+baselines matched byte-exact before launch. Fresh8 endpoint seeds remain unused.
+No process is queued and this retry scope is consumed. Different hypotheses on
+different cases do not establish a causal effect of fine-tuning. Preserve all
+rejected candidates; full A–F and independent confirmation remain pending.
 Older terminal notes below describe the preceding segments.
 
 Current handoff: [WSP current status](WSP_CURRENT_STATUS.md),

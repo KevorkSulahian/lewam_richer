@@ -1,0 +1,674 @@
+{
+  "completed_llm_turns": 34,
+  "completed_native_episodes": 16,
+  "contract_sha256": "09cff44fe0c1b99613b038a90fba0dd65f589b9f234edeafb80647662a004af3",
+  "effort": "max",
+  "evaluation_completion": {
+    "results": [],
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": "valid zero patch; no repair comparison"
+      },
+      {
+        "profile": "Y",
+        "reason": "valid zero patch; no repair comparison"
+      }
+    ],
+    "status": "finished"
+  },
+  "evaluation_plan": {
+    "jobs": [],
+    "llm_calls": 0,
+    "outcomes_used_for_selection": false,
+    "paid_usd": 0,
+    "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1",
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": "valid zero patch; no repair comparison"
+      },
+      {
+        "profile": "Y",
+        "reason": "valid zero patch; no repair comparison"
+      }
+    ],
+    "training_updates": 0
+  },
+  "evaluation_results": {},
+  "failed_dispatched_units": 0,
+  "interpretation": "bounded exploratory pilot; not exact reference budget or full A-F study",
+  "llm_launches": 34,
+  "model": "gpt-6-astra",
+  "paid_usd": 0,
+  "paired_snapshot_checks": [],
+  "partial_episodes": [],
+  "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1",
+  "practice_trials": [
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "delivered_to_editor": true,
+      "failure_category": "raised_near_peg_unfinished",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "repair_X",
+      "success": false,
+      "trace_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "repair_X",
+      "success": true,
+      "trace_sha256": "209eb51edf0158083bba5e6bf1ab4f0ce3839e6ca8f20352f1c40af7417306f7"
+    },
+    {
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "episode_000",
+      "delivered_to_editor": true,
+      "failure_category": "raised_near_peg_unfinished",
+      "model": "edited",
+      "request": "turn_0013",
+      "session": "repair_X",
+      "success": false,
+      "trace_sha256": "27531ccbdc87af5d48866429afcfeb259760f13f38f9531073b4ed166ef6ab71"
+    },
+    {
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "episode_001",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0013",
+      "session": "repair_X",
+      "success": true,
+      "trace_sha256": "246bf7084c62b0f1e71fed3ab5336689bee5c61b285bdb36fa6a33994d63fbfa"
+    },
+    {
+      "candidate": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+      "case": "episode_002",
+      "delivered_to_editor": true,
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0015",
+      "session": "repair_X",
+      "success": false,
+      "trace_sha256": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "delivered_to_editor": true,
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0015",
+      "session": "repair_X",
+      "success": false,
+      "trace_sha256": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c"
+    },
+    {
+      "candidate": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+      "case": "episode_004",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0015",
+      "session": "repair_X",
+      "success": true,
+      "trace_sha256": "50c5adc51d0370291e05fea79211dee33b3e669312cabf66eb2c531e20656768"
+    },
+    {
+      "candidate": null,
+      "case": "episode_004",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0015",
+      "session": "repair_X",
+      "success": true,
+      "trace_sha256": "50c5adc51d0370291e05fea79211dee33b3e669312cabf66eb2c531e20656768"
+    },
+    {
+      "candidate": null,
+      "case": "episode_001",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "repair_Y",
+      "success": true,
+      "trace_sha256": "69fbb0df2dfe954f6c265f9237e0b4580a2664aa801efec131cd69fc040fcd7c"
+    },
+    {
+      "candidate": null,
+      "case": "episode_002",
+      "delivered_to_editor": true,
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0002",
+      "session": "repair_Y",
+      "success": false,
+      "trace_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9"
+    },
+    {
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "episode_001",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0013",
+      "session": "repair_Y",
+      "success": true,
+      "trace_sha256": "02a87f802c0b8c427a66ca3d6bbe544db40f954b87b44ea82b044c7f7cf74600"
+    },
+    {
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "episode_002",
+      "delivered_to_editor": true,
+      "failure_category": "contact_without_raise",
+      "model": "edited",
+      "request": "turn_0013",
+      "session": "repair_Y",
+      "success": false,
+      "trace_sha256": "e2eed959b1a91442fd807c9054491f66a62504dafa7636d657bba7ece1fb558b"
+    },
+    {
+      "candidate": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+      "case": "episode_003",
+      "delivered_to_editor": true,
+      "failure_category": "hold_lost_returned_low",
+      "model": "edited",
+      "request": "turn_0015",
+      "session": "repair_Y",
+      "success": false,
+      "trace_sha256": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b"
+    },
+    {
+      "candidate": null,
+      "case": "episode_003",
+      "delivered_to_editor": true,
+      "failure_category": "hold_lost_returned_low",
+      "model": "original",
+      "request": "turn_0015",
+      "session": "repair_Y",
+      "success": false,
+      "trace_sha256": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b"
+    },
+    {
+      "candidate": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+      "case": "episode_004",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "edited",
+      "request": "turn_0015",
+      "session": "repair_Y",
+      "success": true,
+      "trace_sha256": "82eb2961d5b7d4fdce9e7aa2c74850cf2005757f041524351577249758e48e24"
+    },
+    {
+      "candidate": null,
+      "case": "episode_004",
+      "delivered_to_editor": true,
+      "failure_category": "success",
+      "model": "original",
+      "request": "turn_0015",
+      "session": "repair_Y",
+      "success": true,
+      "trace_sha256": "82eb2961d5b7d4fdce9e7aa2c74850cf2005757f041524351577249758e48e24"
+    }
+  ],
+  "rollout_policy_units": 16,
+  "sessions": [
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 17,
+      "episodes": 8,
+      "executed_kernel_failures": 0,
+      "final_exposed_practice_pairs": {
+        "cases": [
+          "episode_002",
+          "episode_004"
+        ],
+        "edited_successes": 1,
+        "interpretation": "audited copy is baseline; exposed practice, not independent evaluation",
+        "regressed": 0,
+        "repaired": 0,
+        "source_successes": 1
+      },
+      "final_native_validation_episodes": 2,
+      "final_patch_identity": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      },
+      "forward_refusals": 0,
+      "kernel_attempts": 9,
+      "kernel_refusals": 0,
+      "llm_launches": 17,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_episode_seconds": 180,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "prompt_sha256": "a941cc9684cb888a1be60e2cccffc8b518c483935c16e7f94678d4d99b0bce44",
+      "result": {
+        "control": null,
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1/repair_X/kernel/work/submission_0009",
+        "patch_identity": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+        "profile": "X",
+        "seconds": 705.7693885870003,
+        "session": "repair_X",
+        "status": "submitted"
+      },
+      "session": "repair_X",
+      "session_contract": {
+        "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 16,
+            "max_llm_turns": 20,
+            "maximum_episode_seconds": 180,
+            "maximum_seconds": 2400,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 8,
+            "snapshot_policy_predictions": 32
+          },
+          "profile": "X",
+          "session_id": "repair_X"
+        },
+        "prepared_prompt_sha256": "432c9f8bb064fbadda6d6eab4a96540cb4a331c8b9247b203b461630cc25476d",
+        "prompt_sha256": "a941cc9684cb888a1be60e2cccffc8b518c483935c16e7f94678d4d99b0bce44"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c06e-34a0-74a0-ae85-0270d828afb2"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 29421,
+          "output_tokens": 871,
+          "reasoning_output_tokens": 516
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 32512,
+          "input_tokens": 61232,
+          "output_tokens": 922,
+          "reasoning_output_tokens": 529
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 64256,
+          "input_tokens": 94780,
+          "output_tokens": 1108,
+          "reasoning_output_tokens": 654
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 97792,
+          "input_tokens": 130979,
+          "output_tokens": 1775,
+          "reasoning_output_tokens": 810
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 134528,
+          "input_tokens": 172070,
+          "output_tokens": 2846,
+          "reasoning_output_tokens": 1301
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 176512,
+          "input_tokens": 217696,
+          "output_tokens": 5693,
+          "reasoning_output_tokens": 3258
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 224768,
+          "input_tokens": 267552,
+          "output_tokens": 5805,
+          "reasoning_output_tokens": 3309
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 274560,
+          "input_tokens": 319334,
+          "output_tokens": 6179,
+          "reasoning_output_tokens": 3368
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 326528,
+          "input_tokens": 372315,
+          "output_tokens": 6270,
+          "reasoning_output_tokens": 3398
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 379392,
+          "input_tokens": 427174,
+          "output_tokens": 6731,
+          "reasoning_output_tokens": 3576
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 434560,
+          "input_tokens": 483379,
+          "output_tokens": 6803,
+          "reasoning_output_tokens": 3587
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 490624,
+          "input_tokens": 541469,
+          "output_tokens": 7480,
+          "reasoning_output_tokens": 3884
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 549248,
+          "input_tokens": 601325,
+          "output_tokens": 7526,
+          "reasoning_output_tokens": 3892
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 609024,
+          "input_tokens": 662921,
+          "output_tokens": 8437,
+          "reasoning_output_tokens": 4408
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 671360,
+          "input_tokens": 725853,
+          "output_tokens": 8486,
+          "reasoning_output_tokens": 4419
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 734208,
+          "input_tokens": 792097,
+          "output_tokens": 9180,
+          "reasoning_output_tokens": 4753
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 801024,
+          "input_tokens": 859692,
+          "output_tokens": 9805,
+          "reasoning_output_tokens": 5130
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 17,
+      "episodes": 8,
+      "executed_kernel_failures": 0,
+      "final_exposed_practice_pairs": {
+        "cases": [
+          "episode_003",
+          "episode_004"
+        ],
+        "edited_successes": 1,
+        "interpretation": "audited copy is baseline; exposed practice, not independent evaluation",
+        "regressed": 0,
+        "repaired": 0,
+        "source_successes": 1
+      },
+      "final_native_validation_episodes": 2,
+      "final_patch_identity": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      },
+      "forward_refusals": 0,
+      "kernel_attempts": 9,
+      "kernel_refusals": 0,
+      "llm_launches": 17,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_episode_seconds": 180,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "prompt_sha256": "da9e1520b56c89d59666cdf47fe1915dd77fccf0ba6f0c515c48fb4e117f278c",
+      "result": {
+        "control": null,
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1/repair_Y/kernel/work/submission_0009",
+        "patch_identity": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+        "profile": "Y",
+        "seconds": 722.6873277160003,
+        "session": "repair_Y",
+        "status": "submitted"
+      },
+      "session": "repair_Y",
+      "session_contract": {
+        "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 16,
+            "max_llm_turns": 20,
+            "maximum_episode_seconds": 180,
+            "maximum_seconds": 2400,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 8,
+            "snapshot_policy_predictions": 32
+          },
+          "profile": "Y",
+          "session_id": "repair_Y"
+        },
+        "prepared_prompt_sha256": "dadf6d5b17c1953ed1021d45b07b4e55c35fe0acf80368d3cb94e82aca8341f7",
+        "prompt_sha256": "da9e1520b56c89d59666cdf47fe1915dd77fccf0ba6f0c515c48fb4e117f278c"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c079-81fb-7620-bbe3-2887818e4b98"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 29442,
+          "output_tokens": 1236,
+          "reasoning_output_tokens": 838
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 30464,
+          "input_tokens": 61558,
+          "output_tokens": 1284,
+          "reasoning_output_tokens": 849
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 62464,
+          "input_tokens": 95410,
+          "output_tokens": 1786,
+          "reasoning_output_tokens": 1291
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 96640,
+          "input_tokens": 132198,
+          "output_tokens": 2647,
+          "reasoning_output_tokens": 1548
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 134144,
+          "input_tokens": 174747,
+          "output_tokens": 3842,
+          "reasoning_output_tokens": 2231
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 177664,
+          "input_tokens": 223820,
+          "output_tokens": 6447,
+          "reasoning_output_tokens": 4301
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 229120,
+          "input_tokens": 276033,
+          "output_tokens": 6761,
+          "reasoning_output_tokens": 4555
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 281472,
+          "input_tokens": 331022,
+          "output_tokens": 7469,
+          "reasoning_output_tokens": 4711
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 337024,
+          "input_tokens": 387419,
+          "output_tokens": 7581,
+          "reasoning_output_tokens": 4763
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 393344,
+          "input_tokens": 446379,
+          "output_tokens": 7843,
+          "reasoning_output_tokens": 4815
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 452352,
+          "input_tokens": 506548,
+          "output_tokens": 7912,
+          "reasoning_output_tokens": 4824
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 512384,
+          "input_tokens": 569281,
+          "output_tokens": 8590,
+          "reasoning_output_tokens": 5136
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 575616,
+          "input_tokens": 633593,
+          "output_tokens": 8637,
+          "reasoning_output_tokens": 5146
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 639744,
+          "input_tokens": 699636,
+          "output_tokens": 9496,
+          "reasoning_output_tokens": 5477
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 706432,
+          "input_tokens": 767110,
+          "output_tokens": 9544,
+          "reasoning_output_tokens": 5488
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 773760,
+          "input_tokens": 837867,
+          "output_tokens": 10249,
+          "reasoning_output_tokens": 5816
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 845056,
+          "input_tokens": 909716,
+          "output_tokens": 10772,
+          "reasoning_output_tokens": 6066
+        }
+      ]
+    }
+  ],
+  "snapshot_policy_units": 64,
+  "terminal_receipt": {
+    "repair_or_confirmation_claim": false,
+    "seconds": 1428.4770535300004,
+    "sessions": [
+      {
+        "control": null,
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1/repair_X/kernel/work/submission_0009",
+        "patch_identity": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+        "profile": "X",
+        "seconds": 705.7693885870003,
+        "session": "repair_X",
+        "status": "submitted"
+      },
+      {
+        "control": null,
+        "patch": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1/repair_Y/kernel/work/submission_0009",
+        "patch_identity": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+        "profile": "Y",
+        "seconds": 722.6873277160003,
+        "session": "repair_Y",
+        "status": "submitted"
+      }
+    ],
+    "status": "bounded_pilot_finished"
+  },
+  "terminal_sha256": "2a56b5c5605f257d0d4827785bd2463d9b5078885b0de208a334ba54d3286dab",
+  "training_updates": 0
+}

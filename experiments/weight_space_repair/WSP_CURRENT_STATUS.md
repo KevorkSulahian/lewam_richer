@@ -1,11 +1,15 @@
 # Paper 2: current WSP evidence
 
-New authorization update: the user asked "then do it again". Retry180 is active
-under `WSP_RETRY_180_20261109_CONTRACT.json`, for the two natural sessions only.
-Both exposed400-action timing checks passed byte-exact replay before launch
-(39.08s original,38.17s rich). New episode cap180s; final evaluator3600s/profile.
-The historical summary below describes the earlier stopped segments, not the
-new retry’s outcome. No control audit is repeated; no paid jobs or training.
+Latest: [Retry180 results and plots](WSP_RETRY_180_RESULTS.md). Both natural
+sessions now completed correctly. Original tested1,536 MLP weights; FIT-rich
+tested one gripper-flow bias. Neither candidate repaired its failure; both were
+reverted and submitted validated unchanged weights.34 CLI launches,64 snapshot
+units,16 complete native episodes; no errors/timeouts,training or paid jobs.
+Both400-step timing checks passed byte-exact beforehand (39.08s/38.17s).84 scoped
+tests pass. No process is queued; the fresh8 endpoint seeds remain unopened.
+The hypotheses differed, but a fine-tuning mechanism difference is unestablished.
+
+## Historical record before the qualified retry
 
 Updated 2026-11-09 after the user’s continuation. The bounded attempts have ended;
 no process or follow-on run is queued. **No natural-failure repair has been

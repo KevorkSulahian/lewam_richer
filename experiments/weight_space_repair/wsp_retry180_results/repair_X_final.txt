@@ -1,0 +1,11 @@
+**Submitting an empty patch: 0 changed parameters. No repair was demonstrated.**
+
+- **Observed failure:** episode 000 lost its grasp, left the nut highly tilted near the peg, and continued closing the gripper without recovering.
+- **Intervention tested:** attenuated eight neuron-output columns in `blocks.3.mlp_action.3.weight` by 50% and 100%, with a same-support, norm-matched random control.
+- **Snapshot evidence:** suppression slightly reduced closing commands, approximately dose-dependently, but never caused reopening. This establishes limited influence—not responsibility for the failure.
+- **Paired native test:** full suppression left episode 000 unsuccessful and preserved episode 001’s success: **0 repairs, 0 regressions**. I therefore reverted it.
+- **Final-patch validation:** the exact empty patch was evaluated through the edited-policy service on separate episodes 002 and 004. Both matched the original’s outcomes and every saved trace array: failure and success, respectively.
+
+All checkpoint tensors were verified unchanged. The responsible failure circuit remains unresolved; the small practice sample does not support a broader improvement claim.
+
+Used **32 snapshot predictions and 8 native episodes**.

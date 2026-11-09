@@ -1,5 +1,13 @@
 # Prompt and harness alignment for the prepared WSP suite
 
+Latest Retry180 (fresh user "then do it again"): both natural sessions used the
+same indexed v5 interface, explicitly rendered180s episode deadlines and equal
+turn/patch/snapshot/episode budgets. A full-horizon timing receipt was checked
+before any new LLM call. Exact rendered prompts/hashes and source bytes are saved
+under `weight_space_repair_wsp_retry180_20261109_v1`. Both sessions tested edits
+then rejected them after native failure; see WSP_RETRY_180_RESULTS.md. This remains
+an Experiment8-style LeWAM adaptation with smaller budgets, not literal replication.
+
 Continuation update (2026-11-09 user "continue"): first segment stopped on
 subscription quota during audit003. Its artifacts are preserved. Only the four
 unstarted sessions are admitted by `WSP_CONTINUATION_20261109_CONTRACT.json`,
