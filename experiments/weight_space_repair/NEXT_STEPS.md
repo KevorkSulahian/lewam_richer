@@ -1,5 +1,8 @@
 # Paper 2 next steps
 
+Latest preparation: [Calibration primitives and status](calibration_preparation_20261110/README.md).
+93 scoped tests pass; draft execution remains disabled.
+
 Completion roadmap: [Research completion plan](RESEARCH_COMPLETION_PLAN.md).
 The next milestone is calibration/evidence preparation with execution disabled;
 new experiments need a concrete contract and fresh scope.

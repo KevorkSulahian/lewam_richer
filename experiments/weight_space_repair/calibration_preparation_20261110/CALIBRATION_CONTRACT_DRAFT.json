@@ -1,0 +1,37 @@
+{
+  "status": "prepared_disabled",
+  "execution_enabled": false,
+  "paid_cap_usd": 0,
+  "training_updates": 0,
+  "automatic_retries": 0,
+  "conditions": [
+    "known bias oracle",
+    "blinded damaged copy",
+    "unchanged copy"
+  ],
+  "sources": [
+    "original",
+    "new FIT-rich s7/pass5"
+  ],
+  "editor_clean_reference_access": false,
+  "proposed_episode_seconds": 180,
+  "resource_estimate": {
+    "basis": "historical 400-action timings 38-90+ seconds; not guaranteed",
+    "paired_case_seconds": [
+      80,
+      360
+    ],
+    "qualification_overhead": "additional; unresolved"
+  },
+  "unresolved": [
+    "fresh source/case assignments and hashes",
+    "fault magnitude and independent qualification",
+    "editor repetitions and turn/inference caps",
+    "total wall-time cap",
+    "promotion/preservation rule",
+    "private/public export audit",
+    "native timing and inverse parity",
+    "fresh concrete authorization"
+  ],
+  "launchable": false
+}

@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Calibration preparation (2026-11-10): see experiments/weight_space_repair/
+  calibration_preparation_20261110/README.md. Initial exposure registry, temporal
+  schema, private bias inverse and disabled draft contract are implemented;
+  93 scoped tests pass. Synthetic oracle restoration is not native recovery.
+  New-service integration, temporal pack population, private export audit and
+  frozen scope remain prerequisites. No new experiments or paid work launched.
+
 - Paper2 completion planning (2026-11-09): read
   experiments/weight_space_repair/RESEARCH_COMPLETION_PLAN.md. The appended
   reviewer answer is external feedback, not established causal evidence or an
