@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Completion roadmap: [Research completion plan](RESEARCH_COMPLETION_PLAN.md).
+The next milestone is calibration/evidence preparation with execution disabled;
+new experiments need a concrete contract and fresh scope.
+
 Consolidated review: [Reviewer handoff, 9 November 2026](REVIEWER_HANDOFF_20261109.md).
 It reconciles the historical notes below, distinguishes engineering stops from
 negative candidate tests, and proposes a staged plan without authorizing a run.

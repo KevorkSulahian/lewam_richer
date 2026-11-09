@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Paper2 completion planning (2026-11-09): read
+  experiments/weight_space_repair/RESEARCH_COMPLETION_PLAN.md. The appended
+  reviewer answer is external feedback, not established causal evidence or an
+  adopted numerical protocol. Next milestone prepares calibration and evidence
+  interfaces; execution remains disabled until a fresh concrete run scope.
+  Preserve the user-added answer and historical handoff evidence index.
+
 - Paper2 reviewer handoff (2026-11-09): start with
   experiments/weight_space_repair/REVIEWER_HANDOFF_20261109.md for the consolidated
   history, checkpoint lineage, failed/incomplete attempts, reference adaptations,
