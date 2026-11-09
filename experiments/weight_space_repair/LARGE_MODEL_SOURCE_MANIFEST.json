@@ -1,0 +1,48 @@
+{
+  "source_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_large_model_review_20261108_v1",
+  "sources": {
+    "reference_exp8_README.md": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp8_math/README.md",
+      "sha256": "473e386ade21ff52240103003b6b125e4362d9fa11010916c1b770ddb0edcbbd",
+      "bytes": 13447,
+      "status": "saved"
+    },
+    "reference_exp4_prompt.txt": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp4_fix_car/runs/oneshot_repair/reply/prompt.txt",
+      "sha256": "2ed66051f4fa554d43d0163eb48e4256dc80aef78d875a218826beefeb7d0559",
+      "bytes": 577774,
+      "status": "saved"
+    },
+    "reference_exp8_prompt.txt": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp8_math/runs/p50c/turns/t001/prompt.txt",
+      "sha256": "b676831fd616c469722e7e34accec542c12a5558eb7ff62e5d4a1722d6031aac",
+      "bytes": 10315,
+      "status": "saved"
+    },
+    "weightloop.html": {
+      "url": "https://arxiv.org/html/2611.07319v1",
+      "sha256": "7bacf0768da82b28787aee6ce5c63146bb421a3f57291f9faae55688c3927f4e",
+      "bytes": 140917,
+      "status": "saved"
+    },
+    "memit.html": {
+      "url": "https://arxiv.org/abs/2210.07229",
+      "sha256": "76206035a163b934e68f538e7fd8271ae0bbc203d670023a3984af3df5896129",
+      "bytes": 40230,
+      "status": "saved"
+    },
+    "turing_replication.pdf": {
+      "url": "https://www.turing.ac.uk/sites/default/files/2026-11/paper.pdf",
+      "status": "read_via_web_tool_not_snapshotted",
+      "direct_fetch_note": "Initial direct urllib batch stopped at WeightLoop HTTP403; no retry. Later sources were inspected through web tool."
+    }
+  },
+  "live_model_calls": 0,
+  "simulator_actions": 0,
+  "stored_checkpoint_entries": {
+    "total": 15891308,
+    "encoder": 11293345,
+    "outside_encoder": 4597963
+  },
+  "context_token_measurement_performed": false
+}

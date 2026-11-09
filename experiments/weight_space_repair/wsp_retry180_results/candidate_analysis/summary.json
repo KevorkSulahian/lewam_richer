@@ -1,0 +1,1048 @@
+{
+  "figures": [
+    "repair_X_episode_000_native.png",
+    "repair_X.png",
+    "repair_Y_episode_002_native.png",
+    "repair_Y.png"
+  ],
+  "interpretation": "all saved edited snapshots with matching baseline inputs; no candidate selected using this report",
+  "llm_calls": 0,
+  "native_candidate_pairs": [
+    {
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "episode_000",
+      "edited_category": "raised_near_peg_unfinished",
+      "edited_max_raise_cm": 10.817808998762557,
+      "edited_success": false,
+      "original_category": "raised_near_peg_unfinished",
+      "original_max_raise_cm": 10.495268713027961,
+      "original_success": false,
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "episode_001",
+      "edited_category": "success",
+      "edited_max_raise_cm": 12.734404926854149,
+      "edited_success": true,
+      "original_category": "success",
+      "original_max_raise_cm": 12.680514091692629,
+      "original_success": true,
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "episode_001",
+      "edited_category": "success",
+      "edited_max_raise_cm": 11.754727612973948,
+      "edited_success": true,
+      "original_category": "success",
+      "original_max_raise_cm": 11.970925251554176,
+      "original_success": true,
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "episode_002",
+      "edited_category": "contact_without_raise",
+      "edited_max_raise_cm": -1.1747661149616895,
+      "edited_success": false,
+      "original_category": "hold_lost_returned_low",
+      "original_max_raise_cm": 11.519019548167552,
+      "original_success": false,
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    }
+  ],
+  "native_predictions": 0,
+  "rows": [
+    {
+      "baseline_sha256": "742a887a3e1c50707f90912215a57e3b8205ccc8b0249e38315e045b1d359786",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_000",
+      "clipped_command_rms_first2": 0.0006897997247609295,
+      "clipped_gripper_delta_first2": 0.0002381181891024653,
+      "edited_sha256": "1419060a6c10ac521f0d3d2bae4ab8d3e59b15bf1bc3da6433eb6bca8caf66d6",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.01966118812561035,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "13c01057c60a951e4f8e8af91dd3ee5bf986507521a6ec1bc949526a6ca9b786",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_001",
+      "clipped_command_rms_first2": 0.0022052024372572277,
+      "clipped_gripper_delta_first2": -0.0020250466349551743,
+      "edited_sha256": "c2535f4caa35feca4b10625400823cf707d9bb08a5a36df6bfbfb3da3ae53e77",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.057774901390075684,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "1198c444e5c9db298073fbc332547f0b7af68f522c0363989adcf66cc52d8c66",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_002",
+      "clipped_command_rms_first2": 0.0032940018659716667,
+      "clipped_gripper_delta_first2": -0.002367040088095962,
+      "edited_sha256": "b50418f07849964c8c366fd1a77183e1be2a1939aa4f2d87e811f563fe072176",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.0367698073387146,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "166434586ce857804991db54a340c1b8e4fd06f66d82f6624f56b52bbd8f84ac",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.0004567505208605094,
+      "clipped_gripper_delta_first2": 0.00035226486789952105,
+      "edited_sha256": "f4da36c5f8b70e70076b34123619f58e5c681b1242e20caecdf10b1b14887b93",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.008880257606506348,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "09c089ead9ac803c73e985df655feccb38eaf2f532e0571664a7ab76bd8f1279",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.0004964737951516899,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "5eb60f24642872ea2fc11253b04fc6a66cab657759a66190c3d81a654f690c5d",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.02037757635116577,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "dc71d288636557ff0246502a52a9a335067605a56981fe28dafe239c9b4b5af3",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_005",
+      "clipped_command_rms_first2": 0.0005067220273117444,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "0442bc39de50c6c47d15b77731f54a8db26f964e38cb6d776f202fd5729e06df",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.008380413055419922,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "d13a862e3c36e05c79219417665f243659ec2d2d4d53608c8bebbec94c3a044e",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_049",
+      "clipped_command_rms_first2": 0.00040721877346784987,
+      "clipped_gripper_delta_first2": 0.00011727276154971378,
+      "edited_sha256": "d8ef3154dfb4908079419e3bf4964d581da60233df05803af7ec2cbc3d69522c",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.009181320667266846,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "a25132e537e5b576c846ea4e6cd7cfa8e386828905f2bed64f423dfaab381bec",
+      "candidate": "fa1e4bf86e8fced65ab51a3ce728a3aeea3b10c7e64d6e7617b57f2b3d091e70",
+      "case": "snapshot_050",
+      "clipped_command_rms_first2": 0.0003198685792998473,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "2479e1caedd5ef1c2b79851c29c76b0e22d8691a21b9e0f3336f0e964d2d3263",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.00589337944984436,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.454447983964844,
+        "max_abs_delta": 0.03025938756763935
+      }
+    },
+    {
+      "baseline_sha256": "742a887a3e1c50707f90912215a57e3b8205ccc8b0249e38315e045b1d359786",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_000",
+      "clipped_command_rms_first2": 0.001379474586994809,
+      "clipped_gripper_delta_first2": 0.0004761768337715466,
+      "edited_sha256": "906958f80b1fea45fdc9670635445627d186943a31f9f5ab8a9b8627ea698135",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.03965616226196289,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "13c01057c60a951e4f8e8af91dd3ee5bf986507521a6ec1bc949526a6ca9b786",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_001",
+      "clipped_command_rms_first2": 0.0045223909478716556,
+      "clipped_gripper_delta_first2": -0.006047567418562494,
+      "edited_sha256": "363196945f8aaef710d9ebcd1d9dd9a266397deecfe989a6b73f53213a901919",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.11702421307563782,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "1198c444e5c9db298073fbc332547f0b7af68f522c0363989adcf66cc52d8c66",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_002",
+      "clipped_command_rms_first2": 0.006645421775655029,
+      "clipped_gripper_delta_first2": -0.004828130608721892,
+      "edited_sha256": "684271d2ee0b62914b5ba9151bef1e8b5058b67bcfa05a9013c076ee32cad60b",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.07297402620315552,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "166434586ce857804991db54a340c1b8e4fd06f66d82f6624f56b52bbd8f84ac",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.000913877361543933,
+      "clipped_gripper_delta_first2": 0.0007045892802324261,
+      "edited_sha256": "4faf0467fd26ef4cb2200089b03e5f9233888e335ffe2df84e494cb55f796a25",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.01778125762939453,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "09c089ead9ac803c73e985df655feccb38eaf2f532e0571664a7ab76bd8f1279",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.0010015114097037018,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "c2dc705d452056f70c9d8c986a014891c12f89991212779db6424b64febe1f00",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04128539562225342,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "dc71d288636557ff0246502a52a9a335067605a56981fe28dafe239c9b4b5af3",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_005",
+      "clipped_command_rms_first2": 0.001016145562586883,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "668ba0da4c39ee1d01c61481ee077d5685871a02c0201d1f62a2c762742b2e8e",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.016754508018493652,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "d13a862e3c36e05c79219417665f243659ec2d2d4d53608c8bebbec94c3a044e",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_049",
+      "clipped_command_rms_first2": 0.0008161549555103923,
+      "clipped_gripper_delta_first2": 0.00023487301748303935,
+      "edited_sha256": "ef41de9e3614b03aa4fe2ef0445a19edcdcf5729d9bd452819975c2c8d854e90",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.018314480781555176,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "a25132e537e5b576c846ea4e6cd7cfa8e386828905f2bed64f423dfaab381bec",
+      "candidate": "05722671cbd4b1f40e20fad066705dbc3b24ed27533eff2d9d62b0d49572f4f8",
+      "case": "snapshot_050",
+      "clipped_command_rms_first2": 0.0006399525028111889,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "104640813aab4f8f94e92d83dc5a7ff83c202e9a63c45c4ada6b67a9a61b1b57",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.011770486831665039,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.908895967929688,
+        "max_abs_delta": 0.0605187751352787
+      }
+    },
+    {
+      "baseline_sha256": "742a887a3e1c50707f90912215a57e3b8205ccc8b0249e38315e045b1d359786",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_000",
+      "clipped_command_rms_first2": 0.00034568276130218556,
+      "clipped_gripper_delta_first2": 0.0002887905019122172,
+      "edited_sha256": "b5834d2a4960c598a70f1dd523c13e6e39245bdf0e712e082f8f417b3d3f0f0f",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.01176297664642334,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "13c01057c60a951e4f8e8af91dd3ee5bf986507521a6ec1bc949526a6ca9b786",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_001",
+      "clipped_command_rms_first2": 0.0036393261161141695,
+      "clipped_gripper_delta_first2": 0.0005502203366845038,
+      "edited_sha256": "aac794b4be20c290692d6dd2a06c91d9309e03244e2d23b7b9c9e4864f03ab80",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.023349076509475708,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "1198c444e5c9db298073fbc332547f0b7af68f522c0363989adcf66cc52d8c66",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_002",
+      "clipped_command_rms_first2": 0.0032265069217218743,
+      "clipped_gripper_delta_first2": -0.0026443087421483824,
+      "edited_sha256": "4ff8b1116d2b93ae3f27d81f1a5b5580117fb1cbaf2690dff03ad88d9333f93f",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.02402663230895996,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "166434586ce857804991db54a340c1b8e4fd06f66d82f6624f56b52bbd8f84ac",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.00024795574819655935,
+      "clipped_gripper_delta_first2": -3.471440466285003e-05,
+      "edited_sha256": "f9ccd4296d5cdfc3beb66b5354327df2de6df49bbfd3d993b90bcffed1ec3784",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.004131436347961426,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "09c089ead9ac803c73e985df655feccb38eaf2f532e0571664a7ab76bd8f1279",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.00031705444558335075,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "2ad9e3d11d957de2d45e925de5836ee8e01b8d08f1c284d520f44278392a1fe3",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.016552388668060303,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "dc71d288636557ff0246502a52a9a335067605a56981fe28dafe239c9b4b5af3",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_005",
+      "clipped_command_rms_first2": 0.0005202833571726458,
+      "clipped_gripper_delta_first2": 3.3461092101561007e-06,
+      "edited_sha256": "c32831f6d24579905c1bb1c6eee745f16bbd3621a84bbcca504b3da2a679af3d",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.004829272627830505,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "d13a862e3c36e05c79219417665f243659ec2d2d4d53608c8bebbec94c3a044e",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_049",
+      "clipped_command_rms_first2": 0.0007388109931477725,
+      "clipped_gripper_delta_first2": -0.0013290615253467308,
+      "edited_sha256": "ca70287e1533752f4b932af77b5adeb99787f21dc39141a3db4dbc7294e5c381",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.003170609474182129,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "a25132e537e5b576c846ea4e6cd7cfa8e386828905f2bed64f423dfaab381bec",
+      "candidate": "92043c8001e5f5e8bf8f699c5485f62af323b4a94962d40ec887c81bc384ca71",
+      "case": "snapshot_050",
+      "clipped_command_rms_first2": 0.0003225969853545765,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "0d1bc2b15d647ab3310693d32120f9cbd73e27bf6363eb1b454c8785be4572c2",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.002970367670059204,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_X",
+      "stats": {
+        "changed_parameters": 1536,
+        "fraction": 9.665858933962739e-05,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.9088960379932876,
+        "max_abs_delta": 0.10350319743156433
+      }
+    },
+    {
+      "baseline_sha256": "1be986370b75623dd8e8683f2d3ea58f96ddf12b96fe0c4af42549bfaadc44c4",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.014709987282110423,
+      "clipped_gripper_delta_first2": 0.038777984746921845,
+      "edited_sha256": "c1bd51849dcc7478a4d7268ef7cd5ebfcf9c7dba385d1f63dd988500f84b2f2a",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04157227277755737,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "409af0b176aa33a5087e69cf2efab0113f832aefafb5b901ac9c103062a387b0",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.0025992025223083117,
+      "clipped_gripper_delta_first2": 0.0004397619991109991,
+      "edited_sha256": "6af346a0503f63e4ba748a0657403db4913ee12b0a774a368b707214de4b64ea",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.03884589672088623,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "3f394de2146c8879b8d4c8a7fe1d925a80e4a6fa262f6bec1dc45c3cf4abd9e1",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_006",
+      "clipped_command_rms_first2": 0.009545541937500263,
+      "clipped_gripper_delta_first2": 0.024759849076033902,
+      "edited_sha256": "9b21a0d5107b4baf1e9c4ea6bb190dd4268e4123c569c96fdda5df1707ef3d05",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04496288299560547,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "8c2e20787f11ebfda9a7a8ee0b0fec68763a2bf9aae0b3b9ea49421cbc93afd6",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_007",
+      "clipped_command_rms_first2": 0.0013683781793555022,
+      "clipped_gripper_delta_first2": 0.0005416127524142667,
+      "edited_sha256": "3afc773b7de057dce79800cb4abf579ed8c8ce2658bf3763e5257a0b23415f8a",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.5084779262542725,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "26c81cc1dfab750c4ddb142593220d5fc23f2c8deaeaada285e9e432588f9542",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_052",
+      "clipped_command_rms_first2": 0.001533544801070365,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "33a316ad243d00c848bd477ae2eb66c441b892dc37cd21382fd9249b41081cd4",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.03806805610656738,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "cf893ff68666aea83b02a92447ea7cb693176f77a0124c0172b9388aef5af9fb",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_053",
+      "clipped_command_rms_first2": 0.012900858344780533,
+      "clipped_gripper_delta_first2": 0.0339059335882439,
+      "edited_sha256": "50ca31ba3eb6739427b9ee1018a3b55d2192a5b57fc3c99428239bcb686f73f9",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.05723828077316284,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "a03d1aea1d8647d451eada30d9da8022ae1959ef21a901afdd31dbc3c8ddda25",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_055",
+      "clipped_command_rms_first2": 0.006533759466255511,
+      "clipped_gripper_delta_first2": 0.014253561002860238,
+      "edited_sha256": "c5541a84cbc450275b9e6a92ba4ed50e630a66c797173c84bf718356bbdc6cb3",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.07878029346466064,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "481e3b6cf94b9e62e7e9973cf30405773c75c23a55258a42ca346a1165a3c76c",
+      "candidate": "87f09bed81bbd67e3463f15f8c00307c287a9d61d847d32d78730cb1e7f59209",
+      "case": "snapshot_056",
+      "clipped_command_rms_first2": 0.008137098143486215,
+      "clipped_gripper_delta_first2": 0.013601496740164976,
+      "edited_sha256": "3e23700e01fabcf56c0af939ed53e7095fa7a34b188d5c4cc7805da90b8e7310",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.05278182029724121,
+      "request": "turn_0007",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999962747097,
+        "max_abs_delta": 0.2499999962747097
+      }
+    },
+    {
+      "baseline_sha256": "1be986370b75623dd8e8683f2d3ea58f96ddf12b96fe0c4af42549bfaadc44c4",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.02918899920128548,
+      "clipped_gripper_delta_first2": 0.07682011938608468,
+      "edited_sha256": "c7c945598fc0709815817269d0cf87ea147279789769b60b1db10c1ae68eb44a",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.08410608768463135,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "409af0b176aa33a5087e69cf2efab0113f832aefafb5b901ac9c103062a387b0",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.0054129291628700095,
+      "clipped_gripper_delta_first2": 0.0004397619991109991,
+      "edited_sha256": "ac114b85c4c1a94bb20bb9d42d87ee9d2c41487468b33996b1ddd3a25254e01b",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.07815492153167725,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "3f394de2146c8879b8d4c8a7fe1d925a80e4a6fa262f6bec1dc45c3cf4abd9e1",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_006",
+      "clipped_command_rms_first2": 0.022964759091657988,
+      "clipped_gripper_delta_first2": 0.05987055171527089,
+      "edited_sha256": "69c54991ccfa4bbe397fcbf47326a05e76b4200966649f10878e0831c7ce29d5",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.09734827280044556,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "8c2e20787f11ebfda9a7a8ee0b0fec68763a2bf9aae0b3b9ea49421cbc93afd6",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_007",
+      "clipped_command_rms_first2": 0.0023537971942189278,
+      "clipped_gripper_delta_first2": 0.0005416127524142667,
+      "edited_sha256": "497698cbb146318789a827c66e7381fe7c1525f9a719db68e82324d0d3bc3872",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 2.0847880840301514,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "26c81cc1dfab750c4ddb142593220d5fc23f2c8deaeaada285e9e432588f9542",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_052",
+      "clipped_command_rms_first2": 0.0034838027689653626,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "32801b90dafc364dcfcf69173fa62718f8ae9fc6a5226bdd5a1b1120ac4e95bd",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.08023452758789062,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "cf893ff68666aea83b02a92447ea7cb693176f77a0124c0172b9388aef5af9fb",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_053",
+      "clipped_command_rms_first2": 0.02510231104144494,
+      "clipped_gripper_delta_first2": 0.06606924631940814,
+      "edited_sha256": "22d0cd85087e076a2ef1aacc1311e4ea89e13e634aa6ad4a4f8c629b441d58dc",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.20963257551193237,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "a03d1aea1d8647d451eada30d9da8022ae1959ef21a901afdd31dbc3c8ddda25",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_055",
+      "clipped_command_rms_first2": 0.009344178349501912,
+      "clipped_gripper_delta_first2": 0.014253561002860238,
+      "edited_sha256": "400dc74484476a225588447d23e9ea8cd5925fd260ca43075f65615047b8713b",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.20966839790344238,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "481e3b6cf94b9e62e7e9973cf30405773c75c23a55258a42ca346a1165a3c76c",
+      "candidate": "ee2793601705a569bbe6711edc6db89a937a95b8d9d93469e65211588a419ee5",
+      "case": "snapshot_056",
+      "clipped_command_rms_first2": 0.011280402569796552,
+      "clipped_gripper_delta_first2": 0.016520688945384165,
+      "edited_sha256": "a5e769c06f98d39806af06a57fe7c8185aa2eed3dd7b4458d01969edf553c72b",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.3956345319747925,
+      "request": "turn_0009",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.5000000111758709,
+        "max_abs_delta": 0.5000000111758709
+      }
+    },
+    {
+      "baseline_sha256": "1be986370b75623dd8e8683f2d3ea58f96ddf12b96fe0c4af42549bfaadc44c4",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_003",
+      "clipped_command_rms_first2": 0.006393999954329767,
+      "clipped_gripper_delta_first2": -0.01387691298644711,
+      "edited_sha256": "fca7b19e537bc7cbf3facf7f254c4f8b7502f155e237fc9195e809a064ee1b96",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04421103000640869,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "409af0b176aa33a5087e69cf2efab0113f832aefafb5b901ac9c103062a387b0",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_004",
+      "clipped_command_rms_first2": 0.007088227685017744,
+      "clipped_gripper_delta_first2": -0.017651110240961998,
+      "edited_sha256": "e9542aa0f3c7348aec6686c6e44bbbe8fea1f0046ddec26ff7348f378c764c9d",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04976463317871094,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "3f394de2146c8879b8d4c8a7fe1d925a80e4a6fa262f6bec1dc45c3cf4abd9e1",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_006",
+      "clipped_command_rms_first2": 0.001697226415796324,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "b4d41828bc4084ca63f385649d17dff1f1881db81f09b50254dd20012b42b0a2",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.03936922550201416,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "8c2e20787f11ebfda9a7a8ee0b0fec68763a2bf9aae0b3b9ea49421cbc93afd6",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_007",
+      "clipped_command_rms_first2": 0.008365658603930374,
+      "clipped_gripper_delta_first2": -0.01823015008340434,
+      "edited_sha256": "808fd78c3696b8ee81beb357a2a2ce866762bd7a88768bb6661494d56a3e11d5",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 1.932715892791748,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "26c81cc1dfab750c4ddb142593220d5fc23f2c8deaeaada285e9e432588f9542",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_052",
+      "clipped_command_rms_first2": 0.005350614432743194,
+      "clipped_gripper_delta_first2": -0.013409250709692344,
+      "edited_sha256": "0babb21c9af1f2ef5f2054a4622dccaa2647506d8c70f4f95a774731fd80a029",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.03948551416397095,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "cf893ff68666aea83b02a92447ea7cb693176f77a0124c0172b9388aef5af9fb",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_053",
+      "clipped_command_rms_first2": 0.0016211855545373202,
+      "clipped_gripper_delta_first2": 0.0,
+      "edited_sha256": "e47a1aea456dbf2e9d3181837ec82a659cc7ac1e642928c3d1dd232e3814c9be",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.04020071029663086,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "a03d1aea1d8647d451eada30d9da8022ae1959ef21a901afdd31dbc3c8ddda25",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_055",
+      "clipped_command_rms_first2": 0.012745179985332436,
+      "clipped_gripper_delta_first2": -0.03240125228696655,
+      "edited_sha256": "7e4761f608e7cd10771ec9a3e6e4289bc2c5ad9d5b64c0b9f8c4b14e7ddf78c3",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.056229472160339355,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    },
+    {
+      "baseline_sha256": "481e3b6cf94b9e62e7e9973cf30405773c75c23a55258a42ca346a1165a3c76c",
+      "candidate": "0ae3ad9368156a4cf740d198671fdb6172d9a45bb304f09f76f9338936698087",
+      "case": "snapshot_056",
+      "clipped_command_rms_first2": 0.012540133078005875,
+      "clipped_gripper_delta_first2": -0.031240906499967025,
+      "edited_sha256": "828336e30d1731ac02f205cac8a14c560523721a9b69b9c43890f9ca25cf8a06",
+      "gripper_sign_flips_first2": 0,
+      "max_abs_chunk_delta": 0.050957098603248596,
+      "request": "turn_0011",
+      "scope": "shared saved pixels/history/noise; analytic command conversion, not a native rollout",
+      "session": "repair_Y",
+      "stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.2499999888241291,
+        "max_abs_delta": 0.2499999888241291
+      }
+    }
+  ],
+  "source_sha256": "f578fef2a3fe9b620dc0301ad13a2de647514708b6925b2e877a9099e44a8868"
+}

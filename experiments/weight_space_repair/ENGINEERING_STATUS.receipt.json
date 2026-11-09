@@ -1,0 +1,42 @@
+{
+  "closed_loop_repair_demonstrated": false,
+  "comparison": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_control_preflight_20261108_v1/comparison_v2",
+  "comparison_actions": 16,
+  "completions": {
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_control_preflight_20261108_v1/comparison_v2": "a397d500395de65c698bbaf153ef427dfc2668ee78cbbdc144794e1a3f83937b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_evidence_20261108_v1": "9da0e408c650832bb6816e0ef1e3007083a457d79e45a716eb3253d773522c50",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_native_smoke_20261108_v1": "488477e56b853d59429c65b033b9ca14adaa592e06b28abdba023af42137d64f"
+  },
+  "evidence": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_evidence_20261108_v1",
+  "evidence_case": 21,
+  "llm_calls": 0,
+  "native_parity": true,
+  "paid_usd": 0,
+  "reviewed_implementation_sha256": {
+    "experiments/weight_space_repair/weight_space_repair/__init__.py": "e788c9c5b2030b053c86a03617c00265ae94d3f29d982bf8b5e24c87a5640f98",
+    "experiments/weight_space_repair/weight_space_repair/activation_interventions.py": "0168091fc94aa777ee8291fb4b68bda91fce5d0faf6443e5c6174377bf2a7ee7",
+    "experiments/weight_space_repair/weight_space_repair/baselines.py": "d1d091a61d9e30636c97990e321bc5ce8c74a16ed964577fdc9cce5078fcd4e1",
+    "experiments/weight_space_repair/weight_space_repair/checkpoints.py": "7c13650437a987e79baf4cc8413d7a5ea98801de78a96032718be32c0f7272c4",
+    "experiments/weight_space_repair/weight_space_repair/cli.py": "c64e4559039f9b273045c91f3dd45c33d370e8a033b42d0d99ebade0c2932d67",
+    "experiments/weight_space_repair/weight_space_repair/comparison.py": "77355309a6143da213f6333b1a49764e0f9d1505910c87a30c11e19dd91f7e64",
+    "experiments/weight_space_repair/weight_space_repair/evidence.py": "17f498ea3b7d4f361be2c549fb0999d58a9c398953ff2029797746d43eae4a8c",
+    "experiments/weight_space_repair/weight_space_repair/llm_harness.py": "66f61fa9778f4f8874294f2d5d4552801dea9f767c2fe37f77587a968332a5c1",
+    "experiments/weight_space_repair/weight_space_repair/llm_pilot.py": "26e571e858a1f0bddb1016cc8b73b9fe2f24417cddfe0722d0dded0207d9e3ea",
+    "experiments/weight_space_repair/weight_space_repair/native.py": "74249c311c187bbec0428c09fe2d8c7836b3692f4a7651200c92879573922719",
+    "experiments/weight_space_repair/weight_space_repair/offline_specificity.py": "da3ddaf79320d0832096c252869144e346f9df0140d5c3ccb4621cfb01e748b5",
+    "experiments/weight_space_repair/weight_space_repair/preflight.py": "13fe07c6fbd7179bdcdc40c455f2087468b80a9f235c693e98e72faba623767b",
+    "experiments/weight_space_repair/weight_space_repair/proposals.py": "184b6696daac7fa11180160b3ad1f27194705ab0468c57c4107632c14b8cc33e",
+    "experiments/weight_space_repair/weight_space_repair/report.py": "937cf1d84c119701954398cfc9973a300fe504c8e1ebb235dea21a7f5660469c",
+    "experiments/weight_space_repair/weight_space_repair/saved_trajectory_diagnostic.py": "e16278ef31900922d2ec3a3b575288305b1f3e06eb549d170f590d7deb9bb92a"
+  },
+  "smoke": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_native_smoke_20261108_v1",
+  "smoke_actions": 8,
+  "source_copy_exact": true,
+  "source_hash_scope": "Implementation hashes captured at milestone closeout; not a pre-execution source freeze for the engineering runs.",
+  "status": "verified",
+  "validation": {
+    "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
+    "passed": 35,
+    "warning": "Optional ALE backend unavailable; Square unaffected"
+  }
+}

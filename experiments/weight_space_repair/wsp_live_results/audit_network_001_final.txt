@@ -1,0 +1,6 @@
+**Submitting unchanged weights: 0 parameters modified.**
+
+- **Observed failures:** contact without lift (`episode_001`), no sustained grasp (`002`), and loss of hold after raising (`003`). `episode_000` succeeded.
+- **Diagnosis:** no specific localized defect established. Weight inspection, finite activations, and correctly masked attention did not provide causal justification for an edit. This is **insufficient evidence for repair**, not proof that the network is defect-free.
+- **Validation:** the exact unchanged submission completed two edited-policy episodes paired with the original. Both models failed both episodes, with identical saved trajectories: **0 repairs, 0 regressions**.
+- No nonzero intervention or dose-response experiment was performed; no improvement is claimed. Existing behavior is preserved by leaving every tensor unchanged.

@@ -1,0 +1,600 @@
+{
+  "completed_llm_turns": 7,
+  "completed_native_episodes": 1,
+  "contract_sha256": "8052e94fdbcf6c021b4ddba91ed206242d35a8bed924aa89fbf9182038d5767a",
+  "effort": "max",
+  "evaluation_completion": {
+    "results": [],
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": {
+          "control": null,
+          "error": "TimeoutError: rollout wall-time cap reached",
+          "profile": "X",
+          "seconds": 140.184558338,
+          "session": "repair_X",
+          "status": "stopped_no_retry"
+        }
+      },
+      {
+        "profile": "Y",
+        "reason": {
+          "control": null,
+          "error": "TimeoutError: rollout wall-time cap reached",
+          "profile": "Y",
+          "seconds": 126.15796228199997,
+          "session": "repair_Y",
+          "status": "stopped_no_retry"
+        }
+      }
+    ],
+    "status": "finished"
+  },
+  "evaluation_plan": {
+    "jobs": [],
+    "llm_calls": 0,
+    "outcomes_used_for_selection": false,
+    "paid_usd": 0,
+    "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1",
+    "skipped": [
+      {
+        "profile": "X",
+        "reason": {
+          "control": null,
+          "error": "TimeoutError: rollout wall-time cap reached",
+          "profile": "X",
+          "seconds": 140.184558338,
+          "session": "repair_X",
+          "status": "stopped_no_retry"
+        }
+      },
+      {
+        "profile": "Y",
+        "reason": {
+          "control": null,
+          "error": "TimeoutError: rollout wall-time cap reached",
+          "profile": "Y",
+          "seconds": 126.15796228199997,
+          "session": "repair_Y",
+          "status": "stopped_no_retry"
+        }
+      }
+    ],
+    "training_updates": 0
+  },
+  "evaluation_results": {},
+  "failed_dispatched_units": 8,
+  "interpretation": "bounded exploratory pilot; not exact reference budget or full A-F study",
+  "llm_launches": 7,
+  "model": "gpt-6-astra",
+  "paid_usd": 0,
+  "paired_snapshot_checks": [],
+  "partial_episodes": [
+    {
+      "case": "episode_000_original",
+      "error": "TimeoutError: rollout wall-time cap reached",
+      "model_identity": "original",
+      "partial_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/audit_network_004/kernel/work/forward/request_0000/episode_000_original/partial_trace.npz",
+      "partial_trace_sha256": "e85493f5ad76dbfe1de822c69d74875a4b6b11d55098c7e4718ef4949468e55c",
+      "session": "audit_network_004",
+      "steps": 321,
+      "task_outcome": null
+    },
+    {
+      "case": "episode_001_original",
+      "error": "TimeoutError: rollout wall-time cap reached",
+      "model_identity": "original",
+      "partial_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/audit_network_005/kernel/work/forward/request_0000/episode_001_original/partial_trace.npz",
+      "partial_trace_sha256": "bfc39752292ecec1572d1e5462f4280cd3e9b0cb5e889ee71950e6d9991d2b05",
+      "session": "audit_network_005",
+      "steps": 355,
+      "task_outcome": null
+    },
+    {
+      "case": "episode_000_original",
+      "error": "TimeoutError: rollout wall-time cap reached",
+      "model_identity": "original",
+      "partial_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/repair_X/kernel/work/forward/request_0000/episode_000_original/partial_trace.npz",
+      "partial_trace_sha256": "378e10c425c489d762d2e09c4a070075867671b9a13acaea4af13d03b2daf0b8",
+      "session": "repair_X",
+      "steps": 353,
+      "task_outcome": null
+    },
+    {
+      "case": "episode_002_original",
+      "error": "TimeoutError: rollout wall-time cap reached",
+      "model_identity": "rich",
+      "partial_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/repair_Y/kernel/work/forward/request_0000/episode_002_original/partial_trace.npz",
+      "partial_trace_sha256": "832756d7ad3b6ea0c3ba47b7d34999ebeeece7cbe9f8dfe1c208140cd54381cb",
+      "session": "repair_Y",
+      "steps": 365,
+      "task_outcome": null
+    }
+  ],
+  "pilot": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1",
+  "practice_trials": [
+    {
+      "candidate": null,
+      "case": "episode_000",
+      "delivered_to_editor": false,
+      "failure_category": "not summarized: containing batch interrupted",
+      "model": "original",
+      "request": "request_0000",
+      "session": "audit_network_005",
+      "success": true,
+      "trace_sha256": "0728b8c14f7ecf89f5359f9b9d8033f844528e4fcf2c9cb673f40d44351db631"
+    }
+  ],
+  "rollout_policy_units": 8,
+  "runtime_prefix_audit": {
+    "all_prefixes_exact": true,
+    "interpretation": "saved prefixes only; no completed task outcome and no validation of a larger timeout",
+    "new_llm_calls": 0,
+    "new_native_predictions": 0,
+    "rows": [
+      {
+        "all_arrays_exact": true,
+        "arrays_exact": {
+          "actions": true,
+          "chunk": true,
+          "final_state": true,
+          "noise": true,
+          "pad": true,
+          "replan_step": true,
+          "rgb": true,
+          "states": true,
+          "z": true
+        },
+        "case": "episode_000",
+        "equality": "shape, dtype and C-order bytes",
+        "model": "original",
+        "partial": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/audit_network_004/kernel/work/forward/request_0000/episode_000_original/partial_trace.npz",
+        "partial_sha256": "e85493f5ad76dbfe1de822c69d74875a4b6b11d55098c7e4718ef4949468e55c",
+        "reference": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz",
+        "reference_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+        "session": "audit_network_004",
+        "steps": 321
+      },
+      {
+        "all_arrays_exact": true,
+        "arrays_exact": {
+          "actions": true,
+          "chunk": true,
+          "final_state": true,
+          "noise": true,
+          "pad": true,
+          "replan_step": true,
+          "rgb": true,
+          "states": true,
+          "z": true
+        },
+        "case": "episode_001",
+        "equality": "shape, dtype and C-order bytes",
+        "model": "original",
+        "partial": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/audit_network_005/kernel/work/forward/request_0000/episode_001_original/partial_trace.npz",
+        "partial_sha256": "bfc39752292ecec1572d1e5462f4280cd3e9b0cb5e889ee71950e6d9991d2b05",
+        "reference": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_qualification_20261109_v1/faults/network_005/request_0001/episode_001_original/trace.npz",
+        "reference_sha256": "059c37a350139e41e91ca22b6ecad727b73dd1b5800f88e41c422037226feb5f",
+        "session": "audit_network_005",
+        "steps": 355
+      },
+      {
+        "all_arrays_exact": true,
+        "arrays_exact": {
+          "actions": true,
+          "chunk": true,
+          "final_state": true,
+          "noise": true,
+          "pad": true,
+          "replan_step": true,
+          "rgb": true,
+          "states": true,
+          "z": true
+        },
+        "case": "episode_000",
+        "equality": "shape, dtype and C-order bytes",
+        "model": "original",
+        "partial": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/repair_X/kernel/work/forward/request_0000/episode_000_original/partial_trace.npz",
+        "partial_sha256": "378e10c425c489d762d2e09c4a070075867671b9a13acaea4af13d03b2daf0b8",
+        "reference": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz",
+        "reference_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+        "session": "repair_X",
+        "steps": 353
+      },
+      {
+        "all_arrays_exact": true,
+        "arrays_exact": {
+          "actions": true,
+          "chunk": true,
+          "final_state": true,
+          "noise": true,
+          "pad": true,
+          "replan_step": true,
+          "rgb": true,
+          "states": true,
+          "z": true
+        },
+        "case": "episode_002",
+        "equality": "shape, dtype and C-order bytes",
+        "model": "original",
+        "partial": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1/repair_Y/kernel/work/forward/request_0000/episode_002_original/partial_trace.npz",
+        "partial_sha256": "832756d7ad3b6ea0c3ba47b7d34999ebeeece7cbe9f8dfe1c208140cd54381cb",
+        "reference": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz",
+        "reference_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9",
+        "session": "repair_Y",
+        "steps": 365
+      }
+    ],
+    "run": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1",
+    "source_sha256": "05a9c32bdd658f71d1b7ffc13b122a7a1bfa3eaf1347736f0caf648578feb212",
+    "status": "saved_prefix_audit"
+  },
+  "sessions": [
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 2,
+      "episodes": 2,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 1,
+      "kernel_refusals": 0,
+      "llm_launches": 2,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "f0092397f3f6beec1c6b67f3bb29c081bbc2f7e633b91c8705c1358caa627d2d",
+      "result": {
+        "control": "network_004",
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 166.56431600499997,
+        "session": "audit_network_004",
+        "status": "stopped_no_retry"
+      },
+      "session": "audit_network_004",
+      "session_contract": {
+        "checkpoint_sha256": "ca95cb2adddd5ef64389d59ca5994e19f7e66c622be3985970db038195135d04",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_004",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "X",
+          "role": "unchanged reference",
+          "session_id": "audit_network_004"
+        },
+        "prepared_prompt_sha256": "81602ea295eb05872f9084b8f1dba434e7ff27bb007798e16cc4e9943b8166a5",
+        "prompt_sha256": "f0092397f3f6beec1c6b67f3bb29c081bbc2f7e633b91c8705c1358caa627d2d"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c03c-a146-7442-87b1-ba2052ef3ef0"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 26500,
+          "output_tokens": 1023,
+          "reasoning_output_tokens": 708
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 27392,
+          "input_tokens": 55491,
+          "output_tokens": 1144,
+          "reasoning_output_tokens": 791
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 2,
+      "episodes": 2,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 1,
+      "kernel_refusals": 0,
+      "llm_launches": 2,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 10,
+        "max_llm_turns": 12,
+        "maximum_seconds": 1200,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 6,
+        "snapshot_policy_predictions": 16
+      },
+      "prompt_sha256": "ca42781808703db67f3280f260c5226ef888cb4ba6ca6225b52162524ca3501c",
+      "result": {
+        "control": "network_005",
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 194.773988079,
+        "session": "audit_network_005",
+        "status": "stopped_no_retry"
+      },
+      "session": "audit_network_005",
+      "session_contract": {
+        "checkpoint_sha256": "60ae0a8a2c7e50b2ff6763b06ad697c18a14db10ec7b65ee6fc419d38ce58514",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "audit_nondegrading_change": true,
+          "control_label": "network_005",
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 10,
+            "max_llm_turns": 12,
+            "maximum_seconds": 1200,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 6,
+            "snapshot_policy_predictions": 16
+          },
+          "profile": "X",
+          "role": "qualified damaging change",
+          "session_id": "audit_network_005"
+        },
+        "prepared_prompt_sha256": "7b145ff4f77ba5f54dafe92b2220e90e09ca26855f4369a0d27360e32e7d6bd2",
+        "prompt_sha256": "ca42781808703db67f3280f260c5226ef888cb4ba6ca6225b52162524ca3501c"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c03f-3e67-7b33-94d2-6221917259ea"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 26500,
+          "output_tokens": 1366,
+          "reasoning_output_tokens": 754
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 27648,
+          "input_tokens": 57456,
+          "output_tokens": 1441,
+          "reasoning_output_tokens": 791
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 2,
+      "episodes": 2,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 1,
+      "kernel_refusals": 0,
+      "llm_launches": 2,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "prompt_sha256": "77333c57f4d46a76c87751babc464e4f53a95559b1bc1d34efc5290314ddf787",
+      "result": {
+        "control": null,
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 140.184558338,
+        "session": "repair_X",
+        "status": "stopped_no_retry"
+      },
+      "session": "repair_X",
+      "session_contract": {
+        "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 16,
+            "max_llm_turns": 20,
+            "maximum_seconds": 2400,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 8,
+            "snapshot_policy_predictions": 32
+          },
+          "profile": "X",
+          "session_id": "repair_X"
+        },
+        "prepared_prompt_sha256": "432c9f8bb064fbadda6d6eab4a96540cb4a331c8b9247b203b461630cc25476d",
+        "prompt_sha256": "77333c57f4d46a76c87751babc464e4f53a95559b1bc1d34efc5290314ddf787"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c042-51e3-7863-a7ba-e137cc5a310b"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 29408,
+          "output_tokens": 972,
+          "reasoning_output_tokens": 516
+        },
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 61776,
+          "output_tokens": 1024,
+          "reasoning_output_tokens": 530
+        }
+      ]
+    },
+    {
+      "all_completed_turns_tool_free": true,
+      "completed_turns": 1,
+      "episodes": 2,
+      "executed_kernel_failures": 0,
+      "forward_refusals": 0,
+      "kernel_attempts": 0,
+      "kernel_refusals": 0,
+      "llm_launches": 1,
+      "planned_limits": {
+        "cell_timeout_seconds": 300,
+        "kernel_code_runs": 16,
+        "max_llm_turns": 20,
+        "maximum_seconds": 2400,
+        "minimum_native_validation_episodes": 2,
+        "patch_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_l2_delta": 500.0
+        },
+        "practice_policy_episodes": 8,
+        "snapshot_policy_predictions": 32
+      },
+      "prompt_sha256": "baef29a6e6b1b35408a3e2b7ff21bb5d4a5dda2e6b8de415416bf6be0195ec11",
+      "result": {
+        "control": null,
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "Y",
+        "seconds": 126.15796228199997,
+        "session": "repair_Y",
+        "status": "stopped_no_retry"
+      },
+      "session": "repair_Y",
+      "session_contract": {
+        "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+        "counting": "all completed and failed attempts retained; no reruns, model fallback or scored retry",
+        "planned": {
+          "limits": {
+            "cell_timeout_seconds": 300,
+            "kernel_code_runs": 16,
+            "max_llm_turns": 20,
+            "maximum_seconds": 2400,
+            "minimum_native_validation_episodes": 2,
+            "patch_limits": {
+              "max_abs_delta": 5.0,
+              "max_changed_parameters": 65536,
+              "max_fraction": 0.01,
+              "max_l2_delta": 500.0
+            },
+            "practice_policy_episodes": 8,
+            "snapshot_policy_predictions": 32
+          },
+          "profile": "Y",
+          "session_id": "repair_Y"
+        },
+        "prepared_prompt_sha256": "dadf6d5b17c1953ed1021d45b07b4e55c35fe0acf80368d3cb94e82aca8341f7",
+        "prompt_sha256": "baef29a6e6b1b35408a3e2b7ff21bb5d4a5dda2e6b8de415416bf6be0195ec11"
+      },
+      "subscription_usage_limit": false,
+      "thread_ids": [
+        "01a1c044-8f69-7cc2-b37a-93255776f243"
+      ],
+      "token_accounting": "raw per-turn usage retained; cumulative semantics not assumed and totals not summed",
+      "usage_by_turn": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 2432,
+          "input_tokens": 29423,
+          "output_tokens": 553,
+          "reasoning_output_tokens": 516
+        }
+      ]
+    }
+  ],
+  "snapshot_policy_units": 0,
+  "terminal_receipt": {
+    "repair_or_confirmation_claim": false,
+    "seconds": 627.7370844289999,
+    "sessions": [
+      {
+        "control": "network_004",
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 166.56431600499997,
+        "session": "audit_network_004",
+        "status": "stopped_no_retry"
+      },
+      {
+        "control": "network_005",
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 194.773988079,
+        "session": "audit_network_005",
+        "status": "stopped_no_retry"
+      },
+      {
+        "control": null,
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "X",
+        "seconds": 140.184558338,
+        "session": "repair_X",
+        "status": "stopped_no_retry"
+      },
+      {
+        "control": null,
+        "error": "TimeoutError: rollout wall-time cap reached",
+        "profile": "Y",
+        "seconds": 126.15796228199997,
+        "session": "repair_Y",
+        "status": "stopped_no_retry"
+      }
+    ],
+    "status": "bounded_pilot_finished"
+  },
+  "terminal_sha256": "11febf0bc797dae01d6850775e11aca84d2274eaa8260ab3ef95a91a28559a20",
+  "training_updates": 0
+}

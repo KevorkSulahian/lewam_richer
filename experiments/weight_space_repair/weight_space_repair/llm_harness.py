@@ -113,8 +113,16 @@ def run_proposer(prompt: str, *, command: tuple[str, ...] = DEFAULT_COMMAND, cod
     env["CODEX_HOME"] = str(Path(codex_home or HARNESS_DIR).resolve())
     started = time.monotonic()
     with tempfile.TemporaryDirectory() as empty_directory:  # nothing readable beyond the prompt
-        completed = subprocess.run(command, input=prompt, capture_output=True, text=True, env=env,
-                                   timeout=timeout, check=False, cwd=empty_directory)
+        try:
+            completed = subprocess.run(command, input=prompt, capture_output=True, text=True, env=env,
+                                       timeout=timeout, check=False, cwd=empty_directory)
+        except subprocess.TimeoutExpired as exc:
+            decode = lambda value: value.decode(errors="replace") if isinstance(value, bytes) else value or ""
+            return {"returncode": -1, "stdout": decode(exc.stdout), "stderr": decode(exc.stderr),
+                    "seconds": time.monotonic() - started, "failure": "timeout"}
+        except OSError as exc:
+            return {"returncode": -1, "stdout": "", "stderr": str(exc),
+                    "seconds": time.monotonic() - started, "failure": "launch_error"}
     return {"returncode": completed.returncode, "stdout": completed.stdout, "stderr": completed.stderr,
             "seconds": time.monotonic() - started}
 
@@ -137,6 +145,8 @@ def propose(arm: str, prompt: str, log_path: Path, *, attempt: int, model_id: st
             raise ValueError(f"proposer exited with code {response['returncode']}")
         if not events["tool_free"]:
             raise ValueError(f"turn is not tool-free: {events['tool_items']}")
+        if events["item_errors"] or events["event_types"].get("turn.failed") or events["event_types"].get("error"):
+            raise ValueError("proposer emitted error events")
         proposal = parse_proposal(extract_json(events["text"]), allow_negative_control=allow_negative_control,
                                   require_declared_fields=True)
         record["valid"] = True

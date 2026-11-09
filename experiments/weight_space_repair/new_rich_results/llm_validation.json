@@ -1,0 +1,54 @@
+{
+  "budget": {
+    "max_abs_delta": 0.01,
+    "max_changed_parameters": 64,
+    "max_l2_delta": 0.5,
+    "scope": "draft prompt budget only; not a promotion gate"
+  },
+  "completion_sha256": "1681b54005cb8c41997e269ac977800075904cfa6fbb76f1013dcf60f93952ee",
+  "counterbalanced_contents_match_except_labels": true,
+  "evidence_sha256": "0906af416fcaf101b5be64bb6714f8e1e4af9f4f52ff06d3295dc68e2561b968",
+  "limits": "Text-only prompts; not all weights or attention maps; zero controls only, no random replacement or corrective intervention; no failure mechanism or repair established.",
+  "llm_calls": 0,
+  "models": 2,
+  "negative_controls_all_exact": true,
+  "observations_per_model": 96,
+  "phase_and_units_and_task_context_present": true,
+  "prompt_files": {
+    "order_1_X_diagnostic.txt": {
+      "bytes": 458012,
+      "sha256": "e1cf9511cf9b20d84688ff700cd879157618a05051b2c680123c8de4dd0f85a3"
+    },
+    "order_1_X_plain.txt": {
+      "bytes": 228238,
+      "sha256": "747956e91c0878a817575be25e37b9f04cd79c8cb3ec0a44ba2b2227a830dfa5"
+    },
+    "order_1_Y_diagnostic.txt": {
+      "bytes": 457997,
+      "sha256": "f6ab09803952e1b42d89671b6e16c5df8def6e388ff4bbc548e3578c25cb8111"
+    },
+    "order_1_Y_plain.txt": {
+      "bytes": 228377,
+      "sha256": "5c81dfd3cd75baab7d967d5f3a46a2f7e06e7b04875ed99a7535e0506fb405da"
+    },
+    "order_2_X_diagnostic.txt": {
+      "bytes": 457997,
+      "sha256": "bfb6dd439084f7ed862136f0f3b2c9da4d48e781c6ea6a1c34fd5cbda4940ba0"
+    },
+    "order_2_X_plain.txt": {
+      "bytes": 228377,
+      "sha256": "463108fad11a1d21160d2e5c02a18a70fb022bc60fc4f085e988424a2d7ab80a"
+    },
+    "order_2_Y_diagnostic.txt": {
+      "bytes": 458012,
+      "sha256": "8610d5dcaa69e7084c527b075a65d6ea1ae47e63f2f6660be8dc970d18f2ffe6"
+    },
+    "order_2_Y_plain.txt": {
+      "bytes": 228238,
+      "sha256": "f12936eaecebc16f726084db681cc7a75fb86826b9465a1cda0ab5dab2261bae"
+    }
+  },
+  "state_output_negative_controls": 192,
+  "status": "verified_ready_not_invoked",
+  "zero_ablation_comparisons": 2304
+}

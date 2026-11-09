@@ -1,0 +1,108 @@
+{
+  "attention": {
+    "X": {
+      "aggregation": "mean over action queries, eight flow calls and all shared snapshots; not independent replication",
+      "mean_action_to_history_mass": [
+        [
+          0.5528584685816895,
+          0.4955683953400391,
+          0.6516961322631687,
+          0.4676258438460839
+        ],
+        [
+          0.44762092194287106,
+          0.5185276391469719,
+          0.29801560459115234,
+          0.7620727781904861
+        ],
+        [
+          0.6216846219322179,
+          0.6132891989157846,
+          0.4403369940700941,
+          0.5195002214216705
+        ],
+        [
+          0.8138790309700804,
+          0.8035558685854388,
+          0.6375347313161466,
+          0.6189779096845692
+        ]
+      ],
+      "snapshots": 96
+    },
+    "Y": {
+      "aggregation": "mean over action queries, eight flow calls and all shared snapshots; not independent replication",
+      "mean_action_to_history_mass": [
+        [
+          0.5642770828756815,
+          0.5001307699324874,
+          0.6485502952709794,
+          0.476177385270906
+        ],
+        [
+          0.4402924941823585,
+          0.5189621453949561,
+          0.29591243574395776,
+          0.7376327045009626
+        ],
+        [
+          0.5958887468853694,
+          0.5920501289850412,
+          0.41510793257233064,
+          0.49341500843972125
+        ],
+        [
+          0.7663844867044342,
+          0.7480771470679125,
+          0.6780511293729115,
+          0.6293407160361918
+        ]
+      ],
+      "snapshots": 96
+    }
+  },
+  "completion_sha256": "bfcf6d443c1970aa6d6d350788d7b6650512ad9dc6100a56ecd4bd66f9f32d9f",
+  "fault_episodes": 32,
+  "faults": {
+    "network_000": {
+      "fault_successes": 6,
+      "gained": 2,
+      "identity": "original",
+      "lost": 1,
+      "source_successes": 5,
+      "variant": "head_suppression"
+    },
+    "network_001": {
+      "fault_successes": 2,
+      "gained": 0,
+      "identity": "rich",
+      "lost": 4,
+      "source_successes": 6,
+      "variant": "bias_shift"
+    },
+    "network_002": {
+      "fault_successes": 7,
+      "gained": 1,
+      "identity": "rich",
+      "lost": 0,
+      "source_successes": 6,
+      "variant": "head_suppression"
+    },
+    "network_005": {
+      "fault_successes": 2,
+      "gained": 1,
+      "identity": "original",
+      "lost": 4,
+      "source_successes": 5,
+      "variant": "bias_shift"
+    }
+  },
+  "llm_calls": 0,
+  "predictions": 224,
+  "prefix_rollouts": 4,
+  "repair_demonstrated": false,
+  "root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_qualification_20261109_v1",
+  "seconds": 1193.2342801579944,
+  "simulator_actions": 8267,
+  "status": "complete_native_qualification"
+}

@@ -1,0 +1,821 @@
+{
+  "report": "REVIEWER_HANDOFF_20261109.md",
+  "evidence_cutoff": "2026-11-09",
+  "base_commit": "a97816ac272d348a2f1adc55c284a5f0a443164e",
+  "purpose": "Saved-evidence validation and provenance; not an execution contract",
+  "combined_wsp_accounting_scope": "Three iterative WSP execution segments only; excludes early offline/diagnosis pilots, training, qualification, timing and Paper 1",
+  "combined_wsp_accounting": {
+    "llm_launches": 82,
+    "audited_completed_tool_free_turns": 81,
+    "snapshot_policy_units": 94,
+    "charged_episode_units": 48,
+    "complete_native_episodes": 41,
+    "partial_native_episodes": 4,
+    "simulator_actions": 12356,
+    "valid_unchanged_final_submissions": 5,
+    "incomplete_sessions": 5,
+    "never_dispatched_but_charged_episodes": 3,
+    "nonzero_final_submissions": 0,
+    "fresh_endpoint_episodes": 0
+  },
+  "paired_discovery": {
+    "starts": 16,
+    "both_success": 9,
+    "both_failure": 4,
+    "rich_only_success": 2,
+    "original_only_success": 1,
+    "difference_percentage_points": 6.25,
+    "descriptive_interval95_percentage_points": [
+      -12.5,
+      25.0
+    ],
+    "exact_mcnemar_p": 1.0
+  },
+  "rehash_verified_inputs": [
+    {
+      "label": "original",
+      "workspace_path": "artifacts/research_v2/preflight_inputs/lewam_best.pt",
+      "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+      "bytes": 63625531
+    },
+    {
+      "label": "new_fit_rich",
+      "workspace_path": "artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+      "sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+      "bytes": 63623987
+    },
+    {
+      "label": "model_configuration",
+      "workspace_path": "artifacts/research_v2/preflight_inputs/lewam_config.json",
+      "sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+      "bytes": 1069
+    }
+  ],
+  "linked_sources_and_historical_contracts": [
+    {
+      "path": " Research Implementation: Mechanistic Failure Localization and Weight-Space Repair for LeWAM.md",
+      "scope": "workspace_outside_repository",
+      "sha256": "63324ddd5a31ff578344be5fd26c6484ec7b233a5b1a16706e92ff10f406c21c",
+      "bytes": 17783
+    },
+    {
+      "path": "AGENTS.md",
+      "scope": "repository",
+      "sha256": "d240b654bd67ef4970f78c58962ffd999c526b442f6cc3043b4ffe103452b987",
+      "bytes": 100428
+    },
+    {
+      "path": "docs/submission_20261102/FINAL_HANDOFF.md",
+      "scope": "repository",
+      "sha256": "57a1e58c29c5f5a33b18b14a0f13d5009b816d70c65663691e0018714bb2cfa9",
+      "bytes": 2639
+    },
+    {
+      "path": "experiments/rich_supervision/IMPLEMENTATION_STATUS.md",
+      "scope": "repository",
+      "sha256": "f2c9405e6d33ab985c816335a40f5e26a6c541369a2f04558e1881f99da12892",
+      "bytes": 22889
+    },
+    {
+      "path": "experiments/rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md",
+      "scope": "repository",
+      "sha256": "e044a0760504cb3aca66ef3c896efee23833d9500d9f09418be87d540eb146b9",
+      "bytes": 7982
+    },
+    {
+      "path": "experiments/rich_supervision/research_v2/FRESH_FAILURE_COVERAGE_REPORT.md",
+      "scope": "repository",
+      "sha256": "eb27dd56854c767565e243f92cfe817106c52312536def6a4c064d8600d2e903",
+      "bytes": 8984
+    },
+    {
+      "path": "experiments/rich_supervision/research_v2/SOURCE_ENCODER_LOCK_REPORT.md",
+      "scope": "repository",
+      "sha256": "e0bf43e672070b819f33ecef9d34bc1948406288766cb25336fe328738af7082",
+      "bytes": 1985
+    },
+    {
+      "path": "experiments/weight_space_repair/ACTIVATION_DIAGNOSTIC.md",
+      "scope": "repository",
+      "sha256": "10bf61592f9bed7e603caa7cc2cfec456f03b045684d57d3a0f91495626ce999",
+      "bytes": 2425
+    },
+    {
+      "path": "experiments/weight_space_repair/DIAGNOSIS_PILOT_20261108_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "f6f6ce3053fc251bc4b17a0d4492446062e977f8b7e83c02db8f1e344605db17",
+      "bytes": 970
+    },
+    {
+      "path": "experiments/weight_space_repair/DIAGNOSIS_PILOT_RESULTS.md",
+      "scope": "repository",
+      "sha256": "b4272ccc75a053d7039c3d4e5cccca48dc836bb58abf1b42d8b835aaf9da004f",
+      "bytes": 5275
+    },
+    {
+      "path": "experiments/weight_space_repair/DISCOVERY_20261108_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "f0aeaf5dee59d868a14706bec5c52d73fece33348c171fbfdb8a6b08019adcea",
+      "bytes": 11283
+    },
+    {
+      "path": "experiments/weight_space_repair/DISCOVERY_RESULTS.md",
+      "scope": "repository",
+      "sha256": "876c9b09a1b6920416fcb9c18f1b635426ad878a0faefd02012747371840282f",
+      "bytes": 3167
+    },
+    {
+      "path": "experiments/weight_space_repair/ENGINEERING_PREFLIGHT.md",
+      "scope": "repository",
+      "sha256": "a8200fd3bdebd66a6df8a058fbe7b8a27bfb6bf818c8fd164a535bcc5ab4a199",
+      "bytes": 3117
+    },
+    {
+      "path": "experiments/weight_space_repair/ENGINEERING_STATUS.md",
+      "scope": "repository",
+      "sha256": "d922ab5329ad2ed0c8b4fd498d4af0df0e9775221187c4bb44a1033c43ec2a62",
+      "bytes": 3209
+    },
+    {
+      "path": "experiments/weight_space_repair/LARGE_MODEL_SOURCE_MANIFEST.json",
+      "scope": "repository",
+      "sha256": "f18e0a7df347030d6e5957855d2e61e08d134d98daf21a14a57a257dead20fba",
+      "bytes": 1966
+    },
+    {
+      "path": "experiments/weight_space_repair/LLM_PILOT.md",
+      "scope": "repository",
+      "sha256": "7e8d55e7523d536bfcabcbcb2a2c894db5b5853e552be61b1f147190cb3c3886",
+      "bytes": 3437
+    },
+    {
+      "path": "experiments/weight_space_repair/NEW_RICH_DISCOVERY_20261108_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "0083475e9ceecda69877ccdb97f46b294ed0e1372b057979a924741f75a7d9d2",
+      "bytes": 35483
+    },
+    {
+      "path": "experiments/weight_space_repair/NEW_RICH_RESULTS.md",
+      "scope": "repository",
+      "sha256": "bcf0901f4c02ce3770bbfef7641c90eb2301d437e4412bfb9ac8f2439db963a3",
+      "bytes": 4869
+    },
+    {
+      "path": "experiments/weight_space_repair/OFFLINE_SPECIFICITY.md",
+      "scope": "repository",
+      "sha256": "4cfa9cbb8936627735c187a097370e12fba185f836c2443c2278a9b2e30dacca",
+      "bytes": 4276
+    },
+    {
+      "path": "experiments/weight_space_repair/PAPER_OUTLINE.md",
+      "scope": "repository",
+      "sha256": "26db22a4b9c8e777cc188f4128a627a08f2338b1df759bffaa2a4083e1a39c12",
+      "bytes": 5367
+    },
+    {
+      "path": "experiments/weight_space_repair/PIPELINE.md",
+      "scope": "repository",
+      "sha256": "3a556ff0254da75b7a77fa27869e99f7aec0ed98e433dbdb8a76a5362f34fb44",
+      "bytes": 6948
+    },
+    {
+      "path": "experiments/weight_space_repair/PROTOCOL_DRAFT.md",
+      "scope": "repository",
+      "sha256": "ea6eafeaf717e045227d3833a987ade4acad499a9e994653cf6fc74cf6767002",
+      "bytes": 10340
+    },
+    {
+      "path": "experiments/weight_space_repair/RETRAIN_20261108_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "85c3ff2560d949156241c6d0f8e58bd6e01fe8f4d4d192e7a55b3e98c8bd9e2f",
+      "bytes": 11024
+    },
+    {
+      "path": "experiments/weight_space_repair/RETRAIN_20261108_V2_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "fb4f1478892e7b65c49af19c3ebbc8fca300bcedd304ec523500bb87372de9a3",
+      "bytes": 11703
+    },
+    {
+      "path": "experiments/weight_space_repair/RETRAIN_RESULTS.md",
+      "scope": "repository",
+      "sha256": "a0bf449c0fc8373f84174050bb719d82c994e662bc1c173cd775d3ba38be3e2a",
+      "bytes": 2857
+    },
+    {
+      "path": "experiments/weight_space_repair/RETRAIN_RUN.md",
+      "scope": "repository",
+      "sha256": "9ceb16dc23ac333809d33660f357a1620683b4eec13bd770ba6be64b26542a07",
+      "bytes": 4570
+    },
+    {
+      "path": "experiments/weight_space_repair/REVIEWER_HANDOFF_20261109.md",
+      "scope": "repository",
+      "sha256": "a6d90051be619adcc96ec060690167bb298a626b154272cd8634889e80c5d45c",
+      "bytes": 51947
+    },
+    {
+      "path": "experiments/weight_space_repair/RICH_DISCOVERY_20261108_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "61583d1745c13d63d0c58fe8b6c2361c8184429d3359d37c6c3586287c306e1d",
+      "bytes": 33952
+    },
+    {
+      "path": "experiments/weight_space_repair/RICH_RUN_STATUS.md",
+      "scope": "repository",
+      "sha256": "1c3c740e30209c305a241d365105bb617b6e3f12fc72184a96b5795f3a4b812b",
+      "bytes": 5022
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_CONTINUATION_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "88d398b5c300df498b829e3fc20ed419dd31a4c484f31910a2e86f8ac38e85e6",
+      "bytes": 6153
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_CONTINUATION_RESULTS.md",
+      "scope": "repository",
+      "sha256": "f710bbf351a657148f63a382f32334ad9b6bb63249232d7526af56e44daf1bb8",
+      "bytes": 4240
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_FEEDBACK_QUALIFICATION_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "f1087f4dc884c0dc2b76c812b62d1fbe119cad5e58ca741f8b19c4179cd66eaa",
+      "bytes": 1556
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_LIVE_PILOT_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "a9432fc6a5f13d1c31b3c93b497c8fb6db6c8ccc49ef05b12690013d8c5e94cd",
+      "bytes": 8043
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_LIVE_PILOT_RESULTS.md",
+      "scope": "repository",
+      "sha256": "597c7faf377e6ad64c4fc49c5aa0fe49f94153b4fa5a8c5ea144389a906a346f",
+      "bytes": 5074
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_METHOD_NOTES.md",
+      "scope": "repository",
+      "sha256": "a390837134b653d972c0b3fd367d38fcfadf621b3b92952e3ab16039106b026c",
+      "bytes": 8080
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_PROMPT_ALIGNMENT.md",
+      "scope": "repository",
+      "sha256": "9effdcbee8106d26387e251e42dc561aef2b35d1bfca6951486eb70bdd4f3279",
+      "bytes": 6333
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_QUALIFICATION_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "e596cee812ef042bf0d902423cda8a727c4b22b7db599e6bd8b4ebaeffdea636",
+      "bytes": 2779
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_QUALIFICATION_RESULTS.md",
+      "scope": "repository",
+      "sha256": "9348868ab5ec46ebf72076b29ea96c78aa13cfd2cdce440ae4cf00192af650fa",
+      "bytes": 2353
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_RETRY_180_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "99b4233519a94a09f9817deede8ad0390998f7f35eb6d27cb8ee3c94a956c526",
+      "bytes": 5282
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_RETRY_180_RESULTS.md",
+      "scope": "repository",
+      "sha256": "a56076ec6d609824936b06862416c9431b4d73c8837b823f6debe05fa6f5800c",
+      "bytes": 7953
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_RUN_PLAN.md",
+      "scope": "repository",
+      "sha256": "11b81b98ad83e7f3bc9059a5b6b3041fb238f7bec745b12899b633a876e4c4fb",
+      "bytes": 14671
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_SOURCE_MANIFEST.json",
+      "scope": "repository",
+      "sha256": "27f587ba7503865d06fad1c5aead7ced9cff48f926c20fc6415c0b42a755cde3",
+      "bytes": 1540
+    },
+    {
+      "path": "experiments/weight_space_repair/WSP_TIMING_180_20261109_CONTRACT.json",
+      "scope": "repository",
+      "sha256": "c6f96e531fd13d7bc77720caa7467b73b500625b70b0c7cb6ebf2072dbe5489e",
+      "bytes": 1395
+    },
+    {
+      "path": "experiments/weight_space_repair/diagnosis_results/reference_audit.json",
+      "scope": "repository",
+      "sha256": "1b07e8f846071a70ecbd7a832dd8b0e5a67e290d369207d10682255ba5430f35",
+      "bytes": 2132
+    },
+    {
+      "path": "experiments/weight_space_repair/new_rich_results/cases.json",
+      "scope": "repository",
+      "sha256": "d31793554230a7e486724a9a01ef47abac161311605bbc99ba5f73b633b785de",
+      "bytes": 8204
+    },
+    {
+      "path": "experiments/weight_space_repair/new_rich_results/paired.png",
+      "scope": "repository",
+      "sha256": "bac6bacf0bfff71f153ad0d249892c3161cf92cf2cb91bffb3b34ca05402fbc0",
+      "bytes": 84556
+    },
+    {
+      "path": "experiments/weight_space_repair/new_rich_results/summary.json",
+      "scope": "repository",
+      "sha256": "79e47f08699db005255de974b4e4eeeb09b97df2822d721b9e7092ac4ce56b81",
+      "bytes": 901
+    },
+    {
+      "path": "experiments/weight_space_repair/retrain_results/completion.json",
+      "scope": "repository",
+      "sha256": "c597b1f6210930d5b69a1b0fa6f75782b021502f4b7e3475109d5a9e87b038bb",
+      "bytes": 798
+    },
+    {
+      "path": "experiments/weight_space_repair/retrain_results/verification.json",
+      "scope": "repository",
+      "sha256": "e590a33d33fb1b2f3477ca8d0b772973400c2eaf65d361631e140028548bd444",
+      "bytes": 1053
+    },
+    {
+      "path": "experiments/weight_space_repair/reviewer_handoff_20261109/build_evidence_index.py",
+      "scope": "repository",
+      "sha256": "99d4f36e33d1bea5bd1066365b2a14c5d9749584928ef58b83cccddd7ea942ac",
+      "bytes": 7782
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_current_summary.json",
+      "scope": "repository",
+      "sha256": "9b0751adf177a8ef7449fcc418d8000ae98f4bf0b9f821bda15c1064ad428f3d",
+      "bytes": 1516
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_qualification_results/faults.png",
+      "scope": "repository",
+      "sha256": "2b5c317207206f69d55e3f29f43cc25f56e5161bbcdd53a18be67f884d6d978a",
+      "bytes": 94491
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_qualification_results/summary.json",
+      "scope": "repository",
+      "sha256": "8164acf227eebaadcb6659ca446830066910fff865f53c9b53e5b789b3ccc42c",
+      "bytes": 2737
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_retry180_results/candidate_analysis/repair_X_episode_000_native.png",
+      "scope": "repository",
+      "sha256": "455cb035b16bb9ce2203830e0e4853ba35f48e5c4b0b18d6d91a7a33cf2d480d",
+      "bytes": 91599
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_retry180_results/candidate_analysis/repair_Y_episode_002_native.png",
+      "scope": "repository",
+      "sha256": "8e4c3a37249320000349b4b0e0c92484ab3d7b8d3a2661064f668dddd19da041",
+      "bytes": 92493
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_retry180_results/candidate_analysis/summary.json",
+      "scope": "repository",
+      "sha256": "ed7524c178da325025f757adca53760f8a0021da5bd797c006ae7051686e3298",
+      "bytes": 49166
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_retry180_results/readback.json",
+      "scope": "repository",
+      "sha256": "4b80b306a596527da62d2cc7b9561a664ce44b2ec2f9b32e86bed5c1708ccdc5",
+      "bytes": 1204
+    },
+    {
+      "path": "experiments/weight_space_repair/wsp_retry180_results/summary.json",
+      "scope": "repository",
+      "sha256": "0957155d88b1c26c9eaec3ea8df44aa1fac7b7645e6c2188eb583035584ad275",
+      "bytes": 22512
+    }
+  ],
+  "available_external_artifact_roots": [
+    "artifacts/research_v2/weight_space_repair_activation_v1",
+    "artifacts/research_v2/weight_space_repair_control_preflight_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_diagnosis_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_discovery_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_evidence_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_large_model_review_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_llm_ready_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_llm_ready_20261108_v2",
+    "artifacts/research_v2/weight_space_repair_llm_v1",
+    "artifacts/research_v2/weight_space_repair_native_smoke_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_offline_v1",
+    "artifacts/research_v2/weight_space_repair_paired_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_reference_audit_20261108_v1",
+    "artifacts/research_v2/weight_space_repair_retrain_20261108_v2",
+    "artifacts/research_v2/weight_space_repair_rich_inputs",
+    "artifacts/research_v2/weight_space_repair_wsp_continuation_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_continuation_endpoint_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_endpoint_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_feedback_qualification_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_live_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_qualification_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_retry180_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_retry180_endpoint_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_review_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v1",
+    "artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v2",
+    "artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v3",
+    "artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4",
+    "artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v5",
+    "artifacts/research_v2/weight_space_repair_wsp_timing180_20261109_v1"
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2611.09376v1",
+      "accessed": "2026-11-09",
+      "status": "Reviewed primary page; author-reported results, not independently reproduced"
+    },
+    {
+      "url": "https://cuzyoung.github.io/robotics-weight-editing/en/",
+      "accessed": "2026-11-09",
+      "status": "Reviewed primary page; author-reported results, not independently reproduced"
+    },
+    {
+      "url": "https://github.com/RikiyaT/lm_understand-logs",
+      "accessed": "2026-11-09",
+      "status": "Reviewed primary page; author-reported results, not independently reproduced"
+    }
+  ],
+  "local_link_checks": [
+    {
+      "label": "specification",
+      "target": "../../../ Research Implementation: Mechanistic Failure Localization and Weight-Space Repair for LeWAM.md",
+      "exists": true
+    },
+    {
+      "label": "Protocol",
+      "target": "PROTOCOL_DRAFT.md",
+      "exists": true
+    },
+    {
+      "label": "Paper outline",
+      "target": "PAPER_OUTLINE.md",
+      "exists": true
+    },
+    {
+      "label": "Paper 1 final handoff",
+      "target": "../../docs/submission_20261102/FINAL_HANDOFF.md",
+      "exists": true
+    },
+    {
+      "label": "Gradient report",
+      "target": "../rich_supervision/research_v2/COMPONENT_GRADIENT_REPORT.md",
+      "exists": true
+    },
+    {
+      "label": "Encoder-lock report",
+      "target": "../rich_supervision/research_v2/SOURCE_ENCODER_LOCK_REPORT.md",
+      "exists": true
+    },
+    {
+      "label": "Coverage report",
+      "target": "../rich_supervision/research_v2/FRESH_FAILURE_COVERAGE_REPORT.md",
+      "exists": true
+    },
+    {
+      "label": "AGENTS.md",
+      "target": "../../AGENTS.md",
+      "exists": true
+    },
+    {
+      "label": "implementation status",
+      "target": "../rich_supervision/IMPLEMENTATION_STATUS.md",
+      "exists": true
+    },
+    {
+      "label": "Rich availability record",
+      "target": "RICH_RUN_STATUS.md",
+      "exists": true
+    },
+    {
+      "label": "Retraining scope",
+      "target": "RETRAIN_RUN.md",
+      "exists": true
+    },
+    {
+      "label": "Completed training",
+      "target": "RETRAIN_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Independent verification",
+      "target": "retrain_results/verification.json",
+      "exists": true
+    },
+    {
+      "label": "Preflight",
+      "target": "ENGINEERING_PREFLIGHT.md",
+      "exists": true
+    },
+    {
+      "label": "Activation diagnostic",
+      "target": "ACTIVATION_DIAGNOSTIC.md",
+      "exists": true
+    },
+    {
+      "label": "Offline study",
+      "target": "OFFLINE_SPECIFICITY.md",
+      "exists": true
+    },
+    {
+      "label": "Archived pilot",
+      "target": "LLM_PILOT.md",
+      "exists": true
+    },
+    {
+      "label": "Engineering status",
+      "target": "ENGINEERING_STATUS.md",
+      "exists": true
+    },
+    {
+      "label": "Pipeline",
+      "target": "PIPELINE.md",
+      "exists": true
+    },
+    {
+      "label": "Paired discovery outcomes; this small exposed panel is not confirmation",
+      "target": "new_rich_results/paired.png",
+      "exists": true
+    },
+    {
+      "label": "Original discovery",
+      "target": "DISCOVERY_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Paired report",
+      "target": "NEW_RICH_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "All cases",
+      "target": "new_rich_results/cases.json",
+      "exists": true
+    },
+    {
+      "label": "Diagnosis and correction",
+      "target": "DIAGNOSIS_PILOT_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Reference audit",
+      "target": "diagnosis_results/reference_audit.json",
+      "exists": true
+    },
+    {
+      "label": "Four-part plan",
+      "target": "WSP_RUN_PLAN.md",
+      "exists": true
+    },
+    {
+      "label": "Qualification",
+      "target": "WSP_QUALIFICATION_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Feedback scope",
+      "target": "WSP_FEEDBACK_QUALIFICATION_20261109_CONTRACT.json",
+      "exists": true
+    },
+    {
+      "label": "Injected-change qualification on eight exposed starts",
+      "target": "wsp_qualification_results/faults.png",
+      "exists": true
+    },
+    {
+      "label": "First live report",
+      "target": "WSP_LIVE_PILOT_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Continuation report",
+      "target": "WSP_CONTINUATION_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Rejected original candidate: native failed-case behavior",
+      "target": "wsp_retry180_results/candidate_analysis/repair_X_episode_000_native.png",
+      "exists": true
+    },
+    {
+      "label": "Rejected rich candidate: native failed-case behavior",
+      "target": "wsp_retry180_results/candidate_analysis/repair_Y_episode_002_native.png",
+      "exists": true
+    },
+    {
+      "label": "Latest full report",
+      "target": "WSP_RETRY_180_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Machine readback",
+      "target": "wsp_retry180_results/readback.json",
+      "exists": true
+    },
+    {
+      "label": "Candidate measurements and all four native pairs",
+      "target": "wsp_retry180_results/candidate_analysis/summary.json",
+      "exists": true
+    },
+    {
+      "label": "alignment audit",
+      "target": "WSP_PROMPT_ALIGNMENT.md",
+      "exists": true
+    },
+    {
+      "label": "WSP notes",
+      "target": "WSP_METHOD_NOTES.md",
+      "exists": true
+    },
+    {
+      "label": "our method notes",
+      "target": "WSP_METHOD_NOTES.md",
+      "exists": true
+    },
+    {
+      "label": "Protocol",
+      "target": "PROTOCOL_DRAFT.md",
+      "exists": true
+    },
+    {
+      "label": "paper outline",
+      "target": "PAPER_OUTLINE.md",
+      "exists": true
+    },
+    {
+      "label": "project ledger",
+      "target": "../../AGENTS.md",
+      "exists": true
+    },
+    {
+      "label": "Training result",
+      "target": "RETRAIN_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "training differences",
+      "target": "RETRAIN_RUN.md",
+      "exists": true
+    },
+    {
+      "label": "Coverage/weight verification",
+      "target": "retrain_results/verification.json",
+      "exists": true
+    },
+    {
+      "label": "completion",
+      "target": "retrain_results/completion.json",
+      "exists": true
+    },
+    {
+      "label": "Paired discovery report",
+      "target": "NEW_RICH_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Summary",
+      "target": "new_rich_results/summary.json",
+      "exists": true
+    },
+    {
+      "label": "all 16 cases",
+      "target": "new_rich_results/cases.json",
+      "exists": true
+    },
+    {
+      "label": "Offline specificity",
+      "target": "OFFLINE_SPECIFICITY.md",
+      "exists": true
+    },
+    {
+      "label": "early LLM pilot",
+      "target": "LLM_PILOT.md",
+      "exists": true
+    },
+    {
+      "label": "Diagnosis report",
+      "target": "DIAGNOSIS_PILOT_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Corrected reference audit",
+      "target": "diagnosis_results/reference_audit.json",
+      "exists": true
+    },
+    {
+      "label": "Alignment",
+      "target": "WSP_PROMPT_ALIGNMENT.md",
+      "exists": true
+    },
+    {
+      "label": "method notes",
+      "target": "WSP_METHOD_NOTES.md",
+      "exists": true
+    },
+    {
+      "label": "WSP source manifest",
+      "target": "WSP_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "label": "larger-model source manifest",
+      "target": "LARGE_MODEL_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "label": "Qualification report",
+      "target": "WSP_QUALIFICATION_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Native qualification summary",
+      "target": "wsp_qualification_results/summary.json",
+      "exists": true
+    },
+    {
+      "label": "First live",
+      "target": "WSP_LIVE_PILOT_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "continuation",
+      "target": "WSP_CONTINUATION_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "First-two-segment aggregate",
+      "target": "wsp_current_summary.json",
+      "exists": true
+    },
+    {
+      "label": "Retry result and all plots",
+      "target": "WSP_RETRY_180_RESULTS.md",
+      "exists": true
+    },
+    {
+      "label": "Full retry summary",
+      "target": "wsp_retry180_results/summary.json",
+      "exists": true
+    },
+    {
+      "label": "candidate analysis",
+      "target": "wsp_retry180_results/candidate_analysis/summary.json",
+      "exists": true
+    },
+    {
+      "label": "readback",
+      "target": "wsp_retry180_results/readback.json",
+      "exists": true
+    },
+    {
+      "label": "Frozen retry contract",
+      "target": "WSP_RETRY_180_20261109_CONTRACT.json",
+      "exists": true
+    },
+    {
+      "label": "weight_space_repair/",
+      "target": "weight_space_repair/",
+      "exists": true
+    },
+    {
+      "label": "tests/",
+      "target": "tests/",
+      "exists": true
+    },
+    {
+      "label": "builder",
+      "target": "reviewer_handoff_20261109/build_evidence_index.py",
+      "exists": true
+    }
+  ],
+  "report_creation_activity": {
+    "model_calls": 0,
+    "simulator_actions": 0,
+    "optimizer_updates": 0,
+    "paid_jobs": 0,
+    "test_suite_rerun": false
+  },
+  "limits": [
+    "Raw arrays, transcripts and videos were not exhaustively re-audited for this report.",
+    "Current checkpoint/config bytes, linked-file existence and stated accounting arithmetic were checked.",
+    "Bootstrap interval is checked against the retained result, not independently regenerated here.",
+    "No fresh experimental outcomes or sealed endpoint labels were opened.",
+    "Historical test and process-status claims remain tied to their saved receipts.",
+    "Historical authorizations remain consumed."
+  ]
+}

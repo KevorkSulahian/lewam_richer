@@ -1,0 +1,114 @@
+{
+  "status": "authorized_frozen",
+  "user_scope": "2026-11-09 then do it again: fresh two-model natural repair after qualified180s deadline",
+  "paid_cap_usd": 0,
+  "maximum_seconds": 4800,
+  "llm_launch_cap": 40,
+  "sessions": [
+    {
+      "session_id": "repair_X",
+      "profile": "X",
+      "limits": {
+        "patch_limits": {
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_abs_delta": 5.0,
+          "max_l2_delta": 500.0
+        },
+        "kernel_code_runs": 16,
+        "cell_timeout_seconds": 300,
+        "snapshot_policy_predictions": 32,
+        "practice_policy_episodes": 8,
+        "max_llm_turns": 20,
+        "minimum_native_validation_episodes": 2,
+        "maximum_seconds": 2400,
+        "maximum_episode_seconds": 180
+      }
+    },
+    {
+      "session_id": "repair_Y",
+      "profile": "Y",
+      "limits": {
+        "patch_limits": {
+          "max_changed_parameters": 65536,
+          "max_fraction": 0.01,
+          "max_abs_delta": 5.0,
+          "max_l2_delta": 500.0
+        },
+        "kernel_code_runs": 16,
+        "cell_timeout_seconds": 300,
+        "snapshot_policy_predictions": 32,
+        "practice_policy_episodes": 8,
+        "max_llm_turns": 20,
+        "minimum_native_validation_episodes": 2,
+        "maximum_seconds": 2400,
+        "maximum_episode_seconds": 180
+      }
+    }
+  ],
+  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v5",
+  "setup_receipt_sha256": "66c4297ebb2761fdd8f80b1d2c7a2c64c1fca77b03ed5cee01e936bf7bbd9621",
+  "qualification_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_qualification_20261109_v1",
+  "qualification_sha256": "bfcf6d443c1970aa6d6d350788d7b6650512ad9dc6100a56ecd4bd66f9f32d9f",
+  "feedback_qualification_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_feedback_qualification_20261109_v1",
+  "feedback_qualification_sha256": "375e5e7e051d62d0574f1d69287067c2a35079645f20bdaa09fbb8eb49bc3208",
+  "python": "/home/hero/lewam_richer/artifacts/research_v2/native_runtime/bin/python",
+  "codex_home": "/home/hero/lewam_richer/artifacts/research_v2/codex_harness_home",
+  "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+  "dataset_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+  "source_hashes": {
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_live_pilot.py": "67a2f48edfd4d1550925a99cd4f5ff9e4b31141508c7163c5f8f0dd6b63d0003",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_feedback.py": "6553c52769fdf32b01d55043ba98c2e32b05491307052d3fcf687cd88bfa6c17",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_timing_qualification.py": "e882d9ecb34eabc3076e796394ef6d814ed8b53b2e7fc04f17145cafb0df425c",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_pilot_evaluation.py": "295cde8c2bfce65cffb956e5979ec1036a8d7ef30bb3765e1fb1da7a47cd15ff"
+  },
+  "auth_route": "ChatGPT login confirmed; no API key or base URL environment",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "automatic_retries": 0,
+  "training_updates": 0,
+  "scientific_scope": "small bounded pilot; not reference50-pass budget replication or full A-F confirmation",
+  "control_interpretation": "head suppression is nondamaging on first8 qualification starts; audit without calling it a fault. Only bias copies support injected-fault recovery claims.",
+  "post_submission_pilot_evaluation": {
+    "environment_seeds": [
+      1211090000,
+      1211090001,
+      1211090002,
+      1211090003,
+      1211090004,
+      1211090005,
+      1211090006,
+      1211090007
+    ],
+    "flow_seeds": [
+      1311090000
+    ],
+    "horizon": 400,
+    "maximum_seconds_per_model": 3600,
+    "maximum_case_seconds": 180,
+    "per_model_arms": [
+      "frozen_source",
+      "submitted_natural_repair"
+    ],
+    "exclusions": [
+      "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/initializations.json",
+      "/home/hero/lewam_richer/artifacts/research_v2/fresh_checkpoint_confirmation_v1/initializations.json"
+    ],
+    "seed_selection": "locked before live editing; no outcomes shown to proposer; skip if no valid nonzero submitted patch",
+    "statistical_scope": "8 independent starts,one flow draw; exploratory paired estimate,not sealed full-study confirmation"
+  },
+  "continuation": {
+    "status": "fresh_user_authorized_retry",
+    "prior_segments": [
+      "weight_space_repair_wsp_live_20261109_v1",
+      "weight_space_repair_wsp_continuation_20261109_v1"
+    ],
+    "prior_llm_launches": 48,
+    "completed_natural_repair_sessions": 0,
+    "scope": "two fresh natural attempts only; no control audit reruns",
+    "engineering_change": "180s episode cap passed both full400-step byte-exact native replays before any new LLM call"
+  },
+  "required_before_execution": [],
+  "timing_qualification_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_timing180_20261109_v1",
+  "timing_qualification_sha256": "75eafb14adf47ab2efa793470216334a728b2f7310f40d5ddea9cd0225588f34"
+}

@@ -1,0 +1,95 @@
+{
+  "activity": {
+    "new_lewam_predictions": 0,
+    "new_llm_calls": 0,
+    "new_simulator_actions": 0,
+    "new_training_updates": 0,
+    "paid_jobs": 0,
+    "real_checkpoint_edits": 0
+  },
+  "control_prompt_labels_only_difference_verified": true,
+  "date": "2026-11-09",
+  "exposed_practice_starts": 16,
+  "first_segment_results": "WSP_LIVE_PILOT_RESULTS.md",
+  "historical_activity_scope": "original v4 preparation milestone; counters do not describe later execution",
+  "indexed_setup": {
+    "llm_calls": 0,
+    "native_predictions": 0,
+    "preparation_receipt_sha256": "66c4297ebb2761fdd8f80b1d2c7a2c64c1fca77b03ed5cee01e936bf7bbd9621",
+    "root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v5",
+    "status": "prepared_disabled"
+  },
+  "latest_execution_contract": "WSP_RETRY_180_20261109_CONTRACT.json",
+  "latest_execution_state": "two natural sessions complete, both valid zero finals; no successful repair, no running process",
+  "latest_terminal_status": "WSP_RETRY_180_RESULTS.md",
+  "latest_tests": {
+    "native_timing_of_180s_cap": "both400-step exposed baselines passed byte-exact replay",
+    "scope": "experiments/weight_space_repair/tests",
+    "scoped_passed": 84
+  },
+  "next_run_template": {
+    "execution_authorized": false,
+    "historical_superseded_by": "WSP_RETRY_180_20261109_CONTRACT.json",
+    "path": "WSP_NEXT_RUN_TEMPLATE.json",
+    "status": "prepared_disabled"
+  },
+  "outstanding": [
+    "freeze actual scope, total resource and episode budgets",
+    "freeze cumulative patch limits and minimum native validation",
+    "separately qualify native adapter and attention parity",
+    "bind disjoint selection/final catalogs and final evaluation lock"
+  ],
+  "prepared_snapshots": 96,
+  "prompt_alignment": "WSP_PROMPT_ALIGNMENT.md",
+  "prompts": {
+    "X_repair_prompt.txt": "e63dcfad4d0c904a6f02aeb20147d993070f5582aab99f7c4c6ba387d06eaa4d",
+    "Y_repair_prompt.txt": "7ec0cc475b0e06a242c42fe3ac349f5135822e08a65f9c8b0f0ae809f1a83258",
+    "network_000_audit_prompt.txt": "7768123daca67aca0ac3c96234c66f76290b6c7886677c7c7667378da8ab4409",
+    "network_001_audit_prompt.txt": "0e3bf20de05fe4ebe6df42eafb45a0a7776854c55239ff4806e307f239dd3f65",
+    "network_002_audit_prompt.txt": "3cbb01e98f38fe112231b9cbddfd65eb2ba9905a5afd5612d74a27c59de7d14d",
+    "network_003_audit_prompt.txt": "a9d1330a2b73f3cd54372efb22349eb755867bb9580f4f8e577ea68d3def6240",
+    "network_004_audit_prompt.txt": "f5f3d62778f8c87e521841d9953a81efb56b1f65c3c8a855d11752a8740846e7",
+    "network_005_audit_prompt.txt": "09467b06b391d4221e060b0c5cad1a0183c23a475498fd4b6914b113e545686d"
+  },
+  "research_execution_enabled": false,
+  "setup_contract_sha256": "9039175e20244a5ee97b932fd0c06a6c1e44219246796184690ab5ee0b2f71dd",
+  "setup_receipt_sha256": "5f074bf1c4a35bc1b76baaee16041db72341252a1e98dcceb27633ab69d8e38f",
+  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4",
+  "setups": {
+    "attention": "implemented_tiny_MoT_verified_native_pending",
+    "blind_controls": "six_plans_and_audit_prompts_synthetic_verified",
+    "directional_edits": "implemented_synthetic_verified",
+    "full_weight_kernel": "implemented_synthetic_verified"
+  },
+  "source_and_prepared_hash_checks": "passed",
+  "source_checkpoints": {
+    "X": {
+      "editable_tensors": 36,
+      "identity": "original",
+      "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+      "stored_entries": 15891308,
+      "total_state_tensors": 166
+    },
+    "Y": {
+      "editable_tensors": 36,
+      "identity": "rich",
+      "sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+      "stored_entries": 15891308,
+      "total_state_tensors": 166
+    }
+  },
+  "source_hash_count": 20,
+  "status": "prepared_disabled",
+  "tests": {
+    "evidence": "CPU synthetic tests plus actual namespace-isolated synthetic tensor kernel; not native LeWAM inference",
+    "passed": 63,
+    "scope": "experiments/weight_space_repair/tests",
+    "skipped": 0
+  },
+  "transport_checks": [
+    "exact no-tools config and neutral-instruction hashes checked before calls",
+    "actual CLI command/version preserved in raw receipt",
+    "exact conversation UUID continuation",
+    "known startup notice accepted; genuine errors/tools rejected"
+  ]
+}

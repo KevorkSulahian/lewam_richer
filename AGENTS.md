@@ -1,5 +1,241 @@
 # Project collaboration preferences
 
+- Paper2 reviewer handoff (2026-11-09): start with
+  experiments/weight_space_repair/REVIEWER_HANDOFF_20261109.md for the consolidated
+  history, checkpoint lineage, failed/incomplete attempts, reference adaptations,
+  related work and proposed next steps. Its evidence index reconciles three WSP
+  execution segments:82 launches/81 audited completed turns/94 snapshot units/
+  48 charged episode units;41 complete and4 partial episodes,3 never dispatched;
+  5 valid unchanged finals and5 incomplete sessions. No successful repair or
+  causal fine-tuning difference. This is documentation/local saved-data review
+  only; no experiment is launched or newly authorized. Earlier milestone notes
+  retain their historical scope; read the newest terminal results first.
+
+- New closest robot literature found2026-11-09: read the first section of
+  experiments/weight_space_repair/WSP_METHOD_NOTES.md before planning Paper2.
+  arXiv2611.09376 and the Robotics Weight Editing author report directly overlap
+  robot WSP. Distinguish lexical repair, motor-policy repair and predictive-world
+  dynamics; do not claim first robot/VLA WSP. No new experimental scope is implied.
+
+- Retry180 COMPLETE: read experiments/weight_space_repair/WSP_RETRY_180_RESULTS.md.
+  Both17-turn sessions completed: original tested1,536-weight MLP attenuation;
+  rich tested1-weight gripper-flow bias. Both preserved the selected success but
+  repaired0 failures,then reverted and validated zero-edit final patches on
+  separate paired starts. Rich failed-case grasp/lift progress deteriorated.
+ 34 CLI launches/64snapshot units/16 complete native episodes,no errors/timeouts,
+  no training/paid API/Modal.84 scoped tests pass. Timing gate passed both400-step
+  baselines byte-exact (39.08s/38.17s). Fresh8 endpoint seeds remain unopened;
+  evaluation skipped both valid zero patches. No driver/kernel is running or
+  queued. This authorization is consumed; preserve all rejected edits and prior
+  stops,no automatic retries. No successful repair or causal fine-tuning
+  difference is demonstrated. Full A-F and confirmation remain pending.
+
+- Fresh user "then do it again" (2026-11-09) authorizes a new bounded retry of
+  the TWO NATURAL sessions, not old control audits. First qualify180s native
+  deadline on2 exposed400-action baselines under WSP_TIMING_180_20261109_CONTRACT.json
+  (600s local,$0paid,0LLM). Only after exact full replay passes: original+new FIT-rich,
+  gpt-6-astra/max subscription CLI,40 launches/4800s total,180s episodes; same
+  patch/snapshot/episode limits and unused8 endpoint seeds. Endpoint total cap
+ 3600s/profile accommodates16 episodes at180s plus setup; no extra seeds/cases.
+  No training,paid API/Modal,model fallback,old audit rerun or silent retry. Preserve
+  all previous stops. Freeze actual retry contract/hashes after timing passes.
+  Earlier consumed scopes below are history; this is fresh explicit authorization.
+
+- WSP bounded continuation COMPLETE (2026-11-09): read
+  experiments/weight_space_repair/WSP_CURRENT_STATUS.md and
+  WSP_CONTINUATION_RESULTS.md. All four continuation sessions stopped at the
+  frozen90s native episode cap; no natural edit or endpoint result. Combined
+  segments48 CLI launches/47 audited turns,3 zero-edit finals,5 incomplete
+  sessions (1quota/4timeouts),30snapshot units/32charged episode units.25 full
+  episodes+4partial prefixes preserved. All4 prefixes match prior references
+  byte-for-byte across9 arrays; source checkpoints unchanged.80 scoped tests pass.
+  No WSP driver/kernel remains running,no paid API/Modal,no training. No retry.
+  Earlier live/continuation authorization is consumed. WSP_NEXT_RUN_TEMPLATE.json
+  is DISABLED: proposed180s configurable cap is unit-tested but not qualified
+  natively; requires a fresh concrete scope and timing check before further runs.
+  Do not present runtime stops as task failures,negative repair evidence or a
+  completed original-versus-rich mechanism comparison. Exact used sources were
+  archived before deadline plumbing changed. Paper1 remains untouched.
+
+- WSP continuation (2026-11-09 user "continue") is frozen in
+  experiments/weight_space_repair/WSP_CONTINUATION_20261109_CONTRACT.json.
+  V1 stopped on subscription quota:41 launches,3 zero-edit final submissions,
+  fourth audit incomplete. Preserve that audit; never retry it. Only previously
+  unstarted audit_network_004/005 and repair_X/Y may run once,64 additional CLI
+  launches/7200s maximum,combined <=105 versus original112 cap,$0paid,no training.
+  Indexed v5 setup adds neutral snapshot/episode/replan metadata and explicit
+  existing API restrictions; v1 remains unchanged. Do not pool cross-version
+  audits as identical prompts. Both natural sessions use the same v5 protocol.
+  Original eight-start endpoint seeds remain locked and unopened.
+  See WSP_LIVE_PILOT_RESULTS.md for the preserved interrupted first segment.
+
+- WSP live pilot now frozen under the current do-it task (2026-11-09):
+  WSP_LIVE_PILOT_20261109_CONTRACT.json. Native and full-feedback gates passed.
+  Up to6 blinded audits +2 natural repair sessions,112 CLI launches/4h admission
+  cap,ChatGPT subscription/local GPU,$0paid API/Modal,no training,no retries.
+  Fixed per-session tensor/episode/turn limits and neutral active prompts.
+  Head-suppressed copies are NONDEGRADING controls,not qualified faults; only
+  bias copies qualify for fault-recovery claims. New8-start pilot endpoint seeds
+  locked before editing; evaluate only valid nonzero natural submissions.
+  No full A-F confirmation or general repair claim from this bounded pilot.
+
+- WSP native qualification COMPLETE (2026-11-09): read
+  experiments/weight_space_repair/WSP_QUALIFICATION_RESULTS.md. Both full kernels,
+ 192 exact attention chunks,noop parity,prefixes and direction grid passed.224
+  predictions,4 short prefixes,32 fault episodes,8267actions/1193.23s,$0paid,no LLM.
+  First8: original5/8,rich6/8; injected bias both2/8; head suppression6/8,7/8.
+  Bias changes qualify descriptively; head changes do NOT qualify as faults.
+  Preserve all; no significance/mechanism/repair claim. New feedback qualifier
+  checks4 snapshots with full activations plus2 saved-state summaries,0newactions,
+  before bounded live WSP under the current do-it task. Earlier no-run notes
+  describe completed preparation, not a request to stop current authorized work.
+
+- Fresh user do it (2026-11-09) authorizes WSP native qualification first.
+  WSP_QUALIFICATION_20261109_CONTRACT.json freezes one local hour/$0paid/no LLM:
+  both models,192 matched attention snapshots,noop/kernel/prefix parity,20
+  direction-grid predictions and32 faulted episodes on first8 exposed starts.
+  No training,old full-source rerun,confirmation or scored retries. Preserve all
+  failures; qualify injected faults before blind LLM audits. Earlier preparation
+  no-run notes remain historical; this is a new concrete scope.
+
+- Four WSP setups PREPARED ONLY (2026-11-09 user: plan all, make setups
+  available before any runs). Read experiments/weight_space_repair/WSP_RUN_PLAN.md,
+  WSP_PROMPT_ALIGNMENT.md and WSP_SETUP_STATUS.json. Full tensor sandbox/store,
+  direct-edit session/launcher, direction/dose/random grid, observational attention
+  + head interventions, blind copy/injection/localization helpers implemented.
+  MainX/Y and six blind audit prompts, inventories/catalogs/keys/diffs are under
+  artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v4.63 scoped tests
+  pass including real OS-isolated SYNTHETIC kernel and mocked three-turn session.
+  No new LLM/LeWAM prediction/rollout/training/real checkpoint edit or paid job.
+  Launchers reject prepared contracts. Native adapter qualification, actual budgets,
+  patch limits, minimum validation and final partitions/locks remain to freeze.
+  Candidate identity binds validation: an earlier patch cannot qualify a later one.
+  This instruction authorizes preparation, not research execution; no job queued.
+
+- User narrowed literature to Weight-Space Programming and direct follow-ups
+  (2026-11-09); retain useful techniques, avoid substituting generic editing papers.
+  Read experiments/weight_space_repair/WSP_METHOD_NOTES.md first. OpenWSP is a
+  relevant independent Exp8 implementation, not the original unpublished harness;
+  its new live edit and replayed author edit have different results. Retain full
+  tensor kernel, direction/column edits, dose-response, paired native behavior,
+  attention probes, healthy/planted-fault controls and versioned dtype-exact patches.
+  All LeWAM transfers remain proposed; no new call/job/install during this review.
+
+- User requested reference-matched actual repair, then steered: check larger-model
+  literature FIRST (2026-11-08). Review: experiments/weight_space_repair/
+  LARGE_MODEL_METHOD_REVIEW.md. ReferenceExp8 uses full tensor kernel + counted
+  inference,max effort,no gradients/training; independent WeightLoop restricts
+  editing to128 readout weights. No new model call/rollout/update. Repair request
+  remains open; do not call diagnosis-only/top-entry summaries an exact replication.
+  Original has15,891,308 stored entries including buffers; no full serialization
+  tokenizer preflight was measured. Large-model/subnetwork protocol choice not frozen.
+
+- Reference audit CORRECTION (2026-11-08): published Experiment4 explicitly
+  accepts the identical disabled-Code-Mode startup notice. Our0/2 strict-valid
+  count is an extra local gate, not failed LLM calls/reference violations. Both
+  calls completed tool-free; original receipts preserved. See diagnosis_results/
+  reference_audit.json and DIAGNOSIS_PILOT_RESULTS.md addendum. No live rerun is
+  needed to resolve this notice. Future harness alignment should distinguish
+  this exact documented startup notice from genuine turn/model/tool failures.
+
+- Diagnosis pilot COMPLETE (2026-11-08). Read
+  experiments/weight_space_repair/DIAGNOSIS_PILOT_RESULTS.md. Two blinded
+  gpt-6-astra/high subscription attempts returned no justified edit and nominated
+  original block0 out_action / new FIT-rich block1 out_action. Strict calls0/2
+  valid due to pre-turn disabled-Code-Mode error, despite no tool use/completed
+  replies. Original failures retained; separately schema/citation-checked replies
+  received exploratory controls:96 exact baselines,288 random predictions,
+  both contrast intervals include0. No mechanism/repair,weight update,rollout,
+  paid job or retry. Scope consumed; never repeat these calls/controls as pending.
+
+- Fresh user “do it” (2026-11-08) authorizes the bounded diagnosis pilot in
+  experiments/weight_space_repair/DIAGNOSIS_PILOT_20261108_CONTRACT.json:
+  one tool-free gpt-6-astra/high attempt per blinded original/new FIT-rich model,
+  followed by fixed-input random controls for at most two nominated modules/model.
+  Local/subscription CLI only, $0 paid API/Modal, no retries, weight edits, training
+  or simulator actions. Abstention is valid. Earlier no-live-call notes are
+  historical; completed training/replay/zero-ablation runs must not be repeated.
+
+- New FIT-rich replay and LLM preparation COMPLETE (2026-11-08). Read
+  experiments/weight_space_repair/NEW_RICH_RESULTS.md and receipt. New checkpoint
+  SHA8c489405:11/16 vs original10/16;2gains/1loss,9shared successes/4shared failures.
+  Discovery only,pairedCI[-12.5,+25]pp,p=1,oneFTseed; no improvement/repair claim.
+  Rich3528actions/375.20s,original16recordings reused without reruns. LLMpackv2
+  has96matched snapshots/model,2304zero effects,192exact state-output controls,
+  eight counterbalanced plain/diagnostic prompts. No live LLM call. Packs under
+  artifacts/research_v2/weight_space_repair_llm_ready_20261108_v2; budgets unfrozen.
+  Viewers original4195/rich4196/paired4197 passed desktop/mobile/dark/playback.
+  No ML process queued/active; never repeat completed training/replay/diagnostics.
+  Historical D checkpoint still unavailable; Paper1 unchanged.
+
+- New FIT-rich training COMPLETE (2026-11-08): see experiments/weight_space_repair/
+  RETRAIN_RESULTS.md. New checkpoint SHA8c489405,1665updates,5 exact complete
+  passes:53200ordinary/31325joint-corrective presentations. BN buffers/native
+  reload/source snapshot/row ledger independently verified;588.06s local/$0paid.
+  This is NEW FIT-rich s7/pass5, not historical D. NEW_RICH_DISCOVERY_20261108_CONTRACT.json
+  pins rich-only same16 replay; original rollouts reused. All live LLM calls
+  remain outside scope. Never relaunch this completed fit.
+
+- Training preflight correction (2026-11-08): V1 stopped before any optimizer
+  update because113cached progress successes include37progress-only cases.
+  RETRAIN_20261108_V2_CONTRACT.json preserves the joint-success criterion and
+  selects76joint FIT corrections/6265starts,57episodes, alongside10640ordinary
+  FIT starts. New output weight_space_repair_retrain_20261108_v2. V1 receipt
+  retained; no source/score gate relaxed, no model update repeated.
+
+- New Paper 2 training AUTHORIZED (2026-11-08 user: recheck Modal, then train).
+  Name/ID readbacks again failed. RETRAIN_20261108_CONTRACT.json under
+  experiments/weight_space_repair locks one NEW FIT-rich checkpoint from original
+  source, seed7,5 complete passes over10640ordinary/7791corrective FIT rows,
+  policy-preservation5, full native weights with source BN buffers fixed,
+  batch32,1665updates, local3600s/$0paid. Explicitly differs from historicalD.
+  Original131 joint correction traces survive but this run preserves the72FIT
+  episode boundary and113FIT correction traces. Read RETRAIN_RUN.md before
+  continuing; never overwrite old artifacts or claim the deleted checkpoint was
+  recovered. No live LLM call is authorized. This fresh user authorization
+  supersedes the earlier no-retraining note for this separately named new run.
+
+- Paper 2 rich replay PREPARED, ASSET UNAVAILABLE (2026-11-08). User authorized
+  rich-only same16 discovery replay and LLM preparation. Read
+  experiments/weight_space_repair/RICH_RUN_STATUS.md and RICH_RUN_READINESS.json.
+  Exact primary D_s7_w5/pass5 SHA2fa4eefc was absent from all67 local pt files;
+  current Modal profile rsb-research/main exposes no Volumes and both historical
+  name/ID lookups failed. Repo and older conversations establish path/identity
+  only. Rich runner and matched own-encoder/counterbalanced LLM-preparation tools
+  implemented;42 tests pass. No rich inference, new simulator action, model fit,
+  live LLM call or paid job occurred. Never substitute another checkpoint or
+  retrain to recreate the missing artifact. Restore verified bytes to continue
+  the committed RICH_DISCOVERY_20261108_CONTRACT.json. Paper1/results unchanged.
+
+- Paper 2 direction (2026-11-08): user wants original-versus-rich fine-tuned
+  mechanistic/LLM comparison. See experiments/weight_space_repair/ORIGINAL_VS_RICH.md.
+  Keep training origin and checkpoint identity explicit; both are frozen during
+  diagnosis. Proposed first rich checkpoint is primary D_s7_w5/pass5, expected
+  SHA2fa4eefc; verify bytes before use. Reuse original16 discovery recordings,
+  separately encode shared RGB with each model, counterbalance model labels,
+  and causally test LLM hypotheses. Design only; no new rollout or LLM call.
+
+- Paper 2 discovery COMPLETE (2026-11-08): 16 new locked Square starts, frozen
+  policy 10 successes/6 failures, 4,091 actions in477.66s, local/$0paid/no retries.
+  Read experiments/weight_space_repair/DISCOVERY_RESULTS.md and receipt. Native
+  outcomes and sampled saved-noise predictions reproduced; source model and27
+  hash-pinned implementation files verified unchanged. Raw exact RGB/noise/states
+  and all16 videos stay under artifacts/research_v2/weight_space_repair_discovery_20261108_v1.
+  Viewer localhost:4195 checked desktop/mobile/dark, playback/seeking/all cases.
+  Discovery only, no repair/mechanism/confirmation claim. Do not rerun collection,
+  extend to40/40, invoke LLM or fit under this completed scope. Next exact-input
+  causal controls require their own locked diagnostic scope. Paper1 unchanged.
+
+- Paper 2 engineering milestone (2026-11-08): CUDA/EGL and native Square prefix
+  replay verified locally; exact copied-checkpoint state/RGB/action/noise parity.
+  B/C/D generation, A-F checkpoint evaluator, paired failure-evidence prompts and
+  clustered analysis implemented under experiments/weight_space_repair. Read
+  ENGINEERING_STATUS.md, its receipt and PIPELINE.md there. Only 24 engineering
+  simulator actions and a synthetic-target gradient check; no repair claim, live
+  LLM rerun, fresh corpus, research sweep, confirmation or paid work. First dtype
+  and boolean-mask preflight failures retained outside Git. Numeric gates remain
+  unfrozen; Paper 1 unchanged.
+
 - Tool Hang generality v2 COMPLETE, SOURCE GATE FAILED (2026-11-03). Eight TRAIN-only starts,16prefixes,32source attempts local RTX4090/$0 paid. Reset0/16, progress0/16, joint0/8 vs required4. All32 traces independently verified. No takeover had assembled frame, so all16 reset/progress traces byte-identical; no preservation effect or learned-policy second-task result. Fits/evaluation stopped. Read research_v2/TOOL_HANG_GENERALITY_REPORT.md and STATUS. Return to mechanism decision; no job active.
 
 - Tool Hang generality v2 COLLECTION ACTIVE locally (2026-11-03). Canonical no-update preflight passed; raw-to-canonical state error0, RGB MAE9.904/255, exact canonical repeat reset. Contract ab74ed2. Local PID7255/task bash-3oyp3kuz, output artifacts/research_v2/toolhang_generality_v2. Do not edit pinned collector/module during execution or duplicate scored cases. Training/evaluation remain gated.

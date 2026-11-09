@@ -1,0 +1,11 @@
+**Submitted an empty patch: all weights are restored exactly to the original. No validated repair was found.**
+
+- **Diagnosis:** Episode 002 lost the nut and failed to recover. Brief gripper-opening commands during upward motion suggested a grip-retention hypothesis. Saturated block-3/head-2 attention also occurred during successful grasping, so it did not establish a faulty head.
+- **Interventions:** Tested `action_out.1.bias[6]` offsets of **+0.25**, **+0.50**, and a support- and norm-matched **−0.25** directional control. Snapshots showed graded command changes, not evidence of repair.
+- **Paired native test:** The +0.25 candidate preserved episode 001’s success but did not repair episode 002. Its failure worsened from losing a lifted nut to contact without raising it. I rejected and removed the edit.
+- **Final validation:** The exact restored checkpoint completed two edited-policy evaluations on separate cases, 003 and 004. Every saved trace array matched the original: both failed 003 and succeeded 004.
+
+**Final changes:** 0 parameters.  
+**Budget used:** 32 snapshot predictions and 8 episodes.
+
+The failure-causing internal component remains unlocalized; neither repair nor improved success rate is claimed.

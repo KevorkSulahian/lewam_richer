@@ -80,7 +80,9 @@ application, deterministic bias calibration, fixed-noise preflight, action-strea
 activation ablations with random-replacement controls, and prediction-level
 sparse-edit arms. On exposed Square data these found no failure-specific component
 and no edit with prediction-level specificity (`OFFLINE_SPECIFICITY.md`). No
-repair has been selected, no LLM backend is wired, and no closed-loop Paper 2 result
-exists. The next stage is an unfrozen draft (`PROTOCOL_DRAFT.md`) blocked on rollout
-hardware, spend authorization and design sign-off. Paper 1 remains prepared but
+repair has been selected and no closed-loop Paper 2 repair result exists. The
+LLM CLI backend is wired, but its aligned high-effort configuration has not had a
+live end-to-end test. Native A-F checkpoint evaluation is implemented and A/B/C/D
+engineering prefixes passed; see ENGINEERING_STATUS.md. The next stage is an unfrozen draft (`PROTOCOL_DRAFT.md`) pending task-specific evidence, resource decisions and design sign-off; basic GPU/EGL
+and Square prefix replay are now verified. Paper 1 remains prepared but
 unsubmitted.

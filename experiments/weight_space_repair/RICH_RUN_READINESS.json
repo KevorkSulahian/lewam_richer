@@ -1,0 +1,31 @@
+{
+  "availability_audit": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_rich_inputs/availability_audit.json",
+  "contract_sha256": "61583d1745c13d63d0c58fe8b6c2361c8184429d3359d37c6c3586287c306e1d",
+  "current_environment": "main",
+  "current_profile": "rsb-research",
+  "current_workspace": "kevork-ysulahian",
+  "expected_sha256": "2fa4eefcc8cc668808ee0e0b9f3c2c5b170bd0e48a0442a7da8429a0c3f57f2e",
+  "historical_volume_id_probe": {
+    "id": "vo-1OkaFAHJrdJqO8D9LOBpW2",
+    "result": "NotFoundError"
+  },
+  "llm_calls": 0,
+  "local_pt_files_hash_checked": 67,
+  "missing_checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_rich_inputs/D_s7_w5_pass_5.pt",
+  "older_conversations_checked": [
+    "Summarize project status",
+    "Assess plan implementation",
+    "Check Modal running status"
+  ],
+  "paid_usd": 0,
+  "preflight_error": "Required artifact unavailable: /home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_rich_inputs/D_s7_w5_pass_5.pt; do not substitute a checkpoint",
+  "preparation": "Rich-only runner and matched RGB/own-encoder/counterbalanced prompt tooling implemented; actual rich evidence/prompts require the checkpoint and completed run.",
+  "remote_path": "checkpoints/rss_rss-progress-20261024-v1/D_s7_w5/pass_5.pt",
+  "remote_volume": "lewam-rich-supervision-storage",
+  "run_executed": false,
+  "simulator_actions": 0,
+  "status": "prepared_missing_checkpoint",
+  "tests_passed": 42,
+  "visible_volumes": 0,
+  "volume_lookup": "NotFoundError"
+}

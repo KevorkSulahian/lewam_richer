@@ -1,8 +1,53 @@
 # Draft confirmation protocol (user-approved as proposed 2026-11-04; not yet frozen)
 
-Status: DRAFT for sign-off. Nothing here has been executed. Freezing requires an
+Status: DRAFT for sign-off. The confirmation study has not been executed. Freezing requires an
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.
+
+Latest: [qualified180-second retry](WSP_RETRY_180_RESULTS.md) completed both
+natural sessions without runtime stops. Both tested edits failed to repair their
+selected failure, were reverted, and ended with validated unchanged submissions.
+The180s timing gate passed both full400-step byte-exact baselines. No fresh endpoint
+was opened, and this confirmation protocol remains unexecuted. Earlier runtime
+and pilot paragraphs below describe previous segments.
+
+Latest terminal handoff: [WSP current status](WSP_CURRENT_STATUS.md). The bounded
+continuation has ended with four engineering timeouts; both natural sessions
+stopped before proposing edits. No fresh endpoint was opened. This does not pass,
+fail or execute the confirmation protocol below. The proposed larger deadline
+still needs native qualification and fresh scope; no failed session is retried.
+
+## Current WSP pilot — 2026-11-09
+
+Native qualification is complete; read [results](WSP_QUALIFICATION_RESULTS.md).
+The separately frozen `WSP_LIVE_PILOT_20261109_CONTRACT.json` now bounds six blind
+audits and two natural repair attempts, using full tensors, persistent numerical
+kernel, max-effort subscription reasoning and counted native forwards. Action-only
+edit scope, FP32 patch limits and much smaller budgets are disclosed adaptations.
+Bias changes qualified descriptively as damaging; suppressed heads did not.
+The predeclared eight-start endpoint is exploratory and does not freeze or execute
+this draft confirmation protocol. Numerical gates below remain our proposals,
+not requirements from the specification/reference. Earlier strict-audit0/2 was
+corrected by accepting the reference’s exact benign startup notice; no rerun.
+
+## Latest bounded pilot — 2026-11-08
+
+See [DIAGNOSIS_PILOT_RESULTS.md](DIAGNOSIS_PILOT_RESULTS.md). Original/new FIT-rich
+training/replay/evidence preparation and two adapted diagnosis attempts are complete.
+Both replies declined edits; strict harness0/2 valid due to pre-turn disabled-Code-Mode
+errors. Exploratory recovery/control results remain separate: both case-bootstrap
+intervals include zero, no repair demonstrated. These completed bounded runs do not
+execute or freeze this confirmation protocol. No retry or further model job is queued.
+
+## Earlier runtime/implementation update — 2026-11-08
+
+Basic CUDA/EGL and native Square reset/prefix parity are now verified. A shared
+A-F native evaluator, B/C/D checkpoint generator, paired evidence bundle and
+confirmation-lock checks are implemented. Only engineering prefixes and synthetic
+targets were exercised; no corpus, research comparison, live aligned LLM pilot or
+confirmation was run. See ENGINEERING_STATUS.md and PIPELINE.md. Hardware blocker
+statements below describe the older host state. All proposed numerical gates stay
+our choices, unfrozen; this engineering update does not freeze the draft.
 
 ## Why this is needed
 

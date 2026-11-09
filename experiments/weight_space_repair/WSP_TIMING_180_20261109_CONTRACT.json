@@ -1,0 +1,33 @@
+{
+  "status": "authorized_frozen",
+  "user_scope": "2026-11-09 then do it again: qualify longer deadline before two fresh natural repair sessions",
+  "paid_cap_usd": 0,
+  "maximum_seconds": 600,
+  "episode_cap_seconds": 180,
+  "episodes": [
+    {
+      "profile": "X",
+      "case_id": "episode_000",
+      "reference_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz"
+    },
+    {
+      "profile": "Y",
+      "case_id": "episode_002",
+      "reference_trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz"
+    }
+  ],
+  "setup_root": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_wsp_setup_20261109_v5",
+  "setup_receipt_sha256": "66c4297ebb2761fdd8f80b1d2c7a2c64c1fca77b03ed5cee01e936bf7bbd9621",
+  "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+  "dataset_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+  "patch_limits": {
+    "max_changed_parameters": 65536,
+    "max_fraction": 0.01,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 500.0
+  },
+  "source_sha256": "e882d9ecb34eabc3076e796394ef6d814ed8b53b2e7fc04f17145cafb0df425c",
+  "llm_calls": 0,
+  "training_updates": 0,
+  "interpretation": "engineering timing check on exposed known baselines; no repair result"
+}

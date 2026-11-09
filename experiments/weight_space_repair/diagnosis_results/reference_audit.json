@@ -1,0 +1,61 @@
+{
+  "correction": "The same disabled-Code-Mode startup notice is explicitly accepted by the reference tool-free audit. Our additional reject-all-error-items gate was stricter than the reference and is not evidence of model-call failure.",
+  "checks": {
+    "X": {
+      "completed": true,
+      "tool_free": true,
+      "startup_notice_matches_reference": true,
+      "original_local_strict_valid": false
+    },
+    "Y": {
+      "completed": true,
+      "tool_free": true,
+      "startup_notice_matches_reference": true,
+      "original_local_strict_valid": false
+    }
+  },
+  "reference_audit": {
+    "event_types": {
+      "thread.started": 1,
+      "item.completed": 2,
+      "turn.started": 1,
+      "turn.completed": 1
+    },
+    "item_types": {
+      "error": 1,
+      "agent_message": 1
+    },
+    "tool_items": {},
+    "tool_free": true,
+    "usage": {
+      "input_tokens": 355201,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10134,
+      "reasoning_output_tokens": 9146
+    },
+    "thread_id": "id-5ce48e76",
+    "errors": [],
+    "turn_completed": true
+  },
+  "reference_files": {
+    "reference_README.md": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/README.md",
+      "sha256": "b1c51eeb9b9e2935ff227fdc7796c2a67bd3a55014cf99291224f9cc7b93d342"
+    },
+    "exp4_README.md": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp4_fix_car/README.md",
+      "sha256": "97cf395dd262069b09137807c492fc96dee396f45505fd5df2ab4b85a71102ce"
+    },
+    "exp4_run.json": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp4_fix_car/runs/oneshot_repair/reply/run.json",
+      "sha256": "0d8e476c05ed5c194a0dde7660976f06d9df51bfbe3706b6d7212748ca99207d"
+    },
+    "exp4_events.jsonl": {
+      "url": "https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/main/exp4_fix_car/runs/oneshot_repair/reply/events.jsonl",
+      "sha256": "bd8ac4c887e9411b74ea230490f17e5a14a042bcfc3483639ffe70ad37c5b032"
+    }
+  },
+  "new_model_calls": 0,
+  "original_receipts_unchanged": true
+}

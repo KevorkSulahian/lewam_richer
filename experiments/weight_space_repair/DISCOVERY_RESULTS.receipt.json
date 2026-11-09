@@ -1,0 +1,190 @@
+{
+  "all_trajectory_and_stage_hashes_verified": true,
+  "all_video_frame_counts_verified": true,
+  "browser_validation": {
+    "desktop_mobile_dark_verified": true,
+    "episodes": 16,
+    "filter_counts": {
+      "failures": 6,
+      "successes": 10
+    },
+    "playback_seconds": 0.799741,
+    "seek_verified": true,
+    "status": "passed",
+    "uncaught_exceptions": 0,
+    "url": "http://127.0.0.1:4195/",
+    "video_checks": [
+      {
+        "caption": "raised near peg unfinished \u00b7 400 executed actions",
+        "category": "raised_near_peg_unfinished",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 0,
+        "source": "videos/000.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 124 executed actions",
+        "category": "success",
+        "duration": 6.25,
+        "expected": 6.25,
+        "index": 1,
+        "source": "videos/001.mp4",
+        "width": 224
+      },
+      {
+        "caption": "hold lost returned low \u00b7 400 executed actions",
+        "category": "hold_lost_returned_low",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 2,
+        "source": "videos/002.mp4",
+        "width": 224
+      },
+      {
+        "caption": "hold lost returned low \u00b7 400 executed actions",
+        "category": "hold_lost_returned_low",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 3,
+        "source": "videos/003.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 113 executed actions",
+        "category": "success",
+        "duration": 5.7,
+        "expected": 5.7,
+        "index": 4,
+        "source": "videos/004.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 137 executed actions",
+        "category": "success",
+        "duration": 6.9,
+        "expected": 6.9,
+        "index": 5,
+        "source": "videos/005.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 149 executed actions",
+        "category": "success",
+        "duration": 7.5,
+        "expected": 7.5,
+        "index": 6,
+        "source": "videos/006.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 121 executed actions",
+        "category": "success",
+        "duration": 6.1,
+        "expected": 6.1,
+        "index": 7,
+        "source": "videos/007.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 122 executed actions",
+        "category": "success",
+        "duration": 6.15,
+        "expected": 6.15,
+        "index": 8,
+        "source": "videos/008.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 163 executed actions",
+        "category": "success",
+        "duration": 8.2,
+        "expected": 8.2,
+        "index": 9,
+        "source": "videos/009.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 151 executed actions",
+        "category": "success",
+        "duration": 7.6,
+        "expected": 7.6,
+        "index": 10,
+        "source": "videos/010.mp4",
+        "width": 224
+      },
+      {
+        "caption": "no sustained grasp or raise \u00b7 400 executed actions",
+        "category": "no_sustained_grasp_or_raise",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 11,
+        "source": "videos/011.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 358 executed actions",
+        "category": "success",
+        "duration": 17.95,
+        "expected": 17.95,
+        "index": 12,
+        "source": "videos/012.mp4",
+        "width": 224
+      },
+      {
+        "caption": "hold lost returned low \u00b7 400 executed actions",
+        "category": "hold_lost_returned_low",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 13,
+        "source": "videos/013.mp4",
+        "width": 224
+      },
+      {
+        "caption": "success \u00b7 253 executed actions",
+        "category": "success",
+        "duration": 12.7,
+        "expected": 12.7,
+        "index": 14,
+        "source": "videos/014.mp4",
+        "width": 224
+      },
+      {
+        "caption": "raised near peg unfinished \u00b7 400 executed actions",
+        "category": "raised_near_peg_unfinished",
+        "duration": 20.05,
+        "expected": 20.05,
+        "index": 15,
+        "source": "videos/015.mp4",
+        "width": 224
+      }
+    ]
+  },
+  "browser_validation_sha256": "d004f04ae126820d1c08a4739695bd01f9185460c03de32599660b4b6a944f82",
+  "completion": {
+    "contract_sha256": "f0aeaf5dee59d868a14706bec5c52d73fece33348c171fbfdb8a6b08019adcea",
+    "episodes": 16,
+    "initializations_sha256": "2c0605a8cb18d39b32076c02640c067fca6f0046668b3d2b4e88411836364f2a",
+    "llm_calls": 0,
+    "paid_usd": 0,
+    "partition": "discovery",
+    "policy_updates": 0,
+    "records_sha256": "2dae8aad82536a5dc95c4c4414471ed0085611f1717109ef1463177ce1e0e835",
+    "seconds": 477.65683173399975,
+    "simulator_actions": 4091,
+    "source_immutable": true,
+    "status": "complete",
+    "successes": 10
+  },
+  "completion_sha256": "b630cc761b1865fc99d5ac82a68a52824773727ae39d4d222c96c99945c06e3d",
+  "contract_sha256": "f0aeaf5dee59d868a14706bec5c52d73fece33348c171fbfdb8a6b08019adcea",
+  "run": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1",
+  "source_snapshot_files_verified": 27,
+  "status": "verified",
+  "tests": {
+    "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
+    "passed": 38
+  },
+  "visualization": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/visualization",
+  "visualization_completion_sha256": "4bdd0d7d6285cb4221980f2c312aed7204299ca3e9cc7d302866257c1910d99d"
+}
