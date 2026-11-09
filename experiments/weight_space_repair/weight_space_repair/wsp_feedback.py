@@ -134,4 +134,3 @@ class FeedbackBackend(NativeBackend):
                 compact[case_id][label]=entry
         atomic_json(directory/'feedback.json',compact)
         return compact
-

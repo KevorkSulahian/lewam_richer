@@ -72,7 +72,8 @@ def run(contract_path,output):
         control=planned.get('control_label')
         if control:
             row=receipts[control]
-            if key[control]['variant']!='unchanged' and not row['behavioral_fault_qualified']:
+            if (key[control]['variant']!='unchanged' and not row['behavioral_fault_qualified']
+                    and not planned.get('audit_nondegrading_change',False)):
                 result=dict(session=name,status='skipped_unqualified_change',control=control)
                 atomic_json(root/'skipped.json',result);results.append(result);continue
             if key[control]['identity']!=profile['identity']:
@@ -98,6 +99,7 @@ def run(contract_path,output):
                 raise TimeoutError('live pilot admission deadline exhausted; no retry')
             return value
         print(json.dumps(dict(session=name,status='starting',model='gpt-6-astra',effort='max')),flush=True)
+        turn_count=[0]
         try:
             with PersistentKernel(Path(profile['checkpoint']),root/'kernel',python=Path(c['python']),
                     expected_sha256=profile['checkpoint_sha256'],editable=profile['editable'],limits=patch_limits,
@@ -116,10 +118,14 @@ def run(contract_path,output):
                             executed=False,note='Use torch, numpy and math; no arbitrary file access, model execution or gradients.')
                         atomic_json(root/'kernel_refusals'/f'{kernel.calls:04d}.json',refusal)
                         return refusal
-                    return base_run(code)
+                    result=base_run(code)
+                    print(json.dumps(dict(session=name,event='kernel_result',ok=result.get('ok'))),flush=True)
+                    return result
                 kernel.run=kernel_run
                 class Adapter:
                     def __call__(self,request):
+                        print(json.dumps(dict(session=name,event='forward',kind=request['kind'],
+                                              models=request['model'],cases=request['case_ids'])),flush=True)
                         units=len(request['case_ids'])*(2 if request['model']=='both' else 1)
                         backend=FeedbackBackend(checkpoint=profile['checkpoint'],checkpoint_sha256=profile['checkpoint_sha256'],
                             config=setup_c['config'],config_sha256=setup_c['config_sha256'],catalog=catalog,
@@ -145,7 +151,13 @@ def run(contract_path,output):
                 complete=transport.complete
                 def guarded_complete(message,thread_id=None):
                     transport.timeout=min(900,remaining())
-                    return complete(message,thread_id)
+                    turn_count[0]+=1
+                    atomic_json(output/'status.json',dict(session=name,stage='llm_turn',turn=turn_count[0],
+                        seconds=time.monotonic()-start))
+                    result=complete(message,thread_id)
+                    print(json.dumps(dict(session=name,event='llm_returned',turn=turn_count[0],
+                                          returncode=result['returncode'])),flush=True)
+                    return result
                 transport.complete=guarded_complete
                 final=run_session(driver_contract,root/'session',prompt=prompt,kernel=kernel,service=service,transport=transport)
                 (root/'final.txt').write_text(final)

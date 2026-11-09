@@ -1,5 +1,15 @@
 # Project collaboration preferences
 
+- WSP live pilot now frozen under the current do-it task (2026-11-09):
+  WSP_LIVE_PILOT_20261109_CONTRACT.json. Native and full-feedback gates passed.
+  Up to6 blinded audits +2 natural repair sessions,112 CLI launches/4h admission
+  cap,ChatGPT subscription/local GPU,$0paid API/Modal,no training,no retries.
+  Fixed per-session tensor/episode/turn limits and neutral active prompts.
+  Head-suppressed copies are NONDEGRADING controls,not qualified faults; only
+  bias copies qualify for fault-recovery claims. New8-start pilot endpoint seeds
+  locked before editing; evaluate only valid nonzero natural submissions.
+  No full A-F confirmation or general repair claim from this bounded pilot.
+
 - WSP native qualification COMPLETE (2026-11-09): read
   experiments/weight_space_repair/WSP_QUALIFICATION_RESULTS.md. Both full kernels,
  192 exact attention chunks,noop parity,prefixes and direction grid passed.224
