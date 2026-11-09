@@ -92,11 +92,15 @@ def execute(output):
     atomic_json(output/'execution_intent.json', dict(status='dispatched', jobs=plan['jobs']))
     results = []
     for job in plan['jobs']:
+        contract=json.loads(Path(job['contract']).read_text())
+        maximum=contract['maximum_seconds']
+        if type(maximum) is not int or maximum<=0:
+            raise ValueError('positive evaluation process deadline required')
         log = output/f"{job['profile']}_evaluation.log"
         with log.open('x') as stream:
             result = subprocess.run([sys.executable, '-u', '-m', 'weight_space_repair.comparison',
                 '--execute-local', '--contract', job['contract'], '--output', job['output']],
-                stdout=stream, stderr=subprocess.STDOUT, timeout=1900)
+                stdout=stream, stderr=subprocess.STDOUT, timeout=maximum+100)
         results.append(dict(**job, returncode=result.returncode))
         atomic_json(output/'execution_results.json', results)
         if result.returncode:

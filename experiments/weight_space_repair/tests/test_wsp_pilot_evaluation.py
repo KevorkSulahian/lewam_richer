@@ -5,6 +5,19 @@ import pytest
 from weight_space_repair.wsp_pilot_evaluation import prepare, execute
 
 
+def test_outer_evaluator_deadline_follows_frozen_native_budget(tmp_path,monkeypatch):
+    from types import SimpleNamespace
+    from weight_space_repair import wsp_pilot_evaluation
+    contract=tmp_path/'contract.json';contract.write_text(json.dumps(dict(maximum_seconds=3600)))
+    (tmp_path/'plan.json').write_text(json.dumps(dict(jobs=[dict(profile='X',contract=str(contract),output=str(tmp_path/'native'))],skipped=[])))
+    seen=[]
+    def fake_run(*args,**kwargs):
+        seen.append(kwargs['timeout']);return SimpleNamespace(returncode=0)
+    monkeypatch.setattr(wsp_pilot_evaluation.subprocess,'run',fake_run)
+    execute(tmp_path)
+    assert seen==[3700]
+
+
 def test_live_outcomes_cannot_be_opened(tmp_path):
     pilot = tmp_path/'live'; pilot.mkdir()
     output = tmp_path/'evaluation'
