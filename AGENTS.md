@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Fresh user do it (2026-11-09) authorizes WSP native qualification first.
+  WSP_QUALIFICATION_20261109_CONTRACT.json freezes one local hour/$0paid/no LLM:
+  both models,192 matched attention snapshots,noop/kernel/prefix parity,20
+  direction-grid predictions and32 faulted episodes on first8 exposed starts.
+  No training,old full-source rerun,confirmation or scored retries. Preserve all
+  failures; qualify injected faults before blind LLM audits. Earlier preparation
+  no-run notes remain historical; this is a new concrete scope.
+
 - Four WSP setups PREPARED ONLY (2026-11-09 user: plan all, make setups
   available before any runs). Read experiments/weight_space_repair/WSP_RUN_PLAN.md,
   WSP_PROMPT_ALIGNMENT.md and WSP_SETUP_STATUS.json. Full tensor sandbox/store,
