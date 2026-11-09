@@ -1,0 +1,27 @@
+{
+  "status": "prepared_disabled",
+  "scope_sha256": "5711bc9cbd478e7e93efe6d64f0e0790bbdf0a3f6a241cdd3169775dc0f2b00d",
+  "template_sha256": "81602ea295eb05872f9084b8f1dba434e7ff27bb007798e16cc4e9943b8166a5",
+  "public_files": {
+    "audit_000.txt": "2eedbfb6f40895f680f8e0dbf2604138e90ed3b4ff4f82ee07a57cd0d2abfd1e",
+    "audit_001.txt": "029e2e2f13d6ceaa948d5ff291805171d9d9d70f9a9b8f76d45657adae79b60f",
+    "audit_002.txt": "7343041e76bf46de0a9819dc90d7223931ed6b5da48b065ebaa6dd1a23b12d35",
+    "audit_003.txt": "11dc26a26c7f7c859842899854d3efc984ff0df56ed875f43ecdb29f90bb5687",
+    "catalog.json": "9b14a7999184ea5a601d065875b4f436d4cc5eebe71902c0ebd84c80a4c150bb"
+  },
+  "private_key_sha256": "7ef95466fc2ca066475cec0325d25890d60ba42e7e3f2b2b39147f10647f3a24",
+  "identical_except_label": true,
+  "private_token_scan_passed": true,
+  "clean_temporal_packs_exported": false,
+  "source_hashes": {
+    "calibration_service.py": "801b7aab15ad2d98f95e127c3033861315cfbe9716e369369b5695f34dd79be1",
+    "calibration_preparation.py": "b4a97507d740f1dea7201d18447ad3c34b9d3d295f6f516f4f627cf04fb70ece",
+    "calibration_packs.py": "cf24968e87a0fd9732676b95b87c955d35d3b2e54bc296f5089d713d05da7f6d",
+    "calibration_prompt_bundle.py": "0ff617577f2505e5348dc1a348b96d1322d8e073fe8ee19702d99e7ecbd2ded6"
+  },
+  "native_oracle_qualified": false,
+  "llm_calls": 0,
+  "simulator_actions": 0,
+  "output": "/home/hero/lewam_richer/artifacts/research_v2/calibration_prompts_20261110_v1",
+  "audit_limit": "explicit field/content checks; not proof against all statistical identity inference"
+}

@@ -26,3 +26,17 @@ The new `calibration_service.CalibrationService` now wraps durable `ForwardServi
 The scope remains disabled pending explicit execution authorization, frozen prompts/source/output identities, public/private export audit and native oracle qualification. Numerical caps are local design choices. Passing the oracle does not automatically launch a natural repair campaign.
 
 Validation after integration: **97 scoped tests passed**. No new inference, simulator steps, training or editor calls. Saved-trace preparation initially rejected a wrong `chunks` field name before writing output; corrected to the actual `chunk` schema and verified with a saved-trace fixture and the eight real hash-checked traces.
+
+## Blinded prompts and native oracle qualification complete
+
+Four prompts were prepared under `artifacts/research_v2/calibration_prompts_20261110_v1/`. They contain identical instructions, architecture, tensor inventory and practice catalog except for neutral audit labels. The identity key remains in a separate evaluator-private directory. Public text passed explicit source-hash/private-path/session-identity checks. This is a bounded export audit, not proof against all statistical identification. Clean-source temporal packs were deliberately withheld: otherwise they would provide undeclared clean reference outputs during the blind fault audit. No image/video attachments were supplied.
+
+The prompt makes `load_original` refer to the audited pre-edit copy, permits abstention, uses the frozen 12-turn/16-snapshot/8-episode limits, and correctly states that this calibration has no sealed confirmation endpoint. Prompt and source digests are in `prompt_bundle_receipt.json`. Existing historical prompts remain unchanged.
+
+The user's next-step instruction was applied to the four local oracle episodes already specified in the bounded scope. A separate frozen evaluator-only contract, hash-pinned before launch, capped execution at 1,200 seconds and 180 seconds per episode with zero LLM calls/paid spend. It injected the known bias into independent source copies and restored the original scalar exactly before native evaluation. No damaged-policy requalification or editor search was run.
+
+**Measured result:** all four full trajectories matched their saved references in shape, dtype and bytes across all nine checked arrays. Original cases000/002 each ran400 actions; rich case000 succeeded in139 actions and rich case002 ran400. Total1,339 actions in174.66 seconds. Source checkpoints and pinned code hashes passed independent readback. The existing robosuite1.5.0/1.5.1 warning remains; parity establishes this local pipeline's consistency.
+
+Tracked evidence: `oracle_contract_receipt.json`, `oracle_completion.json`, `qualification_readback.json`. Large restored copies and native traces remain under `artifacts/research_v2/calibration_oracle_20261110_v1/`. All99 scoped tests passed. No owned oracle process remains running; no LLM audit is queued.
+
+This qualifies the known inverse and native execution. It does not establish editor localization, editor recovery, generalization or a natural repair. Next is binding the neutral public bundle and private copies to the guarded service in a separately recorded editor execution intent, preserving the four-audit budget and requiring this completion digest. The prepared draft remains disabled; no automatic natural-repair promotion follows.

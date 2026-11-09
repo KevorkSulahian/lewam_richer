@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Calibration oracle COMPLETE (2026-11-10): see calibration_preparation_20261110/
+  README.md under experiments/weight_space_repair. Four restored native traces
+  byte-match all9 arrays;1,339 actions/174.66s,$0paid,0LLM,0training.99 scoped
+  tests pass; sources unchanged. Neutral public prompts prepared and leak-audited;
+  clean temporal packs stay evaluator-private. This is known-inverse qualification,
+  not editor recovery. Oracle scope consumed; no automatic repeat or queued audit.
+
 - Calibration service/evidence (2026-11-10): new guarded CalibrationService,
   eight saved-trace packs/270 temporal observations, and CALIBRATION_BOUNDED_SCOPE.json
   are prepared.97 scoped tests pass. Scope is disabled:4 audits,48 CLI launches,

@@ -1,0 +1,90 @@
+{
+  "episodes": [
+    {
+      "all_arrays_exact": true,
+      "arrays_exact": {
+        "actions": true,
+        "chunk": true,
+        "final_state": true,
+        "noise": true,
+        "pad": true,
+        "replan_step": true,
+        "rgb": true,
+        "states": true,
+        "z": true
+      },
+      "case": "episode_000",
+      "equality": "shape, dtype and C-order bytes",
+      "partial_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+      "profile": "X",
+      "reference_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+      "steps": 400
+    },
+    {
+      "all_arrays_exact": true,
+      "arrays_exact": {
+        "actions": true,
+        "chunk": true,
+        "final_state": true,
+        "noise": true,
+        "pad": true,
+        "replan_step": true,
+        "rgb": true,
+        "states": true,
+        "z": true
+      },
+      "case": "episode_002",
+      "equality": "shape, dtype and C-order bytes",
+      "partial_sha256": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c",
+      "profile": "X",
+      "reference_sha256": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c",
+      "steps": 400
+    },
+    {
+      "all_arrays_exact": true,
+      "arrays_exact": {
+        "actions": true,
+        "chunk": true,
+        "final_state": true,
+        "noise": true,
+        "pad": true,
+        "replan_step": true,
+        "rgb": true,
+        "states": true,
+        "z": true
+      },
+      "case": "episode_000",
+      "equality": "shape, dtype and C-order bytes",
+      "partial_sha256": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776",
+      "profile": "Y",
+      "reference_sha256": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776",
+      "steps": 139
+    },
+    {
+      "all_arrays_exact": true,
+      "arrays_exact": {
+        "actions": true,
+        "chunk": true,
+        "final_state": true,
+        "noise": true,
+        "pad": true,
+        "replan_step": true,
+        "rgb": true,
+        "states": true,
+        "z": true
+      },
+      "case": "episode_002",
+      "equality": "shape, dtype and C-order bytes",
+      "partial_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9",
+      "profile": "Y",
+      "reference_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9",
+      "steps": 400
+    }
+  ],
+  "interpretation": "known inverse qualification only; not editor recovery",
+  "llm_calls": 0,
+  "paid_usd": 0,
+  "seconds": 174.6644663809966,
+  "status": "complete",
+  "training_updates": 0
+}

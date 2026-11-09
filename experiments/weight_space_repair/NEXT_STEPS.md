@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Latest: blinded prompts prepared; four native inverse checks passed byte-exact
+(1,339 actions,174.66s);99 scoped tests pass. See
+[calibration status](calibration_preparation_20261110/README.md).
+Editor recovery remains untested; oracle scope is complete.
+
 Latest preparation: [Calibration primitives and status](calibration_preparation_20261110/README.md).
 93 scoped tests pass; draft execution remains disabled.
 
