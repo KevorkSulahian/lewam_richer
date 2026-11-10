@@ -1,5 +1,16 @@
 # Project collaboration preferences
 
+- Independent calibration LIVE (2026-11-10 user write interpretation and start
+  independent starts): local GPU only,$0paid,0LLM/0subscription,32 episodes across
+  8 fresh starts and4 fixed arms: damaged rich,submitted editor,clean/exact inverse,
+  same signed scalar delta on seeded non-x coordinate5. Frozen contract/selection
+  lock in artifacts/research_v2/calibration_independent_20261110_v1_preparation;
+  output calibration_independent_20261110_v1;7200s total,180s/episode. No tuning,
+  retry,training,replacement starts or opening old sealed8 paper-pilot seeds.
+  See calibration_api_results_20261110_v2/MECHANISTIC_INTERPRETATION.md and
+  independent_start_receipt.json under experiments/weight_space_repair. This is
+  small development-stage independent calibration, not full six-arm confirmation.
+
 - API calibration TERMINAL (2026-11-10): direct Responses Astra/max; read
   experiments/weight_space_repair/calibration_api_results_20261110_v2/RESULTS.md.
   Rich unchanged abstains (0 edits,2/4→2/4); injected rich one-coordinate median

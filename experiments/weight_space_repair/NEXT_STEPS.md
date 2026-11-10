@@ -1,5 +1,11 @@
 # Paper 2 next steps
 
+Current: independent local calibration started (8 fresh starts,4 fixed arms,32
+policy episodes,$0paid,0LLM). See
+[interpretation](calibration_api_results_20261110_v2/MECHANISTIC_INTERPRETATION.md)
+and [frozen receipt](calibration_api_results_20261110_v2/independent_start_receipt.json).
+Inspect completion/failure receipts before any continuation; no tuning or retry.
+
 Current terminal: [direct API calibration results](calibration_api_results_20261110_v2/RESULTS.md).
 Rich control unchanged; injected-bias edit improves exposed practice1/4→3/4.
 Both rich audits submitted; original comparison incomplete. No run active.
