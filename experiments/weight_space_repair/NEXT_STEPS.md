@@ -1,5 +1,11 @@
 # Paper 2 next steps
 
+Current terminal: [direct API calibration results](calibration_api_results_20261110_v2/RESULTS.md).
+Rich control unchanged; injected-bias edit improves exposed practice1/4→3/4.
+Both rich audits submitted; original comparison incomplete. No run active.
+Next is separately frozen independent confirmation and matched comparison;
+current paid scope consumed. Historical status entries follow.
+
 Current: API phase handling corrected (128 tests), two never-started rich audits
 are running under the remaining $71.9421 ceiling. See
 [initial API stop](calibration_api_results_20261110_v1/RESULTS.md) and

@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- API calibration TERMINAL (2026-11-10): direct Responses Astra/max; read
+  experiments/weight_space_repair/calibration_api_results_20261110_v2/RESULTS.md.
+  Rich unchanged abstains (0 edits,2/4→2/4); injected rich one-coordinate median
+  bias edit improves1/4→3/4 on exposed starts, not exact inverse or confirmed
+  natural repair. Both submitted;18 completed continuation calls,16 native episodes/
+  4211 actions. Original audits remain incomplete. Aggregate20 calls:19 completed,
+  1 operator-interrupted; conservative $44.1618 includes $27.45 ambiguity reserve,
+  not invoice. Scope consumed; no active audit or automatic retry.128 tests pass.
+
 - API continuation LIVE (2026-11-10): only never-started audit_002/audit_003
   under calibration_api_contract_20261110_v2.json, output calibration_api_20261110_v2
   in artifacts/research_v2. Phase-aware adapter selects final_answer, retains full

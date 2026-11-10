@@ -1,0 +1,113 @@
+{
+  "sessions": [
+    {
+      "session": "audit_002",
+      "profile": "Y",
+      "condition": "unchanged",
+      "status": "submitted",
+      "error": null,
+      "launches": 8,
+      "audited_turns": 8,
+      "snapshot_units": 4,
+      "episode_units": 8,
+      "delivered_native_episodes": 8,
+      "delivered_simulator_actions": 2108,
+      "final_pairs": [
+        {
+          "case": "episode_000",
+          "source_success": true,
+          "edited_success": true,
+          "repaired": false,
+          "regressed": false
+        },
+        {
+          "case": "episode_001",
+          "source_success": true,
+          "edited_success": true,
+          "repaired": false,
+          "regressed": false
+        },
+        {
+          "case": "episode_002",
+          "source_success": false,
+          "edited_success": false,
+          "repaired": false,
+          "regressed": false
+        },
+        {
+          "case": "episode_003",
+          "source_success": false,
+          "edited_success": false,
+          "repaired": false,
+          "regressed": false
+        }
+      ],
+      "final_patch_stats": {
+        "changed_parameters": 0,
+        "fraction": 0.0,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.0,
+        "max_abs_delta": 0.0
+      }
+    },
+    {
+      "session": "audit_003",
+      "profile": "Y",
+      "condition": "bias_shift",
+      "status": "submitted",
+      "error": null,
+      "launches": 10,
+      "audited_turns": 10,
+      "snapshot_units": 12,
+      "episode_units": 8,
+      "delivered_native_episodes": 8,
+      "delivered_simulator_actions": 2103,
+      "final_pairs": [
+        {
+          "case": "episode_002",
+          "source_success": false,
+          "edited_success": false,
+          "repaired": false,
+          "regressed": false
+        },
+        {
+          "case": "episode_003",
+          "source_success": false,
+          "edited_success": true,
+          "repaired": true,
+          "regressed": false
+        },
+        {
+          "case": "episode_000",
+          "source_success": true,
+          "edited_success": true,
+          "repaired": false,
+          "regressed": false
+        },
+        {
+          "case": "episode_001",
+          "source_success": false,
+          "edited_success": true,
+          "repaired": true,
+          "regressed": false
+        }
+      ],
+      "final_patch_stats": {
+        "changed_parameters": 1,
+        "fraction": 6.292876910131991e-08,
+        "fraction_denominator": "all floating checkpoint state entries, including buffers",
+        "l2_delta": 0.33583479654043913,
+        "max_abs_delta": 0.33583479654043913
+      }
+    }
+  ],
+  "launches": 18,
+  "audited_turns": 18,
+  "snapshot_units": 16,
+  "episode_units": 16,
+  "delivered_native_episodes": 16,
+  "interpretation": "exposed calibration; delivery counts exclude any partial/failed batch artifacts; no natural-repair or generalization claim",
+  "source_hashes_verified": true,
+  "input_hashes_verified": true,
+  "llm_calls_for_reporting": 0
+}
