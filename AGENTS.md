@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Independent calibration TERMINAL (2026-11-10):32 local episodes/8 fresh starts
+  complete,0API/0subscription/$0paid,761.57s. Damaged7/8,LLM6/8,clean5/8,
+  matched-coordinate control4/8. Primary LLM-vs-damaged:1 repair,2 regressions,
+  −12.5pp,bootstrap95%[−50,+25]pp. Practice improvement did not replicate;
+  injected perturbation not consistently harmful. Read experiments/weight_space_repair/
+  calibration_independent_results_20261110_v1/RESULTS.md. All hashes verified.
+  No tuning/retry/new run; panel now exposed; old sealed8 remain unopened.
+
 - Independent calibration LIVE (2026-11-10 user write interpretation and start
   independent starts): local GPU only,$0paid,0LLM/0subscription,32 episodes across
   8 fresh starts and4 fixed arms: damaged rich,submitted editor,clean/exact inverse,

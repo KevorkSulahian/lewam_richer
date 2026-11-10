@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Current: [independent calibration complete](calibration_independent_results_20261110_v1/RESULTS.md).
+Practice gain did not replicate: damaged7/8,LLM6/8,clean5/8,control4/8.
+No run active. Review perturbation qualification before any new preregistered study.
+
 Current: independent local calibration started (8 fresh starts,4 fixed arms,32
 policy episodes,$0paid,0LLM). See
 [interpretation](calibration_api_results_20261110_v2/MECHANISTIC_INTERPRETATION.md)
