@@ -22,7 +22,7 @@ def main():
         # Only admitted experiment directories; do not confuse setup/source snapshots with runs.
         intent=p/'intent.json'
         if not intent.exists():continue
-        terminal=next((p/n for n in ['completion.json','infrastructure_stop.json','budget_stop.json','failure.json'] if (p/n).exists()),None)
+        terminal=next((p/n for n in ['completion.json','infrastructure_stop.json','budget_stop.json','failure.json','report_receipt.json'] if (p/n).exists()),None)
         attempts.append(dict(run=p.name,intent_sha256=sha(intent),path=str(p),status='terminal_receipt' if terminal else 'requires_manual_reconciliation',terminal_file=terminal.name if terminal else None,terminal_sha256=sha(terminal) if terminal else None,interpretation='terminal receipt is not automatically scientific success'))
     write('attempt_inventory.json',dict(scope='Top-level admitted calibration_* and weight_space_repair_* directories with intent.json; nested sessions remain in linked receipts. Not an exhaustive project-wide compute ledger.',attempts=attempts))
     cases={};sources=[]
