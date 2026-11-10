@@ -1,6 +1,6 @@
 # Fixed local fault qualification — launched10 November2026
 
-Status: LIVE. User authorized execution after the disabled preparation milestone.
+Status: COMPLETE. See [results](RESULTS.md). User authorized execution after the disabled preparation milestone.
 Inspect the completion/failure receipts before continuing; never repeat this run.
 See receipt.json for the frozen off-Git plan and output paths.
 

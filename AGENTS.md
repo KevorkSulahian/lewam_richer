@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Fault qualification TERMINAL (2026-11-10):96 local episodes completed,2936.58s,
+  0API/0subscription/$0paid; all hashes verified. Original clean14/16,+.25 9/16,
+  +1 0/16;rich clean9/16,+.25 8/16,+1 0/16. Only original+1 passes frozen rule
+  (Holm p=.03125);rich+1 does not (p=.09375),despite observed total failure.
+  Read experiments/weight_space_repair/fault_qualification_20261110/RESULTS.md.
+  No thresholds relaxed,no queued editor run;scope consumed. New panel exposed.
+
 - Fault qualification LIVE (2026-11-10 user do it after preparation):96 local
   episodes,original+new-rich,8 fresh starts×2 flow draws×3 conditions per source
   (clean,x-bias+.25,x-bias+1). Frozen plan in artifacts/research_v2/

@@ -1,5 +1,12 @@
 # Paper2: complete status and remaining research roadmap
 
+Latest: [qualification complete](fault_qualification_20261110/RESULTS.md).
+96 episodes; only original+1 bias passes the fixed screen. Both+1 conditions
+scored0/16 but rich misses corrected significance. No automatic editor run.
+Next choose bounded original blind calibration or a newly preregistered matched
+qualification replication; existing panels are exposed.
+
+
 Updated10 November2026 after the independent calibration and offline trajectory
 audit. This is the current decision map for the9 November
 [completion plan](RESEARCH_COMPLETION_PLAN.md), the [draft protocol](PROTOCOL_DRAFT.md),

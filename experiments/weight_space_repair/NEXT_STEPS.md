@@ -1,5 +1,12 @@
 # Paper 2 next steps
 
+Latest: [qualification complete](fault_qualification_20261110/RESULTS.md).
+96 episodes; only original+1 bias passes the fixed screen. Both+1 conditions
+scored0/16 but rich misses corrected significance. No automatic editor run.
+Next choose bounded original blind calibration or a newly preregistered matched
+qualification replication; existing panels are exposed.
+
+
 Current: [fixed fault-qualification grid launched](fault_qualification_20261110/README.md).
 96 local episodes,2 sources,8 new starts,2 flow draws,clean/+0.25/+1 x-bias.
 Zero API/subscription/paid compute. Frozen source-specific harmfulness rule;
