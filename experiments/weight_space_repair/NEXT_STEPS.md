@@ -1,5 +1,13 @@
 # Paper 2 next steps
 
+Latest: [qualified blind test terminal](qualified_blind_test_20261110/results/RESULTS.md).
+Fault coordinate localized; candidate1repair/1regression,then reverted. Final
+current-patch native gate failed; independent evaluation skipped. Healthy valid
+unchanged.19directAPIcalls,$16.16 conservative accounting;scope closed.
+Next consider reserved final-validation capacity in a new condition, causal rescue,
+or bounded negative reporting; none is automatically authorized.
+
+
 Current: [qualified original blind test LIVE](qualified_blind_test_20261110/README.md),
 new $50 approval,24 API calls max,40 native episodes max including independent
 follow-up. DirectAPI Astra/max,0subscription; no automatic retries.128 tests pass.

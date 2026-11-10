@@ -1,6 +1,9 @@
 # Qualified original-source blind repair test
 
-Status: LIVE after user “go for it” approved a new $50 ceiling.
+Status: TERMINAL. See [results](results/RESULTS.md). The new $50 scope is closed.
+Fault candidate net0/3 improvement and reverted; current-patch native-validation
+gate rejected final; independent panel skipped. Healthy control validly unchanged.
+Historical launch authorization: user “go for it” approved a new $50 ceiling.
 See authorization.json for the frozen approved plan.128 scoped tests passed before
 launch; source/input/prompt pins verified. Native independent stage is skipped
 if the fault audit lacks a valid nonzero final. Inspect receipts before continuing.

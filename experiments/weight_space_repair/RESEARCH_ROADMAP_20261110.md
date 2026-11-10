@@ -1,5 +1,13 @@
 # Paper2: complete status and remaining research roadmap
 
+Latest: [qualified blind test terminal](qualified_blind_test_20261110/results/RESULTS.md).
+Fault coordinate localized; candidate1repair/1regression,then reverted. Final
+current-patch native gate failed; independent evaluation skipped. Healthy valid
+unchanged.19directAPIcalls,$16.16 conservative accounting;scope closed.
+Next consider reserved final-validation capacity in a new condition, causal rescue,
+or bounded negative reporting; none is automatically authorized.
+
+
 Latest: [qualification complete](fault_qualification_20261110/RESULTS.md).
 96 episodes; only original+1 bias passes the fixed screen. Both+1 conditions
 scored0/16 but rich misses corrected significance. No automatic editor run.

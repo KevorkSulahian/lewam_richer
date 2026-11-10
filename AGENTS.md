@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Qualified original blind test TERMINAL (2026-11-10):read experiments/weight_space_repair/
+  qualified_blind_test_20261110/results/RESULTS.md. Fault found injected coordinate,
+  zeroed bias:1 repair/1 regression/1 persistent failure;reverted;final rejected
+  because native validation missing for reverted current patch after8-unit budget.
+  Healthy valid unchanged.19APIcalls,16native episodes/5122actions,$16.16 conservative
+  accounting(not invoice),0subscription;independent panel skipped,0fresh episodes.
+  Scope closed,no retry/automatic newcalls. Preserve gate failure and negative result.
+
 - Qualified original blind test LIVE (2026-11-10 user go for it):new $50 ceiling
   approved,24 directAPI Astra/max calls max,16 practice+24 independent native
   episodes max;0subscription. Root artifacts/research_v2/
