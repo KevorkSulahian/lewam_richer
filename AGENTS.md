@@ -1,5 +1,11 @@
 # Project collaboration preferences
 
+- Qualified original blind test PREPARED (2026-11-10 user do it): see experiments/
+  weight_space_repair/qualified_blind_test_20261110/README.md and receipt.json.
+  Two fresh healthy/+1 original-source audits,Astra/max directAPI,24 calls max,
+  16 practice+24 independent native episodes max. New proposed $50 cap awaits
+  explicit spend authorization; old paid scope closed. Draft disabled;0calls.
+
 - Fault qualification TERMINAL (2026-11-10):96 local episodes completed,2936.58s,
   0API/0subscription/$0paid; all hashes verified. Original clean14/16,+.25 9/16,
   +1 0/16;rich clean9/16,+.25 8/16,+1 0/16. Only original+1 passes frozen rule

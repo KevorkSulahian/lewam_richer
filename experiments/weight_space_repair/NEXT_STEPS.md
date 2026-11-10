@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Latest: [qualified original blind test prepared](qualified_blind_test_20261110/README.md).
+Two neutral healthy/+1-fault audits, direct API Astra/max; new proposed $50 cap
+awaits explicit approval. Up to24 calls and40 native episodes including fixed
+independent follow-up. Draft disabled; no calls or simulator execution.
+
 Latest: [qualification complete](fault_qualification_20261110/RESULTS.md).
 96 episodes; only original+1 bias passes the fixed screen. Both+1 conditions
 scored0/16 but rich misses corrected significance. No automatic editor run.
