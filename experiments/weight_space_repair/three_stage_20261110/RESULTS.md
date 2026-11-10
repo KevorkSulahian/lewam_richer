@@ -1,9 +1,11 @@
-# Three-stage follow-up: causal screen complete, no repair found
+# Three-stage follow-up: localization measured, natural repair unestablished
+
+**2026-11-11 update:** [Diagnosis audits are terminal](DIAGNOSIS_RESULTS.md): two unchanged sources report no localized anomaly; the original injected coordinate is correctly localized; the rich-injected audit remains incomplete.27API calls,24native episodes,$22.30815 conservative accounting,0retained edits. No new run queued.
 
 The new local causal screen completed all16 episodes in464.91seconds
 (4,153 simulator actions). Neither positive nor negative gripper-head offsets,
 nor the fixed other-coordinate control, repaired either selected failed trajectory.
-All selected successful trajectories remained successful. Paid spend and API calls:0.
+All selected successful trajectories remained successful. Paid spend and API calls for that local screen:0. The separate diagnosis scope is accounted above.
 
 ![All event-local outcomes](outcomes.png)
 
@@ -11,7 +13,7 @@ All selected successful trajectories remained successful. Paid spend and API cal
 
 | Question | Work completed | Remaining dependency |
 |---|---|---|
-| Is a localized anomaly identifiable? | Four neutral original/rich × unchanged/+1 copies, common prompts, diagnosis-only driver, structured answer validation and localization/abstention scoring prepared; mocked session passes | Fresh direct-API scope awaits explicit $100 ceiling authorization;0 new editor calls |
+| Is a localized anomaly identifiable? | Four audits attempted: three valid diagnoses, one stopped; original injected coordinate localized, both unchanged sources report no localized anomaly | No valid rich-injected final; no retry or reliable accuracy claim |
 | Is the proposed mechanism useful? |16 native event-local episodes;4 exact full no-op replays and12 exact-prefix nonzero interventions; all outcomes retained | No rescue in this narrow screen; broader natural mechanism remains unresolved |
 | Can a useful intervention become a reliable weight edit? | Restricted affine-row compiler, preservation penalty, actual saved-dtype support/norm caps, checkpoint reload, FIT/provenance admission; synthetic tests pass | No qualifying corrective target from this screen; no real fitting, deployed candidate or independent repair evaluation |
 
@@ -82,10 +84,11 @@ false alarm relative to the injected-change task, not proof that the source has
 no natural defects. Four single sessions cannot establish reliable accuracy or
 compare supervision methods. Use the same cases/tools/budgets across all copies.
 
-Proposed API ceiling:$100 total; direct GPT-6 Astra/max only; at most48calls,
+The approved API ceiling was$100 total; direct GPT-6 Astra/max only; at most48calls,
 32practice episode-policy units,64snapshot-policy units,9,600seconds. No retries
-or subscription fallback. The durable budget can stop before those maxima.
-The pending authorization question must receive an explicit scope/cap answer.
+or subscription fallback. This scope was explicitly approved and is now closed.
+Actual combined usage:27calls,24episode-policy units,30snapshot-policy units;
+$22.30815 conservative accounting, not an invoice. No ambiguous reservations.
 
 The compiler solves a regularized affine-row target fit with preservation rows.
 It is analytically fitted, not strict no-fitting WSP. It checks the actual FP32
@@ -97,8 +100,9 @@ cannot silently become its fitting data. This screen supplies no such target.
 
 ## Next work and stop decision
 
-1. Finish the four diagnosis-only sessions if their separate API scope is approved;
-   score localization, abstention and alarms without labeling them repairs.
+1. Diagnosis-only execution is closed: retain all four attempted audits, including
+   the incomplete one. Before another experiment, integrate the tested compact
+   outcome formatter under a new frozen condition; do not repeat completed audits.
 2. Use the event evidence to revise the natural-failure hypothesis. A next local
    mechanism should test alignment/transport/contact timing, rather than assume
    the later opening caused the earlier loss. Specify it before any new outcomes.

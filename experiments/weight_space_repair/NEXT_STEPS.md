@@ -1,3 +1,10 @@
+> Latest update — 2026-11-11: [Diagnosis results](three_stage_20261110/DIAGNOSIS_RESULTS.md).
+> Scope closed:3valid diagnoses/1incomplete; original injected coordinate localized,
+> both unchanged sources report no localized anomaly.27APIcalls,$22.30815 conservative,
+> 24native episodes/5872actions;0retained edits. Raw practice edit:1/4→2/4,
+> 2repairs/1regression; feedback omitted the last case. Offline compact formatter
+> preserves all outcomes; future driver integration pending. No retries/new run queued.
+
 > Latest update — 2026-11-10: [Three-stage follow-up](three_stage_20261110/RESULTS.md).
 > Local causal screen complete:16episodes,0repairs/0regressions; exact replay verified.
 > Diagnosis-only API audits prepared, awaiting fresh$100scope/cap authorization.

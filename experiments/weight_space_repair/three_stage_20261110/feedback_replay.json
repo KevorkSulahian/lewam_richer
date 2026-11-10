@@ -1,0 +1,95 @@
+{
+  "all_case_outcomes_preserved": true,
+  "api_calls": 0,
+  "characters": 2210,
+  "feedback": {
+    "candidate_sha256": "fe851ce647bb87ecfce7c52bffe844db2968ca6e36b08db36892b7403fa841f6",
+    "detail_policy": "All native outcomes retained; optional geometry/activation details may be omitted",
+    "outcomes": [
+      {
+        "case_id": "episode_000",
+        "models": {
+          "edited": {
+            "native_success": true,
+            "steps": 182,
+            "trace_result_array": "request_0006/episode_000_edited/trace.npz",
+            "trace_sha256": "39a01362054448811ce58e7b6a665ad9e8c0538d3a22ec65fe0119386794e919"
+          },
+          "original": {
+            "native_success": false,
+            "steps": 400,
+            "trace_result_array": "request_0006/episode_000_original/trace.npz",
+            "trace_sha256": "465bc350705fa9039057714fecbcff2a28088136152438a85a0c7015e4be28c8"
+          }
+        }
+      },
+      {
+        "case_id": "episode_001",
+        "models": {
+          "edited": {
+            "native_success": false,
+            "steps": 400,
+            "trace_result_array": "request_0006/episode_001_edited/trace.npz",
+            "trace_sha256": "5e5e3ac90c460dd969bcc49bf598c326e581f087c6b2ec9b63b61a2c2fbdd0a6"
+          },
+          "original": {
+            "native_success": true,
+            "steps": 146,
+            "trace_result_array": "request_0006/episode_001_original/trace.npz",
+            "trace_sha256": "b4b1e0b64de5190621125a1eb75f6f4b244eaa8dee323fac1e356fa6b0855db0"
+          }
+        }
+      },
+      {
+        "case_id": "episode_002",
+        "models": {
+          "edited": {
+            "native_success": false,
+            "steps": 400,
+            "trace_result_array": "request_0006/episode_002_edited/trace.npz",
+            "trace_sha256": "2f7e53eb7ab907639bf75f044312bd7a8892274ffcb2b68850898a4c04553a28"
+          },
+          "original": {
+            "native_success": false,
+            "steps": 400,
+            "trace_result_array": "request_0006/episode_002_original/trace.npz",
+            "trace_sha256": "9f44c1967b607d3f14488178a42e9840673ba6ad79122581847f61ee7793e31c"
+          }
+        }
+      },
+      {
+        "case_id": "episode_003",
+        "models": {
+          "edited": {
+            "native_success": true,
+            "steps": 131,
+            "trace_result_array": "request_0006/episode_003_edited/trace.npz",
+            "trace_sha256": "a62e553b7d0cad84b2e198f46bdbe591315d92e830b63ff986a4a56f80bb1759"
+          },
+          "original": {
+            "native_success": false,
+            "steps": 400,
+            "trace_result_array": "request_0006/episode_003_original/trace.npz",
+            "trace_sha256": "7e317ef4a78c59a5e80e1b35df12842753c537704e92cec21e819e322b5f1f66"
+          }
+        }
+      }
+    ],
+    "request": {
+      "capture_attention": false,
+      "case_ids": [
+        "episode_000",
+        "episode_001",
+        "episode_002",
+        "episode_003"
+      ],
+      "kind": "rollout",
+      "model": "both"
+    },
+    "requested_case_count": 4,
+    "status": "complete_rollout_outcomes"
+  },
+  "limitation": "Prospective formatter tested offline; not supplied to the completed audit or wired into its frozen driver",
+  "native_actions": 0,
+  "status": "offline_replay_only"
+}

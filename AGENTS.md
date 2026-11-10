@@ -1,5 +1,35 @@
 # Project collaboration preferences
 
+- Diagnosis-only scope TERMINAL (2026-11-11): see experiments/weight_space_repair/
+  three_stage_20261110/DIAGNOSIS_RESULTS.md.3valid finals: original/rich unchanged
+  no_localized_anomaly; original+1 localized action_out.1.bias[0]. Rich+1 v1 stopped
+  on __doc__ inspection and was never repeated.27API Astra/max calls,24native
+  episodes/5872actions,30snapshots,$22.30815 conservative accounting(not invoice),
+  no ambiguity/0subscription/0retained edits. Original diagnostic zero-bias edit
+  raw4pairs:1/4→2/4,2repairs/1regression; final edits removed.10k feedback cutoff
+  omitted last case; don't mistake model summary for complete raw outcome count.
+  New complete_feedback.py preserves all4 outcomes in2210characters in OFFLINE
+  replay; future driver integration/new-condition freeze pending, not retroactive.
+  Scope consumed, no automatic retry or unused-budget authorization. Natural
+  causal screen remains negative; real compilation still lacks qualified FIT targets.
+
+- Diagnosis continuation v2 (2026-11-10): v1 network_000 stopped after2settled
+  API responses on forbidden __doc__ inspection;0native episodes/no final.
+  Preserve it; never repeat it. Conservative debit$1.22285. Only untouched
+  network_001/002/003 continue under existing four-audit authorization, <=36calls,
+  24episodes/48snapshots/7200s/$98.77715, aggregate <=$100. V2 returns counted
+  pre-execution kernel refusals and clarifies API; sandbox unchanged. Contracts
+  in three_stage_20261110; output artifacts/research_v2/three_stage_diagnosis_20261110_v2.
+  Compare versions explicitly; no repair claim or automatic repeat of stopped work.
+
+- Diagnosis-only audits AUTHORIZED (2026-11-10 user “do it” after explicit$100
+  scope): four original/rich × unchanged/+1 sessions, direct API Astra/max,
+  <=48calls/32practice episode units/64snapshots/9600s/$100;0subscription/no retry.
+  Contract and authorization: experiments/weight_space_repair/three_stage_20261110/.
+  Output artifacts/research_v2/three_stage_diagnosis_20261110_v1. Check exact
+  receipts before continuation; no duplicate sessions. Native causal screen is
+  complete and must not rerun. This measures localization, not retained repair.
+
 - Three-stage follow-up LOCAL SCREEN TERMINAL (2026-11-10): read experiments/
   weight_space_repair/three_stage_20261110/RESULTS.md.16episodes/4153actions/464.91s,
   original/new-rich selected success001 and failure002; no-op,+/-1gripper,+1coord4.

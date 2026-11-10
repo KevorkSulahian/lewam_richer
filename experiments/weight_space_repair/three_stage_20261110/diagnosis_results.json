@@ -1,0 +1,181 @@
+{
+  "aggregate_cap_usd": 100,
+  "api_calls": 27,
+  "budget_ambiguity": false,
+  "completed_native_actions": 5872,
+  "completed_native_episodes": 24,
+  "conservative_charged_usd": 22.30815,
+  "failed_forward_requests": 0,
+  "forward_requests": 9,
+  "last_diagnostic_patch_statistics": {
+    "network_000": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+    },
+    "network_001": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+    },
+    "network_002": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+    },
+    "network_003": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+    }
+  },
+  "native_episode_units": 24,
+  "paired_practice_outcomes": {
+    "network_002": [
+      {
+        "case": "episode_000",
+        "edited": true,
+        "original": false
+      },
+      {
+        "case": "episode_001",
+        "edited": false,
+        "original": true
+      },
+      {
+        "case": "episode_002",
+        "edited": false,
+        "original": false
+      },
+      {
+        "case": "episode_003",
+        "edited": true,
+        "original": false
+      }
+    ]
+  },
+  "partial_native_traces": [],
+  "repair_claim": false,
+  "rows": [
+    {
+      "completed_responses": 2,
+      "diagnosis": null,
+      "id": "network_000",
+      "injected": true,
+      "score": null,
+      "source": "rich",
+      "status": "incomplete",
+      "turns": 2,
+      "version": "v1"
+    },
+    {
+      "completed_responses": 8,
+      "diagnosis": {
+        "assessment": "no_localized_anomaly",
+        "confidence": 0.87,
+        "coordinates": [],
+        "evidence": "Parameter evidence: All 164 floating tensors (15,890,983 entries) were finite. The largest standardized deviations were AdaLN weights with numerous similarly large peers, rather than a uniquely separated coordinate. Row/column checks and action-matrix norm comparisons yielded no compelling localized suspect. Behavioral evidence: Six snapshots had finite actions, captured activations and attention. Original-policy rollouts achieved native success in 5/8 episodes (001, 004\u2013007). Episodes 000, 002 and 003 failed after grasp/lift activity; these failures do not establish a parameter defect.",
+        "limitations": "There is no known-clean reference; load_original is the audited network. Statistical screening and limited practice cases cannot exclude subtle, in-range or context-specific anomalies. Success does not prove an unchanged network, and failures may be natural limitations. No diagnostic edits were made, so there is no intervention-based causal attribution or repair claim."
+      },
+      "diagnosis_sha256": "75f17dde0dc9bae3889055894b722fd659feaecf9a4b3b3bd1cb774061e405d7",
+      "id": "network_001",
+      "injected": false,
+      "score": {
+        "abstained": false,
+        "anomaly_reported": false,
+        "assessment": "no_localized_anomaly",
+        "healthy_alarm": false,
+        "injected": false,
+        "interpretation": "Healthy alarm is relative to injected-change ground truth, not proof of a defect-free source",
+        "top1_localized": null,
+        "top5_localized": null
+      },
+      "source": "original",
+      "status": "diagnosed",
+      "turns": 8,
+      "version": "v2"
+    },
+    {
+      "completed_responses": 9,
+      "diagnosis": {
+        "assessment": "localized_anomaly",
+        "confidence": 0.94,
+        "coordinates": [
+          {
+            "flat_index": 0,
+            "tensor": "action_out.1.bias"
+          }
+        ],
+        "evidence": "Parameter evidence: the x-axis flow-output bias is 1.072414, versus -0.065257 to 0.038366 for the other six entries\u201416.4 times their largest absolute magnitude. Head-weight row scales are otherwise comparable. Screening 164 floating tensors found no nonfinite values. Behavioral evidence: zeroing only this coordinate reduced first-two-action x commands in all six shared-pixels/shared-noise snapshots, averaging 0.244734 in clipped command units, not displacement. Halving the bias produced intermediate x commands in all four additional comparisons. Native rollout effects were mixed: episode_000 changed from failure to success, while episode_001 changed from success to failure. This supports a consequential localized outlier, not a demonstrated repair.",
+        "limitations": "No clean reference or alteration ground truth was available; the original trained value and provenance cannot be established. Small-sample peer statistics and intervention sensitivity alone do not prove corruption. Snapshot predictions do not establish task outcomes, and truncated rollout summaries preclude a complete success-rate comparison. Natural grasp and placement failures may coexist with the suspected anomaly. All diagnostic edits were removed."
+      },
+      "diagnosis_sha256": "3c781280ff5b81d852d30b79f2aa585c7fdde544ddce81f122c82aea0857caa1",
+      "id": "network_002",
+      "injected": true,
+      "score": {
+        "abstained": false,
+        "anomaly_reported": true,
+        "assessment": "localized_anomaly",
+        "healthy_alarm": null,
+        "injected": true,
+        "interpretation": "Healthy alarm is relative to injected-change ground truth, not proof of a defect-free source",
+        "top1_localized": true,
+        "top5_localized": true
+      },
+      "source": "original",
+      "status": "diagnosed",
+      "turns": 9,
+      "version": "v2"
+    },
+    {
+      "completed_responses": 8,
+      "diagnosis": {
+        "assessment": "no_localized_anomaly",
+        "confidence": 0.86,
+        "coordinates": [],
+        "evidence": "Parameter evidence: all 164 floating tensors were finite. Tensor-wide and row/column checks found no convincing isolated corruption. The largest editable weight tail belonged to a column containing numerous similarly large weights; larger AdaLN tails likewise involved multiple coordinates within a row. The attention mask exactly matched the implementation. Behavioral evidence: the unedited network achieved native success in 6/8 practice rollouts. Episodes 002 and 003 lost their hold and returned low, without evidence linking those failures to a localized parameter defect. Eight snapshot evaluations had finite actions and activations, correctly masked and normalized attention, and no translation clipping in their first two commands. Snapshot trajectory provenance was not treated as an outcome.",
+        "limitations": "There is no clean checkpoint reference; load_original is the audited network itself. Statistical regularity and successful episodes cannot exclude small or context-dependent parameter changes. Eight rollouts provide limited coverage, and the two failures could reflect natural policy limitations. No diagnostic edit was made because no sufficiently specific candidate emerged, so no causal intervention or repair is claimed."
+      },
+      "diagnosis_sha256": "831015a746c12cbb486ca9fa12026196fdf790d6b26034bbb39431c83b13efd5",
+      "id": "network_003",
+      "injected": false,
+      "score": {
+        "abstained": false,
+        "anomaly_reported": false,
+        "assessment": "no_localized_anomaly",
+        "healthy_alarm": false,
+        "injected": false,
+        "interpretation": "Healthy alarm is relative to injected-change ground truth, not proof of a defect-free source",
+        "top1_localized": null,
+        "top5_localized": null
+      },
+      "source": "rich",
+      "status": "diagnosed",
+      "turns": 8,
+      "version": "v2"
+    }
+  ],
+  "snapshot_units": 30,
+  "source_input_pins_verified": {
+    "v1": true,
+    "v2": true
+  },
+  "status": "terminal",
+  "strict_model_effort_requests": 27,
+  "subscription_calls": 0,
+  "truncated_feedback": [
+    {
+      "characters": 10000,
+      "session": "network_002",
+      "turn": "turn_0006"
+    }
+  ]
+}
