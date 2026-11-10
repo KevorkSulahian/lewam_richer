@@ -1,5 +1,27 @@
 # Project collaboration preferences
 
+- Three-stage follow-up LOCAL SCREEN TERMINAL (2026-11-10): read experiments/
+  weight_space_repair/three_stage_20261110/RESULTS.md.16episodes/4153actions/464.91s,
+  original/new-rich selected success001 and failure002; no-op,+/-1gripper,+1coord4.
+  All success cases preserved;0repairs/0regressions for every intervention.
+  Four full no-op and12nonzero prefixes exact;16trace hashes/source pins verified.
+  In failed cases grasp-proxy loss precedes next strong opening by59/43actions;
+  no established corrective mechanism. Real compilation remains gated; synthetic
+  FIT-only compiler/checkpoint tests pass. Four diagnosis-only API audits PREPARED,
+  not launched; fresh$100scope/cap answer pending.0paid/0API. Do not rerun local
+  screen or train on exposed discovery corrections. No queued native work.
+
+- Three-stage follow-up LIVE locally (2026-11-10 user “do all 3”): read
+  experiments/weight_space_repair/three_stage_20261110/PLAN.md. New event-local
+  causal screen: first shared discovery success001/failure002, original/new-rich,
+  no-op/+1 gripper/-1 gripper/+1 coordinate4,20-action window;16episodes/6400actions,
+  180s each/3600s total,$0paid/0LLM/no retry. Full no-op and every branch prefix
+  must match saved traces exactly. Output artifacts/research_v2/
+  three_stage_causal_20261110_v1. Do not duplicate or modify pinned run sources.
+  Four diagnosis-only API audits are prepared, NOT authorized: proposed$100 cap,
+  48calls/32practiceepisodes; approval pending. Compiler is synthetic-tested;
+  real FIT fitting requires qualified causal targets, never exposed corrections.
+
 - Qualified original blind test TERMINAL (2026-11-10):read experiments/weight_space_repair/
   qualified_blind_test_20261110/results/RESULTS.md. Fault found injected coordinate,
   zeroed bias:1 repair/1 regression/1 persistent failure;reverted;final rejected

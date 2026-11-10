@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/case.json",
+      "event": {
+        "branch_action": 106,
+        "loss_action": 109,
+        "prior_on_peg": false,
+        "source_success": true
+      },
+      "index": 1,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/case.json",
+      "event": {
+        "branch_action": 96,
+        "loss_action": 98,
+        "prior_on_peg": false,
+        "source_success": false
+      },
+      "index": 2,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/case.json",
+      "event": {
+        "branch_action": 106,
+        "loss_action": 108,
+        "prior_on_peg": false,
+        "source_success": true
+      },
+      "index": 1,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/case.json",
+      "event": {
+        "branch_action": 104,
+        "loss_action": 106,
+        "prior_on_peg": false,
+        "source_success": false
+      },
+      "index": 2,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/model.xml"
+    }
+  ],
+  "contract_sha256": "b6e9d7020b9485fb2173d2bfbcd26330227a85c108b2d31ccc8e01a6ea723a6d",
+  "llm_calls": 0,
+  "paid_usd": 0,
+  "simulator_actions": 0
+}

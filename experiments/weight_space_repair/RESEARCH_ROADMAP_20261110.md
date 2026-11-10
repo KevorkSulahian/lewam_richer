@@ -1,3 +1,9 @@
+> Latest update — 2026-11-10: [Three-stage follow-up](three_stage_20261110/RESULTS.md).
+> Local causal screen complete:16episodes,0repairs/0regressions; exact replay verified.
+> Diagnosis-only API audits prepared, awaiting fresh$100scope/cap authorization.
+> Compiler implemented/synthetic-tested; real fitting gated on qualified FIT targets.
+> Earlier scopes/statuses below are historical; no local rerun or paid call is queued.
+
 # Paper2: complete status and remaining research roadmap
 
 Latest: [qualified blind test terminal](qualified_blind_test_20261110/results/RESULTS.md).
