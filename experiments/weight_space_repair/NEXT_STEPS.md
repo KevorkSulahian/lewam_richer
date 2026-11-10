@@ -2,7 +2,7 @@
 
 Current: [v2 quota stop](calibration_results_20261110_v2/RESULTS.md), no final submission.
 [API transition](api_transition_20261110/README.md) is implemented; paid execution
-awaits a configured key, explicit scope/spend cap, and fresh frozen pins.
+is authorized at $100 total and frozen; launch awaits a configured API key.
 Historical status entries below describe earlier milestones.
 
 Latest: [format fix implemented and verified](calibration_format_fix_20261110/README.md).

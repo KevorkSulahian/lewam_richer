@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- API calibration AUTHORIZED (2026-11-10 user sure): four fresh audits,
+  $100 total ceiling,48 calls/64 snapshots/32 native episode units/9600s,
+  Astra/max,16000 output tokens/call; no retry/training/oracle repeat/sealed cases.
+  Contract: artifacts/research_v2/calibration_api_contract_20261110_v1.json
+  (workspace-relative). See experiments/weight_space_repair/api_transition_20261110/
+  authorization_receipt.json. Frozen inputs/source/qualification/prompt hashes
+  verified; not launched because OPENAI_API_KEY is absent. Approval persists;
+  do not ask again for this scope/cap. Confirm output absence before launching.
+
 - Calibration v2 TERMINAL (2026-11-10): subscription quota stopped audit_000
   at turn7 after6 audited turns,4 snapshots,8 episodes/2648 actions;0 final
   submissions,3 audits never started. See calibration_results_20261110_v2 under

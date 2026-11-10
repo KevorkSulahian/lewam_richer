@@ -1,4 +1,4 @@
-# API transition — implemented, not launched
+# API transition — authorized and frozen, not launched
 
 The user requested API execution going forward after two subscription quota stops.
 The Responses transport is integrated into the calibration/session drivers behind
@@ -6,7 +6,7 @@ The Responses transport is integrated into the calibration/session drivers behin
 new native episodes were performed during this preparation. Account/model access
 is unverified; OPENAI_API_KEY was absent at preparation. No SDK is required.
 
-## Proposed next scope (disabled)
+## Authorized next scope
 
 Four fresh blinded audits: unchanged and injected-bias copies of original LeWAM
 and new FIT-rich LeWAM. Preserve neutral prompts, exposed practice cases, 12 turns,
@@ -17,15 +17,17 @@ open sealed confirmation cases, train, or run natural repair in this scope.
 The same controls/practice cases are reused: this is not an independent new-fault
 replication. Injected changes are not established behavioral degradations.
 
-Proposed total API ceiling: $100, subject to explicit user authorization.
+Authorized total API ceiling: $100. The user replied “sure” to this exact scope/cap.
 Maximum 48 calls; 16,000 output tokens per call (including reasoning). This output
 cap is a new experimental constraint, not a reference-paper requirement. A turn
 that exhausts it stops without retry. It may be too small at max effort; preserve
 that outcome rather than quietly increasing it. Model: gpt-6-astra; effort: max.
 
-Before launch, configure OPENAI_API_KEY privately in the launcher environment
-(never in chat, source, or a committed file), authorize the concrete scope/cap,
-and freeze a NEW setup/source/input/prompt contract with unique output paths.
+The fresh setup/source/input/prompt contract is frozen; see
+[authorization receipt](authorization_receipt.json). Before launch, configure
+OPENAI_API_KEY privately in the launcher environment (never in chat, source, or
+a committed file) and recheck frozen hashes and output absence. No renewed
+approval is needed for this scope/cap.
 Old $0 subscription contracts stay unchanged. No availability probe is authorized.
 
 ## Accounting and continuity
@@ -43,7 +45,7 @@ After a valid completed response it releases the difference using reported input
 and output counts at those same upper rates. Cached discounts are not assumed.
 An ambiguous request retains the reservation and locks the run. Admission stops
 when remaining headroom is below the next reservation, even if nominal funds
-remain. $100 is a ceiling proposal, not an expected cost or guarantee of completion.
+remain. $100 is an authorized ceiling, not an expected cost or guarantee of completion.
 These records are upper-bound accounting, not invoices; reconcile provider billing.
 Reverify rates before freezing a paid run.
 
