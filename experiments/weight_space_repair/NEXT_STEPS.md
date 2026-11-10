@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Current: [v2 quota stop](calibration_results_20261110_v2/RESULTS.md), no final submission.
+[API transition](api_transition_20261110/README.md) is implemented; paid execution
+awaits a configured key, explicit scope/spend cap, and fresh frozen pins.
+Historical status entries below describe earlier milestones.
+
 Latest: [format fix implemented and verified](calibration_format_fix_20261110/README.md).
 113 scoped tests pass; full-session opt-in adapter and explicit prompt example
 are ready. Historical failures are preserved; no new run or quota probe occurred.

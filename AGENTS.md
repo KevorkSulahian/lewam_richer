@@ -1,11 +1,14 @@
 # Project collaboration preferences
 
-- Calibration v2 LIVE (2026-11-10 user reports subscription reset and authorizes
-  another run): calibration_live_contract_20261110_v2.json under artifacts/
-  research_v2, output calibration_live_20261110_v2. Fresh four audits with
-  allow_json_forward=true and literal forward example;48 turns/64 snapshot units/
-  32 policy episodes/9600s,$0paid,0training. Reuse completed oracle; no repeat.
-  Earlier attempts retained, no natural-repair promotion or automatic retry.
+- Calibration v2 TERMINAL (2026-11-10): subscription quota stopped audit_000
+  at turn7 after6 audited turns,4 snapshots,8 episodes/2648 actions;0 final
+  submissions,3 audits never started. See calibration_results_20261110_v2 under
+  experiments/weight_space_repair. Source/input hashes verified before API edits.
+  User requests API going forward. API transport implemented, offline-tested;
+  no paid requests. See api_transition_20261110/README.md for disabled concrete
+  four-audit scope and proposed $100 ceiling. Requires explicit scope/cap approval,
+  secure API key, and freshly frozen setup/source pins before launch. No subscription
+  retry, oracle repeat, natural-repair promotion, training or sealed evaluation.
 
 - Calibration format fix COMPLETE (2026-11-10): see experiments/weight_space_repair/
   calibration_format_fix_20261110/README.md. JSON-fence alias now wired through

@@ -61,9 +61,10 @@ def activate_calibration_prompt(draft, *, allow_json_forward=False):
 
 def run(contract_path,output):
     c=json.loads(Path(contract_path).read_text())
-    if c.get('status')!='authorized_frozen' or c.get('paid_cap_usd')!=0:
+    api = c.get('transport') == 'openai_responses'
+    if c.get('status')!='authorized_frozen' or (not api and c.get('paid_cap_usd')!=0):
         raise ValueError('frozen local/subscription-only pilot contract required')
-    if any(os.environ.get(k) for k in ('OPENAI_API_KEY','OPENAI_BASE_URL')):
+    if not api and any(os.environ.get(k) for k in ('OPENAI_API_KEY','OPENAI_BASE_URL')):
         raise ValueError('API key/base URL environment is not allowed for this subscription pilot')
     for planned in c.get('sessions',[]):
         episode_deadline(planned['limits'],planned['limits']['maximum_seconds'],1)
@@ -102,6 +103,14 @@ def run(contract_path,output):
     setup_c=json.loads((setup/'SETUP_CONTRACT.json').read_text())
     receipts=json.loads(Path(c['control_receipts']).read_text())
     key=json.loads(Path(c['control_key']).read_text())
+    api_budget=None
+    if api:
+        from .wsp_api import APIBudget
+        if not os.environ.get('OPENAI_API_KEY') or os.environ.get('OPENAI_BASE_URL'):
+            raise ValueError('API key required; custom endpoints forbidden')
+        api_budget=APIBudget(output/'api_budget',cap_usd=c['paid_cap_usd'],
+            max_calls=sum(s['limits']['max_llm_turns'] for s in c['sessions']),
+            max_output_tokens=c['api_max_output_tokens'])
     start=time.monotonic();results=[]
     for planned in c['sessions']:
         if time.monotonic()-start>=c['maximum_seconds']:
@@ -125,7 +134,8 @@ def run(contract_path,output):
         limits=planned['limits'];patch_limits=PatchLimits(**limits['patch_limits'])
         prompt=activate_calibration_prompt(prompt_path.read_text(),allow_json_forward=c.get('allow_json_forward') is True)
         (root/'prompt.txt').write_text(prompt)
-        driver_contract=dict(status='authorized_frozen',execution_enabled=True,paid_cap_usd=0,
+        driver_contract=dict(status='authorized_frozen',execution_enabled=True,paid_cap_usd=c['paid_cap_usd'],
+            transport='openai_responses' if api else 'codex_subscription',
             max_llm_turns=limits['max_llm_turns'],minimum_native_validation_episodes=limits['minimum_native_validation_episodes'],
             require_paired_native_validation=True,allow_json_forward=c.get('allow_json_forward') is True,
             prompt_sha256=sha256_file(root/'prompt.txt'),feedback_character_limit=10000)
@@ -188,7 +198,11 @@ def run(contract_path,output):
                 service=PilotService(root/'forward_requests',registry=registry,episode_mapping=mapping,execution_enabled=True,case_catalog=catalog,
                     budgets=dict(snapshot=limits['snapshot_policy_predictions'],rollout=limits['practice_policy_episodes']),
                     backend=Adapter(),candidate_identity=lambda:patch_identity(kernel.submission) if kernel.submission else None)
-                transport=CodexTransport(Path(c['codex_home']),timeout=900)
+                if api:
+                    from .wsp_api import ResponsesTransport
+                    transport=ResponsesTransport(api_budget,timeout=900)
+                else:
+                    transport=CodexTransport(Path(c['codex_home']),timeout=900)
                 complete=transport.complete
                 def guarded_complete(message,thread_id=None):
                     transport.timeout=min(900,remaining())
@@ -212,7 +226,7 @@ def run(contract_path,output):
         atomic_json(output/'results.json',results)
         print(json.dumps(result),flush=True)
         if result['status']=='stopped_no_retry' and any(marker in result.get('error','') for marker in
-                ('CLI failed','kernel startup','incomplete, malformed, tool-using','model reroute','conversation identity')):
+                ('API','CLI failed','kernel startup','incomplete, malformed, tool-using','model reroute','conversation identity')):
             atomic_json(output/'infrastructure_stop.json',dict(status='shared_infrastructure_stop',result=result,
                 remaining_sessions_not_started=True))
             return results

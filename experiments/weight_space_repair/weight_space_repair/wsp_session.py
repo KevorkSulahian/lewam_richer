@@ -83,8 +83,15 @@ class CodexTransport:
 def run_session(contract,output,*,prompt,kernel,service,transport):
     if contract.get("execution_enabled") is not True or contract.get("status")!="authorized_frozen":
         raise PermissionError("setup only; a separately frozen execution contract is required")
-    if contract.get("paid_cap_usd")!=0:
-        raise ValueError("this driver has no paid backend")
+    from .wsp_api import ResponsesTransport
+    api = contract.get("transport") == "openai_responses"
+    if isinstance(transport, ResponsesTransport) and not api:
+        raise ValueError("API transport requires explicit API contract")
+    if api:
+        if not isinstance(transport, ResponsesTransport) or contract.get("paid_cap_usd") != transport.budget.cap:
+            raise ValueError("API transport and frozen spend cap must match")
+    elif contract.get("paid_cap_usd")!=0:
+        raise ValueError("subscription driver has no paid backend")
     if contract.get("prompt_sha256")!=hashlib.sha256(prompt.encode()).hexdigest():
         raise ValueError("prompt not bound to execution contract")
     turns=contract["max_llm_turns"]
@@ -109,8 +116,12 @@ def run_session(contract,output,*,prompt,kernel,service,transport):
             atomic_json(directory/"raw.json",raw)
             if raw["returncode"]:
                 raise RuntimeError("CLI failed; outcome may be uncertain, no automatic retry")
-            audit=audit_turn(raw["stdout"])
-            if thread is not None and audit["thread_id"]!=thread:
+            if api:
+                from .wsp_api import audit_response
+                audit=audit_response(raw["response"])
+            else:
+                audit=audit_turn(raw["stdout"])
+            if not api and thread is not None and audit["thread_id"]!=thread:
                 raise ValueError("conversation identity changed")
             thread=audit["thread_id"]
             atomic_json(directory/"audit.json",{k:v for k,v in audit.items() if k!="text"})

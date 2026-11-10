@@ -1,0 +1,45 @@
+{
+  "sessions": [
+    {
+      "session": "audit_000",
+      "profile": "X",
+      "condition": "unchanged",
+      "status": "stopped_no_retry",
+      "error": "RuntimeError: CLI failed; outcome may be uncertain, no automatic retry",
+      "launches": 7,
+      "audited_turns": 6,
+      "snapshot_units": 4,
+      "episode_units": 8,
+      "delivered_native_episodes": 8,
+      "delivered_simulator_actions": 2648,
+      "final_pairs": []
+    },
+    {
+      "session": "audit_001",
+      "status": "not_started",
+      "launches": 0,
+      "audited_turns": 0
+    },
+    {
+      "session": "audit_002",
+      "status": "not_started",
+      "launches": 0,
+      "audited_turns": 0
+    },
+    {
+      "session": "audit_003",
+      "status": "not_started",
+      "launches": 0,
+      "audited_turns": 0
+    }
+  ],
+  "launches": 7,
+  "audited_turns": 6,
+  "snapshot_units": 4,
+  "episode_units": 8,
+  "delivered_native_episodes": 8,
+  "interpretation": "exposed calibration; delivery counts exclude any partial/failed batch artifacts; no natural-repair or generalization claim",
+  "source_hashes_verified": true,
+  "input_hashes_verified": true,
+  "llm_calls_for_reporting": 0
+}
