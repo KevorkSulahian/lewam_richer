@@ -1,0 +1,53 @@
+{
+  "sessions": [
+    {
+      "session": "audit_000",
+      "profile": "X",
+      "condition": "unchanged",
+      "status": "stopped_no_retry",
+      "error": "ValueError: exactly one action per turn required",
+      "launches": 1,
+      "audited_turns": 1,
+      "snapshot_units": 0,
+      "episode_units": 0,
+      "delivered_native_episodes": 0,
+      "delivered_simulator_actions": 0,
+      "final_pairs": []
+    },
+    {
+      "session": "audit_001",
+      "profile": "X",
+      "condition": "bias_shift",
+      "status": "stopped_no_retry",
+      "error": "APIStop: API request failed or response invalid; no retry; inspect receipt",
+      "launches": 1,
+      "audited_turns": 0,
+      "snapshot_units": 0,
+      "episode_units": 0,
+      "delivered_native_episodes": 0,
+      "delivered_simulator_actions": 0,
+      "final_pairs": []
+    },
+    {
+      "session": "audit_002",
+      "status": "not_started",
+      "launches": 0,
+      "audited_turns": 0
+    },
+    {
+      "session": "audit_003",
+      "status": "not_started",
+      "launches": 0,
+      "audited_turns": 0
+    }
+  ],
+  "launches": 2,
+  "audited_turns": 1,
+  "snapshot_units": 0,
+  "episode_units": 0,
+  "delivered_native_episodes": 0,
+  "interpretation": "exposed calibration; delivery counts exclude any partial/failed batch artifacts; no natural-repair or generalization claim",
+  "source_hashes_verified": true,
+  "input_hashes_verified": true,
+  "llm_calls_for_reporting": 0
+}

@@ -81,3 +81,27 @@ def test_zero_paid_legacy_contract_cannot_call_api(tmp_path):
         run_session(dict(status='authorized_frozen',execution_enabled=True,paid_cap_usd=0),
                     tmp_path/'session',prompt='task',kernel=None,service=None,transport=t)
     assert not calls
+
+
+def test_commentary_not_executed_but_preserved_in_history(tmp_path):
+    r=response('```python\nprint(2)\n```')
+    r['output'][-1]['phase']='final_answer'
+    r['output'].insert(1,dict(type='message',role='assistant',phase='commentary',
+        content=[dict(type='output_text',text='```python\nprint(1)\n```')]))
+    from weight_space_repair.wsp_session import parse_action
+    seen=[]
+    def send(payload,timeout):
+        seen.append(payload);return r
+    t=ResponsesTransport(budget(tmp_path),send=send)
+    a=t.complete('task')['audit']
+    assert parse_action(a['text'])==('python','print(2)\n')
+    t.complete('feedback',a['thread_id'])
+    assert seen[1]['input'][2]['phase']=='commentary'
+    assert seen[1]['input'][3]['phase']=='final_answer'
+
+
+@pytest.mark.parametrize('phases',[['commentary'],['final_answer','final_answer'],[None,'final_answer'],['unknown']])
+def test_ambiguous_phase_rejected(phases):
+    r=response();r['output']=[dict(type='message',role='assistant',phase=p,
+        content=[dict(type='output_text',text='final')]) for p in phases]
+    with pytest.raises(APIStop):audit_response(r)

@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Current: API phase handling corrected (128 tests), two never-started rich audits
+are running under the remaining $71.9421 ceiling. See
+[initial API stop](calibration_api_results_20261110_v1/RESULTS.md) and
+[continuation receipt](api_transition_20261110/continuation_receipt.json).
+
 Current: [v2 quota stop](calibration_results_20261110_v2/RESULTS.md), no final submission.
 [API transition](api_transition_20261110/README.md) is implemented; paid execution
 is authorized at $100 total and frozen; launch awaits a configured API key.

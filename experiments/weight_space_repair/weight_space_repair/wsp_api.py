@@ -29,15 +29,26 @@ def audit_response(response):
             or response.get('error')):
         raise APIStop('API incomplete response or model mismatch; no retry')
     texts = []
+    messages = []
     for item in response.get('output', []):
         if item.get('type') == 'reasoning':
             continue
         if item.get('type') != 'message' or item.get('role') != 'assistant':
             raise APIStop('API unexpected tool/output item; no retry')
+        if item.get('phase') not in (None, 'commentary', 'final_answer'):
+            raise APIStop('API unknown message phase; no retry')
+        messages.append(item)
         for part in item.get('content', []):
             if part.get('type') != 'output_text':
                 raise APIStop('API refusal or unexpected content; no retry')
-            texts.append(part['text'])
+    final = [item for item in messages if item.get('phase') == 'final_answer']
+    if len(final) == 1 and all(item.get('phase') is not None for item in messages):
+        selected = final[0]
+    elif len(messages) == 1 and messages[0].get('phase') is None:
+        selected = messages[0]
+    else:
+        raise APIStop('API missing or ambiguous final-answer message; no retry')
+    texts = [part['text'] for part in selected.get('content', [])]
     if not texts:
         raise APIStop('API empty reply; no retry')
     usage = response.get('usage', {})

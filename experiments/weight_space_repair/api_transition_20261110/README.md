@@ -1,4 +1,11 @@
-# API transition — authorized and frozen, not launched
+# API transition — execution and phase correction
+
+Current: initial API attempt stopped on an adapter bug; see
+[results](../calibration_api_results_20261110_v1/RESULTS.md). Phase-aware selection
+is fixed; 128 tests pass. Only the two never-started rich audits continue under
+[continuation receipt](continuation_receipt.json). Aggregate cap remains $100.
+Credentials are now available via ignored .env. Historical preparation follows.
+
 
 The user requested API execution going forward after two subscription quota stops.
 The Responses transport is integrated into the calibration/session drivers behind
@@ -62,3 +69,4 @@ Official sources checked 2026-11-10:
 
 Offline tests use synthetic responses; they do not establish live API access,
 actual billing, model recovery, or task success. See verification.json.
+Phase handling follows [official response message semantics](https://developers.openai.com/api/reference/resources/responses/methods/retrieve): select the single final_answer for execution, preserve all commentary/reasoning and original phases in subsequent inputs. Ambiguous phases fail closed.

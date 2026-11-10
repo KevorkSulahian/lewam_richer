@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- API continuation LIVE (2026-11-10): only never-started audit_002/audit_003
+  under calibration_api_contract_20261110_v2.json, output calibration_api_20261110_v2
+  in artifacts/research_v2. Phase-aware adapter selects final_answer, retains full
+  history;128 tests pass. v1 stopped on adapter concatenation plus operator interrupt;
+ 0 native episodes; see calibration_api_results_20261110_v1. Prior conservative
+  charge $28.0579 includes ambiguous-call $27.45 reservation; continuation cap
+  $71.9421, aggregate <=$100. No repeat of stopped original-source audits.
+  Key loaded privately from ignored .env; never print or stage credentials.
+
 - API calibration AUTHORIZED (2026-11-10 user sure): four fresh audits,
   $100 total ceiling,48 calls/64 snapshots/32 native episode units/9600s,
   Astra/max,16000 output tokens/call; no retry/training/oracle repeat/sealed cases.
