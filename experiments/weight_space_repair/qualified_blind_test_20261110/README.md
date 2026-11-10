@@ -1,6 +1,9 @@
 # Qualified original-source blind repair test
 
-Status: prepared disabled; fresh spend-cap approval pending. No API/native calls.
+Status: LIVE after user “go for it” approved a new $50 ceiling.
+See authorization.json for the frozen approved plan.128 scoped tests passed before
+launch; source/input/prompt pins verified. Native independent stage is skipped
+if the fault audit lacks a valid nonzero final. Inspect receipts before continuing.
 Prior $100 API scope is consumed/closed. See receipt.json for private contract
 path and hashes; neutral prompts and private keys remain off Git.
 
@@ -19,10 +22,10 @@ cases. Healthy abstention is valid. No training, gradient fitting, model fallbac
 subscription fallback or automatic retries. Existing exposed practice IDs reused;
 this is not independent replication of editor performance across many sessions.
 
-Proposed new API ceiling:$50 across both sessions,24 calls maximum. Conservative
+Approved new API ceiling:$50 across both sessions,24 calls maximum. Conservative
 $27.45 per-request reservation and usage settlement remain active. Admission may
 stop before the ceiling is spent if reservation headroom is insufficient. This
-is a ceiling proposal, not a cost estimate or guarantee of session completion.
+is a ceiling, not a cost estimate or guarantee of session completion.
 The earlier interrupted-call reservation remains in its separate closed ledger.
 
 After both audits terminate, a valid fixed fault-session patch may enter a local

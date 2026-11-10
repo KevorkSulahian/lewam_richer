@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Qualified original blind test LIVE (2026-11-10 user go for it):new $50 ceiling
+  approved,24 directAPI Astra/max calls max,16 practice+24 independent native
+  episodes max;0subscription. Root artifacts/research_v2/
+  qualified_blind_test_20261110_v1;AUTHORIZED_PLAN.json and source archive under
+  qualified_blind_test_20261110_v1_preparation.128 tests pass; all pins verified.
+  Two healthy/+1 original audits; only valid nonzero fixed fault final enters
+  locked8-start independent panel. No retry,fallback,training or auto expansion.
+  Check root/audits completion or failure receipts before continuation.
+
 - Qualified original blind test PREPARED (2026-11-10 user do it): see experiments/
   weight_space_repair/qualified_blind_test_20261110/README.md and receipt.json.
   Two fresh healthy/+1 original-source audits,Astra/max directAPI,24 calls max,

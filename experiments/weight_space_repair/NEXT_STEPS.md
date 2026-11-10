@@ -1,5 +1,9 @@
 # Paper 2 next steps
 
+Current: [qualified original blind test LIVE](qualified_blind_test_20261110/README.md),
+new $50 approval,24 API calls max,40 native episodes max including independent
+follow-up. DirectAPI Astra/max,0subscription; no automatic retries.128 tests pass.
+
 Latest: [qualified original blind test prepared](qualified_blind_test_20261110/README.md).
 Two neutral healthy/+1-fault audits, direct API Astra/max; new proposed $50 cap
 awaits explicit approval. Up to24 calls and40 native episodes including fixed
