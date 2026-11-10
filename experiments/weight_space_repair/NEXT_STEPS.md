@@ -1,5 +1,10 @@
 # Paper 2 next steps
 
+Current: [fixed fault-qualification grid launched](fault_qualification_20261110/README.md).
+96 local episodes,2 sources,8 new starts,2 flow draws,clean/+0.25/+1 x-bias.
+Zero API/subscription/paid compute. Frozen source-specific harmfulness rule;
+finish grid before decisions, no retry or automatic editor call.
+
 Latest: [next-stage preparation implemented](next_stage_preparation_20261110/README.md):
 19 run records,225 exposed states,32 command-event packs; disabled fault-qualification
 protocol prepared. Physical event annotation and fault qualification remain pending.

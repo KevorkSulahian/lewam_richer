@@ -1,5 +1,14 @@
 # Project collaboration preferences
 
+- Fault qualification LIVE (2026-11-10 user do it after preparation):96 local
+  episodes,original+new-rich,8 fresh starts×2 flow draws×3 conditions per source
+  (clean,x-bias+.25,x-bias+1). Frozen plan in artifacts/research_v2/
+  fault_qualification_20261110_v1_preparation;output fault_qualification_20261110_v1.
+ 0API/0subscription/$0paid;180s/episode,5400s/source,10800s total. Exact inverse
+  tensors verified; no repeated native oracle. Qualification rule/limitations in
+  experiments/weight_space_repair/fault_qualification_20261110/README.md. No retry,
+  tuning,replacement starts or automatic LLM promotion. Check receipts first.
+
 - Next-stage preparation COMPLETE (2026-11-10): experiments/weight_space_repair/
   next_stage_preparation_20261110/README.md.19 admitted top-level attempts indexed,
   225 unique saved Square states consolidated,32 command-event packs hash-verified.

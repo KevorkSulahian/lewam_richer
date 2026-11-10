@@ -6,6 +6,14 @@ audit. This is the current decision map for the9 November
 and [WSP method shortlist](WSP_METHOD_NOTES.md). It does not authorize new compute.
 The external review appended to REVIEWER_HANDOFF_20261109.md remains unchanged.
 
+## Latest execution update
+
+The [bounded local fault-qualification grid](fault_qualification_20261110/README.md)
+is now launched:96 episodes on both sources with two fixed bias levels, eight
+new starts and two flow draws. All numerical choices and limitations are frozen
+before outcomes. No API/subscription calls or paid spend. This updates the earlier
+preparation-only status; scientific results remain pending. No automatic LLM stage.
+
 ## Latest implementation update
 
 [Next-stage preparation](next_stage_preparation_20261110/README.md) is complete:
