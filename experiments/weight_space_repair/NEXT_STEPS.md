@@ -1,5 +1,11 @@
 # Paper 2 next steps
 
+Latest: [next-stage preparation implemented](next_stage_preparation_20261110/README.md):
+19 run records,225 exposed states,32 command-event packs; disabled fault-qualification
+protocol prepared. Physical event annotation and fault qualification remain pending.
+Next freeze perturbation candidates, sample-size assumptions and bounded native scope.
+Billing requires provider records. No new API/native execution or queued run.
+
 Current: [full completed/remaining roadmap](RESEARCH_ROADMAP_20261110.md) and
 [visual trajectory audit](trajectory_audit_20261110/REPORT.md) are complete.
 Next research decision: qualify a reliable perturbation family and evidence

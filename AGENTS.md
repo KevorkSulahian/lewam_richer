@@ -1,5 +1,12 @@
 # Project collaboration preferences
 
+- Next-stage preparation COMPLETE (2026-11-10): experiments/weight_space_repair/
+  next_stage_preparation_20261110/README.md.19 admitted top-level attempts indexed,
+  225 unique saved Square states consolidated,32 command-event packs hash-verified.
+  Command bands are observations, not grasp/contact labels. Qualification protocol
+  prepared disabled; sample sizes/magnitudes/caps unresolved. Billing unreconciled
+  pending provider records.0API/0native steps/$0paid; no new run authorized here.
+
 - Offline trajectory audit COMPLETE (2026-11-10): read experiments/weight_space_repair/
   trajectory_audit_20261110/REPORT.md and RESEARCH_ROADMAP_20261110.md.32 trace
   hashes/initial RGB/noise prefixes verified;0 historical state-hash overlaps.

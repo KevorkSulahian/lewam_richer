@@ -1,0 +1,4404 @@
+{
+  "schema_version": 1,
+  "threshold": 0.5,
+  "threshold_status": "Our descriptive command-band threshold, not a paper gate or physical-event detector",
+  "packs": [
+    {
+      "start": 0,
+      "arm": "A",
+      "trace_sha256": "35888212cfd48f32f50584b16e42ad0c2aade1fd2f9a3b2ff317f02912df6b06",
+      "steps": 255,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 142,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 143,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 144,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 165,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 166,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 172,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 174,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 175,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 248,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 255,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 0,
+      "arm": "B",
+      "trace_sha256": "4e8ff3d4226b8bfcac1421c03ed7d06aa41f794714b71630cd4595a29f3d585c",
+      "steps": 157,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 57,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 70,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 71,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 72,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 74,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 76,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 78,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 80,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 81,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 85,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 150,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 157,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 0,
+      "arm": "C",
+      "trace_sha256": "81d2855b9076f8999ed547dcb47c4ecf7d23c32cffce4b1d45782ee161242327",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 60,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 77,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 0,
+      "arm": "D",
+      "trace_sha256": "76f3461b8836d7d86fea0f1639c9bd277f90268d3a74e2531dcbbf3e8a5c02a6",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 60,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 63,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 66,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 78,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 148,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 149,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 155,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 156,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 166,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 170,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 182,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 183,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 186,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 218,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 220,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 221,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 227,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 228,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 244,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 245,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 290,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 291,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 311,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 312,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 1,
+      "arm": "A",
+      "trace_sha256": "fb8cfb91ecd949c4b9035f1667347ebc440bbdc9e4d18868c5cd6c6e29d15b19",
+      "steps": 115,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 54,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 105,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 106,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 108,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 115,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 1,
+      "arm": "B",
+      "trace_sha256": "97beace6e0faa617818697e2c93da9dbb2dba47482f4d5f80deee079da8b9342",
+      "steps": 151,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 76,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 77,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 79,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 82,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 83,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 140,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 142,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 144,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 151,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 1,
+      "arm": "C",
+      "trace_sha256": "8e04912f60994ee5dbebcc3c633d9a5e5281b0a36751d767610d38c94a9e9f39",
+      "steps": 126,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 58,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 59,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 60,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 116,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 126,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 1,
+      "arm": "D",
+      "trace_sha256": "1fd294172e8669fd8305cfb5629d8532979cc7cd783ff01b438bdabcb27db1b1",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 50,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 64,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 98,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 99,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 102,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 103,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 104,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 134,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 154,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 155,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 156,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 244,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 245,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 246,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 248,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 251,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 252,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 254,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 258,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 262,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 264,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 265,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 269,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 270,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 272,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 276,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 290,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 291,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 294,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 298,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 299,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 300,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 302,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 303,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 308,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 309,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 310,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 312,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 314,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 320,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 323,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 324,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 325,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 326,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 338,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 339,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 343,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 346,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 347,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 348,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 364,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 366,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 368,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 369,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 370,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 372,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 375,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 376,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 380,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 383,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 384,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 388,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 389,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 390,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 391,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 394,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 395,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 397,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 398,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 2,
+      "arm": "A",
+      "trace_sha256": "f530d0edd0642defb194cff5df22e2adfe3b80328069639e88ba464693eb3696",
+      "steps": 108,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 39,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 101,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 108,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 2,
+      "arm": "B",
+      "trace_sha256": "a1e005f001c3215e82fbcacfc5e2f04db10a6524e48f19100f68a917b5607003",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 44,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 45,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 47,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 48,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 58,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 70,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 71,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 165,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 166,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 194,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 195,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 218,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 219,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 231,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 232,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 250,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 251,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 259,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 260,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 267,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 268,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 271,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 272,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 293,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 294,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 300,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 302,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 353,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 354,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 379,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 382,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 392,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 393,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 395,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 396,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 2,
+      "arm": "C",
+      "trace_sha256": "ebebd07fc6cd840d5d34653829ec63acfe75088e4b913fd1241649815518ea6a",
+      "steps": 249,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 44,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 45,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 47,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 48,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 54,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 58,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 63,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 66,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 68,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 70,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 71,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 76,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 77,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 80,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 81,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 87,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 88,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 103,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 104,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 111,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 112,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 142,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 144,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 165,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 166,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 181,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 182,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 184,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 186,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 188,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 243,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 248,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 249,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 2,
+      "arm": "D",
+      "trace_sha256": "31fbefbb870608f00d68433e2d7b6dcb142188480b2b4bcd2c1747c53aae777c",
+      "steps": 98,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 38,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 92,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 98,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 3,
+      "arm": "A",
+      "trace_sha256": "4566a493f6acd54f7fbff62231b880b8e1622d8cb231c26e0111b8a68e137c5f",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 46,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 49,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 50,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 123,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 124,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 127,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 218,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 219,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 3,
+      "arm": "B",
+      "trace_sha256": "4901a479e7378ede563c0b1ae408cdcd5521fddaf5f011a7f08cef3aea839e6c",
+      "steps": 132,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 47,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 105,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 106,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 110,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 112,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 116,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 117,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 118,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 120,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 121,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 132,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 3,
+      "arm": "C",
+      "trace_sha256": "e8bb265b34ef892a677282d48df4c0ccc97810f7946722182e60654babca9691",
+      "steps": 128,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 47,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 105,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 106,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 121,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 128,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 3,
+      "arm": "D",
+      "trace_sha256": "3690fc369452e58c987f2da88bdd137d381c7171d643f3104fa6667369f32d26",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 46,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 123,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 124,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 127,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 130,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 133,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 134,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 140,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 141,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 168,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 169,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 192,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 194,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 202,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 204,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 212,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 218,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 219,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 221,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 225,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 226,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 236,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 237,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 238,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 244,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 246,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 247,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 248,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 262,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 272,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 277,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 299,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 300,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 314,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 315,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 318,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 320,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 336,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 337,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 338,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 340,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 343,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 348,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 364,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 366,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 386,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 395,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 397,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 398,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 399,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 4,
+      "arm": "A",
+      "trace_sha256": "3c443bf320f5dc9e9b9161e4147a6bd885a1ce5431fd89f2b9bd7a115311e66d",
+      "steps": 127,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 54,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 120,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 127,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 4,
+      "arm": "B",
+      "trace_sha256": "9c1244d3da2be9eec7945505fa1fb32c6f3bdd8c7927af70cf32a73c714a88dd",
+      "steps": 187,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 98,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 180,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 187,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 4,
+      "arm": "C",
+      "trace_sha256": "09ba151e1f10bed32cc6b4c0d5e3981e2eadabd9172bf3470afdac059386c5f0",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 76,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 78,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 79,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 82,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 83,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 104,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 183,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 184,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 185,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 186,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 265,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 266,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 267,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 268,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 270,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 272,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 277,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 278,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 280,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 282,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 284,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 291,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 305,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 306,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 307,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 308,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 309,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 311,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 312,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 314,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 315,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 316,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 317,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 318,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 344,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 348,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 393,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 4,
+      "arm": "D",
+      "trace_sha256": "363a7e294ab1713358035239879bd5a04274e168dc450d314b807a27475e5706",
+      "steps": 128,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 60,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 121,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 128,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 5,
+      "arm": "A",
+      "trace_sha256": "56200a1baeaf1e67ad7357b81f45112d3a05144b3039cd9af0cb1d5baa8992ea",
+      "steps": 163,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 76,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 78,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 79,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 82,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 83,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 152,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 156,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 157,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 159,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 163,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 5,
+      "arm": "B",
+      "trace_sha256": "74ba05f3dc52baf162b106a16138bb6f6fc2aa13720a50a609712dc615abae5e",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 102,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 105,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 106,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 121,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 122,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 130,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 132,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 142,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 143,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 159,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 160,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 161,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 162,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 178,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 250,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 262,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 274,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 275,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 5,
+      "arm": "C",
+      "trace_sha256": "874158e20af1082102b2561bd7a1ea8cf453f0b639153bd7ee7bbc236a892f26",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 98,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 147,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 148,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 152,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 156,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 157,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 159,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 160,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 166,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 167,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 168,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 170,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 186,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 187,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 220,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 222,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 223,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 224,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 225,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 226,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 244,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 245,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 246,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 247,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 248,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 252,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 258,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 262,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 263,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 266,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 269,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 270,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 274,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 282,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 290,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 291,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 344,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 345,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 347,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 373,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 374,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 5,
+      "arm": "D",
+      "trace_sha256": "ad10edbfeabab14d7ec7f87e81e21e342ffef5a2ef6a76a7daf88537766bcf5f",
+      "steps": 400,
+      "outcome": false,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 54,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 58,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 128,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 152,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 156,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 157,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 158,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 208,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 209,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 211,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 213,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 214,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 215,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 218,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 219,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 221,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 225,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 226,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 227,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 228,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 235,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 236,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 239,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 240,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 242,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 246,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 254,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 258,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 261,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 262,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 263,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 264,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 290,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 291,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 296,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 298,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 314,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 315,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 318,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 320,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 332,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 368,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 369,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 379,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 380,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 382,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 392,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 393,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 400,
+        "success": false
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 6,
+      "arm": "A",
+      "trace_sha256": "6cc0b2a495e3ba6bb43b683a784a9746fcf5996c5d66d96aa51458bddda123d9",
+      "steps": 120,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 56,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 60,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 61,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 113,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 120,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 6,
+      "arm": "B",
+      "trace_sha256": "a84862d4e15cd7add7325e21141b1a4caf08cf96721a5bbe762748ad0db8cc36",
+      "steps": 134,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 123,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 124,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 125,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 134,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 6,
+      "arm": "C",
+      "trace_sha256": "a0e4c36ce02f9324f049cb58f41e333100781a7b9f752017a2b2ebfa8d953cf6",
+      "steps": 125,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 116,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 117,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 118,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 125,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 6,
+      "arm": "D",
+      "trace_sha256": "f5b77e3530e40b5389785873026855613c01f4fffc00d6254905e6ee86983cb7",
+      "steps": 131,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 52,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 123,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 124,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 125,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 131,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 7,
+      "arm": "A",
+      "trace_sha256": "31e06c1e7d92868ce8fcdadda746e46e97ec8292226e224e9312714893e9f587",
+      "steps": 108,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 41,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 42,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 43,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 101,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 108,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 7,
+      "arm": "B",
+      "trace_sha256": "9ca242fe0760447516bfeea6dc14758e884a608759504d85790555a4e9440a07",
+      "steps": 121,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 39,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 105,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 106,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 112,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 121,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 7,
+      "arm": "C",
+      "trace_sha256": "0f8e77915faf2d65fa412233e785300cae82159e95506c127d5848827c04b158",
+      "steps": 112,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 39,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 40,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 41,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 42,
+          "event": "gripper_command_band",
+          "band": 0,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 43,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 104,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 112,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    },
+    {
+      "start": 7,
+      "arm": "D",
+      "trace_sha256": "50786c5b022e11cb1030184a4368999c5bd6d8ecbf60d733b16cfbfa8047f047",
+      "steps": 108,
+      "outcome": true,
+      "outcome_scope": "this generating policy only",
+      "events": [
+        {
+          "action_index": 0,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 44,
+          "event": "gripper_command_band",
+          "band": 1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        },
+        {
+          "action_index": 101,
+          "event": "gripper_command_band",
+          "band": -1,
+          "evidence_kind": "observation",
+          "contact_established": false
+        }
+      ],
+      "native_terminal_success": {
+        "action_count": 108,
+        "success": true
+      },
+      "unavailable": [
+        "contact",
+        "grasp",
+        "lift",
+        "loss",
+        "release",
+        "insertion"
+      ],
+      "image_attachments_supplied_to_editor": false
+    }
+  ]
+}

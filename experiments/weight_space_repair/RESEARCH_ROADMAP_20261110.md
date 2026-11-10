@@ -6,6 +6,18 @@ audit. This is the current decision map for the9 November
 and [WSP method shortlist](WSP_METHOD_NOTES.md). It does not authorize new compute.
 The external review appended to REVIEWER_HANDOFF_20261109.md remains unchanged.
 
+## Latest implementation update
+
+[Next-stage preparation](next_stage_preparation_20261110/README.md) is complete:
+19 admitted top-level run receipts indexed;225 distinct saved Square states
+consolidated with exposure provenance;32 saved command-event packs generated and
+trace hashes checked. Contact/grasp/lift/loss/release labels remain unmeasured.
+The disabled [qualification protocol](next_stage_preparation_20261110/QUALIFICATION_PROTOCOL.md)
+now defines controls, event semantics, boundaries and remaining design decisions.
+Boundary/empty/shape/nonfinite command-event checks passed. No new model calls,
+native steps or paid work. Billing reconciliation awaits provider records.
+Fault qualification and fresh editor audits remain pending, not completed.
+
 ## Current conclusion
 
 We have a working, audited direct-policy editing pipeline. An LLM localized an
