@@ -1,5 +1,12 @@
 # Paper 2 research completion plan
 
+Current status (10 November): see [completed-work and remaining-work roadmap](RESEARCH_ROADMAP_20261110.md)
+and [offline trajectory audit](trajectory_audit_20261110/REPORT.md). Calibration
+practice improvement failed to replicate on8 fresh starts. No run is active.
+Historical plans/results below retain their original scope; this update does not
+execute the full confirmation protocol or authorize new compute.
+
+
 Prepared 9 November 2026 from the reviewer handoff and review of its appended answer.
 Status: **implementation and experiment plan; no new execution authorization**.
 

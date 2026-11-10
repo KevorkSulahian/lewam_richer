@@ -1,0 +1,25 @@
+{
+  "status": "offline_calculation_verified",
+  "traces": 32,
+  "starts": 8,
+  "hashes_verified": true,
+  "initial_rgb_and_noise_prefix_verified": true,
+  "api_calls": 0,
+  "simulator_steps": 0,
+  "training_updates": 0,
+  "selection": "all8 outcomes; detailed cases are all3 B-vs-A discordances",
+  "visual_inspection": "All7 exported figures inspected; readable labels and plotted values checked against paired records",
+  "historical_state_hash_overlap": {
+    "original16": 0,
+    "rich16": 0,
+    "historical200": 0,
+    "control_preflight1": 0
+  },
+  "first_x_delta_mean": -0.07982510700821877,
+  "first_x_delta_range": [
+    -0.09130527079105377,
+    -0.07184596359729767
+  ],
+  "report_format": "Markdown with static exported figures",
+  "limitations": "No quantitative contact annotations; later trajectories are not matched states; bootstrap small-sample uncertainty"
+}

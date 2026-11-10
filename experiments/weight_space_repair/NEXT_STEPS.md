@@ -1,5 +1,11 @@
 # Paper 2 next steps
 
+Current: [full completed/remaining roadmap](RESEARCH_ROADMAP_20261110.md) and
+[visual trajectory audit](trajectory_audit_20261110/REPORT.md) are complete.
+Next research decision: qualify a reliable perturbation family and evidence
+semantics before fresh blind audits; alternate causal-rescue and negative-report
+paths are listed. No inference, simulator execution, training or paid run queued.
+
 Current: [independent calibration complete](calibration_independent_results_20261110_v1/RESULTS.md).
 Practice gain did not replicate: damaged7/8,LLM6/8,clean5/8,control4/8.
 No run active. Review perturbation qualification before any new preregistered study.

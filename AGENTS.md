@@ -1,5 +1,13 @@
 # Project collaboration preferences
 
+- Offline trajectory audit COMPLETE (2026-11-10): read experiments/weight_space_repair/
+  trajectory_audit_20261110/REPORT.md and RESEARCH_ROADMAP_20261110.md.32 trace
+  hashes/initial RGB/noise prefixes verified;0 historical state-hash overlaps.
+  First x command reduced onall8 starts(mean−0.07983 controller units),but1repair/
+  2regressions.7 exported figures,all discordant cases; contact causation unmeasured.
+  Saved-data analysis only,0API/0simulatorsteps/$0paid. Full stages0–7 completion
+  and future branches listed; no new execution authorization or queued work.
+
 - Independent calibration TERMINAL (2026-11-10):32 local episodes/8 fresh starts
   complete,0API/0subscription/$0paid,761.57s. Damaged7/8,LLM6/8,clean5/8,
   matched-coordinate control4/8. Primary LLM-vs-damaged:1 repair,2 regressions,

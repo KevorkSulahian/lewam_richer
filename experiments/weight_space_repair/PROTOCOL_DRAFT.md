@@ -1,5 +1,12 @@
 # Draft confirmation protocol (user-approved as proposed 2026-11-04; not yet frozen)
 
+Current status (10 November): see [completed-work and remaining-work roadmap](RESEARCH_ROADMAP_20261110.md)
+and [offline trajectory audit](trajectory_audit_20261110/REPORT.md). Calibration
+practice improvement failed to replicate on8 fresh starts. No run is active.
+Historical plans/results below retain their original scope; this update does not
+execute the full confirmation protocol or authorize new compute.
+
+
 Status: DRAFT for sign-off. The confirmation study has not been executed. Freezing requires an
 explicit decision on the open items below. It follows `PAPER_OUTLINE.md`
 sections 4, 6 and 7 and its minimum-evidence gate.

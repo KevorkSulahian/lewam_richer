@@ -1,5 +1,12 @@
 # Paper 2: current WSP evidence
 
+Current status (10 November): see [completed-work and remaining-work roadmap](RESEARCH_ROADMAP_20261110.md)
+and [offline trajectory audit](trajectory_audit_20261110/REPORT.md). Calibration
+practice improvement failed to replicate on8 fresh starts. No run is active.
+Historical plans/results below retain their original scope; this update does not
+execute the full confirmation protocol or authorize new compute.
+
+
 Latest: [Retry180 results and plots](WSP_RETRY_180_RESULTS.md). Both natural
 sessions now completed correctly. Original tested1,536 MLP weights; FIT-rich
 tested one gripper-flow bias. Neither candidate repaired its failure; both were
