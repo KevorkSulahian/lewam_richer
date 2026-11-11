@@ -1,3 +1,7 @@
+# Failure-enriched FIT oracle screen LIVE (2026-11-12)
+
+User do it authorized a new bounded screen. Contract/PLAN: experiments/weight_space_repair/enriched_oracle_20261112/.64new sharedFIT starts,128baselines completed before selecting up to32source/start cases;selected cases get exact replay/oracle/release-only. Maximum224episodes/89600actions/8h/180s each;0API/0subscription/$0paid/no retry. Output artifacts/research_v2/enriched_oracle_20261112_v1;archive/log in sibling _preparation. Check exact intent/progress/selection/completion/failure before any continuation;never duplicate. Oracle and rollout reused unchanged;selection FIT-only and locked before interventions. Prior scopes closed. No automatic fitting or added starts.
+
 # Oracle bottleneck screen TERMINAL (2026-11-12)
 
 Read experiments/weight_space_repair/oracle_bottleneck_20261112/REPORT.md.128episodes/25737actions/2684.02s;640artifact hashes verified,76full replays/20prefixes/32feature replays exact. Original14/16→15/16:one specific repair(newFIT011),0regressions,below2-start progression rule. Rich14/16→13/16:0repairs/1regression;failed cases never triggered. Original trigger probe AUC image.733/head.718/clock.728;not a benefit detector. Rich coverage insufficient. 154scoped tests pass. Real fitting/independent evaluation NOT RUN;no qualifiedFIT bank.0API/0subscription/$0paid;scope CLOSED,no retries/automatic additions. Next proposed failure-enriched FIT screen must be separately frozen; no posthoc gate relaxation.
