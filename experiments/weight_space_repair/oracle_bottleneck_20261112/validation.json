@@ -1,0 +1,24 @@
+{
+  "tests_passed": 154,
+  "seconds": 16.49,
+  "warnings": [
+    "optional ale-py unavailable"
+  ],
+  "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
+  "native_process_exit_code": 0,
+  "verified_output_hashes": 640,
+  "full_replays": 76,
+  "intervention_prefixes": 20,
+  "baseline_feature_replays": 32,
+  "figures_visually_inspected": true,
+  "artifact_sha256": {
+    "results.json": "7c9be7f9f5d0e776ab064d2700a9ff25974791cb0b44d162cecbb6fbbb0c53de",
+    "separation.json": "1c88b524c81abf0cc87d178f4b993e485a77279d1565b57acceb0ca613ad0b4b",
+    "outcomes.png": "9a80a310507658cdaec0779948ca0e11daa30e6e5fbfcd6d7f81c82a6a54f501",
+    "probe.png": "053d16363a02491c318d27f904a97fa746441657f5959e9b871ee4093956eaa6",
+    "REPORT.md": "81d48accbd4f17d6ba6ecfcca9be22e40a35e87a216dac855562b3e214a2bda7",
+    "PLAN.md": "417e53f055a3d00532c56e80d497d2098cbec8e064d6b0ef47048699b6adc6e6",
+    "analyze.py": "6da89aa4f0d65c6ea73f0e764837e1c86f966641d4b081102a2b2064c7dc591e",
+    "closeout.json": "67173c47132d4af5364d67da2041ffae0048fe5a36c95b5465a2a78a09093f33"
+  }
+}

@@ -1,3 +1,11 @@
+# Oracle bottleneck screen TERMINAL (2026-11-12)
+
+Read experiments/weight_space_repair/oracle_bottleneck_20261112/REPORT.md.128episodes/25737actions/2684.02s;640artifact hashes verified,76full replays/20prefixes/32feature replays exact. Original14/16→15/16:one specific repair(newFIT011),0regressions,below2-start progression rule. Rich14/16→13/16:0repairs/1regression;failed cases never triggered. Original trigger probe AUC image.733/head.718/clock.728;not a benefit detector. Rich coverage insufficient. 154scoped tests pass. Real fitting/independent evaluation NOT RUN;no qualifiedFIT bank.0API/0subscription/$0paid;scope CLOSED,no retries/automatic additions. Next proposed failure-enriched FIT screen must be separately frozen; no posthoc gate relaxation.
+
+# Oracle bottleneck screen LIVE (2026-11-12)
+
+User authorized failure separation/oracle/observability/conditional compilation. See experiments/weight_space_repair/oracle_bottleneck_20261112/PLAN.md and LOCAL_CONTRACT.json. New16 FIT starts,2sources×4arms:128episodes/51200actions/6h/180s each maximum;0API/0subscription/$0paid/no retry. Output artifacts/research_v2/oracle_bottleneck_20261112_v1, archived source/log in sibling _preparation. Never resubmit: inspect exact intent/progress/completion/failure. Previous120episode screen remains closed. Real fitting requires prespecified causal and observability prerequisites; no discovery correction fitting.
+
 # Transport causal screen TERMINAL (2026-11-11)
 
 Read experiments/weight_space_repair/transport_causal_20261111/RESULTS.md and STEP4_STATUS.md.120episodes/27711actions/2904.29s;30full no-op and120prefix replays exact;360output hashes verified. XY attenuation original10/15→9/15 (2repairs/3regressions),rich11/15→11/15 (1/1);all repairs shared by Z control. No qualified mechanism; step4 realFIT fitting/candidate/independent evaluation not run. LP/ridge/bias compiler tools synthetic-tested;150tests pass.0API/0subscription/$0paid; scope CLOSED, no automatic retries or followups. Review of nathanrs/weight-space-lp in LP_REVIEW.md.

@@ -1,0 +1,1130 @@
+{
+  "api_calls": 0,
+  "definition": "Exclusive descriptive hierarchy: native success; any on-peg; raised grasp loss >6cm from peg; held raised <=3cm from peg; other raised; no raised grasp. Thresholds ours, exploratory.",
+  "distinct_physical_starts": 16,
+  "groups": {
+    "original/attenuation": {
+      "held_near_peg_unfinished": 2,
+      "raised_other_unfinished": 1,
+      "success": 9,
+      "transport_grasp_loss": 3
+    },
+    "original/axis_control": {
+      "held_near_peg_unfinished": 1,
+      "success": 12,
+      "transport_grasp_loss": 2
+    },
+    "original/converse": {
+      "held_near_peg_unfinished": 2,
+      "success": 11,
+      "transport_grasp_loss": 2
+    },
+    "original/noop": {
+      "held_near_peg_unfinished": 2,
+      "success": 10,
+      "transport_grasp_loss": 3
+    },
+    "original/saved_source": {
+      "held_near_peg_unfinished": 2,
+      "no_raised_grasp": 1,
+      "success": 10,
+      "transport_grasp_loss": 3
+    },
+    "rich/attenuation": {
+      "held_near_peg_unfinished": 2,
+      "success": 11,
+      "transport_grasp_loss": 2
+    },
+    "rich/axis_control": {
+      "raised_other_unfinished": 2,
+      "success": 10,
+      "transport_grasp_loss": 3
+    },
+    "rich/converse": {
+      "success": 11,
+      "transport_grasp_loss": 4
+    },
+    "rich/noop": {
+      "held_near_peg_unfinished": 1,
+      "success": 11,
+      "transport_grasp_loss": 3
+    },
+    "rich/saved_source": {
+      "held_near_peg_unfinished": 1,
+      "no_raised_grasp": 1,
+      "success": 11,
+      "transport_grasp_loss": 3
+    }
+  },
+  "input_hashes": {
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_000/attenuation/stages.json": "d5f05fbd3a2b3a45ddacb76c63810e8c83179d7f2efd7875ef879c9484b3cde2",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_000/axis_control/stages.json": "40003740518a736954aa076bb73fcdac323e36fffbb9da7da8328a974e439a27",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_000/converse/stages.json": "808aa55cd969bfe593b1cc058956430d1ba3d55ec3d269cb7d8af5e647fc6478",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_000/noop/stages.json": "afdbf859d939611040bf4c279f8bfc8a328f95e903657e680111276b5c468a9e",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_001/attenuation/stages.json": "a175b70a619273f248118229789d9d649f5da58384f33241aa8cc5c103ca865a",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_001/axis_control/stages.json": "838a52a6d51cc2cb0e32701416a3cdf93031d23ec36d1a5c0fbd84a4c61555f1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_001/converse/stages.json": "9b0133edb910fa19936c335099286b7f000bb86db4be27763df5e074452d7c4b",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_001/noop/stages.json": "23b01c667a7f0a55e5cb94348db06a26731e027d0cc95968d83e6ce89f809eec",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_002/attenuation/stages.json": "374d22fde564238b5da50c5b69c3e9871c2a3294f6d30acf66791451b5d3c8e1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_002/axis_control/stages.json": "430a7e3139254c7d4fffa9f485ba08035b1c2569df8b4c96fcb8f149cdc526f8",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_002/converse/stages.json": "02feb170dd703eb49aff645fdd10064102de5e2c30f52ed6885b094e079434b1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_002/noop/stages.json": "f4bc779a647d449798ddb15a47f8bafcea60f3425fd61a9d38e28a0f8e0c2f76",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_003/attenuation/stages.json": "0ccbb0c73b8131d570c231ff286d62c02aa8c88a278c943177603c13572f0eda",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_003/axis_control/stages.json": "fd54edb873e7cb1cdf9c42a43a1efcef4da3bcafbbc3c03ed366661883950bbd",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_003/converse/stages.json": "1e92fe0ac414dd1435fc00838623f1dad5b558f4a681ba27423eec34e89758c1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_003/noop/stages.json": "60afb35b942128dab173bfe4a340ed5c3f8e635f12a46f3731750f6c38868d2c",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_004/attenuation/stages.json": "d9c814032ca06be1c9e1c7eec094722b1d31cd04e4bc1ca5fb0072ab0d271684",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_004/axis_control/stages.json": "5c71b845a9e8f806908e18331b30daf105e42efa4197f577859ecfcfe7f00872",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_004/converse/stages.json": "786dc32214cd8c42b8d94093f04ed8b9aa2c99632be75461305ad659e08b6f92",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_004/noop/stages.json": "4965009f6641e25c46936c154785305f00cc2416eaa8efadbe65b7dcff45ad84",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_005/attenuation/stages.json": "16acd940516f229f377d16b26f9306246069b127d1938ca3a17f7d5363177e6a",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_005/axis_control/stages.json": "7f6989672874864d309ed38c2232197a84a261574275b43e34ec0d181750f7ec",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_005/converse/stages.json": "761ea3e8fc9a3bda5cdb4e42111782422383e74d09a76ef3e019f08efe41f642",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_005/noop/stages.json": "0d0d79de221a2ec47773bbbce52b338456b8d5c61900540f10a4a13dc977fe7f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_006/attenuation/stages.json": "cffba2711e07903500016080f3147e85aa5250dd8d3478db8ca13ddcf9e39197",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_006/axis_control/stages.json": "bcc673948e72b7ea1a2ca4c07ec3710fca9733c51e193428d5cb2c37b28019d8",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_006/converse/stages.json": "2aaac970f92ecffdad48910b73c3f72b10de305244358c9b7cb3d53a3ff42311",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_006/noop/stages.json": "79c5fb3ddfc9c14c06e97b023ed4a859b4353a2c7d7918775bae9cd8084c9335",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_007/attenuation/stages.json": "ac988e39c06cec120454aa33ac09fe3184306b21c76e0f460478f68c2c63793f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_007/axis_control/stages.json": "298824f28c49cb508bbe4d686b051a1bb2f666a00af38707028009c74bdf7219",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_007/converse/stages.json": "6e33be132ca59b98e45daddd9859d090c1b2ad153aa72c7c46c82b08bf1e4c07",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_007/noop/stages.json": "9a31f9e7219cd445daf4e69c0e8a2f6152c1009acd5a35d8789e6da842cccd35",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_008/attenuation/stages.json": "48a5e3ec502c5151725f5a32cff82388d4576a45e9f49a1d655d7c21941a0e1a",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_008/axis_control/stages.json": "2c316150970c16e2ece9988071e46157237eca26580447a8c0924d12acbb6511",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_008/converse/stages.json": "d2969c6d987ced02a08132fe0188882de49bf7fe8e4275e3e6697f44dc9f1a52",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_008/noop/stages.json": "359418c915d2480ba0550adece90e83f5f9e075419cae2733e676a3b62d938cc",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_009/attenuation/stages.json": "44227f33fc27bcb59430bbe0d0ce5d492a10422889638632f7e765ba0a2ef32e",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_009/axis_control/stages.json": "aeb142b1077ea07b90cbc87f346d650ae4b28b7b25cb35c9de8617656a7beced",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_009/converse/stages.json": "3ca5a354dacf852eda71b68685e0d6b5d4796c5b9e7485a851ccd3d56deaef9a",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_009/noop/stages.json": "0944509b122c610e1e4a6019be0380e5e439e3398a123cd7f710a30f5d3601f0",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_010/attenuation/stages.json": "9f9ac252ce5f25f6261a9dd9aa47552f1322175d5ffcf6f6887eb57c874eb63d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_010/axis_control/stages.json": "53d58e8fb11df8a5b2474f9ea07d8d43290b8747cb34964d60d3a0ee93d8b0c6",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_010/converse/stages.json": "4428b2def89d0bad1c99860933fb7933d78bca496f5326c3e127bfe6447c89f0",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_010/noop/stages.json": "aba27bce6ad990843828e340cadbaaf5d37daf21d428f8e804df2fb0f84bb974",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_012/attenuation/stages.json": "3b9805f55ba73b70ccf58a62de50e779ad9d257a4a2aabd73d58f8740b5a054b",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_012/axis_control/stages.json": "16431e3313237ee05beb15f27457ea3935f5e1b2c352af91a88af7a3f572c480",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_012/converse/stages.json": "4278eda164faed7e002651fb3bd8d57d0109bbde12ebdaf1a67c8a42d0523287",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_012/noop/stages.json": "bcef054ea9f9b18b9448e753a072c422a04db1ca3e6a2919da17e6b60024ef73",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_013/attenuation/stages.json": "1c5506e747b03bf56a36ba0735fe985172fea77c910927e4c552d4b0432204f5",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_013/axis_control/stages.json": "03bdc55d07ff86e9dd30356c7646c41086790c08c97efe9444255400c9662198",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_013/converse/stages.json": "5c28306051551ee165dea37352d0b8c048811322dc1fa4effbe59b1ab42e83f1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_013/noop/stages.json": "6e27cde6c5df1018ee5edb681a9fe2bc048f808dfa1ee152accea4bf1ba7116e",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_014/attenuation/stages.json": "71c2cf843e38038740dd806c1ad60c415267f90fc2b7530c03f215832eac0850",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_014/axis_control/stages.json": "b26d75ffb909a34229d818b3c780ed6591d378754170606e846e9c7e606a48a3",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_014/converse/stages.json": "f99b9e7b8954db356a5e8ca0696f995692ac25b5c155e41e95f9ddfe5681162d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_014/noop/stages.json": "7268c12f7c9315e99b15c1b1cb4ec26a9b245a8027022d59fb86deb817ef1a3d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_015/attenuation/stages.json": "a0a9c237c206a946a184db3ff5be6ef7dacd525345a087530b47f5bc7d2051f0",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_015/axis_control/stages.json": "dc150a077c26fca9f04541973f59f6281c69da5f9dda56032a05f5ae160f418f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_015/converse/stages.json": "2bf4212fc2744824f6dc7451aa20b8313bcf8936264a132ab1e2280ea4bd6f6c",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/original_015/noop/stages.json": "4a1c2dee691c429bba68bd75b6616134420722e98bce12ab439cb647e5a33d1b",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_000/attenuation/stages.json": "adb5d3e13fca8ca6652ca2147469f99fe01f3c4236af3984f667d6f1c19e61d5",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_000/axis_control/stages.json": "351017f82df87dacfae4880d9eac16e903f99f07100dff27cd0aecc13a63888c",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_000/converse/stages.json": "66dfae83ecf1a4e6eb38739aface67c496a3121847a74c6c7fb99caf3f814aa7",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_000/noop/stages.json": "7820fba85abdc69943beae59c7eeb46f1d6d3707ac0287c7c0422dc6d9a2d127",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_001/attenuation/stages.json": "ef7cfb0b2da1166442966c3fae614709218f17eb55f8b7dee1aa519f6707de4f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_001/axis_control/stages.json": "6ed3383acdc6695558f0c200feec2fbacab06a5ee2f9796f4d97b19b25f6f267",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_001/converse/stages.json": "a20405ddf5771a0023aa42a32fcfefe91287f2b4f2432eb08fa4a725facc30c7",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_001/noop/stages.json": "0b60d87e5b376e0cf5b6b5d2fd956a13f96eab18938842af893955c43e27610d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_002/attenuation/stages.json": "9a7149ff1dd3284d67ace331b8565a393856d56f5ff1316c7be173c5c56ced26",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_002/axis_control/stages.json": "e5a48100265e7280da5ca03184770908f09773e3aa8dfd517814b36d791d7caf",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_002/converse/stages.json": "205489ba5fb9ef607036dd0e0bd64293a084888ac039d69bca28b0914ce3b3ee",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_002/noop/stages.json": "e9ac4e73ba9d21aa7b67f9244a224c4fa0867a7c584cacf0eb22be3a8f77c745",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_003/attenuation/stages.json": "6ac44bbc7a397f7ba08816d5ceef7a58db6ad11b83e6a61476e5543aac952140",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_003/axis_control/stages.json": "fa1c01e20b6904a1f9b9cc407c1d8291ff73ef8b33d980de37b91a724516ffaf",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_003/converse/stages.json": "d934f8bb3b2fd6e5404b4cab599afd80b0dad35550992c0387d7926da71cfc96",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_003/noop/stages.json": "d89020874fafa918e463e9e5dd1cf9046ab59b3ec03a4a43fc1fb1cd0e5c15f3",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_004/attenuation/stages.json": "74dbdd28626438c7cde54e20188afc530961e90175ca040d52dc9c421ce21db1",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_004/axis_control/stages.json": "9893876d38f17a41a6cc3123abcd4bf7a8f0aeb14a1c331cd382b9024793f55e",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_004/converse/stages.json": "b891a10cc4e132cc31070a7e149b9fd27c10f7c63d01110eabe66527f094783a",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_004/noop/stages.json": "4928dbd90505f4fc1141af0ded411b8dfb76a15d035c06584cb2807856f88bcf",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_005/attenuation/stages.json": "fbf73ae0d94c7d8a5710ae1c3f079e8e20f3d18a1bf092d1008af06c33bd06cb",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_005/axis_control/stages.json": "aa009ccc0fe01954f3ea4b46d9532beb9c909efedff95d42e63955dee1839872",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_005/converse/stages.json": "87c7e1aa8baa65f3cf1fe8682f278d68c081a8b7a98a927b495fd698678345de",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_005/noop/stages.json": "de64fb4302e988413953155987f1301e7ee21bcee96d482fd620e704b28d7102",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_006/attenuation/stages.json": "766b9b82b22110b64970fa812921da19a94ec49e581e0fca973efea4f22ac770",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_006/axis_control/stages.json": "edccb2e426656a2db08c200578643b4dae6907c791ddc0212a268b3e41bed060",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_006/converse/stages.json": "3982b440809bf41c2b8ae31f1293079b71578e025e1cb8ff36c3f4cc83e6f6f6",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_006/noop/stages.json": "7a51c1b26b01691b1fac0deca7e2aba63a486c3930450ba71d3c9066f013644f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_007/attenuation/stages.json": "94891b256c6aac891666899689f409b0670a625451f98eba6aec1ed035aad0f8",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_007/axis_control/stages.json": "0293705bc549d40c84f6973bcff4d394f887344168b2f2a6a48714f82fe28757",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_007/converse/stages.json": "d104ef763180b136a5506e8b50376d93d8fb1a28abc63bb24700eae8031b995f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_007/noop/stages.json": "231729963516b68541d46335aeb767bfc136825c692846117d64a55f8bd37e59",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_008/attenuation/stages.json": "0d89ac4eeb83351b23fd3b3b66ccab1feba7f6c45efd6a84e46f0eaea51c979c",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_008/axis_control/stages.json": "f5cfed56428e1cdb110d8c9a7523055ec9effeec08ba39aed5155ef8d714b8b6",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_008/converse/stages.json": "bcee2e8304e872cf6601e98d5a3ecbb9e72843754a532de2b3ce2ef73ddbbe1d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_008/noop/stages.json": "ec1a461b79e38f20382313bdf188b41e32632a5dbbb41fb2170287d40396bdfb",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_009/attenuation/stages.json": "1b715d58bfd5c76de7b8feae5a94c61aa3b423ab6e946c111a229bda403a5c4b",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_009/axis_control/stages.json": "d917b25836e39ed80561660aa722fbbba74b88c84131b7633a5263153dbfe569",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_009/converse/stages.json": "96d60cdba3eed63e22565d55bddc5380554d158b696dc63c458cfc259fd92665",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_009/noop/stages.json": "abcd38a52a2d19372d0d3d975a1e18b7a4cc1e7f4a04d2e13964a2d4c8c70ebd",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_010/attenuation/stages.json": "36ede081c8a835bd1679b2c23db9c02a192b8aaca609ed62426a36b317b62e63",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_010/axis_control/stages.json": "f329c351597954e0d908cffda6ed7bf2f1a322fea12a2bdf235bcf15c33e2395",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_010/converse/stages.json": "cd16e296fb36135d77539266047e38741b20f6d15cede4045e64875d2863d6f2",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_010/noop/stages.json": "58af9748636497bf9d3804ff1d47d7e1f23cc9c0bc3fc2d46da5067a93a98caa",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_012/attenuation/stages.json": "c0c8530a88d0d68a030c38a791927e5f12c2c0fd737b2ac03f5a44ef6326b1b7",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_012/axis_control/stages.json": "192ed9aab8d0369b3da0d03bedbb3b2722c5ef4934cc3e4d6991ee952bb6b7d2",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_012/converse/stages.json": "d3e5752b2e1b6cb1bdc92f0c6191ac0c5c8b5447836e6721552ddbeaca2a0774",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_012/noop/stages.json": "bfbd754282061d269221b31d4d5ed41b6c25904ec752fd5679d1155084ffd932",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_013/attenuation/stages.json": "c271fa62e37855effd00867d253bca115e8333b3e0533a557e49ee823e2580fd",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_013/axis_control/stages.json": "fa056b54d061eb399f0c49cde17a2723d5147ebbfb64e983ba726118300cab83",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_013/converse/stages.json": "914afe5a1168cfc211e70b45a1a280d1aa4d24ad983346247cfb7159badd77cf",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_013/noop/stages.json": "d314751df9bcde6e7766686c2e5a9987185a1923c859fa1bf10da4ff127a0f3e",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_014/attenuation/stages.json": "762f07772ddf558248d06d43da2931a15dad50303809c15cf29cd0f599d3fbba",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_014/axis_control/stages.json": "b67d5763bbd6c2a3cddc383d2f3aa6aec47a380755ebe75374142e7fc39e02df",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_014/converse/stages.json": "b6f2685a6edfefe0b8c69f2afae88752911edc77fd2420253e6a828a7806c63f",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_014/noop/stages.json": "0d5d0bc189a8a91d49e6d99370ba45f495edcf02093293686dbfbe70c510b950",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_015/attenuation/stages.json": "8d50efad3212828f473c805f170f2bbfadc04949928cfacb86499190b76ec0c8",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_015/axis_control/stages.json": "fa533918bc863f15e906952e15f4500d59935091ebcb78fb09da412037ee5e64",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_015/converse/stages.json": "ba377a05fcb2dd0cf8e29dab40fd15d13ac428abfa23f88c92e0936c7123d37d",
+    "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1/rich_015/noop/stages.json": "68d1cc4f1b4fb13f7919dcfb8b89b3bd2a08cf672cc4f8b61238ff3b7e51857b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/stages.npz": "2663f3007fa36dc01ddf197397394095e8bf2b9c5a223b2182b84a34c04dc887",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/stages.npz": "850add3fa1abbfd9776e2758a3e914eb2d5ed0be73bc20b64eb1d84631a6db52",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/stages.npz": "026392358f5d3a8a2a128f368a3b1a1cc1c9b7c697951560afeb77a84d275b3f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/stages.npz": "c38cd795b9bf863a668ad810f20c1134a58d4ce6ba735852a7af039a25ff87d3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/stages.npz": "0d58bf334d152e14b4363eef7fd3613fdbf31cbc68608b14b235c9808380dcba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/stages.npz": "18e3be6207d01f962ad0202f4f7b49114917ea383fc3c66874a15fcbcfc8e330",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/stages.npz": "f22120702d7b14c9100e99d12cb64f0fb0082cb17d59e7d649e9600627fb5d8e",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/stages.npz": "471dad11d95215111682dc6b11c78c8ecbe9296c107cc5bfedb6910d5c772b94",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/stages.npz": "1406be2c3d6f09215a23ac3d7cde9266fb2f887864beccbf836d3535ccd35691",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/stages.npz": "93ec16034c9c71a19e8bc1c08d4e7d1d4a616dbab6de3b90799ec5224157a538",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/stages.npz": "08b310faf6a3f3d2a5653b9933f7eef37d4d315d0a612995bd8716c94ffcceea",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/stages.npz": "b222dad18104ec0377d49bccc76b70c880faf8323a1c895eb0f88f9b8c317198",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/stages.npz": "c4aa9875e6c497f873e6fad79b540c4e3f1f577f378d39833a4d296716aef0ba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/stages.npz": "51e9e6a0fcf091e6fb578e8e1dd0dd6812c7e0f37ddee7b6bb739be7ec564368",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/stages.npz": "c2c0cfb490f70e638e826273d00347a82b8167959f3f37c0c4957a08c2818388",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/stages.npz": "2d6f03c8a66bde0fc1d4d199be317f96d9b9ebda6c2256ea86fd940213d2e16d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/stages.npz": "0060a7577b011e75da35d89b3d487173b3e312cb8478f2a844e4543972491943",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/stages.npz": "a144fce6407940239c6149f9d57a252b7ab8fb6f3cbd21d39d40cdee01ef81ab",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/stages.npz": "5a64f69bce0ed883c6231728e7214f3553edafa6eab145a1b447afda0134dc17",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/stages.npz": "ea684d141c588fa68b2317807311577bb55e70cb136f0920f089030b6a329b89",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/stages.npz": "026a104e88f89af83b3bbf7cf6fb4d1e222f91122aea5ac1f179e81e0f7e5fe6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/stages.npz": "bf938a694bce18a6be76164ac7cf96cc777ba5a10dfa70c2716eef9aa88cd671",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/stages.npz": "e37593d14cea0c8af78b631fb2c5780be4e9a3be83824cea78027f2289859875",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/stages.npz": "af9183775d64ce9163be7f73da44e8c69218815fb0f1609776bd1ce4ee3d7ac0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/stages.npz": "056eb57e63f228c97efbfdbdddf3ab4ecc4f9ffd18e9ff6c5629e10007bc15ed",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/stages.npz": "4084e6a67d14a14fadf6a305e4d0a264699c31bd00fe60bd68ae41c6edb341ae",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/stages.npz": "9c20d67a345880496130983af6094ead3ab7d9d8d57e3e7cf47dc8b5253049e7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/stages.npz": "691273e46eeb2905b6450b27d095e601b694b1497187236d08c109252e7db93b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/stages.npz": "0817ace6eb4deb32c724beec399580df6cfb1c3ad5f02308649e291438566353",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/stages.npz": "49a882ad3a62ccd96cf1f5061f1443984e9e8d42698402d8de69049447a44fce",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/stages.npz": "1b26739930f15a8cbae414922224a8b881496eae818f8fb618e4a5fbb7a544c6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/stages.npz": "5c099f4e99d4d968d71bb9d71a3319b2e97ce9f2617ada6330a91d72ffd11098"
+  },
+  "rows": [
+    {
+      "arm": "saved_source",
+      "category": "held_near_peg_unfinished",
+      "index": 0,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 1,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 4,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 5,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 6,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 7,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 8,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 9,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 10,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "no_raised_grasp",
+      "index": 11,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 12,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 13,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 14,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "held_near_peg_unfinished",
+      "index": 15,
+      "source": "original"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "no_raised_grasp",
+      "index": 11,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "transport_grasp_loss",
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "success",
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "arm": "saved_source",
+      "category": "held_near_peg_unfinished",
+      "index": 15,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 0,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 0,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "held_near_peg_unfinished",
+      "index": 0,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "held_near_peg_unfinished",
+      "index": 0,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 1,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 1,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 1,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 1,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 4,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 4,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 4,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 4,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 5,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 5,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 5,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 5,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 6,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 6,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 6,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 6,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 7,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 7,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 7,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 7,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 8,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 8,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 8,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 8,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 9,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 9,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 9,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 9,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "held_near_peg_unfinished",
+      "index": 10,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 10,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 10,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 10,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "held_near_peg_unfinished",
+      "index": 12,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 12,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 12,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 12,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "transport_grasp_loss",
+      "index": 13,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 13,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "held_near_peg_unfinished",
+      "index": 13,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 13,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "raised_other_unfinished",
+      "index": 14,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "held_near_peg_unfinished",
+      "index": 14,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 14,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 14,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 15,
+      "source": "original"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 15,
+      "source": "original"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 15,
+      "source": "original"
+    },
+    {
+      "arm": "noop",
+      "category": "held_near_peg_unfinished",
+      "index": 15,
+      "source": "original"
+    },
+    {
+      "arm": "attenuation",
+      "category": "held_near_peg_unfinished",
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "held_near_peg_unfinished",
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "raised_other_unfinished",
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "raised_other_unfinished",
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "transport_grasp_loss",
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "transport_grasp_loss",
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "transport_grasp_loss",
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "transport_grasp_loss",
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "transport_grasp_loss",
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "success",
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "arm": "attenuation",
+      "category": "success",
+      "index": 15,
+      "source": "rich"
+    },
+    {
+      "arm": "axis_control",
+      "category": "success",
+      "index": 15,
+      "source": "rich"
+    },
+    {
+      "arm": "converse",
+      "category": "success",
+      "index": 15,
+      "source": "rich"
+    },
+    {
+      "arm": "noop",
+      "category": "held_near_peg_unfinished",
+      "index": 15,
+      "source": "rich"
+    }
+  ],
+  "simulator_actions": 0,
+  "trajectories": 152,
+  "warning": "Repeated interventions are not independent starts; categories do not identify cause."
+}
