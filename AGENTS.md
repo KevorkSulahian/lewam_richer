@@ -1,3 +1,7 @@
+# Latest weight-space repair milestone (2026-11-11)
+
+Complete-outcomes v2 driver integrated and locally tested; archived drivers untouched. Saved-data first-loss and transport-stage audits cover all32 trajectories/16 starts. Phase confounding weakens the speed hypothesis; no established repair mechanism. See experiments/weight_space_repair/evidence_refresh_20261111/REPORT.md. Steps3/4 prepared as disabled protocols; native adapter, FIT targets and fresh concrete execution authorization still required. This milestone used0API/0model predictions/0simulator actions/$0paid. No automatic runs or retries.
+
 # Project collaboration preferences
 
 - Diagnosis-only scope TERMINAL (2026-11-11): see experiments/weight_space_repair/

@@ -1,0 +1,15 @@
+{
+  "tests_passed": 144,
+  "warnings": 1,
+  "warning": "optional ale-py unavailable",
+  "seconds": 12.96,
+  "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
+  "live_api_validation": false,
+  "new_simulator_actions": 0,
+  "new_api_calls": 0,
+  "artifact_hashes": {
+    "results.json": "d101fe24e7679fb2a0a4db85d3ed2ef55ce4bd4cf712c5115b834f2c70b032ab",
+    "phase_results.json": "3da158b2502c59a4edfd41d5f919d3841977f58c2df516f7389111510c0d336d",
+    "speed_comparison.png": "1dad8ff89adc27c2d7d6ec1749d4debdbf7872b3aa7142f026d9848e58e38103"
+  }
+}

@@ -1,0 +1,2350 @@
+{
+  "api_calls": 0,
+  "groups": {
+    "original_failure": {
+      "eligible": 5,
+      "metrics": {
+        "hand_nut_xy_before_cm": {
+          "max": 6.833992331371032,
+          "median": 5.81255625449997,
+          "min": 5.785661256192625
+        },
+        "hand_nut_xy_change_pre_cm": {
+          "max": 0.18004493368812546,
+          "median": 0.0492838735755341,
+          "min": -0.013127738655396848
+        },
+        "hand_xy_speed_pre_cm_s": {
+          "max": 27.90803360874483,
+          "median": 11.4785433485104,
+          "min": 0.7321552156339378
+        },
+        "nut_peg_xy_before_cm": {
+          "max": 27.988606798786325,
+          "median": 14.254115194334219,
+          "min": 1.7707760276436395
+        },
+        "nut_tilt_before_deg": {
+          "max": 37.844903765658415,
+          "median": 7.907435763250593,
+          "min": 2.499063105587489
+        },
+        "object_xy_speed_pre_cm_s": {
+          "max": 29.398242893444426,
+          "median": 12.419859248912505,
+          "min": 0.6043926459577462
+        },
+        "pre_gripper_mean": {
+          "max": 0.9991544485092163,
+          "median": 0.9936903715133667,
+          "min": -0.21323414146900177
+        },
+        "pre_open_command_count": {
+          "max": 6.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "relative_xy_speed_pre_cm_s": {
+          "max": 2.8343285371820506,
+          "median": 2.2009179053535095,
+          "min": 0.5004760283951076
+        },
+        "rotation_command_pre_mean_norm": {
+          "max": 0.22852352261543274,
+          "median": 0.2048756629228592,
+          "min": 0.029855459928512573
+        },
+        "translation_command_pre_mean_norm": {
+          "max": 1.3057234287261963,
+          "median": 0.7079527378082275,
+          "min": 0.1843269318342209
+        }
+      },
+      "trajectories": 6
+    },
+    "original_success": {
+      "eligible": 10,
+      "metrics": {
+        "hand_nut_xy_before_cm": {
+          "max": 7.897792961028285,
+          "median": 6.040018986977704,
+          "min": 5.516462779748136
+        },
+        "hand_nut_xy_change_pre_cm": {
+          "max": 1.0297884810411329,
+          "median": 0.05641941553284208,
+          "min": -0.025702475688915705
+        },
+        "hand_xy_speed_pre_cm_s": {
+          "max": 7.800819713696367,
+          "median": 2.7318196943492823,
+          "min": 0.8504438252629754
+        },
+        "nut_peg_xy_before_cm": {
+          "max": 0.9482352604523748,
+          "median": 0.7232689704497859,
+          "min": 0.13525806259975917
+        },
+        "nut_tilt_before_deg": {
+          "max": 18.557708828890913,
+          "median": 5.429592148717162,
+          "min": 0.5131124834890707
+        },
+        "object_xy_speed_pre_cm_s": {
+          "max": 4.86864743561496,
+          "median": 2.1170989858949523,
+          "min": 0.6775439871529698
+        },
+        "pre_gripper_mean": {
+          "max": 0.9910334348678589,
+          "median": 0.20134471356868744,
+          "min": 0.0002909541071858257
+        },
+        "pre_open_command_count": {
+          "max": 5.0,
+          "median": 4.0,
+          "min": 0.0
+        },
+        "relative_xy_speed_pre_cm_s": {
+          "max": 7.335204058650738,
+          "median": 0.502916253479333,
+          "min": 0.28523908798409686
+        },
+        "rotation_command_pre_mean_norm": {
+          "max": 0.1618962585926056,
+          "median": 0.06067885458469391,
+          "min": 0.04239474982023239
+        },
+        "translation_command_pre_mean_norm": {
+          "max": 0.7066683769226074,
+          "median": 0.4425622820854187,
+          "min": 0.2474716156721115
+        }
+      },
+      "trajectories": 10
+    },
+    "rich_failure": {
+      "eligible": 4,
+      "metrics": {
+        "hand_nut_xy_before_cm": {
+          "max": 6.504814523386066,
+          "median": 5.988293860889941,
+          "min": 5.192655451102126
+        },
+        "hand_nut_xy_change_pre_cm": {
+          "max": 0.10490950866572785,
+          "median": 0.03553269406637895,
+          "min": -0.019254330893854477
+        },
+        "hand_xy_speed_pre_cm_s": {
+          "max": 24.76957274382542,
+          "median": 14.785646315890341,
+          "min": 1.508235312556699
+        },
+        "nut_peg_xy_before_cm": {
+          "max": 23.644391203760335,
+          "median": 7.320617250105888,
+          "min": 3.5990107908442868
+        },
+        "nut_tilt_before_deg": {
+          "max": 9.514031939748428,
+          "median": 5.087857022073214,
+          "min": 1.952024760672166
+        },
+        "object_xy_speed_pre_cm_s": {
+          "max": 27.13662647229709,
+          "median": 15.540041120507912,
+          "min": 0.7467306029352497
+        },
+        "pre_gripper_mean": {
+          "max": 1.0,
+          "median": 0.9869281351566315,
+          "min": 0.03311781957745552
+        },
+        "pre_open_command_count": {
+          "max": 5.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "relative_xy_speed_pre_cm_s": {
+          "max": 2.9245561966256224,
+          "median": 1.759340023449524,
+          "min": 0.9212550784007271
+        },
+        "rotation_command_pre_mean_norm": {
+          "max": 0.23195020854473114,
+          "median": 0.11630220711231232,
+          "min": 0.059433162212371826
+        },
+        "translation_command_pre_mean_norm": {
+          "max": 1.306687593460083,
+          "median": 0.8008700013160706,
+          "min": 0.2984282374382019
+        }
+      },
+      "trajectories": 5
+    },
+    "rich_success": {
+      "eligible": 11,
+      "metrics": {
+        "hand_nut_xy_before_cm": {
+          "max": 7.382690014502705,
+          "median": 6.300782617824834,
+          "min": 5.562993403977028
+        },
+        "hand_nut_xy_change_pre_cm": {
+          "max": 0.8322256901697342,
+          "median": 0.05527654164879103,
+          "min": 0.011444924236732323
+        },
+        "hand_xy_speed_pre_cm_s": {
+          "max": 6.614156940980487,
+          "median": 2.289436111636466,
+          "min": 0.8922660179858825
+        },
+        "nut_peg_xy_before_cm": {
+          "max": 0.9878216092999494,
+          "median": 0.7528120705185848,
+          "min": 0.3495097451187891
+        },
+        "nut_tilt_before_deg": {
+          "max": 14.184898193435137,
+          "median": 4.670017685684212,
+          "min": 1.176270226741726
+        },
+        "object_xy_speed_pre_cm_s": {
+          "max": 3.7237033665081745,
+          "median": 1.821135943004305,
+          "min": 0.49715777395170013
+        },
+        "pre_gripper_mean": {
+          "max": 0.9826183319091797,
+          "median": 0.20117512345314026,
+          "min": -0.2011110782623291
+        },
+        "pre_open_command_count": {
+          "max": 6.0,
+          "median": 4.0,
+          "min": 0.0
+        },
+        "relative_xy_speed_pre_cm_s": {
+          "max": 6.434511585957457,
+          "median": 0.5086456500202927,
+          "min": 0.1427774592076503
+        },
+        "rotation_command_pre_mean_norm": {
+          "max": 0.148161381483078,
+          "median": 0.05372978001832962,
+          "min": 0.03185458853840828
+        },
+        "translation_command_pre_mean_norm": {
+          "max": 0.7321807146072388,
+          "median": 0.4333608150482178,
+          "min": 0.2711283564567566
+        }
+      },
+      "trajectories": 11
+    }
+  },
+  "input_hashes": {
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/completion.json": "b630cc761b1865fc99d5ac82a68a52824773727ae39d4d222c96c99945c06e3d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/stages.npz": "2663f3007fa36dc01ddf197397394095e8bf2b9c5a223b2182b84a34c04dc887",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/stages.npz": "850add3fa1abbfd9776e2758a3e914eb2d5ed0be73bc20b64eb1d84631a6db52",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/trace.npz": "209eb51edf0158083bba5e6bf1ab4f0ce3839e6ca8f20352f1c40af7417306f7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/stages.npz": "026392358f5d3a8a2a128f368a3b1a1cc1c9b7c697951560afeb77a84d275b3f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/trace.npz": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/stages.npz": "c38cd795b9bf863a668ad810f20c1134a58d4ce6ba735852a7af039a25ff87d3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/trace.npz": "dc3526373764fe74c9f98d065ea47adea291eecf98d3220c7897c34148cd2f49",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/stages.npz": "0d58bf334d152e14b4363eef7fd3613fdbf31cbc68608b14b235c9808380dcba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/trace.npz": "50c5adc51d0370291e05fea79211dee33b3e669312cabf66eb2c531e20656768",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/stages.npz": "18e3be6207d01f962ad0202f4f7b49114917ea383fc3c66874a15fcbcfc8e330",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/trace.npz": "0624110f0cd3fa4bb24884b7b26d20debff023afec5fe0e9d085ba12c0d2b639",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/stages.npz": "f22120702d7b14c9100e99d12cb64f0fb0082cb17d59e7d649e9600627fb5d8e",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/trace.npz": "471c20e58b0b72dd02c5d5a46b878c409f6362a12ee4784bfbc4be860b8865f4",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/stages.npz": "471dad11d95215111682dc6b11c78c8ecbe9296c107cc5bfedb6910d5c772b94",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/trace.npz": "75a1fc9ab499ec5d2d56e52c3e64991b6565aee7307b6f1304f32706d84640ad",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/stages.npz": "1406be2c3d6f09215a23ac3d7cde9266fb2f887864beccbf836d3535ccd35691",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/trace.npz": "4985b4a59a8e3c97953e5c1e87a0d792092453510ddfa9aea55fb974223ce9a7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/stages.npz": "93ec16034c9c71a19e8bc1c08d4e7d1d4a616dbab6de3b90799ec5224157a538",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/trace.npz": "b835dc7fbc38b067a708db986a69ddba9ecc2306a6db7726650d877207434129",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/stages.npz": "08b310faf6a3f3d2a5653b9933f7eef37d4d315d0a612995bd8716c94ffcceea",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/trace.npz": "c1bbfaa257fdf9367a7e32b717a739f897cebecefef3097541c6811478371008",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/stages.npz": "b222dad18104ec0377d49bccc76b70c880faf8323a1c895eb0f88f9b8c317198",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/trace.npz": "9c62c5f335062fa0d3093f8faa813b40b79c8bdee8829ed0bec0849f66bc676d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/stages.npz": "c4aa9875e6c497f873e6fad79b540c4e3f1f577f378d39833a4d296716aef0ba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/trace.npz": "9df253293cd729c153dd977ab33e5fb71748faf623f87ba5e9a6aab7aa6d84d6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/stages.npz": "51e9e6a0fcf091e6fb578e8e1dd0dd6812c7e0f37ddee7b6bb739be7ec564368",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/trace.npz": "4a55a78a8f7c2e738f22a7cc5c0555225a1d8db152164d7034bb8eac9c29504f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/stages.npz": "c2c0cfb490f70e638e826273d00347a82b8167959f3f37c0c4957a08c2818388",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/trace.npz": "3dc9c817dcf417e35c29853f3940c335d99975b4c36371830ca796a02285b922",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/stages.npz": "2d6f03c8a66bde0fc1d4d199be317f96d9b9ebda6c2256ea86fd940213d2e16d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/trace.npz": "5a132a8ae923a2139bade2b3a39aeac92cb752e9bf1f174b1989983f722eea91",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/records.json": "2dae8aad82536a5dc95c4c4414471ed0085611f1717109ef1463177ce1e0e835",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/completion.json": "cde5651b1d7279470dec492256eb3889b72c666b2ff907d92797cfe7d3f2e96a",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/stages.npz": "0060a7577b011e75da35d89b3d487173b3e312cb8478f2a844e4543972491943",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/trace.npz": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/stages.npz": "a144fce6407940239c6149f9d57a252b7ab8fb6f3cbd21d39d40cdee01ef81ab",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/trace.npz": "69fbb0df2dfe954f6c265f9237e0b4580a2664aa801efec131cd69fc040fcd7c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/stages.npz": "5a64f69bce0ed883c6231728e7214f3553edafa6eab145a1b447afda0134dc17",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/stages.npz": "ea684d141c588fa68b2317807311577bb55e70cb136f0920f089030b6a329b89",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/trace.npz": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/stages.npz": "026a104e88f89af83b3bbf7cf6fb4d1e222f91122aea5ac1f179e81e0f7e5fe6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/trace.npz": "82eb2961d5b7d4fdce9e7aa2c74850cf2005757f041524351577249758e48e24",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/stages.npz": "bf938a694bce18a6be76164ac7cf96cc777ba5a10dfa70c2716eef9aa88cd671",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/trace.npz": "f6ab029d95cd85eac00179a705dfb0d81ff2eb640733232e42e381009fc6e8db",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/stages.npz": "e37593d14cea0c8af78b631fb2c5780be4e9a3be83824cea78027f2289859875",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/trace.npz": "735702b5716d2e1a479bef4fc3c5582d535695a9dda0fe4b7e8be416e4c11828",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/stages.npz": "af9183775d64ce9163be7f73da44e8c69218815fb0f1609776bd1ce4ee3d7ac0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/trace.npz": "7355bf7d45dedf8180d7a4e2fc360fb7381abac78d513dc4a0165bdf57e99b36",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/stages.npz": "056eb57e63f228c97efbfdbdddf3ab4ecc4f9ffd18e9ff6c5629e10007bc15ed",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/trace.npz": "287b456069b73d1cbcefbd96e890cf68c8839d4d4ac87f4af3d9fadb3114f10c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/stages.npz": "4084e6a67d14a14fadf6a305e4d0a264699c31bd00fe60bd68ae41c6edb341ae",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/trace.npz": "88ee19dea15b671ead63b1470c0749e871e06c623466059a20950f273887c10b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/stages.npz": "9c20d67a345880496130983af6094ead3ab7d9d8d57e3e7cf47dc8b5253049e7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/trace.npz": "ca82dae0310e9ca88f86a02ca684654194a7b8e0f1ca44393ac955d194dd67b3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/stages.npz": "691273e46eeb2905b6450b27d095e601b694b1497187236d08c109252e7db93b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/trace.npz": "556c8a2928fa352289c89398ad193e22eaf5ef98f393497eb12e694ab8c6bbb5",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/stages.npz": "0817ace6eb4deb32c724beec399580df6cfb1c3ad5f02308649e291438566353",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/trace.npz": "9d23e6f73d326418539692248484d6b9e73be05b988e50c8625c7e50ae8cb1fb",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/stages.npz": "49a882ad3a62ccd96cf1f5061f1443984e9e8d42698402d8de69049447a44fce",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/trace.npz": "71bcd81b6f4c3f85a10dce0b0266629f2e02a3eac729a39984f8429ad39cf679",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/stages.npz": "1b26739930f15a8cbae414922224a8b881496eae818f8fb618e4a5fbb7a544c6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/trace.npz": "9f5168807e30f04c526cc8a4c9149bf9ac47447dca0053ffa0820cb9b73219f0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/stages.npz": "5c099f4e99d4d968d71bb9d71a3319b2e97ce9f2617ada6330a91d72ffd11098",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/trace.npz": "95e582503e8c4ffcff8a3faa569c54171b108469e87d732c3ec3b1b6ba5c1aae",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/records.json": "9b7b668019ed1a702a415c503f474ef8eae5cafaf36951b66af3aa8fec6639ea"
+  },
+  "interpretation": "Descriptive, outcome-conditioned discovery; no causal or training-method claim",
+  "model_predictions": 0,
+  "paid_usd": 0,
+  "physical_initializations": 16,
+  "rows": [
+    {
+      "absence_reason": null,
+      "category": "raised_near_peg_unfinished",
+      "event": {
+        "action": 130,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          0.01672186063255343,
+          0.0662625421751178,
+          -0.016145527281609673
+        ],
+        "hand_nut_xy_before_cm": 6.833992331371032,
+        "hand_nut_xy_change_pre_cm": 0.07058298151638165,
+        "hand_nut_xy_max_pre_cm": 6.833992331371032,
+        "hand_xy_speed_pre_cm_s": 2.0115459660336446,
+        "height_10_actions_after_cm": 2.94827753877297,
+        "height_after_cm": 4.622298788915391,
+        "height_before_cm": 4.842128432787318,
+        "next_grasp_action": null,
+        "next_strong_open_action": null,
+        "nut_minus_peg_xyz_before_m": [
+          -0.017300847756534843,
+          0.003774313303495355,
+          0.08842128432787322
+        ],
+        "nut_peg_xy_before_cm": 1.7707760276436395,
+        "nut_tilt_before_deg": 37.844903765658415,
+        "nut_yaw_before_deg": 5.1286823070555485,
+        "object_xy_speed_pre_cm_s": 1.0867292069260186,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9936903715133667,
+        "pre_gripper_min": 0.9826593995094299,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          120,
+          129
+        ],
+        "relative_xy_speed_pre_cm_s": 1.0506431451790255,
+        "rotation_command_pre_mean_norm": 0.12085559219121933,
+        "translation_command_pre_max_change": 0.42010819911956787,
+        "translation_command_pre_mean_norm": 0.4904032349586487
+      },
+      "event_count": 1,
+      "events": [
+        130
+      ],
+      "index": 0,
+      "lift_sensitivity": {
+        "2": [
+          130
+        ],
+        "4": [
+          130
+        ],
+        "6": [
+          130
+        ]
+      },
+      "max_raise_cm": 10.495268713027961,
+      "source": "original",
+      "stages_sha256": "2663f3007fa36dc01ddf197397394095e8bf2b9c5a223b2182b84a34c04dc887",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 109,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.052613497326934766,
+          -0.020275932981499087,
+          0.003660283225522032
+        ],
+        "hand_nut_xy_before_cm": 5.638522465364144,
+        "hand_nut_xy_change_pre_cm": 0.060331184629039414,
+        "hand_nut_xy_max_pre_cm": 5.638522465364144,
+        "hand_xy_speed_pre_cm_s": 4.8931653125243875,
+        "height_10_actions_after_cm": -0.2719245812999982,
+        "height_after_cm": 4.096928437591552,
+        "height_before_cm": 4.5381934467294105,
+        "next_grasp_action": 111,
+        "next_strong_open_action": 114,
+        "nut_minus_peg_xyz_before_m": [
+          -0.008396950697973748,
+          -0.002985310526540122,
+          0.08538193446729414
+        ],
+        "nut_peg_xy_before_cm": 0.891183819220665,
+        "nut_tilt_before_deg": 8.69672350542253,
+        "nut_yaw_before_deg": 3.2007809613766045,
+        "object_xy_speed_pre_cm_s": 4.86864743561496,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9910334348678589,
+        "pre_gripper_min": 0.9628325700759888,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          99,
+          108
+        ],
+        "relative_xy_speed_pre_cm_s": 0.4129774798996547,
+        "rotation_command_pre_mean_norm": 0.06061999127268791,
+        "translation_command_pre_max_change": 0.541000485420227,
+        "translation_command_pre_mean_norm": 0.7066683769226074
+      },
+      "event_count": 2,
+      "events": [
+        109,
+        118
+      ],
+      "index": 1,
+      "lift_sensitivity": {
+        "2": [
+          109,
+          118
+        ],
+        "4": [
+          109,
+          118
+        ],
+        "6": [
+          109,
+          118
+        ]
+      },
+      "max_raise_cm": 12.680514091692629,
+      "source": "original",
+      "stages_sha256": "850add3fa1abbfd9776e2758a3e914eb2d5ed0be73bc20b64eb1d84631a6db52",
+      "steps": 124,
+      "success": true,
+      "trace_sha256": "209eb51edf0158083bba5e6bf1ab4f0ce3839e6ca8f20352f1c40af7417306f7"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 98,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          0.012226330109695663,
+          -0.056778829031472314,
+          0.005644019336096484
+        ],
+        "hand_nut_xy_before_cm": 5.808027698054146,
+        "hand_nut_xy_change_pre_cm": 0.18004493368812546,
+        "hand_nut_xy_max_pre_cm": 5.808027698054146,
+        "hand_xy_speed_pre_cm_s": 27.90803360874483,
+        "height_10_actions_after_cm": -6.001434512620262,
+        "height_after_cm": 10.383235197454422,
+        "height_before_cm": 9.937014076544425,
+        "next_grasp_action": null,
+        "next_strong_open_action": 157,
+        "nut_minus_peg_xyz_before_m": [
+          -0.13862621515848778,
+          0.03317758984868585,
+          0.1393701407654443
+        ],
+        "nut_peg_xy_before_cm": 14.254115194334219,
+        "nut_tilt_before_deg": 7.907435763250593,
+        "nut_yaw_before_deg": 13.485499584887163,
+        "object_xy_speed_pre_cm_s": 29.398242893444426,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9975817799568176,
+        "pre_gripper_min": 0.981486439704895,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          88,
+          97
+        ],
+        "relative_xy_speed_pre_cm_s": 2.517859252433306,
+        "rotation_command_pre_mean_norm": 0.2048756629228592,
+        "translation_command_pre_max_change": 0.2521021068096161,
+        "translation_command_pre_mean_norm": 1.2693583965301514
+      },
+      "event_count": 1,
+      "events": [
+        98
+      ],
+      "index": 2,
+      "lift_sensitivity": {
+        "2": [
+          98
+        ],
+        "4": [
+          98
+        ],
+        "6": [
+          98
+        ]
+      },
+      "max_raise_cm": 10.383235197454422,
+      "source": "original",
+      "stages_sha256": "026392358f5d3a8a2a128f368a3b1a1cc1c9b7c697951560afeb77a84d275b3f",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 73,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.04537890964700536,
+          -0.03634887942551579,
+          0.0008079130931468725
+        ],
+        "hand_nut_xy_before_cm": 5.814195108733247,
+        "hand_nut_xy_change_pre_cm": 0.0492838735755341,
+        "hand_nut_xy_max_pre_cm": 5.814195108733247,
+        "hand_xy_speed_pre_cm_s": 15.951890627933537,
+        "height_10_actions_after_cm": -6.001071628608856,
+        "height_after_cm": 6.0504992685235575,
+        "height_before_cm": 5.3412630918675985,
+        "next_grasp_action": null,
+        "next_strong_open_action": null,
+        "nut_minus_peg_xyz_before_m": [
+          -0.23521774524585765,
+          0.08888708463256537,
+          0.09341263091867602
+        ],
+        "nut_peg_xy_before_cm": 25.14523841466253,
+        "nut_tilt_before_deg": 2.499063105587489,
+        "nut_yaw_before_deg": 13.558338278136238,
+        "object_xy_speed_pre_cm_s": 18.166184402602994,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9991544485092163,
+        "pre_gripper_min": 0.9927112460136414,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          63,
+          72
+        ],
+        "relative_xy_speed_pre_cm_s": 2.8343285371820506,
+        "rotation_command_pre_mean_norm": 0.22347772121429443,
+        "translation_command_pre_max_change": 0.28142523765563965,
+        "translation_command_pre_mean_norm": 1.3057234287261963
+      },
+      "event_count": 1,
+      "events": [
+        73
+      ],
+      "index": 3,
+      "lift_sensitivity": {
+        "2": [
+          73
+        ],
+        "4": [
+          73
+        ],
+        "6": []
+      },
+      "max_raise_cm": 6.0504992685235575,
+      "source": "original",
+      "stages_sha256": "c38cd795b9bf863a668ad810f20c1134a58d4ce6ba735852a7af039a25ff87d3",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "dc3526373764fe74c9f98d065ea47adea291eecf98d3220c7897c34148cd2f49"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 111,
+        "gripper_at_loss": -0.9896944761276245,
+        "hand_minus_nut_xyz_before_m": [
+          -0.022812379678124578,
+          0.07561156458471073,
+          0.0034199846422516833
+        ],
+        "hand_nut_xy_before_cm": 7.897792961028285,
+        "hand_nut_xy_change_pre_cm": 1.0297884810411329,
+        "hand_nut_xy_max_pre_cm": 7.897792961028285,
+        "hand_xy_speed_pre_cm_s": 7.800819713696367,
+        "height_10_actions_after_cm": -2.2544383980975136,
+        "height_after_cm": -0.6941800541951926,
+        "height_before_cm": -0.24005723612685603,
+        "next_grasp_action": null,
+        "next_strong_open_action": 112,
+        "nut_minus_peg_xyz_before_m": [
+          -0.002808647753820198,
+          0.0003592282705909139,
+          0.037599427638731475
+        ],
+        "nut_peg_xy_before_cm": 0.28315273538200164,
+        "nut_tilt_before_deg": 4.487177101006216,
+        "nut_yaw_before_deg": 15.95485096935833,
+        "object_xy_speed_pre_cm_s": 2.7726510542491023,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.20695963501930237,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          101,
+          110
+        ],
+        "relative_xy_speed_pre_cm_s": 7.335204058650738,
+        "rotation_command_pre_mean_norm": 0.1618962585926056,
+        "translation_command_pre_max_change": 0.6975086331367493,
+        "translation_command_pre_mean_norm": 0.6911848783493042
+      },
+      "event_count": 1,
+      "events": [
+        111
+      ],
+      "index": 4,
+      "lift_sensitivity": {
+        "2": [
+          111
+        ],
+        "4": [
+          111
+        ],
+        "6": [
+          111
+        ]
+      },
+      "max_raise_cm": 12.266802882243521,
+      "source": "original",
+      "stages_sha256": "0d58bf334d152e14b4363eef7fd3613fdbf31cbc68608b14b235c9808380dcba",
+      "steps": 113,
+      "success": true,
+      "trace_sha256": "50c5adc51d0370291e05fea79211dee33b3e669312cabf66eb2c531e20656768"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 134,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06727868574497295,
+          -0.00016900303339507927,
+          -0.003913602855752929
+        ],
+        "hand_nut_xy_before_cm": 6.727889801116041,
+        "hand_nut_xy_change_pre_cm": 0.08683051736468883,
+        "hand_nut_xy_max_pre_cm": 6.727889801116041,
+        "hand_xy_speed_pre_cm_s": 2.633473862523752,
+        "height_10_actions_after_cm": -3.6105225506969485,
+        "height_after_cm": 3.3709606659628744,
+        "height_before_cm": 3.8024141013682455,
+        "next_grasp_action": null,
+        "next_strong_open_action": 135,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007631672216899282,
+          -0.0010783224869808927,
+          0.07802414101368249
+        ],
+        "nut_peg_xy_before_cm": 0.7707476903119532,
+        "nut_tilt_before_deg": 5.902519400091597,
+        "nut_yaw_before_deg": 0.03685485420765257,
+        "object_xy_speed_pre_cm_s": 2.407095107054325,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.188714399933815,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          124,
+          133
+        ],
+        "relative_xy_speed_pre_cm_s": 0.47736712903253015,
+        "rotation_command_pre_mean_norm": 0.044947549700737,
+        "translation_command_pre_max_change": 0.3917391002178192,
+        "translation_command_pre_mean_norm": 0.4531884789466858
+      },
+      "event_count": 1,
+      "events": [
+        134
+      ],
+      "index": 5,
+      "lift_sensitivity": {
+        "2": [
+          134
+        ],
+        "4": [
+          134
+        ],
+        "6": [
+          134
+        ]
+      },
+      "max_raise_cm": 12.664265997298607,
+      "source": "original",
+      "stages_sha256": "18e3be6207d01f962ad0202f4f7b49114917ea383fc3c66874a15fcbcfc8e330",
+      "steps": 137,
+      "success": true,
+      "trace_sha256": "0624110f0cd3fa4bb24884b7b26d20debff023afec5fe0e9d085ba12c0d2b639"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 146,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.05643279071580676,
+          -0.0048725233825406,
+          -0.0030139735146591518
+        ],
+        "hand_nut_xy_before_cm": 5.664275198193897,
+        "hand_nut_xy_change_pre_cm": 0.05250764643664474,
+        "hand_nut_xy_max_pre_cm": 5.664275198193897,
+        "hand_xy_speed_pre_cm_s": 3.4919360778604136,
+        "height_10_actions_after_cm": -4.569714327560515,
+        "height_after_cm": 1.9077087458633457,
+        "height_before_cm": 2.3337900901118314,
+        "next_grasp_action": null,
+        "next_strong_open_action": 147,
+        "nut_minus_peg_xyz_before_m": [
+          -0.005830099093571656,
+          -0.003931080859701799,
+          0.06333790090111835
+        ],
+        "nut_peg_xy_before_cm": 0.7031603811818388,
+        "nut_tilt_before_deg": 8.601361193686044,
+        "nut_yaw_before_deg": 4.764008499433067,
+        "object_xy_speed_pre_cm_s": 3.427444428837583,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.1289585381746292,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          136,
+          145
+        ],
+        "relative_xy_speed_pre_cm_s": 0.28523908798409686,
+        "rotation_command_pre_mean_norm": 0.04239474982023239,
+        "translation_command_pre_max_change": 0.4707154929637909,
+        "translation_command_pre_mean_norm": 0.47322407364845276
+      },
+      "event_count": 1,
+      "events": [
+        146
+      ],
+      "index": 6,
+      "lift_sensitivity": {
+        "2": [
+          146
+        ],
+        "4": [
+          146
+        ],
+        "6": [
+          146
+        ]
+      },
+      "max_raise_cm": 12.57544178261022,
+      "source": "original",
+      "stages_sha256": "f22120702d7b14c9100e99d12cb64f0fb0082cb17d59e7d649e9600627fb5d8e",
+      "steps": 149,
+      "success": true,
+      "trace_sha256": "471c20e58b0b72dd02c5d5a46b878c409f6362a12ee4784bfbc4be860b8865f4"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 118,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.05626865236574535,
+          0.0005486995764780039,
+          0.0014678725483127097
+        ],
+        "hand_nut_xy_before_cm": 5.627132760369465,
+        "hand_nut_xy_change_pre_cm": 0.04114628138331064,
+        "hand_nut_xy_max_pre_cm": 5.627132760369465,
+        "hand_xy_speed_pre_cm_s": 1.113100561085099,
+        "height_10_actions_after_cm": -4.825865812121899,
+        "height_after_cm": 1.7106077692422894,
+        "height_before_cm": 1.9419949696709904,
+        "next_grasp_action": null,
+        "next_strong_open_action": 119,
+        "nut_minus_peg_xyz_before_m": [
+          -0.006679909633155484,
+          0.0067300682172913295,
+          0.05941994969670994
+        ],
+        "nut_peg_xy_before_cm": 0.9482352604523748,
+        "nut_tilt_before_deg": 0.5131124834890707,
+        "nut_yaw_before_deg": 0.029035664140171554,
+        "object_xy_speed_pre_cm_s": 0.9283825614609389,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.1998746395111084,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          108,
+          117
+        ],
+        "relative_xy_speed_pre_cm_s": 0.32308700918760175,
+        "rotation_command_pre_mean_norm": 0.055732183158397675,
+        "translation_command_pre_max_change": 0.2399473339319229,
+        "translation_command_pre_mean_norm": 0.35048532485961914
+      },
+      "event_count": 1,
+      "events": [
+        118
+      ],
+      "index": 7,
+      "lift_sensitivity": {
+        "2": [
+          118
+        ],
+        "4": [
+          118
+        ],
+        "6": [
+          118
+        ]
+      },
+      "max_raise_cm": 9.505718479633895,
+      "source": "original",
+      "stages_sha256": "471dad11d95215111682dc6b11c78c8ecbe9296c107cc5bfedb6910d5c772b94",
+      "steps": 121,
+      "success": true,
+      "trace_sha256": "75a1fc9ab499ec5d2d56e52c3e64991b6565aee7307b6f1304f32706d84640ad"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 118,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.011809670907542341,
+          -0.06428904162976087,
+          -0.005115324744806693
+        ],
+        "hand_nut_xy_before_cm": 6.536473973494868,
+        "hand_nut_xy_change_pre_cm": 0.17545058211783093,
+        "hand_nut_xy_max_pre_cm": 6.536473973494868,
+        "hand_xy_speed_pre_cm_s": 3.1246278782297985,
+        "height_10_actions_after_cm": -2.8415149805506856,
+        "height_after_cm": 1.6174073066192118,
+        "height_before_cm": 1.735405856668737,
+        "next_grasp_action": null,
+        "next_strong_open_action": 119,
+        "nut_minus_peg_xyz_before_m": [
+          -0.00488254903747995,
+          0.005605509301195813,
+          0.057354058566687405
+        ],
+        "nut_peg_xy_before_cm": 0.7433775597177329,
+        "nut_tilt_before_deg": 4.956664897342726,
+        "nut_yaw_before_deg": 6.139927272911289,
+        "object_xy_speed_pre_cm_s": 1.732630034287195,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.0002909541071858257,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 5,
+        "pre_window": [
+          108,
+          117
+        ],
+        "relative_xy_speed_pre_cm_s": 2.4278976180752965,
+        "rotation_command_pre_mean_norm": 0.060737717896699905,
+        "translation_command_pre_max_change": 0.5239784717559814,
+        "translation_command_pre_mean_norm": 0.560448944568634
+      },
+      "event_count": 1,
+      "events": [
+        118
+      ],
+      "index": 8,
+      "lift_sensitivity": {
+        "2": [
+          118
+        ],
+        "4": [
+          118
+        ],
+        "6": [
+          118
+        ]
+      },
+      "max_raise_cm": 10.140031235925973,
+      "source": "original",
+      "stages_sha256": "1406be2c3d6f09215a23ac3d7cde9266fb2f887864beccbf836d3535ccd35691",
+      "steps": 122,
+      "success": true,
+      "trace_sha256": "4985b4a59a8e3c97953e5c1e87a0d792092453510ddfa9aea55fb974223ce9a7"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 160,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          0.006222613448677777,
+          -0.062377896869730866,
+          0.005850077832218248
+        ],
+        "hand_nut_xy_before_cm": 6.2687502231485075,
+        "hand_nut_xy_change_pre_cm": -0.025702475688915705,
+        "hand_nut_xy_max_pre_cm": 6.294452698837423,
+        "hand_xy_speed_pre_cm_s": 1.7236998023492867,
+        "height_10_actions_after_cm": -5.894566518981437,
+        "height_after_cm": 1.8388858955655785,
+        "height_before_cm": 2.423174917039672,
+        "next_grasp_action": null,
+        "next_strong_open_action": 161,
+        "nut_minus_peg_xyz_before_m": [
+          -0.004713304289686693,
+          -0.0015580232775734004,
+          0.06423174917039676
+        ],
+        "nut_peg_xy_before_cm": 0.49641387833781947,
+        "nut_tilt_before_deg": 1.489850549700797,
+        "nut_yaw_before_deg": 6.035851186774613,
+        "object_xy_speed_pre_cm_s": 1.7166781682005492,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.20281478762626648,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          150,
+          159
+        ],
+        "relative_xy_speed_pre_cm_s": 0.4843750773101842,
+        "rotation_command_pre_mean_norm": 0.08963944017887115,
+        "translation_command_pre_max_change": 0.38152432441711426,
+        "translation_command_pre_mean_norm": 0.38183221220970154
+      },
+      "event_count": 1,
+      "events": [
+        160
+      ],
+      "index": 9,
+      "lift_sensitivity": {
+        "2": [
+          160
+        ],
+        "4": [
+          160
+        ],
+        "6": [
+          160
+        ]
+      },
+      "max_raise_cm": 15.018924078615948,
+      "source": "original",
+      "stages_sha256": "93ec16034c9c71a19e8bc1c08d4e7d1d4a616dbab6de3b90799ec5224157a538",
+      "steps": 163,
+      "success": true,
+      "trace_sha256": "b835dc7fbc38b067a708db986a69ddba9ecc2306a6db7726650d877207434129"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 143,
+        "gripper_at_loss": -0.9951732158660889,
+        "hand_minus_nut_xyz_before_m": [
+          -0.016765364942822908,
+          -0.05771852515718777,
+          0.003926461894820821
+        ],
+        "hand_nut_xy_before_cm": 6.010412305313965,
+        "hand_nut_xy_change_pre_cm": 0.1225372424215547,
+        "hand_nut_xy_max_pre_cm": 6.010412305313965,
+        "hand_xy_speed_pre_cm_s": 2.4737473154904497,
+        "height_10_actions_after_cm": -4.688407007788308,
+        "height_after_cm": 4.815557726042286,
+        "height_before_cm": 4.891668785615055,
+        "next_grasp_action": 144,
+        "next_strong_open_action": 146,
+        "nut_minus_peg_xyz_before_m": [
+          -0.0036824343088906475,
+          0.001500249270797907,
+          0.08891668785615059
+        ],
+        "nut_peg_xy_before_cm": 0.3976313658883639,
+        "nut_tilt_before_deg": 4.534918957365508,
+        "nut_yaw_before_deg": 12.928934467488366,
+        "object_xy_speed_pre_cm_s": 1.8271028647355796,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.21371953189373016,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          133,
+          142
+        ],
+        "relative_xy_speed_pre_cm_s": 1.2856143524225827,
+        "rotation_command_pre_mean_norm": 0.08892779797315598,
+        "translation_command_pre_max_change": 0.7335373759269714,
+        "translation_command_pre_mean_norm": 0.4319360852241516
+      },
+      "event_count": 2,
+      "events": [
+        143,
+        148
+      ],
+      "index": 10,
+      "lift_sensitivity": {
+        "2": [
+          143,
+          148
+        ],
+        "4": [
+          143,
+          148
+        ],
+        "6": [
+          143,
+          148
+        ]
+      },
+      "max_raise_cm": 11.342485458008545,
+      "source": "original",
+      "stages_sha256": "08b310faf6a3f3d2a5653b9933f7eef37d4d315d0a612995bd8716c94ffcceea",
+      "steps": 151,
+      "success": true,
+      "trace_sha256": "c1bbfaa257fdf9367a7e32b717a739f897cebecefef3097541c6811478371008"
+    },
+    {
+      "absence_reason": "no qualifying grasp loss after lift; not evidence of no failure",
+      "category": "no_sustained_grasp_or_raise",
+      "event": null,
+      "event_count": 0,
+      "events": [],
+      "index": 11,
+      "lift_sensitivity": {
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "max_raise_cm": -1.1747661149616895,
+      "source": "original",
+      "stages_sha256": "b222dad18104ec0377d49bccc76b70c880faf8323a1c895eb0f88f9b8c317198",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "9c62c5f335062fa0d3093f8faa813b40b79c8bdee8829ed0bec0849f66bc676d"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 334,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.005417584793089708,
+          -0.054897959297630874,
+          0.0073475154096237505
+        ],
+        "hand_nut_xy_before_cm": 5.516462779748136,
+        "hand_nut_xy_change_pre_cm": -0.00270674946028851,
+        "hand_nut_xy_max_pre_cm": 5.537695583452641,
+        "hand_xy_speed_pre_cm_s": 0.8504438252629754,
+        "height_10_actions_after_cm": 4.642412088994218,
+        "height_after_cm": 4.414060234063822,
+        "height_before_cm": 4.428368915009595,
+        "next_grasp_action": null,
+        "next_strong_open_action": 335,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007681694901924524,
+          0.005100938114639783,
+          0.08428368915009599
+        ],
+        "nut_peg_xy_before_cm": 0.9221063182498972,
+        "nut_tilt_before_deg": 13.02837193128631,
+        "nut_yaw_before_deg": 0.161365560113051,
+        "object_xy_speed_pre_cm_s": 0.6775439871529698,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.4005044400691986,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 3,
+        "pre_window": [
+          324,
+          333
+        ],
+        "relative_xy_speed_pre_cm_s": 0.6617426476513701,
+        "rotation_command_pre_mean_norm": 0.0780874639749527,
+        "translation_command_pre_max_change": 0.32846951484680176,
+        "translation_command_pre_mean_norm": 0.4248011112213135
+      },
+      "event_count": 1,
+      "events": [
+        334
+      ],
+      "index": 12,
+      "lift_sensitivity": {
+        "2": [
+          334
+        ],
+        "4": [
+          334
+        ],
+        "6": [
+          334
+        ]
+      },
+      "max_raise_cm": 12.326310212352032,
+      "source": "original",
+      "stages_sha256": "c4aa9875e6c497f873e6fad79b540c4e3f1f577f378d39833a4d296716aef0ba",
+      "steps": 358,
+      "success": true,
+      "trace_sha256": "9df253293cd729c153dd977ab33e5fb71748faf623f87ba5e9a6aab7aa6d84d6"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 88,
+        "gripper_at_loss": -0.9302805066108704,
+        "hand_minus_nut_xyz_before_m": [
+          0.04176929666342108,
+          -0.04042161398825872,
+          -0.008084311975231295
+        ],
+        "hand_nut_xy_before_cm": 5.81255625449997,
+        "hand_nut_xy_change_pre_cm": -0.013127738655396848,
+        "hand_nut_xy_max_pre_cm": 5.8342580014145415,
+        "hand_xy_speed_pre_cm_s": 11.4785433485104,
+        "height_10_actions_after_cm": -6.001064463513284,
+        "height_after_cm": 6.493071100108116,
+        "height_before_cm": 6.446819531715741,
+        "next_grasp_action": null,
+        "next_strong_open_action": 89,
+        "nut_minus_peg_xyz_before_m": [
+          -0.24735998748973678,
+          0.1309551359923851,
+          0.10446819531715745
+        ],
+        "nut_peg_xy_before_cm": 27.988606798786325,
+        "nut_tilt_before_deg": 23.923872141571714,
+        "nut_yaw_before_deg": 44.34913330769775,
+        "object_xy_speed_pre_cm_s": 12.419859248912505,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.025071334093809128,
+        "pre_gripper_min": -0.974635124206543,
+        "pre_open_command_count": 5,
+        "pre_window": [
+          78,
+          87
+        ],
+        "relative_xy_speed_pre_cm_s": 2.2009179053535095,
+        "rotation_command_pre_mean_norm": 0.22852352261543274,
+        "translation_command_pre_max_change": 0.8502033948898315,
+        "translation_command_pre_mean_norm": 0.7079527378082275
+      },
+      "event_count": 1,
+      "events": [
+        88
+      ],
+      "index": 13,
+      "lift_sensitivity": {
+        "2": [
+          88
+        ],
+        "4": [
+          88
+        ],
+        "6": [
+          88
+        ]
+      },
+      "max_raise_cm": 6.493071100108116,
+      "source": "original",
+      "stages_sha256": "51e9e6a0fcf091e6fb578e8e1dd0dd6812c7e0f37ddee7b6bb739be7ec564368",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "4a55a78a8f7c2e738f22a7cc5c0555225a1d8db152164d7034bb8eac9c29504f"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 249,
+        "gripper_at_loss": -0.9934957027435303,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06062830021007287,
+          -0.0028713741275539773,
+          -0.021437408814143466
+        ],
+        "hand_nut_xy_before_cm": 6.069625668641443,
+        "hand_nut_xy_change_pre_cm": 0.029183734465332983,
+        "hand_nut_xy_max_pre_cm": 6.069625668641443,
+        "hand_xy_speed_pre_cm_s": 2.8301655261748127,
+        "height_10_actions_after_cm": -6.414677434617544,
+        "height_after_cm": 4.979826957629818,
+        "height_before_cm": 5.3944959978799005,
+        "next_grasp_action": null,
+        "next_strong_open_action": 251,
+        "nut_minus_peg_xyz_before_m": [
+          -9.532381851667937e-06,
+          -0.0013525470356036684,
+          0.09394495997879904
+        ],
+        "nut_peg_xy_before_cm": 0.13525806259975917,
+        "nut_tilt_before_deg": 18.557708828890913,
+        "nut_yaw_before_deg": 2.2668293180310335,
+        "object_xy_speed_pre_cm_s": 2.8451156373686883,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.15225322544574738,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          239,
+          248
+        ],
+        "relative_xy_speed_pre_cm_s": 0.5214574296484817,
+        "rotation_command_pre_mean_norm": 0.04506286233663559,
+        "translation_command_pre_max_change": 0.7319537997245789,
+        "translation_command_pre_mean_norm": 0.2474716156721115
+      },
+      "event_count": 1,
+      "events": [
+        249
+      ],
+      "index": 14,
+      "lift_sensitivity": {
+        "2": [
+          249
+        ],
+        "4": [
+          249
+        ],
+        "6": [
+          249
+        ]
+      },
+      "max_raise_cm": 8.168515879763516,
+      "source": "original",
+      "stages_sha256": "c2c0cfb490f70e638e826273d00347a82b8167959f3f37c0c4957a08c2818388",
+      "steps": 253,
+      "success": true,
+      "trace_sha256": "3dc9c817dcf417e35c29853f3940c335d99975b4c36371830ca796a02285b922"
+    },
+    {
+      "absence_reason": null,
+      "category": "raised_near_peg_unfinished",
+      "event": {
+        "action": 272,
+        "gripper_at_loss": -0.9708206653594971,
+        "hand_minus_nut_xyz_before_m": [
+          -0.010068214817037457,
+          0.05697384195873427,
+          -0.008629164851148396
+        ],
+        "hand_nut_xy_before_cm": 5.785661256192625,
+        "hand_nut_xy_change_pre_cm": 0.030339162674659914,
+        "hand_nut_xy_max_pre_cm": 5.785661256192625,
+        "hand_xy_speed_pre_cm_s": 0.7321552156339378,
+        "height_10_actions_after_cm": 4.418840779584176,
+        "height_after_cm": 6.703452807818866,
+        "height_before_cm": 6.988508651377423,
+        "next_grasp_action": null,
+        "next_strong_open_action": 273,
+        "nut_minus_peg_xyz_before_m": [
+          0.021325757310671406,
+          0.0022487046169144403,
+          0.10988508651377427
+        ],
+        "nut_peg_xy_before_cm": 2.1443987440021206,
+        "nut_tilt_before_deg": 7.0738525079712575,
+        "nut_yaw_before_deg": 9.580762539241494,
+        "object_xy_speed_pre_cm_s": 0.6043926459577462,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": -0.21323414146900177,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 6,
+        "pre_window": [
+          262,
+          271
+        ],
+        "relative_xy_speed_pre_cm_s": 0.5004760283951076,
+        "rotation_command_pre_mean_norm": 0.029855459928512573,
+        "translation_command_pre_max_change": 0.18861529231071472,
+        "translation_command_pre_mean_norm": 0.1843269318342209
+      },
+      "event_count": 1,
+      "events": [
+        272
+      ],
+      "index": 15,
+      "lift_sensitivity": {
+        "2": [
+          272
+        ],
+        "4": [
+          272
+        ],
+        "6": [
+          272
+        ]
+      },
+      "max_raise_cm": 9.576795759217738,
+      "source": "original",
+      "stages_sha256": "2d6f03c8a66bde0fc1d4d199be317f96d9b9ebda6c2256ea86fd940213d2e16d",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "5a132a8ae923a2139bade2b3a39aeac92cb752e9bf1f174b1989983f722eea91"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 129,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.024159967651453423,
+          0.06767761006857766,
+          8.883753484223433e-05
+        ],
+        "hand_nut_xy_before_cm": 7.18607190439514,
+        "hand_nut_xy_change_pre_cm": 0.5771050756636836,
+        "hand_nut_xy_max_pre_cm": 7.18607190439514,
+        "hand_xy_speed_pre_cm_s": 4.669051594558762,
+        "height_10_actions_after_cm": -4.593644625148697,
+        "height_after_cm": 1.3241906940937964,
+        "height_before_cm": 1.3328451407341957,
+        "next_grasp_action": null,
+        "next_strong_open_action": 130,
+        "nut_minus_peg_xyz_before_m": [
+          -0.008791399065224081,
+          0.003280102556924999,
+          0.05332845140734199
+        ],
+        "nut_peg_xy_before_cm": 0.9383377340167494,
+        "nut_tilt_before_deg": 4.670017685684212,
+        "nut_yaw_before_deg": 13.047915368929027,
+        "object_xy_speed_pre_cm_s": 1.821135943004305,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.3984605669975281,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 3,
+        "pre_window": [
+          119,
+          128
+        ],
+        "relative_xy_speed_pre_cm_s": 3.735200516303766,
+        "rotation_command_pre_mean_norm": 0.10160261392593384,
+        "translation_command_pre_max_change": 0.736885666847229,
+        "translation_command_pre_mean_norm": 0.7321807146072388
+      },
+      "event_count": 1,
+      "events": [
+        129
+      ],
+      "index": 0,
+      "lift_sensitivity": {
+        "2": [
+          129
+        ],
+        "4": [
+          129
+        ],
+        "6": [
+          129
+        ]
+      },
+      "max_raise_cm": 10.867067803886188,
+      "source": "rich",
+      "stages_sha256": "0060a7577b011e75da35d89b3d487173b3e312cb8478f2a844e4543972491943",
+      "steps": 139,
+      "success": true,
+      "trace_sha256": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 108,
+        "gripper_at_loss": 0.994077205657959,
+        "hand_minus_nut_xyz_before_m": [
+          -0.05249041030332738,
+          -0.019535045948373228,
+          -0.00038567287049051657
+        ],
+        "hand_nut_xy_before_cm": 5.600768870446905,
+        "hand_nut_xy_change_pre_cm": 0.04732445797252238,
+        "hand_nut_xy_max_pre_cm": 5.600768870446905,
+        "hand_xy_speed_pre_cm_s": 1.6307632073253844,
+        "height_10_actions_after_cm": -2.0253896671359906,
+        "height_after_cm": 2.390301449540888,
+        "height_before_cm": 2.7241718764381972,
+        "next_grasp_action": null,
+        "next_strong_open_action": 112,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007383190023571684,
+          -0.0007093250769887455,
+          0.06724171876438201
+        ],
+        "nut_peg_xy_before_cm": 0.7417185247047127,
+        "nut_tilt_before_deg": 7.402273467621822,
+        "nut_yaw_before_deg": 2.094800886520683,
+        "object_xy_speed_pre_cm_s": 1.4939651413762232,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9826183319091797,
+        "pre_gripper_min": 0.8812390565872192,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          98,
+          107
+        ],
+        "relative_xy_speed_pre_cm_s": 0.3270114788287915,
+        "rotation_command_pre_mean_norm": 0.05372978001832962,
+        "translation_command_pre_max_change": 0.3907882273197174,
+        "translation_command_pre_mean_norm": 0.5075154304504395
+      },
+      "event_count": 1,
+      "events": [
+        108
+      ],
+      "index": 1,
+      "lift_sensitivity": {
+        "2": [
+          108
+        ],
+        "4": [
+          108
+        ],
+        "6": [
+          108
+        ]
+      },
+      "max_raise_cm": 11.970925251554176,
+      "source": "rich",
+      "stages_sha256": "a144fce6407940239c6149f9d57a252b7ab8fb6f3cbd21d39d40cdee01ef81ab",
+      "steps": 115,
+      "success": true,
+      "trace_sha256": "69fbb0df2dfe954f6c265f9237e0b4580a2664aa801efec131cd69fc040fcd7c"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 106,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          0.004541046366870777,
+          -0.06488944518378438,
+          0.008395607135526006
+        ],
+        "hand_nut_xy_before_cm": 6.504814523386066,
+        "hand_nut_xy_change_pre_cm": 0.10490950866572785,
+        "hand_nut_xy_max_pre_cm": 6.504814523386066,
+        "hand_xy_speed_pre_cm_s": 24.76957274382542,
+        "height_10_actions_after_cm": -2.9688668387564343,
+        "height_after_cm": 11.375242374926986,
+        "height_before_cm": 11.519019548167552,
+        "next_grasp_action": null,
+        "next_strong_open_action": 149,
+        "nut_minus_peg_xyz_before_m": [
+          -0.07573980737010536,
+          0.028752534131121082,
+          0.15519019548167556
+        ],
+        "nut_peg_xy_before_cm": 8.101374352183676,
+        "nut_tilt_before_deg": 5.16807099396741,
+        "nut_yaw_before_deg": 5.4793442532054,
+        "object_xy_speed_pre_cm_s": 27.13662647229709,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9976224899291992,
+        "pre_gripper_min": 0.9872501492500305,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          96,
+          105
+        ],
+        "relative_xy_speed_pre_cm_s": 2.590380525621754,
+        "rotation_command_pre_mean_norm": 0.13999933004379272,
+        "translation_command_pre_max_change": 0.3390810489654541,
+        "translation_command_pre_mean_norm": 1.086860179901123
+      },
+      "event_count": 1,
+      "events": [
+        106
+      ],
+      "index": 2,
+      "lift_sensitivity": {
+        "2": [
+          106
+        ],
+        "4": [
+          106
+        ],
+        "6": [
+          106
+        ]
+      },
+      "max_raise_cm": 11.519019548167552,
+      "source": "rich",
+      "stages_sha256": "5a64f69bce0ed883c6231728e7214f3553edafa6eab145a1b447afda0134dc17",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 75,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.04599634918848665,
+          -0.03524651183915353,
+          0.0013436480197702716
+        ],
+        "hand_nut_xy_before_cm": 5.794808655595788,
+        "hand_nut_xy_change_pre_cm": 0.04552967804202987,
+        "hand_nut_xy_max_pre_cm": 5.794808655595788,
+        "hand_xy_speed_pre_cm_s": 18.026979011069372,
+        "height_10_actions_after_cm": -6.0012257909751066,
+        "height_after_cm": 7.621564673099989,
+        "height_before_cm": 6.78676516473814,
+        "next_grasp_action": null,
+        "next_strong_open_action": 162,
+        "nut_minus_peg_xyz_before_m": [
+          -0.21955040419848681,
+          0.08776869348422003,
+          0.10786765164738144
+        ],
+        "nut_peg_xy_before_cm": 23.644391203760335,
+        "nut_tilt_before_deg": 1.952024760672166,
+        "nut_yaw_before_deg": 12.27473033604433,
+        "object_xy_speed_pre_cm_s": 20.2729635785203,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 1.0,
+        "pre_gripper_min": 1.0,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          65,
+          74
+        ],
+        "relative_xy_speed_pre_cm_s": 2.9245561966256224,
+        "rotation_command_pre_mean_norm": 0.23195020854473114,
+        "translation_command_pre_max_change": 0.2819654643535614,
+        "translation_command_pre_mean_norm": 1.306687593460083
+      },
+      "event_count": 1,
+      "events": [
+        75
+      ],
+      "index": 3,
+      "lift_sensitivity": {
+        "2": [
+          75
+        ],
+        "4": [
+          75
+        ],
+        "6": [
+          75
+        ]
+      },
+      "max_raise_cm": 7.749462682464636,
+      "source": "rich",
+      "stages_sha256": "ea684d141c588fa68b2317807311577bb55e70cb136f0920f089030b6a329b89",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 110,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.020242521735729435,
+          0.07099754572379467,
+          -0.0008448660240114592
+        ],
+        "hand_nut_xy_before_cm": 7.382690014502705,
+        "hand_nut_xy_change_pre_cm": 0.8322256901697342,
+        "hand_nut_xy_max_pre_cm": 7.382690014502705,
+        "hand_xy_speed_pre_cm_s": 6.614156940980487,
+        "height_10_actions_after_cm": -4.423607073758196,
+        "height_after_cm": -0.7040564393362647,
+        "height_before_cm": -0.3571952960565672,
+        "next_grasp_action": null,
+        "next_strong_open_action": 111,
+        "nut_minus_peg_xyz_before_m": [
+          -0.0032600372933369592,
+          -0.0012601043763721814,
+          0.036428047039434364
+        ],
+        "nut_peg_xy_before_cm": 0.3495097451187891,
+        "nut_tilt_before_deg": 4.413639214004486,
+        "nut_yaw_before_deg": 12.613132740770368,
+        "object_xy_speed_pre_cm_s": 1.8442070688825738,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.20117512345314026,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          100,
+          109
+        ],
+        "relative_xy_speed_pre_cm_s": 6.434511585957457,
+        "rotation_command_pre_mean_norm": 0.148161381483078,
+        "translation_command_pre_max_change": 0.6170623302459717,
+        "translation_command_pre_mean_norm": 0.5697401762008667
+      },
+      "event_count": 1,
+      "events": [
+        110
+      ],
+      "index": 4,
+      "lift_sensitivity": {
+        "2": [
+          110
+        ],
+        "4": [
+          110
+        ],
+        "6": [
+          110
+        ]
+      },
+      "max_raise_cm": 11.330537350782633,
+      "source": "rich",
+      "stages_sha256": "026a104e88f89af83b3bbf7cf6fb4d1e222f91122aea5ac1f179e81e0f7e5fe6",
+      "steps": 113,
+      "success": true,
+      "trace_sha256": "82eb2961d5b7d4fdce9e7aa2c74850cf2005757f041524351577249758e48e24"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 131,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06580853259153105,
+          2.9673361308546475e-05,
+          -0.0026455162226523
+        ],
+        "hand_nut_xy_before_cm": 6.580853928145629,
+        "hand_nut_xy_change_pre_cm": 0.05161856664103598,
+        "hand_nut_xy_max_pre_cm": 6.580853928145629,
+        "hand_xy_speed_pre_cm_s": 3.9007336151666614,
+        "height_10_actions_after_cm": -3.9411143572736007,
+        "height_after_cm": 2.921596953758554,
+        "height_before_cm": 3.371999060071118,
+        "next_grasp_action": null,
+        "next_strong_open_action": 132,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007808265875599324,
+          -0.0006831826038384003,
+          0.07371999060071122
+        ],
+        "nut_peg_xy_before_cm": 0.7838096353977558,
+        "nut_tilt_before_deg": 5.169122914113057,
+        "nut_yaw_before_deg": 0.017476916932254522,
+        "object_xy_speed_pre_cm_s": 3.7237033665081745,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.19824305176734924,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          121,
+          130
+        ],
+        "relative_xy_speed_pre_cm_s": 0.3046017290998064,
+        "rotation_command_pre_mean_norm": 0.037544626742601395,
+        "translation_command_pre_max_change": 0.2502213418483734,
+        "translation_command_pre_mean_norm": 0.4146609306335449
+      },
+      "event_count": 1,
+      "events": [
+        131
+      ],
+      "index": 5,
+      "lift_sensitivity": {
+        "2": [
+          131
+        ],
+        "4": [
+          131
+        ],
+        "6": [
+          131
+        ]
+      },
+      "max_raise_cm": 12.35349425122233,
+      "source": "rich",
+      "stages_sha256": "bf938a694bce18a6be76164ac7cf96cc777ba5a10dfa70c2716eef9aa88cd671",
+      "steps": 134,
+      "success": true,
+      "trace_sha256": "f6ab029d95cd85eac00179a705dfb0d81ff2eb640733232e42e381009fc6e8db"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 136,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06336264664332977,
+          0.00036443448094714004,
+          0.00290143938039622
+        ],
+        "hand_nut_xy_before_cm": 6.336369466925341,
+        "hand_nut_xy_change_pre_cm": 0.11718321404500937,
+        "hand_nut_xy_max_pre_cm": 6.336369466925341,
+        "hand_xy_speed_pre_cm_s": 3.473111803854793,
+        "height_10_actions_after_cm": -4.792803004659952,
+        "height_after_cm": 2.961829289223261,
+        "height_before_cm": 3.4786195470299597,
+        "next_grasp_action": null,
+        "next_strong_open_action": 137,
+        "nut_minus_peg_xyz_before_m": [
+          -0.006975467315034067,
+          0.002831158259218175,
+          0.07478619547029963
+        ],
+        "nut_peg_xy_before_cm": 0.7528120705185848,
+        "nut_tilt_before_deg": 3.9337787001529247,
+        "nut_yaw_before_deg": 0.22476356775398743,
+        "object_xy_speed_pre_cm_s": 3.2855563851097127,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.19914498925209045,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          126,
+          135
+        ],
+        "relative_xy_speed_pre_cm_s": 0.3216351025767142,
+        "rotation_command_pre_mean_norm": 0.062242209911346436,
+        "translation_command_pre_max_change": 0.23122140765190125,
+        "translation_command_pre_mean_norm": 0.46080225706100464
+      },
+      "event_count": 1,
+      "events": [
+        136
+      ],
+      "index": 6,
+      "lift_sensitivity": {
+        "2": [
+          136
+        ],
+        "4": [
+          136
+        ],
+        "6": [
+          136
+        ]
+      },
+      "max_raise_cm": 11.35194364306561,
+      "source": "rich",
+      "stages_sha256": "e37593d14cea0c8af78b631fb2c5780be4e9a3be83824cea78027f2289859875",
+      "steps": 139,
+      "success": true,
+      "trace_sha256": "735702b5716d2e1a479bef4fc3c5582d535695a9dda0fe4b7e8be416e4c11828"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 126,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.05562944417157875,
+          0.00023345755587482475,
+          0.0011011689849854678
+        ],
+        "hand_nut_xy_before_cm": 5.562993403977028,
+        "hand_nut_xy_change_pre_cm": 0.016334973590945157,
+        "hand_nut_xy_max_pre_cm": 5.562993403977028,
+        "hand_xy_speed_pre_cm_s": 1.9909818480393742,
+        "height_10_actions_after_cm": -6.398614958473548,
+        "height_after_cm": 0.7748636762830552,
+        "height_before_cm": 1.1639023427374218,
+        "next_grasp_action": null,
+        "next_strong_open_action": 127,
+        "nut_minus_peg_xyz_before_m": [
+          -0.0063137341772199485,
+          0.0038878433385397676,
+          0.05163902342737425
+        ],
+        "nut_peg_xy_before_cm": 0.7414753204633536,
+        "nut_tilt_before_deg": 1.4279859603801317,
+        "nut_yaw_before_deg": 0.23920131019151492,
+        "object_xy_speed_pre_cm_s": 1.9467738547145799,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": -0.2011110782623291,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 6,
+        "pre_window": [
+          116,
+          125
+        ],
+        "relative_xy_speed_pre_cm_s": 0.1427774592076503,
+        "rotation_command_pre_mean_norm": 0.03185458853840828,
+        "translation_command_pre_max_change": 0.30316293239593506,
+        "translation_command_pre_mean_norm": 0.2711283564567566
+      },
+      "event_count": 1,
+      "events": [
+        126
+      ],
+      "index": 7,
+      "lift_sensitivity": {
+        "2": [
+          126
+        ],
+        "4": [
+          126
+        ],
+        "6": [
+          126
+        ]
+      },
+      "max_raise_cm": 10.627158171607077,
+      "source": "rich",
+      "stages_sha256": "af9183775d64ce9163be7f73da44e8c69218815fb0f1609776bd1ce4ee3d7ac0",
+      "steps": 129,
+      "success": true,
+      "trace_sha256": "7355bf7d45dedf8180d7a4e2fc360fb7381abac78d513dc4a0165bdf57e99b36"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 119,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.006822988783511286,
+          -0.06263731303119918,
+          -0.0018444359916423014
+        ],
+        "hand_nut_xy_before_cm": 6.300782617824834,
+        "hand_nut_xy_change_pre_cm": 0.10377949391430566,
+        "hand_nut_xy_max_pre_cm": 6.300782617824834,
+        "hand_xy_speed_pre_cm_s": 2.289436111636466,
+        "height_10_actions_after_cm": -6.226866651179364,
+        "height_after_cm": 1.3399346545437951,
+        "height_before_cm": 1.4258725147599738,
+        "next_grasp_action": null,
+        "next_strong_open_action": 120,
+        "nut_minus_peg_xyz_before_m": [
+          -0.005885790919989614,
+          0.005938191225353315,
+          0.05425872514759977
+        ],
+        "nut_peg_xy_before_cm": 0.8360900058169294,
+        "nut_tilt_before_deg": 3.999993769689451,
+        "nut_yaw_before_deg": 3.094154447797697,
+        "object_xy_speed_pre_cm_s": 1.7307809761230621,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.20332884788513184,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          109,
+          118
+        ],
+        "relative_xy_speed_pre_cm_s": 1.5037305671671688,
+        "rotation_command_pre_mean_norm": 0.06055315583944321,
+        "translation_command_pre_max_change": 0.4798645079135895,
+        "translation_command_pre_mean_norm": 0.5115739107131958
+      },
+      "event_count": 1,
+      "events": [
+        119
+      ],
+      "index": 8,
+      "lift_sensitivity": {
+        "2": [
+          119
+        ],
+        "4": [
+          119
+        ],
+        "6": [
+          119
+        ]
+      },
+      "max_raise_cm": 9.537885031443361,
+      "source": "rich",
+      "stages_sha256": "056eb57e63f228c97efbfdbdddf3ab4ecc4f9ffd18e9ff6c5629e10007bc15ed",
+      "steps": 124,
+      "success": true,
+      "trace_sha256": "287b456069b73d1cbcefbd96e890cf68c8839d4d4ac87f4af3d9fadb3114f10c"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 146,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          0.004966743766464943,
+          -0.06343536506889574,
+          0.0008612829570943115
+        ],
+        "hand_nut_xy_before_cm": 6.36295064028144,
+        "hand_nut_xy_change_pre_cm": 0.011444924236732323,
+        "hand_nut_xy_max_pre_cm": 6.36295064028144,
+        "hand_xy_speed_pre_cm_s": 2.522374469955941,
+        "height_10_actions_after_cm": -5.871857631596011,
+        "height_after_cm": 5.135139996281357,
+        "height_before_cm": 5.588265858723984,
+        "next_grasp_action": 147,
+        "next_strong_open_action": 147,
+        "nut_minus_peg_xyz_before_m": [
+          -0.005003055643270832,
+          0.0018969731525638606,
+          0.09588265858723988
+        ],
+        "nut_peg_xy_before_cm": 0.5350614255504893,
+        "nut_tilt_before_deg": 12.965809440816349,
+        "nut_yaw_before_deg": 5.139120623139761,
+        "object_xy_speed_pre_cm_s": 2.508021569207033,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.790963888168335,
+        "pre_gripper_min": -0.9906926155090332,
+        "pre_open_command_count": 1,
+        "pre_window": [
+          136,
+          145
+        ],
+        "relative_xy_speed_pre_cm_s": 0.331059298191081,
+        "rotation_command_pre_mean_norm": 0.07126889377832413,
+        "translation_command_pre_max_change": 0.2149668037891388,
+        "translation_command_pre_mean_norm": 0.4065209925174713
+      },
+      "event_count": 1,
+      "events": [
+        146
+      ],
+      "index": 9,
+      "lift_sensitivity": {
+        "2": [
+          146
+        ],
+        "4": [
+          146
+        ],
+        "6": [
+          146
+        ]
+      },
+      "max_raise_cm": 13.226525484923302,
+      "source": "rich",
+      "stages_sha256": "4084e6a67d14a14fadf6a305e4d0a264699c31bd00fe60bd68ae41c6edb341ae",
+      "steps": 152,
+      "success": true,
+      "trace_sha256": "88ee19dea15b671ead63b1470c0749e871e06c623466059a20950f273887c10b"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 150,
+        "gripper_at_loss": -0.997633695602417,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06007376159801442,
+          -0.0029475709909241588,
+          -0.0008855099460715055
+        ],
+        "hand_nut_xy_before_cm": 6.014603068600296,
+        "hand_nut_xy_change_pre_cm": 0.11267559858573334,
+        "hand_nut_xy_max_pre_cm": 6.014603068600296,
+        "hand_xy_speed_pre_cm_s": 0.8922660179858825,
+        "height_10_actions_after_cm": -4.325967129262365,
+        "height_after_cm": 1.8339901095546063,
+        "height_before_cm": 2.0820432482053786,
+        "next_grasp_action": null,
+        "next_strong_open_action": 151,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007552713943254269,
+          -0.004176038992360034,
+          0.06082043248205382
+        ],
+        "nut_peg_xy_before_cm": 0.8630341220041005,
+        "nut_tilt_before_deg": 6.576539574597695,
+        "nut_yaw_before_deg": 3.0717430955413016,
+        "object_xy_speed_pre_cm_s": 0.49715777395170013,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.20061001181602478,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          140,
+          149
+        ],
+        "relative_xy_speed_pre_cm_s": 0.6594377472597486,
+        "rotation_command_pre_mean_norm": 0.04768258333206177,
+        "translation_command_pre_max_change": 0.2874850630760193,
+        "translation_command_pre_mean_norm": 0.4333608150482178
+      },
+      "event_count": 1,
+      "events": [
+        150
+      ],
+      "index": 10,
+      "lift_sensitivity": {
+        "2": [
+          150
+        ],
+        "4": [
+          150
+        ],
+        "6": [
+          150
+        ]
+      },
+      "max_raise_cm": 14.69280368554523,
+      "source": "rich",
+      "stages_sha256": "9c20d67a345880496130983af6094ead3ab7d9d8d57e3e7cf47dc8b5253049e7",
+      "steps": 153,
+      "success": true,
+      "trace_sha256": "ca82dae0310e9ca88f86a02ca684654194a7b8e0f1ca44393ac955d194dd67b3"
+    },
+    {
+      "absence_reason": "no qualifying grasp loss after lift; not evidence of no failure",
+      "category": "contact_without_raise",
+      "event": null,
+      "event_count": 0,
+      "events": [],
+      "index": 11,
+      "lift_sensitivity": {
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "max_raise_cm": -0.5020750635530868,
+      "source": "rich",
+      "stages_sha256": "691273e46eeb2905b6450b27d095e601b694b1497187236d08c109252e7db93b",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "556c8a2928fa352289c89398ad193e22eaf5ef98f393497eb12e694ab8c6bbb5"
+    },
+    {
+      "absence_reason": null,
+      "category": "hold_lost_returned_low",
+      "event": {
+        "action": 114,
+        "gripper_at_loss": 1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.010059772902276942,
+          -0.05094279176233549,
+          0.005208256854568494
+        ],
+        "hand_nut_xy_before_cm": 5.192655451102126,
+        "hand_nut_xy_change_pre_cm": 0.025535710090728025,
+        "hand_nut_xy_max_pre_cm": 5.192655451102126,
+        "hand_xy_speed_pre_cm_s": 11.54431362071131,
+        "height_10_actions_after_cm": -6.0010700578823855,
+        "height_after_cm": 3.7785057661693378,
+        "height_before_cm": 3.851671620973174,
+        "next_grasp_action": null,
+        "next_strong_open_action": 124,
+        "nut_minus_peg_xyz_before_m": [
+          -0.052767660862435506,
+          0.0386335481503266,
+          0.07851671620973177
+        ],
+        "nut_peg_xy_before_cm": 6.5398601480281,
+        "nut_tilt_before_deg": 9.514031939748428,
+        "nut_yaw_before_deg": 10.020071615391354,
+        "object_xy_speed_pre_cm_s": 10.807118662495522,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.9762337803840637,
+        "pre_gripper_min": 0.8794767260551453,
+        "pre_open_command_count": 0,
+        "pre_window": [
+          104,
+          113
+        ],
+        "relative_xy_speed_pre_cm_s": 0.9212550784007271,
+        "rotation_command_pre_mean_norm": 0.09260508418083191,
+        "translation_command_pre_max_change": 0.5822184085845947,
+        "translation_command_pre_mean_norm": 0.5148798227310181
+      },
+      "event_count": 1,
+      "events": [
+        114
+      ],
+      "index": 12,
+      "lift_sensitivity": {
+        "2": [
+          114
+        ],
+        "4": [
+          114
+        ],
+        "6": []
+      },
+      "max_raise_cm": 5.613693276154308,
+      "source": "rich",
+      "stages_sha256": "0817ace6eb4deb32c724beec399580df6cfb1c3ad5f02308649e291438566353",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "9d23e6f73d326418539692248484d6b9e73be05b988e50c8625c7e50ae8cb1fb"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 151,
+        "gripper_at_loss": -0.9905626773834229,
+        "hand_minus_nut_xyz_before_m": [
+          0.0011956329641814034,
+          -0.05911598592698179,
+          -0.007906759278457298
+        ],
+        "hand_nut_xy_before_cm": 5.912807565196204,
+        "hand_nut_xy_change_pre_cm": 0.05527654164879103,
+        "hand_nut_xy_max_pre_cm": 5.912807565196204,
+        "hand_xy_speed_pre_cm_s": 1.1024472351014396,
+        "height_10_actions_after_cm": -2.2003107419777623,
+        "height_after_cm": 0.24346486992917749,
+        "height_before_cm": 0.2487936277099423,
+        "next_grasp_action": null,
+        "next_strong_open_action": 152,
+        "nut_minus_peg_xyz_before_m": [
+          -0.00468139981338922,
+          0.00106017487294148,
+          0.04248793627709946
+        ],
+        "nut_peg_xy_before_cm": 0.479994530948188,
+        "nut_tilt_before_deg": 14.184898193435137,
+        "nut_yaw_before_deg": 2.793264861840599,
+        "object_xy_speed_pre_cm_s": 0.9332200399839969,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": -0.006699127145111561,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 5,
+        "pre_window": [
+          141,
+          150
+        ],
+        "relative_xy_speed_pre_cm_s": 0.5146128972139714,
+        "rotation_command_pre_mean_norm": 0.04954962432384491,
+        "translation_command_pre_max_change": 0.39400699734687805,
+        "translation_command_pre_mean_norm": 0.33302369713783264
+      },
+      "event_count": 1,
+      "events": [
+        151
+      ],
+      "index": 13,
+      "lift_sensitivity": {
+        "2": [
+          151
+        ],
+        "4": [
+          151
+        ],
+        "6": [
+          151
+        ]
+      },
+      "max_raise_cm": 9.442220438286652,
+      "source": "rich",
+      "stages_sha256": "49a882ad3a62ccd96cf1f5061f1443984e9e8d42698402d8de69049447a44fce",
+      "steps": 155,
+      "success": true,
+      "trace_sha256": "71bcd81b6f4c3f85a10dce0b0266629f2e02a3eac729a39984f8429ad39cf679"
+    },
+    {
+      "absence_reason": null,
+      "category": "success",
+      "event": {
+        "action": 172,
+        "gripper_at_loss": -1.0,
+        "hand_minus_nut_xyz_before_m": [
+          -0.06282166275398274,
+          0.0013546860499678154,
+          0.0010168893430252401
+        ],
+        "hand_nut_xy_before_cm": 6.2836267278293345,
+        "hand_nut_xy_change_pre_cm": 0.054388671527750426,
+        "hand_nut_xy_max_pre_cm": 6.2836267278293345,
+        "hand_xy_speed_pre_cm_s": 0.9121622758815278,
+        "height_10_actions_after_cm": -2.107609824530776,
+        "height_after_cm": 2.3373620680742446,
+        "height_before_cm": 2.425377341988477,
+        "next_grasp_action": null,
+        "next_strong_open_action": 173,
+        "nut_minus_peg_xyz_before_m": [
+          -0.007302358260830227,
+          0.006652421890595839,
+          0.06425377341988481
+        ],
+        "nut_peg_xy_before_cm": 0.9878216092999494,
+        "nut_tilt_before_deg": 1.176270226741726,
+        "nut_yaw_before_deg": 0.30355697262766335,
+        "object_xy_speed_pre_cm_s": 0.6476173971989302,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.2051062285900116,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 4,
+        "pre_window": [
+          162,
+          171
+        ],
+        "relative_xy_speed_pre_cm_s": 0.5086456500202927,
+        "rotation_command_pre_mean_norm": 0.04595912992954254,
+        "translation_command_pre_max_change": 0.35574987530708313,
+        "translation_command_pre_mean_norm": 0.35372957587242126
+      },
+      "event_count": 1,
+      "events": [
+        172
+      ],
+      "index": 14,
+      "lift_sensitivity": {
+        "2": [
+          172
+        ],
+        "4": [
+          172
+        ],
+        "6": [
+          172
+        ]
+      },
+      "max_raise_cm": 10.092695745747394,
+      "source": "rich",
+      "stages_sha256": "1b26739930f15a8cbae414922224a8b881496eae818f8fb618e4a5fbb7a544c6",
+      "steps": 175,
+      "success": true,
+      "trace_sha256": "9f5168807e30f04c526cc8a4c9149bf9ac47447dca0053ffa0820cb9b73219f0"
+    },
+    {
+      "absence_reason": null,
+      "category": "raised_near_peg_unfinished",
+      "event": {
+        "action": 174,
+        "gripper_at_loss": -0.8713566064834595,
+        "hand_minus_nut_xyz_before_m": [
+          -0.015405759343113112,
+          0.059867368585676733,
+          0.0027136515894921054
+        ],
+        "hand_nut_xy_before_cm": 6.181779066184095,
+        "hand_nut_xy_change_pre_cm": -0.019254330893854477,
+        "hand_nut_xy_max_pre_cm": 6.206228656833447,
+        "hand_xy_speed_pre_cm_s": 1.508235312556699,
+        "height_10_actions_after_cm": 0.8935750406591225,
+        "height_after_cm": 6.5513987318674305,
+        "height_before_cm": 6.707638387072334,
+        "next_grasp_action": 177,
+        "next_strong_open_action": 175,
+        "nut_minus_peg_xyz_before_m": [
+          0.03553665646909823,
+          -0.00569507807309616,
+          0.10707638387072338
+        ],
+        "nut_peg_xy_before_cm": 3.5990107908442868,
+        "nut_tilt_before_deg": 5.007643050179017,
+        "nut_yaw_before_deg": 17.705197217115586,
+        "object_xy_speed_pre_cm_s": 0.7467306029352497,
+        "on_peg_before": false,
+        "post_action_alignment": true,
+        "pre_gripper_mean": 0.03311781957745552,
+        "pre_gripper_min": -1.0,
+        "pre_open_command_count": 5,
+        "pre_window": [
+          164,
+          173
+        ],
+        "relative_xy_speed_pre_cm_s": 0.928299521277294,
+        "rotation_command_pre_mean_norm": 0.059433162212371826,
+        "translation_command_pre_max_change": 0.4485543668270111,
+        "translation_command_pre_mean_norm": 0.2984282374382019
+      },
+      "event_count": 1,
+      "events": [
+        174
+      ],
+      "index": 15,
+      "lift_sensitivity": {
+        "2": [
+          174
+        ],
+        "4": [
+          174
+        ],
+        "6": [
+          174
+        ]
+      },
+      "max_raise_cm": 9.52024166793416,
+      "source": "rich",
+      "stages_sha256": "5c099f4e99d4d968d71bb9d71a3319b2e97ce9f2617ada6330a91d72ffd11098",
+      "steps": 400,
+      "success": false,
+      "trace_sha256": "95e582503e8c4ffcff8a3faa569c54171b108469e87d732c3ec3b1b6ba5c1aae"
+    }
+  ],
+  "simulator_actions": 0,
+  "status": "complete",
+  "trajectories": 32
+}

@@ -1,3 +1,5 @@
+> 2026-11-11 update: complete-feedback driver integrated and all 32 saved discovery trajectories audited. Transport-stage comparison weakens the speed explanation. See [evidence report](evidence_refresh_20261111/REPORT.md) and [disabled causal/compilation protocols](evidence_refresh_20261111/NEXT_PROTOCOLS.md). No new runs or API calls; earlier scopes remain closed.
+
 > Latest update — 2026-11-11: [Diagnosis results](three_stage_20261110/DIAGNOSIS_RESULTS.md).
 > Scope closed:3valid diagnoses/1incomplete; original injected coordinate localized,
 > both unchanged sources report no localized anomaly.27APIcalls,$22.30815 conservative,
