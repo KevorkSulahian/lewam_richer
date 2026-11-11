@@ -67,7 +67,26 @@ def main():
  axs[0].set_ylabel('Shared physical start');fig.suptitle('Transport intervention: every native outcome (S success / F failure / — ineligible)')
  fig.text(.5,.015,'Discovery only. 20-action intervention; fixed 400-action horizon. Case 011 excluded in both sources, never replaced.',ha='center',fontsize=9)
  fig.tight_layout(rect=(0,.04,1,.95));fig.savefig(here/'outcomes.png',dpi=180)
- lines=['# Transport causal screen results','', 'Completed the frozen 120-episode local experiment. No API, subscription or paid compute. This is an action intervention, not a retained weight repair.','', '![Every outcome](outcomes.png)','', '| Source | Arm | Success / 15 | Repairs | Regressions |','|---|---|---:|---|---|']
+ # Fixed shared example 000: selected before this run completed, not a best-case search.
+ fig2,ax2=plt.subplots(3,2,figsize=(12,8),sharex=True)
+ colors=['#333333','#0072B2','#D55E00','#009E73']
+ styles=['-', '--', ':', '-.']
+ for col,source in enumerate(['original','rich']):
+  row=next(r for r in rows if r['source']==source and r['index']==0)
+  t=row['event']['branch_action']
+  for arm,color,style in zip(arms,colors,styles):
+   ep=root/f'{source}_000'/arm;stages=json.loads((ep/'stages.json').read_text())
+   with np.load(ep/'trace.npz') as z:commands=z['actions']
+   x=np.arange(len(stages))*.05
+   for ax,values in zip(ax2[:,col],[[v['height']*100 for v in stages],[v['peg_xy']*100 for v in stages],np.linalg.norm(commands[:,:2],axis=1)]):
+    ax.plot(x if ax is ax2[2,col] else x+.05,values,color=color,ls=style,label=arm,linewidth=1.2)
+   for ax in ax2[:,col]:ax.axvspan(t*.05,(t+20)*.05,alpha=.035,color=color)
+  ax2[0,col].set_title(f'{source.capitalize()}: fixed shared start 000')
+  ax2[2,col].set_xlabel('Time (seconds, 20 Hz)')
+ ax2[0,0].set_ylabel('Nut z − initial z (cm)');ax2[1,0].set_ylabel('Nut–peg XY (cm)');ax2[2,0].set_ylabel('Executed XY command norm')
+ ax2[0,1].legend(fontsize=8);fig2.suptitle('Descriptive trajectories for start 000; shaded = 20-action intervention')
+ fig2.tight_layout(rect=(0,0,1,.96));fig2.savefig(here/'case000_trajectories.png',dpi=180)
+ lines=['# Transport causal screen results','','XY attenuation is not supported as a safe corrective mechanism: original 10/15 → 9/15 (2 repairs, 3 regressions); rich 11/15 → 11/15 (1 repair, 1 regression). Every attenuation repair also occurs under the Z control. Real compilation and independent evaluation were not run because the causal prerequisite was not met.','', 'Completed the frozen 120-episode local experiment. No API, subscription or paid compute. This is an action intervention, not a retained weight repair.','', '![Every outcome](outcomes.png)','','![Fixed start 000 trajectories](case000_trajectories.png)','','The second figure uses the same fixed start 000 in both sources, not the best-performing example. Commands are dimensionless; nut geometry is measured in centimeters.','', '| Source | Arm | Success / 15 | Repairs | Regressions |','|---|---|---:|---|---|']
  for source,table in summaries.items():
   for arm,s in table.items():lines.append(f"| {source} | {arm} | {s['successes']} | {s['repairs']} | {s['regressions']} |")
  lines += ['',f"All 30 full unchanged replays and 120 pre-intervention prefixes matched exactly. Verified {verified} trace/command/stage hashes and all contract input/source hashes. Executed {completed['simulator_actions']} simulator actions in {completed['seconds']:.1f} seconds.",'',

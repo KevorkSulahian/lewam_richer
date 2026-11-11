@@ -1,3 +1,5 @@
+> 2026-11-11 terminal update: [120-episode transport results](transport_causal_20261111/RESULTS.md) are complete. XY attenuation causes regressions and its repairs are shared by controls. [Step 4](transport_causal_20261111/STEP4_STATUS.md): compiler implemented, real fitting/evaluation not qualified and not run. [LP review](transport_causal_20261111/LP_REVIEW.md) completed. Scope closed; 0 API/subscription/paid compute.
+
 > 2026-11-11 update: complete-feedback driver integrated and all 32 saved discovery trajectories audited. Transport-stage comparison weakens the speed explanation. See [evidence report](evidence_refresh_20261111/REPORT.md) and [disabled causal/compilation protocols](evidence_refresh_20261111/NEXT_PROTOCOLS.md). No new runs or API calls; earlier scopes remain closed.
 
 > Latest update — 2026-11-11: [Diagnosis results](three_stage_20261110/DIAGNOSIS_RESULTS.md).

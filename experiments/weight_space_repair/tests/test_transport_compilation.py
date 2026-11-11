@@ -42,3 +42,12 @@ def test_materializer_rejects_exposure_and_preserves_other_rows(tmp_path):
  got=load_state_dict(tmp_path/'candidate/candidate.pt')
  assert got['other'].item()==42 and torch.count_nonzero(got['action_out.1.weight'][2:])==0
  assert got['action_out.1.weight'][0,0]==1 and got['action_out.1.weight'][1,0]==-1
+
+
+def test_teacher_handles_partial_execution_chunk():
+ q=np.ones((10,7));v=np.zeros((10,7));mask=np.zeros(10,dtype=bool);mask[1]=True
+ new,info=last_euler_target(q,v,np.zeros(7),np.ones(7),steps=8,coordinates=[0,1],multiplier=.5,active_mask=mask)
+ np.testing.assert_array_equal(new[~mask],v[~mask])
+ np.testing.assert_allclose(new[1,:2],[-4.,-4.])
+ with pytest.raises(ValueError,match='mask'):
+  last_euler_target(q,v,np.zeros(7),np.ones(7),steps=8,coordinates=[0,1],multiplier=.5,active_mask=[True])

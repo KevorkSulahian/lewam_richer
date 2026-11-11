@@ -1,9 +1,19 @@
 {
-  "tests_passed": 149,
-  "seconds": 8.47,
+  "tests_passed": 150,
+  "seconds": 8.43,
   "warnings": [
     "optional ale-py unavailable"
   ],
   "scope": "scoped weight_space_repair suite; synthetic compiler tests, not native repair",
-  "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q"
+  "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
+  "native_process_exit_code": 0,
+  "native_output_hashes_verified": 360,
+  "figures_visually_inspected": true,
+  "artifact_sha256": {
+    "results.json": "6074f56d03cf0e70df4306ec6220d318d93a52870e751c60b2b286931c7d176c",
+    "outcomes.png": "5536f52fdd9e699300aecbd29deaa143822ae862054e1529c36702cd3b573cab",
+    "case000_trajectories.png": "46f8e59a6e1ca96462948f88a6c5558042f019dca59a57642ad2fec8e067ecb3",
+    "STEP4_STATUS.md": "8dfaaee8048f5f9870d709e9a924064ed5f2fe7d01ffd955f0f3ea80abede4c5",
+    "LP_REVIEW.md": "f6ec39c4b0b7d8b36419a1e6400e5c6c00532b2675a7cb3a8f61a6b2818415df"
+  }
 }

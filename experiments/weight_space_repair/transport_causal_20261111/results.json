@@ -1,0 +1,1469 @@
+{
+  "api_calls": 0,
+  "caveat": "Exposed discovery starts; phase-triggered command intervention, not a weight repair or independent confirmation",
+  "completion_sha256": "fb3230812e28a5c4350facd3b0122f02b65e3ad015f6e7ac10e32a319304c471",
+  "contract_sha256": "9dbfe5578bf6c3e8da64d8d479799ac364bf8a661ce094a8132e2a297011ad97",
+  "episodes": 120,
+  "events": [
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 85,
+      "first_loss_action": 137,
+      "first_on_peg": 141,
+      "index": 0,
+      "source": "original",
+      "steps": 142,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 77,
+      "first_loss_action": null,
+      "first_on_peg": 133,
+      "index": 0,
+      "source": "original",
+      "steps": 134,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 185,
+      "first_loss_action": 128,
+      "first_on_peg": null,
+      "index": 0,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 199,
+      "first_loss_action": 130,
+      "first_on_peg": null,
+      "index": 0,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 73,
+      "first_loss_action": 120,
+      "first_on_peg": 124,
+      "index": 1,
+      "source": "original",
+      "steps": 125,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 66,
+      "first_loss_action": 104,
+      "first_on_peg": 108,
+      "index": 1,
+      "source": "original",
+      "steps": 109,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 85,
+      "first_loss_action": 103,
+      "first_on_peg": 127,
+      "index": 1,
+      "source": "original",
+      "steps": 128,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 79,
+      "first_loss_action": 109,
+      "first_on_peg": 123,
+      "index": 1,
+      "source": "original",
+      "steps": 124,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 254,
+      "first_loss_action": 100,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 335,
+      "first_loss_action": 99,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 242,
+      "first_loss_action": 98,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 284,
+      "first_loss_action": 98,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 236,
+      "first_loss_action": 73,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 270,
+      "first_loss_action": 73,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 237,
+      "first_loss_action": 73,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 292,
+      "first_loss_action": 73,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 74,
+      "first_loss_action": 142,
+      "first_on_peg": 145,
+      "index": 4,
+      "source": "original",
+      "steps": 146,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 61,
+      "first_loss_action": 121,
+      "first_on_peg": 130,
+      "index": 4,
+      "source": "original",
+      "steps": 131,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 73,
+      "first_loss_action": 108,
+      "first_on_peg": 110,
+      "index": 4,
+      "source": "original",
+      "steps": 111,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 61,
+      "first_loss_action": 111,
+      "first_on_peg": 112,
+      "index": 4,
+      "source": "original",
+      "steps": 113,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 83,
+      "first_loss_action": 149,
+      "first_on_peg": 151,
+      "index": 5,
+      "source": "original",
+      "steps": 152,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 71,
+      "first_loss_action": 126,
+      "first_on_peg": 128,
+      "index": 5,
+      "source": "original",
+      "steps": 129,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 86,
+      "first_loss_action": 128,
+      "first_on_peg": 130,
+      "index": 5,
+      "source": "original",
+      "steps": 131,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 80,
+      "first_loss_action": 134,
+      "first_on_peg": 136,
+      "index": 5,
+      "source": "original",
+      "steps": 137,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 102,
+      "first_loss_action": 150,
+      "first_on_peg": 152,
+      "index": 6,
+      "source": "original",
+      "steps": 153,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 92,
+      "first_loss_action": 142,
+      "first_on_peg": 144,
+      "index": 6,
+      "source": "original",
+      "steps": 145,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 111,
+      "first_loss_action": 143,
+      "first_on_peg": 146,
+      "index": 6,
+      "source": "original",
+      "steps": 147,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 100,
+      "first_loss_action": 146,
+      "first_on_peg": 148,
+      "index": 6,
+      "source": "original",
+      "steps": 149,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 82,
+      "first_loss_action": 140,
+      "first_on_peg": 142,
+      "index": 7,
+      "source": "original",
+      "steps": 143,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 108,
+      "first_loss_action": 175,
+      "first_on_peg": 177,
+      "index": 7,
+      "source": "original",
+      "steps": 178,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 108,
+      "first_loss_action": 146,
+      "first_on_peg": 148,
+      "index": 7,
+      "source": "original",
+      "steps": 149,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 79,
+      "first_loss_action": 118,
+      "first_on_peg": 120,
+      "index": 7,
+      "source": "original",
+      "steps": 121,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 65,
+      "first_loss_action": 133,
+      "first_on_peg": 135,
+      "index": 8,
+      "source": "original",
+      "steps": 136,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 69,
+      "first_loss_action": 126,
+      "first_on_peg": 132,
+      "index": 8,
+      "source": "original",
+      "steps": 133,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 67,
+      "first_loss_action": 117,
+      "first_on_peg": 121,
+      "index": 8,
+      "source": "original",
+      "steps": 122,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 65,
+      "first_loss_action": 118,
+      "first_on_peg": 121,
+      "index": 8,
+      "source": "original",
+      "steps": 122,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 104,
+      "first_loss_action": 185,
+      "first_on_peg": 187,
+      "index": 9,
+      "source": "original",
+      "steps": 188,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 85,
+      "first_loss_action": 132,
+      "first_on_peg": 134,
+      "index": 9,
+      "source": "original",
+      "steps": 135,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 121,
+      "first_loss_action": 163,
+      "first_on_peg": 166,
+      "index": 9,
+      "source": "original",
+      "steps": 167,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 102,
+      "first_loss_action": 160,
+      "first_on_peg": 162,
+      "index": 9,
+      "source": "original",
+      "steps": 163,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 210,
+      "first_loss_action": null,
+      "first_on_peg": null,
+      "index": 10,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 89,
+      "first_loss_action": 140,
+      "first_on_peg": 142,
+      "index": 10,
+      "source": "original",
+      "steps": 143,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 143,
+      "first_loss_action": 203,
+      "first_on_peg": 206,
+      "index": 10,
+      "source": "original",
+      "steps": 207,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 89,
+      "first_loss_action": 143,
+      "first_on_peg": 150,
+      "index": 10,
+      "source": "original",
+      "steps": 151,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 205,
+      "first_loss_action": null,
+      "first_on_peg": null,
+      "index": 12,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 199,
+      "first_loss_action": 314,
+      "first_on_peg": 323,
+      "index": 12,
+      "source": "original",
+      "steps": 324,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 201,
+      "first_loss_action": 296,
+      "first_on_peg": 300,
+      "index": 12,
+      "source": "original",
+      "steps": 301,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 209,
+      "first_loss_action": 334,
+      "first_on_peg": 357,
+      "index": 12,
+      "source": "original",
+      "steps": 358,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 239,
+      "first_loss_action": 86,
+      "first_on_peg": null,
+      "index": 13,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 148,
+      "first_loss_action": 107,
+      "first_on_peg": 329,
+      "index": 13,
+      "source": "original",
+      "steps": 330,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 203,
+      "first_loss_action": 114,
+      "first_on_peg": null,
+      "index": 13,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 261,
+      "first_loss_action": 88,
+      "first_on_peg": null,
+      "index": 13,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 221,
+      "first_loss_action": null,
+      "first_on_peg": null,
+      "index": 14,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 226,
+      "first_loss_action": null,
+      "first_on_peg": null,
+      "index": 14,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 175,
+      "first_loss_action": 261,
+      "first_on_peg": 263,
+      "index": 14,
+      "source": "original",
+      "steps": 264,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 169,
+      "first_loss_action": 249,
+      "first_on_peg": 252,
+      "index": 14,
+      "source": "original",
+      "steps": 253,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 110,
+      "first_loss_action": 178,
+      "first_on_peg": 180,
+      "index": 15,
+      "source": "original",
+      "steps": 181,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 94,
+      "first_loss_action": 156,
+      "first_on_peg": 158,
+      "index": 15,
+      "source": "original",
+      "steps": 159,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 264,
+      "first_loss_action": 343,
+      "first_on_peg": 358,
+      "index": 15,
+      "source": "original",
+      "steps": 359,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 225,
+      "first_loss_action": 272,
+      "first_on_peg": null,
+      "index": 15,
+      "source": "original",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 190,
+      "first_loss_action": 160,
+      "first_on_peg": null,
+      "index": 0,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 70,
+      "first_loss_action": 125,
+      "first_on_peg": 130,
+      "index": 0,
+      "source": "rich",
+      "steps": 131,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 72,
+      "first_loss_action": 122,
+      "first_on_peg": 122,
+      "index": 0,
+      "source": "rich",
+      "steps": 123,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 74,
+      "first_loss_action": 129,
+      "first_on_peg": 138,
+      "index": 0,
+      "source": "rich",
+      "steps": 139,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 60,
+      "first_loss_action": 117,
+      "first_on_peg": 119,
+      "index": 1,
+      "source": "rich",
+      "steps": 120,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 67,
+      "first_loss_action": 126,
+      "first_on_peg": 130,
+      "index": 1,
+      "source": "rich",
+      "steps": 131,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 70,
+      "first_loss_action": 102,
+      "first_on_peg": 113,
+      "index": 1,
+      "source": "rich",
+      "steps": 114,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 52,
+      "first_loss_action": 108,
+      "first_on_peg": 114,
+      "index": 1,
+      "source": "rich",
+      "steps": 115,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 269,
+      "first_loss_action": 122,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 160,
+      "first_loss_action": 107,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 222,
+      "first_loss_action": 106,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 151,
+      "first_loss_action": 106,
+      "first_on_peg": null,
+      "index": 2,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 249,
+      "first_loss_action": 75,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 254,
+      "first_loss_action": 76,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 276,
+      "first_loss_action": 75,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 264,
+      "first_loss_action": 75,
+      "first_on_peg": null,
+      "index": 3,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 70,
+      "first_loss_action": 116,
+      "first_on_peg": 118,
+      "index": 4,
+      "source": "rich",
+      "steps": 119,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 66,
+      "first_loss_action": 121,
+      "first_on_peg": 132,
+      "index": 4,
+      "source": "rich",
+      "steps": 133,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 70,
+      "first_loss_action": 110,
+      "first_on_peg": 113,
+      "index": 4,
+      "source": "rich",
+      "steps": 114,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 57,
+      "first_loss_action": 110,
+      "first_on_peg": 112,
+      "index": 4,
+      "source": "rich",
+      "steps": 113,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 71,
+      "first_loss_action": 140,
+      "first_on_peg": 142,
+      "index": 5,
+      "source": "rich",
+      "steps": 143,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 68,
+      "first_loss_action": 125,
+      "first_on_peg": 127,
+      "index": 5,
+      "source": "rich",
+      "steps": 128,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 84,
+      "first_loss_action": 131,
+      "first_on_peg": 133,
+      "index": 5,
+      "source": "rich",
+      "steps": 134,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 69,
+      "first_loss_action": 131,
+      "first_on_peg": 133,
+      "index": 5,
+      "source": "rich",
+      "steps": 134,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 90,
+      "first_loss_action": 144,
+      "first_on_peg": 146,
+      "index": 6,
+      "source": "rich",
+      "steps": 147,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 80,
+      "first_loss_action": 136,
+      "first_on_peg": 138,
+      "index": 6,
+      "source": "rich",
+      "steps": 139,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 104,
+      "first_loss_action": 142,
+      "first_on_peg": 144,
+      "index": 6,
+      "source": "rich",
+      "steps": 145,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 86,
+      "first_loss_action": 136,
+      "first_on_peg": 138,
+      "index": 6,
+      "source": "rich",
+      "steps": 139,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 85,
+      "first_loss_action": 138,
+      "first_on_peg": 140,
+      "index": 7,
+      "source": "rich",
+      "steps": 141,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 94,
+      "first_loss_action": 171,
+      "first_on_peg": 173,
+      "index": 7,
+      "source": "rich",
+      "steps": 174,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 109,
+      "first_loss_action": 142,
+      "first_on_peg": 144,
+      "index": 7,
+      "source": "rich",
+      "steps": 145,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 84,
+      "first_loss_action": 126,
+      "first_on_peg": 128,
+      "index": 7,
+      "source": "rich",
+      "steps": 129,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 85,
+      "first_loss_action": 137,
+      "first_on_peg": 141,
+      "index": 8,
+      "source": "rich",
+      "steps": 142,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 130,
+      "first_loss_action": 112,
+      "first_on_peg": null,
+      "index": 8,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 74,
+      "first_loss_action": 116,
+      "first_on_peg": 119,
+      "index": 8,
+      "source": "rich",
+      "steps": 120,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 79,
+      "first_loss_action": 119,
+      "first_on_peg": 123,
+      "index": 8,
+      "source": "rich",
+      "steps": 124,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 96,
+      "first_loss_action": 160,
+      "first_on_peg": 162,
+      "index": 9,
+      "source": "rich",
+      "steps": 163,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 90,
+      "first_loss_action": 146,
+      "first_on_peg": 153,
+      "index": 9,
+      "source": "rich",
+      "steps": 154,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 103,
+      "first_loss_action": 149,
+      "first_on_peg": 151,
+      "index": 9,
+      "source": "rich",
+      "steps": 152,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 83,
+      "first_loss_action": 146,
+      "first_on_peg": 151,
+      "index": 9,
+      "source": "rich",
+      "steps": 152,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 62,
+      "first_loss_action": 142,
+      "first_on_peg": 144,
+      "index": 10,
+      "source": "rich",
+      "steps": 145,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 63,
+      "first_loss_action": 133,
+      "first_on_peg": 135,
+      "index": 10,
+      "source": "rich",
+      "steps": 136,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 91,
+      "first_loss_action": 150,
+      "first_on_peg": 152,
+      "index": 10,
+      "source": "rich",
+      "steps": 153,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 76,
+      "first_loss_action": 150,
+      "first_on_peg": 152,
+      "index": 10,
+      "source": "rich",
+      "steps": 153,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 270,
+      "first_loss_action": 109,
+      "first_on_peg": null,
+      "index": 12,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 217,
+      "first_loss_action": 115,
+      "first_on_peg": null,
+      "index": 12,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 274,
+      "first_loss_action": 109,
+      "first_on_peg": null,
+      "index": 12,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 261,
+      "first_loss_action": 114,
+      "first_on_peg": null,
+      "index": 12,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 77,
+      "first_loss_action": 163,
+      "first_on_peg": 165,
+      "index": 13,
+      "source": "rich",
+      "steps": 166,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 142,
+      "first_loss_action": 123,
+      "first_on_peg": null,
+      "index": 13,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 163,
+      "first_loss_action": 119,
+      "first_on_peg": null,
+      "index": 13,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 71,
+      "first_loss_action": 151,
+      "first_on_peg": 154,
+      "index": 13,
+      "source": "rich",
+      "steps": 155,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 130,
+      "first_loss_action": 226,
+      "first_on_peg": 229,
+      "index": 14,
+      "source": "rich",
+      "steps": 230,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 123,
+      "first_loss_action": 227,
+      "first_on_peg": 230,
+      "index": 14,
+      "source": "rich",
+      "steps": 231,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 117,
+      "first_loss_action": 178,
+      "first_on_peg": 179,
+      "index": 14,
+      "source": "rich",
+      "steps": 180,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 107,
+      "first_loss_action": 172,
+      "first_on_peg": 174,
+      "index": 14,
+      "source": "rich",
+      "steps": 175,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "attenuation",
+      "clipping_coordinates": 113,
+      "first_loss_action": 181,
+      "first_on_peg": 183,
+      "index": 15,
+      "source": "rich",
+      "steps": 184,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "axis_control",
+      "clipping_coordinates": 98,
+      "first_loss_action": 166,
+      "first_on_peg": 169,
+      "index": 15,
+      "source": "rich",
+      "steps": 170,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "converse",
+      "clipping_coordinates": 266,
+      "first_loss_action": 372,
+      "first_on_peg": 382,
+      "index": 15,
+      "source": "rich",
+      "steps": 383,
+      "success": true,
+      "timeout": false
+    },
+    {
+      "arm": "noop",
+      "clipping_coordinates": 262,
+      "first_loss_action": 174,
+      "first_on_peg": null,
+      "index": 15,
+      "source": "rich",
+      "steps": 400,
+      "success": false,
+      "timeout": true
+    }
+  ],
+  "excluded": [
+    {
+      "index": 11,
+      "source": "original"
+    },
+    {
+      "index": 11,
+      "source": "rich"
+    }
+  ],
+  "full_noop_replays": 30,
+  "paid_usd": 0,
+  "prefix_replays": 120,
+  "seconds": 2904.2882917710012,
+  "simulator_actions": 27711,
+  "status": "complete",
+  "subscription_calls": 0,
+  "summary": {
+    "original": {
+      "attenuation": {
+        "descriptive_paired_bootstrap_95": [
+          -0.3333333333333333,
+          0.2
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": -0.06666666666666667,
+        "regressions": [
+          10,
+          12,
+          14
+        ],
+        "repairs": [
+          0,
+          15
+        ],
+        "successes": 9
+      },
+      "axis_control": {
+        "descriptive_paired_bootstrap_95": [
+          -0.13333333333333333,
+          0.4
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.13333333333333333,
+        "regressions": [
+          14
+        ],
+        "repairs": [
+          0,
+          13,
+          15
+        ],
+        "successes": 12
+      },
+      "converse": {
+        "descriptive_paired_bootstrap_95": [
+          0.0,
+          0.2
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.06666666666666667,
+        "regressions": [],
+        "repairs": [
+          15
+        ],
+        "successes": 11
+      },
+      "noop": {
+        "descriptive_paired_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.0,
+        "regressions": [],
+        "repairs": [],
+        "successes": 10
+      }
+    },
+    "rich": {
+      "attenuation": {
+        "descriptive_paired_bootstrap_95": [
+          -0.2,
+          0.2
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.0,
+        "regressions": [
+          0
+        ],
+        "repairs": [
+          15
+        ],
+        "successes": 11
+      },
+      "axis_control": {
+        "descriptive_paired_bootstrap_95": [
+          -0.26666666666666666,
+          0.13333333333333333
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": -0.06666666666666667,
+        "regressions": [
+          8,
+          13
+        ],
+        "repairs": [
+          15
+        ],
+        "successes": 10
+      },
+      "converse": {
+        "descriptive_paired_bootstrap_95": [
+          -0.2,
+          0.2
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.0,
+        "regressions": [
+          13
+        ],
+        "repairs": [
+          15
+        ],
+        "successes": 11
+      },
+      "noop": {
+        "descriptive_paired_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "eligible_cases": 15,
+        "paired_success_difference": 0.0,
+        "regressions": [],
+        "repairs": [],
+        "successes": 11
+      }
+    }
+  },
+  "verified_artifacts": 360
+}

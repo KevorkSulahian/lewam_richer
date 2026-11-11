@@ -1,3 +1,7 @@
+# Transport causal screen TERMINAL (2026-11-11)
+
+Read experiments/weight_space_repair/transport_causal_20261111/RESULTS.md and STEP4_STATUS.md.120episodes/27711actions/2904.29s;30full no-op and120prefix replays exact;360output hashes verified. XY attenuation original10/15→9/15 (2repairs/3regressions),rich11/15→11/15 (1/1);all repairs shared by Z control. No qualified mechanism; step4 realFIT fitting/candidate/independent evaluation not run. LP/ridge/bias compiler tools synthetic-tested;150tests pass.0API/0subscription/$0paid; scope CLOSED, no automatic retries or followups. Review of nathanrs/weight-space-lp in LP_REVIEW.md.
+
 # Transport causal screen LIVE (2026-11-11)
 
 User authorized steps3/4. New local transport screen contract: experiments/weight_space_repair/transport_causal_20261111/LOCAL_CONTRACT.json; output artifacts/research_v2/transport_causal_20261111_v1. Maximum120episodes/48000actions/6h,180s each;0API/0subscription/$0paid/no retry.30eligible source/start pairs;20-action raw preclip XY attenuation/converse/Z control plus exact no-op. Check exact intent/progress/failure/completion before any continuation; never duplicate. Compilation conditional on qualified effect and FIT-only provenance; exposed discovery corrections forbidden as fitting targets.
