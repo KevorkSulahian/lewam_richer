@@ -1,0 +1,7 @@
+# Cached-feature benefit diagnostic — fixed before screening outcomes
+
+This optional local analysis uses no extra model inference or simulator actions. It is separate from the native contract and does not change selection or intervention.
+
+One example per selected source/physical start. Label1 means baseline native failure and full-oracle native success; label0 means no native-success improvement, including preservation, persistent failure and regression. Preserve the three outcome types separately in results. Inputs are the baseline feature record at the latest replan at or before the first trigger; no teacher/edited-run features, future pixels or post-intervention activations. The stored action-head feature is the mean of the first two action slots at the final Euler step, not a complete trajectory representation.
+
+Per checkpoint, use fixed start indices0–31 for fitting and32–63 for assessment. Require at least2 distinct starts per label in each half; otherwise report insufficient coverage without a probe score. Compare image encoder, action head and scalar trigger time/400. Training-only scaling, ridge=1, threshold=.5; use the already tested `observability_probe.py`. No feature, threshold or regularization tuning. Report AUC, balanced accuracy, sensitivity and specificity with the exact sample/start counts and predictions. These small conditional samples do not establish population generalization or a causal circuit. A probe is not an edited policy.
