@@ -1,3 +1,7 @@
+# Transport causal screen LIVE (2026-11-11)
+
+User authorized steps3/4. New local transport screen contract: experiments/weight_space_repair/transport_causal_20261111/LOCAL_CONTRACT.json; output artifacts/research_v2/transport_causal_20261111_v1. Maximum120episodes/48000actions/6h,180s each;0API/0subscription/$0paid/no retry.30eligible source/start pairs;20-action raw preclip XY attenuation/converse/Z control plus exact no-op. Check exact intent/progress/failure/completion before any continuation; never duplicate. Compilation conditional on qualified effect and FIT-only provenance; exposed discovery corrections forbidden as fitting targets.
+
 # Latest weight-space repair milestone (2026-11-11)
 
 Complete-outcomes v2 driver integrated and locally tested; archived drivers untouched. Saved-data first-loss and transport-stage audits cover all32 trajectories/16 starts. Phase confounding weakens the speed hypothesis; no established repair mechanism. See experiments/weight_space_repair/evidence_refresh_20261111/REPORT.md. Steps3/4 prepared as disabled protocols; native adapter, FIT targets and fresh concrete execution authorization still required. This milestone used0API/0model predictions/0simulator actions/$0paid. No automatic runs or retries.

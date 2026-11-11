@@ -1,0 +1,9 @@
+{
+  "tests_passed": 149,
+  "seconds": 8.47,
+  "warnings": [
+    "optional ale-py unavailable"
+  ],
+  "scope": "scoped weight_space_repair suite; synthetic compiler tests, not native repair",
+  "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q"
+}

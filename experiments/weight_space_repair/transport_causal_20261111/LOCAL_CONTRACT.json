@@ -1,0 +1,622 @@
+{
+  "arms": {
+    "attenuation": {
+      "coordinates": [
+        0,
+        1
+      ],
+      "multiplier": 0.5
+    },
+    "axis_control": {
+      "coordinates": [
+        2
+      ],
+      "multiplier": 0.5
+    },
+    "converse": {
+      "coordinates": [
+        0,
+        1
+      ],
+      "multiplier": 1.5
+    },
+    "noop": {
+      "coordinates": [
+        0,
+        1
+      ],
+      "multiplier": 1.0
+    }
+  },
+  "authorization": "2026-11-11 user: do 3 and 4 then check weight-space-lp; executes proposed local 120 episode scope, zero paid/API",
+  "cases": [
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/case.json",
+      "event": {
+        "branch_action": 83
+      },
+      "index": 0,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/case.json",
+      "event": {
+        "branch_action": 61
+      },
+      "index": 1,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/case.json",
+      "event": {
+        "branch_action": 91
+      },
+      "index": 2,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/case.json",
+      "event": {
+        "branch_action": 72
+      },
+      "index": 3,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/case.json",
+      "event": {
+        "branch_action": 73
+      },
+      "index": 4,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/case.json",
+      "event": {
+        "branch_action": 82
+      },
+      "index": 5,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/case.json",
+      "event": {
+        "branch_action": 86
+      },
+      "index": 6,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/case.json",
+      "event": {
+        "branch_action": 79
+      },
+      "index": 7,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/case.json",
+      "event": {
+        "branch_action": 71
+      },
+      "index": 8,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/case.json",
+      "event": {
+        "branch_action": 83
+      },
+      "index": 9,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/case.json",
+      "event": {
+        "branch_action": 87
+      },
+      "index": 10,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/case.json",
+      "event": null,
+      "index": 11,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/case.json",
+      "event": {
+        "branch_action": 237
+      },
+      "index": 12,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/case.json",
+      "event": {
+        "branch_action": 81
+      },
+      "index": 13,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/case.json",
+      "event": {
+        "branch_action": 136
+      },
+      "index": 14,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/case.json",
+      "event": {
+        "branch_action": 111
+      },
+      "index": 15,
+      "source": "original",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/case.json",
+      "event": {
+        "branch_action": 90
+      },
+      "index": 0,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/case.json",
+      "event": {
+        "branch_action": 60
+      },
+      "index": 1,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/case.json",
+      "event": {
+        "branch_action": 93
+      },
+      "index": 2,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/case.json",
+      "event": {
+        "branch_action": 73
+      },
+      "index": 3,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/case.json",
+      "event": {
+        "branch_action": 70
+      },
+      "index": 4,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/case.json",
+      "event": {
+        "branch_action": 82
+      },
+      "index": 5,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/case.json",
+      "event": {
+        "branch_action": 90
+      },
+      "index": 6,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/case.json",
+      "event": {
+        "branch_action": 83
+      },
+      "index": 7,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/case.json",
+      "event": {
+        "branch_action": 73
+      },
+      "index": 8,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/case.json",
+      "event": {
+        "branch_action": 94
+      },
+      "index": 9,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/case.json",
+      "event": {
+        "branch_action": 83
+      },
+      "index": 10,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/case.json",
+      "event": null,
+      "index": 11,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/case.json",
+      "event": {
+        "branch_action": 93
+      },
+      "index": 12,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/case.json",
+      "event": {
+        "branch_action": 106
+      },
+      "index": 13,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/case.json",
+      "event": {
+        "branch_action": 127
+      },
+      "index": 14,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/model.xml"
+    },
+    {
+      "case": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/case.json",
+      "event": {
+        "branch_action": 113
+      },
+      "index": 15,
+      "source": "rich",
+      "stages": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/stages.npz",
+      "state": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/state.npy",
+      "trace": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/trace.npz",
+      "xml": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/model.xml"
+    }
+  ],
+  "checkpoints": {
+    "original": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+    "rich": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt"
+  },
+  "compilation_gate": "Distinct failure-start repairs recurring with successful-case preservation and control specificity; no discovery fitting. Report all outcomes. No p-value gate.",
+  "config": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json",
+  "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+  "hashes": {
+    "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+    "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/stages.npz": "2663f3007fa36dc01ddf197397394095e8bf2b9c5a223b2182b84a34c04dc887",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/000/trace.npz": "bb0c24b800c06135c8e55585d1d4418789ca57823bacc6c20eae365452bfea02",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/stages.npz": "850add3fa1abbfd9776e2758a3e914eb2d5ed0be73bc20b64eb1d84631a6db52",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/001/trace.npz": "209eb51edf0158083bba5e6bf1ab4f0ce3839e6ca8f20352f1c40af7417306f7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/stages.npz": "026392358f5d3a8a2a128f368a3b1a1cc1c9b7c697951560afeb77a84d275b3f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/002/trace.npz": "58b3c4d2d9c7cba65be2d87f0f464fe52f489baf44d98b7f5aa3f2431a7b0a2c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/stages.npz": "c38cd795b9bf863a668ad810f20c1134a58d4ce6ba735852a7af039a25ff87d3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/003/trace.npz": "dc3526373764fe74c9f98d065ea47adea291eecf98d3220c7897c34148cd2f49",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/stages.npz": "0d58bf334d152e14b4363eef7fd3613fdbf31cbc68608b14b235c9808380dcba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/004/trace.npz": "50c5adc51d0370291e05fea79211dee33b3e669312cabf66eb2c531e20656768",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/stages.npz": "18e3be6207d01f962ad0202f4f7b49114917ea383fc3c66874a15fcbcfc8e330",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/005/trace.npz": "0624110f0cd3fa4bb24884b7b26d20debff023afec5fe0e9d085ba12c0d2b639",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/stages.npz": "f22120702d7b14c9100e99d12cb64f0fb0082cb17d59e7d649e9600627fb5d8e",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/006/trace.npz": "471c20e58b0b72dd02c5d5a46b878c409f6362a12ee4784bfbc4be860b8865f4",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/stages.npz": "471dad11d95215111682dc6b11c78c8ecbe9296c107cc5bfedb6910d5c772b94",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/007/trace.npz": "75a1fc9ab499ec5d2d56e52c3e64991b6565aee7307b6f1304f32706d84640ad",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/stages.npz": "1406be2c3d6f09215a23ac3d7cde9266fb2f887864beccbf836d3535ccd35691",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/008/trace.npz": "4985b4a59a8e3c97953e5c1e87a0d792092453510ddfa9aea55fb974223ce9a7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/stages.npz": "93ec16034c9c71a19e8bc1c08d4e7d1d4a616dbab6de3b90799ec5224157a538",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/009/trace.npz": "b835dc7fbc38b067a708db986a69ddba9ecc2306a6db7726650d877207434129",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/stages.npz": "08b310faf6a3f3d2a5653b9933f7eef37d4d315d0a612995bd8716c94ffcceea",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/010/trace.npz": "c1bbfaa257fdf9367a7e32b717a739f897cebecefef3097541c6811478371008",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/stages.npz": "b222dad18104ec0377d49bccc76b70c880faf8323a1c895eb0f88f9b8c317198",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/011/trace.npz": "9c62c5f335062fa0d3093f8faa813b40b79c8bdee8829ed0bec0849f66bc676d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/stages.npz": "c4aa9875e6c497f873e6fad79b540c4e3f1f577f378d39833a4d296716aef0ba",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/012/trace.npz": "9df253293cd729c153dd977ab33e5fb71748faf623f87ba5e9a6aab7aa6d84d6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/stages.npz": "51e9e6a0fcf091e6fb578e8e1dd0dd6812c7e0f37ddee7b6bb739be7ec564368",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/013/trace.npz": "4a55a78a8f7c2e738f22a7cc5c0555225a1d8db152164d7034bb8eac9c29504f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/stages.npz": "c2c0cfb490f70e638e826273d00347a82b8167959f3f37c0c4957a08c2818388",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/014/trace.npz": "3dc9c817dcf417e35c29853f3940c335d99975b4c36371830ca796a02285b922",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/stages.npz": "2d6f03c8a66bde0fc1d4d199be317f96d9b9ebda6c2256ea86fd940213d2e16d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/episodes/015/trace.npz": "5a132a8ae923a2139bade2b3a39aeac92cb752e9bf1f174b1989983f722eea91",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/case.json": "b48a7450395ae365b9a94348b9567ecb2130972f0932daee04740092e9a2b105",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/000/state.npy": "b0f7b32fd184f309f3ba124ecfd566b2d38e794b19f19fd9589d010adfc2ee8c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/case.json": "3234f4ff3d78e05b8687d83244310a73413ac8dac0f955d42e8156a104fe6b97",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/001/state.npy": "947edd8fffd0485b9f3a29b412f87b15de85cb15ff4c71894605495725e1d713",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/case.json": "7a0bb47a4ac49901da934ea6b623b6a56a3b6c9d9d5b1b67fd821f90cd43630a",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/002/state.npy": "8d1856627fe640ad92b00a5b967c1aa4f3bf54915098022805acdefc3ce48c09",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/case.json": "96f618bc940a08972a964c73c09810330132c09aa05119001ac6a6f7fef138de",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/003/state.npy": "9878223425202ba97cde333519befd347111823bc7aac2f0b031843be826f0fd",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/case.json": "c2d4d8ac7faebd75760c21e9bfaf4e74f712a25254e16af981553797f6ae1b61",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/004/state.npy": "01620d5f3248c4efe7da488086a740dbd521591e038f11466d2587a530ab3250",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/case.json": "042c7b145fba41c36b83369b0f655a1cb543c1ec815c6bb3dcf4a6ed79061633",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/005/state.npy": "156019efa2aa797db0a272702d8a66c475c4ccf21ca153aa8fd08c375c997fab",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/case.json": "7a273b2a2ef3d8f16dc1f8a12f92f0117046e1447f0b8adb293e55583987c7d5",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/006/state.npy": "bad42ce39aedfa5f603a8e7b97936b0673642f48d649c52270e3babfb92a5b9f",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/case.json": "67c7126a432fbc2d8c7e983e69cff12e565a7ee29794333cc2750e6a1e116ee6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/007/state.npy": "a5b99af994cbbe1328dd86ceeac5439fa7227a584e7699df471c12747d7f9627",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/case.json": "e80d015c04a0fc4d3aaa9c0b03c2905018d237bad5e1d0e01d655bf578764d81",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/008/state.npy": "d0be8c6b6d9e57945ce20c71dd97b3f11756c050141260d12fe24cdd3ffc87ce",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/case.json": "265a8f82c2ac5b1babecc1da1f35a9b67cb46d88b4beeb70d0a7e24573c339e8",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/009/state.npy": "458bda47c143975559c92bac3f56b7dae08d7c4d5f9719577b5c8b29904f8e90",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/case.json": "85ca06bfd49f1e0329bb95ed5c0854ad6aee6454c647598ccb2f479617dcdcdc",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/010/state.npy": "9453feec46235fa4b6b58256b1730d0a1e06a49e0abdf6353aa67b666cfc73fe",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/case.json": "13bab08351011c20f046d20a55f184553528d39317e4d5de8eb085adf162955d",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/011/state.npy": "a6d7559a81423c39d32c668b09043410e788a977301c7e5282ab9c9072f8ade8",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/case.json": "565f5bea19a984ce5725895d9dd634ec9384a9136a76243924562f18866c15d3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/012/state.npy": "1d49ded4ef341e29ac8f9d897e25d35aff486207fdf9c7311f2b192b1d8aca53",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/case.json": "5edb207fd8a31de96b7ba9db737d91deb870bd7d9271d0cdaebc8cdfe646feb8",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/013/state.npy": "d79daba18a8f0d32c35349a68443dd01c0da744cc5ddc5c804a07458d23d5b2a",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/case.json": "51326eee92b55bd5dc018aa71f6782cbed87da7d598e40394cffead9856b214a",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/014/state.npy": "ed7d1267d81d225881200734918d82304f137ab59d65103aa9f7226748e0b656",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/case.json": "77badab3a0db21e426bf949e312bf90c6316741c06324d8e616037aad80ab4b0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/model.xml": "63869cb6cd888fd77bd22cec4d86971ff20a1c0efa64ff6a6b587776a81be88b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_discovery_20261108_v1/starts/015/state.npy": "49aaeee4235371d4ca1f8da00f3378e74dc47d67f54660968fca351d30e4d8c9",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/stages.npz": "0060a7577b011e75da35d89b3d487173b3e312cb8478f2a844e4543972491943",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/000/trace.npz": "02269d50e4cbfc4e304cf06c6a138f7aaaa9a07dcbfa490e70cc5d70c34f8776",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/stages.npz": "a144fce6407940239c6149f9d57a252b7ab8fb6f3cbd21d39d40cdee01ef81ab",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/001/trace.npz": "69fbb0df2dfe954f6c265f9237e0b4580a2664aa801efec131cd69fc040fcd7c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/stages.npz": "5a64f69bce0ed883c6231728e7214f3553edafa6eab145a1b447afda0134dc17",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/002/trace.npz": "a75467ebcb83b7426ab7b4d8c6ceb90e95c29f4f6abc1b57affff668c91d38c9",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/stages.npz": "ea684d141c588fa68b2317807311577bb55e70cb136f0920f089030b6a329b89",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/003/trace.npz": "ac7e11cfba937cdbc0df3a4353fbb1418eedc69777b6cb102cadd44ab184130b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/stages.npz": "026a104e88f89af83b3bbf7cf6fb4d1e222f91122aea5ac1f179e81e0f7e5fe6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/004/trace.npz": "82eb2961d5b7d4fdce9e7aa2c74850cf2005757f041524351577249758e48e24",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/stages.npz": "bf938a694bce18a6be76164ac7cf96cc777ba5a10dfa70c2716eef9aa88cd671",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/005/trace.npz": "f6ab029d95cd85eac00179a705dfb0d81ff2eb640733232e42e381009fc6e8db",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/stages.npz": "e37593d14cea0c8af78b631fb2c5780be4e9a3be83824cea78027f2289859875",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/006/trace.npz": "735702b5716d2e1a479bef4fc3c5582d535695a9dda0fe4b7e8be416e4c11828",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/stages.npz": "af9183775d64ce9163be7f73da44e8c69218815fb0f1609776bd1ce4ee3d7ac0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/007/trace.npz": "7355bf7d45dedf8180d7a4e2fc360fb7381abac78d513dc4a0165bdf57e99b36",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/stages.npz": "056eb57e63f228c97efbfdbdddf3ab4ecc4f9ffd18e9ff6c5629e10007bc15ed",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/008/trace.npz": "287b456069b73d1cbcefbd96e890cf68c8839d4d4ac87f4af3d9fadb3114f10c",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/stages.npz": "4084e6a67d14a14fadf6a305e4d0a264699c31bd00fe60bd68ae41c6edb341ae",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/009/trace.npz": "88ee19dea15b671ead63b1470c0749e871e06c623466059a20950f273887c10b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/stages.npz": "9c20d67a345880496130983af6094ead3ab7d9d8d57e3e7cf47dc8b5253049e7",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/010/trace.npz": "ca82dae0310e9ca88f86a02ca684654194a7b8e0f1ca44393ac955d194dd67b3",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/stages.npz": "691273e46eeb2905b6450b27d095e601b694b1497187236d08c109252e7db93b",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/011/trace.npz": "556c8a2928fa352289c89398ad193e22eaf5ef98f393497eb12e694ab8c6bbb5",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/stages.npz": "0817ace6eb4deb32c724beec399580df6cfb1c3ad5f02308649e291438566353",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/012/trace.npz": "9d23e6f73d326418539692248484d6b9e73be05b988e50c8625c7e50ae8cb1fb",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/stages.npz": "49a882ad3a62ccd96cf1f5061f1443984e9e8d42698402d8de69049447a44fce",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/013/trace.npz": "71bcd81b6f4c3f85a10dce0b0266629f2e02a3eac729a39984f8429ad39cf679",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/stages.npz": "1b26739930f15a8cbae414922224a8b881496eae818f8fb618e4a5fbb7a544c6",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/014/trace.npz": "9f5168807e30f04c526cc8a4c9149bf9ac47447dca0053ffa0820cb9b73219f0",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/stages.npz": "5c099f4e99d4d968d71bb9d71a3319b2e97ce9f2617ada6330a91d72ffd11098",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_new_rich_discovery_20261108_v1/episodes/015/trace.npz": "95e582503e8c4ffcff8a3faa569c54171b108469e87d732c3ec3b1b6ba5c1aae",
+    "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+    "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/evidence_refresh_20261111/phase_results.json": "3da158b2502c59a4edfd41d5f919d3841977f58c2df516f7389111510c0d336d",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/transport_causal_20261111/prepare.py": "f96c16389df416e702d4e16e33fedd69f7a7101f2b4d3934f4533ae02b61b7a0",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/transport_causal_20261111/run.py": "0ed1a4314b30019f774e770680280813e908e0062d18730ad7a9eeb921e2a4b0",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/__init__.py": "e788c9c5b2030b053c86a03617c00265ae94d3f29d982bf8b5e24c87a5640f98",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/activation_interventions.py": "0168091fc94aa777ee8291fb4b68bda91fce5d0faf6443e5c6174377bf2a7ee7",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/baselines.py": "d1d091a61d9e30636c97990e321bc5ce8c74a16ed964577fdc9cce5078fcd4e1",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_format.py": "7e915cab3e25eb016aae989aaa3a23c565924d72669b840b72ea74a6dcac6aed",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_live.py": "110699d2f2dbcf27ad7f1f12b24dcdf97fec524c044be82c89f6a3153d215a0f",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_oracle_run.py": "c540cd2ef7b0e1f7ef07b9949e3b9a6052598a7eaffd90483bdc47d02f514dae",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_packs.py": "cf24968e87a0fd9732676b95b87c955d35d3b2e54bc296f5089d713d05da7f6d",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_preparation.py": "b4a97507d740f1dea7201d18447ad3c34b9d3d295f6f516f4f627cf04fb70ece",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_prompt_bundle.py": "0ff617577f2505e5348dc1a348b96d1322d8e073fe8ee19702d99e7ecbd2ded6",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_report.py": "13a376c2c95e8bd500556c08cdd682145790dc7476588775347daf133396296e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/calibration_service.py": "801b7aab15ad2d98f95e127c3033861315cfbe9716e369369b5695f34dd79be1",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/causal_branch.py": "33dae71fb2aad887ab951b2867b668bb1f0f635425b9f427e138a03aaf783be6",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/checkpoints.py": "7c13650437a987e79baf4cc8413d7a5ea98801de78a96032718be32c0f7272c4",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/cli.py": "c64e4559039f9b273045c91f3dd45c33d370e8a033b42d0d99ebade0c2932d67",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/comparison.py": "77355309a6143da213f6333b1a49764e0f9d1505910c87a30c11e19dd91f7e64",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/diagnosis_controls.py": "8bb81510bdc2cd132b322f73b1126693b6898358aee968f1f2c88acc65a35554",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/diagnosis_pilot.py": "304abd104ffe4f68316b80225e002f4308cf4ccc123e8fc1ab64bcedfcc47f00",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/diagnosis_report.py": "31e7bcaa7c79b20991f13837f189bc1ce0b1a9531e618acefda8769b0836a8cd",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/discovery.py": "17334120c2457bbdd900c854abb1b9d1b23ccd185028eab2e43792c5a5c783ab",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/discovery_viewer.py": "c6fa3e2b9b024dd8f16b8a0a81742df22c26409d69e97af276f143c57c238f3e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/evidence.py": "17f498ea3b7d4f361be2c549fb0999d58a9c398953ff2029797746d43eae4a8c",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/lineage.py": "155cc112ec3fbfe1050a01cba1b8d6dbf5f4e581a11dec3e0c6f711fb2531e08",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/llm_harness.py": "66f61fa9778f4f8874294f2d5d4552801dea9f767c2fe37f77587a968332a5c1",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/llm_pilot.py": "26e571e858a1f0bddb1016cc8b73b9fe2f24417cddfe0722d0dded0207d9e3ea",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/llm_ready.py": "9d1edf01cc7eaed997e07e4818abe03b7f6ef96ad08f13093896a277bb9d9260",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/native.py": "74249c311c187bbec0428c09fe2d8c7836b3692f4a7651200c92879573922719",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/offline_specificity.py": "da3ddaf79320d0832096c252869144e346f9df0140d5c3ccb4621cfb01e748b5",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/paired_viewer.py": "308e50d66293594106ea25ff0fbe227f9f72c74fd16909dee03d4a0b948dc5b5",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/preflight.py": "13fe07c6fbd7179bdcdc40c455f2087468b80a9f235c693e98e72faba623767b",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/proposals.py": "184b6696daac7fa11180160b3ad1f27194705ab0468c57c4107632c14b8cc33e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/report.py": "937cf1d84c119701954398cfc9973a300fe504c8e1ebb235dea21a7f5660469c",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/retrain.py": "d688278da125788f722ad401dfadf86de1f817d99abd9a5d07c422a43262710c",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/retrain_report.py": "200df41dee901d487af72ea5046e292beb7b13a8a35d07e40245bef85fc327d5",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/rich_comparison.py": "2e365ced789730d8a55c0ad93e8eaeca1ea2e401235305abc560eda874356008",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/saved_trajectory_diagnostic.py": "e16278ef31900922d2ec3a3b575288305b1f3e06eb549d170f590d7deb9bb92a",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/target_compiler.py": "7eb7e033d5d65cdc6fcfa8129107a14a742063e8adf4d62670766e74aa0abff9",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/transport_causal.py": "7b87e392947fd875250355081c37423dcd3c23055058a79b4cc7fff27d6e074e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_api.py": "d7afdfb1b819fa7fee41d5ef3fd19097b9e765577f9877179b642669035895d5",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_attention.py": "c1f00da65d53bc00dc2465ce34a8b1d48925435f89c61e38c26964ab46943d32",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_candidates.py": "847ebce69972a0193ef2ff65402fcd08e18c9d305191717556821beec793a9b4",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_controls.py": "4c4df5eaf42923b07f738c40bda4c42e09f6f4bf873d4486944126f346efc2f5",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_directions.py": "3607b2d084925f6b702681af22ec0710534305141cbe9f30e8625b4c113fb4d9",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_evidence_index.py": "312c3ec2b6b6e70739746633967c293e1158c7dad4939648443afe43f2290588",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_feedback.py": "6553c52769fdf32b01d55043ba98c2e32b05491307052d3fcf687cd88bfa6c17",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_feedback_qualification.py": "ade006601af1b1dd74f3c73aa4b2833ce6a7bd8d2253f7e34ea315f1b52d6e4e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_io.py": "1376396af9e4277b07db38a444fbbc76ab9db4f29c319863bdc4c9f603da161f",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_kernel.py": "342c62034b1880a947d8188e11d0ab183be4881bf805b962987c13c92e4d298e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_live_pilot.py": "67a2f48edfd4d1550925a99cd4f5ff9e4b31141508c7163c5f8f0dd6b63d0003",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_native.py": "ca46e40f8de708150d41f127822b0586c20ffbe6df7318cead01341dca5d7e53",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_pilot_evaluation.py": "295cde8c2bfce65cffb956e5979ec1036a8d7ef30bb3765e1fb1da7a47cd15ff",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_pilot_report.py": "6257001205aae7659bb588b19db56a3094d68db1be82d19e64d8b81e92eb46b3",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_qualification.py": "c0ef46c0e8a4d87dbaabcd14d596438b37e456471129a0a1407be78d679b2e1b",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_qualification_report.py": "f298c31160e76e04e95a7a93c0e99007b5c272f1d4e2930b6112ebed5024b1fc",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_run.py": "bafe448102da365feb3c1c1fe2b8b4fdbffa1aae9788bc686b8a99cda440fe64",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_runtime_readback.py": "05a9c32bdd658f71d1b7ffc13b122a7a1bfa3eaf1347736f0caf648578feb212",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_service.py": "fc33f4725a29851caa75606b5695e8c781f668479dcfa085727370a198b4b0c8",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_session.py": "a396f24dac94233c0e1027e2079cf1a0a5ceed57f68446551bb84192ce389683",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_snapshot_report.py": "f578fef2a3fe9b620dc0301ad13a2de647514708b6925b2e877a9099e44a8868",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_store.py": "871051e3fa9fa0cb25d35ad707f2168366153341d98d314fa0fe6f73d84cad3e",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_suite.py": "0794529551a777900a61c3f09a460a840e7269fd839e7926b006de45a13bb669",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/wsp_timing_qualification.py": "e882d9ecb34eabc3076e796394ef6d814ed8b53b2e7fc04f17145cafb0df425c",
+    "/home/hero/lewam_richer/lewam/lewam/eval/policy.py": "d03dbf037d34ade5ff7a359c8b1ca5d05bd0f61a1a7484d8fa4c8a0aec58c738",
+    "/home/hero/lewam_richer/lewam/lewam/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/hero/lewam_richer/lewam/lewam/models/encoders.py": "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f",
+    "/home/hero/lewam_richer/lewam/lewam/models/lewam.py": "eab57177f3af581615494d8485cb13dd86e55cbea471d31195126009fb1fdd86",
+    "/home/hero/lewam_richer/lewam/lewam/models/module.py": "72e2cede7ee62138fe36f605f18e077d6dcc04417aaca9c3c2da31ce4b64de3d",
+    "/home/hero/lewam_richer/lewam/lewam/rich_supervision/replay.py": "40cddeb6353f72449a5e9a105d60cd3372eae7335c5d62d492fd8441e9c7ddc8",
+    "/home/hero/lewam_richer/lewam/lewam/rich_supervision/square_runtime.py": "0160b3bc3cdec60c4ce8601122bc52013e5af014723268bce7abcc4ff5ccf62e",
+    "/home/hero/lewam_richer/lewam/lewam/train/utils.py": "80c150f2f83c194d9d021c9269f2afa965f73024661804caa04bdb6543a7e7a0"
+  },
+  "llm_calls": 0,
+  "maximum_actions": 48000,
+  "maximum_case_seconds": 180,
+  "maximum_episodes": 120,
+  "maximum_seconds": 21600,
+  "output": "/home/hero/lewam_richer/artifacts/research_v2/transport_causal_20261111_v1",
+  "paid_cap_usd": 0,
+  "retries": 0,
+  "stage": "discovery",
+  "status": "authorized_local_frozen",
+  "window_actions": 20
+}
