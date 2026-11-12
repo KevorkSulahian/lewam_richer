@@ -1,4 +1,4 @@
-> Active 2026-11-12: [failure-enriched FIT continuation](enriched_oracle_20261112/CONTINUATION.md) after server restart.34baselines verified,1unknown not retried,93untouched baselines continuing under unchanged oracle/selection rules.0paid/API/subscription. Check v2 PID and receipts before any action.
+> Terminal 2026-11-12: [failure-enriched screen report and figures](enriched_oracle_20261112/REPORT.md).127 scored baselines +1 unknown;145 completed episodes. Original selected1repair/2regressions; rich0repairs. Both progression rules fail; benefit probes unmeasured for insufficient coverage. No weight fitting/final evaluation. Scope closed;0paid/API/subscription. Next: saved-trace audit before revising trigger/teacher or collecting again.
 
 > 2026-11-12 terminal update: [oracle/observability report](oracle_bottleneck_20261112/REPORT.md).128 new FIT episodes complete; original one specific repair/no regressions but insufficient replication; rich one regression/no repairs. Trigger prediction does not establish repair-benefit observability. No qualified real fitting or independent final evaluation. Scope closed, $0 paid/API/subscription.
 

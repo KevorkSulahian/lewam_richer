@@ -1,4 +1,8 @@
-# Failure-enriched continuation v2 LIVE (restart amendment, 2026-11-12)
+# Failure-enriched FIT screen TERMINAL (2026-11-12)
+
+Read experiments/weight_space_repair/enriched_oracle_20261112/REPORT.md. Amended completion:127 scored baselines + original034 unknown/unretried;145 known completed episodes/33168 actions. Original51/63 baseline successes, rich51/64. Selected original2/4→1/4:1repair(051),2regressions(055,063); rich1/2→1/2,0repairs. Rich007 trigger398 leaves only2action slots. Neither qualifies; both benefit probes lack label coverage (unmeasured).725artifact hashes,6full/feature replays,12prefixes verified. V2 worker exited0; no active work. Real fitting/final evaluation not run.0API/subscription/$0paid. Scope CLOSED; no automatic retries/new collection. See closeout.json and REPORT next steps; do not relaunch completed work.
+
+# Failure-enriched continuation v2 launch history (superseded by terminal entry)
 
 Server restart left v1 with34verified baselines/7920known actions and original034 intent only (unknown,no retry).170artifact hashes reconciled. User repeated continue/recovery instruction: continue ONLY93untouched baselines (original035–063,rich000–063),then unchanged selection/oracle controls. See experiments/weight_space_repair/enriched_oracle_20261112/CONTINUATION.md and CONTINUATION_CONTRACT.json. v2 output artifacts/research_v2/enriched_oracle_20261112_v2, detached exactPID/command/terminal receipts in sibling _preparation (initialPID11439). Check ownership and receipts, never infer completion from missing waiter. Cap189new episodes/75600actions/6h,0paid/API/subscription;unknown debited1episode/400actions. Reuse64lockedstarts;no replacement. Final baseline inventory127scored+1unknown,not unchanged original completion. V1 files read-only. No automatic retry.
 

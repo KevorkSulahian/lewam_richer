@@ -1,0 +1,95 @@
+{
+  "model_inference_calls": 0,
+  "policy_weight_edits": 0,
+  "probe_freeze_sha256": "24aca4a127434281e04e08ad8ee1290c41213d2ebf44b0ed215c9a7292eba99e",
+  "results": {
+    "original": {
+      "coverage": {
+        "assessment": {
+          "False": [
+            55,
+            59,
+            63
+          ],
+          "True": [
+            51
+          ]
+        },
+        "fit": {
+          "False": [],
+          "True": []
+        }
+      },
+      "records": [
+        {
+          "feature_step": 200,
+          "half": "assessment",
+          "index": 51,
+          "label": true,
+          "outcome": "repair",
+          "trigger": 200
+        },
+        {
+          "feature_step": 116,
+          "half": "assessment",
+          "index": 55,
+          "label": false,
+          "outcome": "regression",
+          "trigger": 116
+        },
+        {
+          "feature_step": 120,
+          "half": "assessment",
+          "index": 59,
+          "label": false,
+          "outcome": "persistent_failure",
+          "trigger": 121
+        },
+        {
+          "feature_step": 112,
+          "half": "assessment",
+          "index": 63,
+          "label": false,
+          "outcome": "regression",
+          "trigger": 112
+        }
+      ],
+      "status": "insufficient_benefit_label_coverage"
+    },
+    "rich": {
+      "coverage": {
+        "assessment": {
+          "False": [],
+          "True": []
+        },
+        "fit": {
+          "False": [
+            7,
+            30
+          ],
+          "True": []
+        }
+      },
+      "records": [
+        {
+          "feature_step": 398,
+          "half": "fit",
+          "index": 7,
+          "label": false,
+          "outcome": "persistent_failure",
+          "trigger": 398
+        },
+        {
+          "feature_step": 210,
+          "half": "fit",
+          "index": 30,
+          "label": false,
+          "outcome": "preserved",
+          "trigger": 210
+        }
+      ],
+      "status": "insufficient_benefit_label_coverage"
+    }
+  },
+  "simulator_actions": 0
+}
