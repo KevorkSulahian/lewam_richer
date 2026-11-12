@@ -1,3 +1,7 @@
+# Unified three-stage + Astra WSP plan ADDED (2026-11-13)
+
+Read experiments/weight_space_repair/THREE_STAGE_WSP_PLAN_20261113.md and companion planning JSON. User requested plan for helper validation,recovery collection/repair,independent evaluation with WSP. W0failure-only and W1recovery-informed Astra direct-API arms are core alongside G0ordinary/G1self-rollout/G2recovery training;LP/ridge/bias conditional. H/C/D/V/T disjoint;helper off for student evaluation. Proposed sample/replica/budget numbers are not frozen authorization;API model/cap unresolved,execution disabled.0new inference/actions/API/paid. No collection/training/editor launch;prior scopes stay closed.
+
 # Automatic recovery-to-policy-repair approach ADDED (2026-11-13)
 
 User requested adding automatic intervention/recovery collection/student repair to existing research. Read experiments/weight_space_repair/AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md. Documentation-only extension;0new inference/actions/API/paid. Keep runtime helper vs recovery bank vs helper-free student gains separate. Current4/4 exposed original result is not independent validation or acceptance evidence;rich no repair. Prior self-recovery training negative remains. New assessment/collection/final-test pools must stay disjoint;do not promote exposed data into training. Closely related autonomous recovery-learning work exists;no novelty guarantee. No collection/training/new runs launched;completed scopes closed and paid hold remains.

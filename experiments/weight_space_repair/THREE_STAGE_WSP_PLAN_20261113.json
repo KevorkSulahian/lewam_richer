@@ -1,0 +1,18 @@
+{
+  "status": "draft_planning_only",
+  "execution_enabled": false,
+  "paid_authorization": false,
+  "api_transport": "direct_api_not_subscription",
+  "model_identifier": null,
+  "paid_cap_usd": null,
+  "sources": ["original", "retrained_rich"],
+  "proposed_partitions": {"helper_assessment": 64, "collection_train": 128, "repair_development": 32, "submission_validation": 16, "final_test": 64},
+  "proposed_replicas_per_adaptive_arm_source": 3,
+  "core_arms": ["F0_frozen", "H0_assisted_reference", "G0_ordinary_continuation", "G1_successful_self_rollouts", "G2_recovery_finetune", "W0_astra_failure_evidence", "W1_astra_recovery_evidence"],
+  "conditional_compiler_arms": ["LP", "ridge", "bias", "matched_random_edit"],
+  "proposed_astra_session_caps": {"calls": 12, "output_tokens_per_call": 16000, "snapshots": 16, "native_episode_policy_units": 16, "reserved_final_practice_units": 4},
+  "unresolved_before_execution": ["source_qualification", "statistical_precision_and_sample_size", "concrete_seeds_and_split_hashes", "collection_quality_rules", "parameter_support_and_norm_caps", "training_recipe_and_budgets", "candidate_validation_rules", "actual_api_model_identifier_and_pricing", "explicit_dollar_cap", "full_native_evaluation_cost_table"],
+  "historical_exposed_cases_training_eligible": false,
+  "final_evaluation_helper_enabled": false,
+  "no_automatic_retry": true
+}

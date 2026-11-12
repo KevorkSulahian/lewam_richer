@@ -1,3 +1,5 @@
+> **Unified three-stage plan:** [THREE_STAGE_WSP_PLAN_20261113.md](THREE_STAGE_WSP_PLAN_20261113.md) makes Astra WSP a core repair comparison (failure-only W0 vs recovery-informed W1), alongside matched fine-tuning and compatible deterministic compilers. Independent helper validation → disjoint recovery bank/repair → helper-free evaluation. Planning only; all execution disabled and API spend unauthorized. This supersedes the earlier optional-only framing of weight-space repair.
+
 # Expanded Paper2 direction — 2026-11-13
 
 The user added automatic intervention and recovery-data collection as a policy-repair route alongside the original diagnosis/weight-space program. See [AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md](AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md) for stages, data contracts, matched baselines, close related work and evidence limits.
