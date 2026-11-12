@@ -1,3 +1,7 @@
+# Grasp-loss-only comparison AUTHORIZED (2026-11-12)
+
+User ok authorizes six exposed development cases with only28-action alignment abort removed (set60,total cap60unchanged). See experiments/weight_space_repair/grasp_only_run_20261112/PLAN.md and LOCAL_CONTRACT.json.6episodes/2400actions/30min/180s each,0paid/API/subscription/no retries;unchanged trigger/grasp-loss fallback/horizon. Prior results reused,no control relaunch. Output artifacts/research_v2/grasp_only_comparison_20261112_v1;exactPID/launch/terminal receipts sibling _preparation. Check before action;single-use.166scoped tests pass;no independent validation/fitting in this scope.
+
 # Placement guard comparison TERMINAL (2026-11-12)
 
 Read experiments/weight_space_repair/placement_guard_run_20261112/REPORT.md.28episodes/8486actions/909s,0paid/API/subscription/weight edits. Both source qualifications exact;140new artifact hashes and210input/source hashes verified. Exposed original4cases: baseline2/4,oldoracle1/4,trigger-only3/4(repair059),teacher-only2/4(repair051/regression055),combined3/4(repair051/no regressions). Rich1/2all arms;new-trigger arms never intervene.051handback at237 helps;059alignment timeout at193 removes trigger-only rescue; exact paired switch prefixes/states verified. No single arm4/4, no independent repair claim. Next proposed grasp-loss-only guard with60action cap is untested;no automatic followup/fitting. Scope CLOSED;worker exited0.164tests passed before launch.

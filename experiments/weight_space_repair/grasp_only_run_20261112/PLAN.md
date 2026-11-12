@@ -1,0 +1,9 @@
+# Grasp-loss-only handback: six exposed development cases
+
+The user's new “ok” after the explicit proposal authorizes this local comparison. Change only the early alignment-abort budget from28 to60; the existing60-total-action cap is checked first. Preserve the progress-aware trigger, grasp-loss handback, one takeover,400-action episode horizon, and teacher release geometry/phase conditions. In particular, the old release condition's28-tick term is not an abort timeout and remains unchanged.
+
+Run exactly one new combined variant on original051/055/059/063 and rich007/030. These six starts informed the hypothesis and are exposed engineering evidence. Reuse historical baseline and all prior intervention references; do not repeat completed qualifications or scored controls. The original034 unknown episode stays unknown. No fresh-start validation or fitting is included in this concrete scope.
+
+Maximum6episodes/2400actions/30minutes,180seconds per episode,0API/subscription/paid compute,0retries. One immutable output, source/input hash verification, exact baseline prefixes and unchanged source weights required. Non-triggered arms must reproduce baseline exactly. The prior native adapter was qualified; this version changes only its teacher binding/config and adds synthetic tests for actions29–60 and grasp-loss stopping after28. New variant must match the frozen new-trigger timings. Any failure stops the run without retry.
+
+Report all six outcomes, teacher durations, stop reasons and exact comparison to prior combined branches. Never synthesize4/4 by choosing different arms per case. A favorable result motivates a separately frozen new-start study; it is not an independent repair or weight edit. Full traces stay outside Git in artifacts/research_v2/grasp_only_comparison_20261112_v1 and source/log/launch/terminal evidence in sibling _preparation. Scope closes after verified readback and report.
