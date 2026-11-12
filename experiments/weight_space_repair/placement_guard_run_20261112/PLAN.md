@@ -1,0 +1,13 @@
+# Local placement-guard development comparison
+
+User's new “do it” after prepared simulator comparison authorizes this bounded local development test. Zero paid compute/API/subscription calls. No training or independent evaluation. Preserve old source/results and unknown original034.
+
+Exactly6 exposed source/start cases: original051/055/059/063 and rich007/030 from the preceding audit. Same checkpoints, seeds, saved states, images, normalization and400-action horizon. These are deliberately selected familiar engineering cases, not a fresh random sample or independent assessment. Historical baseline/oracle/release outcomes are reused references, not rerun as new evidence.
+
+First qualify the new adapter on original051 and rich030: one exact baseline replay and one instrumented legacy-teacher equivalence check per source (4episodes). Both must pass before new arms. These new instrumentation checks are explicitly scoped development checks, not retries of failed historical work. Then each of6cases receives trigger-only, teacher-only, combined and release-at-new-trigger (24episodes). Maximum28episodes/11200actions/90minutes,180seconds each; no retries. Any failure stops the scope and preserves evidence. Only one teacher instance per episode, no rearming. New output directory and exclusive detached launch intent.
+
+Both trigger and teacher thresholds remain as previously frozen; no tuning after results. A new versioned adapter adds release_new and records the guarded teacher's terminal fallback after its60-action budget. Original adapters remain hash-unchanged. Controls: existing release-only matches old trigger; release_new matches new trigger. Existing baseline references and exact prefixes establish matched histories up to each arm's own trigger. New-trigger arms must reproduce the saved scan's first eligibility; old-trigger arm must reproduce the original trigger.
+
+Report all six cases and all four new arms; all stops, phase transitions, repaired failures and harmed successes. Record that rich007 has only2actions at its old trigger and no new trigger. Do not count nonintervention as a successful rescue. Selection and defaults were informed by these cases, so even favorable results cannot qualify a paper's independent repair claim. A positive development result only motivates a separately frozen new-start validation. Failure does not authorize changing thresholds or rerunning.
+
+Source/checkpoint/data/start and reference hashes are in LOCAL_CONTRACT.json. Large outputs and source archive live in artifacts/research_v2/placement_guard_comparison_20261112_v1 and sibling _preparation. Check launch PID/command and terminal/native receipts before acting; do not infer completion from a missing waiter.
