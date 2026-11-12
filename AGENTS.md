@@ -1,4 +1,8 @@
-# Placement guard comparison AUTHORIZED (2026-11-12)
+# Placement guard comparison TERMINAL (2026-11-12)
+
+Read experiments/weight_space_repair/placement_guard_run_20261112/REPORT.md.28episodes/8486actions/909s,0paid/API/subscription/weight edits. Both source qualifications exact;140new artifact hashes and210input/source hashes verified. Exposed original4cases: baseline2/4,oldoracle1/4,trigger-only3/4(repair059),teacher-only2/4(repair051/regression055),combined3/4(repair051/no regressions). Rich1/2all arms;new-trigger arms never intervene.051handback at237 helps;059alignment timeout at193 removes trigger-only rescue; exact paired switch prefixes/states verified. No single arm4/4, no independent repair claim. Next proposed grasp-loss-only guard with60action cap is untested;no automatic followup/fitting. Scope CLOSED;worker exited0.164tests passed before launch.
+
+# Placement guard comparison launch history (2026-11-12)
 
 New user do it authorizes bounded local exposed-case engineering comparison in experiments/weight_space_repair/placement_guard_run_20261112/PLAN.md and LOCAL_CONTRACT.json.6known cases (original051/055/059/063,rich007/030),4qualification episodes then24new comparison arms;cap28episodes/11200actions/90min/180s each,0paid/API/subscription/no retries. Prior scopes closed; original034 stays unknown. New output artifacts/research_v2/placement_guard_comparison_20261112_v1; exact detached PID/launch/terminal receipt in sibling _preparation. Check before launching; single-use. Historical references reused; native equivalence checks are explicit new adapter qualification, not new outcome evidence. No independent-generalization claim or weight fitting.164tests pass; native gates pending.
 

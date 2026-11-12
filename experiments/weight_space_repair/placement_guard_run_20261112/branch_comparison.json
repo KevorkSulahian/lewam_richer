@@ -1,0 +1,233 @@
+{
+  "comparisons": [
+    {
+      "index": 51,
+      "exact_shared_prefix_actions": 237,
+      "branch_state_exact": true,
+      "commands_differ_at_stop": true,
+      "trigger_only_command": [
+        -0.3542114496231079,
+        0.07066095620393753,
+        -0.9810949563980103,
+        0.16008689999580383,
+        0.7617930173873901,
+        -0.24332065880298615,
+        1.0
+      ],
+      "combined_command": [
+        -0.006926983594894409,
+        -0.0007582530379295349,
+        -0.10361360758543015,
+        0.014217338524758816,
+        -0.019463298842310905,
+        -0.007591819390654564,
+        1.0
+      ],
+      "trigger_only_at_stop": {
+        "angle_rad": 0.40778712863794875,
+        "command": [
+          -0.3542114496231079,
+          0.07066095620393753,
+          -0.9810949563980103,
+          0.16008689999580383,
+          0.7617930173873901,
+          -0.24332065880298615,
+          1.0
+        ],
+        "horizontal_m": 0.025326068108690925,
+        "next_phase": "align_lower",
+        "observed_eef_delta_m": [
+          -0.006763441886766919,
+          0.003185161324428587,
+          -0.013146736743231746
+        ],
+        "phase": "align_lower",
+        "pose_distance_m": 0.057459324594681276,
+        "pre_action_grasp": false,
+        "pre_action_phase": "align_lower",
+        "release_checks": {
+          "angle": false,
+          "distance_or_ticks": false,
+          "horizontal": false
+        },
+        "step": 237,
+        "stop_reason": null,
+        "teacher_actions": 3,
+        "ticks": 3,
+        "trigger_evidence": {
+          "checks": {
+            "finite": true,
+            "height_stationary": false,
+            "history": true,
+            "legacy_eligible": false,
+            "opportunity": true,
+            "xy_stationary": true
+          },
+          "eligible": false,
+          "height_range_m": 0.012809910399752766,
+          "remaining_actions": 163,
+          "xy_range_m": 0.0037649311660598248
+        }
+      },
+      "combined_at_stop": {
+        "angle_rad": 0.40778712863794875,
+        "command": [
+          -0.006926983594894409,
+          -0.0007582530379295349,
+          -0.10361360758543015,
+          0.014217338524758816,
+          -0.019463298842310905,
+          -0.007591819390654564,
+          1.0
+        ],
+        "horizontal_m": 0.025326068108690925,
+        "observed_eef_delta_m": [
+          -0.006763441886766919,
+          0.003185161324428587,
+          -0.013146736743231746
+        ],
+        "phase": "policy",
+        "pose_distance_m": 0.057459324594681276,
+        "pre_action_grasp": false,
+        "pre_action_phase": "align_lower",
+        "release_checks": {
+          "angle": false,
+          "distance_or_ticks": false,
+          "horizontal": false
+        },
+        "step": 237,
+        "stop_reason": "grasp_lost_during_alignment",
+        "teacher_actions": 2,
+        "trigger_evidence": {
+          "checks": {
+            "finite": true,
+            "height_stationary": false,
+            "history": true,
+            "legacy_eligible": false,
+            "opportunity": true,
+            "xy_stationary": true
+          },
+          "eligible": false,
+          "height_range_m": 0.012809910399752766,
+          "remaining_actions": 163,
+          "xy_range_m": 0.0037649311660598248
+        }
+      }
+    },
+    {
+      "index": 59,
+      "exact_shared_prefix_actions": 193,
+      "branch_state_exact": true,
+      "commands_differ_at_stop": true,
+      "trigger_only_command": [
+        -0.49430862069129944,
+        0.09204703569412231,
+        -0.701252281665802,
+        -0.0007219845429062843,
+        -0.33859044313430786,
+        -0.033690206706523895,
+        1.0
+      ],
+      "combined_command": [
+        -0.2156294733285904,
+        0.13936614990234375,
+        -0.15929219126701355,
+        -0.00726693868637085,
+        -0.025786934420466423,
+        0.013445032760500908,
+        1.0
+      ],
+      "trigger_only_at_stop": {
+        "angle_rad": 0.17013159013060605,
+        "command": [
+          -0.49430862069129944,
+          0.09204703569412231,
+          -0.701252281665802,
+          -0.0007219845429062843,
+          -0.33859044313430786,
+          -0.033690206706523895,
+          1.0
+        ],
+        "horizontal_m": 0.023446918852014918,
+        "next_phase": "align_lower",
+        "observed_eef_delta_m": [
+          0.0008148966592587681,
+          0.00018565367204310262,
+          0.00014645190319850787
+        ],
+        "phase": "align_lower",
+        "pose_distance_m": 0.04303378641169071,
+        "pre_action_grasp": true,
+        "pre_action_phase": "align_lower",
+        "release_checks": {
+          "angle": false,
+          "distance_or_ticks": true,
+          "horizontal": false
+        },
+        "step": 193,
+        "stop_reason": null,
+        "teacher_actions": 29,
+        "ticks": 29,
+        "trigger_evidence": {
+          "checks": {
+            "finite": true,
+            "height_stationary": true,
+            "history": true,
+            "legacy_eligible": true,
+            "opportunity": true,
+            "xy_stationary": true
+          },
+          "eligible": true,
+          "height_range_m": 0.0014252651853576825,
+          "remaining_actions": 207,
+          "xy_range_m": 0.0016625801105701263
+        }
+      },
+      "combined_at_stop": {
+        "angle_rad": 0.17013159013060605,
+        "command": [
+          -0.2156294733285904,
+          0.13936614990234375,
+          -0.15929219126701355,
+          -0.00726693868637085,
+          -0.025786934420466423,
+          0.013445032760500908,
+          1.0
+        ],
+        "horizontal_m": 0.023446918852014918,
+        "observed_eef_delta_m": [
+          0.0008148966592587681,
+          0.00018565367204310262,
+          0.00014645190319850787
+        ],
+        "phase": "policy",
+        "pose_distance_m": 0.04303378641169071,
+        "pre_action_grasp": true,
+        "pre_action_phase": "align_lower",
+        "release_checks": {
+          "angle": false,
+          "distance_or_ticks": true,
+          "horizontal": false
+        },
+        "step": 193,
+        "stop_reason": "alignment_budget",
+        "teacher_actions": 28,
+        "trigger_evidence": {
+          "checks": {
+            "finite": true,
+            "height_stationary": true,
+            "history": true,
+            "legacy_eligible": true,
+            "opportunity": true,
+            "xy_stationary": true
+          },
+          "eligible": true,
+          "height_range_m": 0.0014252651853576825,
+          "remaining_actions": 207,
+          "xy_range_m": 0.0016625801105701263
+        }
+      }
+    }
+  ],
+  "interpretation": "Posthoc saved-trace diagnosis, no new inference or threshold tuning"
+}

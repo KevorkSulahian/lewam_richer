@@ -1,0 +1,545 @@
+{
+  "actions": 8486,
+  "api_calls": 0,
+  "completion_sha256": "b9fc65ebb523b608d6bf6a77668dfaddf9c83a3d879e367ec3b9e6374f1f7c34",
+  "details": [
+    {
+      "arm": "replay",
+      "first_on_peg": null,
+      "index": 51,
+      "phase_counts": {
+        "policy": 400
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 0,
+      "trigger": 200
+    },
+    {
+      "arm": "legacy",
+      "first_on_peg": 327,
+      "index": 51,
+      "phase_counts": {
+        "align_lower": 60,
+        "policy": 267
+      },
+      "source": "original",
+      "steps": 327,
+      "stop": {
+        "reason": "teacher_budget",
+        "step": 260
+      },
+      "success": true,
+      "teacher_actions": 60,
+      "trigger": 200
+    },
+    {
+      "arm": "replay",
+      "first_on_peg": 256,
+      "index": 30,
+      "phase_counts": {
+        "policy": 256
+      },
+      "source": "rich",
+      "steps": 256,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 0,
+      "trigger": 210
+    },
+    {
+      "arm": "legacy",
+      "first_on_peg": 228,
+      "index": 30,
+      "phase_counts": {
+        "align_lower": 11,
+        "policy": 210,
+        "release": 7
+      },
+      "source": "rich",
+      "steps": 228,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 18,
+      "trigger": 210
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": null,
+      "index": 51,
+      "phase_counts": {
+        "align_lower": 60,
+        "policy": 340
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": {
+        "reason": "teacher_budget",
+        "step": 295
+      },
+      "success": false,
+      "teacher_actions": 60,
+      "trigger": 235
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": 251,
+      "index": 51,
+      "phase_counts": {
+        "align_lower": 10,
+        "policy": 241
+      },
+      "source": "original",
+      "steps": 251,
+      "stop": {
+        "reason": "grasp_lost_during_alignment",
+        "step": 210
+      },
+      "success": true,
+      "teacher_actions": 10,
+      "trigger": 200
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": 377,
+      "index": 51,
+      "phase_counts": {
+        "align_lower": 2,
+        "policy": 375
+      },
+      "source": "original",
+      "steps": 377,
+      "stop": {
+        "reason": "grasp_lost_during_alignment",
+        "step": 237
+      },
+      "success": true,
+      "teacher_actions": 2,
+      "trigger": 235
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": null,
+      "index": 51,
+      "phase_counts": {
+        "policy": 340,
+        "release": 12,
+        "retreat": 48
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 60,
+      "trigger": 235
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": 155,
+      "index": 55,
+      "phase_counts": {
+        "align_lower": 8,
+        "policy": 136,
+        "release": 11
+      },
+      "source": "original",
+      "steps": 155,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 19,
+      "trigger": 136
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": null,
+      "index": 55,
+      "phase_counts": {
+        "align_lower": 28,
+        "policy": 372
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": {
+        "reason": "alignment_budget",
+        "step": 144
+      },
+      "success": false,
+      "teacher_actions": 28,
+      "trigger": 116
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": 155,
+      "index": 55,
+      "phase_counts": {
+        "align_lower": 8,
+        "policy": 136,
+        "release": 11
+      },
+      "source": "original",
+      "steps": 155,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 19,
+      "trigger": 136
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": null,
+      "index": 55,
+      "phase_counts": {
+        "policy": 340,
+        "release": 12,
+        "retreat": 48
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 60,
+      "trigger": 136
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": 290,
+      "index": 59,
+      "phase_counts": {
+        "align_lower": 60,
+        "policy": 230
+      },
+      "source": "original",
+      "steps": 290,
+      "stop": {
+        "reason": "teacher_budget",
+        "step": 225
+      },
+      "success": true,
+      "teacher_actions": 60,
+      "trigger": 165
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": null,
+      "index": 59,
+      "phase_counts": {
+        "align_lower": 28,
+        "policy": 372
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": {
+        "reason": "alignment_budget",
+        "step": 149
+      },
+      "success": false,
+      "teacher_actions": 28,
+      "trigger": 121
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": null,
+      "index": 59,
+      "phase_counts": {
+        "align_lower": 28,
+        "policy": 372
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": {
+        "reason": "alignment_budget",
+        "step": 193
+      },
+      "success": false,
+      "teacher_actions": 28,
+      "trigger": 165
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": null,
+      "index": 59,
+      "phase_counts": {
+        "policy": 340,
+        "release": 12,
+        "retreat": 48
+      },
+      "source": "original",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 60,
+      "trigger": 165
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": 136,
+      "index": 63,
+      "phase_counts": {
+        "align_lower": 11,
+        "policy": 116,
+        "release": 9
+      },
+      "source": "original",
+      "steps": 136,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 20,
+      "trigger": 116
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": 166,
+      "index": 63,
+      "phase_counts": {
+        "align_lower": 16,
+        "policy": 150
+      },
+      "source": "original",
+      "steps": 166,
+      "stop": {
+        "reason": "grasp_lost_during_alignment",
+        "step": 128
+      },
+      "success": true,
+      "teacher_actions": 16,
+      "trigger": 112
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": 136,
+      "index": 63,
+      "phase_counts": {
+        "align_lower": 11,
+        "policy": 116,
+        "release": 9
+      },
+      "source": "original",
+      "steps": 136,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 20,
+      "trigger": 116
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": 213,
+      "index": 63,
+      "phase_counts": {
+        "policy": 153,
+        "release": 12,
+        "retreat": 48
+      },
+      "source": "original",
+      "steps": 213,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 60,
+      "trigger": 116
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": null,
+      "index": 7,
+      "phase_counts": {
+        "policy": 400
+      },
+      "source": "rich",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 0,
+      "trigger": null
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": null,
+      "index": 7,
+      "phase_counts": {
+        "align_lower": 2,
+        "policy": 398
+      },
+      "source": "rich",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 2,
+      "trigger": 398
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": null,
+      "index": 7,
+      "phase_counts": {
+        "policy": 400
+      },
+      "source": "rich",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 0,
+      "trigger": null
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": null,
+      "index": 7,
+      "phase_counts": {
+        "policy": 400
+      },
+      "source": "rich",
+      "steps": 400,
+      "stop": null,
+      "success": false,
+      "teacher_actions": 0,
+      "trigger": null
+    },
+    {
+      "arm": "trigger_only",
+      "first_on_peg": 256,
+      "index": 30,
+      "phase_counts": {
+        "policy": 256
+      },
+      "source": "rich",
+      "steps": 256,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 0,
+      "trigger": null
+    },
+    {
+      "arm": "teacher_only",
+      "first_on_peg": 228,
+      "index": 30,
+      "phase_counts": {
+        "align_lower": 11,
+        "policy": 210,
+        "release": 7
+      },
+      "source": "rich",
+      "steps": 228,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 18,
+      "trigger": 210
+    },
+    {
+      "arm": "combined",
+      "first_on_peg": 256,
+      "index": 30,
+      "phase_counts": {
+        "policy": 256
+      },
+      "source": "rich",
+      "steps": 256,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 0,
+      "trigger": null
+    },
+    {
+      "arm": "release_new",
+      "first_on_peg": 256,
+      "index": 30,
+      "phase_counts": {
+        "policy": 256
+      },
+      "source": "rich",
+      "steps": 256,
+      "stop": null,
+      "success": true,
+      "teacher_actions": 0,
+      "trigger": null
+    }
+  ],
+  "episodes": 28,
+  "independent_evaluation_episodes": 0,
+  "paid_usd": 0,
+  "seconds": 908.9994398669987,
+  "status": "complete_exposed_development",
+  "subscription_calls": 0,
+  "summary": {
+    "original": {
+      "combined": {
+        "cases": 4,
+        "noninterventions": [],
+        "regressions": [],
+        "repairs": [
+          51
+        ],
+        "successes": 3
+      },
+      "release_new": {
+        "cases": 4,
+        "noninterventions": [],
+        "regressions": [
+          55
+        ],
+        "repairs": [],
+        "successes": 1
+      },
+      "teacher_only": {
+        "cases": 4,
+        "noninterventions": [],
+        "regressions": [
+          55
+        ],
+        "repairs": [
+          51
+        ],
+        "successes": 2
+      },
+      "trigger_only": {
+        "cases": 4,
+        "noninterventions": [],
+        "regressions": [],
+        "repairs": [
+          59
+        ],
+        "successes": 3
+      }
+    },
+    "rich": {
+      "combined": {
+        "cases": 2,
+        "noninterventions": [
+          7,
+          30
+        ],
+        "regressions": [],
+        "repairs": [],
+        "successes": 1
+      },
+      "release_new": {
+        "cases": 2,
+        "noninterventions": [
+          7,
+          30
+        ],
+        "regressions": [],
+        "repairs": [],
+        "successes": 1
+      },
+      "teacher_only": {
+        "cases": 2,
+        "noninterventions": [],
+        "regressions": [],
+        "repairs": [],
+        "successes": 1
+      },
+      "trigger_only": {
+        "cases": 2,
+        "noninterventions": [
+          7,
+          30
+        ],
+        "regressions": [],
+        "repairs": [],
+        "successes": 1
+      }
+    }
+  },
+  "verified_new_artifacts": 140,
+  "weight_edits": 0
+}

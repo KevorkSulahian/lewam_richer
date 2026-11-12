@@ -1,3 +1,5 @@
+> Native follow-up is now complete: [comparison report](../placement_guard_run_20261112/REPORT.md). The implementation/saved-scan milestone below is historical; its setup file remains disabled.
+
 # Placement guard implementation and saved-data check
 
 Implemented a separate experimental trigger, guarded teacher and native episode adapter. The archived `placement_oracle.py` and `oracle_screen.py` are unchanged. This milestone establishes tested control-flow behavior and retrospective eligibility, **not safe native repair**. No native episode, model inference, weight edit, API/subscription call or paid compute was launched.

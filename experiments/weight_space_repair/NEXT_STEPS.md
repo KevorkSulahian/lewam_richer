@@ -1,3 +1,5 @@
+> Native guard comparison complete: [results and figure](placement_guard_run_20261112/REPORT.md). Combined original3/4 vs baseline2/4,one repair/no regressions on exposed cases;rich no repairs. Grasp-loss stopping helps051;28-action timeout removes059 rescue. Next proposed isolated grasp-loss guard remains untested;no fitting or new run queued.28episodes,0paid/API.
+
 > Placement safeguards implemented/tested: [setup and saved-data results](placement_guards_20261112/README.md). New trigger reduces eligible successes but still reaches both old regressions; no native repair outcome measured. Separate trigger/teacher comparison adapter prepared, native qualification pending.0new inference/paid calls.
 
 > Saved-trace audit complete: [findings and proposed next design](enriched_oracle_20261112/trace_audit/REPORT.md). Original teacher never entered release; rescue followed policy resumption. Trigger can interrupt productive descent. Next proposed work: instrumentation and separate trigger/teacher hypotheses; no new run or fitting launched.0inference/0paid.
