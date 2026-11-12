@@ -63,6 +63,21 @@ def main():
         api_calls=0,subscription_calls=0,paid_usd=0,real_candidates=0,independent_final_evaluation_episodes=0,
         selection_lock_sha256=sha256_file(root/'selection_lock.json'),completion_sha256=sha256_file(root/'completion.json'))
     atomic_json(here/'results.json',final)
+    fig0,axs0=plt.subplots(1,2,figsize=(12,6))
+    selected_ids={(v['source'],v['index']) for v in r['rows']}
+    for ax,source in zip(axs0,['original','rich']):
+        base=sorted([v for v in r['baseline_rows'] if v['source']==source],key=lambda v:v['index'])
+        matrix=np.array([v['baseline']['success'] for v in base],dtype=int).reshape(8,8)
+        ax.imshow(matrix,vmin=0,vmax=1,cmap=matplotlib.colors.ListedColormap(['#f5c5b5','#b5d8e8']),aspect='equal')
+        for v in base:
+            i=v['index'];y,x=divmod(i,8);o=v['baseline']
+            label=f"{i:03d}\n{'S' if o['success'] else 'F'}{'*' if o['trigger'] is not None else ''}"
+            ax.text(x,y,label,ha='center',va='center',fontsize=8)
+            if (source,i) in selected_ids:ax.add_patch(matplotlib.patches.Rectangle((x-.47,y-.47),.94,.94,fill=False,edgecolor='black',linewidth=1.5))
+        ax.axhline(3.5,color='black',ls='--');ax.set_xticks([]);ax.set_yticks([]);ax.set_title(source.capitalize())
+    fig0.suptitle('All 128 baseline outcomes: S success / F failure; * trigger reached')
+    fig0.text(.5,.01,'Each panel: 64 shared starts. Top half diagnostic fit; bottom half assessment. Outlined cells selected before intervention.',ha='center',fontsize=8)
+    fig0.tight_layout(rect=(0,.04,1,.94));fig0.savefig(here/'screened_population.png',dpi=180)
     fig,axs=plt.subplots(1,2,figsize=(12,7))
     for ax,source in zip(axs,['original','rich']):
         rows=[v for v in r['rows'] if v['source']==source]

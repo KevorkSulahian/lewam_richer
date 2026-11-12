@@ -1,7 +1,9 @@
 {
-  "tests_passed": 156,
-  "seconds": 8.66,
+  "tests_passed": 158,
+  "seconds": 8.59,
   "warning": "optional ale-py unavailable",
   "command": "PYTHONPATH=.:experiments/weight_space_repair ../artifacts/research_v2/native_runtime/bin/python -m pytest experiments/weight_space_repair/tests -q",
-  "native_status": "running_not_yet_scored"
+  "native_status": "v1_interrupted_v2_running_untouched_only",
+  "verified_prior_artifacts": 170,
+  "unknown_not_retried": "original034"
 }

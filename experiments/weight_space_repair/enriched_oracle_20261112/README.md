@@ -1,3 +1,5 @@
+> Restart amendment active: v1 stopped after34verified baselines and one ambiguous intent. See [CONTINUATION.md](CONTINUATION.md). V2 runs only93untouched baselines; original034 remains unscored and unretried. Exact PID/terminal receipts are in `artifacts/research_v2/enriched_oracle_20261112_v2_preparation/`. Original source/output files remain read-only.
+
 # Failure-enriched FIT screen
 
 Read [PLAN.md](PLAN.md) for the frozen scope and `LOCAL_CONTRACT.json` for asset/source hashes. This scope was launched once after the user's 2026-11-12 “do it.” Do not duplicate it or resume an ambiguous call as a new run.

@@ -1,3 +1,5 @@
+> Active 2026-11-12: [failure-enriched FIT continuation](enriched_oracle_20261112/CONTINUATION.md) after server restart.34baselines verified,1unknown not retried,93untouched baselines continuing under unchanged oracle/selection rules.0paid/API/subscription. Check v2 PID and receipts before any action.
+
 > 2026-11-12 terminal update: [oracle/observability report](oracle_bottleneck_20261112/REPORT.md).128 new FIT episodes complete; original one specific repair/no regressions but insufficient replication; rich one regression/no repairs. Trigger prediction does not establish repair-benefit observability. No qualified real fitting or independent final evaluation. Scope closed, $0 paid/API/subscription.
 
 > 2026-11-11 terminal update: [120-episode transport results](transport_causal_20261111/RESULTS.md) are complete. XY attenuation causes regressions and its repairs are shared by controls. [Step 4](transport_causal_20261111/STEP4_STATUS.md): compiler implemented, real fitting/evaluation not qualified and not run. [LP review](transport_causal_20261111/LP_REVIEW.md) completed. Scope closed; 0 API/subscription/paid compute.

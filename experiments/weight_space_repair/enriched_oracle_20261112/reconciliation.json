@@ -1,0 +1,617 @@
+{
+  "api_calls": 0,
+  "automatic_resubmission": false,
+  "baseline_rows_sha256": "8bd40c655b1c5e2243ae922a90258ff9b051f0d430c1ce233fdb7c69b9ab55f0",
+  "cause": "Unknown; process and exec session absent, no native terminal receipt. Do not infer crash cause or unknown outcome.",
+  "completed_baselines": [
+    {
+      "index": 0,
+      "source": "original",
+      "success": true,
+      "trigger": 191
+    },
+    {
+      "index": 1,
+      "source": "original",
+      "success": true,
+      "trigger": 138
+    },
+    {
+      "index": 2,
+      "source": "original",
+      "success": true,
+      "trigger": 128
+    },
+    {
+      "index": 3,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 4,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 5,
+      "source": "original",
+      "success": true,
+      "trigger": 196
+    },
+    {
+      "index": 6,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 7,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 8,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 9,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 10,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 11,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 12,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 13,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 14,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 15,
+      "source": "original",
+      "success": true,
+      "trigger": 172
+    },
+    {
+      "index": 16,
+      "source": "original",
+      "success": true,
+      "trigger": 150
+    },
+    {
+      "index": 17,
+      "source": "original",
+      "success": true,
+      "trigger": 130
+    },
+    {
+      "index": 18,
+      "source": "original",
+      "success": true,
+      "trigger": 140
+    },
+    {
+      "index": 19,
+      "source": "original",
+      "success": true,
+      "trigger": 332
+    },
+    {
+      "index": 20,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 21,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 22,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 23,
+      "source": "original",
+      "success": true,
+      "trigger": 153
+    },
+    {
+      "index": 24,
+      "source": "original",
+      "success": true,
+      "trigger": 125
+    },
+    {
+      "index": 25,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 26,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 27,
+      "source": "original",
+      "success": true,
+      "trigger": 106
+    },
+    {
+      "index": 28,
+      "source": "original",
+      "success": true,
+      "trigger": 150
+    },
+    {
+      "index": 29,
+      "source": "original",
+      "success": true,
+      "trigger": 118
+    },
+    {
+      "index": 30,
+      "source": "original",
+      "success": true,
+      "trigger": 225
+    },
+    {
+      "index": 31,
+      "source": "original",
+      "success": false,
+      "trigger": null
+    },
+    {
+      "index": 32,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    },
+    {
+      "index": 33,
+      "source": "original",
+      "success": true,
+      "trigger": null
+    }
+  ],
+  "contract_sha256": "ec8da2efbb09cdb1236a5f7c76ed741bcbbab1622f9827675dd63b755afe3e71",
+  "known_actions": 7920,
+  "known_completed_episodes": 34,
+  "oracle_episodes": 0,
+  "paid_usd": 0,
+  "progress": {
+    "actions": 7920,
+    "arm": "baseline",
+    "episodes": 34,
+    "index": 33,
+    "seconds": 1084.2329273989963,
+    "source": "original",
+    "stage": "screen"
+  },
+  "source_input_hashes_verified": true,
+  "split_lock_sha256": "a186d20699a6d55a4c0c72523bef5b6dedc6af0a6ab8cf495d1c823e3f2121fd",
+  "status": "interrupted_incomplete_no_retry",
+  "subscription_calls": 0,
+  "terminal_receipt_present": false,
+  "unknown_action_budget_debit": 400,
+  "unknown_episodes": [
+    {
+      "index": 34,
+      "intent": "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v1/original_034/baseline/intent.json",
+      "intent_sha256": "56647c736f914d223adf7cb1eccbbf817aab5439a933bd0ffaf4aa7635471ea8",
+      "partial_trace_exists": false,
+      "source": "original"
+    }
+  ],
+  "untouched": [
+    {
+      "index": 35,
+      "source": "original"
+    },
+    {
+      "index": 36,
+      "source": "original"
+    },
+    {
+      "index": 37,
+      "source": "original"
+    },
+    {
+      "index": 38,
+      "source": "original"
+    },
+    {
+      "index": 39,
+      "source": "original"
+    },
+    {
+      "index": 40,
+      "source": "original"
+    },
+    {
+      "index": 41,
+      "source": "original"
+    },
+    {
+      "index": 42,
+      "source": "original"
+    },
+    {
+      "index": 43,
+      "source": "original"
+    },
+    {
+      "index": 44,
+      "source": "original"
+    },
+    {
+      "index": 45,
+      "source": "original"
+    },
+    {
+      "index": 46,
+      "source": "original"
+    },
+    {
+      "index": 47,
+      "source": "original"
+    },
+    {
+      "index": 48,
+      "source": "original"
+    },
+    {
+      "index": 49,
+      "source": "original"
+    },
+    {
+      "index": 50,
+      "source": "original"
+    },
+    {
+      "index": 51,
+      "source": "original"
+    },
+    {
+      "index": 52,
+      "source": "original"
+    },
+    {
+      "index": 53,
+      "source": "original"
+    },
+    {
+      "index": 54,
+      "source": "original"
+    },
+    {
+      "index": 55,
+      "source": "original"
+    },
+    {
+      "index": 56,
+      "source": "original"
+    },
+    {
+      "index": 57,
+      "source": "original"
+    },
+    {
+      "index": 58,
+      "source": "original"
+    },
+    {
+      "index": 59,
+      "source": "original"
+    },
+    {
+      "index": 60,
+      "source": "original"
+    },
+    {
+      "index": 61,
+      "source": "original"
+    },
+    {
+      "index": 62,
+      "source": "original"
+    },
+    {
+      "index": 63,
+      "source": "original"
+    },
+    {
+      "index": 0,
+      "source": "rich"
+    },
+    {
+      "index": 1,
+      "source": "rich"
+    },
+    {
+      "index": 2,
+      "source": "rich"
+    },
+    {
+      "index": 3,
+      "source": "rich"
+    },
+    {
+      "index": 4,
+      "source": "rich"
+    },
+    {
+      "index": 5,
+      "source": "rich"
+    },
+    {
+      "index": 6,
+      "source": "rich"
+    },
+    {
+      "index": 7,
+      "source": "rich"
+    },
+    {
+      "index": 8,
+      "source": "rich"
+    },
+    {
+      "index": 9,
+      "source": "rich"
+    },
+    {
+      "index": 10,
+      "source": "rich"
+    },
+    {
+      "index": 11,
+      "source": "rich"
+    },
+    {
+      "index": 12,
+      "source": "rich"
+    },
+    {
+      "index": 13,
+      "source": "rich"
+    },
+    {
+      "index": 14,
+      "source": "rich"
+    },
+    {
+      "index": 15,
+      "source": "rich"
+    },
+    {
+      "index": 16,
+      "source": "rich"
+    },
+    {
+      "index": 17,
+      "source": "rich"
+    },
+    {
+      "index": 18,
+      "source": "rich"
+    },
+    {
+      "index": 19,
+      "source": "rich"
+    },
+    {
+      "index": 20,
+      "source": "rich"
+    },
+    {
+      "index": 21,
+      "source": "rich"
+    },
+    {
+      "index": 22,
+      "source": "rich"
+    },
+    {
+      "index": 23,
+      "source": "rich"
+    },
+    {
+      "index": 24,
+      "source": "rich"
+    },
+    {
+      "index": 25,
+      "source": "rich"
+    },
+    {
+      "index": 26,
+      "source": "rich"
+    },
+    {
+      "index": 27,
+      "source": "rich"
+    },
+    {
+      "index": 28,
+      "source": "rich"
+    },
+    {
+      "index": 29,
+      "source": "rich"
+    },
+    {
+      "index": 30,
+      "source": "rich"
+    },
+    {
+      "index": 31,
+      "source": "rich"
+    },
+    {
+      "index": 32,
+      "source": "rich"
+    },
+    {
+      "index": 33,
+      "source": "rich"
+    },
+    {
+      "index": 34,
+      "source": "rich"
+    },
+    {
+      "index": 35,
+      "source": "rich"
+    },
+    {
+      "index": 36,
+      "source": "rich"
+    },
+    {
+      "index": 37,
+      "source": "rich"
+    },
+    {
+      "index": 38,
+      "source": "rich"
+    },
+    {
+      "index": 39,
+      "source": "rich"
+    },
+    {
+      "index": 40,
+      "source": "rich"
+    },
+    {
+      "index": 41,
+      "source": "rich"
+    },
+    {
+      "index": 42,
+      "source": "rich"
+    },
+    {
+      "index": 43,
+      "source": "rich"
+    },
+    {
+      "index": 44,
+      "source": "rich"
+    },
+    {
+      "index": 45,
+      "source": "rich"
+    },
+    {
+      "index": 46,
+      "source": "rich"
+    },
+    {
+      "index": 47,
+      "source": "rich"
+    },
+    {
+      "index": 48,
+      "source": "rich"
+    },
+    {
+      "index": 49,
+      "source": "rich"
+    },
+    {
+      "index": 50,
+      "source": "rich"
+    },
+    {
+      "index": 51,
+      "source": "rich"
+    },
+    {
+      "index": 52,
+      "source": "rich"
+    },
+    {
+      "index": 53,
+      "source": "rich"
+    },
+    {
+      "index": 54,
+      "source": "rich"
+    },
+    {
+      "index": 55,
+      "source": "rich"
+    },
+    {
+      "index": 56,
+      "source": "rich"
+    },
+    {
+      "index": 57,
+      "source": "rich"
+    },
+    {
+      "index": 58,
+      "source": "rich"
+    },
+    {
+      "index": 59,
+      "source": "rich"
+    },
+    {
+      "index": 60,
+      "source": "rich"
+    },
+    {
+      "index": 61,
+      "source": "rich"
+    },
+    {
+      "index": 62,
+      "source": "rich"
+    },
+    {
+      "index": 63,
+      "source": "rich"
+    }
+  ],
+  "verified_artifacts": 170,
+  "worker_observed_absent": true
+}
