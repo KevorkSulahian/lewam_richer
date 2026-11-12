@@ -1,3 +1,15 @@
+# Expanded Paper2 direction — 2026-11-13
+
+The user added automatic intervention and recovery-data collection as a policy-repair route alongside the original diagnosis/weight-space program. See [AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md](AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md) for stages, data contracts, matched baselines, close related work and evidence limits.
+
+**Expanded working title:** From Failure Diagnosis to Automatic Recovery and Policy Repair in Visual Robot Policies.
+
+Proposed structure: (1) diagnose failures and preserve negative direct-edit evidence; (2) validate bounded interventions; (3) automatically collect disjoint recovery supervision; (4) compare ordinary/self-rollout/recovery adaptation and, if qualified, sparse edits; (5) evaluate the repaired policy without the helper on independent starts. Include assisted execution as a separate reference, not evidence of student learning.
+
+Current measured result: original4/4 versus baseline2/4 on exposed development cases; rich1/2 with no intervention. Automated training-bank production and policy repair from that bank have not been demonstrated. The broad recovery-learning idea has close prior work; novelty and acceptance remain unestablished. Preserve earlier recovery-training negative results and the original WSP protocol deviations. The outline below is historical and does not override this status.
+
+---
+
 # Preliminary Paper 2 outline
 
 **Working title:** Mechanistic Failure Localization and Sparse Weight-Space

@@ -1,3 +1,5 @@
+> **2026-11-13 extension:** [automatic recovery-to-policy-repair protocol](AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md). This adds a separate proposed collection/adaptation path; the historical WSP confirmation protocol below is retained, unexecuted and not retroactively amended. Separate assisted success from unassisted learning, and keep assessment/test corrections out of training.
+
 # Draft confirmation protocol (user-approved as proposed 2026-11-04; not yet frozen)
 
 Current status (10 November): see [completed-work and remaining-work roadmap](RESEARCH_ROADMAP_20261110.md)

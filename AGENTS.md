@@ -1,3 +1,7 @@
+# Automatic recovery-to-policy-repair approach ADDED (2026-11-13)
+
+User requested adding automatic intervention/recovery collection/student repair to existing research. Read experiments/weight_space_repair/AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md. Documentation-only extension;0new inference/actions/API/paid. Keep runtime helper vs recovery bank vs helper-free student gains separate. Current4/4 exposed original result is not independent validation or acceptance evidence;rich no repair. Prior self-recovery training negative remains. New assessment/collection/final-test pools must stay disjoint;do not promote exposed data into training. Closely related autonomous recovery-learning work exists;no novelty guarantee. No collection/training/new runs launched;completed scopes closed and paid hold remains.
+
 # Grasp-loss-only comparison TERMINAL (2026-11-12)
 
 Read experiments/weight_space_repair/grasp_only_run_20261112/REPORT.md.6episodes/1614actions/192.45s;original4/4 vs baseline2/4 and priorcombined3/4:2repairs(051,059),0regressions. Rich1/2,no intervention/no repairs. Five full traces exact to priorcombined;059exact through oldabort193,then exact to priortrigger-only rescue.30new artifact+247input/source hashes verified;166tests pass.0paid/API/subscription/weight edits. Candidate frozen in CANDIDATE.json;exposed development result only,not independent validation or qualified fitting bank. New-start comparison is next,not launched. Scope CLOSED;worker exited0;no retries/automatic collection/fitting.
