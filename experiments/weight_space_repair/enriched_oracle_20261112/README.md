@@ -1,3 +1,5 @@
+> Follow-up: [saved-trace audit](trace_audit/REPORT.md) explains phase behavior and proposes a new diagnostic design; no new runs.
+
 > **Terminal:** see [REPORT.md](REPORT.md) for verified results, figures, restart attrition and next steps. Neither source qualifies for fitting. No work is queued. The launch description below is historical.
 
 > Restart amendment active: v1 stopped after34verified baselines and one ambiguous intent. See [CONTINUATION.md](CONTINUATION.md). V2 runs only93untouched baselines; original034 remains unscored and unretried. Exact PID/terminal receipts are in `artifacts/research_v2/enriched_oracle_20261112_v2_preparation/`. Original source/output files remain read-only.

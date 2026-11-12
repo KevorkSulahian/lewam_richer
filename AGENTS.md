@@ -1,3 +1,7 @@
+# Saved placement-trace audit COMPLETE (2026-11-12)
+
+Read experiments/weight_space_repair/enriched_oracle_20261112/trace_audit/REPORT.md. All6selected cases/18arms audited from saved data;90artifact hashes,phase/event arithmetic and6contact sheets checked. All4original oracle branches used60alignment actions without release;051success occurred67actions after policy resumed. Harmed055/063 baselines were descending and would finish within teacher window. Trigger ignores vertical progress; teacher lacks grasp-loss exit. Proposed progress-aware trigger/teacher safeguards are unvalidated, no thresholds fit or new runs.0inference/actions/API/subscription/$0paid. Existing scopes remain closed; no fitting/new collection scheduled.
+
 # Failure-enriched FIT screen TERMINAL (2026-11-12)
 
 Read experiments/weight_space_repair/enriched_oracle_20261112/REPORT.md. Amended completion:127 scored baselines + original034 unknown/unretried;145 known completed episodes/33168 actions. Original51/63 baseline successes, rich51/64. Selected original2/4→1/4:1repair(051),2regressions(055,063); rich1/2→1/2,0repairs. Rich007 trigger398 leaves only2action slots. Neither qualifies; both benefit probes lack label coverage (unmeasured).725artifact hashes,6full/feature replays,12prefixes verified. V2 worker exited0; no active work. Real fitting/final evaluation not run.0API/subscription/$0paid. Scope CLOSED; no automatic retries/new collection. See closeout.json and REPORT next steps; do not relaunch completed work.

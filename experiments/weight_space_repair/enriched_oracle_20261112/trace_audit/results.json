@@ -1,0 +1,1318 @@
+{
+  "analysis": "retrospective_selected_cases_no_new_run",
+  "source_result_sha256": "8d59f92e6a67175004f714f7c796c1efc2f735f17da0aec8bef1fbd1be50a820",
+  "input_hashes": {
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/enriched_oracle_20261112/continuation_results.json": "8d59f92e6a67175004f714f7c796c1efc2f735f17da0aec8bef1fbd1be50a820",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/baseline/features.npz": "181a89962f08833b2f0bf00aa84ee3e75c66a7d8f6db5b9aae9a374a4695d874",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/baseline/raw_commands.npz": "6e327c47f1e4d38959ad777923b0e7576fb87c4bfabbe10841ea4850e413e4cc",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/baseline/stages.json": "6b65b5b891a29bb936dc2913d83c6e85b88eb972fb9c06c8c261a996ea31794d",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/baseline/teacher.json": "d467f417c0204dc37c1a77dbe18f7660b8ba8c9539b4c4c46935a65ffc70a386",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/baseline/trace.npz": "90cde1a1500df7d25f5af627578b8815bcd5b85c335ceefdda44a0cabe7fae65",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/oracle/features.npz": "e9606752a560c0b97db01d88293df2c17496eb520ffee9684e930824fb893134",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/oracle/raw_commands.npz": "337872cfa15aa7b7d850f0a9e90bd5224c192d0046686a961352b5568aa7398e",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/oracle/stages.json": "30b46ad49b0de5d116b4df137e4963305f44b81b19238f2138fb4e4ce79cd921",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/oracle/teacher.json": "79794490a306e8ac99a74da8e63a98439986e04299aa9aca405d36ca5159ecbb",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/oracle/trace.npz": "1bc65a607b9f974a99be57aedf39bfe80dce5b999f514e4b11415af2c1845a28",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/release_only/features.npz": "e0d8c8871bb9f864bb944ce79e3b9785a5f3bce96ae0816a0efe7ade0c72043e",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/release_only/raw_commands.npz": "bf1bb4149a5734ef97dc0916f405a0b4454eb6b908d47b6e3327698fb43c7b2e",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/release_only/stages.json": "439956bbd02d95612cc1347e2554256ece24cd218011b537f8a1c8aed96a06d3",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/release_only/teacher.json": "47b7fcc99dd7d48e6b4b0c3671c315434d82d7ed2f56ba94b37fa363fb1692c3",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_051/release_only/trace.npz": "838a2e0fea5576e32bc13f05ea1ae19d1abeda5e3fdbed8d53266ed6705e00c2",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/baseline/features.npz": "a033d7528f215b0f8655eb62d1c7e5e79fab3023e875d6b6540d31d19154762d",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/baseline/raw_commands.npz": "3533269e84898c3306c9f309741f7877c591aeb4b4c85fe5547e5dfc463877ef",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/baseline/stages.json": "ca52dc77f37dcca87f00b1f41b4b5ca9b35d73b04564fdb8b7ec1059ddcdfae4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/baseline/teacher.json": "00e63e7d102950456b6ec7e7e325b6e15d19b3b6eb2ea6fb106e6eeb87533ea0",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/baseline/trace.npz": "7fc15b20cf1a6208bb280c98ba8cca1e3aadcc63b2a7473f6ee3d2298f35e61a",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/oracle/features.npz": "0d0170c18543da60c59fa10f9aa1108c1437b76ddd7080a722292e9aa82703f7",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/oracle/raw_commands.npz": "a33cc822772f8ac2f78e31cb030a152923dbf85f621f9d24fbabb67d59a57ec1",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/oracle/stages.json": "ec580cbcdb56c0d53b27f127c0f18b1f9d66ee6cb1f528680ac6859625057784",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/oracle/teacher.json": "b73d11efbee934f2b6038329c0767f9f0f5443a298346cc33d2b50fcfb0da12f",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/oracle/trace.npz": "d55087190af06299c82ee6259648e270fa4c4437da37b000f0920fd60f4aaf5b",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/release_only/features.npz": "f423715ba44336a1141eaee375d968b2dc9feb59d87cfede861b4d7ab12b235a",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/release_only/raw_commands.npz": "3295886cdd305acb51a561093386e92204eb5a1d6d66fe0be855734aa570a083",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/release_only/stages.json": "17c87366b0bce37220e8f29fc96c5d9be478b7480947fc9c3e7c70bcb98a451c",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/release_only/teacher.json": "4eab0529261645a0afa96b203b7f502370b8dd97d060c5ca5e8447c1f4e75a55",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_055/release_only/trace.npz": "01c14b717de5bf0618a256a6f6d5a88e19e2ad61e95381df320b04b41725002d",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/baseline/features.npz": "b24c2470c4f817e564b14dd79bf462689b13425a887b47e0fdd891b0257809ee",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/baseline/raw_commands.npz": "acf498abaf1cef84709297c7fe19552f32c7a80b164b749c5f11283c3e82e8b2",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/baseline/stages.json": "6e2eb31a1134f5ccff4f0f8fa25e139ddaf9cbe2573db8156e5d53fe2d66c598",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/baseline/teacher.json": "d467f417c0204dc37c1a77dbe18f7660b8ba8c9539b4c4c46935a65ffc70a386",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/baseline/trace.npz": "aae67102f585ec925fe39756ba876775d0f9aada092b49d8ca462f706705920c",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/oracle/features.npz": "1df7ee849566249a9df94c68cc0ee083526030da6642a7e71079be9387a9d6d0",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/oracle/raw_commands.npz": "0be73ca7f5f1ae3cffee88a273806fcedfecbcacae04fb5205a94c17f2dce6fd",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/oracle/stages.json": "a197abb42e5a0508cf4e1b4df360e65992375c8bf35d711737d551f2a5e0d02c",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/oracle/teacher.json": "881f91b8661086afcdd2f624e737d09427ba28896c829b179ef14499ab6d87c0",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/oracle/trace.npz": "47f0e7993d5c9d04e628c60c77a8d94f51b8088ee08d285485c0d29313aedfd6",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/release_only/features.npz": "54e57d4ca60702437bd6ff66d90425a71b6ed9ed35f416faf884fe6b6acf0081",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/release_only/raw_commands.npz": "30c44a46c0f6bb8465f4ded7c4d4f78067879dff0b618471ade0c6415b09c6db",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/release_only/stages.json": "3a9b3f4f63cce7d37392b4b80f014c599be25ac995232a3e7d05595acc99d10f",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/release_only/teacher.json": "0b92cc08cccdd5435426b71ca9ff9454e45600f78b5f2c5fde2f54734ffa4f77",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_059/release_only/trace.npz": "d9b0df21d955abbf7e0072b550c336317ef5c9d626632195f16e28ca16baa139",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/baseline/features.npz": "86e3d45a639372dcfefcf302385cd2d6be3a6bee534abac2c4c7fa426436ed6f",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/baseline/raw_commands.npz": "b6079db9a970c205feca50d09fcdf39f6e550ce88c2410f52ffebca0af832bc7",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/baseline/stages.json": "3114cddef31fa07289fb888bbdc18dbc9e281eb1ca66ba4a9ec1ff42a3c62e5a",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/baseline/teacher.json": "025e21609174dc75a1abe016df2f5c58377eba13cb6bce424a5e9e714c624f70",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/baseline/trace.npz": "9a9ea3283af6b39b5eb17335361ae26d8bc8721c58a04c2b21adecc735a5e111",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/oracle/features.npz": "89ea8ca131ae996684bbae6a888fac53660b65b07286008aa3ca9533ebd10932",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/oracle/raw_commands.npz": "fc19eea64b109c1e204722439e9ebdc5cc40278dd4fc7849d287099d3efed88e",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/oracle/stages.json": "725af15481cf8aa1c8330932be5a703051438bf919492d5da60972cde59bc043",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/oracle/teacher.json": "9f15996b302d87e0a06501fb941ca258aa773a3308462cc389af5e36b9a1d6b4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/oracle/trace.npz": "53ce5b9ad78cdb6a77f71355a106208774a9faabdb129de3fd21bc32d250040a",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/release_only/features.npz": "3454dd866fe82b7cc3aecaacb1b7bc3df5a3871fa5c200b42e2d5b1e755fc739",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/release_only/raw_commands.npz": "36dd217cee5d96461f1b238b60b30b415f24375eb8dd14475bd1efc54fa20f7d",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/release_only/stages.json": "2197154444033b74734d2bdd17cbfe79f6c13c1250d757194e83fb73f4b725c8",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/release_only/teacher.json": "7f02c7d07e9ee12bcc1c921894636f9fb4499d04f760f4987781f2a7d3eb79ac",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/original_063/release_only/trace.npz": "89d799d6d26028151f17dcbd5a81fa2ee790b0bc0467d0182cbc9a6e4b67bfa4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/baseline/features.npz": "1b3e7450b4e3abdbcd46dd184698546a22e6ae94d89a72d7ede74a95b52ea4f4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/baseline/raw_commands.npz": "1e8b394fcbcc8208b7b57f1918a96dbf07c5f418f7b9557299a58ea3c65525cc",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/baseline/stages.json": "30eccf833460f1b15939f955f2bd9466ef58b3ec69aeb7b120f3aa1dc1312b43",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/baseline/teacher.json": "d467f417c0204dc37c1a77dbe18f7660b8ba8c9539b4c4c46935a65ffc70a386",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/baseline/trace.npz": "4e4121c563fb790c4b8cbb363f702013b1d66d5c718a4dd4dbc1c91820976bc1",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/oracle/features.npz": "1b3e7450b4e3abdbcd46dd184698546a22e6ae94d89a72d7ede74a95b52ea4f4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/oracle/raw_commands.npz": "1e8b394fcbcc8208b7b57f1918a96dbf07c5f418f7b9557299a58ea3c65525cc",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/oracle/stages.json": "fdb46672a8fa737df756565faad10e52098a6d12a0216875af0923c318e172d9",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/oracle/teacher.json": "1b978af452faa2c881d5bdc69ce27c92adcc0b7e303545ebc1232faf7b543f0c",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/oracle/trace.npz": "a5d054646fecc1c5994245ffc7ccaecdd636ebd95cf0e2042837858ac250f1a5",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/release_only/features.npz": "1b3e7450b4e3abdbcd46dd184698546a22e6ae94d89a72d7ede74a95b52ea4f4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/release_only/raw_commands.npz": "1e8b394fcbcc8208b7b57f1918a96dbf07c5f418f7b9557299a58ea3c65525cc",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/release_only/stages.json": "65124c850575ba457fd9a2efa1b4db36b37b543636dfbb7197284d214bc5db35",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/release_only/teacher.json": "120684bebc3345859f1990476d110fcdd3442ea31603e6def83657ea57294e72",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_007/release_only/trace.npz": "0498c42d203ff6df343a7a21efd5da8b02f5f8cf3523b7f6466c0a2f97e5b170",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/baseline/features.npz": "0e4363fdb32fdd8eb83efc572e615f84718152eae65b2f121c655f60d0602500",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/baseline/raw_commands.npz": "28ba1892f2a78407d85560a93e468ab77b1244be96577c501c367c30ce273113",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/baseline/stages.json": "d5932699f5eca9fb75a23941de9d8a44ac2abe3412fcbd120b260d5a3fc1c435",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/baseline/teacher.json": "ff25b0bf3f0e2817bd2f3db4520aca090fa9647eb98dd61934fe2e7a202e7f1f",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/baseline/trace.npz": "5545fac3aa823f779489d6e5aa34124f61f7ba489a76901aa884bbb4e728bee4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/oracle/features.npz": "6b63f23377e29e173996ee7586c10522933f9cdd52191424ad222c3bbabb47c7",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/oracle/raw_commands.npz": "a8911792d323ae3cbefbe979473b6dc4fe279c1f665a414a7d1db7db2438658a",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/oracle/stages.json": "03f2fc237f68209ec44f30d25ca49ef17f66b0bf2365bed25ed4d21cc3a9e902",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/oracle/teacher.json": "546346b13bb78b9ed4178f23d294248823e1e7d1c49064e3eac227cdf127bec9",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/oracle/trace.npz": "db95f52c653472933f2f52c187a7d2f3887fe369e16b75089cee4728a04b16c4",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/release_only/features.npz": "cbb9974f523f95c01b6da15e975d53022a6fed123a6f777852b6cead0b76229b",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/release_only/raw_commands.npz": "1ea00aabf46d85aefb402b0d647d670a2f3c7ac729dc04b99b36f04f77406b80",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/release_only/stages.json": "41f2764879aa26b27e083f6a19cf7dd048e54e52605f4cc77f299c7c43036234",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/release_only/teacher.json": "7b408106d2596670fa3178837f9e3ac3eda1dfa6fb345affa3519afb8ceb7b31",
+    "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_20261112_v2/rich_030/release_only/trace.npz": "7e87b59f9f3ccd5ad613aeb15f6f1bcb5af8c9dac17c51201d13d44726987aca"
+  },
+  "cases": [
+    {
+      "case": "original_051",
+      "role": "failure",
+      "trigger": 200,
+      "remaining_action_slots": 200,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": 1.9394520394172554,
+            "peg_xy_net_mm": -4.964009013581627,
+            "peg_xy_range_mm": 8.922485404325675
+          },
+          "teacher_gripper_command_values": [],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 400
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 200
+          },
+          "first_post_trigger_grasp_false_after_actions": null,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.08172266454036137,
+            "on_peg": false,
+            "peg_xy": 0.020972295029602624
+          },
+          "post_trigger_min_peg_xy_m": 0.017985040491861063,
+          "final": {
+            "grasp": true,
+            "height": 0.0803615008670644,
+            "on_peg": false,
+            "peg_xy": 0.01961592008330184
+          },
+          "snapshots_after_actions": {
+            "200": {
+              "grasp": true,
+              "height": 0.08172266454036137,
+              "on_peg": false,
+              "peg_xy": 0.020972295029602624
+            },
+            "215": {
+              "grasp": true,
+              "height": 0.0858421369130371,
+              "on_peg": false,
+              "peg_xy": 0.02390425906531587
+            },
+            "230": {
+              "grasp": true,
+              "height": 0.08933145239731666,
+              "on_peg": false,
+              "peg_xy": 0.028503449281429474
+            },
+            "260": {
+              "grasp": true,
+              "height": 0.08615962263378907,
+              "on_peg": false,
+              "peg_xy": 0.03043674987905309
+            },
+            "400": {
+              "grasp": true,
+              "height": 0.0803615008670644,
+              "on_peg": false,
+              "peg_xy": 0.01961592008330184
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": 1.9394520394172554,
+            "peg_xy_net_mm": -4.964009013581627,
+            "peg_xy_range_mm": 8.922485404325675
+          },
+          "teacher_gripper_command_values": [
+            1.0
+          ],
+          "success": true,
+          "steps": 327,
+          "phases": {
+            "policy": 267,
+            "align_lower": 60
+          },
+          "phase_first_action_index": {
+            "align_lower": 200,
+            "release": null,
+            "retreat": null,
+            "policy": 260
+          },
+          "first_post_trigger_grasp_false_after_actions": 210,
+          "first_post_trigger_on_peg_after_actions": 327,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.08172266454036137,
+            "on_peg": false,
+            "peg_xy": 0.020972295029602624
+          },
+          "post_trigger_min_peg_xy_m": 0.0008763567316103799,
+          "final": {
+            "grasp": false,
+            "height": -0.05462507334877842,
+            "on_peg": true,
+            "peg_xy": 0.003913833920597025
+          },
+          "snapshots_after_actions": {
+            "200": {
+              "grasp": true,
+              "height": 0.08172266454036137,
+              "on_peg": false,
+              "peg_xy": 0.020972295029602624
+            },
+            "215": {
+              "grasp": false,
+              "height": 0.06407042870380919,
+              "on_peg": false,
+              "peg_xy": 0.023744127357889958
+            },
+            "230": {
+              "grasp": false,
+              "height": 0.06121062538822297,
+              "on_peg": false,
+              "peg_xy": 0.02726905924876119
+            },
+            "260": {
+              "grasp": false,
+              "height": 0.061343509627659665,
+              "on_peg": false,
+              "peg_xy": 0.013795977330767846
+            },
+            "327": {
+              "grasp": false,
+              "height": -0.05462507334877842,
+              "on_peg": true,
+              "peg_xy": 0.003913833920597025
+            }
+          },
+          "intervention_actions": 60
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": 1.9394520394172554,
+            "peg_xy_net_mm": -4.964009013581627,
+            "peg_xy_range_mm": 8.922485404325675
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "release": 12,
+            "retreat": 48
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 200,
+            "retreat": 212,
+            "policy": 260
+          },
+          "first_post_trigger_grasp_false_after_actions": 208,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.08172266454036137,
+            "on_peg": false,
+            "peg_xy": 0.020972295029602624
+          },
+          "post_trigger_min_peg_xy_m": 0.02007907364100126,
+          "final": {
+            "grasp": false,
+            "height": 0.041349421499584094,
+            "on_peg": false,
+            "peg_xy": 0.025731118596996387
+          },
+          "snapshots_after_actions": {
+            "200": {
+              "grasp": true,
+              "height": 0.08172266454036137,
+              "on_peg": false,
+              "peg_xy": 0.020972295029602624
+            },
+            "215": {
+              "grasp": false,
+              "height": 0.05877131038591743,
+              "on_peg": false,
+              "peg_xy": 0.027600092428102258
+            },
+            "230": {
+              "grasp": false,
+              "height": 0.0416533394996883,
+              "on_peg": false,
+              "peg_xy": 0.02525630143555754
+            },
+            "260": {
+              "grasp": false,
+              "height": 0.0416514934668486,
+              "on_peg": false,
+              "peg_xy": 0.02536007393064458
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.041349421499584094,
+              "on_peg": false,
+              "peg_xy": 0.025731118596996387
+            }
+          },
+          "intervention_actions": 60
+        }
+      }
+    },
+    {
+      "case": "original_055",
+      "role": "preservation",
+      "trigger": 116,
+      "remaining_action_slots": 284,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -33.17697602202896,
+            "peg_xy_net_mm": -1.786942511754569,
+            "peg_xy_range_mm": 15.15091675326922
+          },
+          "teacher_gripper_command_values": [],
+          "success": true,
+          "steps": 170,
+          "phases": {
+            "policy": 170
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 116
+          },
+          "first_post_trigger_grasp_false_after_actions": 165,
+          "first_post_trigger_on_peg_after_actions": 170,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.07075717121373482,
+            "on_peg": false,
+            "peg_xy": 0.016527172994284568
+          },
+          "post_trigger_min_peg_xy_m": 0.0021192966571240276,
+          "final": {
+            "grasp": false,
+            "height": -0.02920663828501724,
+            "on_peg": true,
+            "peg_xy": 0.003944520134169654
+          },
+          "snapshots_after_actions": {
+            "116": {
+              "grasp": true,
+              "height": 0.07075717121373482,
+              "on_peg": false,
+              "peg_xy": 0.016527172994284568
+            },
+            "131": {
+              "grasp": true,
+              "height": 0.06663043438224958,
+              "on_peg": false,
+              "peg_xy": 0.015533280376213675
+            },
+            "146": {
+              "grasp": true,
+              "height": 0.0650638641544724,
+              "on_peg": false,
+              "peg_xy": 0.01422801446486268
+            },
+            "170": {
+              "grasp": false,
+              "height": -0.02920663828501724,
+              "on_peg": true,
+              "peg_xy": 0.003944520134169654
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -33.17697602202896,
+            "peg_xy_net_mm": -1.786942511754569,
+            "peg_xy_range_mm": 15.15091675326922
+          },
+          "teacher_gripper_command_values": [
+            1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "align_lower": 60
+          },
+          "phase_first_action_index": {
+            "align_lower": 116,
+            "release": null,
+            "retreat": null,
+            "policy": 176
+          },
+          "first_post_trigger_grasp_false_after_actions": 151,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.07075717121373482,
+            "on_peg": false,
+            "peg_xy": 0.016527172994284568
+          },
+          "post_trigger_min_peg_xy_m": 0.01614912906620944,
+          "final": {
+            "grasp": false,
+            "height": 0.0649884660147203,
+            "on_peg": false,
+            "peg_xy": 0.03484186225728561
+          },
+          "snapshots_after_actions": {
+            "116": {
+              "grasp": true,
+              "height": 0.07075717121373482,
+              "on_peg": false,
+              "peg_xy": 0.016527172994284568
+            },
+            "131": {
+              "grasp": true,
+              "height": 0.06762767572993578,
+              "on_peg": false,
+              "peg_xy": 0.021967152061293876
+            },
+            "146": {
+              "grasp": true,
+              "height": 0.0654531543267346,
+              "on_peg": false,
+              "peg_xy": 0.02669790045743972
+            },
+            "176": {
+              "grasp": false,
+              "height": 0.06579380554951098,
+              "on_peg": false,
+              "peg_xy": 0.03446865793651706
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.0649884660147203,
+              "on_peg": false,
+              "peg_xy": 0.03484186225728561
+            }
+          },
+          "intervention_actions": 60
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -33.17697602202896,
+            "peg_xy_net_mm": -1.786942511754569,
+            "peg_xy_range_mm": 15.15091675326922
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "release": 12,
+            "retreat": 48
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 116,
+            "retreat": 128,
+            "policy": 176
+          },
+          "first_post_trigger_grasp_false_after_actions": 125,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.07075717121373482,
+            "on_peg": false,
+            "peg_xy": 0.016527172994284568
+          },
+          "post_trigger_min_peg_xy_m": 0.009655110404490618,
+          "final": {
+            "grasp": false,
+            "height": 0.04214139597934896,
+            "on_peg": false,
+            "peg_xy": 0.019602893104885687
+          },
+          "snapshots_after_actions": {
+            "116": {
+              "grasp": true,
+              "height": 0.07075717121373482,
+              "on_peg": false,
+              "peg_xy": 0.016527172994284568
+            },
+            "131": {
+              "grasp": false,
+              "height": 0.04513613683981721,
+              "on_peg": false,
+              "peg_xy": 0.016986960543196813
+            },
+            "146": {
+              "grasp": false,
+              "height": 0.045194449511521295,
+              "on_peg": false,
+              "peg_xy": 0.017027034449682968
+            },
+            "176": {
+              "grasp": false,
+              "height": 0.04517498354642824,
+              "on_peg": false,
+              "peg_xy": 0.01714159900270469
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.04214139597934896,
+              "on_peg": false,
+              "peg_xy": 0.019602893104885687
+            }
+          },
+          "intervention_actions": 60
+        }
+      }
+    },
+    {
+      "case": "original_059",
+      "role": "failure",
+      "trigger": 121,
+      "remaining_action_slots": 279,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -31.79880907331556,
+            "peg_xy_net_mm": -2.6368415338365176,
+            "peg_xy_range_mm": 20.949953738997518
+          },
+          "teacher_gripper_command_values": [],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 400
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 121
+          },
+          "first_post_trigger_grasp_false_after_actions": null,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0647586230547853,
+            "on_peg": false,
+            "peg_xy": 0.019289112780434
+          },
+          "post_trigger_min_peg_xy_m": 0.012629607807936856,
+          "final": {
+            "grasp": true,
+            "height": 0.07861593860744875,
+            "on_peg": false,
+            "peg_xy": 0.02743964933436301
+          },
+          "snapshots_after_actions": {
+            "121": {
+              "grasp": true,
+              "height": 0.0647586230547853,
+              "on_peg": false,
+              "peg_xy": 0.019289112780434
+            },
+            "136": {
+              "grasp": true,
+              "height": 0.06512309450746379,
+              "on_peg": false,
+              "peg_xy": 0.01997449493786319
+            },
+            "151": {
+              "grasp": true,
+              "height": 0.07116237233929401,
+              "on_peg": false,
+              "peg_xy": 0.020023681855931584
+            },
+            "181": {
+              "grasp": true,
+              "height": 0.08039696495981918,
+              "on_peg": false,
+              "peg_xy": 0.02312260294497064
+            },
+            "400": {
+              "grasp": true,
+              "height": 0.07861593860744875,
+              "on_peg": false,
+              "peg_xy": 0.02743964933436301
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -31.79880907331556,
+            "peg_xy_net_mm": -2.6368415338365176,
+            "peg_xy_range_mm": 20.949953738997518
+          },
+          "teacher_gripper_command_values": [
+            1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "align_lower": 60
+          },
+          "phase_first_action_index": {
+            "align_lower": 121,
+            "release": null,
+            "retreat": null,
+            "policy": 181
+          },
+          "first_post_trigger_grasp_false_after_actions": 270,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0647586230547853,
+            "on_peg": false,
+            "peg_xy": 0.019289112780434
+          },
+          "post_trigger_min_peg_xy_m": 0.006067918750232775,
+          "final": {
+            "grasp": false,
+            "height": 0.04083839728956529,
+            "on_peg": false,
+            "peg_xy": 0.0090309593351709
+          },
+          "snapshots_after_actions": {
+            "121": {
+              "grasp": true,
+              "height": 0.0647586230547853,
+              "on_peg": false,
+              "peg_xy": 0.019289112780434
+            },
+            "136": {
+              "grasp": true,
+              "height": 0.06188406268916824,
+              "on_peg": false,
+              "peg_xy": 0.02659973799074066
+            },
+            "151": {
+              "grasp": true,
+              "height": 0.06308446910631871,
+              "on_peg": false,
+              "peg_xy": 0.03320207673011504
+            },
+            "181": {
+              "grasp": true,
+              "height": 0.06316763899265165,
+              "on_peg": false,
+              "peg_xy": 0.03438872409387668
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.04083839728956529,
+              "on_peg": false,
+              "peg_xy": 0.0090309593351709
+            }
+          },
+          "intervention_actions": 60
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -31.79880907331556,
+            "peg_xy_net_mm": -2.6368415338365176,
+            "peg_xy_range_mm": 20.949953738997518
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "release": 12,
+            "retreat": 48
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 121,
+            "retreat": 133,
+            "policy": 181
+          },
+          "first_post_trigger_grasp_false_after_actions": 126,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0647586230547853,
+            "on_peg": false,
+            "peg_xy": 0.019289112780434
+          },
+          "post_trigger_min_peg_xy_m": 0.014279734534210982,
+          "final": {
+            "grasp": false,
+            "height": 0.04438331234911397,
+            "on_peg": false,
+            "peg_xy": 0.015091680846500442
+          },
+          "snapshots_after_actions": {
+            "121": {
+              "grasp": true,
+              "height": 0.0647586230547853,
+              "on_peg": false,
+              "peg_xy": 0.019289112780434
+            },
+            "136": {
+              "grasp": false,
+              "height": 0.04468539597180898,
+              "on_peg": false,
+              "peg_xy": 0.014630204610016862
+            },
+            "151": {
+              "grasp": false,
+              "height": 0.044698307451152997,
+              "on_peg": false,
+              "peg_xy": 0.014671116875921427
+            },
+            "181": {
+              "grasp": false,
+              "height": 0.044670014402145686,
+              "on_peg": false,
+              "peg_xy": 0.014727088515346994
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.04438331234911397,
+              "on_peg": false,
+              "peg_xy": 0.015091680846500442
+            }
+          },
+          "intervention_actions": 60
+        }
+      }
+    },
+    {
+      "case": "original_063",
+      "role": "preservation",
+      "trigger": 112,
+      "remaining_action_slots": 288,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -28.9010730113326,
+            "peg_xy_net_mm": -4.771415777285092,
+            "peg_xy_range_mm": 4.771415777285092
+          },
+          "teacher_gripper_command_values": [],
+          "success": true,
+          "steps": 161,
+          "phases": {
+            "policy": 161
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 112
+          },
+          "first_post_trigger_grasp_false_after_actions": 146,
+          "first_post_trigger_on_peg_after_actions": 161,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06489861923047946,
+            "on_peg": false,
+            "peg_xy": 0.018532793546066993
+          },
+          "post_trigger_min_peg_xy_m": 0.001357673186473836,
+          "final": {
+            "grasp": false,
+            "height": -0.04666028500333752,
+            "on_peg": true,
+            "peg_xy": 0.0043999372700440015
+          },
+          "snapshots_after_actions": {
+            "112": {
+              "grasp": true,
+              "height": 0.06489861923047946,
+              "on_peg": false,
+              "peg_xy": 0.018532793546066993
+            },
+            "127": {
+              "grasp": true,
+              "height": 0.058034057866134914,
+              "on_peg": false,
+              "peg_xy": 0.01458152623557553
+            },
+            "142": {
+              "grasp": true,
+              "height": 0.050470879075980024,
+              "on_peg": false,
+              "peg_xy": 0.0063032624693217755
+            },
+            "161": {
+              "grasp": false,
+              "height": -0.04666028500333752,
+              "on_peg": true,
+              "peg_xy": 0.0043999372700440015
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -28.9010730113326,
+            "peg_xy_net_mm": -4.771415777285092,
+            "peg_xy_range_mm": 4.771415777285092
+          },
+          "teacher_gripper_command_values": [
+            1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "align_lower": 60
+          },
+          "phase_first_action_index": {
+            "align_lower": 112,
+            "release": null,
+            "retreat": null,
+            "policy": 172
+          },
+          "first_post_trigger_grasp_false_after_actions": 128,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06489861923047946,
+            "on_peg": false,
+            "peg_xy": 0.018532793546066993
+          },
+          "post_trigger_min_peg_xy_m": 0.013852215482503722,
+          "final": {
+            "grasp": false,
+            "height": -0.026267560116882693,
+            "on_peg": false,
+            "peg_xy": 0.06322184250866117
+          },
+          "snapshots_after_actions": {
+            "112": {
+              "grasp": true,
+              "height": 0.06489861923047946,
+              "on_peg": false,
+              "peg_xy": 0.018532793546066993
+            },
+            "127": {
+              "grasp": true,
+              "height": 0.053117250845069464,
+              "on_peg": false,
+              "peg_xy": 0.019018070924477205
+            },
+            "142": {
+              "grasp": false,
+              "height": 0.051088274258745736,
+              "on_peg": false,
+              "peg_xy": 0.01397363069566509
+            },
+            "172": {
+              "grasp": false,
+              "height": 0.05113247763430995,
+              "on_peg": false,
+              "peg_xy": 0.014192256628348478
+            },
+            "400": {
+              "grasp": false,
+              "height": -0.026267560116882693,
+              "on_peg": false,
+              "peg_xy": 0.06322184250866117
+            }
+          },
+          "intervention_actions": 60
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -28.9010730113326,
+            "peg_xy_net_mm": -4.771415777285092,
+            "peg_xy_range_mm": 4.771415777285092
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": true,
+          "steps": 285,
+          "phases": {
+            "policy": 225,
+            "release": 12,
+            "retreat": 48
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 112,
+            "retreat": 124,
+            "policy": 172
+          },
+          "first_post_trigger_grasp_false_after_actions": 117,
+          "first_post_trigger_on_peg_after_actions": 285,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06489861923047946,
+            "on_peg": false,
+            "peg_xy": 0.018532793546066993
+          },
+          "post_trigger_min_peg_xy_m": 0.0038797779545876694,
+          "final": {
+            "grasp": false,
+            "height": -0.04013911311549445,
+            "on_peg": true,
+            "peg_xy": 0.005779096715335579
+          },
+          "snapshots_after_actions": {
+            "112": {
+              "grasp": true,
+              "height": 0.06489861923047946,
+              "on_peg": false,
+              "peg_xy": 0.018532793546066993
+            },
+            "127": {
+              "grasp": false,
+              "height": 0.06427743382249862,
+              "on_peg": false,
+              "peg_xy": 0.012883742361110354
+            },
+            "142": {
+              "grasp": false,
+              "height": 0.06424772512692711,
+              "on_peg": false,
+              "peg_xy": 0.01287247588108703
+            },
+            "172": {
+              "grasp": false,
+              "height": 0.06419941148820907,
+              "on_peg": false,
+              "peg_xy": 0.012847659480399513
+            },
+            "285": {
+              "grasp": false,
+              "height": -0.04013911311549445,
+              "on_peg": true,
+              "peg_xy": 0.005779096715335579
+            }
+          },
+          "intervention_actions": 60
+        }
+      }
+    },
+    {
+      "case": "rich_007",
+      "role": "failure",
+      "trigger": 398,
+      "remaining_action_slots": 2,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -16.245303005991474,
+            "peg_xy_net_mm": -3.0038554734709186,
+            "peg_xy_range_mm": 18.879949814964252
+          },
+          "teacher_gripper_command_values": [],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 400
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 398
+          },
+          "first_post_trigger_grasp_false_after_actions": null,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0741673091505729,
+            "on_peg": false,
+            "peg_xy": 0.02351502094905536
+          },
+          "post_trigger_min_peg_xy_m": 0.022050340449049143,
+          "final": {
+            "grasp": true,
+            "height": 0.07500584940012256,
+            "on_peg": false,
+            "peg_xy": 0.022050340449049143
+          },
+          "snapshots_after_actions": {
+            "398": {
+              "grasp": true,
+              "height": 0.0741673091505729,
+              "on_peg": false,
+              "peg_xy": 0.02351502094905536
+            },
+            "400": {
+              "grasp": true,
+              "height": 0.07500584940012256,
+              "on_peg": false,
+              "peg_xy": 0.022050340449049143
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -16.245303005991474,
+            "peg_xy_net_mm": -3.0038554734709186,
+            "peg_xy_range_mm": 18.879949814964252
+          },
+          "teacher_gripper_command_values": [
+            1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 398,
+            "align_lower": 2
+          },
+          "phase_first_action_index": {
+            "align_lower": 398,
+            "release": null,
+            "retreat": null,
+            "policy": null
+          },
+          "first_post_trigger_grasp_false_after_actions": null,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0741673091505729,
+            "on_peg": false,
+            "peg_xy": 0.02351502094905536
+          },
+          "post_trigger_min_peg_xy_m": 0.021629631499377962,
+          "final": {
+            "grasp": true,
+            "height": 0.07033508196454508,
+            "on_peg": false,
+            "peg_xy": 0.021629631499377962
+          },
+          "snapshots_after_actions": {
+            "398": {
+              "grasp": true,
+              "height": 0.0741673091505729,
+              "on_peg": false,
+              "peg_xy": 0.02351502094905536
+            },
+            "400": {
+              "grasp": true,
+              "height": 0.07033508196454508,
+              "on_peg": false,
+              "peg_xy": 0.021629631499377962
+            }
+          },
+          "intervention_actions": 2
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -16.245303005991474,
+            "peg_xy_net_mm": -3.0038554734709186,
+            "peg_xy_range_mm": 18.879949814964252
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 398,
+            "release": 2
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 398,
+            "retreat": null,
+            "policy": null
+          },
+          "first_post_trigger_grasp_false_after_actions": null,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.0741673091505729,
+            "on_peg": false,
+            "peg_xy": 0.02351502094905536
+          },
+          "post_trigger_min_peg_xy_m": 0.023649342433472338,
+          "final": {
+            "grasp": true,
+            "height": 0.07552545008293687,
+            "on_peg": false,
+            "peg_xy": 0.023851879506537468
+          },
+          "snapshots_after_actions": {
+            "398": {
+              "grasp": true,
+              "height": 0.0741673091505729,
+              "on_peg": false,
+              "peg_xy": 0.02351502094905536
+            },
+            "400": {
+              "grasp": true,
+              "height": 0.07552545008293687,
+              "on_peg": false,
+              "peg_xy": 0.023851879506537468
+            }
+          },
+          "intervention_actions": 2
+        }
+      }
+    },
+    {
+      "case": "rich_030",
+      "role": "preservation",
+      "trigger": 210,
+      "remaining_action_slots": 190,
+      "arms": {
+        "baseline": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -27.48711964124717,
+            "peg_xy_net_mm": -3.546099494753657,
+            "peg_xy_range_mm": 9.949547895344663
+          },
+          "teacher_gripper_command_values": [],
+          "success": true,
+          "steps": 256,
+          "phases": {
+            "policy": 256
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": null,
+            "retreat": null,
+            "policy": 210
+          },
+          "first_post_trigger_grasp_false_after_actions": 251,
+          "first_post_trigger_on_peg_after_actions": 256,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06995506083994762,
+            "on_peg": false,
+            "peg_xy": 0.015236550586380111
+          },
+          "post_trigger_min_peg_xy_m": 0.0002699050962860153,
+          "final": {
+            "grasp": false,
+            "height": -0.028108797457040202,
+            "on_peg": true,
+            "peg_xy": 0.005644453690703464
+          },
+          "snapshots_after_actions": {
+            "210": {
+              "grasp": true,
+              "height": 0.06995506083994762,
+              "on_peg": false,
+              "peg_xy": 0.015236550586380111
+            },
+            "225": {
+              "grasp": true,
+              "height": 0.06901325589812324,
+              "on_peg": false,
+              "peg_xy": 0.009033199550326311
+            },
+            "240": {
+              "grasp": true,
+              "height": 0.02789051115932717,
+              "on_peg": false,
+              "peg_xy": 0.009702827962803112
+            },
+            "256": {
+              "grasp": false,
+              "height": -0.028108797457040202,
+              "on_peg": true,
+              "peg_xy": 0.005644453690703464
+            }
+          },
+          "intervention_actions": 0
+        },
+        "oracle": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -27.48711964124717,
+            "peg_xy_net_mm": -3.546099494753657,
+            "peg_xy_range_mm": 9.949547895344663
+          },
+          "teacher_gripper_command_values": [
+            -1.0,
+            1.0
+          ],
+          "success": true,
+          "steps": 228,
+          "phases": {
+            "policy": 210,
+            "align_lower": 11,
+            "release": 7
+          },
+          "phase_first_action_index": {
+            "align_lower": 210,
+            "release": 221,
+            "retreat": null,
+            "policy": null
+          },
+          "first_post_trigger_grasp_false_after_actions": 226,
+          "first_post_trigger_on_peg_after_actions": 228,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06995506083994762,
+            "on_peg": false,
+            "peg_xy": 0.015236550586380111
+          },
+          "post_trigger_min_peg_xy_m": 0.003692243459181447,
+          "final": {
+            "grasp": false,
+            "height": -0.0225799110890883,
+            "on_peg": true,
+            "peg_xy": 0.003692243459181447
+          },
+          "snapshots_after_actions": {
+            "210": {
+              "grasp": true,
+              "height": 0.06995506083994762,
+              "on_peg": false,
+              "peg_xy": 0.015236550586380111
+            },
+            "225": {
+              "grasp": true,
+              "height": 0.031977547434570375,
+              "on_peg": false,
+              "peg_xy": 0.007184561085902848
+            },
+            "228": {
+              "grasp": false,
+              "height": -0.0225799110890883,
+              "on_peg": true,
+              "peg_xy": 0.003692243459181447
+            }
+          },
+          "intervention_actions": 18
+        },
+        "release_only": {
+          "pre_trigger_20_samples": {
+            "height_net_mm": -27.48711964124717,
+            "peg_xy_net_mm": -3.546099494753657,
+            "peg_xy_range_mm": 9.949547895344663
+          },
+          "teacher_gripper_command_values": [
+            -1.0
+          ],
+          "success": false,
+          "steps": 400,
+          "phases": {
+            "policy": 340,
+            "release": 12,
+            "retreat": 48
+          },
+          "phase_first_action_index": {
+            "align_lower": null,
+            "release": 210,
+            "retreat": 222,
+            "policy": 270
+          },
+          "first_post_trigger_grasp_false_after_actions": 215,
+          "first_post_trigger_on_peg_after_actions": null,
+          "at_trigger": {
+            "grasp": true,
+            "height": 0.06995506083994762,
+            "on_peg": false,
+            "peg_xy": 0.015236550586380111
+          },
+          "post_trigger_min_peg_xy_m": 0.015267891455283681,
+          "final": {
+            "grasp": false,
+            "height": 0.04742379895570725,
+            "on_peg": false,
+            "peg_xy": 0.01924992890328526
+          },
+          "snapshots_after_actions": {
+            "210": {
+              "grasp": true,
+              "height": 0.06995506083994762,
+              "on_peg": false,
+              "peg_xy": 0.015236550586380111
+            },
+            "225": {
+              "grasp": false,
+              "height": 0.0645463584227568,
+              "on_peg": false,
+              "peg_xy": 0.018231063213619288
+            },
+            "240": {
+              "grasp": false,
+              "height": 0.060868053360654484,
+              "on_peg": false,
+              "peg_xy": 0.01825028535820366
+            },
+            "270": {
+              "grasp": false,
+              "height": 0.055601639376948175,
+              "on_peg": false,
+              "peg_xy": 0.017136101901075385
+            },
+            "400": {
+              "grasp": false,
+              "height": 0.04742379895570725,
+              "on_peg": false,
+              "peg_xy": 0.01924992890328526
+            }
+          },
+          "intervention_actions": 60
+        }
+      }
+    }
+  ],
+  "model_inference_calls": 0,
+  "simulator_actions": 0,
+  "api_calls": 0,
+  "paid_usd": 0,
+  "frames_directory": "/home/hero/lewam_richer/artifacts/research_v2/enriched_oracle_trace_audit_20261112",
+  "time_convention": "action index zero-based; stages[i] post action i; rgb[k] after k actions; phase starts are action indices"
+}
