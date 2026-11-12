@@ -1,3 +1,5 @@
+> Placement safeguards implemented/tested: [setup and saved-data results](placement_guards_20261112/README.md). New trigger reduces eligible successes but still reaches both old regressions; no native repair outcome measured. Separate trigger/teacher comparison adapter prepared, native qualification pending.0new inference/paid calls.
+
 > Saved-trace audit complete: [findings and proposed next design](enriched_oracle_20261112/trace_audit/REPORT.md). Original teacher never entered release; rescue followed policy resumption. Trigger can interrupt productive descent. Next proposed work: instrumentation and separate trigger/teacher hypotheses; no new run or fitting launched.0inference/0paid.
 
 > Terminal 2026-11-12: [failure-enriched screen report and figures](enriched_oracle_20261112/REPORT.md).127 scored baselines +1 unknown;145 completed episodes. Original selected1repair/2regressions; rich0repairs. Both progression rules fail; benefit probes unmeasured for insufficient coverage. No weight fitting/final evaluation. Scope closed;0paid/API/subscription. Next: saved-trace audit before revising trigger/teacher or collecting again.

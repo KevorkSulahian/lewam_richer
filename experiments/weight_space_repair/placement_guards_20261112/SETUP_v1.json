@@ -1,0 +1,29 @@
+{
+  "status": "defaults_frozen_before_saved_cohort_scan_not_native_qualified",
+  "execution_enabled": false,
+  "config": {
+    "window": 20,
+    "maximum_height_range_m": 0.005,
+    "maximum_xy_range_m": 0.005,
+    "minimum_remaining_actions": 60,
+    "maximum_alignment_actions": 28,
+    "maximum_teacher_actions": 60
+  },
+  "threshold_origin": "exploratory engineering defaults; no threshold sweep; not from paper",
+  "arms": [
+    "baseline",
+    "legacy",
+    "trigger_only",
+    "teacher_only",
+    "combined",
+    "release_only"
+  ],
+  "hashes": {
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/placement_oracle.py": "42fbeecc2dd732c1e30962cc2a555567ac1d13d6ed2d8d0a8e8346dfde2a32e6",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/oracle_screen.py": "7424cab697d9281c84b811521a15b09cd92aba032efaaedb32208f6817f21bfd",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/placement_safeguards.py": "03124751c817a48c4738ade338e33ab05d60337061ac3b0f35baf05a3bdb9bdc",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/placement_guard_screen.py": "3b4f9fc780a71c6dcc8ed7d2c09949500e9e8e0f0517e7bd0aa5055cd92b7cf4"
+  },
+  "paid_cap_usd": 0,
+  "api_calls": 0
+}

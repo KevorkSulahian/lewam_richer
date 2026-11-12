@@ -1,3 +1,7 @@
+# Placement safeguards PREPARED (2026-11-12)
+
+User requested trigger/teacher improvements. Separate placement_safeguards.py and placement_guard_screen.py added; historical modules hash-unchanged. See experiments/weight_space_repair/placement_guards_20261112/README.md.164scoped tests passed before input-hardening,6affected tests after. Saved127baseline scan reproduced all old trigger times: successful triggers original24→5,rich16→3; failures2→2,1→0. Both prior original regressions still trigger later. No repair/safety claim:0new inference/actions/API/subscription/$0paid. Native adapter unqualified; SETUP execution_disabled, no launcher/new run/fitting queued. A native comparison needs a new concrete frozen contract; old completed scopes stay closed.
+
 # Saved placement-trace audit COMPLETE (2026-11-12)
 
 Read experiments/weight_space_repair/enriched_oracle_20261112/trace_audit/REPORT.md. All6selected cases/18arms audited from saved data;90artifact hashes,phase/event arithmetic and6contact sheets checked. All4original oracle branches used60alignment actions without release;051success occurred67actions after policy resumed. Harmed055/063 baselines were descending and would finish within teacher window. Trigger ignores vertical progress; teacher lacks grasp-loss exit. Proposed progress-aware trigger/teacher safeguards are unvalidated, no thresholds fit or new runs.0inference/actions/API/subscription/$0paid. Existing scopes remain closed; no fitting/new collection scheduled.
