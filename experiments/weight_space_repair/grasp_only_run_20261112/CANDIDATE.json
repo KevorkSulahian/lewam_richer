@@ -1,0 +1,36 @@
+{
+  "status": "frozen_development_candidate_for_new_start_validation",
+  "execution_enabled": false,
+  "teacher": "GraspLossOnlyOracle",
+  "arm": "combined",
+  "trigger": {
+    "window": 20,
+    "maximum_height_range_m": 0.005,
+    "maximum_xy_range_m": 0.005,
+    "minimum_remaining_actions": 60
+  },
+  "teacher_limits": {
+    "alignment_actions": 60,
+    "total_actions": 60,
+    "grasp_loss_handback": true
+  },
+  "episode_horizon": 400,
+  "provenance": "Selected after exposed development comparisons; no independent validation yet",
+  "weight_edits": 0,
+  "source_hashes": {
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/placement_oracle.py": "42fbeecc2dd732c1e30962cc2a555567ac1d13d6ed2d8d0a8e8346dfde2a32e6",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/placement_safeguards.py": "9367a2e568c4b075916fcd14a897e23cbd30b65e126da3c3ec768345534df312",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/grasp_only_teacher.py": "5bb258a34691e092290429f31e15b5dee16b4450558f1330b0a259057987daa2",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/grasp_only_screen.py": "7bd348c7ad0f9c437492ad3837e31cb178981d313ed5488d9cf678cb0ce92138",
+    "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/weight_space_repair/native.py": "74249c311c187bbec0428c09fe2d8c7836b3692f4a7651200c92879573922719"
+  },
+  "checkpoints": {
+    "original": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+    "rich": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt"
+  },
+  "results_sha256": "d5cf300ce81895370cc897e7e1af1fad8ba686f799bc4d7ddcde07698949bffa",
+  "checkpoint_sha256": {
+    "original": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+    "rich": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad"
+  }
+}

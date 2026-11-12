@@ -1,4 +1,8 @@
-# Grasp-loss-only comparison AUTHORIZED (2026-11-12)
+# Grasp-loss-only comparison TERMINAL (2026-11-12)
+
+Read experiments/weight_space_repair/grasp_only_run_20261112/REPORT.md.6episodes/1614actions/192.45s;original4/4 vs baseline2/4 and priorcombined3/4:2repairs(051,059),0regressions. Rich1/2,no intervention/no repairs. Five full traces exact to priorcombined;059exact through oldabort193,then exact to priortrigger-only rescue.30new artifact+247input/source hashes verified;166tests pass.0paid/API/subscription/weight edits. Candidate frozen in CANDIDATE.json;exposed development result only,not independent validation or qualified fitting bank. New-start comparison is next,not launched. Scope CLOSED;worker exited0;no retries/automatic collection/fitting.
+
+# Grasp-loss-only comparison launch history (2026-11-12)
 
 User ok authorizes six exposed development cases with only28-action alignment abort removed (set60,total cap60unchanged). See experiments/weight_space_repair/grasp_only_run_20261112/PLAN.md and LOCAL_CONTRACT.json.6episodes/2400actions/30min/180s each,0paid/API/subscription/no retries;unchanged trigger/grasp-loss fallback/horizon. Prior results reused,no control relaunch. Output artifacts/research_v2/grasp_only_comparison_20261112_v1;exactPID/launch/terminal receipts sibling _preparation. Check before action;single-use.166scoped tests pass;no independent validation/fitting in this scope.
 

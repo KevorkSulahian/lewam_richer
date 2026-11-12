@@ -1,3 +1,5 @@
+> Grasp-loss-only native comparison complete: [results and frozen candidate](grasp_only_run_20261112/REPORT.md). Original4/4 versus baseline2/4,two repairs/no regressions on exposed cases. Rich1/2,no intervention. Next: independently freeze new-start validation of this exact candidate;no weight fitting or new run queued.6episodes,0paid/API.
+
 > Native guard comparison complete: [results and figure](placement_guard_run_20261112/REPORT.md). Combined original3/4 vs baseline2/4,one repair/no regressions on exposed cases;rich no repairs. Grasp-loss stopping helps051;28-action timeout removes059 rescue. Next proposed isolated grasp-loss guard remains untested;no fitting or new run queued.28episodes,0paid/API.
 
 > Placement safeguards implemented/tested: [setup and saved-data results](placement_guards_20261112/README.md). New trigger reduces eligible successes but still reaches both old regressions; no native repair outcome measured. Separate trigger/teacher comparison adapter prepared, native qualification pending.0new inference/paid calls.
