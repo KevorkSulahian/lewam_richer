@@ -37,7 +37,9 @@ Manifest sha256: original_E `edc51d32…`, rich_E `16187b7f…`, rich_F `a734a08
 4. All editors produced mechanistic narratives (single neurons / one attention direction in block 3). Whether
    those correspond to task-level improvement is exactly what the panel tests.
 
-## Next
+## Next (updated 2026-11-14)
 
-Arms C/D (local), arm B random controls (3 per edited endpoint), freeze the panel contract with all endpoints,
-then run the panel. See `PAPER2_STAGE1_SKELETON.md`.
+- Arms B, C and D are done.
+- The panel evaluation started and was paused by the user after 163 A_original episodes. No edit endpoint has
+  been evaluated yet.
+- Resume on a smaller staged set: see `STAGED_EVAL_PLAN.md`.

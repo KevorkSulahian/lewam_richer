@@ -7,8 +7,9 @@ be developed. Before any submission: anonymize (no repository links, names or
 logs with identifying metadata), re-check the CFP and dual-submission policy,
 verify every citation, and check overlap with Paper 1.
 
-Bracketed **[PENDING]** items depend on the P2 pilot, which is not authorized.
-No sentence may be upgraded from pending to measured without a receipt.
+Updated 2026-11-14: the P2 pilot is measured (`PILOT_RESULTS.md`). Bracketed **[PENDING]** items now depend
+on the panel-K evaluation, which is paused (`STAGED_EVAL_PLAN.md`). No sentence may be upgraded from pending
+to measured without a receipt.
 
 ---
 
@@ -31,7 +32,8 @@ norm-matched random edits, bias calibration, gradient adaptation, and LLM edits
 with and without causal diagnostics. They run on two related checkpoints with
 paired starts and flow noise. Preliminary evidence: earlier sessions localized
 an injected fault but produced no retained natural repair. Causal screens of
-candidate mechanisms were null or mixed. [PENDING: E/F pilot endpoints.]
+candidate mechanisms were null or mixed. In a four-session pilot, the editor submitted three edits and one
+self-reverted endpoint. [PENDING: independent panel outcomes vs controls.]
 
 ## 1. Introduction (≈0.75 page)
 
@@ -81,7 +83,8 @@ partitions H/C/D/V/T shown as disjoint seed ranges.
 | Injected-fault localization works in the easy case | 1 of 1 valid injected audit localized top-1; 2 unchanged audits reported no anomaly; 1 audit incomplete (forbidden `__doc__`); 27 API calls, $22.31 conservative | `three_stage_20261110/DIAGNOSIS_RESULTS.md` |
 | A practice improvement did not replicate | calibration audit (injected-bias rich copy): fixed LLM edit vs injected copy on 8 fresh starts −12.5 pp, paired bootstrap 95% CI [−50, +25] pp; 1 repair, 2 regressions | `trajectory_audit_20261110/REPORT.md` |
 | Candidate mechanisms: causal screens | event-local gripper offsets 0 repairs/0 regressions; XY attenuation original 10/15→9/15, rich 11/15→11/15, repairs also under Z control; placement oracle one original repair, rich regression | `three_stage_20261110/RESULTS.md`, `transport_causal_20261111/RESULTS.md`, `oracle_bottleneck_20261112/REPORT.md` |
-| E/F pilot endpoints | **[PENDING P2]** four sessions, endpoint classes reported separately | — |
+| E/F pilot endpoints (practice states, editor-chosen, n=6–7) | original_E edited (1/7→1/7); original_F self-reverted after 2/7→0/7; rich_E edited (1/6→3/6, 2 repairs, 0 regressions); rich_F edited (2/6→3/6, 1 repair). 48 API calls, $19.51 (+$1.03 for the aborted v1). Two editors said they wanted to revert but the final turn cannot execute | `PILOT_RESULTS.md` |
+| Independent panel (300 starts, 26 endpoints) | **[PENDING]** paused; staged smaller set planned | `STAGED_EVAL_PLAN.md` |
 
 Figure 2: paired outcome grid for discovery starts (existing plots). Figure 3:
 causal-screen outcomes with controls. Do not present a favorable seed or case.
@@ -95,9 +98,11 @@ replaces actions at runtime and does not edit weights.
 - P3: E/F × 2 sources × 3 fresh sessions; C and D with 3 runs each; B with 3
   matched draws per endpoint. Abstentions stay unchanged and receive no random
   match.
-- P4: independent confirmation registry, with n frozen by power analysis
-  before opening (planning target 300 starts/source; ≈5 pp half-width at
-  discordance 0.20). Paired exact tests, contrasts F−A, F−D, F−E per source,
+- P4: independent panel K (300 shared starts, frozen in `PANEL_K.json`; ≈5 pp
+  half-width at discordance 0.20). The evaluation contract is frozen with 26
+  endpoints. Evaluation is paused and will resume as nested stages (100 starts ×
+  11 endpoints first; extension decided by time, not by outcome; see
+  `STAGED_EVAL_PLAN.md`). Paired exact tests, contrasts F−A, F−D, F−E per source,
   multiplicity correction and margins frozen before test.
 - P5: necessity/sufficiency interventions (full vs reverted, component-only,
   norm-matched random) for any promising edit.
@@ -116,7 +121,8 @@ and an exposed practice pool. Accounting is a conservative bound, not an invoice
 |---|---|---|---|
 | Harness gives full tensor access, bounded spend, complete feedback | Built; unit/mock/replay verified | `HARNESS_ACCEPTANCE.md` | "we implement and test" |
 | Astra repairs natural failures | **Not supported** | none yet | must not appear |
-| Causal diagnostics help (F > E) | **Untested** | P2/P3 pending | "we test whether" |
+| Causal diagnostics help (F > E) | **Untested** | pilot n=1 per cell; panel pending | "we test whether" |
+| Editor's practice gains predict independent gains | **Untested** | pilot practice checks only; panel pending | must not be implied |
 | Injected faults can be localized | 1/1 valid injected audit (n=1) | diagnosis results | "in one audit" |
 | Prior candidate mechanisms do not repair | screens null/mixed on exposed data | causal reports | "in bounded screens" |
 | Generality beyond Square/LeWAM | **Not supported** | — | must not appear |

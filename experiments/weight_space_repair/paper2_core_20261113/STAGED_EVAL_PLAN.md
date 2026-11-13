@@ -1,0 +1,52 @@
+# Panel-K staged evaluation plan (proposed 2026-11-14; NOT yet frozen)
+
+Status: **draft for the next session.** The user paused the full 26-endpoint evaluation and asked to
+"continue later on a smaller set with the option of going larger". This plan must be turned into a frozen,
+committed amendment to `PANEL_K_EVAL_CONTRACT.json` **before** the evaluator is resumed. $0 (local GPU only).
+
+## Where things stand
+
+- Full contract `PANEL_K_EVAL_CONTRACT.json`: 26 endpoints × 300 starts (commit 7da2d8c; its message says 24 in error).
+- Run `artifacts/research_v2/paper2_panel_K_eval_20261114_v1`, paused 2026-11-14 02:25 (+04):
+  - 163 rows, all `A_original`, indices 0–162. These rows are reused.
+  - Index 163 was in flight when the run was stopped. It is counted as missing and never rerun
+    (`_operator/stop_receipt.json`).
+  - **No edited, random, calibration or fine-tune endpoint has any panel outcome.**
+- Measured pace: about 25 s per episode.
+
+## Stages (nested; each stage extends the previous one, never replaces it)
+
+| Stage | Endpoints | Starts | New episodes | Time | Paired 95% half-width* |
+|---|---|---|---|---|---|
+| 1 (minimum) | 11: A_original, A_rich, original_E, rich_E, rich_F, `<edit>_B0` ×3, C_original_r0, C_rich_r0, D_original_s0, D_rich_s0 | indices 0–99 | ≈1,000 | ≈7 h | ≈9 pp |
+| 2 (optional) | the same 11 | indices 100–299 | ≈2,050 | ≈14 h | ≈5 pp |
+| 3 (optional) | remaining B1–B2, C r1–r2, D s1–s2 (15 endpoints) | 0–299 | 4,500 | ≈31 h | replicate spread |
+
+*Planning approximation at discordance q = 0.2, as in `PANEL_K.json`. This is not a power analysis.
+
+Stage 1 needs no new A_original episodes, because indices 0–99 already exist. Index 163 is missing only for
+stage 2 and later.
+
+## Rules to freeze with the amendment
+
+1. **Order.** Within a stage, endpoints run in the listed order. Each episode runs once, and the restart
+   behaviour stays the same.
+2. **When to extend.** The decision to run stage 2 or 3 is based on time and the deadline (RSS Stage 1 is due
+   4 Dec 2026). It is not based on the results. The note recording the decision is committed before the stage
+   starts, and the paper discloses which stages ran and why.
+3. **Primary analysis.** The primary analysis is the largest completed stage, using the pre-fixed
+   `analyze_panel.py`: Wilson intervals, paired repairs and regressions vs A, and the exact McNemar test.
+   Stage-1 numbers are also reported if stage 2 runs. Stages are never pooled selectively.
+4. **Which replica is evaluated first.** B0, C r0 and D s0 are the replicas chosen for stage 1. They were
+   picked by index, not by outcome.
+5. **Disclose the original plan.** Report the 26-endpoint plan, the pause and the reduction.
+
+## Resume procedure (next session)
+
+1. Write the stage-1 contract (`PANEL_K_EVAL_CONTRACT_stage1.json`): the same hashes, with an endpoint subset
+   and an `indices` field. Add index filtering to `eval_panel.py`, with a test.
+2. Commit and push the contract before running it.
+3. Resume into the **same** output directory, so the existing A_original rows are reused:
+   `eval_panel.py run PANEL_K_EVAL_CONTRACT_stage1.json artifacts/research_v2/paper2_panel_K_eval_20261114_v1`
+4. When the stage finishes, run `analyze_panel.py`, write `PANEL_RESULTS.md`, and update the skeleton's
+   claim table.

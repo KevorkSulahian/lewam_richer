@@ -1,8 +1,35 @@
-# Paper 2 core protocol — P0/P1 workspace (2026-11-13)
+# Paper 2 core protocol — workspace (P0/P1 2026-11-13; P2 pilot + panel 2026-11-14)
 
-Implements the immediate milestone of
-[`PAPER2_COMPLETION_PLAN_20261113.md`](../PAPER2_COMPLETION_PLAN_20261113.md) §8.
-**Review drafts only: no API call, native rollout, training or submission has been made or is authorized here.**
+Implements [`PAPER2_COMPLETION_PLAN_20261113.md`](../PAPER2_COMPLETION_PLAN_20261113.md).
+
+## Current status (2026-11-14) — resume here
+
+1. **P2 pilot complete** ([`PILOT_RESULTS.md`](PILOT_RESULTS.md)). original_E, rich_E and rich_F submitted
+   edits. original_F reverted to unchanged weights. Spend $20.54 of the $50 hard cap. Practice outcomes only.
+2. **Comparison arms built (local, $0).**
+   - D baselines: [`D_BASELINES.md`](D_BASELINES.md).
+   - Arm B: 9 norm-matched random controls in `artifacts/research_v2/paper2_arm_b_20261114_v1`.
+   - Arms C/D: `arms_cd.py`, results in [`arms_cd_results.json`](arms_cd_results.json). All D seeds selected
+     LR 1e-5.
+3. **Panel-K evaluation paused by the user.**
+   - The full contract [`PANEL_K_EVAL_CONTRACT.json`](PANEL_K_EVAL_CONTRACT.json) has 26 endpoints × 300
+     starts.
+   - 163 A_original rows exist. No edit or control endpoint has outcomes yet.
+4. **Next:** freeze the staged smaller set from [`STAGED_EVAL_PLAN.md`](STAGED_EVAL_PLAN.md) (draft), then
+   resume. After that, run [`analyze_panel.py`](analyze_panel.py) and update the
+   [`PAPER2_STAGE1_SKELETON.md`](PAPER2_STAGE1_SKELETON.md) claim table.
+
+| File | Purpose |
+|---|---|
+| `prepare_pilot.py`, `run_pilot.py`, `PILOT_AUTHORIZATION.json`, [`PROMPT_ALIGNMENT.md`](PROMPT_ALIGNMENT.md) | P2 prompts, launcher, authorization, prompt deviations from Exp. 8 |
+| `report_pilot.py` → `pilot_results.json` | Pilot readback |
+| `run_d_baselines.py` | 64 local D-partition baseline rollouts |
+| `arms_cd.py` | Arms C (bias calibration) and D (gradient adaptation on demonstrations) |
+| `eval_panel.py` | Panel freeze, arm-B controls, panel evaluator (run-once, resumable) |
+| `PANEL_K.json`, `build_contract.py`, `PANEL_K_EVAL_CONTRACT.json` | 300-start panel and frozen endpoint contract |
+| `analyze_panel.py` | Pre-fixed analysis (Wilson CI, paired repairs/regressions, exact McNemar) |
+
+## P0/P1 files (2026-11-13)
 
 | File | Plan step | Status |
 |---|---|---|
