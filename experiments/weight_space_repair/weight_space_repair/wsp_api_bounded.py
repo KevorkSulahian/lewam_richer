@@ -131,6 +131,16 @@ class SharedLedger:
     def state(self):
         return json.loads(self.path.read_text())
 
+    def would_admit(self, session, *, reservation_usd, final_reserve_usd, final_only):
+        """Read-only admission check used by drivers to decide on a final-only turn."""
+        state = self.state()
+        spec = state['declared']['sessions'][session]
+        own = state['session_state'][session]
+        headroom = 0.0 if final_only else final_reserve_usd
+        return (not own['locked'] and own['calls'] < spec['max_calls']
+                and own['charged_usd'] + reservation_usd + headroom <= spec['cap_usd'] + 1e-12
+                and state['charged_usd'] + reservation_usd <= state['declared']['aggregate_cap_usd'] + 1e-12)
+
     def admit(self, session, *, reservation_usd, final_reserve_usd, final_only, request):
         """Debit a reservation before dispatch, or raise without dispatching."""
         if not _finite_positive(reservation_usd) or not (final_reserve_usd >= 0 and math.isfinite(final_reserve_usd)):
