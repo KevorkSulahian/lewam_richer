@@ -1,3 +1,7 @@
+# Unified research execution: Stage H AUTHORIZED (2026-11-13)
+
+User run it all authorizes local gated plan execution. Frozen first-stage contract in experiments/weight_space_repair/three_stage_execution_20261113/H_CONTRACT.json and STAGE_H_PLAN.md:64fresh sharedHstarts,2sources×3arms,384episodes/153600actions/8h/180s each,0paid/API/retries.304seed registryH/C/D/V/T frozen;122oldcasefiles excluded. Full source-specific results;engineering collection gate2repairs,0regressions,1specificrepair,2triggeredpreservationcases. Gate is not statistical confirmation. H cannot train;later scopes depend on gates. Output artifacts/research_v2/helper_assessment_20261113_v1;exact launch/terminal receipt sibling _preparation;check before action,no duplicate. Astra direct-API dollarcap asked asynchronously,pending;no paid calls or Modal authorization.169scoped tests pass.
+
 # Unified three-stage + Astra WSP plan ADDED (2026-11-13)
 
 Read experiments/weight_space_repair/THREE_STAGE_WSP_PLAN_20261113.md and companion planning JSON. User requested plan for helper validation,recovery collection/repair,independent evaluation with WSP. W0failure-only and W1recovery-informed Astra direct-API arms are core alongside G0ordinary/G1self-rollout/G2recovery training;LP/ridge/bias conditional. H/C/D/V/T disjoint;helper off for student evaluation. Proposed sample/replica/budget numbers are not frozen authorization;API model/cap unresolved,execution disabled.0new inference/actions/API/paid. No collection/training/editor launch;prior scopes stay closed.
