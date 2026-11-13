@@ -1,3 +1,7 @@
+# Direct-API budget update (2026-11-13)
+
+User authorized **$50 total for direct-API Astra** in the current three-stage study. See experiments/weight_space_repair/three_stage_execution_20261113/API_AUTHORIZATION.json. No paid calls yet; no subscription or paid Modal. Source/data gates, an affordable matched W0/W1 scope and validated aggregate budget enforcement remain prerequisites. The full proposed 12-session maximum could cost $115.20 in standard output alone, before inputs; completion within $50 is not promised. Existing transport conservatively reserves full context per request, so admission must be checked before launch. Older scopes remain closed. This supersedes pending-cap notes below.
+
 # Stage H LIVE; durable readback prepared (2026-11-13)
 
 See experiments/weight_space_repair/three_stage_execution_20261113/STATUS.md. Native initialPID11015 with exact receipts in artifacts/research_v2/helper_assessment_20261113_v1_preparation;no duplicate. Readback-only finisher verifies/reports and commits only H_results.json/H_REPORT.md after native completion,never submits dependent compute. Check readback_launch/terminal receipts. Partition/helpergate3tests and execution-manifest2tests passed;target quality not yet approved. Direct-API cap requested asynchronously,pending. No collection/training/WSP/final evaluation launched;runall proceeds only through dependency gates.

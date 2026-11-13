@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-13",
+  "user_authorization": "if you think 50 is enough then 50",
+  "scope": "Three-stage study direct-API Astra W0/W1",
+  "aggregate_cap_usd": 50,
+  "subscription_allowed": false,
+  "paid_modal_allowed": false,
+  "launch_ready": false,
+  "spent_usd_at_record": 0,
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+  "standard_input_usd_per_million": 10,
+  "standard_output_usd_per_million": 50,
+  "full_proposed_output_only_cost_usd": 115.2,
+  "full_proposed_output_formula": "12 sessions * 12 calls * 16000 output tokens * $50 / 1000000",
+  "prerequisites": [
+    "source/data qualification",
+    "freeze affordable matched W0/W1 scope",
+    "validate aggregate pre-dispatch reservations and final-validation allowance"
+  ],
+  "budget_policy": "Hard aggregate ceiling; no automatic expansion, retries, subscription or Modal fallback. Preserve matched budgets, report incomplete sessions; older scopes remain closed."
+}

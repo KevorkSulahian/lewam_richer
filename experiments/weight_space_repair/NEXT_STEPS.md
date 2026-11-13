@@ -1,3 +1,7 @@
+# Direct-API budget update (2026-11-13)
+
+User authorized **$50 total for direct-API Astra** in the current three-stage study. See experiments/weight_space_repair/three_stage_execution_20261113/API_AUTHORIZATION.json. No paid calls yet; no subscription or paid Modal. Source/data gates, an affordable matched W0/W1 scope and validated aggregate budget enforcement remain prerequisites. The full proposed 12-session maximum could cost $115.20 in standard output alone, before inputs; completion within $50 is not promised. Existing transport conservatively reserves full context per request, so admission must be checked before launch. Older scopes remain closed. This supersedes pending-cap notes below.
+
 > Three-stage execution started: [current status](three_stage_execution_20261113/STATUS.md). Independent H assessment is live;384episodes maximum,0paid/API. Durable readback will preserve source-specific gates. Collection/repair depend on H and qualified data;direct-API cap remains pending.
 
 > **Unified three-stage plan:** [THREE_STAGE_WSP_PLAN_20261113.md](THREE_STAGE_WSP_PLAN_20261113.md) makes Astra WSP a core repair comparison (failure-only W0 vs recovery-informed W1), alongside matched fine-tuning and compatible deterministic compilers. Independent helper validation → disjoint recovery bank/repair → helper-free evaluation. Planning only; all execution disabled and API spend unauthorized. This supersedes the earlier optional-only framing of weight-space repair.

@@ -1,3 +1,7 @@
+# Direct-API budget update (2026-11-13)
+
+User authorized **$50 total for direct-API Astra** in the current three-stage study. See experiments/weight_space_repair/three_stage_execution_20261113/API_AUTHORIZATION.json. No paid calls yet; no subscription or paid Modal. Source/data gates, an affordable matched W0/W1 scope and validated aggregate budget enforcement remain prerequisites. The full proposed 12-session maximum could cost $115.20 in standard output alone, before inputs; completion within $50 is not promised. Existing transport conservatively reserves full context per request, so admission must be checked before launch. Older scopes remain closed. This supersedes pending-cap notes below.
+
 # Three-stage execution status
 
 Stage H has been launched once under H_CONTRACT.json:64fresh shared starts,2sources,3arms,384episodes maximum. It prepares and locks all64physical starts before policy inference. Do not duplicate the job. Exact native PID/command/launch/terminal receipts: `artifacts/research_v2/helper_assessment_20261113_v1_preparation/`; initial PID11015. Use receipts and process ownership, not a stale terminal session, to resolve status.
