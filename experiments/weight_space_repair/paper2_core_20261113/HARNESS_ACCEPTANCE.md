@@ -1,6 +1,6 @@
 # Harness acceptance for the E/F pilot (P1)
 
-Status, 2026-11-13: **local acceptance partly complete; pilot not launchable.**
+Status, 2026-11-13: **local acceptance complete; pilot authorized (see below).**
 No API call, native rollout or training was made for this report. "Verified"
 means checked by a test or a saved-receipt replay that is named below. Mock
 tests check plumbing, not live model behavior.
@@ -24,23 +24,16 @@ tests check plumbing, not live model behavior.
 | Endpoint classes recorded on every exit | Verified (mock) | `endpoint.json` with valid_edited / valid_unchanged / rejected / infrastructure_stopped / budget_stopped |
 | Exact access difference E vs F | Verified (manifest) | `EVIDENCE_MANIFEST.json` access audit: E ⊂ F, F-only = 4 causal tables (2 null/negative) |
 
-## Still pending before P2 can launch
+## P2 prerequisites (updated 2026-11-13, after user authorization)
 
-1. **Rendered E/F prompts** for both sources, built from `EVIDENCE_MANIFEST.json`.
-   Each needs a byte count under the 80 KB initial cap, a SHA-256 and a
-   per-session `access_audit.json`.
-2. **D practice subset:** 64 frozen-source baseline rollouts (D32 × 2 sources),
-   then the frozen index rule. These are local native runs, not paid, but they
-   are new inference, so they need explicit authorization.
-3. **Native end-to-end smoke of v3** with a stubbed (non-API) transport on one
-   exposed case: one rollout through the real `FeedbackBackend`, then a
-   submission. Local native work; needs the same authorization as item 2.
-4. **Execution contract and authorization file** binding prompt hashes, the
-   ledger declaration (4 × $10, $10 unallocated) and the $50 ceiling. This
-   needs fresh explicit user approval of the pilot scope.
-5. A launcher that runs all four declared sessions regardless of earlier
-   outcomes, plus a readback report listing all endpoint classes. Its tests
-   must show that a failed session never triggers a retry or reallocation.
+1. **Rendered E/F prompts:** done. `rendered_prompts/` holds four prompts (E 16 KB, F 32 KB), SHA-256 values,
+   access audits and `SETUP.json`. Wording follows the reference Exp. 8 prompt; see `PROMPT_ALIGNMENT.md`.
+2. **D practice subset:** done; see `D_BASELINES.md`.
+3. **Native end-to-end smoke of v3:** done with a stub transport; see `D_BASELINES.md`.
+4. **Authorization:** `PILOT_AUTHORIZATION.json` sets a $50 hard aggregate, a $10 per-session warning
+   (not a stop) and keeps $10 for each unstarted session.
+5. **Launcher:** `run_pilot.py` runs all four sessions once in fixed order. `tests/test_paper2_pilot_launcher.py`
+   shows that failures neither retry nor reallocate, and that a first-call transport failure stops the rest.
 
 Historical injected-fault artifacts are offline acceptance material only; they
 are not new evidence of Astra's ability.

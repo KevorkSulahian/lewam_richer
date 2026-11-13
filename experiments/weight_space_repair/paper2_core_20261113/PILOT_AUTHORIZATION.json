@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-13",
+  "user_authorization": "yes run both local robot runs at no cost and the pilot itself, but the 10$ cap should be a warning not a stop",
+  "scope": "Paper 2 P2 E/F pilot: four sessions original_E, original_F, rich_E, rich_F, one run each, fixed order; plus the 64 local D baseline rollouts and one stub-transport native smoke (zero paid)",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "transport": "direct OpenAI Responses API via wsp_api_bounded.BoundedResponsesTransport; no subscription, no paid Modal",
+  "aggregate_hard_cap_usd": 50.0,
+  "aggregate_cap_source": "three_stage_execution_20261113/API_AUTHORIZATION.json ($50 direct-API ceiling, $0 spent)",
+  "per_session_warning_usd": 10.0,
+  "per_session_rule": "$10 per session is recorded as a warning in the ledger and printed; it never stops a session",
+  "unstarted_session_floor_usd": 10.0,
+  "unstarted_floor_rule": "Admission always keeps $10 of the $50 available for each declared session that has not made a call, so one session cannot starve the others. Chosen by the agent, not the user; disclosed in the report.",
+  "max_api_calls_per_session": 12,
+  "max_output_tokens": 16000,
+  "initial_prompt_byte_cap": 80000,
+  "feedback_byte_cap": 12000,
+  "api_timeout_seconds": 900,
+  "accounting": "conservative upper bound at published 2026-11-13 rates; not an invoice",
+  "retries": 0,
+  "reallocation": "none; unused budget is not given to another session",
+  "setup_sha256": "a3e04a681d94b52f2c758d1fd8478a7ab1b6ebb08c20df9b4819f562e68c2ca1"
+}

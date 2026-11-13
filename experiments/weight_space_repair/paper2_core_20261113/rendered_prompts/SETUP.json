@@ -1,0 +1,134 @@
+{
+ "budgets": {
+  "cell_seconds": 300,
+  "episode_seconds": 180,
+  "episode_units": 16,
+  "kernel_cells": 10,
+  "kernel_memory_gib": 8,
+  "max_api_calls": 12,
+  "min_validation_cases": 4,
+  "reserved_units": 8,
+  "snapshot_units": 16
+ },
+ "config": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json",
+ "config_sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+ "d_baselines": "../artifacts/research_v2/paper2_d_baselines_20261113_v1",
+ "d_completion_sha256": "69de369019e87a1e1f197a2fd091325a458f72a9e17dcb6940993aa6bc5b3da9",
+ "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+ "dataset_sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596",
+ "limits": {
+  "max_abs_delta": 5.0,
+  "max_changed_parameters": 65536,
+  "max_fraction": 0.01,
+  "max_l2_delta": 53.0
+ },
+ "practice_subset": {
+  "original": {
+   "complete": true,
+   "failures": [
+    8,
+    9
+   ],
+   "successes": [
+    0,
+    1
+   ]
+  },
+  "rich": {
+   "complete": true,
+   "failures": [
+    1,
+    5
+   ],
+   "successes": [
+    0,
+    2
+   ]
+  }
+ },
+ "sessions": {
+  "original_E": {
+   "arm": "E",
+   "catalog": "../artifacts/research_v2/paper2_pilot_20261113_setup/original_catalog_private.json",
+   "catalog_sha256": "5d1202360d9a627df12f58d536b75e471f45e138a174b3d77a2dac04ee44ee1c",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "prompt": "../artifacts/research_v2/paper2_pilot_20261113_setup/original_E_prompt.txt",
+   "prompt_bytes": 16089,
+   "prompt_sha256": "4d7f1f8fb5f6b2fc13192ecc04e81be0545826ebc5647baa01fb45afa9755298",
+   "source": "original"
+  },
+  "original_F": {
+   "arm": "F",
+   "catalog": "../artifacts/research_v2/paper2_pilot_20261113_setup/original_catalog_private.json",
+   "catalog_sha256": "5d1202360d9a627df12f58d536b75e471f45e138a174b3d77a2dac04ee44ee1c",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "prompt": "../artifacts/research_v2/paper2_pilot_20261113_setup/original_F_prompt.txt",
+   "prompt_bytes": 32008,
+   "prompt_sha256": "a4d883a7a8ae2c7bc1249ae76acdb309e5a688c2a91fc63e2a94c39adc896d80",
+   "source": "original"
+  },
+  "rich_E": {
+   "arm": "E",
+   "catalog": "../artifacts/research_v2/paper2_pilot_20261113_setup/rich_catalog_private.json",
+   "catalog_sha256": "39857868c72c7a31866c5e3f92a149fad2fb6c2bf81191631d77a0eb641086fe",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "prompt": "../artifacts/research_v2/paper2_pilot_20261113_setup/rich_E_prompt.txt",
+   "prompt_bytes": 16081,
+   "prompt_sha256": "61554f310481e1e9bebf85624d1f3731d549da6a3116c402105cb15d5f4bc7f8",
+   "source": "rich"
+  },
+  "rich_F": {
+   "arm": "F",
+   "catalog": "../artifacts/research_v2/paper2_pilot_20261113_setup/rich_catalog_private.json",
+   "catalog_sha256": "39857868c72c7a31866c5e3f92a149fad2fb6c2bf81191631d77a0eb641086fe",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "prompt": "../artifacts/research_v2/paper2_pilot_20261113_setup/rich_F_prompt.txt",
+   "prompt_bytes": 32000,
+   "prompt_sha256": "203e1924dc812e28bbbd87aa1d9e0cc4a8ea7f3ff285d04b119673cdb6ba54af",
+   "source": "rich"
+  }
+ },
+ "status": "prepared",
+ "support": [
+  "blocks.0.qkv_action.weight",
+  "blocks.0.qkv_action.bias",
+  "blocks.0.out_action.weight",
+  "blocks.0.out_action.bias",
+  "blocks.0.mlp_action.0.weight",
+  "blocks.0.mlp_action.0.bias",
+  "blocks.0.mlp_action.3.weight",
+  "blocks.0.mlp_action.3.bias",
+  "blocks.1.qkv_action.weight",
+  "blocks.1.qkv_action.bias",
+  "blocks.1.out_action.weight",
+  "blocks.1.out_action.bias",
+  "blocks.1.mlp_action.0.weight",
+  "blocks.1.mlp_action.0.bias",
+  "blocks.1.mlp_action.3.weight",
+  "blocks.1.mlp_action.3.bias",
+  "blocks.2.qkv_action.weight",
+  "blocks.2.qkv_action.bias",
+  "blocks.2.out_action.weight",
+  "blocks.2.out_action.bias",
+  "blocks.2.mlp_action.0.weight",
+  "blocks.2.mlp_action.0.bias",
+  "blocks.2.mlp_action.3.weight",
+  "blocks.2.mlp_action.3.bias",
+  "blocks.3.qkv_action.weight",
+  "blocks.3.qkv_action.bias",
+  "blocks.3.out_action.weight",
+  "blocks.3.out_action.bias",
+  "blocks.3.mlp_action.0.weight",
+  "blocks.3.mlp_action.0.bias",
+  "blocks.3.mlp_action.3.weight",
+  "blocks.3.mlp_action.3.bias",
+  "action_out.0.weight",
+  "action_out.0.bias",
+  "action_out.1.weight",
+  "action_out.1.bias"
+ ]
+}

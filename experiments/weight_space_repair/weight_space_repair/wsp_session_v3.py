@@ -63,8 +63,12 @@ def _admit_forward(body, service, reserved):
 
 
 def _submit(output, *, index, thread, kernel, service, minimum):
-    if kernel.submission is None:
-        return _endpoint(output, 'rejected', turns=index, reason='final reply without a saved candidate')
+    if kernel.submission is None or not json.loads((Path(kernel.submission) / 'manifest.json').read_text())[
+            'stats']['changed_parameters']:
+        # Keeping the source unchanged is an allowed answer and needs no candidate validation.
+        atomic_json(Path(output) / 'completion.json', dict(status='submitted_unchanged', turns=index, thread_id=thread,
+            changed_parameters=0, interpretation='editor kept the source weights unchanged'))
+        return _endpoint(output, 'valid_unchanged', turns=index, changed_parameters=0)
     current = patch_identity(kernel.submission)
     episodes = _validated_episodes(service, current)
     if episodes < minimum:
@@ -76,7 +80,7 @@ def _submit(output, *, index, thread, kernel, service, minimum):
         patch=str(kernel.submission), patch_manifest_sha256=sha256_file(Path(kernel.submission) / 'manifest.json'),
         candidate_sha256=current, changed_parameters=changed, edited_policy_validation_episodes=episodes,
         interpretation='submission recorded; independent task-success evaluation still required'))
-    return _endpoint(output, 'valid_edited' if changed else 'valid_unchanged', turns=index,
+    return _endpoint(output, 'valid_edited', turns=index,
                      candidate_sha256=current, changed_parameters=changed)
 
 

@@ -87,7 +87,10 @@ def cost_usd(input_tokens, output_tokens, rates):
 class SharedLedger:
     """Aggregate and per-session accounting in one locked JSON file."""
 
-    def __init__(self, directory, *, aggregate_cap_usd, rates, sessions, create=False):
+    def __init__(self, directory, *, aggregate_cap_usd, rates, sessions, create=False, unstarted_floor_usd=0.0):
+        """``sessions[name]`` has ``cap_usd`` (hard stop), ``max_calls`` and optional ``warn_usd`` (recorded
+        warning only, never a stop). ``unstarted_floor_usd`` keeps that much of the aggregate available for
+        every other declared session that has not yet made a call, so one session cannot starve the rest."""
         if not _finite_positive(aggregate_cap_usd):
             raise ValueError('finite positive aggregate cap required')
         if set(rates) != RATE_KEYS or not all(_finite_positive(v) for v in rates.values()):
@@ -95,16 +98,23 @@ class SharedLedger:
         if not isinstance(sessions, dict) or not sessions:
             raise ValueError('declare every session and its cap up front')
         for name, spec in sessions.items():
-            if (not isinstance(name, str) or not name or set(spec) != {'cap_usd', 'max_calls'}
+            if (not isinstance(name, str) or not name or not {'cap_usd', 'max_calls'} <= set(spec)
+                    or set(spec) - {'cap_usd', 'max_calls', 'warn_usd'}
                     or not _finite_positive(spec['cap_usd']) or type(spec['max_calls']) is not int
-                    or not 1 <= spec['max_calls'] <= 48):
+                    or not 1 <= spec['max_calls'] <= 48 or spec['cap_usd'] > aggregate_cap_usd + 1e-9
+                    or ('warn_usd' in spec and not _finite_positive(spec['warn_usd']))):
                 raise ValueError(f'invalid session declaration: {name!r}')
-        if sum(s['cap_usd'] for s in sessions.values()) > aggregate_cap_usd + 1e-9:
+        if not (unstarted_floor_usd >= 0 and math.isfinite(unstarted_floor_usd)) or \
+                unstarted_floor_usd * len(sessions) > aggregate_cap_usd + 1e-9:
+            raise ValueError('invalid unstarted-session floor')
+        if not unstarted_floor_usd and sum(s['cap_usd'] for s in sessions.values()) > aggregate_cap_usd + 1e-9:
             raise ValueError('session caps exceed the aggregate cap')
         self.directory = Path(directory)
         self.path = self.directory / 'ledger.json'
         self.lock_path = self.directory / 'ledger.lock'
         declared = dict(aggregate_cap_usd=aggregate_cap_usd, rates=rates, sessions=sessions)
+        if unstarted_floor_usd:
+            declared['unstarted_floor_usd'] = unstarted_floor_usd
         if create:
             self.directory.mkdir(parents=True, exist_ok=False, mode=0o700)
             self.lock_path.touch(mode=0o600)
@@ -131,6 +141,21 @@ class SharedLedger:
     def state(self):
         return json.loads(self.path.read_text())
 
+    @staticmethod
+    def _aggregate_room(state, session):
+        floor = state['declared'].get('unstarted_floor_usd', 0.0)
+        others = sum(1 for n, s in state['session_state'].items() if n != session and s['calls'] == 0)
+        return state['declared']['aggregate_cap_usd'] - floor * others - state['charged_usd']
+
+    @staticmethod
+    def _warn(state, session):
+        spec = state['declared']['sessions'][session]
+        own = state['session_state'][session]
+        if 'warn_usd' in spec and own['charged_usd'] > spec['warn_usd'] + 1e-12 and not own.get('warned'):
+            own['warned'] = True
+            state.setdefault('warnings', []).append(dict(session=session, warn_usd=spec['warn_usd'],
+                charged_usd=own['charged_usd'], after_call=own['calls'], effect='warning only; not a stop'))
+
     def would_admit(self, session, *, reservation_usd, final_reserve_usd, final_only):
         """Read-only admission check used by drivers to decide on a final-only turn."""
         state = self.state()
@@ -139,7 +164,7 @@ class SharedLedger:
         headroom = 0.0 if final_only else final_reserve_usd
         return (not own['locked'] and own['calls'] < spec['max_calls']
                 and own['charged_usd'] + reservation_usd + headroom <= spec['cap_usd'] + 1e-12
-                and state['charged_usd'] + reservation_usd <= state['declared']['aggregate_cap_usd'] + 1e-12)
+                and reservation_usd <= self._aggregate_room(state, session) + 1e-12)
 
     def admit(self, session, *, reservation_usd, final_reserve_usd, final_only, request):
         """Debit a reservation before dispatch, or raise without dispatching."""
@@ -157,8 +182,8 @@ class SharedLedger:
                 raise APIStop('session call budget exhausted')
             if own['charged_usd'] + reservation_usd + headroom > spec['cap_usd'] + 1e-12:
                 raise APIStop('session cap would not cover this call plus the final-response reserve')
-            if state['charged_usd'] + reservation_usd > state['declared']['aggregate_cap_usd'] + 1e-12:
-                raise APIStop('aggregate cap reached')
+            if reservation_usd > self._aggregate_room(state, session) + 1e-12:
+                raise APIStop('aggregate cap (less the floor kept for unstarted sessions) reached')
             own['calls'] += 1
             own['charged_usd'] += reservation_usd
             own['locked'] = True  # cleared only by a complete, audited settlement
@@ -182,6 +207,7 @@ class SharedLedger:
             state['charged_usd'] += delta
             row.update(status='settled' if within_bound else 'settled_bound_exceeded', actual_usd=actual_usd)
             own['locked'] = not within_bound
+            self._warn(state, session)  # on settled (actual) spend, not on the conservative reservation
 
     def mark_ambiguous(self, call_id):
         with self._locked() as state:

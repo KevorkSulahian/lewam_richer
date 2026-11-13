@@ -186,3 +186,36 @@ def test_concurrent_sessions_never_exceed_aggregate(tmp_path):
         assert own['charged_usd'] <= 2.5 + 1e-9
     assert sum(own['calls'] for own in state['session_state'].values()) == len(state['calls'])
     json.dumps(state)
+
+
+def test_warn_usd_is_recorded_not_a_stop_and_floor_protects_unstarted(tmp_path):
+    sessions = dict(a=dict(cap_usd=50.0, max_calls=12, warn_usd=0.001), b=dict(cap_usd=50.0, max_calls=12, warn_usd=10.0))
+    ledger = SharedLedger(tmp_path / 'ledger', aggregate_cap_usd=50.0, rates=RATES, sessions=sessions, create=True,
+                          unstarted_floor_usd=10.0)
+    request = dict(input_token_bound=1000, max_output_tokens=10)
+    first = ledger.admit('a', reservation_usd=1.0, final_reserve_usd=0.0, final_only=False, request=request)
+    ledger.settle(first, actual_usd=0.5, within_bound=True)
+    state = ledger.state()
+    assert state['warnings'] == [dict(session='a', warn_usd=0.001, charged_usd=0.5, after_call=1,
+                                      effect='warning only; not a stop')]
+    second = ledger.admit('a', reservation_usd=1.0, final_reserve_usd=0.0, final_only=False, request=request)
+    ledger.settle(second, actual_usd=0.5, within_bound=True)
+    assert len(ledger.state()['warnings']) == 1  # recorded once
+    # 'b' has not started: 'a' may use at most 50 - 10 - spent.
+    assert ledger.would_admit('a', reservation_usd=38.9, final_reserve_usd=0.0, final_only=False)
+    assert not ledger.would_admit('a', reservation_usd=39.1, final_reserve_usd=0.0, final_only=False)
+    with pytest.raises(APIStop, match='unstarted'):
+        ledger.admit('a', reservation_usd=39.1, final_reserve_usd=0.0, final_only=False, request=request)
+    assert ledger.would_admit('b', reservation_usd=48.9, final_reserve_usd=0.0, final_only=False)
+    assert not ledger.would_admit('b', reservation_usd=49.1, final_reserve_usd=0.0, final_only=False)
+
+
+def test_floor_declaration_must_fit_aggregate(tmp_path):
+    sessions = {n: dict(cap_usd=50.0, max_calls=12) for n in 'abcd'}
+    with pytest.raises(ValueError):
+        SharedLedger(tmp_path / 'x', aggregate_cap_usd=50.0, rates=RATES, sessions=sessions, create=True)
+    with pytest.raises(ValueError, match='floor'):
+        SharedLedger(tmp_path / 'y', aggregate_cap_usd=50.0, rates=RATES, sessions=sessions, create=True,
+                     unstarted_floor_usd=13.0)
+    SharedLedger(tmp_path / 'z', aggregate_cap_usd=50.0, rates=RATES, sessions=sessions, create=True,
+                 unstarted_floor_usd=10.0)

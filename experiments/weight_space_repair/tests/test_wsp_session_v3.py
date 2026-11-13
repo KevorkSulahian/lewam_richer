@@ -80,6 +80,13 @@ def test_unchanged_submission_is_its_own_class(tmp_path):
     assert endpoint(tmp_path)['endpoint_class'] == 'valid_unchanged'
 
 
+def test_final_without_any_cell_keeps_source_unchanged(tmp_path):
+    c, k, s, t, *_ = setup(tmp_path, ['No justified edit; keeping the weights unchanged.'])
+    k.submission = None
+    run_session(c, tmp_path / 'session', prompt=PROMPT, kernel=k, service=s, transport=t)
+    assert endpoint(tmp_path)['endpoint_class'] == 'valid_unchanged'
+
+
 def test_final_without_native_validation_is_rejected(tmp_path):
     c, k, s, t, *_ = setup(tmp_path, ['I am done.'])
     run_session(c, tmp_path / 'session', prompt=PROMPT, kernel=k, service=s, transport=t)
