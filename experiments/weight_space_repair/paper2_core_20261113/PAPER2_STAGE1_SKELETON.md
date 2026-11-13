@@ -1,0 +1,128 @@
+# Stage 1 extended-abstract skeleton (RSS 2027)
+
+Status: **skeleton, 2026-11-13. Not a submission and not approved for one.**
+Format target (CFP checked 2026-11-13): 5 content pages + 1 reference page,
+due 4 Dec 2026 AoE. Experiments may be preliminary; methods and hypotheses must
+be developed. Before any submission: anonymize (no repository links, names or
+logs with identifying metadata), re-check the CFP and dual-submission policy,
+verify every citation, and check overlap with Paper 1.
+
+Bracketed **[PENDING]** items depend on the P2 pilot, which is not authorized.
+No sentence may be upgraded from pending to measured without a receipt.
+
+---
+
+## Working title
+
+**Can Weight-Space Programming Repair Natural Failures in Visual Robot Policies?**
+(Do not use "mechanistic" unless P5 interventions support it.)
+
+## Abstract (≈150 words; draft)
+
+Large language models have recently been reported to edit neural-network weights
+directly to change behavior. Whether this works for natural motor failures of
+visual robot policies is open. We study a flow-matching visuomotor policy
+(LeWAM) on robomimic Square and ask two questions. (1) Can an LLM editor with a
+numerical workspace and bounded closed-loop feedback write persistent weight
+edits that repair natural failures without unacceptable regressions? (2) Do
+causal diagnostic results improve such edits compared with the same editor
+given only standard evidence? We pre-specify six arms: frozen source,
+norm-matched random edits, bias calibration, gradient adaptation, and LLM edits
+with and without causal diagnostics. They run on two related checkpoints with
+paired starts and flow noise. Preliminary evidence: earlier sessions localized
+an injected fault but produced no retained natural repair. Causal screens of
+candidate mechanisms were null or mixed. [PENDING: E/F pilot endpoints.]
+
+## 1. Introduction (≈0.75 page)
+
+- Motivation: debugging deployed visuomotor policies without new demonstrations.
+- Weight-space programming (WSP) reports on LLMs and toy control. A recent robot
+  study (arXiv 2611.09376) reports lexical repair on pi0.5, while motor-policy
+  investigations mostly declined or failed. Our contribution is therefore a
+  *controlled natural-failure study*, not "first robotic WSP".
+- Contributions (only those already supported or pre-registered):
+  1. A reproducible harness: full tensor access, bounded native feedback,
+     outcome-complete feedback, hashed patches and paired replay. [built and tested]
+  2. A pre-specified A–F comparison whose central E vs F contrast is an
+     information ablation. [protocol frozen at P0; results pending]
+  3. Preliminary evidence separating artificial-fault localization, natural-failure
+     repair and preservation. [historical, measured]
+
+## 2. Setting (≈0.5 page)
+
+- LeWAM: ResNet-18 DP encoder, 4-block mixture-of-transformers with separate
+  state/action streams, 8-step flow action head, chunks of 10 with 2 executed
+  per replan, history 2. Direct `predict_actions` only; planning not evaluated.
+- Sources: original (`9a4b1e29…`) and FIT-rich five-pass continuation
+  (`8c489405…`). They share ancestry, so this is a within-lineage comparison.
+- Task: Square, 400-action horizon, RGB-only deployment.
+- Editable support: 36 action-stream/action-head tensors (1,778,119 entries,
+  11.2% of floating state); ≤65,536 coordinates, |Δ|≤5, cumulative L2≤53
+  (≈ the support norm). Encoder frozen.
+
+## 3. Method: arms and information (≈1 page)
+
+Arms A–F table (from `CORE_PROTOCOL.json`), the access matrix condensed to one
+table (from `ACCESS_MATRIX.md`), and a resource table that reports API calls,
+native episodes, gradient steps and demonstration access, which differ by arm.
+Reference alignment in one paragraph: Exp. 8-style iterative WSP adapted, with
+the differences listed (transport, support, budgets, kernel, precision).
+
+Figure 1 (to draw): study workflow — evidence bundle → editor session (kernel,
+forward service, ledger) → hashed candidate → paired native evaluation;
+partitions H/C/D/V/T shown as disjoint seed ranges.
+
+## 4. Preliminary results (≈1.5 pages; measured, historical, exposed data)
+
+| Finding | Numbers | Source |
+|---|---|---|
+| Natural failures exist on exposed discovery starts | original 10/16, rich 11/16 (9 shared successes, 4 shared failures) | `DISCOVERY_RESULTS.md`, `NEW_RICH_RESULTS.md` |
+| Earlier natural WSP sessions produced no retained repair | Retry180: both sessions tested edits (1,536 MLP weights; one gripper-flow bias), then reverted after native failure | `WSP_RETRY_180_RESULTS.md` |
+| Injected-fault localization works in the easy case | 1 of 1 valid injected audit localized top-1; 2 unchanged audits reported no anomaly; 1 audit incomplete (forbidden `__doc__`); 27 API calls, $22.31 conservative | `three_stage_20261110/DIAGNOSIS_RESULTS.md` |
+| A practice improvement did not replicate | calibration audit (injected-bias rich copy): fixed LLM edit vs injected copy on 8 fresh starts −12.5 pp, paired bootstrap 95% CI [−50, +25] pp; 1 repair, 2 regressions | `trajectory_audit_20261110/REPORT.md` |
+| Candidate mechanisms: causal screens | event-local gripper offsets 0 repairs/0 regressions; XY attenuation original 10/15→9/15, rich 11/15→11/15, repairs also under Z control; placement oracle one original repair, rich regression | `three_stage_20261110/RESULTS.md`, `transport_causal_20261111/RESULTS.md`, `oracle_bottleneck_20261112/REPORT.md` |
+| E/F pilot endpoints | **[PENDING P2]** four sessions, endpoint classes reported separately | — |
+
+Figure 2: paired outcome grid for discovery starts (existing plots). Figure 3:
+causal-screen outcomes with controls. Do not present a favorable seed or case.
+
+Appendix/discussion only (separate from WSP): scripted helper assessment
+46/64→47/64 (original; 2 repairs, 1 regression) and 50/64→50/64 (rich). It
+replaces actions at runtime and does not edit weights.
+
+## 5. Planned experiments and analysis (≈0.75 page)
+
+- P3: E/F × 2 sources × 3 fresh sessions; C and D with 3 runs each; B with 3
+  matched draws per endpoint. Abstentions stay unchanged and receive no random
+  match.
+- P4: independent confirmation registry, with n frozen by power analysis
+  before opening (planning target 300 starts/source; ≈5 pp half-width at
+  discordance 0.20). Paired exact tests, contrasts F−A, F−D, F−E per source,
+  multiplicity correction and margins frozen before test.
+- P5: necessity/sufficiency interventions (full vs reverted, component-only,
+  norm-matched random) for any promising edit.
+- Negative-result taxonomy: uninformative evidence / wrong hypothesis / action
+  change without outcome change / no preserved gain / interface or resource failure.
+
+## 6. Limitations (≈0.25 page)
+
+One task, two related checkpoints, simulator only, small feedback budgets
+relative to the reference, privileged simulator diagnostics in editor evidence,
+and an exposed practice pool. Accounting is a conservative bound, not an invoice.
+
+## Claim-to-evidence table (maintain until submission)
+
+| Claim | Status | Evidence | Allowed wording |
+|---|---|---|---|
+| Harness gives full tensor access, bounded spend, complete feedback | Built; unit/mock/replay verified | `HARNESS_ACCEPTANCE.md` | "we implement and test" |
+| Astra repairs natural failures | **Not supported** | none yet | must not appear |
+| Causal diagnostics help (F > E) | **Untested** | P2/P3 pending | "we test whether" |
+| Injected faults can be localized | 1/1 valid injected audit (n=1) | diagnosis results | "in one audit" |
+| Prior candidate mechanisms do not repair | screens null/mixed on exposed data | causal reports | "in bounded screens" |
+| Generality beyond Square/LeWAM | **Not supported** | — | must not appear |
+
+## References to verify before submission
+
+Original WSP Exp. 8 logs/README; arXiv 2611.09376; arXiv 2610.05151 (recovery
+supervision, related work only); WeightLoop arXiv 2611.07319; MEMIT arXiv
+2210.07229; robomimic; flow-matching policy references; RSS 2027 CFP.
