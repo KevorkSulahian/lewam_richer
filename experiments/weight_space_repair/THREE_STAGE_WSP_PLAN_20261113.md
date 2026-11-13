@@ -1,3 +1,5 @@
+> **Current planning authority (2026-11-13):** [Paper 2 completion plan](PAPER2_COMPLETION_PLAN_20261113.md). Astra-led A–F weight repair is the core study. Helper qualification gates only the optional recovery extension, not E/F. User requested planning before further runs; no new launches. The $50 ceiling is a pilot budget, not a full-paper budget. Historical plans below retain their evidence but not the superseded dependency ordering.
+
 # Three-stage research plan, including Astra weight-space programming
 
 Status: **planning only, execution disabled**. Requested2026-11-13. This operationalizes the [automatic recovery approach](AUTOMATIC_RECOVERY_TO_POLICY_REPAIR_20261113.md) and makes Astra weight-space programming a core comparison, not an optional footnote. No new run, API spend or training is authorized by this document. Existing consumed scopes remain closed.

@@ -1,3 +1,7 @@
+# Paper 2 reset to Astra-led core; planning only (2026-11-13)
+
+User requested an exact completion/paper plan before further runs. Read experiments/weight_space_repair/PAPER2_COMPLETION_PLAN_20261113.md. Original spec A–F restored; failed helper qualification gates optional recovery data only, not natural Astra E/F editing. No new runs authorized by this planning milestone. $50 direct-API ceiling remains unspent; proposed four-session pilot needs safe bounded-request accounting and concrete protocol review. Full replication/confirmation cost is separate. Preserve H assessment-only and all historical results. RSS2027 CFP checked; Stage1 Dec4,2026, proposed provisional venue pending user answer.
+
 # Stage H complete — neither source admitted (2026-11-13)
 
 Independent helper assessment completed: 384/384 episodes, 88,143 actions, about 2.94 hours. Original baseline 46/64 versus helper 47/64: two repairs and one regression, so preservation admission failed. Rich baseline/helper both 50/64: no repairs, no regressions, and no triggered baseline failures, so failure coverage is insufficient. Neither source qualifies for downstream recovery collection/training/W1 under this contract. No dependent runs launched; $0 API spent, with the separately authorized $50 ceiling retained. Numerical readback verified 1,920 artifact and 230 input hashes. These are helper results, not weight-space repair results. Earlier live notes below are historical.

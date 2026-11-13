@@ -1,3 +1,5 @@
+> **Current planning authority (2026-11-13):** [Paper 2 completion plan](PAPER2_COMPLETION_PLAN_20261113.md). Astra-led A–F weight repair is the core study. Helper qualification gates only the optional recovery extension, not E/F. User requested planning before further runs; no new launches. The $50 ceiling is a pilot budget, not a full-paper budget. Historical plans below retain their evidence but not the superseded dependency ordering.
+
 > **Unified three-stage plan:** [THREE_STAGE_WSP_PLAN_20261113.md](THREE_STAGE_WSP_PLAN_20261113.md) makes Astra WSP a core repair comparison (failure-only W0 vs recovery-informed W1), alongside matched fine-tuning and compatible deterministic compilers. Independent helper validation → disjoint recovery bank/repair → helper-free evaluation. Planning only; all execution disabled and API spend unauthorized. This supersedes the earlier optional-only framing of weight-space repair.
 
 # Expanded Paper2 direction — 2026-11-13
