@@ -1,0 +1,368 @@
+{
+  "arms": {
+    "A": {
+      "kind": "frozen_source",
+      "replicas_per_source": 1
+    },
+    "B": {
+      "abstained_endpoint_rule": "no nonzero random match for an unchanged endpoint",
+      "draws_per_E_F_endpoint": 3,
+      "generated_from": "E/F endpoint support masks and per-tensor delta norms only; never TEST feedback",
+      "kind": "support_and_per_tensor_norm_matched_random"
+    },
+    "C": {
+      "data": "disjoint thirds of ordinary TRAIN demonstration windows (development only)",
+      "implementation": "weight_space_repair.proposals.mean_residual_bias_proposal",
+      "kind": "action_out.1.bias mean-residual calibration",
+      "replicas_per_source": 3
+    },
+    "D": {
+      "access_difference": "uses gradients and demonstration targets; E/F do not",
+      "batch": 64,
+      "kind": "controlled gradient adaptation",
+      "learning_rate_candidates": [
+        1e-05,
+        3e-05,
+        0.0001
+      ],
+      "loss": "native flow-matching action loss on ordinary TRAIN demonstration windows",
+      "optimizer": "AdamW, weight_decay 0",
+      "preservation_anchor": "MSE to frozen-source action predictions on a disjoint TRAIN window set, weight 1.0",
+      "replicas_per_source": 3,
+      "selection": "lowest held-out TRAIN-demonstration action loss; no rollout outcomes",
+      "status": "recipe proposed for review; to be frozen before any D run",
+      "steps": 500,
+      "support": "identical E/F support (support-matched variant is primary)"
+    },
+    "E": {
+      "effort": "max",
+      "evidence": "see ACCESS_MATRIX.md column E",
+      "kind": "Astra weight edits, standard evidence",
+      "model": "gpt-6-astra"
+    },
+    "F": {
+      "effort": "max",
+      "evidence": "see ACCESS_MATRIX.md column F",
+      "kind": "Astra weight edits, E evidence + causal diagnostic tables (null results included)",
+      "model": "gpt-6-astra"
+    }
+  },
+  "authorizes_nothing": "No API call, native rollout, training or submission is authorized by this file.",
+  "central_contrast": "F vs E (information ablation); F vs A and F vs D per source",
+  "confirmation_P4": {
+    "endpoints_per_source_worst_case": 31,
+    "episodes_total_at_300": 18600,
+    "one_flow_seed_per_start": true,
+    "planning_target_starts_per_source": 300,
+    "rule": "freeze n by exact/simulated power before opening any T outcome; never extend after an unfavourable test",
+    "status": "not authorized"
+  },
+  "execution_enabled": false,
+  "full_core_P3": {
+    "editor_sessions": "E/F x original/rich x 3 fresh sessions = 12",
+    "fixed_recipe": true,
+    "pilot_sessions_counted_as_replicas": "only if the frozen recipe is byte-identical; otherwise not",
+    "status": "not authorized; budget unknown until P1/P2 accounting"
+  },
+  "inputs": {
+    "bound_validation": {
+      "path": "lewam/experiments/weight_space_repair/paper2_core_20261113/bound_validation.json",
+      "sha256": "12c6d14be4771049cb91685e4e74ba11d961f77ab753e35f15de0bcc8779f9d4"
+    },
+    "budget_table": {
+      "path": "lewam/experiments/weight_space_repair/paper2_core_20261113/BUDGET_TABLE.json",
+      "sha256": "d09d27681deaa8e6684d6f24d2ee635068b629216873d54e5a9f0be704a4862b"
+    },
+    "config": {
+      "path": "artifacts/research_v2/preflight_inputs/lewam_config.json",
+      "sha256": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b"
+    },
+    "historical_exposure_registry": {
+      "path": "lewam/experiments/weight_space_repair/calibration_preparation_20261110/exposure_registry.json",
+      "sha256": "a42d5f4482362ab3882637724076e4fbfed3b1a72972aad0b2f16fd51ed43aa6"
+    },
+    "neutral_instructions": {
+      "path": "lewam/experiments/weight_space_repair/harness/instructions_neutral.md",
+      "sha256": "b33fe0624137cd6f190e42a8659046baf16261f3c29cd6455734523ba473afeb"
+    },
+    "partition_registry": {
+      "path": "lewam/experiments/weight_space_repair/three_stage_execution_20261113/PARTITIONS.json",
+      "sha256": "abec36eed27034602d83ee867ee247969f368c66384c39914c22bf965042d360"
+    },
+    "reference_exp4_prompt": {
+      "path": "artifacts/research_v2/weight_space_repair_large_model_review_20261108_v1/reference_exp4_prompt.txt",
+      "sha256": "2ed66051f4fa554d43d0163eb48e4256dc80aef78d875a218826beefeb7d0559"
+    },
+    "reference_exp8_prompt": {
+      "path": "artifacts/research_v2/weight_space_repair_large_model_review_20261108_v1/reference_exp8_prompt.txt",
+      "sha256": "b676831fd616c469722e7e34accec542c12a5558eb7ff62e5d4a1722d6031aac"
+    },
+    "train_demonstrations": {
+      "path": "artifacts/square/source/demo_v15.hdf5",
+      "sha256": "3d9d6cadfa9395c5b368c029582dd73f1d4f699c1d82f78f0875e9bded61e596"
+    }
+  },
+  "open_decisions": [
+    "User authorization of the P2 pilot scope and the existing $50 ceiling for it",
+    "Local native authorization for 64 D baseline rollouts (zero paid)",
+    "Rendered E/F prompts and their SHA-256 (P1)",
+    "Final-only driver integration for wsp_api_bounded (P1)",
+    "D recipe and C/B seeds freeze before any D/C/B run",
+    "Primary endpoint margins, multiplicity correction and T size (before P4)"
+  ],
+  "optional_extensions_not_core": [
+    "recovery-informed Astra",
+    "recovery fine-tuning",
+    "LP/ridge compilation",
+    "redesigned helper",
+    "planning/world-model evaluation",
+    "physical deployment"
+  ],
+  "partitions": {
+    "C": {
+      "role": "reserved for the optional recovery extension; untouched",
+      "seeds": "813113064-813113191"
+    },
+    "D": {
+      "practice_subset_rule": "After one frozen-source baseline rollout per D start and source: per source, the two lowest-index failures and two lowest-index successes. Fixed before E/F.",
+      "role": "editor/adaptation practice",
+      "seeds": "813113192-813113223",
+      "status": "baseline rollouts not yet run (64 local episodes, needs local native authorization)"
+    },
+    "H": {
+      "role": "closed helper assessment; never editor evidence or training",
+      "seeds": "813113000-813113063"
+    },
+    "T": {
+      "role": "sealed; too small for the planned precision; enlargement must be frozen before opening",
+      "seeds": "813113240-813113303"
+    },
+    "V": {
+      "role": "numerical integrity/replay/loading only; outcomes never select or revise",
+      "seeds": "813113224-813113239"
+    },
+    "excluded": [
+      "H outcomes as editor examples",
+      "old final-test material",
+      "122 historical case files from fitting"
+    ],
+    "historical_discovery": {
+      "cases": 16,
+      "role": "exposed practice evidence (both sources); never confirmation or training targets",
+      "seeds": "811108000-811108015"
+    },
+    "registry": "three_stage_execution_20261113/PARTITIONS.json"
+  },
+  "pilot_P2": {
+    "aggregate_cap_usd": 50.0,
+    "endpoint_classes": [
+      "valid_edited",
+      "valid_unchanged",
+      "rejected",
+      "infrastructure_stopped",
+      "budget_stopped"
+    ],
+    "evidence_partitions": [
+      "historical_discovery",
+      "D practice subset"
+    ],
+    "final_turn_rule": "When the ledger cannot admit an ordinary call plus the final reserve, the driver sends one declared final-only turn asking for the submission; no further calls.",
+    "guaranteed_calls_worst_case": "3 ordinary + 1 final-only (BUDGET_TABLE.json)",
+    "interpretation": "feasibility pilot, not the replicated comparison",
+    "per_session": {
+      "cell_seconds": 300,
+      "episode_seconds": 180,
+      "feedback_byte_cap": 12000,
+      "initial_prompt_byte_cap": 80000,
+      "kernel_cells": 10,
+      "kernel_memory_gib": 8,
+      "max_api_calls": 12,
+      "max_output_tokens_per_call": 16000,
+      "native_episode_policy_units": 16,
+      "reserved_final_practice_units": 4,
+      "snapshot_policy_units": 16
+    },
+    "rates": {
+      "long_context_threshold_tokens": 272000,
+      "long_input_usd_per_million": 25.0,
+      "long_output_usd_per_million": 75.0,
+      "standard_input_usd_per_million": 12.5,
+      "standard_output_usd_per_million": 50.0
+    },
+    "replicas_per_cell": 1,
+    "run_all_declared_sessions": true,
+    "session_cap_usd": 10.0,
+    "sessions": [
+      "original_E",
+      "original_F",
+      "rich_E",
+      "rich_F"
+    ],
+    "test_outcomes_opened": false,
+    "transport": "direct OpenAI Responses API via wsp_api_bounded.BoundedResponsesTransport; no subscription, no paid Modal",
+    "unallocated_rule": "never reassigned to a favourable arm; no automatic retry",
+    "unallocated_usd": 10.0
+  },
+  "plan": "experiments/weight_space_repair/PAPER2_COMPLETION_PLAN_20261113.md",
+  "question": "Can Astra write persistent weight edits that repair natural Square motor failures without unacceptable regressions, and do causal diagnostics (F) help relative to standard evidence (E)?",
+  "schema": "paper2_core_protocol_v1",
+  "source_caveat": "original and rich share ancestry (rich is a five-pass FIT-only continuation); not independent seeds",
+  "sources": {
+    "original": {
+      "floating_entries": 15890983,
+      "path": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+      "per_tensor_rms": {
+        "action_out.0.bias": 0.002182,
+        "action_out.0.weight": 1.01199,
+        "action_out.1.bias": 0.045323,
+        "action_out.1.weight": 0.048004,
+        "blocks.0.mlp_action.0.bias": 0.04254,
+        "blocks.0.mlp_action.0.weight": 0.043899,
+        "blocks.0.mlp_action.3.bias": 0.021384,
+        "blocks.0.mlp_action.3.weight": 0.023721,
+        "blocks.0.out_action.bias": 0.041099,
+        "blocks.0.out_action.weight": 0.043285,
+        "blocks.0.qkv_action.bias": 0.042152,
+        "blocks.0.qkv_action.weight": 0.042705,
+        "blocks.1.mlp_action.0.bias": 0.043458,
+        "blocks.1.mlp_action.0.weight": 0.044181,
+        "blocks.1.mlp_action.3.bias": 0.022712,
+        "blocks.1.mlp_action.3.weight": 0.024638,
+        "blocks.1.out_action.bias": 0.040983,
+        "blocks.1.out_action.weight": 0.043184,
+        "blocks.1.qkv_action.bias": 0.043407,
+        "blocks.1.qkv_action.weight": 0.043164,
+        "blocks.2.mlp_action.0.bias": 0.043383,
+        "blocks.2.mlp_action.0.weight": 0.044149,
+        "blocks.2.mlp_action.3.bias": 0.021523,
+        "blocks.2.mlp_action.3.weight": 0.024542,
+        "blocks.2.out_action.bias": 0.041783,
+        "blocks.2.out_action.weight": 0.043079,
+        "blocks.2.qkv_action.bias": 0.043012,
+        "blocks.2.qkv_action.weight": 0.043218,
+        "blocks.3.mlp_action.0.bias": 0.043067,
+        "blocks.3.mlp_action.0.weight": 0.044261,
+        "blocks.3.mlp_action.3.bias": 0.020726,
+        "blocks.3.mlp_action.3.weight": 0.02447,
+        "blocks.3.out_action.bias": 0.042155,
+        "blocks.3.out_action.weight": 0.042997,
+        "blocks.3.qkv_action.bias": 0.042231,
+        "blocks.3.qkv_action.weight": 0.043464
+      },
+      "sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+      "support_entries": 1778119,
+      "support_l2": 52.9792
+    },
+    "rich": {
+      "floating_entries": 15890983,
+      "path": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+      "per_tensor_rms": {
+        "action_out.0.bias": 0.002268,
+        "action_out.0.weight": 1.011879,
+        "action_out.1.bias": 0.045418,
+        "action_out.1.weight": 0.047928,
+        "blocks.0.mlp_action.0.bias": 0.042527,
+        "blocks.0.mlp_action.0.weight": 0.043892,
+        "blocks.0.mlp_action.3.bias": 0.021407,
+        "blocks.0.mlp_action.3.weight": 0.023716,
+        "blocks.0.out_action.bias": 0.041121,
+        "blocks.0.out_action.weight": 0.043268,
+        "blocks.0.qkv_action.bias": 0.042165,
+        "blocks.0.qkv_action.weight": 0.042698,
+        "blocks.1.mlp_action.0.bias": 0.04346,
+        "blocks.1.mlp_action.0.weight": 0.044182,
+        "blocks.1.mlp_action.3.bias": 0.022683,
+        "blocks.1.mlp_action.3.weight": 0.024643,
+        "blocks.1.out_action.bias": 0.040938,
+        "blocks.1.out_action.weight": 0.043175,
+        "blocks.1.qkv_action.bias": 0.043377,
+        "blocks.1.qkv_action.weight": 0.043176,
+        "blocks.2.mlp_action.0.bias": 0.043387,
+        "blocks.2.mlp_action.0.weight": 0.04415,
+        "blocks.2.mlp_action.3.bias": 0.02154,
+        "blocks.2.mlp_action.3.weight": 0.024547,
+        "blocks.2.out_action.bias": 0.041805,
+        "blocks.2.out_action.weight": 0.043082,
+        "blocks.2.qkv_action.bias": 0.04297,
+        "blocks.2.qkv_action.weight": 0.043224,
+        "blocks.3.mlp_action.0.bias": 0.043085,
+        "blocks.3.mlp_action.0.weight": 0.044257,
+        "blocks.3.mlp_action.3.bias": 0.020743,
+        "blocks.3.mlp_action.3.weight": 0.024472,
+        "blocks.3.out_action.bias": 0.042138,
+        "blocks.3.out_action.weight": 0.043029,
+        "blocks.3.qkv_action.bias": 0.042243,
+        "blocks.3.qkv_action.weight": 0.043484
+      },
+      "sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+      "support_entries": 1778119,
+      "support_l2": 52.9812
+    }
+  },
+  "status": "review_draft_not_launchable",
+  "stop_behavior": {
+    "ambiguous_charge": "retained and locks that session",
+    "failed_gate": "stops dependents",
+    "historical_runs_repeated": false,
+    "retries": 0
+  },
+  "supersedes_for_future_wsp": "THREE_STAGE_WSP_PLAN_20261113 ordering (not its historical contracts/results)",
+  "support": {
+    "frozen": "encoder, state stream, shared/AdaLN, state_out and all buffers",
+    "justification": "Action-stream support used by every 2026-11-10 API session. Coordinate cap 65,536 kept from those sessions (3.7% of the 1,778,119-entry support; binds before the 1% whole-checkpoint fraction). |delta|<=5 kept (covers zeroing the earlier +1 injected bias and the ~1.0 action_out.0 LayerNorm gain). Cumulative L2 tightened from 500 to 53, i.e. about the L2 norm of the entire support in either source, so no candidate can exceed a full support rewrite. No 64-coordinate cap. Chosen before any E/F outcome.",
+    "limits": {
+      "max_abs_delta": 5.0,
+      "max_changed_parameters": 65536,
+      "max_fraction": 0.01,
+      "max_l2_delta": 53.0
+    },
+    "tensors": [
+      "blocks.0.qkv_action.weight",
+      "blocks.0.qkv_action.bias",
+      "blocks.0.out_action.weight",
+      "blocks.0.out_action.bias",
+      "blocks.0.mlp_action.0.weight",
+      "blocks.0.mlp_action.0.bias",
+      "blocks.0.mlp_action.3.weight",
+      "blocks.0.mlp_action.3.bias",
+      "blocks.1.qkv_action.weight",
+      "blocks.1.qkv_action.bias",
+      "blocks.1.out_action.weight",
+      "blocks.1.out_action.bias",
+      "blocks.1.mlp_action.0.weight",
+      "blocks.1.mlp_action.0.bias",
+      "blocks.1.mlp_action.3.weight",
+      "blocks.1.mlp_action.3.bias",
+      "blocks.2.qkv_action.weight",
+      "blocks.2.qkv_action.bias",
+      "blocks.2.out_action.weight",
+      "blocks.2.out_action.bias",
+      "blocks.2.mlp_action.0.weight",
+      "blocks.2.mlp_action.0.bias",
+      "blocks.2.mlp_action.3.weight",
+      "blocks.2.mlp_action.3.bias",
+      "blocks.3.qkv_action.weight",
+      "blocks.3.qkv_action.bias",
+      "blocks.3.out_action.weight",
+      "blocks.3.out_action.bias",
+      "blocks.3.mlp_action.0.weight",
+      "blocks.3.mlp_action.0.bias",
+      "blocks.3.mlp_action.3.weight",
+      "blocks.3.mlp_action.3.bias",
+      "action_out.0.weight",
+      "action_out.0.bias",
+      "action_out.1.weight",
+      "action_out.1.bias"
+    ],
+    "whole_tensor_scalar_rescaling": "rejected by WeightStore"
+  },
+  "task": {
+    "control": "direct predict_actions",
+    "environment": "robomimic Square (nut-on-peg)",
+    "executed_actions_per_replan": 2,
+    "flow_steps": 8,
+    "horizon_actions": 400,
+    "observation": "RGB only at deployment",
+    "scope_note": "Direct policy behavior only; latent dynamics/planning quality is not evaluated."
+  }
+}
