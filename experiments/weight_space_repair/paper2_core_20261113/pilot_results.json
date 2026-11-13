@@ -1,0 +1,1556 @@
+{
+ "actual_usd_at_published_rates": 19.5137875,
+ "completion_sha256": "adb455b74b6cebd3671a41fff939c68bdce883b50e751bc8b6951f21c0225050",
+ "conservative_charged_usd": 19.5137875,
+ "interpretation": "feasibility pilot; practice outcomes only; no independent evaluation; no repair claim",
+ "launcher_results": {
+  "original_E": {
+   "api_calls": 12,
+   "charged_usd": 4.5562875,
+   "endpoint_class": "valid_edited",
+   "seconds": 1226.9232716180013
+  },
+  "original_F": {
+   "api_calls": 12,
+   "charged_usd": 4.9805375000000005,
+   "endpoint_class": "valid_unchanged",
+   "seconds": 1250.7703441540034
+  },
+  "rich_E": {
+   "api_calls": 12,
+   "charged_usd": 4.41215,
+   "endpoint_class": "valid_edited",
+   "seconds": 1510.4176081919977
+  },
+  "rich_F": {
+   "api_calls": 12,
+   "charged_usd": 5.5648125,
+   "endpoint_class": "valid_edited",
+   "seconds": 1198.3354614409982
+  }
+ },
+ "ledger_sha256": "d1a5c43276ff49ef778142703cae471a2bcf8f151bfa084620ed98a5e849837d",
+ "not_started": [],
+ "run": "../artifacts/research_v2/paper2_pilot_20261113_v2",
+ "sessions": {
+  "original_E": {
+   "actual_usd_at_published_rates": 4.5562875,
+   "api_calls": [
+    {
+     "actual_usd": 0.09355,
+     "call": "call_0001",
+     "failure": null,
+     "usage": {
+      "input": 3976,
+      "output": 877
+     }
+    },
+    {
+     "actual_usd": 0.1119,
+     "call": "call_0002",
+     "failure": null,
+     "usage": {
+      "input": 6676,
+      "output": 569
+     }
+    },
+    {
+     "actual_usd": 0.158925,
+     "call": "call_0003",
+     "failure": null,
+     "usage": {
+      "input": 9986,
+      "output": 682
+     }
+    },
+    {
+     "actual_usd": 0.223925,
+     "call": "call_0004",
+     "failure": null,
+     "usage": {
+      "input": 13022,
+      "output": 1223
+     }
+    },
+    {
+     "actual_usd": 0.3658375,
+     "call": "call_0005",
+     "failure": null,
+     "usage": {
+      "input": 19379,
+      "output": 2472
+     }
+    },
+    {
+     "actual_usd": 0.649375,
+     "call": "call_0006",
+     "failure": null,
+     "usage": {
+      "input": 26850,
+      "output": 6275
+     }
+    },
+    {
+     "actual_usd": 0.4315625,
+     "call": "call_0007",
+     "failure": null,
+     "usage": {
+      "input": 34001,
+      "output": 131
+     }
+    },
+    {
+     "actual_usd": 0.4870875,
+     "call": "call_0008",
+     "failure": null,
+     "usage": {
+      "input": 34995,
+      "output": 993
+     }
+    },
+    {
+     "actual_usd": 0.4585625,
+     "call": "call_0009",
+     "failure": null,
+     "usage": {
+      "input": 36453,
+      "output": 58
+     }
+    },
+    {
+     "actual_usd": 0.5270125,
+     "call": "call_0010",
+     "failure": null,
+     "usage": {
+      "input": 37361,
+      "output": 1200
+     }
+    },
+    {
+     "actual_usd": 0.4926875,
+     "call": "call_0011",
+     "failure": null,
+     "usage": {
+      "input": 39199,
+      "output": 54
+     }
+    },
+    {
+     "actual_usd": 0.5558625,
+     "call": "call_0012",
+     "failure": null,
+     "usage": {
+      "input": 40689,
+      "output": 945
+     }
+    }
+   ],
+   "completion": {
+    "candidate_sha256": "3724bae1dde7b7b8aa916ad14bd89e8d919da44d54bd29106c5f7acbd0a9fbec",
+    "changed_parameters": 1536,
+    "edited_policy_validation_episodes": 7,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/original_E/kernel/work/submission_0006",
+    "patch_manifest_sha256": "edc51d3218b3f0bd0b9d0b593bf15c9e3ad2579badd48e80a17628dde0f86d12",
+    "status": "submitted",
+    "thread_id": "resp_0422fd02024600cc016af7612fb32c87d2919631692be1389e",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "3724bae1dde7b7b8aa916ad14bd89e8d919da44d54bd29106c5f7acbd0a9fbec",
+    "changed_parameters": 1536,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "final_reply_excerpt": "**The tested edit did not improve task success.**\n\nThe saved candidate changes 1,536 entries in `blocks.3.mlp_action.3.weight`, modifying the x-directed contributions of eight failure-selective neurons. Total L2 change is **0.555**; maximum entry change is **0.0865**.\n\nEvidence:\n- Discovery failures reached the peg but tipped the nut and failed to recover.\n- Snapshot interventions produced the predicted, approximately proportional reduction in lateral pushing at two strengths, with substantially smaller effects on successful transport.\n- However, the exact candidate\u2019s **seven held-out paired rollouts produced identical success counts: 1/7 original, 1/7 edited; zero repairs and zero regressions.**\n\nThis establishes a causal contribution to predicted actions\u2014not a successful repair. It fails my stated retention criterion. **The candidate remains saved because I did not roll it back before editing access closed; I cannot honestly describe the submitted model as improved.**",
+   "forward_requests": [
+    {
+     "candidate_sha256": null,
+     "kind": "rollout",
+     "outcomes": {
+      "D008": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc000": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D008",
+       "disc000"
+      ],
+      "kind": "rollout",
+      "model": "original"
+     },
+     "request_id": "turn_0001",
+     "status": "complete",
+     "units": 2
+    },
+    {
+     "candidate_sha256": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": true,
+      "case_ids": [
+       "D008_s0",
+       "D008_s1",
+       "disc000_s0",
+       "disc000_s1",
+       "disc001_s0",
+       "disc001_s1",
+       "disc001_s2",
+       "disc004_s1"
+      ],
+      "kind": "snapshot",
+      "model": "original"
+     },
+     "request_id": "turn_0003",
+     "status": "complete",
+     "units": 8
+    },
+    {
+     "candidate_sha256": "c0d53e0118149600d81f90cdd1e320729a60b7b76791c5756868323043c03a67",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "D008_s1",
+       "disc000_s1",
+       "disc001_s1",
+       "disc001_s2"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0007",
+     "status": "complete",
+     "units": 4
+    },
+    {
+     "candidate_sha256": "3724bae1dde7b7b8aa916ad14bd89e8d919da44d54bd29106c5f7acbd0a9fbec",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "D008_s1",
+       "disc000_s1",
+       "disc001_s1",
+       "disc001_s2"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0009",
+     "status": "complete",
+     "units": 4
+    },
+    {
+     "candidate_sha256": "3724bae1dde7b7b8aa916ad14bd89e8d919da44d54bd29106c5f7acbd0a9fbec",
+     "kind": "rollout",
+     "outcomes": {
+      "D009": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc002": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc003": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc005": {
+       "edited": {
+        "steps": 139,
+        "success": true
+       },
+       "original": {
+        "steps": 137,
+        "success": true
+       }
+      },
+      "disc011": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc013": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc015": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D009",
+       "disc002",
+       "disc003",
+       "disc011",
+       "disc013",
+       "disc015",
+       "disc005"
+      ],
+      "kind": "rollout",
+      "model": "both"
+     },
+     "request_id": "turn_0011",
+     "status": "complete",
+     "units": 14
+    }
+   ],
+   "kernel_cells": [
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 1536,
+      "fraction": 9.665858933962739e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.13867363857450907,
+      "max_abs_delta": 0.02162441611289978
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 1536,
+      "fraction": 9.665858933962739e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.5546945531215542,
+      "max_abs_delta": 0.08649766445159912
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 1536,
+      "fraction": 9.665858933962739e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.5546945531215542,
+      "max_abs_delta": 0.08649766445159912
+     },
+     "status": "completed"
+    }
+   ],
+   "kernel_refusals": 0,
+   "refusals": [],
+   "turns": 12
+  },
+  "original_F": {
+   "actual_usd_at_published_rates": 4.9805375000000005,
+   "api_calls": [
+    {
+     "actual_usd": 0.156,
+     "call": "call_0001",
+     "failure": null,
+     "usage": {
+      "input": 7564,
+      "output": 1229
+     }
+    },
+    {
+     "actual_usd": 0.1721625,
+     "call": "call_0002",
+     "failure": null,
+     "usage": {
+      "input": 10645,
+      "output": 782
+     }
+    },
+    {
+     "actual_usd": 0.2078625,
+     "call": "call_0003",
+     "failure": null,
+     "usage": {
+      "input": 13277,
+      "output": 838
+     }
+    },
+    {
+     "actual_usd": 0.304,
+     "call": "call_0004",
+     "failure": null,
+     "usage": {
+      "input": 15876,
+      "output": 2111
+     }
+    },
+    {
+     "actual_usd": 0.388325,
+     "call": "call_0005",
+     "failure": null,
+     "usage": {
+      "input": 21922,
+      "output": 2286
+     }
+    },
+    {
+     "actual_usd": 0.6309125,
+     "call": "call_0006",
+     "failure": null,
+     "usage": {
+      "input": 29305,
+      "output": 5292
+     }
+    },
+    {
+     "actual_usd": 0.441475,
+     "call": "call_0007",
+     "failure": null,
+     "usage": {
+      "input": 35062,
+      "output": 64
+     }
+    },
+    {
+     "actual_usd": 0.54055,
+     "call": "call_0008",
+     "failure": null,
+     "usage": {
+      "input": 36184,
+      "output": 1765
+     }
+    },
+    {
+     "actual_usd": 0.489275,
+     "call": "call_0009",
+     "failure": null,
+     "usage": {
+      "input": 38538,
+      "output": 151
+     }
+    },
+    {
+     "actual_usd": 0.504275,
+     "call": "call_0010",
+     "failure": null,
+     "usage": {
+      "input": 39754,
+      "output": 147
+     }
+    },
+    {
+     "actual_usd": 0.5724375,
+     "call": "call_0011",
+     "failure": null,
+     "usage": {
+      "input": 41263,
+      "output": 1133
+     }
+    },
+    {
+     "actual_usd": 0.5732625,
+     "call": "call_0012",
+     "failure": null,
+     "usage": {
+      "input": 43309,
+      "output": 638
+     }
+    }
+   ],
+   "completion": {
+    "changed_parameters": 0,
+    "interpretation": "editor kept the source weights unchanged",
+    "status": "submitted_unchanged",
+    "thread_id": "resp_0ab08edf84184783016af765f5c6e487d2a10d58f653665727",
+    "turns": 12
+   },
+   "endpoint": {
+    "changed_parameters": 0,
+    "endpoint_class": "valid_unchanged",
+    "turns": 12
+   },
+   "final_reply_excerpt": "**I\u2019m keeping the original weights unchanged.** The tested edit harmed task success, so I reverted it completely.\n\n- **Diagnosis:** Both inspected failures lost the nut after lifting and failed to recover. This supported investigating recovery behavior, rather than assuming premature gripper opening caused the loss.\n- **Candidate circuit:** Block 3\u2019s action-MLP neuron **470** was active in the two failed-recovery snapshots but mostly inactive in the sampled approach, transport, and release controls. I tested a 385-entry edit that sharpened its activation and added a return/descent direction to its outgoing weights.\n- **Causal test:** Two signed intervention strengths changed recovery-snapshot commands substantially more than the sampled controls. However, that demonstrated influence on predictions\u2014not a reliable failure detector or repair.\n- **Paired validation:** On seven practice states reserved before selecting the edit, the original succeeded on **2/7** and the candidate on **0/7**: **zero repairs and two regressions**. In both regressions, the edited policy failed to lift the nut.\n\nAll candidate changes were removed, and equality with the original weights was verified. **Final submission: zero changed entries.** No beneficial weight repair was established.",
+   "forward_requests": [
+    {
+     "candidate_sha256": null,
+     "kind": "rollout",
+     "outcomes": {
+      "disc002": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc003": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "disc002",
+       "disc003"
+      ],
+      "kind": "rollout",
+      "model": "original"
+     },
+     "request_id": "turn_0001",
+     "status": "complete",
+     "units": 2
+    },
+    {
+     "candidate_sha256": "9819642b3d49654d52cdd548ae01b454a95dbfd14163a13f6800cfb8bec4eae6",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": true,
+      "case_ids": [
+       "disc002_s0",
+       "disc002_s1",
+       "disc003_s1",
+       "disc001_s0",
+       "disc001_s1",
+       "disc001_s2"
+      ],
+      "kind": "snapshot",
+      "model": "original"
+     },
+     "request_id": "turn_0003",
+     "status": "complete",
+     "units": 6
+    },
+    {
+     "candidate_sha256": "ac072656661061c5e5eb5ed0dcef9a3747d49d65c0d923347af0a7d34ea3776d",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "disc002_s0",
+       "disc002_s1",
+       "disc003_s1",
+       "disc001_s1",
+       "disc001_s2"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0007",
+     "status": "complete",
+     "units": 5
+    },
+    {
+     "candidate_sha256": "d55a17b8c2f1c3a8cb3b04896183933db1e45f471762311ae338a874881692e0",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "disc002_s0",
+       "disc002_s1",
+       "disc003_s1",
+       "disc001_s1",
+       "disc001_s2"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0009",
+     "status": "complete",
+     "units": 5
+    },
+    {
+     "candidate_sha256": "d55a17b8c2f1c3a8cb3b04896183933db1e45f471762311ae338a874881692e0",
+     "kind": "rollout",
+     "outcomes": {
+      "D000": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 251,
+        "success": true
+       }
+      },
+      "D001": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 139,
+        "success": true
+       }
+      },
+      "D008": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "D009": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc000": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc013": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc015": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D000",
+       "D001",
+       "D008",
+       "D009",
+       "disc000",
+       "disc013",
+       "disc015"
+      ],
+      "kind": "rollout",
+      "model": "both"
+     },
+     "request_id": "turn_0010",
+     "status": "complete",
+     "units": 14
+    }
+   ],
+   "kernel_cells": [
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 385,
+      "fraction": 2.4227576104008168e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 3.3810188276536643,
+      "max_abs_delta": 0.5626680962741375
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 385,
+      "fraction": 2.4227576104008168e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 6.033383297908364,
+      "max_abs_delta": 1.1253361590206623
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    }
+   ],
+   "kernel_refusals": 0,
+   "refusals": [],
+   "turns": 12
+  },
+  "rich_E": {
+   "actual_usd_at_published_rates": 4.41215,
+   "api_calls": [
+    {
+     "actual_usd": 0.0984,
+     "call": "call_0001",
+     "failure": null,
+     "usage": {
+      "input": 3976,
+      "output": 974
+     }
+    },
+    {
+     "actual_usd": 0.148875,
+     "call": "call_0002",
+     "failure": null,
+     "usage": {
+      "input": 7638,
+      "output": 1068
+     }
+    },
+    {
+     "actual_usd": 0.1886625,
+     "call": "call_0003",
+     "failure": null,
+     "usage": {
+      "input": 13369,
+      "output": 431
+     }
+    },
+    {
+     "actual_usd": 0.29545,
+     "call": "call_0004",
+     "failure": null,
+     "usage": {
+      "input": 16152,
+      "output": 1871
+     }
+    },
+    {
+     "actual_usd": 0.3016875,
+     "call": "call_0005",
+     "failure": null,
+     "usage": {
+      "input": 18079,
+      "output": 1514
+     }
+    },
+    {
+     "actual_usd": 0.3875,
+     "call": "call_0006",
+     "failure": null,
+     "usage": {
+      "input": 20216,
+      "output": 2696
+     }
+    },
+    {
+     "actual_usd": 0.487225,
+     "call": "call_0007",
+     "failure": null,
+     "usage": {
+      "input": 27062,
+      "output": 2979
+     }
+    },
+    {
+     "actual_usd": 0.48775,
+     "call": "call_0008",
+     "failure": null,
+     "usage": {
+      "input": 30092,
+      "output": 2232
+     }
+    },
+    {
+     "actual_usd": 0.430975,
+     "call": "call_0009",
+     "failure": null,
+     "usage": {
+      "input": 32706,
+      "output": 443
+     }
+    },
+    {
+     "actual_usd": 0.5284125,
+     "call": "call_0010",
+     "failure": null,
+     "usage": {
+      "input": 34817,
+      "output": 1864
+     }
+    },
+    {
+     "actual_usd": 0.4857875,
+     "call": "call_0011",
+     "failure": null,
+     "usage": {
+      "input": 37439,
+      "output": 356
+     }
+    },
+    {
+     "actual_usd": 0.571425,
+     "call": "call_0012",
+     "failure": null,
+     "usage": {
+      "input": 39026,
+      "output": 1672
+     }
+    }
+   ],
+   "completion": {
+    "candidate_sha256": "a4e0ccc68ee8f96a199a619cc1b8663868e511b2293f9f3e11f441cae1c9683c",
+    "changed_parameters": 9216,
+    "edited_policy_validation_episodes": 6,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_E/kernel/work/submission_0005",
+    "patch_manifest_sha256": "16187b7fbb864f05000bd9e5cb827869de439bffd261642c86e8d37c1a3e2a26",
+    "status": "submitted",
+    "thread_id": "resp_069043434f5b1d6b016af76b8916fc87d2a4f86c612961484c",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "a4e0ccc68ee8f96a199a619cc1b8663868e511b2293f9f3e11f441cae1c9683c",
+    "changed_parameters": 9216,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "final_reply_excerpt": "Saved a targeted rank-one edit to **`blocks.3.out_action.weight`**, suppressing one failure-associated direction in action-attention head 0. All other tensors remain unchanged.\n\n- **Size:** 9,216 changed entries; L2 change **0.648**; maximum entry change **0.0601**.\n- **Mechanistic evidence:** The direction was prominent during stalled behavior and wrote toward downward motion. Half-strength suppression increased normalized vertical commands by **0.160** on failure snapshots, versus **0.004** mean absolute change on controls. First-flow activation changes were localized to the edited block.\n- **Task evidence:** The exact full-strength edit was tested on **six paired rollout states**. Successes increased from **1/6 to 3/6**, rescuing `disc011` and `disc012`, with **no observed regressions**. Among the five states not used to construct the edit, successes increased from **1/5 to 3/5**.\n\n**Important limitation:** Two repairs are not enough to establish a reliable improvement, and this result falls short of my stated retention criterion. The intervention causally changes the targeted behavior, but its generalization benefit remains uncertain.\n\nThe validated edit is still saved and therefore will be submitted. This final, non-executable turn does not permit the rollback that the conservative retention rule calls for.",
+   "forward_requests": [
+    {
+     "candidate_sha256": null,
+     "kind": "rollout",
+     "outcomes": {
+      "D000": {
+       "original": {
+        "steps": 128,
+        "success": true
+       }
+      },
+      "D001": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc002": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D001",
+       "disc002",
+       "D000"
+      ],
+      "kind": "rollout",
+      "model": "original"
+     },
+     "request_id": "turn_0001",
+     "status": "complete",
+     "units": 3
+    },
+    {
+     "candidate_sha256": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": true,
+      "case_ids": [
+       "D001_s0",
+       "D001_s1",
+       "D001_s2",
+       "disc002_s0",
+       "disc002_s1",
+       "D000_s0",
+       "D000_s1",
+       "D000_s2"
+      ],
+      "kind": "snapshot",
+      "model": "original"
+     },
+     "request_id": "turn_0003",
+     "status": "complete",
+     "units": 8
+    },
+    {
+     "candidate_sha256": "eb35d906c3eb7da1fe4942a3f838c3f12c37e38cafdab811bac76d8466a8af77",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "D001_s0",
+       "D001_s1",
+       "D001_s2",
+       "disc002_s0",
+       "disc002_s1",
+       "D000_s0",
+       "D000_s1",
+       "D000_s2"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0009",
+     "status": "complete",
+     "units": 8
+    },
+    {
+     "candidate_sha256": "a4e0ccc68ee8f96a199a619cc1b8663868e511b2293f9f3e11f441cae1c9683c",
+     "kind": "rollout",
+     "outcomes": {
+      "D001": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "D005": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc000": {
+       "edited": {
+        "steps": 170,
+        "success": true
+       },
+       "original": {
+        "steps": 139,
+        "success": true
+       }
+      },
+      "disc003": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc011": {
+       "edited": {
+        "steps": 214,
+        "success": true
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc012": {
+       "edited": {
+        "steps": 254,
+        "success": true
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D001",
+       "D005",
+       "disc003",
+       "disc011",
+       "disc012",
+       "disc000"
+      ],
+      "kind": "rollout",
+      "model": "both"
+     },
+     "request_id": "turn_0011",
+     "status": "complete",
+     "units": 12
+    }
+   ],
+   "kernel_cells": [
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": "ValueError: cannot reshape array of size 2880 into shape (10,4,48)",
+     "ok": false,
+     "stats": null,
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 9216,
+      "fraction": 0.0005799515360377643,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.3238320680568392,
+      "max_abs_delta": 0.03005438856780529
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 9216,
+      "fraction": 0.0005799515360377643,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.6476641389423955,
+      "max_abs_delta": 0.06010877713561058
+     },
+     "status": "completed"
+    }
+   ],
+   "kernel_refusals": 2,
+   "refusals": [],
+   "turns": 12
+  },
+  "rich_F": {
+   "actual_usd_at_published_rates": 5.5648125,
+   "api_calls": [
+    {
+     "actual_usd": 0.1598,
+     "call": "call_0001",
+     "failure": null,
+     "usage": {
+      "input": 7564,
+      "output": 1305
+     }
+    },
+    {
+     "actual_usd": 0.1974125,
+     "call": "call_0002",
+     "failure": null,
+     "usage": {
+      "input": 12405,
+      "output": 847
+     }
+    },
+    {
+     "actual_usd": 0.2271875,
+     "call": "call_0003",
+     "failure": null,
+     "usage": {
+      "input": 16135,
+      "output": 510
+     }
+    },
+    {
+     "actual_usd": 0.33155,
+     "call": "call_0004",
+     "failure": null,
+     "usage": {
+      "input": 18404,
+      "output": 2030
+     }
+    },
+    {
+     "actual_usd": 0.5021375,
+     "call": "call_0005",
+     "failure": null,
+     "usage": {
+      "input": 25099,
+      "output": 3768
+     }
+    },
+    {
+     "actual_usd": 0.5742,
+     "call": "call_0006",
+     "failure": null,
+     "usage": {
+      "input": 32972,
+      "output": 3241
+     }
+    },
+    {
+     "actual_usd": 0.4770125,
+     "call": "call_0007",
+     "failure": null,
+     "usage": {
+      "input": 37657,
+      "output": 126
+     }
+    },
+    {
+     "actual_usd": 0.57135,
+     "call": "call_0008",
+     "failure": null,
+     "usage": {
+      "input": 39276,
+      "output": 1608
+     }
+    },
+    {
+     "actual_usd": 0.6033875,
+     "call": "call_0009",
+     "failure": null,
+     "usage": {
+      "input": 41851,
+      "output": 1605
+     }
+    },
+    {
+     "actual_usd": 0.655625,
+     "call": "call_0010",
+     "failure": null,
+     "usage": {
+      "input": 44510,
+      "output": 1985
+     }
+    },
+    {
+     "actual_usd": 0.5944375,
+     "call": "call_0011",
+     "failure": null,
+     "usage": {
+      "input": 47355,
+      "output": 50
+     }
+    },
+    {
+     "actual_usd": 0.6707125,
+     "call": "call_0012",
+     "failure": null,
+     "usage": {
+      "input": 48653,
+      "output": 1251
+     }
+    }
+   ],
+   "completion": {
+    "candidate_sha256": "66effe6ec34e0c4ae3eb7b356b63ec047b5b932a348f8036c3b93dca1f22d272",
+    "changed_parameters": 384,
+    "edited_policy_validation_episodes": 6,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_F/kernel/work/submission_0006",
+    "patch_manifest_sha256": "a734a086b156b76c701c75361c959866ab98a3e30ea34399f1882a998a840454",
+    "status": "submitted",
+    "thread_id": "resp_045377e9c8cd3c0c016af7701c7f2087d2915810f2ee6f9bac",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "66effe6ec34e0c4ae3eb7b356b63ec047b5b932a348f8036c3b93dca1f22d272",
+    "changed_parameters": 384,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "final_reply_excerpt": "**The saved edit remains submitted:** I tripled the outgoing columns for neurons **468 and 226** in `blocks.3.mlp_action.3.weight`. All other weights are unchanged: **384 entries changed**, L2 change **0.853**, maximum absolute change **0.0974**.\n\n**Causal evidence:** These neurons were selectively active at the two investigated pre-grasp stalls. Suppressing them at two strengths produced approximately proportional action changes, but *increased* downward commands\u2014refuting my initial inhibitory-circuit hypothesis. The final candidate instead amplified their apparent upward corrective influence. This establishes influence on actions, not a proven cause of task failure.\n\n**Matched validation on six separate practice states:**\n- Original: **2/6 successes**\n- Edited: **3/6 successes**\n- **One repair, no regressions:** `disc003` changed from timeout to success in **115 actions**.\n- Three failures remained failures.\n\n**Important limitation:** One paired repair is insufficient to establish a reliable improvement and **does not satisfy my predeclared retention criterion**. Under that criterion I should revert. However, this final turn permits no execution, so I cannot perform the rollback: the saved candidate above\u2014not unchanged weights\u2014is what remains submitted. I do not claim a confirmed generalization gain.",
+   "forward_requests": [
+    {
+     "candidate_sha256": null,
+     "kind": "rollout",
+     "outcomes": {
+      "D000": {
+       "original": {
+        "steps": 128,
+        "success": true
+       }
+      },
+      "D001": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "D005": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc002": {
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "D000",
+       "D001",
+       "D005",
+       "disc002"
+      ],
+      "kind": "rollout",
+      "model": "original"
+     },
+     "request_id": "turn_0001",
+     "status": "complete",
+     "units": 4
+    },
+    {
+     "candidate_sha256": "9f9b23d89771f7cc371a4e1703e938afd54d3d058af476212008966a0c5d2f9d",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": true,
+      "case_ids": [
+       "D000_s0",
+       "D000_s1",
+       "D000_s2",
+       "D001_s1",
+       "D005_s1",
+       "disc002_s1"
+      ],
+      "kind": "snapshot",
+      "model": "original"
+     },
+     "request_id": "turn_0003",
+     "status": "complete",
+     "units": 6
+    },
+    {
+     "candidate_sha256": "789028be4069c6090081e0271188d17579d9ae00d3423b88c6e1f764f0bd9b76",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": true,
+      "case_ids": [
+       "D000_s0",
+       "D000_s1",
+       "D000_s2",
+       "D001_s1",
+       "D005_s1"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0007",
+     "status": "complete",
+     "units": 5
+    },
+    {
+     "candidate_sha256": "dac6a99c2accd3d288bbdbfc5f72c81f52c513331742425ccdbfaa9c99253ed8",
+     "kind": "snapshot",
+     "request": {
+      "capture_attention": false,
+      "case_ids": [
+       "D000_s0",
+       "D000_s1",
+       "D000_s2",
+       "D001_s1",
+       "D005_s1"
+      ],
+      "kind": "snapshot",
+      "model": "edited"
+     },
+     "request_id": "turn_0009",
+     "status": "complete",
+     "units": 5
+    },
+    {
+     "candidate_sha256": "66effe6ec34e0c4ae3eb7b356b63ec047b5b932a348f8036c3b93dca1f22d272",
+     "kind": "rollout",
+     "outcomes": {
+      "disc003": {
+       "edited": {
+        "steps": 115,
+        "success": true
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc004": {
+       "edited": {
+        "steps": 113,
+        "success": true
+       },
+       "original": {
+        "steps": 113,
+        "success": true
+       }
+      },
+      "disc008": {
+       "edited": {
+        "steps": 119,
+        "success": true
+       },
+       "original": {
+        "steps": 124,
+        "success": true
+       }
+      },
+      "disc011": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc012": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      },
+      "disc015": {
+       "edited": {
+        "steps": 400,
+        "success": false
+       },
+       "original": {
+        "steps": 400,
+        "success": false
+       }
+      }
+     },
+     "request": {
+      "case_ids": [
+       "disc003",
+       "disc004",
+       "disc008",
+       "disc011",
+       "disc012",
+       "disc015"
+      ],
+      "kind": "rollout",
+      "model": "both"
+     },
+     "request_id": "turn_0011",
+     "status": "complete",
+     "units": 12
+    }
+   ],
+   "kernel_cells": [
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 0,
+      "fraction": 0.0,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.0,
+      "max_abs_delta": 0.0
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 384,
+      "fraction": 2.4164647334906847e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.4266759388606668,
+      "max_abs_delta": 0.048693522810935974
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 384,
+      "fraction": 2.4164647334906847e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.8533518777213336,
+      "max_abs_delta": 0.09738704562187195
+     },
+     "status": "completed"
+    },
+    {
+     "error": null,
+     "ok": true,
+     "stats": {
+      "changed_parameters": 384,
+      "fraction": 2.4164647334906847e-05,
+      "fraction_denominator": "all floating checkpoint state entries, including buffers",
+      "l2_delta": 0.853351879433469,
+      "max_abs_delta": 0.09738704562187195
+     },
+     "status": "completed"
+    }
+   ],
+   "kernel_refusals": 0,
+   "refusals": [],
+   "turns": 12
+  }
+ },
+ "warnings": []
+}
