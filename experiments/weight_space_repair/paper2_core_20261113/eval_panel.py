@@ -128,7 +128,8 @@ def run(contract_path, out):
         if not todo:
             continue
         store = WeightStore(endpoint['checkpoint'], expected_sha256=endpoint['checkpoint_sha256'],
-                            editable=contract['support'], limits=PatchLimits(**contract['limits']))
+                            editable=contract['support'],
+                            limits=PatchLimits(**endpoint.get('limits', contract['limits'])))
         if endpoint.get('patch'):
             store.import_patch(Path(endpoint['patch']))
         model = build_model(cfg).cuda().eval().requires_grad_(False)
