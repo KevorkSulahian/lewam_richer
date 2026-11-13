@@ -1,3 +1,7 @@
+# Stage H complete — neither source admitted (2026-11-13)
+
+Independent helper assessment completed: 384/384 episodes, 88,143 actions, about 2.94 hours. Original baseline 46/64 versus helper 47/64: two repairs and one regression, so preservation admission failed. Rich baseline/helper both 50/64: no repairs, no regressions, and no triggered baseline failures, so failure coverage is insufficient. Neither source qualifies for downstream recovery collection/training/W1 under this contract. No dependent runs launched; $0 API spent, with the separately authorized $50 ceiling retained. Numerical readback verified 1,920 artifact and 230 input hashes. These are helper results, not weight-space repair results. Earlier live notes below are historical.
+
 # Direct-API budget update (2026-11-13)
 
 User authorized **$50 total for direct-API Astra** in the current three-stage study. See experiments/weight_space_repair/three_stage_execution_20261113/API_AUTHORIZATION.json. No paid calls yet; no subscription or paid Modal. Source/data gates, an affordable matched W0/W1 scope and validated aggregate budget enforcement remain prerequisites. The full proposed 12-session maximum could cost $115.20 in standard output alone, before inputs; completion within $50 is not promised. Existing transport conservatively reserves full context per request, so admission must be checked before launch. Older scopes remain closed. This supersedes pending-cap notes below.
