@@ -1,3 +1,7 @@
+# Stage H LIVE; durable readback prepared (2026-11-13)
+
+See experiments/weight_space_repair/three_stage_execution_20261113/STATUS.md. Native initialPID11015 with exact receipts in artifacts/research_v2/helper_assessment_20261113_v1_preparation;no duplicate. Readback-only finisher verifies/reports and commits only H_results.json/H_REPORT.md after native completion,never submits dependent compute. Check readback_launch/terminal receipts. Partition/helpergate3tests and execution-manifest2tests passed;target quality not yet approved. Direct-API cap requested asynchronously,pending. No collection/training/WSP/final evaluation launched;runall proceeds only through dependency gates.
+
 # Unified research execution: Stage H AUTHORIZED (2026-11-13)
 
 User run it all authorizes local gated plan execution. Frozen first-stage contract in experiments/weight_space_repair/three_stage_execution_20261113/H_CONTRACT.json and STAGE_H_PLAN.md:64fresh sharedHstarts,2sources×3arms,384episodes/153600actions/8h/180s each,0paid/API/retries.304seed registryH/C/D/V/T frozen;122oldcasefiles excluded. Full source-specific results;engineering collection gate2repairs,0regressions,1specificrepair,2triggeredpreservationcases. Gate is not statistical confirmation. H cannot train;later scopes depend on gates. Output artifacts/research_v2/helper_assessment_20261113_v1;exact launch/terminal receipt sibling _preparation;check before action,no duplicate. Astra direct-API dollarcap asked asynchronously,pending;no paid calls or Modal authorization.169scoped tests pass.
