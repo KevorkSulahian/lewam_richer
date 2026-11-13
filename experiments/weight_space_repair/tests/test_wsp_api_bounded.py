@@ -219,3 +219,16 @@ def test_floor_declaration_must_fit_aggregate(tmp_path):
                      unstarted_floor_usd=13.0)
     SharedLedger(tmp_path / 'z', aggregate_cap_usd=50.0, rates=RATES, sessions=sessions, create=True,
                  unstarted_floor_usd=10.0)
+
+
+def _message(text):
+    return dict(type='message', role='assistant', phase='final_answer', content=[dict(type='output_text', text=text)])
+
+
+def test_identical_repeated_final_answers_collapse_but_different_ones_stop():
+    from weight_space_repair.wsp_api_bounded import audit_response
+    base = dict(status='completed', model='gpt-6-astra', id='resp_x', usage=dict(input_tokens=1, output_tokens=1))
+    same = dict(base, output=[dict(type='reasoning'), _message('A'), dict(type='reasoning'), _message('A')])
+    assert audit_response(same)['text'] == 'A'
+    with pytest.raises(APIStop, match='ambiguous'):
+        audit_response(dict(base, output=[_message('A'), _message('B')]))

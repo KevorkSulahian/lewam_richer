@@ -54,7 +54,9 @@ def test_every_session_runs_once_despite_failures(tmp_path, monkeypatch):
     assert [w['session'] for w in completion['warnings']] == ['original_E']  # warned, not stopped
     state = json.loads((tmp_path / 'out/ledger/ledger.json').read_text())
     assert state['declared']['unstarted_floor_usd'] == 10.0
-    assert all(s['cap_usd'] == 50.0 and s['warn_usd'] == 10.0 for s in state['declared']['sessions'].values())
+    remaining = 50.0 - sum(p['charged_usd'] for p in json.loads((HERE / 'PILOT_AUTHORIZATION.json').read_text()).get('prior_attempts', []))
+    assert state['declared']['aggregate_cap_usd'] == round(remaining, 6)
+    assert all(s['cap_usd'] == round(remaining, 6) and s['warn_usd'] == 10.0 for s in state['declared']['sessions'].values())
 
 
 def test_first_call_transport_failure_stops_remaining_sessions(tmp_path, monkeypatch):

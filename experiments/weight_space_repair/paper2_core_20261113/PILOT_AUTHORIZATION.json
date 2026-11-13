@@ -19,5 +19,18 @@
   "accounting": "conservative upper bound at published 2026-11-13 rates; not an invoice",
   "retries": 0,
   "reallocation": "none; unused budget is not given to another session",
-  "setup_sha256": "a3e04a681d94b52f2c758d1fd8478a7ab1b6ebb08c20df9b4819f562e68c2ca1"
+  "setup_sha256": "a3e04a681d94b52f2c758d1fd8478a7ab1b6ebb08c20df9b4819f562e68c2ca1",
+  "prior_attempts": [
+    {
+      "run": "artifacts/research_v2/paper2_pilot_20261113_v1",
+      "charged_usd": 1.0278375,
+      "actual_usage": {
+        "input_tokens": 3976,
+        "output_tokens": 1172
+      },
+      "outcome": "original_E turn 1 completed at the provider, but the reply repeated one forward block as two identical final_answer messages; the response audit required exactly one, so the session stopped and the launcher stopped the other three (shared-infrastructure rule). Nothing was executed.",
+      "fix": "wsp_api_bounded.audit_response collapses byte-identical repeated final answers; differing ones still stop"
+    }
+  ],
+  "relaunch_rule": "One relaunch (v2) of all four sessions after the harness fix, under the remaining hard cap. original_E is restarted from turn 1, so its first reply is a second draw; disclosed in the report."
 }

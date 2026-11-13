@@ -34,9 +34,15 @@ AUTHORIZATION = HERE / 'PILOT_AUTHORIZATION.json'
 ORDER = ['original_E', 'original_F', 'rich_E', 'rich_F']
 
 
+def available_usd(auth):
+    """The $50 hard cap less the conservative charges of earlier attempts under this authorization."""
+    return round(auth['aggregate_hard_cap_usd'] - sum(p['charged_usd'] for p in auth.get('prior_attempts', [])), 6)
+
+
 def ledger_declaration(auth, sessions):
-    return dict(aggregate_cap_usd=auth['aggregate_hard_cap_usd'], rates=dict(PUBLISHED_RATES_20261113),
-                sessions={s: dict(cap_usd=auth['aggregate_hard_cap_usd'], max_calls=auth['max_api_calls_per_session'],
+    cap = available_usd(auth)
+    return dict(aggregate_cap_usd=cap, rates=dict(PUBLISHED_RATES_20261113),
+                sessions={s: dict(cap_usd=cap, max_calls=auth['max_api_calls_per_session'],
                                   warn_usd=auth['per_session_warning_usd']) for s in sessions},
                 unstarted_floor_usd=auth['unstarted_session_floor_usd'])
 
@@ -115,7 +121,7 @@ def run_one(name, spec, setup, root, ledger, auth, *, send=None, minimum=None):
             return out
         transport.complete = logged_complete
         contract = dict(feedback_protocol='complete_outcomes_v1', status='authorized_frozen', execution_enabled=True,
-            transport='openai_responses_bounded', session_id=name, session_cap_usd=auth['aggregate_hard_cap_usd'],
+            transport='openai_responses_bounded', session_id=name, session_cap_usd=available_usd(auth),
             max_llm_turns=auth['max_api_calls_per_session'],
             minimum_native_validation_episodes=minimum or budgets['min_validation_cases'],
             feedback_byte_cap=auth['feedback_byte_cap'], reserved_final_practice_units=budgets['reserved_units'],

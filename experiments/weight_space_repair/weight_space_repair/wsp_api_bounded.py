@@ -40,7 +40,8 @@ import json
 import math
 from pathlib import Path
 
-from .wsp_api import MODEL, APIStop, audit_response, post_response
+from .wsp_api import MODEL, APIStop, post_response
+from .wsp_api import audit_response as _audit_response_v1
 from .wsp_io import atomic_json
 
 FRAME_TOKENS_PER_REQUEST = 2048
@@ -76,6 +77,20 @@ RATE_KEYS = {'standard_input_usd_per_million', 'standard_output_usd_per_million'
 # output $50; >272K input tokens: 2x input/cache and 1.5x output for the full request.
 PUBLISHED_RATES_20261113 = dict(standard_input_usd_per_million=12.5, standard_output_usd_per_million=50.0,
     long_input_usd_per_million=25.0, long_output_usd_per_million=75.0, long_context_threshold_tokens=272_000)
+
+
+def audit_response(response):
+    """``wsp_api.audit_response`` plus one tolerance seen live on 2026-11-13: the model may repeat
+    its final answer as several ``final_answer`` messages. Byte-identical repeats collapse to one;
+    differing final answers still stop the session as ambiguous."""
+    output = response.get('output')
+    if isinstance(output, list):
+        finals = [o for o in output if isinstance(o, dict) and o.get('type') == 'message'
+                  and o.get('phase') == 'final_answer']
+        if len(finals) > 1 and all(f.get('content') == finals[0].get('content') for f in finals):
+            keep = id(finals[0])
+            response = dict(response, output=[o for o in output if o not in finals or id(o) == keep])
+    return _audit_response_v1(response)
 
 
 def cost_usd(input_tokens, output_tokens, rates):
