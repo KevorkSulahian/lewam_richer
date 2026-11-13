@@ -1,0 +1,139 @@
+{
+  "accounting": "conservative bound at cache-write input rate; not an invoice; cached-input discounts ignored",
+  "aggregate_cap_usd": 50.0,
+  "allocated_usd": 40.0,
+  "configurations": [
+    {
+      "feedback_byte_cap": 12000,
+      "guaranteed": {
+        "ordinary_calls_guaranteed": 3,
+        "plus_final_only": 1,
+        "worst_case_spend_usd": 6.5364
+      },
+      "historical_replay": [
+        {
+          "admitted": 8,
+          "historical_calls": 8,
+          "spend_usd": 3.3799,
+          "stop": "historical session ended"
+        },
+        {
+          "admitted": 9,
+          "historical_calls": 9,
+          "spend_usd": 3.9549,
+          "stop": "historical session ended"
+        },
+        {
+          "admitted": 8,
+          "historical_calls": 8,
+          "spend_usd": 3.5098,
+          "stop": "historical session ended"
+        }
+      ],
+      "max_output_tokens": 16000
+    },
+    {
+      "feedback_byte_cap": 8000,
+      "guaranteed": {
+        "ordinary_calls_guaranteed": 3,
+        "plus_final_only": 1,
+        "worst_case_spend_usd": 6.3864
+      },
+      "historical_replay": [
+        {
+          "admitted": 2,
+          "historical_calls": 8,
+          "spend_usd": 0.6058,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        },
+        {
+          "admitted": 5,
+          "historical_calls": 9,
+          "spend_usd": 1.7781,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        },
+        {
+          "admitted": 1,
+          "historical_calls": 8,
+          "spend_usd": 0.2843,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        }
+      ],
+      "max_output_tokens": 16000
+    },
+    {
+      "feedback_byte_cap": 12000,
+      "guaranteed": {
+        "ordinary_calls_guaranteed": 4,
+        "plus_final_only": 1,
+        "worst_case_spend_usd": 7.22
+      },
+      "historical_replay": [
+        {
+          "admitted": 8,
+          "historical_calls": 8,
+          "spend_usd": 3.3799,
+          "stop": "historical session ended"
+        },
+        {
+          "admitted": 9,
+          "historical_calls": 9,
+          "spend_usd": 3.9549,
+          "stop": "historical session ended"
+        },
+        {
+          "admitted": 8,
+          "historical_calls": 8,
+          "spend_usd": 3.5098,
+          "stop": "historical session ended"
+        }
+      ],
+      "max_output_tokens": 8000
+    },
+    {
+      "feedback_byte_cap": 8000,
+      "guaranteed": {
+        "ordinary_calls_guaranteed": 4,
+        "plus_final_only": 1,
+        "worst_case_spend_usd": 6.92
+      },
+      "historical_replay": [
+        {
+          "admitted": 2,
+          "historical_calls": 8,
+          "spend_usd": 0.6058,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        },
+        {
+          "admitted": 5,
+          "historical_calls": 9,
+          "spend_usd": 1.7781,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        },
+        {
+          "admitted": 1,
+          "historical_calls": 8,
+          "spend_usd": 0.2843,
+          "stop": "prompt/feedback exceeds the frozen byte cap"
+        }
+      ],
+      "max_output_tokens": 8000
+    }
+  ],
+  "historical_source": "../artifacts/research_v2/three_stage_diagnosis_20261110_v2",
+  "initial_prompt_byte_cap": 80000,
+  "legacy_full_context_reservation_usd": 27.45,
+  "note": "Historical replay reuses diagnosis-only sessions (different task/prompt); it estimates, not predicts, pilot usage.",
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6-astra (fetched 2026-11-13)",
+  "rates": {
+    "long_context_threshold_tokens": 272000,
+    "long_input_usd_per_million": 25.0,
+    "long_output_usd_per_million": 75.0,
+    "standard_input_usd_per_million": 12.5,
+    "standard_output_usd_per_million": 50.0
+  },
+  "session_cap_usd": 10.0,
+  "sessions": 4,
+  "status": "review_draft_not_authorization",
+  "unallocated_usd": 10.0
+}
