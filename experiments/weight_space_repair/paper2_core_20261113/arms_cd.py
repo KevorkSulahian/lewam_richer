@@ -13,6 +13,7 @@ C thirds: index mod 3 over the same sorted ids.
 Usage (from lewam/): arms_cd.py OUTPUT_DIR
 """
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -34,6 +35,8 @@ ART = HERE.parents[2].parent / 'artifacts/research_v2'
 CACHE = ART / 'history_pilot_fit_cache_v1'
 LRS = (1e-5, 3e-5, 1e-4)
 STEPS, BATCH, WINDOWS = 500, 64, 512
+if os.environ.get('ARMS_CD_SMOKE'):  # plumbing check only; output must go to scratch, never used as an arm
+    STEPS, WINDOWS, LRS = 3, 64, LRS[:1]
 NATIVE_ONLY = dict(action=1., world=0., regularization=0.)
 
 
@@ -68,6 +71,7 @@ def residual_mean(model, data, indices):
 
 @torch.no_grad()
 def heldout_loss(model, data, indices, sigreg):
+    model.eval()
     values = []
     for k in range(0, len(indices), BATCH):
         torch.manual_seed(777 + k)
