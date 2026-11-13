@@ -50,7 +50,7 @@ def setup(tmp_path, replies, *, cap=10.0, turns=4, edited=True, send=None):
         send=send or default_send)
     contract = dict(feedback_protocol='complete_outcomes_v1', status='authorized_frozen', execution_enabled=True,
         transport='openai_responses_bounded', session_id='original_E', session_cap_usd=cap, max_llm_turns=turns,
-        minimum_native_validation_episodes=4, feedback_byte_cap=12000,
+        minimum_native_validation_episodes=4, feedback_byte_cap=12000, reserved_final_practice_units=4,
         prompt_sha256=hashlib.sha256(PROMPT.encode()).hexdigest())
     kernel = type('K', (), dict(submission=patch, run=lambda self, code: dict(ok=True, executed=True)))()
     return contract, kernel, service, transport, sent, identity, ledger
@@ -122,3 +122,23 @@ def test_contract_must_match_ledger_and_transport(tmp_path):
         with pytest.raises((ValueError, PermissionError)):
             run_session({**c, **change}, tmp_path / 'never', prompt=PROMPT, kernel=k, service=s, transport=t)
     assert not (tmp_path / 'never').exists()
+
+
+def test_invalid_forward_and_reserve_violation_are_refused_not_fatal(tmp_path):
+    single = '```forward\n' + json.dumps(dict(kind='rollout', model='edited', case_ids=list(outcomes()))) + '\n```'
+    c, k, s, t, sent, *_ = setup(tmp_path, ['```forward\n{"kind": "rollout"}\n```', single, ROLLOUT, 'Kept edit.'])
+    c['reserved_final_practice_units'] = 5  # a 4-unit single-model rollout would leave only 4 of 8
+    run_session(c, tmp_path / 'session', prompt=PROMPT, kernel=k, service=s, transport=t)
+    first = json.loads(sent[1]['input'][-1]['content'])
+    second = json.loads(sent[2]['input'][-1]['content'])
+    assert first['executed'] is False and 'forward request fields' in first['error']
+    assert second['executed'] is False and 'reserved' in second['error']
+    assert endpoint(tmp_path)['endpoint_class'] == 'valid_edited'
+    assert not (tmp_path / 'requests/turn_0001.json').exists() and not (tmp_path / 'requests/turn_0002.json').exists()
+
+
+def test_reserve_must_fit_rollout_budget(tmp_path):
+    c, k, s, t, *_ = setup(tmp_path, [])
+    with pytest.raises(ValueError, match='reserved'):
+        run_session({**c, 'reserved_final_practice_units': 9}, tmp_path / 'never', prompt=PROMPT, kernel=k,
+                    service=s, transport=t)

@@ -1,0 +1,228 @@
+{
+  "access_audit": {
+    "E_subset_of_F": true,
+    "F_only": [
+      "causal_activation_ablation",
+      "causal_event_local_screen",
+      "causal_placement_oracle",
+      "causal_transport_screen"
+    ],
+    "F_only_all_causal": true,
+    "null_or_negative_results_included": [
+      "causal_event_local_screen",
+      "causal_transport_screen"
+    ]
+  },
+  "excluded": [
+    {
+      "id": "helper_assessment_H",
+      "path": "three_stage_execution_20261113/H_REPORT.md",
+      "reason": "H is assessment-only; never editor evidence"
+    },
+    {
+      "id": "prior_astra_edit_audit",
+      "path": "trajectory_audit_20261110/REPORT.md",
+      "reason": "audits an earlier Astra-written edit"
+    },
+    {
+      "id": "diagnosis_only_answers",
+      "path": "three_stage_20261110/DIAGNOSIS_RESULTS.md",
+      "reason": "earlier Astra outputs on injected faults"
+    },
+    {
+      "id": "final_test_material",
+      "path": "qualified_blind_test_20261110",
+      "reason": "old final-test material"
+    }
+  ],
+  "pending": [
+    "D practice subset (needs 64 local baseline rollouts)",
+    "rendered per-session E/F prompts with byte counts against the 80 KB initial cap"
+  ],
+  "privileged_simulator_information": "Stage flags and object/gripper geometry appear in descriptive and causal evidence; deployment remains RGB-only. Disclosed to both arms.",
+  "schema": "paper2_evidence_manifest_v1",
+  "selection_rule": "All 16 discovery starts for both sources; no case chosen by editor response.",
+  "sources": [
+    {
+      "arms": [
+        "E",
+        "F"
+      ],
+      "description": "Original source on 16 exposed discovery starts: outcomes, failure categories (10/16)",
+      "files": [
+        {
+          "bytes": 3167,
+          "path": "DISCOVERY_RESULTS.md",
+          "sha256": "876c9b09a1b6920416fcb9c18f1b635426ad878a0faefd02012747371840282f"
+        },
+        {
+          "bytes": 3345,
+          "path": "discovery_results/summary.json",
+          "sha256": "ab9bf4c19c05b5f63a7a5585e2ad556dea9cd3cdb212dd097132e5eaa7f7d881"
+        }
+      ],
+      "id": "discovery_original",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "E",
+        "F"
+      ],
+      "description": "Rich source on the same 16 starts (11/16), paired with original",
+      "files": [
+        {
+          "bytes": 4869,
+          "path": "NEW_RICH_RESULTS.md",
+          "sha256": "bcf0901f4c02ce3770bbfef7641c90eb2301d437e4412bfb9ac8f2439db963a3"
+        },
+        {
+          "bytes": 901,
+          "path": "new_rich_results/summary.json",
+          "sha256": "79e47f08699db005255de974b4e4eeeb09b97df2822d721b9e7092ac4ce56b81"
+        },
+        {
+          "bytes": 8204,
+          "path": "new_rich_results/cases.json",
+          "sha256": "d31793554230a7e486724a9a01ef47abac161311605bbc99ba5f73b633b785de"
+        }
+      ],
+      "id": "discovery_rich",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "E",
+        "F"
+      ],
+      "description": "Catalog binding exposed practice cases to hashed start states, RGB and per-step arrays served by the forward service",
+      "files": [
+        {
+          "bytes": 22464,
+          "path": "/home/hero/lewam_richer/artifacts/research_v2/three_stage_diagnosis_20261110_v1_preparation/catalog.json",
+          "sha256": "9bee6e54ef272815778fd6c13c1ac7a0273b642dd538f8f9fa6624f1ec9c99d6"
+        }
+      ],
+      "id": "discovery_trajectory_arrays",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "E",
+        "F"
+      ],
+      "description": "Descriptive first-loss/phase audit of all 32 discovery trajectories (no interventions)",
+      "files": [
+        {
+          "bytes": 5458,
+          "path": "evidence_refresh_20261111/REPORT.md",
+          "sha256": "4b1932817407d7959322c10002882ec8b4d4708b00929ce5c9556a4fd02f44cd"
+        },
+        {
+          "bytes": 86265,
+          "path": "evidence_refresh_20261111/results.json",
+          "sha256": "d101fe24e7679fb2a0a4db85d3ed2ef55ce4bd4cf712c5115b834f2c70b032ab"
+        },
+        {
+          "bytes": 33011,
+          "path": "evidence_refresh_20261111/phase_results.json",
+          "sha256": "3da158b2502c59a4edfd41d5f919d3841977f58c2df516f7389111510c0d336d"
+        }
+      ],
+      "id": "descriptive_trajectory_audit",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "E",
+        "F"
+      ],
+      "description": "Descriptive failure taxonomy from saved trajectories (transport grasp loss / held near peg / no raised grasp)",
+      "files": [
+        {
+          "bytes": 47449,
+          "path": "oracle_bottleneck_20261112/separation.json",
+          "sha256": "1c88b524c81abf0cc87d178f4b993e485a77279d1565b57acceb0ca613ad0b4b"
+        }
+      ],
+      "id": "saved_failure_separation",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "F"
+      ],
+      "description": "Fixed-input zeroing of each action-stream module (12 exposed cases x 3 frames); prediction-level, decoded frames",
+      "files": [
+        {
+          "bytes": 2425,
+          "path": "ACTIVATION_DIAGNOSTIC.md",
+          "sha256": "10bf61592f9bed7e603caa7cc2cfec456f03b045684d57d3a0f91495626ce999"
+        }
+      ],
+      "id": "causal_activation_ablation",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "F"
+      ],
+      "description": "Event-local gripper +/-1 and coordinate-4 control branches, 16 episodes: 0 repairs / 0 regressions (null)",
+      "files": [
+        {
+          "bytes": 8943,
+          "path": "three_stage_20261110/RESULTS.md",
+          "sha256": "341b1c8abbbd65a17f091226ff40893c4a4770104977d9b0737826589cff9e31"
+        },
+        {
+          "bytes": 5018,
+          "path": "three_stage_20261110/results.json",
+          "sha256": "16b9b431e47f1fc25fe0537f3dc04e7d64658337005021ec883890f4fc167178"
+        }
+      ],
+      "id": "causal_event_local_screen",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "F"
+      ],
+      "description": "XY attenuation with Z control, 120 episodes: not supported (repairs also under the Z control)",
+      "files": [
+        {
+          "bytes": 2153,
+          "path": "transport_causal_20261111/RESULTS.md",
+          "sha256": "41ef68d68e657a8971a086bb81d5df47166e412472d9f5c32d2284947d58f529"
+        },
+        {
+          "bytes": 32453,
+          "path": "transport_causal_20261111/results.json",
+          "sha256": "6074f56d03cf0e70df4306ec6220d318d93a52870e751c60b2b286931c7d176c"
+        }
+      ],
+      "id": "causal_transport_screen",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    },
+    {
+      "arms": [
+        "F"
+      ],
+      "description": "Placement oracle/release-only screen, 128 episodes: one original lead, rich regression",
+      "files": [
+        {
+          "bytes": 7698,
+          "path": "oracle_bottleneck_20261112/REPORT.md",
+          "sha256": "81d48accbd4f17d6ba6ecfcca9be22e40a35e87a216dac855562b3e214a2bda7"
+        },
+        {
+          "bytes": 98487,
+          "path": "oracle_bottleneck_20261112/results.json",
+          "sha256": "7c9be7f9f5d0e776ab064d2700a9ff25974791cb0b44d162cecbb6fbbb0c53de"
+        }
+      ],
+      "id": "causal_placement_oracle",
+      "partition": "historical exposed (discovery / earlier FIT screens); never confirmation"
+    }
+  ],
+  "status": "review_draft"
+}

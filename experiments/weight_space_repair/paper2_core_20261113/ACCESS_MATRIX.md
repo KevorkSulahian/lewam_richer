@@ -27,11 +27,10 @@ Legend: ✓ available · — not available · (n) bounded quantity per session.
 | ★ Event-local gripper/coordinate causal screen (16 episodes; null: 0 repairs / 0 regressions) | — | — | — | — | — | ✓ |
 | ★ Transport XY attenuation screen with Z control (120 episodes; not supported) | — | — | — | — | — | ✓ |
 | ★ Placement oracle/observability screen (128 episodes; one original lead, rich regression) | — | — | — | — | — | ✓ |
-| ★ Fixed-edit action-effect audit (consistent first-x effect, mixed task outcome) | — | — | — | — | — | ✓ |
 | ★ Matched random/negative controls attached to each table above | — | — | — | — | — | ✓ |
 | H helper assessment episodes | — | — | — | — | — | — |
 | C, V, T outcomes; old final-test material | — | — | — | — | — | — |
-| Astra outputs from earlier sessions (diagnosis answers, prior edits) | — | — | — | — | — | — |
+| Astra outputs from earlier sessions (diagnosis answers, prior edits, and audits of those edits such as `trajectory_audit_20261110`) | — | — | — | — | — | — |
 
 F's tables are **pre-existing, independently produced** diagnostics. They are
 provided in full, including the null and negative ones; F is not cancelled or

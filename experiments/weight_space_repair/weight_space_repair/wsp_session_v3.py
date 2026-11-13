@@ -44,6 +44,24 @@ def _validated_episodes(service, current):
                 for case in r['request']['case_ids']})
 
 
+def _admit_forward(body, service, reserved):
+    """Parse a forward block and protect the final-validation reserve; refusals are fed back, not executed."""
+    try:
+        request = json.loads(body)
+    except json.JSONDecodeError as exc:
+        return None, f'invalid JSON: {exc}'
+    if not isinstance(request, dict):
+        return None, 'forward block must be a JSON object'
+    if request.get('kind') == 'rollout' and request.get('model') != 'both' and isinstance(request.get('case_ids'), list):
+        spent = sum(r['units'] for p in Path(service.directory).glob('*.json')
+                    if (r := json.loads(p.read_text())).get('kind') == 'rollout')
+        cost = len(request['case_ids'])
+        if service.budgets['rollout'] - spent - cost < reserved:
+            return None, (f'{reserved} rollout units are reserved for paired (model=both) validation of the '
+                          'submitted candidate')
+    return request, None
+
+
 def _submit(output, *, index, thread, kernel, service, minimum):
     if kernel.submission is None:
         return _endpoint(output, 'rejected', turns=index, reason='final reply without a saved candidate')
@@ -79,6 +97,9 @@ def run_session(contract, output, *, prompt, kernel, service, transport):
         raise ValueError('explicit positive turn budget and native validation minimum required')
     if contract.get('feedback_byte_cap') != transport.max_feedback_bytes:
         raise ValueError('feedback cap differs from transport')
+    reserved = contract.get('reserved_final_practice_units')
+    if type(reserved) is not int or not 0 <= reserved <= service.budgets.get('rollout', -1):
+        raise ValueError('explicit reserved final-validation units within the rollout budget required')
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
     atomic_json(output / 'intent.json', contract)
@@ -127,12 +148,23 @@ def run_session(contract, output, *, prompt, kernel, service, transport):
             if kind == 'python':
                 result = kernel.run(body)
             else:
-                request = json.loads(body)
                 request_id = f'turn_{index:04d}'
-                result = service.dispatch(request_id, request)
+                request, refusal = _admit_forward(body, service, reserved)
+                if refusal is None:
+                    try:
+                        result = service.dispatch(request_id, request)
+                    except (ValueError, PermissionError) as exc:
+                        if (Path(service.directory) / f'{request_id}.json').exists():
+                            raise  # dispatched then failed: infrastructure, never refunded
+                        refusal = f'{type(exc).__name__}: {exc}'
+                if refusal is not None:
+                    request = None
+                    result = dict(ok=False, executed=False, error=f'forward request refused before dispatch: {refusal}')
+                    atomic_json(directory / 'refusal.json', dict(body=body, **result))
             atomic_json(directory / 'result.json', result)
             cap = transport.max_feedback_bytes - len(FINAL_NOTICE.encode())  # room for a later final notice
-            if kind == 'forward' and request['kind'] == 'rollout' and result.get('inference_dispatched') is not False:
+            if (kind == 'forward' and request is not None and request['kind'] == 'rollout'
+                    and result.get('inference_dispatched') is not False):
                 receipt = json.loads((Path(service.directory) / f'{request_id}.json').read_text())
                 if receipt['status'] != 'complete' or receipt['request'] != request or receipt['result'] != result:
                     raise ValueError('completed forward receipt does not bind feedback')
