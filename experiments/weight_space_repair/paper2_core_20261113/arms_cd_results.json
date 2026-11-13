@@ -1,0 +1,356 @@
+{
+  "original": {
+    "C": [
+      {
+        "replica": 0,
+        "residual_mean": [
+          -0.010396180674433708,
+          -0.02922876551747322,
+          -0.0018450010102242231,
+          -0.015594858676195145,
+          0.007118789944797754,
+          -0.017692046239972115,
+          -0.004904397297650576
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.03995927525514182,
+          "max_abs_delta": 0.02922876551747322
+        }
+      },
+      {
+        "replica": 1,
+        "residual_mean": [
+          -0.01711990125477314,
+          -0.03498318791389465,
+          0.007681119255721569,
+          -0.018466545268893242,
+          0.021392449736595154,
+          -0.02398827113211155,
+          -0.006116077303886414
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.05465718308855333,
+          "max_abs_delta": 0.03498318791389465
+        }
+      },
+      {
+        "replica": 2,
+        "residual_mean": [
+          -0.02223813720047474,
+          -0.03262297064065933,
+          -0.004122512880712748,
+          -0.006528893020004034,
+          0.005578046198934317,
+          -0.017528673633933067,
+          -0.007865489460527897
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.04492938263288852,
+          "max_abs_delta": 0.03262297064065933
+        }
+      }
+    ],
+    "D": [
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.28529198095202446,
+            "heldout_before": 0.28573409281671047,
+            "lr": 1e-05,
+            "seconds": 130.2844423600036
+          },
+          {
+            "heldout_after": 0.28806382417678833,
+            "heldout_before": 0.28573409281671047,
+            "lr": 3e-05,
+            "seconds": 126.72280874400167
+          },
+          {
+            "heldout_after": 0.2948797196149826,
+            "heldout_before": 0.28573409281671047,
+            "lr": 0.0001,
+            "seconds": 127.46291348600062
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 0,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778112,
+          "fraction": 0.11189439948428616,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.34243936470328834,
+          "max_abs_delta": 0.0015097176656126976
+        },
+        "status": "exported"
+      },
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.28526147082448006,
+            "heldout_before": 0.28573409281671047,
+            "lr": 1e-05,
+            "seconds": 130.18195168700186
+          },
+          {
+            "heldout_after": 0.28758833929896355,
+            "heldout_before": 0.28573409281671047,
+            "lr": 3e-05,
+            "seconds": 133.97394516799977
+          },
+          {
+            "heldout_after": 0.2954044993966818,
+            "heldout_before": 0.28573409281671047,
+            "lr": 0.0001,
+            "seconds": 142.00723242799722
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 1,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778109,
+          "fraction": 0.11189421069797885,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.346539976960409,
+          "max_abs_delta": 0.0016519278287887573
+        },
+        "status": "exported"
+      },
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.28525951877236366,
+            "heldout_before": 0.28573409281671047,
+            "lr": 1e-05,
+            "seconds": 141.49834486000327
+          },
+          {
+            "heldout_after": 0.2884203139692545,
+            "heldout_before": 0.28573409281671047,
+            "lr": 3e-05,
+            "seconds": 146.80732224199892
+          },
+          {
+            "heldout_after": 0.29672996513545513,
+            "heldout_before": 0.28573409281671047,
+            "lr": 0.0001,
+            "seconds": 146.0311644100002
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 2,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778111,
+          "fraction": 0.11189433655551705,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.3340813052638562,
+          "max_abs_delta": 0.0017033405601978302
+        },
+        "status": "exported"
+      }
+    ]
+  },
+  "rich": {
+    "C": [
+      {
+        "replica": 0,
+        "residual_mean": [
+          -0.0037103721406310797,
+          -0.021933188661932945,
+          0.0029556136578321457,
+          -0.026646679267287254,
+          0.026276009157299995,
+          -0.008488509804010391,
+          0.0004268180055078119
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.04445535415941085,
+          "max_abs_delta": 0.026646679267287254
+        }
+      },
+      {
+        "replica": 1,
+        "residual_mean": [
+          -0.007475376129150391,
+          -0.026578878983855247,
+          0.014980874955654144,
+          -0.034143686294555664,
+          0.04803049564361572,
+          -0.02153860777616501,
+          -0.0013404490891844034
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.07017957535620241,
+          "max_abs_delta": 0.04803049564361572
+        }
+      },
+      {
+        "replica": 2,
+        "residual_mean": [
+          -0.009800302796065807,
+          -0.027638711035251617,
+          0.013941383920609951,
+          -0.023157412186264992,
+          0.033577751368284225,
+          -0.009934925474226475,
+          -0.0029974342323839664
+        ],
+        "stats": {
+          "changed_parameters": 7,
+          "fraction": 4.4050138370923937e-07,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.053157547915464724,
+          "max_abs_delta": 0.033577751368284225
+        }
+      }
+    ],
+    "D": [
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.2902693413197994,
+            "heldout_before": 0.29461763612926006,
+            "lr": 1e-05,
+            "seconds": 142.40016867999657
+          },
+          {
+            "heldout_after": 0.2915596589446068,
+            "heldout_before": 0.29461763612926006,
+            "lr": 3e-05,
+            "seconds": 142.6883158260025
+          },
+          {
+            "heldout_after": 0.2981339432299137,
+            "heldout_before": 0.29461763612926006,
+            "lr": 0.0001,
+            "seconds": 150.55145205799636
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 0,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778113,
+          "fraction": 0.11189446241305526,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.3971263096696324,
+          "max_abs_delta": 0.0016668587923049927
+        },
+        "status": "exported"
+      },
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.290302911773324,
+            "heldout_before": 0.29461763612926006,
+            "lr": 1e-05,
+            "seconds": 142.53204832199845
+          },
+          {
+            "heldout_after": 0.29148500598967075,
+            "heldout_before": 0.29461763612926006,
+            "lr": 3e-05,
+            "seconds": 144.17942708000191
+          },
+          {
+            "heldout_after": 0.29865823686122894,
+            "heldout_before": 0.29461763612926006,
+            "lr": 0.0001,
+            "seconds": 144.58126320099836
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 1,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778108,
+          "fraction": 0.11189414776920975,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.4013367582270596,
+          "max_abs_delta": 0.0016782674938440323
+        },
+        "status": "exported"
+      },
+      {
+        "candidates": [
+          {
+            "heldout_after": 0.2904074713587761,
+            "heldout_before": 0.29461763612926006,
+            "lr": 1e-05,
+            "seconds": 147.9795365309983
+          },
+          {
+            "heldout_after": 0.2925039082765579,
+            "heldout_before": 0.29461763612926006,
+            "lr": 3e-05,
+            "seconds": 148.148021549001
+          },
+          {
+            "heldout_after": 0.3011459857225418,
+            "heldout_before": 0.29461763612926006,
+            "lr": 0.0001,
+            "seconds": 147.40564317900134
+          }
+        ],
+        "d_limits": {
+          "max_abs_delta": 5.0,
+          "max_changed_parameters": 1778119,
+          "max_fraction": 1.0,
+          "max_l2_delta": 53.0
+        },
+        "seed": 2,
+        "selected_lr": 1e-05,
+        "stats": {
+          "changed_parameters": 1778114,
+          "fraction": 0.11189452534182436,
+          "fraction_denominator": "all floating checkpoint state entries, including buffers",
+          "l2_delta": 0.39522085431156717,
+          "max_abs_delta": 0.001816844567656517
+        },
+        "status": "exported"
+      }
+    ]
+  }
+}
