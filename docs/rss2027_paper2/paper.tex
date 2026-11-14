@@ -32,6 +32,13 @@ We use LeWAM~\cite{fu2026lewam}, a world-and-action model with a Diffusion-Polic
 All seeds belong to disjoint, pre-registered ranges. Sixteen historical \emph{discovery} starts (exposed in earlier work, both sources) and a 32-start \emph{D} range serve as editor practice; four D starts per source (the two lowest-index failures and successes of one frozen-source rollout) were added by a rule fixed before any session. A helper-assessment range, a validation range for numerical checks, and a 64-start test range are never shown to editors; the test range remains sealed. Confirmation uses a separately frozen \emph{panel} of 300 new starts, disjoint from every seed used elsewhere, each with one fixed flow-noise seed shared by all endpoints.
 
 \section{Method}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{workflow.pdf}
+\caption{Study workflow. An editor session sees only exposed practice starts. Its submitted patch, and the non-LLM comparison arms, are evaluated on a separately frozen panel of new starts with paired flow noise and a pre-fixed analysis.}
+\label{fig:workflow}
+\end{figure*}
+Fig.~\ref{fig:workflow} summarizes the study.
+
 \subsection{Editor sessions (arms E and F)}
 Each session gives GPT-6 Astra (maximum reasoning effort, direct API) a persistent CPU kernel holding every tensor of one source (torch/numpy only, no file or network access, 300\,s and 8\,GiB per cell). The editor may write only to the 36 action-stream and action-head tensors (1,778,119 entries, 11.2\% of floating state); the encoder and state stream are frozen. Cumulative limits are at most 65,536 changed entries, $|\Delta|\leq5$ per entry, and $\|\Delta\|_2\leq53$, about the norm of the whole support. Through a forward service the editor can request 16 \emph{snapshot} units (predicted action chunks at saved decision points, original versus edited) and 16 \emph{rollout} units (closed-loop episodes on practice starts with complete per-case outcomes, never truncated). An edit is accepted only after a paired original/edited rollout of that exact edit on at least four practice states; eight rollout units are reserved for this. Sessions last at most 12 turns with a \$10 warning threshold per session.
 
@@ -48,7 +55,7 @@ The endpoint list, the per-endpoint limits, and the analysis script were frozen 
 Before this protocol, two natural-failure sessions under an earlier harness tested edits (a 1,536-entry MLP edit and a gripper-flow bias) and reverted both after failed native checks. In an injected-fault audit, the editor localized the injected tensor top-1 in the one valid case, and reported no anomaly in two unchanged controls. A practice improvement from an earlier edit did not replicate on eight fresh starts ($-12.5$\pp, paired bootstrap 95\% CI $[-50,+25]$). Hand-designed causal screens of candidate mechanisms were null or mixed. These results motivated the pre-specified controls below; all used exposed starts.
 
 \subsection{Pilot sessions}
-Table~\ref{tab:pilot} summarizes the four pilot sessions (one per source and arm; 48 API calls, \$19.51 at published rates, plus \$1.03 for a first attempt stopped at turn one). Each session took 19--24 minutes, about half spent waiting for the editor and half on closed-loop rollouts; kernel computation and snapshots took under 30\,s per session. All three submitted edits target block~3 of the action stream: original/E rescales the lateral contributions of eight failure-selective MLP neurons; rich/E removes a rank-one direction from action-attention head~0's output projection, computed as a failure-minus-control mean difference; rich/F triples the output columns of two MLP neurons. Each editor verified with snapshots that its edit changed the targeted action components. original/F tested a 385-entry edit, observed two practice regressions, and reverted to unchanged weights. Two editors (original/E, rich/F) stated on the final turn that their own criterion called for reverting, but the final turn cannot execute code; we evaluate their edits as submitted.
+Table~\ref{tab:pilot} summarizes the four pilot sessions (one per source and arm; 48 API calls, \$19.51 at published rates, plus \$1.03 for a first attempt stopped at turn one). Each session took 19--24 minutes, about half spent waiting for the editor and half on closed-loop rollouts; kernel computation and snapshots took under 30\,s per session. All three submitted edits target block~3 of the action stream: original/E rescales the lateral contributions of eight failure-selective MLP neurons; rich/E removes a rank-one direction from action-attention head~0's output projection, computed as a failure-minus-control mean difference; rich/F triples the output columns of two MLP neurons. Fig.~\ref{fig:footprint} shows where each edit sits: sparse neuron edits for original/E and rich/F, and a dense edit confined to one attention head for rich/E. Each editor verified with snapshots that its edit changed the targeted action components. original/F tested a 385-entry edit, observed two practice regressions, and reverted to unchanged weights. Two editors (original/E, rich/F) stated on the final turn that their own criterion called for reverting, but the final turn cannot execute code; we evaluate their edits as submitted.
 
 \begin{table}[t]
 \caption{Pilot endpoints. Practice checks are editor-chosen paired rollouts (unedited$\to$edited successes) and partly overlap states used to build the edit.}
@@ -62,6 +69,12 @@ rich/E & \code{out\_action.weight} & 9,216 & 0.648 & \$4.41 & 1/6$\to$3/6\\
 rich/F & \code{mlp\_action.3.weight} & 384 & 0.853 & \$5.56 & 2/6$\to$3/6\\\bottomrule
 \end{tabular}
 \end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{footprint.pdf}
+\caption{Where each submitted edit sits. Bars show the $\ell_2$ norm of the weight change per input column of the edited block-3 tensor (MLP hidden neurons, or attention-output input dimensions). All other tensors are unchanged.}
+\label{fig:footprint}
+\end{figure}
 
 \subsection{Independent panel, stage 1}
 Evaluating 26 endpoints on all 300 panel starts would require about 60 GPU-hours on our hardware. After a pause, we froze a nested first stage before resuming: 12 endpoints (both sources, the three submitted edits, the first random control of each, and the first C and D replica per source) on panel starts 0--99. Replicas were chosen by index. The stage comprises 1,200 episodes with no errors: 100 unedited-original episodes reused from the paused run and 1,100 new ones, which took about seven hours on one laptop GPU. Fig.~\ref{fig:panel} and Table~\ref{tab:panel} report every endpoint.

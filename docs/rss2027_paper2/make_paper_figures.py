@@ -1,4 +1,5 @@
-"""Paper 2 figure from committed results only (panel_stage1_results.json, pilot_results.json). $0, no GPU.
+"""Paper 2 figures from committed results only (panel_stage1_results.json, pilot_results.json,
+edit_footprints.json). $0, no GPU. Writes panel.pdf, footprint.pdf, workflow.pdf.
 
 Usage (from lewam/): <python with matplotlib> docs/rss2027_paper2/make_paper_figures.py
 """
@@ -14,7 +15,7 @@ CORE = HERE.parents[1] / 'experiments/weight_space_repair/paper2_core_20261113'
 panel = json.loads((CORE / 'panel_stage1_results.json').read_text())['endpoints']
 pilot = json.loads((CORE / 'pilot_results.json').read_text())['sessions']
 INK, MUTE, BAND = '#222222', '#8a847e', '#efede9'
-plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'Times', 'DejaVu Serif'],
+plt.rcParams.update({'font.family': 'serif', 'font.serif': ['STIXGeneral', 'DejaVu Serif'], 'mathtext.fontset': 'stix',
                      'font.size': 7.5, 'pdf.fonttype': 42, 'axes.edgecolor': '#cccccc'})
 
 
@@ -54,5 +55,59 @@ for ax, src in zip(axes, rows):
         ax.spines[s].set_visible(False)
     ax.tick_params(length=0)
 axes[1].set_xlabel('success on panel starts 0–99 (%), Wilson 95%')
-fig.savefig(HERE.parent.parent.parent / 'artifacts' / 'paper2_paper_build' / 'panel_preview.png', dpi=250, bbox_inches='tight'); fig.savefig(HERE / 'panel.pdf', bbox_inches='tight', pad_inches=0.02)
+fig.savefig(HERE / 'panel.pdf', bbox_inches='tight', pad_inches=0.02)
 print('wrote', HERE / 'panel.pdf')
+
+
+# ---- where each edit sits (Fig. footprint) --------------------------------------------------
+fp = json.loads((HERE / 'edit_footprints.json').read_text())
+fig, axes = plt.subplots(3, 1, figsize=(3.45, 1.95), gridspec_kw=dict(hspace=1.25))
+for ax, (s, v) in zip(axes, fp.items()):
+    col = v['column_norms']; idx = [i for i, x in enumerate(col) if x > 0]; n = len(col)
+    ax.bar(idx, [col[i] for i in idx], width=max(1.0, n / 130), color=INK, lw=0)
+    ax.set_xlim(-2, n + 1); ax.set_ylim(0, max(col) * 1.45); ax.set_yticks([])
+    short = v['tensor'].replace('blocks.3.', '')
+    unit = 'hidden neuron' if n == 768 else 'input dimension, 0–191 (head 0 = dims 0–47)'
+    ax.set_title(f"{s.replace('_', '/')}: {short}, {v['entries']:,} entries in {len(idx)} columns, "
+                 f"$\\|\\Delta\\|_2$={v['l2']:.2f}", loc='left', fontsize=6.6, pad=2)
+    ax.set_xlabel(unit if n != 768 else f'{unit} (0–{n - 1})', fontsize=6.2, color=MUTE, labelpad=1)
+    ax.tick_params(length=0, labelsize=6.2, colors=MUTE)
+    for sp in ('top', 'right', 'left'):
+        ax.spines[sp].set_visible(False)
+    if len(idx) <= 8:
+        groups = []
+        for i in idx:
+            (groups[-1].append(i) if groups and i - groups[-1][-1] < 25 else groups.append([i]))
+        for g in groups:
+            ax.text(sum(g) / len(g), max(col[i] for i in g) * 1.03, ', '.join(map(str, g)), fontsize=5.6,
+                    color=MUTE, ha='center', va='bottom')
+fig.savefig(HERE / 'footprint.pdf', bbox_inches='tight', pad_inches=0.02)
+
+# ---- study workflow (Fig. workflow) ---------------------------------------------------------
+from matplotlib.patches import FancyBboxPatch
+fig, ax = plt.subplots(figsize=(7.1, 1.95)); ax.set_xlim(-0.5, 100.5); ax.set_ylim(-2.8, 27); ax.axis('off')
+
+
+def box(x, y, w, h, title, body, strong=False):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.3,rounding_size=0.8',
+                                fc='#f6f5f2' if not strong else '#ffffff', ec=INK if strong else '#b9b4ae', lw=0.8))
+    ax.text(x + 0.8, y + h - 1.2, title, fontsize=7, fontweight='bold', va='top', color=INK)
+    ax.text(x + 0.8, y + h - 4.4, body, fontsize=6.1, va='top', color='#444444', linespacing=1.3)
+
+
+def arrow(x0, y0, x1, y1, both=False):
+    ax.annotate('', xy=(x1, y1), xytext=(x0, y0),
+                arrowprops=dict(arrowstyle='<|-|>' if both else '-|>', color=INK, lw=0.8, mutation_scale=7))
+
+
+box(0, 12.5, 18, 14, 'Evidence (exposed)', '16 discovery + 4 D\npractice starts: outcomes,\ntrajectories, failure labels\nF only: + 4 causal tables')
+box(21.5, 12.5, 27, 14, 'Editor session (E or F)', 'GPT-6 Astra $\\leftrightarrow$ CPU kernel holding\nall weights; writes only 36 action\ntensors ($\\leq$65,536 entries, $\\|\\Delta\\|_2\\leq$53)\n$\\leq$12 turns, \\$10 warning', strong=True)
+box(21.5, -2.3, 27, 11.3, 'Forward service (native sim)', '16 snapshot units: action chunks\n16 rollout units: paired episodes,\ncomplete per-case outcomes')
+box(51.5, 12.5, 19, 14, 'Submission', 'hashed patch, accepted\nonly after a paired check\non $\\geq$4 practice states\n(or unchanged weights)')
+box(73.5, 12.5, 26, 14, 'Frozen independent panel', '300 new starts, one flow seed\neach, shared by all endpoints\nstage 1: starts 0–99; pre-fixed\nWilson + exact McNemar vs A', strong=True)
+box(73.5, -2.3, 26, 11.3, 'Comparison arms (no LLM)', 'A unedited; B random, norm-matched\nC bias calibration (demos)\nD gradient adaptation (demos)')
+arrow(18.6, 19, 20.9, 19); arrow(49.1, 19, 50.9, 19); arrow(71.1, 19, 72.9, 19)
+arrow(35, 9.6, 35, 12.0, both=True); arrow(86.5, 9.6, 86.5, 12.0)
+ax.text(51.5, 4.5, 'Editors see practice starts only.\nHelper, validation, test and\npanel starts are never shown.', fontsize=6, color=MUTE, va='center', style='italic')
+fig.savefig(HERE / 'workflow.pdf', bbox_inches='tight', pad_inches=0.02)
+print('wrote panel.pdf footprint.pdf workflow.pdf')
