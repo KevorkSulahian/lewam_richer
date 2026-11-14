@@ -1,3 +1,7 @@
+# Paper 2 panel-K STAGE 1 COMPLETE (2026-11-15 00:44 +04)
+
+Read experiments/weight_space_repair/paper2_core_20261113/PANEL_RESULTS.md (panel_stage1_results.json from pre-fixed analyze_panel.py). 12 endpoints x starts 0-99, 1,200 rows, 0 errors, $0. A_original 76, A_rich 71; original_E 76 (+4/-4), rich_E 70 (+8/-9), rich_F 67 (+4/-8); B0 controls 76/71/71; C r0 71/73; D s0 73/76; all McNemar p >= 0.125. No edit improves; practice gains did not replicate. Stages 2/3 not run and not decided; any launch needs a recorded time-based decision first. Paid spend unchanged at $20.54 of $50.
+
 # Paper 2 panel-K STAGE 1 running (2026-11-14 17:38 +04)
 
 Frozen PANEL_K_EVAL_CONTRACT_stage1.json (commit b3afe84): 12 endpoints x panel starts 0-99, nested in the full 26-endpoint contract; see paper2_core_20261113/STAGED_EVAL_PLAN.md. Resumed into artifacts/research_v2/paper2_panel_K_eval_20261114_v1 (pid in _operator/launch_receipt_stage1.json); reuses A_original 0-99; ~1,100 new episodes, ~7.6 h, $0. On completion: completion_paper2_panel_K_stage1.json, then analyze_panel.py with the stage-1 contract. Stage 2/3 not authorized to start automatically; decision by time/deadline, recorded before launch.

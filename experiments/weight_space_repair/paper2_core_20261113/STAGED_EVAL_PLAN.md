@@ -1,11 +1,11 @@
-# Panel-K staged evaluation plan (2026-11-14; stage 1 FROZEN)
+# Panel-K staged evaluation plan (2026-11-14; stage 1 FROZEN, COMPLETE 2026-11-15 — see `PANEL_RESULTS.md`)
 
 Status: **stage 1 frozen** as `PANEL_K_EVAL_CONTRACT_stage1.json` (built by `build_stage_contract.py`,
 committed before resuming). Stages 2 and 3 are defined in the same builder but have not been run.
 Correction: the earlier draft said "11 endpoints" for stage 1, but its own list has 12 (5 main + 3 B0 + 2 C + 2 D).
 The frozen contract uses those 12. The user paused the full 26-endpoint evaluation and asked to
-"continue later on a smaller set with the option of going larger". This plan must be turned into a frozen,
-committed amendment to `PANEL_K_EVAL_CONTRACT.json` **before** the evaluator is resumed. $0 (local GPU only).
+"continue later on a smaller set with the option of going larger". Stage 1 was frozen and committed before the
+resume, and finished 2026-11-15 00:44 (+04) with 0 error rows. $0 (local GPU only).
 
 ## Where things stand
 

@@ -7,8 +7,8 @@ be developed. Before any submission: anonymize (no repository links, names or
 logs with identifying metadata), re-check the CFP and dual-submission policy,
 verify every citation, and check overlap with Paper 1.
 
-Updated 2026-11-14: the P2 pilot is measured (`PILOT_RESULTS.md`). Bracketed **[PENDING]** items now depend
-on the panel-K evaluation, which is paused (`STAGED_EVAL_PLAN.md`). No sentence may be upgraded from pending
+Updated 2026-11-15: the P2 pilot is measured (`PILOT_RESULTS.md`) and panel-K stage 1 is measured
+(`PANEL_RESULTS.md`: 12 endpoints × 100 independent starts, $0). Remaining **[PENDING]** items depend on later stages. No sentence may be upgraded from pending
 to measured without a receipt.
 
 ---
@@ -33,7 +33,8 @@ with and without causal diagnostics. They run on two related checkpoints with
 paired starts and flow noise. Preliminary evidence: earlier sessions localized
 an injected fault but produced no retained natural repair. Causal screens of
 candidate mechanisms were null or mixed. In a four-session pilot, the editor submitted three edits and one
-self-reverted endpoint. [PENDING: independent panel outcomes vs controls.]
+self-reverted endpoint. On 100 independent starts no edit improved success over the unedited policy
+(0, −1 and −4 pp; all p ≥ 0.39) or over norm-matched random edits, and practice-set gains did not replicate.
 
 ## 1. Introduction (≈0.75 page)
 
@@ -84,7 +85,8 @@ partitions H/C/D/V/T shown as disjoint seed ranges.
 | A practice improvement did not replicate | calibration audit (injected-bias rich copy): fixed LLM edit vs injected copy on 8 fresh starts −12.5 pp, paired bootstrap 95% CI [−50, +25] pp; 1 repair, 2 regressions | `trajectory_audit_20261110/REPORT.md` |
 | Candidate mechanisms: causal screens | event-local gripper offsets 0 repairs/0 regressions; XY attenuation original 10/15→9/15, rich 11/15→11/15, repairs also under Z control; placement oracle one original repair, rich regression | `three_stage_20261110/RESULTS.md`, `transport_causal_20261111/RESULTS.md`, `oracle_bottleneck_20261112/REPORT.md` |
 | E/F pilot endpoints (practice states, editor-chosen, n=6–7) | original_E edited (1/7→1/7); original_F self-reverted after 2/7→0/7; rich_E edited (1/6→3/6, 2 repairs, 0 regressions); rich_F edited (2/6→3/6, 1 repair). 48 API calls, $19.51 (+$1.03 for the aborted v1). Two editors said they wanted to revert but the final turn cannot execute | `PILOT_RESULTS.md` |
-| Independent panel (300 starts, 26 endpoints) | **[PENDING]** paused; staged smaller set planned | `STAGED_EVAL_PLAN.md` |
+| Independent panel, stage 1 (100 starts, 12 endpoints) | A 76/71; original_E 76 (+4/−4); rich_E 70 (+8/−9); rich_F 67 (+4/−8); B0 controls 76/71/71; C 71/73; D 73/76 (n=100 each, all p ≥ 0.125). 0 error rows | `PANEL_RESULTS.md` |
+| Independent panel, stages 2–3 | **[PENDING]** not run; decision by time, not results | `STAGED_EVAL_PLAN.md` |
 
 Figure 2: paired outcome grid for discovery starts (existing plots). Figure 3:
 causal-screen outcomes with controls. Do not present a favorable seed or case.
@@ -120,9 +122,9 @@ and an exposed practice pool. Accounting is a conservative bound, not an invoice
 | Claim | Status | Evidence | Allowed wording |
 |---|---|---|---|
 | Harness gives full tensor access, bounded spend, complete feedback | Built; unit/mock/replay verified | `HARNESS_ACCEPTANCE.md` | "we implement and test" |
-| Astra repairs natural failures | **Not supported** | none yet | must not appear |
-| Causal diagnostics help (F > E) | **Untested** | pilot n=1 per cell; panel pending | "we test whether" |
-| Editor's practice gains predict independent gains | **Untested** | pilot practice checks only; panel pending | must not be implied |
+| Astra repairs natural failures | **Not supported** (stage 1: 0/3 edits improve) | `PANEL_RESULTS.md` | "no edit improved success" |
+| Causal diagnostics help (F > E) | **Untested** | n=1 session per cell; rich F−E −3 pp uninformative | "we test whether" |
+| Editor's practice gains predict independent gains | **Not supported** (n=1/cell) | rich_E 1/6→3/6 practice, −1 pp panel; rich_F 2/6→3/6, −4 pp | "practice gains did not replicate" |
 | Injected faults can be localized | 1/1 valid injected audit (n=1) | diagnosis results | "in one audit" |
 | Prior candidate mechanisms do not repair | screens null/mixed on exposed data | causal reports | "in bounded screens" |
 | Generality beyond Square/LeWAM | **Not supported** | — | must not appear |

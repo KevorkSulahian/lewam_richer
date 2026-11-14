@@ -2,7 +2,7 @@
 
 Implements [`PAPER2_COMPLETION_PLAN_20261113.md`](../PAPER2_COMPLETION_PLAN_20261113.md).
 
-## Current status (2026-11-14) — resume here
+## Current status (2026-11-15) — resume here
 
 1. **P2 pilot complete** ([`PILOT_RESULTS.md`](PILOT_RESULTS.md)). original_E, rich_E and rich_F submitted
    edits. original_F reverted to unchanged weights. Spend $20.54 of the $50 hard cap. Practice outcomes only.
@@ -11,13 +11,12 @@ Implements [`PAPER2_COMPLETION_PLAN_20261113.md`](../PAPER2_COMPLETION_PLAN_2026
    - Arm B: 9 norm-matched random controls in `artifacts/research_v2/paper2_arm_b_20261114_v1`.
    - Arms C/D: `arms_cd.py`, results in [`arms_cd_results.json`](arms_cd_results.json). All D seeds selected
      LR 1e-5.
-3. **Panel-K evaluation paused by the user.**
-   - The full contract [`PANEL_K_EVAL_CONTRACT.json`](PANEL_K_EVAL_CONTRACT.json) has 26 endpoints × 300
-     starts.
-   - 163 A_original rows exist. No edit or control endpoint has outcomes yet.
-4. **Next:** freeze the staged smaller set from [`STAGED_EVAL_PLAN.md`](STAGED_EVAL_PLAN.md) (draft), then
-   resume. After that, run [`analyze_panel.py`](analyze_panel.py) and update the
-   [`PAPER2_STAGE1_SKELETON.md`](PAPER2_STAGE1_SKELETON.md) claim table.
+3. **Panel-K stage 1 complete** ([`PANEL_RESULTS.md`](PANEL_RESULTS.md)): 12 endpoints × 100 independent
+   starts, 0 errors, $0. No LLM edit improved success (original_E 0 pp, rich_E −1 pp, rich_F −4 pp vs A; none
+   better than its random control). Practice gains did not replicate.
+4. **Next:** draft the Stage 1 paper from [`PAPER2_STAGE1_SKELETON.md`](PAPER2_STAGE1_SKELETON.md). Stages 2–3
+   of [`STAGED_EVAL_PLAN.md`](STAGED_EVAL_PLAN.md) are optional, need a recorded time-based decision first, and
+   are local ($0).
 
 | File | Purpose |
 |---|---|
