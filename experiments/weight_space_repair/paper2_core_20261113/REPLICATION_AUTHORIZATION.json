@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-15",
+  "user_authorization": [
+    "(agent proposed) about 5 more sessions would fit in the remaining $29.46, giving the rich source three sessions each for E and F",
+    "im chill with extra session to finish the paper and get it into a space that will let it be accepted"
+  ],
+  "scope": "Paper 2 P3-partial replication: four new sessions rich_E_r2, rich_F_r2, rich_E_r3, rich_F_r3 (fixed order, one run each) with the byte-identical pilot recipe (same SETUP.json, prompts, catalogs, budgets, limits). Together with pilot rich_E/rich_F this gives n=3 sessions per rich cell. Original source not replicated (budget). Afterwards: local $0 arm-B controls and panel evaluation of new endpoints on starts 0-99 under a separately frozen contract.",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "transport": "direct OpenAI Responses API via wsp_api_bounded.BoundedResponsesTransport; no subscription, no paid Modal",
+  "aggregate_hard_cap_usd": 50.0,
+  "aggregate_cap_source": "same $50 direct-API ceiling as PILOT_AUTHORIZATION.json; the user gave no new dollar figure, so this run may only use the remainder",
+  "per_session_warning_usd": 10.0,
+  "per_session_rule": "$10 per session is recorded as a warning in the ledger and printed; it never stops a session",
+  "unstarted_session_floor_usd": 7.0,
+  "unstarted_floor_rule": "Admission keeps $7 available for each declared session that has not made a call (4 x 7 = 28 <= 29.46). Pilot sessions cost $4.41-5.56; worst-case reservation is about $1.6 per call. Chosen by the agent; disclosed.",
+  "max_api_calls_per_session": 12,
+  "max_output_tokens": 16000,
+  "initial_prompt_byte_cap": 80000,
+  "feedback_byte_cap": 12000,
+  "api_timeout_seconds": 900,
+  "accounting": "conservative upper bound at published 2026-11-13 rates; not an invoice",
+  "retries": 0,
+  "reallocation": "none",
+  "setup_sha256": "a3e04a681d94b52f2c758d1fd8478a7ab1b6ebb08c20df9b4819f562e68c2ca1",
+  "sessions": {
+    "rich_E_r2": "rich_E",
+    "rich_F_r2": "rich_F",
+    "rich_E_r3": "rich_E",
+    "rich_F_r3": "rich_F"
+  },
+  "order": [
+    "rich_E_r2",
+    "rich_F_r2",
+    "rich_E_r3",
+    "rich_F_r3"
+  ],
+  "prior_attempts": [
+    {
+      "run": "artifacts/research_v2/paper2_pilot_20261113_v1",
+      "charged_usd": 1.0278375
+    },
+    {
+      "run": "artifacts/research_v2/paper2_pilot_20261113_v2",
+      "charged_usd": 19.5137875
+    }
+  ],
+  "known_protocol_flaw": "The final (12th) turn cannot execute code, so an editor cannot revert on it. Kept unchanged so the new sessions are byte-identical replicas of the pilot recipe; disclosed.",
+  "relaunch_rule": "No relaunch. A session that stops for infrastructure reasons is recorded and not retried."
+}
