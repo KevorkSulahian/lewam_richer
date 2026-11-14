@@ -1,3 +1,7 @@
+# Paper 2 panel-K STAGE 1 running (2026-11-14 17:38 +04)
+
+Frozen PANEL_K_EVAL_CONTRACT_stage1.json (commit b3afe84): 12 endpoints x panel starts 0-99, nested in the full 26-endpoint contract; see paper2_core_20261113/STAGED_EVAL_PLAN.md. Resumed into artifacts/research_v2/paper2_panel_K_eval_20261114_v1 (pid in _operator/launch_receipt_stage1.json); reuses A_original 0-99; ~1,100 new episodes, ~7.6 h, $0. On completion: completion_paper2_panel_K_stage1.json, then analyze_panel.py with the stage-1 contract. Stage 2/3 not authorized to start automatically; decision by time/deadline, recorded before launch.
+
 # Paper 2 panel-K evaluation PAUSED by user (2026-11-14 02:25)
 
 Contract PANEL_K_EVAL_CONTRACT.json (26 endpoints; commit 7da2d8c message says 24 in error). Run artifacts/research_v2/paper2_panel_K_eval_20261114_v1: 163 rows, all A_original (indices 0-162); index 163 interrupted (counted missing, never rerun); no edited/control endpoint has outcomes. Stop receipt in _operator/stop_receipt.json. User wants to continue later on a smaller set with the option of going larger: any reduced/extendable design must be frozen and committed before the next resume, then resume with eval_panel.py run (skips started episodes). $0.
