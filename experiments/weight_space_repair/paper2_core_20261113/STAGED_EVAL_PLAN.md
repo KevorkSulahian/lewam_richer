@@ -1,6 +1,9 @@
-# Panel-K staged evaluation plan (proposed 2026-11-14; NOT yet frozen)
+# Panel-K staged evaluation plan (2026-11-14; stage 1 FROZEN)
 
-Status: **draft for the next session.** The user paused the full 26-endpoint evaluation and asked to
+Status: **stage 1 frozen** as `PANEL_K_EVAL_CONTRACT_stage1.json` (built by `build_stage_contract.py`,
+committed before resuming). Stages 2 and 3 are defined in the same builder but have not been run.
+Correction: the earlier draft said "11 endpoints" for stage 1, but its own list has 12 (5 main + 3 B0 + 2 C + 2 D).
+The frozen contract uses those 12. The user paused the full 26-endpoint evaluation and asked to
 "continue later on a smaller set with the option of going larger". This plan must be turned into a frozen,
 committed amendment to `PANEL_K_EVAL_CONTRACT.json` **before** the evaluator is resumed. $0 (local GPU only).
 
@@ -18,9 +21,9 @@ committed amendment to `PANEL_K_EVAL_CONTRACT.json` **before** the evaluator is 
 
 | Stage | Endpoints | Starts | New episodes | Time | Paired 95% half-width* |
 |---|---|---|---|---|---|
-| 1 (minimum) | 11: A_original, A_rich, original_E, rich_E, rich_F, `<edit>_B0` ×3, C_original_r0, C_rich_r0, D_original_s0, D_rich_s0 | indices 0–99 | ≈1,000 | ≈7 h | ≈9 pp |
-| 2 (optional) | the same 11 | indices 100–299 | ≈2,050 | ≈14 h | ≈5 pp |
-| 3 (optional) | remaining B1–B2, C r1–r2, D s1–s2 (15 endpoints) | 0–299 | 4,500 | ≈31 h | replicate spread |
+| 1 (minimum) | 12: A_original, A_rich, original_E, rich_E, rich_F, `<edit>_B0` ×3, C_original_r0, C_rich_r0, D_original_s0, D_rich_s0 | indices 0–99 | 1,100 | ≈7.6 h | ≈9 pp |
+| 2 (optional) | the same 12 | indices 100–299 | ≈2,264 | ≈16 h | ≈5 pp |
+| 3 (optional) | remaining B1–B2, C r1–r2, D s1–s2 (14 endpoints) | 0–299 | 4,200 | ≈29 h | replicate spread |
 
 *Planning approximation at discordance q = 0.2, as in `PANEL_K.json`. This is not a power analysis.
 

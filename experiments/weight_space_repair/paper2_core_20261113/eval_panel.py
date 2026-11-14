@@ -4,6 +4,7 @@ Subcommands (from lewam/, native runtime, PYTHONPATH=.:experiments/weight_space_
   freeze OUT_JSON                     write the panel registry (seeds only; no outcomes)
   control SOURCE PATCH OUT_DIR SEED   norm-matched random control (arm B) for one edited endpoint
   run CONTRACT_JSON OUT_DIR           evaluate every frozen endpoint on every panel start
+                                      (or on contract['indices'] = [first, last] for a nested stage)
 
 Rules: the panel and the endpoint list are frozen (committed) before any panel outcome
 exists. No endpoint is revised after its panel outcomes. Each episode runs once; a failed
@@ -49,6 +50,18 @@ def freeze(out):
                     f'{100 * 1.96 * math.sqrt(q / n):.1f} pp at discordance q={q}, n={n}. Not a completed power analysis.'),
         replaces='T64 stays sealed and unopened; this larger panel follows plan P4 ("freeze a larger independent registry")',
         stopping='fixed n; never extended after outcomes'), indent=1) + '\n')
+
+
+def selected_cases(cases, contract):
+    """Optional nested-stage subset: contract['indices'] = [first, last] inclusive; absent means all starts."""
+    if 'indices' not in contract:
+        return cases
+    first, last = contract['indices']
+    return [c for c in cases if first <= c['index'] <= last]
+
+
+def completion_name(contract):
+    return f"completion_{contract['name']}.json" if 'indices' in contract else 'completion.json'
 
 
 def random_control(source_checkpoint, source_sha, patch, out, seed, support, limits):
@@ -117,6 +130,7 @@ def run(contract_path, out):
             cases.append(dict(case=case, index=r['index']))
         atomic_json(starts / 'lock.json', dict(cases=cases, all_locked_before_policy_inference=True))
     cases = json.loads((starts / 'lock.json').read_text())['cases']
+    cases = selected_cases(cases, contract)
     rows_path = out / 'rows.jsonl'
     done = set()
     if rows_path.exists():
@@ -152,8 +166,9 @@ def run(contract_path, out):
             print(json.dumps(row), flush=True)
         del model
         torch.cuda.empty_cache()
-    atomic_json(out / 'completion.json', dict(status='complete', endpoints=[e['label'] for e in contract['endpoints']],
-                                              episodes=len(rows_path.read_text().splitlines())))
+    atomic_json(out / completion_name(contract), dict(
+        status='complete', contract=contract['name'], endpoints=[e['label'] for e in contract['endpoints']],
+        indices=contract.get('indices'), rows_in_file=len(rows_path.read_text().splitlines())))
 
 
 if __name__ == '__main__':

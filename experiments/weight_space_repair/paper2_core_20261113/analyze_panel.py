@@ -34,11 +34,15 @@ def mcnemar_exact(b, c):
 def main(contract, eval_dir, output):
     contract = json.loads(Path(contract).read_text())
     rows = [json.loads(l) for l in (Path(eval_dir) / 'rows.jsonl').read_text().splitlines()]
+    labels = {e['label'] for e in contract['endpoints']}
+    first, last = contract.get('indices', [0, 10 ** 9])
+    rows = [r for r in rows if r['endpoint'] in labels and first <= r['index'] <= last]  # this stage only
     by = {}
     for r in rows:
         by.setdefault(r['endpoint'], {})[r['index']] = bool(r['success'])
     errors = sum(r['success'] is None for r in rows)
-    out = dict(complete=(Path(eval_dir) / 'completion.json').exists(), rows=len(rows), error_rows=errors, endpoints={})
+    marker = f"completion_{contract['name']}.json" if 'indices' in contract else 'completion.json'
+    out = dict(contract=contract['name'], indices=contract.get('indices'), complete=(Path(eval_dir) / marker).exists(), rows=len(rows), error_rows=errors, endpoints={})
     for e in contract['endpoints']:
         res = by.get(e['label'], {})
         k, n = sum(res.values()), len(res)
