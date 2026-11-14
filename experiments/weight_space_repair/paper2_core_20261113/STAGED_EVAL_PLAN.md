@@ -53,3 +53,11 @@ stage 2 and later.
    `eval_panel.py run PANEL_K_EVAL_CONTRACT_stage1.json artifacts/research_v2/paper2_panel_K_eval_20261114_v1`
 4. When the stage finishes, run `analyze_panel.py`, write `PANEL_RESULTS.md`, and update the skeleton's
    claim table.
+
+## Decision on stages 2 and 3 (recorded 2026-11-15, before any further launch)
+
+**Not run.** The user chose to skip stages 2 and 3 and move to drafting the RSS Stage 1 paper ("yeah i would skip
+and move to draft"), with the 4 Dec 2026 deadline as the constraint. Stage 1 is therefore the primary and only
+panel analysis (rule 3). The paper discloses the 26-endpoint plan, the pause, the staged reduction, and that the
+user's choice was made after stage-1 results were known. That last point is a deviation from rule 2's intent
+(decide by time, not results) and is reported as such.

@@ -1,3 +1,7 @@
+# Paper 2 panel stages 2/3 SKIPPED by user; drafting RSS Stage 1 paper (2026-11-15)
+
+User: "yeah i would skip and move to draft". Recorded in paper2_core_20261113/STAGED_EVAL_PLAN.md (decision made after stage-1 results were known; disclosed as a deviation). Stage 1 is the only panel analysis. Draft lives in docs/rss2027_paper2/ (IEEEtran, tectonic from artifacts/rss_progress/paper_tools). No runs, $0.
+
 # Paper 2 panel-K STAGE 1 COMPLETE (2026-11-15 00:44 +04)
 
 Read experiments/weight_space_repair/paper2_core_20261113/PANEL_RESULTS.md (panel_stage1_results.json from pre-fixed analyze_panel.py). 12 endpoints x starts 0-99, 1,200 rows, 0 errors, $0. A_original 76, A_rich 71; original_E 76 (+4/-4), rich_E 70 (+8/-9), rich_F 67 (+4/-8); B0 controls 76/71/71; C r0 71/73; D s0 73/76; all McNemar p >= 0.125. No edit improves; practice gains did not replicate. Stages 2/3 not run and not decided; any launch needs a recorded time-based decision first. Paid spend unchanged at $20.54 of $50.
