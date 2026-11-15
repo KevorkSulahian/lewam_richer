@@ -1,3 +1,7 @@
+# Paper 2 replication sessions COMPLETE; panel eval contract frozen (2026-11-15)
+
+User authorized ("im chill with extra session...", then "go for it") four extra rich sessions within the remaining $50 cap. Run artifacts/research_v2/paper2_replication_20261115_v1: rich_E_r2, rich_F_r2, rich_E_r3, rich_F_r3 all valid_edited, 12 calls each, 0 retries, no warnings, $17.4743 (conservative upper bound, not an invoice). Cumulative direct-API spend $38.0159 of $50; any further paid call needs a new user dollar figure. Contract paper2_core_20261113/PANEL_K_EVAL_CONTRACT_replication.json (4 edits + 4 B0 controls seeds 20261115000-3, starts 0-99, A_rich rows reused) frozen and committed before panel evaluation (local, $0).
+
 # Paper 2 panel stages 2/3 SKIPPED by user; drafting RSS Stage 1 paper (2026-11-15)
 
 User: "yeah i would skip and move to draft". Recorded in paper2_core_20261113/STAGED_EVAL_PLAN.md (decision made after stage-1 results were known; disclosed as a deviation). Stage 1 is the only panel analysis. Draft lives in docs/rss2027_paper2/ (IEEEtran, tectonic from artifacts/rss_progress/paper_tools). No runs, $0.
