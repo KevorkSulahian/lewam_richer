@@ -1,10 +1,12 @@
 # Paper 2 — RSS 2027 Stage 1 draft (anonymous)
 
-**Status 2026-11-15: first full draft, not submitted.** Four pages including references and three figures (limit: five content
-pages + one reference page). Every number comes from committed results:
+**Status 2026-11-15: full draft with replication results, not submitted.** About 4.3 pages of body plus references, three
+figures (limit: five content pages + one reference page). Every number comes from committed results:
 [`PILOT_RESULTS.md`](../../experiments/weight_space_repair/paper2_core_20261113/PILOT_RESULTS.md),
 [`PANEL_RESULTS.md`](../../experiments/weight_space_repair/paper2_core_20261113/PANEL_RESULTS.md),
-`arms_cd_results.json`, and the claim table in `PAPER2_STAGE1_SKELETON.md`. No new runs; $0.
+[`REPLICATION_RESULTS.md`](../../experiments/weight_space_repair/paper2_core_20261113/REPLICATION_RESULTS.md)
+(`panel_replication_results.json`, `replication_sessions.json`), `arms_cd_results.json`, `practice_null_results.json`,
+and the claim table in `PAPER2_STAGE1_SKELETON.md`. Fig. 2 shows the pilot edits only.
 
 Files: `paper.tex`, `references.bib`, `paper.pdf`; figures `workflow.pdf` (Fig. 1), `footprint.pdf` (Fig. 2) and `panel.pdf` (Fig. 3), all from `make_paper_figures.py`. `edit_footprints.json` holds the per-column edit norms, extracted from the off-Git patches by `extract_footprints.py`.
 

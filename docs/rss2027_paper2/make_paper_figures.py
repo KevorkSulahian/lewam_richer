@@ -1,5 +1,5 @@
-"""Paper 2 figures from committed results only (panel_stage1_results.json, pilot_results.json,
-edit_footprints.json). $0, no GPU. Writes panel.pdf, footprint.pdf, workflow.pdf.
+"""Paper 2 figures from committed results only (panel_stage1_results.json, panel_replication_results.json,
+replication_sessions.json, pilot_results.json, edit_footprints.json). $0, no GPU. Writes panel.pdf, footprint.pdf, workflow.pdf.
 
 Usage (from lewam/): <python with matplotlib> docs/rss2027_paper2/make_paper_figures.py
 """
@@ -19,19 +19,27 @@ plt.rcParams.update({'font.family': 'serif', 'font.serif': ['STIXGeneral', 'Deja
                      'font.size': 7.5, 'pdf.fonttype': 42, 'axes.edgecolor': '#cccccc'})
 
 
+repl = json.loads((CORE / 'panel_replication_results.json').read_text())['endpoints']
+panel = {**panel, **{k: v for k, v in repl.items() if k != 'A_rich'}}
+repl_sessions = json.loads((CORE / 'replication_sessions.json').read_text())['sessions']
+
+
 def practice(session):
+    if session in repl_sessions:
+        p = repl_sessions[session]['practice']
+        return p['original'], p['edited'], p['n']
     f = [x for x in pilot[session]['forward_requests'] if x['kind'] == 'rollout' and x.get('outcomes')
          and any('edited' in v for v in x['outcomes'].values())][-1]['outcomes'].values()
     return sum(v['original']['success'] for v in f), sum(v['edited']['success'] for v in f), len(f)
 
 
-rows = {'original': [('original_E', 'E edit', True), ('original_E_B0', 'B random', False),
-                     ('C_original_r0', 'C bias calib.', False), ('D_original_s0', 'D gradient', False)],
-        'rich': [('rich_E', 'E edit', True), ('rich_F', 'F edit', True), ('rich_E_B0', 'B random (E)', False),
-                 ('rich_F_B0', 'B random (F)', False), ('C_rich_r0', 'C bias calib.', False),
-                 ('D_rich_s0', 'D gradient', False)]}
-fig, axes = plt.subplots(2, 1, figsize=(3.45, 2.75), sharex=True,
-                         gridspec_kw=dict(height_ratios=[4, 6], hspace=0.35))
+rows = {'original': [('original_E', 'E #1', True), ('C_original_r0', 'C bias calib.', False),
+                     ('D_original_s0', 'D gradient', False)],
+        'rich': [('rich_E', 'E #1', True), ('rich_E_r2', 'E #2', True), ('rich_E_r3', 'E #3', True),
+                 ('rich_F', 'F #1', True), ('rich_F_r2', 'F #2', True), ('rich_F_r3', 'F #3', True),
+                 ('C_rich_r0', 'C bias calib.', False), ('D_rich_s0', 'D gradient', False)]}
+fig, axes = plt.subplots(2, 1, figsize=(3.45, 3.0), sharex=True,
+                         gridspec_kw=dict(height_ratios=[3, 8], hspace=0.32))
 for ax, src in zip(axes, rows):
     a = panel[f'A_{src}']
     ax.axvspan(*(x * 100 for x in a['wilson95']), color=BAND, lw=0)
@@ -39,7 +47,9 @@ for ax, src in zip(axes, rows):
     for i, (lab, name, llm) in enumerate(rows[src]):
         r = panel[lab]; c = INK if llm else MUTE
         ax.plot([x * 100 for x in r['wilson95']], [i, i], color=c, lw=1.3, solid_capstyle='round')
-        ax.plot(r['rate'] * 100, i, 'o', ms=4.5, color=c, mec='white', mew=0.8)
+        if llm:  # its norm-matched random control (B), same row
+            ax.plot(panel[f'{lab}_B0']['rate'] * 100, i, 'D', ms=3.6, mfc='white', mec=MUTE, mew=0.9, zorder=3)
+        ax.plot(r['rate'] * 100, i, 'o', ms=4.5, color=c, mec='white', mew=0.8, zorder=4)
         v = r['vs_A']; txt = f"+{v['repairs']}/$-${v['regressions']}"
         if llm:
             k0, k1, n = practice(lab)
