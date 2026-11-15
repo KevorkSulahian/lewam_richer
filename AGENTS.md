@@ -1,3 +1,7 @@
+# Paper 2 replication panel COMPLETE (2026-11-15 09:33 +04)
+
+Read experiments/weight_space_repair/paper2_core_20261113/REPLICATION_RESULTS.md. 800 new episodes, 0 errors, $0. Panel (A_rich 71): rich_E_r2 72, rich_E_r3 73, rich_F_r2 69, rich_F_r3 67; B0 74/65/68/68; all p >= 0.45. With pilot, n=3/cell: E 215/300, F 203/300; all 6 rich sessions gained in practice, 0/6 on the panel; F below E in 3/3 pairs (descriptive). Claims: repair, practice-predicts and F>E all Not supported. Spend stays $38.02 of $50.
+
 # Paper 2 replication sessions COMPLETE; panel eval contract frozen (2026-11-15)
 
 User authorized ("im chill with extra session...", then "go for it") four extra rich sessions within the remaining $50 cap. Run artifacts/research_v2/paper2_replication_20261115_v1: rich_E_r2, rich_F_r2, rich_E_r3, rich_F_r3 all valid_edited, 12 calls each, 0 retries, no warnings, $17.4743 (conservative upper bound, not an invoice). Cumulative direct-API spend $38.0159 of $50; any further paid call needs a new user dollar figure. Contract paper2_core_20261113/PANEL_K_EVAL_CONTRACT_replication.json (4 edits + 4 B0 controls seeds 20261115000-3, starts 0-99, A_rich rows reused) frozen and committed before panel evaluation (local, $0).

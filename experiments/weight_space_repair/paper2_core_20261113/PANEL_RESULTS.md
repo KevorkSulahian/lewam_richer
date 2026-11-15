@@ -51,3 +51,7 @@ original_F self-reverted to unchanged weights (its endpoint equals A_original) a
 
 Honest wording for the paper: *in a four-session pilot evaluated on 100 independent starts, no LLM weight edit improved
 closed-loop success over the unedited policy or over norm-matched random edits; practice-set gains did not replicate.*
+
+
+> **Update 2026-11-15:** four more rich sessions were evaluated under a separate frozen contract. See
+> `REPLICATION_RESULTS.md`; its claim table supersedes the one above.

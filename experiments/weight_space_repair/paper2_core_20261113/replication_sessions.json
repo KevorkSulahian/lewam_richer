@@ -1,0 +1,137 @@
+{
+ "completion_sha256": "dc637c5c8903d2ba62632933e0ee71ee367bcc8a7e16a3f0fa5afe981aa508e4",
+ "conservative_charged_usd": 17.474299999999996,
+ "interpretation": "practice outcomes only; independent evaluation is the panel",
+ "run": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1",
+ "sessions": {
+  "rich_E_r2": {
+   "actual_usd": 4.102987499999999,
+   "api_calls": 12,
+   "completion": {
+    "candidate_sha256": "d45ba72bb53bb71bd2cd1ff4fbedcdef67a46582229e8d15bca25b4383cc99a2",
+    "changed_parameters": 6144,
+    "edited_policy_validation_episodes": 7,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_E_r2/kernel/work/submission_0005",
+    "patch_manifest_sha256": "c41f109ce08decd0717e5bd5281e18deff890bbdbad351bb38a4f7751c299b2b",
+    "status": "submitted",
+    "thread_id": "resp_051e5a7a6b21e187016af8ef0d79e487d29f8a68888ceb9a21",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "d45ba72bb53bb71bd2cd1ff4fbedcdef67a46582229e8d15bca25b4383cc99a2",
+    "changed_parameters": 6144,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "kernel_refusals": 1,
+   "practice": {
+    "edited": 4,
+    "n": 7,
+    "original": 2,
+    "regressions": 0,
+    "repairs": 2,
+    "request_id": "turn_0011"
+   },
+   "recipe": "rich_E",
+   "refusals": []
+  },
+  "rich_E_r3": {
+   "actual_usd": 4.074775,
+   "api_calls": 12,
+   "completion": {
+    "candidate_sha256": "2d494879e19ffc0496d34297522994c8e8c08f0b448817a26980a1cdeaf6b5ab",
+    "changed_parameters": 192,
+    "edited_policy_validation_episodes": 6,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_E_r3/kernel/work/submission_0004",
+    "patch_manifest_sha256": "ce6344c203c34c7e867b92bd1b61298213b076f70aee7e7afb6d1c4c64293e17",
+    "status": "submitted",
+    "thread_id": "resp_0aeb6a0434797a7b016af8f6ec781c87d29dc92c65dc3a57e7",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "2d494879e19ffc0496d34297522994c8e8c08f0b448817a26980a1cdeaf6b5ab",
+    "changed_parameters": 192,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "kernel_refusals": 2,
+   "practice": {
+    "edited": 3,
+    "n": 6,
+    "original": 2,
+    "regressions": 0,
+    "repairs": 1,
+    "request_id": "turn_0011"
+   },
+   "recipe": "rich_E",
+   "refusals": []
+  },
+  "rich_F_r2": {
+   "actual_usd": 4.8663,
+   "api_calls": 12,
+   "completion": {
+    "candidate_sha256": "342b881b92c6458412ff33db3cd0fe1acf1265e14ee2cf1ce6030415f05aad05",
+    "changed_parameters": 9216,
+    "edited_policy_validation_episodes": 6,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_F_r2/kernel/work/submission_0006",
+    "patch_manifest_sha256": "267a66a6296865d853ca1246f3835cf74af6918f9b6e253431ea2af6b583f43b",
+    "status": "submitted",
+    "thread_id": "resp_097e8f566a74d6c5016af8f31735d087d28a1b19f2aa292bb6",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "342b881b92c6458412ff33db3cd0fe1acf1265e14ee2cf1ce6030415f05aad05",
+    "changed_parameters": 9216,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "kernel_refusals": 0,
+   "practice": {
+    "edited": 3,
+    "n": 6,
+    "original": 2,
+    "regressions": 0,
+    "repairs": 1,
+    "request_id": "turn_0011"
+   },
+   "recipe": "rich_F",
+   "refusals": []
+  },
+  "rich_F_r3": {
+   "actual_usd": 4.4302375,
+   "api_calls": 12,
+   "completion": {
+    "candidate_sha256": "0a5b6dd9dfafd257ded86c50d540c968dd7a0f83c7f2253f3b905dddf6c1c5eb",
+    "changed_parameters": 3072,
+    "edited_policy_validation_episodes": 6,
+    "interpretation": "submission recorded; independent task-success evaluation still required",
+    "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_F_r3/kernel/work/submission_0005",
+    "patch_manifest_sha256": "8268c52ba8307fde3130a7f276f60fd1f33263949819f608f7935aff9213522b",
+    "status": "submitted",
+    "thread_id": "resp_0d4bd45826badae8016af8fa761ee487d2b187d0c502d4b370",
+    "turns": 12
+   },
+   "endpoint": {
+    "candidate_sha256": "0a5b6dd9dfafd257ded86c50d540c968dd7a0f83c7f2253f3b905dddf6c1c5eb",
+    "changed_parameters": 3072,
+    "endpoint_class": "valid_edited",
+    "turns": 12
+   },
+   "kernel_refusals": 1,
+   "practice": {
+    "edited": 3,
+    "n": 6,
+    "original": 2,
+    "regressions": 0,
+    "repairs": 1,
+    "request_id": "turn_0011"
+   },
+   "recipe": "rich_F",
+   "refusals": []
+  }
+ },
+ "warnings": []
+}
