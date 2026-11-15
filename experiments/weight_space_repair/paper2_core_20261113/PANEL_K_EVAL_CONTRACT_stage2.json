@@ -1,0 +1,239 @@
+{
+ "status": "frozen_before_panel_outcomes",
+ "name": "paper2_panel_K_stage2",
+ "panel": "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/paper2_core_20261113/PANEL_K.json",
+ "config": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json",
+ "dataset": "/home/hero/lewam_richer/artifacts/square/source/demo_v15.hdf5",
+ "support": [
+  "blocks.0.qkv_action.weight",
+  "blocks.0.qkv_action.bias",
+  "blocks.0.out_action.weight",
+  "blocks.0.out_action.bias",
+  "blocks.0.mlp_action.0.weight",
+  "blocks.0.mlp_action.0.bias",
+  "blocks.0.mlp_action.3.weight",
+  "blocks.0.mlp_action.3.bias",
+  "blocks.1.qkv_action.weight",
+  "blocks.1.qkv_action.bias",
+  "blocks.1.out_action.weight",
+  "blocks.1.out_action.bias",
+  "blocks.1.mlp_action.0.weight",
+  "blocks.1.mlp_action.0.bias",
+  "blocks.1.mlp_action.3.weight",
+  "blocks.1.mlp_action.3.bias",
+  "blocks.2.qkv_action.weight",
+  "blocks.2.qkv_action.bias",
+  "blocks.2.out_action.weight",
+  "blocks.2.out_action.bias",
+  "blocks.2.mlp_action.0.weight",
+  "blocks.2.mlp_action.0.bias",
+  "blocks.2.mlp_action.3.weight",
+  "blocks.2.mlp_action.3.bias",
+  "blocks.3.qkv_action.weight",
+  "blocks.3.qkv_action.bias",
+  "blocks.3.out_action.weight",
+  "blocks.3.out_action.bias",
+  "blocks.3.mlp_action.0.weight",
+  "blocks.3.mlp_action.0.bias",
+  "blocks.3.mlp_action.3.weight",
+  "blocks.3.mlp_action.3.bias",
+  "action_out.0.weight",
+  "action_out.0.bias",
+  "action_out.1.weight",
+  "action_out.1.bias"
+ ],
+ "limits": {
+  "max_abs_delta": 5.0,
+  "max_changed_parameters": 65536,
+  "max_fraction": 0.01,
+  "max_l2_delta": 53.0
+ },
+ "episode_seconds": 180,
+ "endpoints": [
+  {
+   "label": "A_original",
+   "source": "original",
+   "arm": "A",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": null
+  },
+  {
+   "label": "A_rich",
+   "source": "rich",
+   "arm": "A",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": null
+  },
+  {
+   "label": "original_E",
+   "source": "original",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/original_E/kernel/work/submission_0006"
+  },
+  {
+   "label": "rich_E",
+   "source": "rich",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_E/kernel/work/submission_0005"
+  },
+  {
+   "label": "rich_F",
+   "source": "rich",
+   "arm": "F",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_F/kernel/work/submission_0006"
+  },
+  {
+   "label": "original_E_B0",
+   "source": "original",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B0"
+  },
+  {
+   "label": "rich_E_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B0"
+  },
+  {
+   "label": "rich_F_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B0"
+  },
+  {
+   "label": "C_original_r0",
+   "source": "original",
+   "arm": "C",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r0"
+  },
+  {
+   "label": "C_rich_r0",
+   "source": "rich",
+   "arm": "C",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r0"
+  },
+  {
+   "label": "D_original_s0",
+   "source": "original",
+   "arm": "D",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s0",
+   "limits": {
+    "max_changed_parameters": 1778119,
+    "max_fraction": 1.0,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 53.0
+   }
+  },
+  {
+   "label": "D_rich_s0",
+   "source": "rich",
+   "arm": "D",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s0",
+   "limits": {
+    "max_changed_parameters": 1778119,
+    "max_fraction": 1.0,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 53.0
+   }
+  }
+ ],
+ "not_evaluated": {
+  "original_F": {
+   "endpoint_class": "valid_unchanged",
+   "alias_of": "A_original"
+  }
+ },
+ "hashes": {
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/original_E/kernel/work/submission_0006/manifest.json": "edc51d3218b3f0bd0b9d0b593bf15c9e3ad2579badd48e80a17628dde0f86d12",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/original_E/kernel/work/submission_0006/patch.pt": "8383551b5ace940e767fc01135b6d2e7788ba6383497960268f5171577f74d60",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_E/kernel/work/submission_0005/manifest.json": "16187b7fbb864f05000bd9e5cb827869de439bffd261642c86e8d37c1a3e2a26",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_E/kernel/work/submission_0005/patch.pt": "3b7eee7bb32c46b6f3dde41894b681ae568bc993350d0fa8c047f8d83a131ffd",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_F/kernel/work/submission_0006/manifest.json": "a734a086b156b76c701c75361c959866ab98a3e30ea34399f1882a998a840454",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_F/kernel/work/submission_0006/patch.pt": "e36b0f4b5bc6bbe9231b7643d5cf4f4cf7d67518a8b8b51695ed131a235af676",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B0/manifest.json": "ff74fb268888a255cabe43077a2b7140eca8b4cf114d18b2dafddaca9454b921",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B0/patch.pt": "b637bdf8e3521346f28bbba94d52afedf9e0e736ab110401b748c9effa9c5d56",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B1/manifest.json": "11311a3cc2b152315b2f10670b36b5b238ea37acab674cf96627a662d36bb3bd",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B1/patch.pt": "85314c994542cb44ba1d19fc50b9aade50d48a2293896a757ab436c9c09a080a",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B2/manifest.json": "9a9d51127736c048826ce547d0672c1898e5abe935042260ff6e79d89bd84a90",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B2/patch.pt": "1781a10ef75f20977b4eb3143231604f1acbec56041c75d2aa80697a7188dda7",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B0/manifest.json": "7cdb122e2890153ea5b27835827c193dee669cbd13fa17d350fc191dcea44497",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B0/patch.pt": "3b8679dd836d6061021cdbfae434db52abfb754eeda4134cd215656e2cd9144b",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B1/manifest.json": "86f6265b8444e6f44abb80e34e5d498f07414981cb0523c62cb72eb04f6103a4",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B1/patch.pt": "a23d3619ab6eb03594a9f4686b66059472aad01824372729d150568093d34e6b",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B2/manifest.json": "1c591b034b3df4216a59c64e97d0e55a32c7ee6e4eb5af81153979008fbaf46f",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B2/patch.pt": "71246f1bb9fa1f413533f2419d4173af7cb2c94f3d11fd52326174115929502e",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B0/manifest.json": "81c1a29abb86f2df7529dfcb243c49fc7c7ab7db12e2f56dc40fec49be973ac0",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B0/patch.pt": "54183b9603a0b5fe303b7bfe1adbcacdc027ade00f464d09a0d9c279ba9369c1",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B1/manifest.json": "f8e7a9cc2c1c4d8d8a757ca9b38e641dfdc9a45b024ab8fe4460c6bb6284ec69",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B1/patch.pt": "2510273a22b5299fc1bae063eceb5d03dbd6c4e03512b01f3be5fb552449b789",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B2/manifest.json": "26c034bdbe6eb62fcb2352d446504957ceba8d1997e5292670b5d1d3fcf087b7",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B2/patch.pt": "e0e60383af98cb9d4e0f25a54bae992fc585dc6409874d674e0bd85ba60e318f",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r0/manifest.json": "22d8324e7003af46beb3d670f948abd88959238486a99fbca5066d84962a362d",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r0/patch.pt": "e3d4eb4f4d5a34d869837a47fc5db6a270ff96a71e4d2a4859d8c867c83a7a1b",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r1/manifest.json": "e044e134fd32e1f0a6dd204540633f4f7fbb6ab261666857cfe0e3dec5fedbc2",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r1/patch.pt": "603da1300272017f078176404ea4060391cd99e24c955d85bac36f53d264aaba",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r2/manifest.json": "81725fa7fa9860b9cd16acfe6f113b65d431f9114bf78ca6ce7a58af103dc8c3",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r2/patch.pt": "95b10f3baee8cea321aa780878dca9e11b484a6d152a31026c283748c13e13f3",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r0/manifest.json": "617fd0b479b42e96308d5bb198cf008966e9c94d76d737a6ee5a1bd8ba2f5871",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r0/patch.pt": "b2992962589d7f84c1cffa9286600e51f0eb7c3ab508ac97c0cd2c65b2d9270e",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r1/manifest.json": "7af9196674a1d1b4e2add914947fce638b74766af51669bf2c28a581895879c8",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r1/patch.pt": "4d45c76af1ea5e1d76618e718975096975ad6a4cf1557dc188a8ed5ddcde0c0c",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r2/manifest.json": "6b20b56f82ce373b13d79a10cd7251ff4db74aa7fc63ed7cd97ce4d13ccc6c20",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r2/patch.pt": "41746697ace1cf0f7e6df5fa13dc569b96c1328446fd80a09d314895f7f39d96",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s0/manifest.json": "9ffec652bb661132ec24114e980e8dbceece01d606d38167ba872271fea9c994",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s0/patch.pt": "71ee596e8eb9a6a6791878b2fcb91b39c91c59108351abbdd71f3b6240dc68c5",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s1/manifest.json": "cd4132aa94f2ce7aad7943443b730dff43512865267f711de0de2ee95ea0f0f2",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s1/patch.pt": "0376ece88319baed7acc8c247ce8f64149e45013016545f0c5bca630357d15fb",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s2/manifest.json": "a6b7a80ee42cb43a7416841a6a335d9b8c2fd96a69f3a437ac6c56bcc63e8534",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s2/patch.pt": "5f42424891b12d78f8947395caeb18f299b08414e17acd41a91e74a50daeb429",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s0/manifest.json": "e08107b738472446a43754dade8a9e995da83867f788c3dfa795cce2ed6e9e7e",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s0/patch.pt": "5bfff8d723ad6d2c3228a7c4013e5c3dc07c4a8b3137206504de04293a8b44f7",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s1/manifest.json": "76838426242cdd68fc66483796010a4883cc68d0c51d02d42c4ca6abf2c02b6f",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s1/patch.pt": "8725f4b9e0e4be0217920003b46cac8d246cc83445ba3a0267985ba0dbfa2338",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s2/manifest.json": "ee7f4f481b70f3a0fc1a66960974691023ac4621e0b7a0e07263a54ae2da9813",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s2/patch.pt": "71ffc4fa5d0fec39e277ea0fb604f7a76fc1807d0b2b4e3cb140e4975ebfbc1d",
+  "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/paper2_core_20261113/PANEL_K.json": "9760bc3acd495c97de3c6e73cbad9e6c0a02c38780031ce11a855d2d2e8ada84",
+  "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/paper2_core_20261113/eval_panel.py": "b85ecc657834fb5a6fea1b694c19d0286c269a64fcc0407618f4a19e916830aa",
+  "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_config.json": "44d2fba95193d31b43d0cf2e43d147e4f7346ae4968a4cee0056e2c7e77a854b",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/completion.json": "adb455b74b6cebd3671a41fff939c68bdce883b50e751bc8b6951f21c0225050",
+  "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/results.json": "7f1dde2f2e84786c9095e10ef87d526834b26da3dc95b635448368a05dbade11",
+  "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/paper2_core_20261113/analyze_panel.py": "663670e6f782484dac875711e1fb7a28ee6f79e2d40a50abbd29dcdf3605fffe"
+ },
+ "primary_comparisons": [
+  "each submitted E/F edit vs A of its source (paired, McNemar)",
+  "each submitted edit vs its 3 B controls",
+  "E/F vs C and D per source"
+ ],
+ "rules": "each episode once; no endpoint revised after its outcomes; failures recorded, never rerun",
+ "paid_usd": 0,
+ "indices": [
+  100,
+  299
+ ],
+ "parent_contract": "experiments/weight_space_repair/paper2_core_20261113/PANEL_K_EVAL_CONTRACT.json",
+ "parent_contract_sha256": "cc14e02259f6a57e9a3c9e7df7d10cb0c8bf2eb45abf9c4bd59923d001afc44c",
+ "stage": 2,
+ "plan": "/home/hero/lewam_richer/lewam/experiments/weight_space_repair/paper2_core_20261113/STAGED_EVAL_PLAN.md"
+}

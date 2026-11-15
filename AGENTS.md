@@ -1,3 +1,7 @@
+# Paper 2 panel stage 2 RUNNING (2026-11-15, user "yea")
+
+Local, $0. Contracts PANEL_K_EVAL_CONTRACT_stage2.json (12 stage-1 endpoints, starts 100-299) then PANEL_K_EVAL_CONTRACT_replication_stage2.json (8 replication endpoints, same starts), committed before launch, same output dir artifacts/research_v2/paper2_panel_K_eval_20261114_v1. ~3,937 new episodes, about 26 h. Do not relaunch; if the process stops, a restart only runs unstarted episodes. See STAGED_EVAL_PLAN.md update.
+
 # Paper 2 replication panel COMPLETE (2026-11-15 09:33 +04)
 
 Read experiments/weight_space_repair/paper2_core_20261113/REPLICATION_RESULTS.md. 800 new episodes, 0 errors, $0. Panel (A_rich 71): rich_E_r2 72, rich_E_r3 73, rich_F_r2 69, rich_F_r3 67; B0 74/65/68/68; all p >= 0.45. With pilot, n=3/cell: E 215/300, F 203/300; all 6 rich sessions gained in practice, 0/6 on the panel; F below E in 3/3 pairs (descriptive). Claims: repair, practice-predicts and F>E all Not supported. Spend stays $38.02 of $50.

@@ -61,3 +61,14 @@ and move to draft"), with the 4 Dec 2026 deadline as the constraint. Stage 1 is 
 panel analysis (rule 3). The paper discloses the 26-endpoint plan, the pause, the staged reduction, and that the
 user's choice was made after stage-1 results were known. That last point is a deviation from rule 2's intent
 (decide by time, not results) and is reported as such.
+
+## Update 2026-11-15: stage 2 resumed
+
+After the replication panel, the agent recommended running stage 2 as planned (local, $0) and the user agreed ("yea").
+This reverses the earlier skip. Both decisions were made after stage-1 results (and, for this one, replication
+results) were known; the paper discloses this. Stage 2 is run exactly as pre-specified: `PANEL_K_EVAL_CONTRACT_stage2.json`
+(unchanged `build_stage_contract.py`, the 12 stage-1 endpoints on starts 100-299). The eight replication endpoints are
+extended to the same starts by `PANEL_K_EVAL_CONTRACT_replication_stage2.json`. Both contracts were committed before
+any episode of the new range was run. Same output directory: the 63 unedited-original episodes on starts 100-162 from
+the paused run are reused, never rerun. The primary panel result becomes all 300 starts; stage-1 (0-99) numbers stay
+reported. Stage 3 (remaining replicas on 300 starts) is not planned.
