@@ -1,4 +1,4 @@
-"""Paper 2 figures from committed results only (panel_stage1_results.json, panel_replication_results.json,
+"""Paper 2 figures from committed results only (panel_all300_results.json,
 replication_sessions.json, pilot_results.json, edit_footprints.json). $0, no GPU. Writes panel.pdf, footprint.pdf, workflow.pdf.
 
 Usage (from lewam/): <python with matplotlib> docs/rss2027_paper2/make_paper_figures.py
@@ -12,15 +12,13 @@ import matplotlib.pyplot as plt
 
 HERE = Path(__file__).resolve().parent
 CORE = HERE.parents[1] / 'experiments/weight_space_repair/paper2_core_20261113'
-panel = json.loads((CORE / 'panel_stage1_results.json').read_text())['endpoints']
+panel = json.loads((CORE / 'panel_all300_results.json').read_text())['endpoints']
 pilot = json.loads((CORE / 'pilot_results.json').read_text())['sessions']
 INK, MUTE, BAND = '#222222', '#8a847e', '#efede9'
 plt.rcParams.update({'font.family': 'serif', 'font.serif': ['STIXGeneral', 'DejaVu Serif'], 'mathtext.fontset': 'stix',
                      'font.size': 7.5, 'pdf.fonttype': 42, 'axes.edgecolor': '#cccccc'})
 
 
-repl = json.loads((CORE / 'panel_replication_results.json').read_text())['endpoints']
-panel = {**panel, **{k: v for k, v in repl.items() if k != 'A_rich'}}
 repl_sessions = json.loads((CORE / 'replication_sessions.json').read_text())['sessions']
 
 
@@ -60,11 +58,11 @@ for ax, src in zip(axes, rows):
     for t, (_, _, llm) in zip(ax.get_yticklabels(), rows[src]):
         t.set_color(INK if llm else MUTE); t.set_fontweight('bold' if llm else 'normal')
     ax.set_ylim(len(rows[src]) - 0.5, -0.7); ax.set_xlim(50, 90)
-    ax.set_title(f"{src} source (A: {a['successes']}/100)", loc='left', fontsize=7.5, pad=2)
+    ax.set_title(f"{src} source (A: {a['successes']}/{a['n']})", loc='left', fontsize=7.5, pad=2)
     for s in ('top', 'right', 'left'):
         ax.spines[s].set_visible(False)
     ax.tick_params(length=0)
-axes[1].set_xlabel('success on panel starts 0–99 (%), Wilson 95%')
+axes[1].set_xlabel('success on panel starts 0–299 (%), Wilson 95%')
 fig.savefig(HERE / 'panel.pdf', bbox_inches='tight', pad_inches=0.02)
 print('wrote', HERE / 'panel.pdf')
 
@@ -114,7 +112,7 @@ box(0, 12.5, 18, 14, 'Evidence (exposed)', '16 discovery + 4 D\npractice starts:
 box(21.5, 12.5, 27, 14, 'Editor session (E or F)', 'GPT-6 Astra $\\leftrightarrow$ CPU kernel holding\nall weights; writes only 36 action\ntensors ($\\leq$65,536 entries, $\\|\\Delta\\|_2\\leq$53)\n$\\leq$12 turns, \\$10 warning', strong=True)
 box(21.5, -2.3, 27, 11.3, 'Forward service (native sim)', '16 snapshot units: action chunks\n16 rollout units: paired episodes,\ncomplete per-case outcomes')
 box(51.5, 12.5, 19, 14, 'Submission', 'hashed patch, accepted\nonly after a paired check\non $\\geq$4 practice states\n(or unchanged weights)')
-box(73.5, 12.5, 26, 14, 'Frozen independent panel', '300 new starts, one flow seed\neach, shared by all endpoints\nstage 1: starts 0–99; pre-fixed\nWilson + exact McNemar vs A', strong=True)
+box(73.5, 12.5, 26, 14, 'Frozen independent panel', '300 new starts, one flow seed\neach, shared by all endpoints\nstages 0–99, 100–299; pre-fixed\nWilson + exact McNemar vs A', strong=True)
 box(73.5, -2.3, 26, 11.3, 'Comparison arms (no LLM)', 'A unedited; B random, norm-matched\nC bias calibration (demos)\nD gradient adaptation (demos)')
 arrow(18.6, 19, 20.9, 19); arrow(49.1, 19, 50.9, 19); arrow(71.1, 19, 72.9, 19)
 arrow(35, 9.6, 35, 12.0, both=True); arrow(86.5, 9.6, 86.5, 12.0)
