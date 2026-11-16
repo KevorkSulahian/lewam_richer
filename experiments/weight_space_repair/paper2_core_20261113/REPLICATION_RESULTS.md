@@ -45,3 +45,6 @@ Practice read-back: `report_replication.py` → `replication_sessions.json` (it 
 | Editor's practice gains predict independent gains | **Not supported** at n = 3 sessions/cell: 6/6 practice gains, 0/6 panel gains |
 | Causal diagnostics help (F > E) | **Not supported** (n = 3/cell): F − E = −3, −3, −6 pp; descriptive, untested for harm |
 | Edits are worse than random edits of equal norm | Not supported; edits 69.7 vs B0 69.5 mean |
+
+
+> **Update 2026-11-16:** the primary result is now all 300 starts; see `PANEL_300_RESULTS.md`, whose claim table supersedes this one.

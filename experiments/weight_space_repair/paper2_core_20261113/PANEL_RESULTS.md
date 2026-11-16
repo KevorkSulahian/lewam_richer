@@ -55,3 +55,6 @@ closed-loop success over the unedited policy or over norm-matched random edits; 
 
 > **Update 2026-11-15:** four more rich sessions were evaluated under a separate frozen contract. See
 > `REPLICATION_RESULTS.md`; its claim table supersedes the one above.
+
+
+> **Update 2026-11-16:** the primary result is now all 300 starts; see `PANEL_300_RESULTS.md`, whose claim table supersedes this one.

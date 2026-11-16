@@ -1,6 +1,6 @@
-# Paper 2 panel stage 2 RUNNING (2026-11-15, user "yea")
+# Paper 2 panel on ALL 300 STARTS COMPLETE (2026-11-16 14:10 +04)
 
-Local, $0. Contracts PANEL_K_EVAL_CONTRACT_stage2.json (12 stage-1 endpoints, starts 100-299) then PANEL_K_EVAL_CONTRACT_replication_stage2.json (8 replication endpoints, same starts), committed before launch, same output dir artifacts/research_v2/paper2_panel_K_eval_20261114_v1. ~3,937 new episodes, about 26 h. Do not relaunch; if the process stops, a restart only runs unstarted episodes. See STAGED_EVAL_PLAN.md update.
+Read experiments/weight_space_repair/paper2_core_20261113/PANEL_300_RESULTS.md (primary result). 20 endpoints x 300 starts, 5,999 rows, 0 errors, $0; A_original start 163 missing (interrupted by Nov 14 pause, never rerun). A_original 74.6, A_rich 69.0; 7 LLM edits −2.3 to +3.0 pp vs A, all p >= 0.29. rich_E_r3 beats its random control +11.7 pp (Holm 0.003) only because that control hurts (−8.7 pp, p=0.007). F−E 0, 0, −5.3 pp. C/D within noise. Stage 2 contracts were committed (ae03145) before their episodes. Spend stays $38.02 of $50.
 
 # Paper 2 replication panel COMPLETE (2026-11-15 09:33 +04)
 

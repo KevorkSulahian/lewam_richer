@@ -1,0 +1,108 @@
+{
+ "indices": [
+  0,
+  299
+ ],
+ "edit_vs_B0": [
+  {
+   "x": "original_E",
+   "y": "original_E_B0",
+   "n": 300,
+   "x_only": 12,
+   "y_only": 17,
+   "diff": -0.016666666666666666,
+   "mcnemar_p": 0.45825831964612007,
+   "holm_p": 1
+  },
+  {
+   "x": "rich_E",
+   "y": "rich_E_B0",
+   "n": 300,
+   "x_only": 14,
+   "y_only": 24,
+   "diff": -0.03333333333333333,
+   "mcnemar_p": 0.14330665429588407,
+   "holm_p": 0.8598399257753044
+  },
+  {
+   "x": "rich_E_r2",
+   "y": "rich_E_r2_B0",
+   "n": 300,
+   "x_only": 24,
+   "y_only": 27,
+   "diff": -0.01,
+   "mcnemar_p": 0.7797679305530743,
+   "holm_p": 1
+  },
+  {
+   "x": "rich_E_r3",
+   "y": "rich_E_r3_B0",
+   "n": 300,
+   "x_only": 65,
+   "y_only": 30,
+   "diff": 0.11666666666666667,
+   "mcnemar_p": 0.00042479272889474573,
+   "holm_p": 0.0029735491022632203
+  },
+  {
+   "x": "rich_F",
+   "y": "rich_F_B0",
+   "n": 300,
+   "x_only": 16,
+   "y_only": 17,
+   "diff": -0.0033333333333333335,
+   "mcnemar_p": 1.0,
+   "holm_p": 1
+  },
+  {
+   "x": "rich_F_r2",
+   "y": "rich_F_r2_B0",
+   "n": 300,
+   "x_only": 27,
+   "y_only": 24,
+   "diff": 0.01,
+   "mcnemar_p": 0.7797679305530743,
+   "holm_p": 1
+  },
+  {
+   "x": "rich_F_r3",
+   "y": "rich_F_r3_B0",
+   "n": 300,
+   "x_only": 16,
+   "y_only": 23,
+   "diff": -0.023333333333333334,
+   "mcnemar_p": 0.3367836351899314,
+   "holm_p": 1
+  }
+ ],
+ "F_vs_E": [
+  {
+   "x": "rich_F",
+   "y": "rich_E",
+   "n": 300,
+   "x_only": 19,
+   "y_only": 19,
+   "diff": 0.0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "x": "rich_F_r2",
+   "y": "rich_E_r2",
+   "n": 300,
+   "x_only": 25,
+   "y_only": 25,
+   "diff": 0.0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "x": "rich_F_r3",
+   "y": "rich_E_r3",
+   "n": 300,
+   "x_only": 22,
+   "y_only": 38,
+   "diff": -0.05333333333333334,
+   "mcnemar_p": 0.051893895928921435
+  }
+ ],
+ "note": "7 edit-vs-B0 tests; Holm correction applied below. F vs E is descriptive (n = 3 pairs)."
+}

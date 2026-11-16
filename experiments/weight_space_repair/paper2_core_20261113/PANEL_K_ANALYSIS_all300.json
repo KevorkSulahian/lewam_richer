@@ -1,0 +1,182 @@
+{
+ "name": "paper2_panel_K_all300",
+ "purpose": "analysis-only union of the four frozen contracts; runs nothing",
+ "indices": [
+  0,
+  299
+ ],
+ "endpoints": [
+  {
+   "label": "A_original",
+   "source": "original",
+   "arm": "A",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": null
+  },
+  {
+   "label": "A_rich",
+   "source": "rich",
+   "arm": "A",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": null
+  },
+  {
+   "label": "original_E",
+   "source": "original",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/original_E/kernel/work/submission_0006"
+  },
+  {
+   "label": "rich_E",
+   "source": "rich",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_E/kernel/work/submission_0005"
+  },
+  {
+   "label": "rich_F",
+   "source": "rich",
+   "arm": "F",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_pilot_20261113_v2/rich_F/kernel/work/submission_0006"
+  },
+  {
+   "label": "original_E_B0",
+   "source": "original",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/original_E_B0"
+  },
+  {
+   "label": "rich_E_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_B0"
+  },
+  {
+   "label": "rich_F_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_B0"
+  },
+  {
+   "label": "C_original_r0",
+   "source": "original",
+   "arm": "C",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/C_r0"
+  },
+  {
+   "label": "C_rich_r0",
+   "source": "rich",
+   "arm": "C",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/C_r0"
+  },
+  {
+   "label": "D_original_s0",
+   "source": "original",
+   "arm": "D",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/preflight_inputs/lewam_best.pt",
+   "checkpoint_sha256": "9a4b1e2971ef8009336af3e9787d6c013a34e847f8ad46ab6ccaa2ab228d32ae",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/original/D_s0",
+   "limits": {
+    "max_changed_parameters": 1778119,
+    "max_fraction": 1.0,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 53.0
+   }
+  },
+  {
+   "label": "D_rich_s0",
+   "source": "rich",
+   "arm": "D",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arms_cd_20261114_v1/rich/D_s0",
+   "limits": {
+    "max_changed_parameters": 1778119,
+    "max_fraction": 1.0,
+    "max_abs_delta": 5.0,
+    "max_l2_delta": 53.0
+   }
+  },
+  {
+   "label": "rich_E_r2",
+   "source": "rich",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_E_r2/kernel/work/submission_0005"
+  },
+  {
+   "label": "rich_E_r2_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_r2_B0"
+  },
+  {
+   "label": "rich_F_r2",
+   "source": "rich",
+   "arm": "F",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_F_r2/kernel/work/submission_0006"
+  },
+  {
+   "label": "rich_F_r2_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_r2_B0"
+  },
+  {
+   "label": "rich_E_r3",
+   "source": "rich",
+   "arm": "E",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_E_r3/kernel/work/submission_0004"
+  },
+  {
+   "label": "rich_E_r3_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_E_r3_B0"
+  },
+  {
+   "label": "rich_F_r3",
+   "source": "rich",
+   "arm": "F",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_replication_20261115_v1/rich_F_r3/kernel/work/submission_0005"
+  },
+  {
+   "label": "rich_F_r3_B0",
+   "source": "rich",
+   "arm": "B",
+   "checkpoint": "/home/hero/lewam_richer/artifacts/research_v2/weight_space_repair_retrain_20261108_v2/lewam_pass5.pt",
+   "checkpoint_sha256": "8c48940543f57b38673aefd4a44feb296483ddb8a8c0744c91f425f6fa99d7ad",
+   "patch": "/home/hero/lewam_richer/artifacts/research_v2/paper2_arm_b_20261114_v1/rich_F_r3_B0"
+  }
+ ]
+}

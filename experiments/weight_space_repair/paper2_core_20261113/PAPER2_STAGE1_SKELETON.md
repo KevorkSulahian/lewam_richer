@@ -87,7 +87,8 @@ partitions H/C/D/V/T shown as disjoint seed ranges.
 | E/F pilot endpoints (practice states, editor-chosen, n=6–7) | original_E edited (1/7→1/7); original_F self-reverted after 2/7→0/7; rich_E edited (1/6→3/6, 2 repairs, 0 regressions); rich_F edited (2/6→3/6, 1 repair). 48 API calls, $19.51 (+$1.03 for the aborted v1). Two editors said they wanted to revert but the final turn cannot execute | `PILOT_RESULTS.md` |
 | Independent panel, stage 1 (100 starts, 12 endpoints) | A 76/71; original_E 76 (+4/−4); rich_E 70 (+8/−9); rich_F 67 (+4/−8); B0 controls 76/71/71; C 71/73; D 73/76 (n=100 each, all p ≥ 0.125). 0 error rows | `PANEL_RESULTS.md` |
 | Replication, 4 more rich sessions (n=3/cell) | 4/4 valid_edited, $17.47; practice gains 6/6; panel E 72, 73; F 69, 67; B0 74/68/65/68; all p ≥ 0.45 | `REPLICATION_RESULTS.md` |
-| Independent panel, stages 2–3 | Not run (user decision 2026-11-15, after stage 1; disclosed) | `STAGED_EVAL_PLAN.md` |
+| Independent panel, all 300 starts (20 endpoints) | 0/7 LLM edits improve (−2.3 to +3.0 pp, p ≥ 0.29); rich_E_r3 beats its random control +11.7 pp (Holm 0.003) because that control hurts (−8.7 pp); F−E 0, 0, −5.3 pp | `PANEL_300_RESULTS.md` |
+| Independent panel, stages 2–3 (historical row) | Not run (user decision 2026-11-15, after stage 1; disclosed) | `STAGED_EVAL_PLAN.md` |
 
 Figure 2: paired outcome grid for discovery starts (existing plots). Figure 3:
 causal-screen outcomes with controls. Do not present a favorable seed or case.
@@ -123,9 +124,10 @@ and an exposed practice pool. Accounting is a conservative bound, not an invoice
 | Claim | Status | Evidence | Allowed wording |
 |---|---|---|---|
 | Harness gives full tensor access, bounded spend, complete feedback | Built; unit/mock/replay verified | `HARNESS_ACCEPTANCE.md` | "we implement and test" |
-| Astra repairs natural failures | **Not supported** (0/7 edits improve) | `PANEL_RESULTS.md`, `REPLICATION_RESULTS.md` | "no edit improved success" |
-| Causal diagnostics help (F > E) | **Not supported** (n=3/cell, descriptive) | rich F−E −3, −3, −6 pp | "diagnostics did not help" |
-| Editor's practice gains predict independent gains | **Not supported** (n=3/cell) | 6/6 rich sessions gained in practice; 0/6 gained on the panel | "practice gains did not replicate" |
+| Astra repairs natural failures | **Not supported** (0/7 edits improve on 300 starts) | `PANEL_300_RESULTS.md` | "no edit improved success" |
+| Causal diagnostics help (F > E) | **Not supported** (n=3/cell, descriptive) | rich F−E on 300 starts 0, 0, −5.3 pp | "diagnostics did not help" |
+| Editor's practice gains predict independent gains | **Not supported** (n=3/cell) | 6/6 rich sessions gained in practice; panel −2.3 to +3.0 pp, all p ≥ 0.29 | "practice gains did not replicate" |
+| Edits beat norm-matched random edits | **Not supported in general** (1/7, via a harmful control) | `PANEL_300_RESULTS.md` | "one edit avoided damage a random edit of its size causes" |
 | Injected faults can be localized | 1/1 valid injected audit (n=1) | diagnosis results | "in one audit" |
 | Prior candidate mechanisms do not repair | screens null/mixed on exposed data | causal reports | "in bounded screens" |
 | Generality beyond Square/LeWAM | **Not supported** | — | must not appear |

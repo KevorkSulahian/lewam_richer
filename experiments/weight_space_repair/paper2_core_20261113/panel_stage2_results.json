@@ -1,0 +1,241 @@
+{
+ "contract": "paper2_panel_K_stage2",
+ "indices": [
+  100,
+  299
+ ],
+ "complete": true,
+ "rows": 2399,
+ "error_rows": 0,
+ "endpoints": {
+  "A_original": {
+   "arm": "A",
+   "source": "original",
+   "n": 199,
+   "successes": 147,
+   "rate": 0.7386934673366834,
+   "wilson95": [
+    0.6735417895425001,
+    0.7948039541313813
+   ]
+  },
+  "A_rich": {
+   "arm": "A",
+   "source": "rich",
+   "n": 200,
+   "successes": 136,
+   "rate": 0.68,
+   "wilson95": [
+    0.612479733946457,
+    0.7407357039229475
+   ]
+  },
+  "original_E": {
+   "arm": "E",
+   "source": "original",
+   "n": 200,
+   "successes": 142,
+   "rate": 0.71,
+   "wilson95": [
+    0.6436239464268834,
+    0.7684607310874219
+   ],
+   "vs_A": {
+    "n": 199,
+    "repairs": 10,
+    "regressions": 15,
+    "diff": -0.02512562814070352,
+    "mcnemar_p": 0.42435622215270996
+   },
+   "B_rates": [
+    0.735
+   ],
+   "C_rates": [
+    0.755
+   ],
+   "D_rates": [
+    0.755
+   ]
+  },
+  "rich_E": {
+   "arm": "E",
+   "source": "rich",
+   "n": 200,
+   "successes": 134,
+   "rate": 0.67,
+   "wilson95": [
+    0.602165564130804,
+    0.7314267938569671
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 13,
+    "regressions": 15,
+    "diff": -0.01,
+    "mcnemar_p": 0.8505540192127228
+   },
+   "B_rates": [
+    0.715
+   ],
+   "C_rates": [
+    0.71
+   ],
+   "D_rates": [
+    0.7
+   ]
+  },
+  "rich_F": {
+   "arm": "F",
+   "source": "rich",
+   "n": 200,
+   "successes": 137,
+   "rate": 0.685,
+   "wilson95": [
+    0.617649158589664,
+    0.7453778192205573
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 7,
+    "regressions": 6,
+    "diff": 0.005,
+    "mcnemar_p": 1.0
+   },
+   "B_rates": [
+    0.67
+   ],
+   "C_rates": [
+    0.71
+   ],
+   "D_rates": [
+    0.7
+   ]
+  },
+  "original_E_B0": {
+   "arm": "B",
+   "source": "original",
+   "n": 200,
+   "successes": 147,
+   "rate": 0.735,
+   "wilson95": [
+    0.6698229773344888,
+    0.7913193998839003
+   ],
+   "vs_A": {
+    "n": 199,
+    "repairs": 6,
+    "regressions": 6,
+    "diff": 0.0,
+    "mcnemar_p": 1.0
+   }
+  },
+  "rich_E_B0": {
+   "arm": "B",
+   "source": "rich",
+   "n": 200,
+   "successes": 143,
+   "rate": 0.715,
+   "wilson95": [
+    0.648845269187895,
+    0.773050948267227
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 11,
+    "regressions": 4,
+    "diff": 0.035,
+    "mcnemar_p": 0.11846923828125
+   }
+  },
+  "rich_F_B0": {
+   "arm": "B",
+   "source": "rich",
+   "n": 200,
+   "successes": 134,
+   "rate": 0.67,
+   "wilson95": [
+    0.602165564130804,
+    0.7314267938569671
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 4,
+    "regressions": 6,
+    "diff": -0.01,
+    "mcnemar_p": 0.75390625
+   }
+  },
+  "C_original_r0": {
+   "arm": "C",
+   "source": "original",
+   "n": 200,
+   "successes": 151,
+   "rate": 0.755,
+   "wilson95": [
+    0.6909563161285153,
+    0.809432220853141
+   ],
+   "vs_A": {
+    "n": 199,
+    "repairs": 11,
+    "regressions": 7,
+    "diff": 0.020100502512562814,
+    "mcnemar_p": 0.480682373046875
+   }
+  },
+  "C_rich_r0": {
+   "arm": "C",
+   "source": "rich",
+   "n": 200,
+   "successes": 142,
+   "rate": 0.71,
+   "wilson95": [
+    0.6436239464268834,
+    0.7684607310874219
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 11,
+    "regressions": 5,
+    "diff": 0.03,
+    "mcnemar_p": 0.210113525390625
+   }
+  },
+  "D_original_s0": {
+   "arm": "D",
+   "source": "original",
+   "n": 200,
+   "successes": 151,
+   "rate": 0.755,
+   "wilson95": [
+    0.6909563161285153,
+    0.809432220853141
+   ],
+   "vs_A": {
+    "n": 199,
+    "repairs": 13,
+    "regressions": 9,
+    "diff": 0.020100502512562814,
+    "mcnemar_p": 0.5234670639038086
+   }
+  },
+  "D_rich_s0": {
+   "arm": "D",
+   "source": "rich",
+   "n": 200,
+   "successes": 140,
+   "rate": 0.7,
+   "wilson95": [
+    0.6332080400667355,
+    0.759253557565936
+   ],
+   "vs_A": {
+    "n": 200,
+    "repairs": 13,
+    "regressions": 9,
+    "diff": 0.02,
+    "mcnemar_p": 0.5234670639038086
+   }
+  }
+ }
+}
