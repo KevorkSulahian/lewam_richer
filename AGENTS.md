@@ -1,3 +1,7 @@
+# Paper 2 REGRESSION REPAIR authorized; NEW $50 direct-API cap (2026-11-16)
+
+User: "update the 50 from scatch ... i want at least some postive findings, before a run also research again online"; AskUserQuestion: new $50 cap (on top of $38.02 spent), direction "Regression repair, then LLM". Read experiments/weight_space_repair/paper2_regression_20261116/REGRESSION_REPAIR_PLAN.md and REGRESSION_AUTHORIZATION.json. Step 1 local $0 (closed-form distillation of original into rich; dev seeds 814160000-127; new panel L 815160000-499, n=500). Step 2 paid Astra sessions need a frozen session spec committed first. 0 retries; no paid Modal.
+
 # Paper 2 panel on ALL 300 STARTS COMPLETE (2026-11-16 14:10 +04)
 
 Read experiments/weight_space_repair/paper2_core_20261113/PANEL_300_RESULTS.md (primary result). 20 endpoints x 300 starts, 5,999 rows, 0 errors, $0; A_original start 163 missing (interrupted by Nov 14 pause, never rerun). A_original 74.6, A_rich 69.0; 7 LLM edits −2.3 to +3.0 pp vs A, all p >= 0.29. rich_E_r3 beats its random control +11.7 pp (Holm 0.003) only because that control hurts (−8.7 pp, p=0.007). F−E 0, 0, −5.3 pp. C/D within noise. Stage 2 contracts were committed (ae03145) before their episodes. Spend stays $38.02 of $50.
