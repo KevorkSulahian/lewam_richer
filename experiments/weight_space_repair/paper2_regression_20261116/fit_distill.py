@@ -15,8 +15,9 @@ time (original history latents from the lockstep shadow). Candidates (fixed in R
 Offline score on held-out dev starts: mean squared distance between the edited rich chunk and the original chunk
 (each integrated along its own ODE from the same noise), relative to the unedited rich chunk's distance.
 
-Usage (from lewam/, PYTHONPATH=.:experiments/weight_space_repair): fit_distill.py COLLECT_DIR OUT_DIR FIT_LAST HOLD_LAST
-  fit starts 0..FIT_LAST, held-out offline starts FIT_LAST+1..HOLD_LAST (all dev).
+Usage (from lewam/, PYTHONPATH=.:experiments/weight_space_repair): fit_distill.py COLLECT_DIR[,DIR2] OUT_DIR FIT_LAST HOLD_LAST
+  fit starts 0..FIT_LAST of every listed directory; held-out offline starts FIT_LAST+1..HOLD_LAST of the first one.
+  Replay error is only meaningful for unedited-rich collections (edited rollouts are replayed with rich weights).
 """
 import json
 import sys
@@ -34,11 +35,13 @@ TOP_UNITS = 256
 
 
 def episodes(collect, first, last):
-    for i in range(first, last + 1):
-        p = Path(collect) / f'{i:03d}' / 'replans.npz'
-        if p.exists():
-            with np.load(p) as d:
-                yield i, {k: d[k] for k in d.files}
+    """collect: one directory or several joined by commas (refresh refits use the union)."""
+    for folder in str(collect).split(','):
+        for i in range(first, last + 1):
+            p = Path(folder) / f'{i:03d}' / 'replans.npz'
+            if p.exists():
+                with np.load(p) as d:
+                    yield i, {k: d[k] for k in d.files}
 
 
 class Taps:
@@ -190,7 +193,7 @@ def main(collect, out, fit_last, hold_last):
     results = dict(fit_starts=[0, fit_last], heldout_starts=[fit_last + 1, hold_last], rows=acc['rows'],
                    replay_max_abs_chunk_error=acc['max_chunk_err'], candidates={})
     for name, deltas in candidates(rich, acc).items():
-        score = offline_score(rich, orig, deltas, collect, fit_last + 1, hold_last)
+        score = offline_score(rich, orig, deltas, str(collect).split(',')[0], fit_last + 1, hold_last)
         store = WeightStore(rich_spec['checkpoint'], expected_sha256=rich_spec['checkpoint_sha256'],
                             editable=contract['support'], limits=PatchLimits(**contract['limits']))
         row = dict(heldout_relative_chunk_error=score)

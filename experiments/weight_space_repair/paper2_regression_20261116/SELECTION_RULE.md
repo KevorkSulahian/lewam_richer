@@ -13,3 +13,9 @@ companion max |delta| <= 5 limit and are dropped (recorded in fit_results.json).
 4. Frozen edit = CF1 or CF2, whichever has more dev successes; a tie keeps CF1 (simpler). If neither exceeds rich's
    dev success count, the better one is still frozen and evaluated (the panel decides; a null is reported).
 5. No other candidate, tensor, lambda or iteration is tried. Panel L is not touched until its contract is committed.
+
+## Outcome (2026-11-16 17:38, dev starts 64-127, 0 errors)
+rich 50/64; CF1 43/64 (fixed 7, broke 14); CF2 43/64 (fixed 6, broke 13). Tie -> **CF1 frozen** (rule 4). Neither beats
+rich on dev; per rule 4 CF1 is still evaluated on panel L. Offline chunk error fell to 0.38 of baseline while dev
+closed-loop success fell 11 pp: matching the original's action chunks on rich-visited states did not transfer to
+closed loop on dev.

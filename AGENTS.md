@@ -1,3 +1,7 @@
+# Regression repair: CF1 frozen; panel L RUNNING (2026-11-16)
+
+Dev selection (starts 64-127): rich 50/64, CF1 43/64, CF2 43/64 -> CF1 frozen per SELECTION_RULE.md. PANEL_L_CONTRACT.json (A_rich, A_original, CF1, CF1_B0 seed 20261116000; 500 starts) committed before launch; output artifacts/research_v2/paper2_panel_L_eval_20261116_v1; ~2,000 episodes, ~13 h, $0. Do not relaunch; restart runs only unstarted episodes.
+
 # Paper 2 REGRESSION REPAIR authorized; NEW $50 direct-API cap (2026-11-16)
 
 User: "update the 50 from scatch ... i want at least some postive findings, before a run also research again online"; AskUserQuestion: new $50 cap (on top of $38.02 spent), direction "Regression repair, then LLM". Read experiments/weight_space_repair/paper2_regression_20261116/REGRESSION_REPAIR_PLAN.md and REGRESSION_AUTHORIZATION.json. Step 1 local $0 (closed-form distillation of original into rich; dev seeds 814160000-127; new panel L 815160000-499, n=500). Step 2 paid Astra sessions need a frozen session spec committed first. 0 retries; no paid Modal.

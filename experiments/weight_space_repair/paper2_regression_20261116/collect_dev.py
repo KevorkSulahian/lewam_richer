@@ -79,7 +79,13 @@ def main():
             continue  # started before: never rerun
         sdir = starts / f'{i:03d}'
         if not (sdir / 'case.json').exists():
-            prepare_start(metadata, ENV_BASE + i, FLOW_BASE + i, HORIZON, sdir)
+            try:
+                prepare_start(metadata, ENV_BASE + i, FLOW_BASE + i, HORIZON, sdir)
+            except FileExistsError:  # another collector is preparing the same start; wait for its case.json
+                for _ in range(600):
+                    if (sdir / 'case.json').exists():
+                        break
+                    time.sleep(1)
         case = json.loads((sdir / 'case.json').read_text())
         ep.mkdir(parents=True)
         atomic_json(ep / 'intent.json', case)
