@@ -1,4 +1,8 @@
-# Regression repair: CF1 frozen; panel L RUNNING (2026-11-16)
+# Regression repair: CF1 frozen; panel L PAUSED by user at 22:30 (2026-11-16)
+
+User: "ok stop it and i will tell you to resume" (laptop restart). Stopped pid 404093: A_rich 500/500, A_original 189/500 complete, 1 A_original episode interrupted (never rerun, disclosed). CF1/CF1_B0 not started. Resume only on user instruction with the same eval_panel.py run command (skips started episodes). RESUMED 2026-11-17 01:18 after laptop restart (user: "continue"), pid 2533, log ..._operator/run2.log.
+
+## Earlier state
 
 Dev selection (starts 64-127): rich 50/64, CF1 43/64, CF2 43/64 -> CF1 frozen per SELECTION_RULE.md. PANEL_L_CONTRACT.json (A_rich, A_original, CF1, CF1_B0 seed 20261116000; 500 starts) committed before launch; output artifacts/research_v2/paper2_panel_L_eval_20261116_v1; ~2,000 episodes, ~13 h, $0. Do not relaunch; restart runs only unstarted episodes.
 
