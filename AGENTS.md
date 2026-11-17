@@ -1,3 +1,7 @@
+# Failure analysis + paper update (2026-11-17)
+
+Read paper2_regression_20261116/FAILURE_MODES.md: never-lifted is 63-74% of failures of both checkpoints and 22 of the 23 extra rich failures on panel L; gripper first closes a median 2.5 cm from the handle in never-lifted episodes vs 1.3 cm in successes. Repair/regression rates added to PANEL_300_RESULTS.md (blog-reader suggestion). Paper now has a regression-repair section, the rates, and Abbas & Seraj / Hu et al. / Mirani related work; body ends on page 5. Next (user-approved): step 2 local head screen on dev starts against grasp distance, confirmed on a NEW panel (K and L were inspected). $50 new cap still unspent.
+
 # Regression repair panel L COMPLETE (2026-11-17 ~12:15)
 
 Read experiments/weight_space_repair/paper2_regression_20261116/PANEL_L_RESULTS.md. A_rich 71.8, A_original 76.6 (+4.6 pp, p=0.028: regression replicates), CF1 68.8 (−3.0 pp, p=0.19: H1 not supported), CF1_B0 0% (random edit as large as the head itself destroys the policy; H2 uninformative). $0. Next (user-approved): failure-mode check, then local head screen on dev only. No paid call without user OK.

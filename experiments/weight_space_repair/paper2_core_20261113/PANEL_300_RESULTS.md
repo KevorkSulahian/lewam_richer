@@ -75,3 +75,25 @@ rich_E_r3_B0, which lowers success by 8.7 pp, still shows them 0.43 and 0.42 of 
 | Causal diagnostics help (F > E) | **Not supported** (n = 3 pairs): F − E = 0, 0, −5.3 pp |
 | Edits are better than random edits of equal norm | **Not supported in general**: 1/7 significant (rich_E_r3, +11.7 pp, Holm 0.003), because its random control hurts; 6/7 within noise. Rich edits average 69.0% vs controls 68.1% |
 | Non-LLM arms C/D improve | Not supported (−0.3 to +3.0 pp, all p >= 0.19; one replica each) |
+
+## Repair and regression rates (added 2026-11-17 after a reader comment on the blog post)
+Repair rate = repairs / A failures; regression rate = regressions / A successes (A_original: 76 failures, 223 successes
+on 299 shared starts; A_rich: 93 / 207). Computed from the same rows; no new runs.
+
+| Endpoint | Repair rate | Regression rate | Net |
+|---|---|---|---|
+| original_E | 14/76 = 18.4% | 19/223 = 8.5% | −1.7 pp |
+| rich_E | 21/93 = 22.6% | 24/207 = 11.6% | −1.0 pp |
+| rich_E_r2 | 21/93 = 22.6% | 19/207 = 9.2% | +0.7 pp |
+| rich_E_r3 | 33/93 = 35.5% | 24/207 = 11.6% | +3.0 pp |
+| rich_F | 11/93 = 11.8% | 14/207 = 6.8% | −1.0 pp |
+| rich_F_r2 | 18/93 = 19.4% | 16/207 = 7.7% | +0.7 pp |
+| rich_F_r3 | 16/93 = 17.2% | 23/207 = 11.1% | −2.3 pp |
+| B0 controls (rich, mean of 6) | 20.1% | 10.4% | |
+| rich_E_r3_B0 | 30/93 = 32.3% | 56/207 = 27.1% | −8.7 pp |
+| C_rich_r0 / D_rich_s0 | 21.5% / 24.7% | 5.8% / 6.8% | +2.7 / +3.0 pp |
+
+Every edit, random ones included, repairs 11-36% of failures and regresses 4-27% of successes (episodes replay
+byte-identically, so flips are caused by the edit). Failures are fragile, which is why failure-heavy practice checks
+look like progress. rich_E_r3 repairs at its random control's rate (35.5% vs 32.3%); its advantage is entirely fewer
+regressions (11.6% vs 27.1%).

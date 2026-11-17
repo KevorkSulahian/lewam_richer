@@ -128,6 +128,9 @@ and an exposed practice pool. Accounting is a conservative bound, not an invoice
 | Causal diagnostics help (F > E) | **Not supported** (n=3/cell, descriptive) | rich F−E on 300 starts 0, 0, −5.3 pp | "diagnostics did not help" |
 | Editor's practice gains predict independent gains | **Not supported** (n=3/cell) | 6/6 rich sessions gained in practice; panel −2.3 to +3.0 pp, all p ≥ 0.29 | "practice gains did not replicate" |
 | Edits beat norm-matched random edits | **Not supported in general** (1/7, via a harmful control) | `PANEL_300_RESULTS.md` | "one edit avoided damage a random edit of its size causes" |
+| Rich training caused a regression (known-good reference exists) | **Supported**, pre-registered H0-check: original − rich +4.6 pp on 500 fresh starts (p=0.028); panel K +5.4 pp (p=0.044) | `paper2_regression_20261116/PANEL_L_RESULTS.md` | "the rich checkpoint is measurably worse" |
+| Closed-form distillation of the original repairs the regression | **Not supported**: CF1 −3.0 pp (p=0.19) on panel L despite offline chunk error 0.38 of baseline | `PANEL_L_RESULTS.md` | "offline action matching did not transfer to closed loop" |
+| Most failures share one mechanism | **Supported (descriptive)**: never-lifted is 63-74% of rich failures and 22 of the 23 extra rich failures on panel L | `FAILURE_MODES.md` | "most failures are missed grasps" |
 | Injected faults can be localized | 1/1 valid injected audit (n=1) | diagnosis results | "in one audit" |
 | Prior candidate mechanisms do not repair | screens null/mixed on exposed data | causal reports | "in bounded screens" |
 | Generality beyond Square/LeWAM | **Not supported** | — | must not appear |
