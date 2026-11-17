@@ -1,3 +1,7 @@
+# Regression repair panel L COMPLETE (2026-11-17 ~12:15)
+
+Read experiments/weight_space_repair/paper2_regression_20261116/PANEL_L_RESULTS.md. A_rich 71.8, A_original 76.6 (+4.6 pp, p=0.028: regression replicates), CF1 68.8 (−3.0 pp, p=0.19: H1 not supported), CF1_B0 0% (random edit as large as the head itself destroys the policy; H2 uninformative). $0. Next (user-approved): failure-mode check, then local head screen on dev only. No paid call without user OK.
+
 # Regression repair: CF1 frozen; panel L PAUSED by user at 22:30 (2026-11-16)
 
 User: "ok stop it and i will tell you to resume" (laptop restart). Stopped pid 404093: A_rich 500/500, A_original 189/500 complete, 1 A_original episode interrupted (never rerun, disclosed). CF1/CF1_B0 not started. Resume only on user instruction with the same eval_panel.py run command (skips started episodes). RESUMED 2026-11-17 01:18 after laptop restart (user: "continue"), pid 2533, log ..._operator/run2.log.

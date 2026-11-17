@@ -1,0 +1,67 @@
+{
+ "contract": "paper2_panel_L_regression",
+ "indices": null,
+ "complete": true,
+ "rows": 1999,
+ "error_rows": 0,
+ "endpoints": {
+  "A_rich": {
+   "arm": "A",
+   "source": "rich",
+   "n": 500,
+   "successes": 359,
+   "rate": 0.718,
+   "wilson95": [
+    0.6770114417638189,
+    0.7556642245567071
+   ]
+  },
+  "A_original": {
+   "arm": "A",
+   "source": "original",
+   "n": 499,
+   "successes": 382,
+   "rate": 0.7655310621242485,
+   "wilson95": [
+    0.7264160167452155,
+    0.800588908861576
+   ]
+  },
+  "CF1": {
+   "arm": "CF",
+   "source": "rich",
+   "n": 500,
+   "successes": 344,
+   "rate": 0.688,
+   "wilson95": [
+    0.646085405329654,
+    0.7270477381027262
+   ],
+   "vs_A": {
+    "n": 500,
+    "repairs": 50,
+    "regressions": 65,
+    "diff": -0.03,
+    "mcnemar_p": 0.19149593512028196
+   }
+  },
+  "CF1_B0": {
+   "arm": "B",
+   "source": "rich",
+   "n": 500,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.007624618530903363
+   ],
+   "vs_A": {
+    "n": 500,
+    "repairs": 0,
+    "regressions": 359,
+    "diff": -0.718,
+    "mcnemar_p": 1.7031839360032603e-108
+   }
+  }
+ }
+}
