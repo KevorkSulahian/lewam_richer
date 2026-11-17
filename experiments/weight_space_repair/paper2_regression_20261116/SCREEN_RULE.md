@@ -36,3 +36,12 @@ Unedited: 15/24 success, 18 lifted, median distance at first close 1.71 cm. Larg
 (median −0.10). All shifts are small relative to the 1.2 cm failure/success gap; success counts 12-19/24 are within
 noise. 14 variants meet the (lenient) candidate rule. Ranked distinct heads, top 4: b2h1 removed, b2h2 doubled,
 b3h0 removed, b2h0 doubled. Combos per the rule: C1 = b2h1x0; C2s = b2h1x0+b2h2xs; C4s = C2s+b3h0x0+b2h0xs, s in {2,3}.
+
+## Combo outcome (2026-11-18 02:13; dev starts 64-103, 40 each, 0 error rows after recovery)
+The first combo run lost the GPU at ~22:40 on 2026-11-17 (WSL; 35 CUDA error rows, preserved in head_combos/).
+After a WSL restart, only (spec, start) pairs without a valid outcome ran in head_combos_v2/ (155 episodes; 85 valid
+v1 outcomes reused, listed in RECOVERY.json; rollouts are deterministic).
+Successes / lifted / fixed-broke vs unedited: base 29/34; b2h1x0 28/35 (4/5); +b2h2x2 28/34 (6/7);
+**+b2h2x3 29/33 (6/6)**; 4-head x2 23/28 (5/11); 4-head x3 22/26 (5/12).
+**Frozen HS = b2h1x0+b2h2x3** (most successes among combos). It ties the unedited policy on dev; per the rule it
+would still be evaluated on panel M, which is held pending the user's go-ahead (~10 h, $0).
