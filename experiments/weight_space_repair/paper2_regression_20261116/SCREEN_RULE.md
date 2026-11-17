@@ -30,3 +30,9 @@ panel whether or not it beats the unedited policy on these 40 starts.
 Endpoints: A_rich, HS, HS_B0 = the same number of heads with the same scales at random (block, head) positions drawn
 with seed 20261117000, excluding HS's heads. Tests (exact two-sided McNemar, Holm over two): H1 HS vs A_rich;
 H2 HS vs HS_B0. Reported: repair and regression rates, never-lifted counts, distance at first close.
+
+## Screen outcome (2026-11-17 ~22:30; 792 episodes, 0 errors; `head_screen_results.json`)
+Unedited: 15/24 success, 18 lifted, median distance at first close 1.71 cm. Largest mean paired shift: b2h1x0 −0.30 cm
+(median −0.10). All shifts are small relative to the 1.2 cm failure/success gap; success counts 12-19/24 are within
+noise. 14 variants meet the (lenient) candidate rule. Ranked distinct heads, top 4: b2h1 removed, b2h2 doubled,
+b3h0 removed, b2h0 doubled. Combos per the rule: C1 = b2h1x0; C2s = b2h1x0+b2h2xs; C4s = C2s+b3h0x0+b2h0xs, s in {2,3}.
