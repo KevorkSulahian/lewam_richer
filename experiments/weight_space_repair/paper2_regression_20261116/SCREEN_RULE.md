@@ -1,0 +1,32 @@
+# Step 2: attention-head screen against grasp distance (pre-registered 2026-11-17, before any screen episode)
+
+Motivation: FAILURE_MODES.md (most failures: gripper closes ~2x farther from the handle than in successes) and
+Mirani (Nov 2026), who screened every head against one physical measure. Local, $0. User approved ("do 1 and 2").
+
+## Edit family
+Scale one action-stream attention head h of block b: multiply columns [48h, 48h+48) of `blocks.b.out_action.weight`
+by s (the head's contribution to the action residual; bias untouched). 4 blocks x 4 heads = 16 heads. 9,216 entries
+per head, inside the editors' limits.
+
+## Screen (dev starts 0-23 only; env 814160000+i, flow 914160000+i)
+33 policies: unedited rich, and each head at s = 0 (removed) and s = 2 (doubled). Each policy runs every screen start
+once. Per episode: success; lifted (nut > 2 cm above its start); distance from the end-effector site to
+SquareNut_handle_site at the first gripper-close command (action[6] > 0; episodes that never close score their
+minimum distance); minimum distance.
+
+Primary measure: paired difference in distance at first close (variant - unedited) over the 24 starts.
+A variant is a **candidate** if its median paired difference is < 0, its lifted count is at least the unedited count
+minus 1, and its success count is at least the unedited count minus 2. Candidates are ranked by mean paired difference.
+If there is no candidate, step 2 stops here and the null is reported (no new panel).
+
+## Combination and scale (dev starts 64-103 only)
+From the ranked candidates take distinct heads (a head's better direction only). Combos: top-1, top-2, top-4 heads;
+removed heads stay at s = 0; doubled heads use s in {2, 3}. At most 6 combos, each plus the unedited policy, run once
+on the 40 starts. Frozen edit (HS) = most successes; ties -> fewer heads, then smaller scale. HS is evaluated on the new
+panel whether or not it beats the unedited policy on these 40 starts.
+
+## Confirmation: new panel M (contract committed before any panel-M episode)
+500 fresh starts, env 816170000+i, flow 916170000+i (checked disjoint from every registry, panel and saved case).
+Endpoints: A_rich, HS, HS_B0 = the same number of heads with the same scales at random (block, head) positions drawn
+with seed 20261117000, excluding HS's heads. Tests (exact two-sided McNemar, Holm over two): H1 HS vs A_rich;
+H2 HS vs HS_B0. Reported: repair and regression rates, never-lifted counts, distance at first close.
