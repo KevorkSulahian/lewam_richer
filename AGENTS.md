@@ -1,3 +1,7 @@
+# GPU LOST mid combo stage (2026-11-17 ~22:40) - needs WSL/laptop restart
+
+All three combo processes (dev 64-103) died with "CUDA error: unknown error"; nvidia-smi: "Failed to initialize NVML"; dmesg shows the GPU PCI bus re-enumerated (WSL GPU loss, infrastructure, not policy). 120 rows written, 35 are CUDA error rows (no outcome). Plan after the GPU is back: preserve head_combos/ as is; run only the (spec, start) pairs without a valid outcome into head_combos_v2 (rollouts are deterministic, so completed episodes would replay identically), merge, and disclose the crash. Panel-K edit breakdown (failure_modes_K_edits) may need a rerun (writes only at the end). $0.
+
 # Step 2 head screen done; combo selection RUNNING (2026-11-17 22:30)
 
 See paper2_regression_20261116/SCREEN_RULE.md outcome: shifts small (best −0.3 cm mean); 5 combos + base on dev 64-103 per rule. Panel K edit failure-mode breakdown also running (failure_modes_K_edits.json). $0.
