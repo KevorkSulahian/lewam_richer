@@ -1,4 +1,4 @@
-# Paper 2 — RSS 2027 Stage 1 draft (anonymous)
+# Paper 2 — RSS 2027 Stage 1 draft (anonymous): "Editing a Robot Policy's Weights with an LLM: Practice Gains Mislead, Held-Out Checks Correct"
 
 **Status 2026-11-15: full draft with replication and all-300-start panel results, not submitted.** About 4.6 pages of body plus references, three
 figures (limit: five content pages + one reference page). Every number comes from committed results:
