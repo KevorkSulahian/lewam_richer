@@ -1,3 +1,7 @@
+# Grasp sessions G1-G3 LAUNCHING (paid, new $50 cap) (2026-11-18)
+
+User "ok do 1". Read paper2_grasp_20261118/GRASP_SESSIONS_SPEC.md and GRASP_AUTHORIZATION.json. Output artifacts/research_v2/paper2_grasp_20261118_v1. No retries; do not relaunch. Panel M for head screen skipped (user chose option 1).
+
 # Two-stage scores added (2026-11-18 05:45)
 
 Read paper2_regression_20261116/TWO_STAGE_SCORES.md (user-suggested split: lift rate x success given lift). No intervention raised the lift rate (73-81% vs 80.3% unedited, panel K); the regression is mostly in lifting. Paper Table IV + head-screen paragraph; body ends on page 5. Panel M still pending user OK.

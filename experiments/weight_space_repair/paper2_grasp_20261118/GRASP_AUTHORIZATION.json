@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-18",
+ "user_authorization": [
+  "yeah update the 50% from scatch so that it works i want at least some postive findings, before a run also research again online",
+  "AskUserQuestion 2026-11-16: 'Yes, new $50 cap (Recommended)' - a NEW $50 direct-API cap on top of the $38.02 already spent",
+  "2026-11-18, after the agent proposed (1) LLM sessions redesigned around grasp distance and two-stage scores with a held-out check, revert and more budget: 'ok do 1'"
+ ],
+ "scope": "Three grasp sessions G1, G2, G3 on the rich source, fixed order, one run each, with the G setup (24 turns, 20 code runs, 40 episode / 24 snapshot units, grasp measures in feedback, 2 held-out checks of 8 harness-chosen starts, REVERT allowed). Afterwards local $0 evaluation of submitted edits and norm-matched controls under a separately frozen contract.",
+ "model": "gpt-6-astra",
+ "reasoning_effort": "max",
+ "transport": "direct OpenAI Responses API via wsp_api_bounded.BoundedResponsesTransport; no subscription, no paid Modal",
+ "aggregate_hard_cap_usd": 50.0,
+ "cap_basis": "new $50 cap (REGRESSION_AUTHORIZATION.json); $0 of it spent before this run",
+ "per_session_warning_usd": 18.0,
+ "per_session_rule": "warning only, never stops a session (same rule as the pilot)",
+ "unstarted_session_floor_usd": 14.0,
+ "unstarted_floor_rule": "admission keeps $14 for each declared session that has not made a call (3 x 14 = 42 <= 50). Pilot sessions cost $4.07-5.56 at 12 calls; 24 calls with a longer context are estimated at about $10-16. Chosen by the agent; disclosed.",
+ "max_api_calls_per_session": 24,
+ "max_output_tokens": 16000,
+ "initial_prompt_byte_cap": 80000,
+ "feedback_byte_cap": 12000,
+ "api_timeout_seconds": 900,
+ "accounting": "conservative upper bound at published 2026-11-13 rates; not an invoice",
+ "retries": 0,
+ "reallocation": "none",
+ "setup_sha256": "3f8453b6b73f30a863012032e18294423f1018572da641e19be1653ab9823027",
+ "order": [
+  "G1",
+  "G2",
+  "G3"
+ ]
+}
