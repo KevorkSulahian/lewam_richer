@@ -1,3 +1,7 @@
+# Two-stage scores added (2026-11-18 05:45)
+
+Read paper2_regression_20261116/TWO_STAGE_SCORES.md (user-suggested split: lift rate x success given lift). No intervention raised the lift rate (73-81% vs 80.3% unedited, panel K); the regression is mostly in lifting. Paper Table IV + head-screen paragraph; body ends on page 5. Panel M still pending user OK.
+
 # Step 2 combo stage COMPLETE; HS frozen; panel M PENDING user OK (2026-11-18 02:15)
 
 GPU recovered after WSL restart. HS = b2h1x0+b2h2x3 (29/40 vs unedited 29/40 on dev 64-103); 4-head combos worse (22-23/40). See SCREEN_RULE.md. Panel K edit breakdown running in 3 parts (failure_modes_K_edits_part{1,2,3}.json). $0.
