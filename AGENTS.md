@@ -1,3 +1,7 @@
+# Grasp sessions COMPLETE: 3/3 REVERT (2026-11-18 18:30)
+
+Read paper2_grasp_20261118/GRASP_RESULTS.md. $24.17 of the new $50 cap ($25.83 left; program total $62.19). All three editors independently found the byte-identical edit (block-3 head-2 query rows x0.25), saw 1 repair / 1 regression on 16 held-out starts, and reverted. Nothing submitted; no panel evaluation required by the spec. Any further paid call needs user OK.
+
 # Grasp sessions G1-G3 LAUNCHING (paid, new $50 cap) (2026-11-18)
 
 User "ok do 1". Read paper2_grasp_20261118/GRASP_SESSIONS_SPEC.md and GRASP_AUTHORIZATION.json. Output artifacts/research_v2/paper2_grasp_20261118_v1. No retries; do not relaunch. Panel M for head screen skipped (user chose option 1).
