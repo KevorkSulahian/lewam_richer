@@ -1,3 +1,7 @@
+# Cleanup done; keep artifacts until reviews (2026-11-19)
+
+Caches removed; tests 212 passed (native_runtime python, PYTHONPATH=.:experiments/weight_space_repair) and 302 passed/25 skipped (tests/rich_supervision). User chose to KEEP all ../artifacts (incl. ~106 GB panel K/L traces) until RSS/RA-L reviews are back. Nothing submitted yet.
+
 # Paper 1 RA-L package + Paper 2 RSS fields prepared; NOT submitted (2026-11-18)
 
 Venue plan: Paper 2 -> RSS 2027 Stage 1 (Dec 4, docs/rss2027_paper2/SUBMISSION_FIELDS.md); Paper 1 -> IEEE RA-L (rolling, double-anonymous, IROS 2027 presentation option; docs/ral_paper1/SUBMISSION_FIELDS.md). Paper 1 must NOT also go to RSS. Portal uploads need the author's own logins; record paper IDs here once submitted.
