@@ -1,4 +1,11 @@
-# Final paper handoff — 3 November 2026
+# Final paper handoff — 3 November 2026 (updated 18 November 2026)
+
+**Update 2026-11-18.** One sentence added to Interpretation and limitations: a later study (Paper 2) evaluated a
+separately configured five-pass rich-correction continuation of the same frozen source (SHA-256 9a4b1e29...) on 799
+new paired initializations: frozen 74.6% / 76.6% vs 69.0% / 71.8% on two disjoint panels (exact McNemar p = 0.044,
+0.028), mostly never-lifted grasps. Stated as corroboration with a different recipe, not a replication. Two spacing
+typos fixed. Rebuilt with build_submission_candidate.py (all checks pass); new PDF hash in build_receipt.json. Because
+Paper 2 reports the same comparison, both submissions should cite each other anonymously and disclose the overlap.
 
 ## File to submit
 
