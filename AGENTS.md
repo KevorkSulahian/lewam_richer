@@ -1,3 +1,7 @@
+# Paper 1 RA-L package + Paper 2 RSS fields prepared; NOT submitted (2026-11-18)
+
+Venue plan: Paper 2 -> RSS 2027 Stage 1 (Dec 4, docs/rss2027_paper2/SUBMISSION_FIELDS.md); Paper 1 -> IEEE RA-L (rolling, double-anonymous, IROS 2027 presentation option; docs/ral_paper1/SUBMISSION_FIELDS.md). Paper 1 must NOT also go to RSS. Portal uploads need the author's own logins; record paper IDs here once submitted.
+
 # Grasp sessions COMPLETE: 3/3 REVERT (2026-11-18 18:30)
 
 Read paper2_grasp_20261118/GRASP_RESULTS.md. $24.17 of the new $50 cap ($25.83 left; program total $62.19). All three editors independently found the byte-identical edit (block-3 head-2 query rows x0.25), saw 1 repair / 1 regression on 16 held-out starts, and reverted. Nothing submitted; no panel evaluation required by the spec. Any further paid call needs user OK.
