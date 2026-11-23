@@ -1,7 +1,6 @@
 # Paper 1 — IEEE RA-L submission fields (prepared 2026-11-18)
 
 **Status: SUBMITTED 2026-11-24 as RA-L 26-7499 (Received, version 1).**
-PaperPlaza login and declarations; nothing here was entered into any portal.
 This file contains author information; do not upload it.
 
 - Venue: IEEE Robotics and Automation Letters (rolling; double-anonymous review
