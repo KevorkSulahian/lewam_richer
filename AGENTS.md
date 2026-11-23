@@ -1,3 +1,7 @@
+# Paper 1 SUBMITTED to IEEE RA-L: 26-7499 (2026-11-24)
+
+Status Received, version 1 (docs/ral_paper1/paper.pdf, sha 05d38ff1...). Paper 2 submitted to RSS 2027 Stage 1 by the user (paper ID not yet recorded). Do not submit Paper 1 elsewhere while under review. Conference presentation (ICRA/IROS) is chosen after acceptance.
+
 # Cleanup done; keep artifacts until reviews (2026-11-19)
 
 Caches removed; tests 212 passed (native_runtime python, PYTHONPATH=.:experiments/weight_space_repair) and 302 passed/25 skipped (tests/rich_supervision). User chose to KEEP all ../artifacts (incl. ~106 GB panel K/L traces) until RSS/RA-L reviews are back. Nothing submitted yet.
