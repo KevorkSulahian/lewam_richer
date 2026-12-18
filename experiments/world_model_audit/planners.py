@@ -22,6 +22,8 @@ VALID_AUDIT_MODES = (
     "reactive",
     "best_of_k",
     "grad",
+    "cem",
+    "steer",
     "adaptive_gate",
     "random_gate",
     "surprise_tr",
@@ -63,7 +65,7 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         **kwargs,
     ):
         assert audit_mode in VALID_AUDIT_MODES, f"Unknown audit_mode={audit_mode!r}"
-        base_plan_mode = "best_of_k" if audit_mode == "best_of_k" else "grad"
+        base_plan_mode = audit_mode if audit_mode in ("best_of_k", "grad", "cem", "steer") else "grad"
         super().__init__(model, cfg, *args, plan_mode=base_plan_mode, **kwargs)
         self.audit_mode = audit_mode
         self.type = f"lewam_audit_{audit_mode}"
@@ -477,6 +479,22 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         elif self.audit_mode == "grad":
             full_plan, diag = self._gradient_plan_audited(history, history_pad, z_goal, steps_to_goal)
             plan_called = [True] * n_envs
+        elif self.audit_mode in ("cem", "steer"):
+            if self.audit_mode == "cem":
+                full_plan = self._cem_plan(history, history_pad, z_goal, steps_to_goal)
+            else:
+                full_plan = self._steer_rollout(history, history_pad, z_goal, steps_to_goal)
+            plan_called = [True] * n_envs
+            # Compute imagined goal cost of the chosen plan using isolated diagnostic RNG
+            with torch.no_grad():
+                n_chunks = max(1, full_plan.shape[1] // self.frameskip)
+                plan_4d = full_plan[:, :n_chunks * self.frameskip].reshape(n_envs, n_chunks, self.frameskip, -1)
+                s_noise = (
+                    [self.model.sample_state_noise(n_envs, self.device, self._diag_generator()) for _ in range(n_chunks)]
+                    if self.model.state_head == "flow" else None
+                )
+                c_opt = self._rollout_cost_differentiable(history, history_pad, z_goal, steps_to_goal, plan_4d, s_noise)
+                diag["cost_opt"] = [float(x) for x in c_opt.detach().cpu().tolist()]
         elif self.audit_mode == "surprise_tr":
             tr_vals = []
             high_count = 0

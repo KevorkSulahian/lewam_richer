@@ -100,13 +100,15 @@ def _dummy_info(num_envs: int = 2, step_seed: int = 0) -> dict:
 
 def test_benchmarks_registry_complete():
     assert len(PRIMARY_8_TASKS) == 8
-    for t in PRIMARY_8_TASKS:
+    assert len(BENCHMARKS) == 10
+    assert "transport" in BENCHMARKS and "toolhang" in BENCHMARKS
+    for t in BENCHMARKS:
         spec = BENCHMARKS[t]
         assert spec.eval_budget > spec.goal_offset_steps
         assert spec.long_eval_budget > spec.long_goal_offset_steps
 
 
-@pytest.mark.parametrize("mode", ["reactive", "best_of_k", "grad"])
+@pytest.mark.parametrize("mode", ["reactive", "best_of_k", "grad", "cem", "steer"])
 def test_exact_action_parity_with_vanilla(mode: str):
     model, cfg = _make_tiny_lewam(seed=7)
     env = _dummy_env(num_envs=2, action_dim=2)
@@ -119,11 +121,13 @@ def test_exact_action_parity_with_vanilla(mode: str):
     else:
         vanilla = LeWAMPlanner(
             plan_mode=mode, num_proposals=4, rollout_steps=2, exec_actions_per_plan=2,
-            grad_steps=2, grad_tr=0.01, grad_all_k=True, **shared,
+            grad_steps=2, grad_tr=0.01, grad_all_k=True, cem_iters=2, cem_elites=2,
+            steer_steps=2, steer_k=2, **shared,
         )
     audited = AuditedLeWAMPlanner(
         audit_mode=mode, num_proposals=4, rollout_steps=2, exec_actions_per_plan=2,
-        grad_steps=2, grad_tr=0.01, grad_all_k=True, **shared,
+        grad_steps=2, grad_tr=0.01, grad_all_k=True, cem_iters=2, cem_elites=2,
+        steer_steps=2, steer_k=2, **shared,
     )
     vanilla.set_env(env)
     audited.set_env(env)

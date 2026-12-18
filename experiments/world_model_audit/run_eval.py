@@ -83,6 +83,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--grad-tr", type=float, default=0.01)
     p.add_argument("--grad-lr", type=float, default=0.05)
     p.add_argument("--grad-all-k", action=argparse.BooleanOptionalAction, default=True)
+    p.add_argument("--cem-iters", type=int, default=3)
+    p.add_argument("--cem-elites", type=int, default=6)
+    p.add_argument("--cem-std", type=float, default=0.5)
+    p.add_argument("--steer-steps", type=int, default=20)
+    p.add_argument("--steer-lr", type=float, default=0.02)
+    p.add_argument("--steer-max-bias", type=float, default=0.3)
     p.add_argument("--exec-actions", type=int, default=5)
     p.add_argument("--gate-signal", default="surprise_1step")
     p.add_argument("--gate-threshold", type=float, default=float("inf"))
@@ -204,6 +210,12 @@ def main(argv: list[str] | None = None) -> int:
         grad_tr=args.grad_tr,
         grad_action_clip=cfg.eval.grad_action_clip,
         grad_all_k=args.grad_all_k,
+        cem_iters=args.cem_iters,
+        cem_elites=args.cem_elites,
+        cem_std=args.cem_std,
+        steer_steps=args.steer_steps,
+        steer_lr=args.steer_lr,
+        steer_max_bias=args.steer_max_bias,
         gate_signal=args.gate_signal,
         gate_threshold=args.gate_threshold,
         gate_warmup_replans=args.gate_warmup_replans,
@@ -287,6 +299,12 @@ def main(argv: list[str] | None = None) -> int:
             "grad_tr": float(args.grad_tr),
             "grad_lr": float(args.grad_lr),
             "grad_all_k": bool(args.grad_all_k),
+            "cem_iters": int(args.cem_iters),
+            "cem_elites": int(args.cem_elites),
+            "cem_std": float(args.cem_std),
+            "steer_steps": int(args.steer_steps),
+            "steer_lr": float(args.steer_lr),
+            "steer_max_bias": float(args.steer_max_bias),
             "exec_actions": int(args.exec_actions),
             "gate_signal": args.gate_signal,
             "gate_threshold": args.gate_threshold if np.isfinite(args.gate_threshold) else None,

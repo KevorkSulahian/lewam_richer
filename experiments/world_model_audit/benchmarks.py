@@ -176,6 +176,21 @@ BENCHMARKS: dict[str, BenchmarkSpec] = {
         domain="3d_precision",
         approx_h5_gb=5.0,
     ),
+    "transport": BenchmarkSpec(
+        task="transport",
+        hf_model_repo="LeWAM/lewam-transport",
+        policy_name="lewam-transport",
+        hf_dataset_repo="LeWAM/lewam-transport",
+        dataset_filename="transport.h5",
+        dataset_stem="transport",
+        compressed_zst=False,
+        goal_offset_steps=50,
+        eval_budget=100,
+        long_goal_offset_steps=75,
+        long_eval_budget=150,
+        domain="3d_bimanual",
+        approx_h5_gb=32.4,
+    ),
 }
 
 PRIMARY_8_TASKS: tuple[str, ...] = (
