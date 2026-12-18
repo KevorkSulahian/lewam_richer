@@ -1,0 +1,200 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\input{generated/numbers.tex}
+
+\title{When Does Latent Planning in {JEPA} World-Action Models Help, Break, and Self-Regulate?\\
+Diagnosis, Test-Time Control, and Training-Time Remedies}
+
+\author{
+  Kevork Sulahian\\
+  Independent Researcher\\
+  \texttt{kevorkysulahian@gmail.com}
+}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Joint-Embedding Predictive Architecture (JEPA) world-action models such as LeWAM combine a reactive flow-matching policy with a differentiable latent dynamics model inside a single Mixture-of-Transformers (MoT) backbone.
+At test time, planning through the learned latent dynamics can improve goal reaching, yet optimizing actions against an imperfect latent predictor risks \emph{world-model Goodharting}: imagined latent cost continues to fall while real closed-loop success stalls or degrades.
+We present a pre-registered, out-of-sample audit across publicly released LeWAM benchmarks (\numBenchmarks{} official checkpoints evaluated so far, with strict calibration on seed 42 and held-out testing on seeds 0 and 1).
+First, we map the planning-budget and trust-region landscape across gradient planning, best-of-$K$ sampling, and derivative-free/latent-steering planners, separating genuine multi-step gains from latent-space over-optimization (reactive \sOneReactiveMean{}, default gradient planning \sOneGradFiveMean{}, unregularized 30-step planning \sOneGradThirtyNoTrMean{}, shift \sOneGoodhartDelta{}).
+Second, we evaluate five zero-training internal world-model signals for strictly within-task, fixed-horizon early failure warning against mandatory timer and task-prior baselines (best within-task AUROC \bestSignalAuroc{}, one-step latent surprise \surpriseAuroc{}, timer baseline saving \timerSaved{} of failing replans).
+Third, we test two zero-training test-time controls: compute-gated reactive-to-planning switching against a matched random-timing control (adaptive \sThreeAdaptiveSr{} at \sThreeAdaptivePlanFrac{} planning calls vs.\ random timing \sThreeRandomSr{}) and a surprise-adaptive trust region that tightens regularization when realized latent prediction error spikes (\sThreeSurpTrSr{}).
+Finally, we dissect the MoT state and action streams via norm-matched causal perturbations and run controlled training-time ablations comparing default SIGReg regularization, No-SIGReg, multi-step dynamics supervision, inverse-dynamics auxiliary supervision, and a coordinate-invariant two-member pessimistic latent ensemble.
+Code and pre-registration contracts are publicly available at \url{https://github.com/KevorkSulahian/lewam_richer}.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Planning inside a learned latent world model is a central promise of Joint-Embedding Predictive Architectures (JEPAs) \citep{lecun2022path,zhou2024dinowm,assran2025vjepa2,maes2026lewm}.
+By predicting future visual representations rather than raw pixels, JEPA world models avoid wasting capacity on control-irrelevant texture while enabling fast test-time optimization.
+LeWAM \citep{fu2026lewam} unifies this paradigm with visuomotor policy learning in a single Mixture-of-Transformers (MoT) architecture: an action stream predicts multi-step action chunks via flow matching, while a state stream predicts future image latents conditioned on candidate actions.
+At deployment, the same checkpoint can run cheaply as a reactive policy, filter $K$ policy proposals in latent space, or optimize action sequences directly by backpropagating through imagined rollouts.
+
+Using a learned latent model as an optimization objective, however, exposes a classic tension from model-based offline reinforcement learning \citep{yu2020mopo}.
+When test-time optimization pushes action plans away from the training support, the planner can discover action sequences for which the learned dynamics model predicts low distance to the goal latent even though the physical rollout fails.
+Even in LeWAM's own released benchmark table, default five-step gradient planning improves Push-T from 85.3\% to 98.7\% while dropping bimanual Drawer Cleanup from 64.0\% to 60.0\% \citep{fu2026lewam}.
+This raises four concrete questions for deploying JEPA world-action models:
+\begin{enumerate}
+  \item \textbf{Where does latent planning break?} How do planning budget (\texttt{grad\_steps}), trust-region weight (\texttt{grad\_tr}), horizon length, and planner family (gradient descent, best-of-$K$, CEM, SteerMPC) govern the gap between imagined cost and true closed-loop success?
+  \item \textbf{Can the world model warn of failure without extra training?} Under a strict within-task, fixed-horizon, out-of-sample protocol that removes task-identity and episode-length confounds, do internal signals such as one-step latent surprise $\|z_t^{\text{real}} - \hat{z}_t^{\text{imag}}\|_2$ beat a simple timer?
+  \item \textbf{Do zero-training test-time controls help?} Can surprise-gated planning cut compute without losing accuracy relative to a matched random-timing baseline, and can a surprise-adaptive trust region curb Goodharting?
+  \item \textbf{Which architectural and training choices fix the root cause?} How sensitive are reactive and planned execution to the MoT state versus action streams, and how do SIGReg regularization \citep{maes2026lewm}, multi-step dynamics supervision, inverse-dynamics supervision, and pessimistic latent ensembles compare under heavy planning budgets?
+\end{enumerate}
+
+To answer these questions without cherry-picking, we pre-registered every benchmark, seed split, baseline, and remedy before launching full evaluations.
+Every threshold and surprise scale is fit strictly on LeWAM's calibration seed (\texttt{seed=42}) and evaluated unchanged on held-out test seeds (\texttt{seed=0, 1}).
+
+\section{Background and Related Work}
+\label{sec:related}
+
+\paragraph{JEPA World-Action Models.}
+DINO-WM \citep{zhou2024dinowm} and V-JEPA 2 \citep{assran2025vjepa2} demonstrated zero-shot visual planning over pretrained latent features.
+LeWorldModel (LeWM) \citep{maes2026lewm} introduced end-to-end JEPA training from pixels stabilized by Sketched Isotropic Gaussian Regularization (SIGReg), preventing representation collapse without stop-gradients or teacher-student EMA targets.
+LeWAM \citep{fu2026lewam} extends this design into a dual-stream MoT backbone jointly trained for flow-matching action generation \citep{chi2023diffusionpolicy} and latent forward dynamics, evaluated across 2D control, navigation, OGBench \citep{park2025ogbench}, RoboMimic \citep{mandlekar2021robomimic}, and DexMimicGen \citep{jiang2025dexmimicgen}.
+
+\paragraph{Model Exploitation and Pessimistic Planning.}
+Offline model-based RL established that unconstrained planning exploits dynamics errors in out-of-distribution regions; MOPO \citep{yu2020mopo} addresses this by penalizing imagined returns with dynamics-ensemble uncertainty.
+In JEPA world models, extending ensemble pessimism across independently trained seeds requires care because separate encoders learn rotated latent coordinate systems.
+We show that penalizing scalar goal-cost disagreement $|J^{(1)}(a) - J^{(2)}(a)|$ yields a coordinate-frame-invariant pessimistic objective with zero extra training cost beyond standard multi-seed runs.
+
+\paragraph{World-Model Failure Detection and Adaptive Planning.}
+Recent failure detectors leverage action-conditioned world models with trained conformal classifiers or VLM verifiers \citep{wu2025forewarn,zhang2026foresight}.
+Our work is complementary: we test whether \emph{zero-training} internal signals already computed during LeWAM rollouts provide calibrated within-task early warning and selective test-time compute allocation once episode-length and task-identity confounds are controlled.
+
+\section{Pre-Registered Audit Protocol and Methods}
+\label{sec:methods}
+
+\paragraph{Benchmarks and Strict Out-of-Sample Split.}
+We audit publicly released goal-reaching (\texttt{gr}) LeWAM checkpoints spanning 2D contact pushing (Push-T), navigation (PointMaze Large, TwoRoom), continuous control (Reacher), 3D OGBench tasks (Cube, Scene, Puzzle 3x3), and dexterous manipulation (Drawer Cleanup, Tool Hang, Transport).
+Following LeWAM's official evaluation protocol (50 episodes per seed), \texttt{seed=42} serves exclusively for calibration and seeds 0 and 1 (100 episodes per task) serve as the held-out test split.
+All numbers and figures in this manuscript are computed programmatically from saved episode traces (\totalEvalFiles{} evaluated run files).
+
+\paragraph{Five Zero-Training World-Model Signals.}
+At each replan step $t$, our non-invasive wrapper preserves bit-for-bit RNG parity with vanilla LeWAM while logging:
+(1) \emph{one-step latent surprise} $e_{\text{surp}}(t) = \|z_t^{\text{real}} - \hat{z}_t^{\text{imag}}(t-1)\|_2 / \sqrt{D}$;
+(2) \emph{open-loop drift} $\|z_t^{\text{real}} - \hat{z}_t^{\text{open}}(0)\|_2 / \sqrt{D}$;
+(3) \emph{optimized imagined goal cost} $J_{\text{opt}}(t) = \min_k J_k$;
+(4) \emph{proposal epistemic dispersion} across $K=32$ flow samples $\mathrm{RMS}(\mathrm{std}_k(\hat{z}_{\text{goal}}^{(k)}))$; and
+(5) \emph{planner-policy drift} $\|a_{\text{opt}} - a_{\text{warm}}\|_2$.
+To eliminate length bias, within-task AUROC is computed strictly over fixed replan horizons (first 2 or 4 replans) per task and macro-averaged across tasks with both successes and failures.
+
+\paragraph{Zero-Training Test-Time Controls (S3a and S3b).}
+For \emph{compute-gated planning} (S3a), the agent runs the reactive policy by default and invokes gradient planning only when $e_{\text{surp}}(t)$ exceeds a \texttt{seed=42} quantile threshold targeting 30\% planning calls.
+We compare against Always-Reactive, Always-Plan, and a mandatory Random-Timing control matching the exact empirical per-replan call probability $p_t$ of the adaptive gate.
+For \emph{surprise-adaptive trust-region control} (S3b), each environment $i$ at replan $t$ scales its trust-region penalty toward the policy warm start via
+\begin{equation}
+  \lambda_{\text{tr}}(i, t) = \lambda_0 \left(1 + \alpha \max\!\left(0, \frac{e_{\text{surp}}(i, t)}{s_{\text{med}}} - 1\right)\right),
+  \label{eq:surprise_tr}
+\end{equation}
+where $\lambda_0 = 0.01$, $\alpha = 5.0$, and $s_{\text{med}}$ is the median one-step surprise on \texttt{seed=42}.
+
+\paragraph{Causal Stream Dissection (S4) and Training-Time Remedies (S5).}
+To isolate the functional roles of LeWAM's dual MoT streams, we apply exact relative-Frobenius-norm-matched Gaussian perturbations ($\|\Delta W\|_F / \|W\|_F = \sigma \in \{0.02, 0.05, 0.10\}$) separately to the \texttt{dynamics} stream and \texttt{policy} stream while holding all remaining parameters byte-identical.
+Finally, we train controlled \texttt{gr} models from scratch across two seeds comparing:
+(i) Default LeWAM ($w_{\text{reg}}=0.04$, \texttt{num\_states\_pred=1});
+(ii) No-SIGReg ($w_{\text{reg}}=0.0$);
+(iii) Multi-Step Dynamics (\texttt{num\_states\_pred=2}, keeping \texttt{num\_actions\_pred=10} fixed);
+(iv) IDM-Auxiliary ($w_{\text{idm}}=0.1$); and
+(v) a \emph{coordinate-invariant two-member pessimistic latent ensemble} pairing the two trained default seeds with objective
+\begin{equation}
+  L_{\text{ens}}(a) = \tfrac{1}{2}\big(J^{(1)}(a) + J^{(2)}(a)\big) + \lambda_{\text{ens}} \sqrt{\big(J^{(1)}(a) - J^{(2)}(a)\big)^2 + \epsilon}.
+  \label{eq:pess_ens}
+\end{equation}
+Because $J^{(1)}$ and $J^{(2)}$ are scalar goal distances evaluated in each encoder's own latent frame, Eq.~\eqref{eq:pess_ens} is invariant to latent rotations across seeds and recovers minimax pessimism $\max(J^{(1)}, J^{(2)})$ at $\lambda_{\text{ens}}=0.5$.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Latent-Planning Over-Optimization (Experiment S1)}
+\label{sec:s1}
+
+Figure~\ref{fig:goodharting} contrasts imagined latent goal cost against held-out closed-loop success across planning budgets and trust-region strengths.
+Across \numBenchmarks{} benchmarks on held-out seeds \texttt{0, 1}, reactive execution achieves \sOneReactiveMean{}, default five-step gradient planning ($\lambda_{\text{tr}}=0.01$) achieves \sOneGradFiveMean{}, and unregularized 30-step planning ($\lambda_{\text{tr}}=0.0$) achieves \sOneGradThirtyNoTrMean{} (shift \sOneGoodhartDelta{} relative to default planning).
+\emph{[Detailed per-benchmark breakdown, long-horizon stress tests, and CEM/SteerMPC comparison will be populated upon completion of Lor Block 1 and Colab Add-on \#1.]}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1_goodharting.pdf}
+  \caption{Latent-planning over-optimization (Experiment S1) across held-out seeds \texttt{0, 1}. Left: mean imagined goal cost $J_{\text{opt}}$ decreases monotonically with optimization budget. Right: true closed-loop success rate across trust-region weights $\lambda_{\text{tr}}$.}
+  \label{fig:goodharting}
+\end{figure}
+
+\subsection{Zero-Training Within-Task Early Warning (Experiment S2)}
+\label{sec:s2}
+
+Figure~\ref{fig:early_warning} reports out-of-sample within-task fixed-horizon AUROC (at 4 replans) and online alarm efficiency calibrated on \texttt{seed=42} for 95\% success retention.
+Across eligible tasks, the top zero-training signal achieves macro within-task AUROC \bestSignalAuroc{}, one-step latent surprise achieves \surpriseAuroc{}, and the mandatory timer baseline saves \timerSaved{} of failing replans.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2_early_warning.pdf}
+  \caption{Out-of-sample within-task failure warning (Experiment S2). Left: fixed-horizon AUROC (@4 replans) on held-out seeds \texttt{0, 1}. Right: failing replans saved at 95\% calibration success retention compared against the timer baseline.}
+  \label{fig:early_warning}
+\end{figure}
+
+\subsection{Zero-Training Test-Time Control (Experiments S3a and S3b)}
+\label{sec:s3}
+
+Figure~\ref{fig:adaptive_control} evaluates both zero-training test-time interventions on held-out seeds \texttt{0, 1}.
+In S3a, surprise-gated adaptive planning achieves \sThreeAdaptiveSr{} while invoking the planner on \sThreeAdaptivePlanFrac{} of replans, compared against \sThreeRandomSr{} for the matched random-timing control.
+In S3b, surprise-adaptive trust-region control (Eq.~\ref{eq:surprise_tr}) achieves \sThreeSurpTrSr{} at 15 gradient steps.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig3_adaptive_control.pdf}
+  \caption{Zero-training test-time controls on held-out seeds \texttt{0, 1}. Left: S3a compute-gated planning versus matched random-timing, reactive, and always-plan arms. Right: S3b surprise-adaptive trust region versus fixed $\lambda_{\text{tr}}$.}
+  \label{fig:adaptive_control}
+\end{figure}
+
+\subsection{Causal MoT Stream Dissection and Training-Time Remedies (Experiments S4 and S5)}
+\label{sec:s4s5}
+
+Figure~\ref{fig:stream_dissection} shows the causal effect of norm-matched perturbations ($\sigma \in \{0.02, 0.05, 0.10\}$) applied independently to the MoT state and action streams.
+At $\sigma=0.10$, perturbing the dynamics stream shifts reactive execution by \sFourDynDropReact{} versus \sFourDynDropPlan{} under gradient planning.
+
+Figure~\ref{fig:training_remedies} compares controlled training-time variants and the coordinate-invariant two-member pessimistic ensemble under unregularized 30-step planning: default LeWAM achieves \sFiveDefaultThirty{}, No-SIGReg achieves \sFiveNoSigregThirty{}, multi-step dynamics achieves \sFiveMultistepThirty{}, and the pessimistic ensemble ($\lambda_{\text{ens}}=0.5$) achieves \sFiveEnsembleThirty{}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4_stream_dissection.pdf}
+  \caption{Causal MoT stream dissection (Experiment S4): held-out success under norm-matched relative perturbations to the dynamics stream versus policy stream.}
+  \label{fig:stream_dissection}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5_training_remedies.pdf}
+  \caption{Controlled training-time ablations and coordinate-invariant pessimistic latent ensemble (Experiment S5) across increasing planning budgets.}
+  \label{fig:training_remedies}
+\end{figure}
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\emph{[To be finalized strictly from the completed Block 1, Block 2, and Colab experimental tables, reporting both positive findings and null/negative results with exact paired confidence intervals.]}
+
+\paragraph{Limitations.}
+All evaluations are conducted in simulated continuous-control and manipulation environments using LeWAM's ResNet-18 MoT architecture.
+Controlled training-time ablations (Experiment S5) are run across two seeds on compact benchmarks due to compute constraints; larger multi-seed ensembles and physical robot validation remain important future work.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
