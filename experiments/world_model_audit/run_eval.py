@@ -9,6 +9,7 @@ Example:
 from __future__ import annotations
 
 import argparse
+import gc
 import inspect
 import json
 import os
@@ -75,6 +76,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--audit-mode", required=True, choices=VALID_AUDIT_MODES)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--num-eval", type=int, default=50)
+    p.add_argument("--env-chunk-size", type=int, default=0, help="Max parallel envs per batch (0=auto by RAM)")
     p.add_argument("--long-horizon", action="store_true", help="Use pre-registered long-horizon offset & budget")
     p.add_argument("--goal-offset-steps", type=int, default=None)
     p.add_argument("--eval-budget", type=int, default=None)
@@ -191,79 +193,113 @@ def main(argv: list[str] | None = None) -> int:
     transform = {"pixels": img_transform(cfg.eval.img_size), "goal": img_transform(cfg.eval.img_size)}
     rand_probs = [float(x) for x in args.random_gate_probs.split(",") if x.strip()] if args.random_gate_probs else None
 
-    policy = AuditedLeWAMPlanner(
-        model=model,
-        cfg=model_cfg,
-        frameskip=frameskip,
-        action_dim=int(model_cfg["action_raw_dim"]),
-        h0=h0,
-        transform=transform,
-        flow_seed=cfg.seed,
-        audit_mode=args.audit_mode,
-        num_proposals=args.num_proposals,
-        rollout_steps=cfg.eval.rollout_steps,
-        exec_actions_per_plan=args.exec_actions,
-        plan_goal_time=cfg.eval.plan_goal_time,
-        grad_steps=args.grad_steps,
-        grad_lr=args.grad_lr,
-        grad_clip=cfg.eval.grad_clip,
-        grad_tr=args.grad_tr,
-        grad_action_clip=cfg.eval.grad_action_clip,
-        grad_all_k=args.grad_all_k,
-        cem_iters=args.cem_iters,
-        cem_elites=args.cem_elites,
-        cem_std=args.cem_std,
-        steer_steps=args.steer_steps,
-        steer_lr=args.steer_lr,
-        steer_max_bias=args.steer_max_bias,
-        gate_signal=args.gate_signal,
-        gate_threshold=args.gate_threshold,
-        gate_warmup_replans=args.gate_warmup_replans,
-        random_gate_probs=rand_probs,
-        random_gate_seed=args.random_gate_seed,
-        tr_alpha=args.tr_alpha,
-        tr_scale=args.tr_scale,
-        tr_high_surprise=args.tr_high_surprise,
-        tr_high_step_cap=args.tr_high_step_cap,
-        ensemble_model=ens_model,
-        ensemble_lambda=args.ensemble_lambda,
-    )
-
     extra_views = views.extra_cameras(views.columns(model_cfg.get("views")))
-    world = swm.World(
-        **OmegaConf.to_container(cfg.world, resolve=True),
-        image_shape=(224, 224),
-        **({"extra_views": extra_views} if extra_views else {}),
-    )
     callables = OmegaConf.to_container(cfg.eval.callables, resolve=True)
-    world.set_policy(policy)
 
-    tmp_vid_dir = Path(tempfile.mkdtemp(prefix="lewam_audit_vid_"))
-    try:
-        eval_kwargs: dict[str, Any] = dict(
-            dataset=dataset,
-            start_steps=starts,
-            goal_offset=cfg.eval.goal_offset_steps,
-            eval_budget=cfg.eval.eval_budget,
-            episodes_idx=episodes,
-            callables=callables,
+    # Determine parallel env chunk size to prevent OOM on low-RAM hosts (e.g. 12 GB Colab T4)
+    chunk_size = int(args.env_chunk_size)
+    if chunk_size <= 0:
+        chunk_size = args.num_eval
+        if args.task in ("toolhang", "transport", "drawer"):
+            try:
+                import psutil
+                ram_gb = psutil.virtual_memory().total / (1024 ** 3)
+                if ram_gb < 24.0:
+                    chunk_size = min(5, args.num_eval)
+                    print(f"[mem] Host RAM {ram_gb:.1f} GiB < 24 GiB -> chunking {args.task} into batches of {chunk_size} envs", flush=True)
+            except Exception:
+                pass
+    chunk_size = max(1, min(chunk_size, args.num_eval))
+
+    successes: list[bool] = []
+    traces: list[list[dict[str, Any]]] = []
+    t0 = time.time()
+
+    for batch_idx, start_i in enumerate(range(0, args.num_eval, chunk_size)):
+        end_i = min(start_i + chunk_size, args.num_eval)
+        sub_n = end_i - start_i
+        sub_episodes = episodes[start_i:end_i]
+        sub_starts = starts[start_i:end_i]
+
+        policy = AuditedLeWAMPlanner(
+            model=model,
+            cfg=model_cfg,
+            frameskip=frameskip,
+            action_dim=int(model_cfg["action_raw_dim"]),
+            h0=h0,
+            transform=transform,
+            flow_seed=cfg.seed + (0 if batch_idx == 0 else 10000 * batch_idx),
+            audit_mode=args.audit_mode,
+            num_proposals=args.num_proposals,
+            rollout_steps=cfg.eval.rollout_steps,
+            exec_actions_per_plan=args.exec_actions,
+            plan_goal_time=cfg.eval.plan_goal_time,
+            grad_steps=args.grad_steps,
+            grad_lr=args.grad_lr,
+            grad_clip=cfg.eval.grad_clip,
+            grad_tr=args.grad_tr,
+            grad_action_clip=cfg.eval.grad_action_clip,
+            grad_all_k=args.grad_all_k,
+            cem_iters=args.cem_iters,
+            cem_elites=args.cem_elites,
+            cem_std=args.cem_std,
+            steer_steps=args.steer_steps,
+            steer_lr=args.steer_lr,
+            steer_max_bias=args.steer_max_bias,
+            gate_signal=args.gate_signal,
+            gate_threshold=args.gate_threshold,
+            gate_warmup_replans=args.gate_warmup_replans,
+            random_gate_probs=rand_probs,
+            random_gate_seed=args.random_gate_seed + batch_idx,
+            tr_alpha=args.tr_alpha,
+            tr_scale=args.tr_scale,
+            tr_high_surprise=args.tr_high_surprise,
+            tr_high_step_cap=args.tr_high_step_cap,
+            ensemble_model=ens_model,
+            ensemble_lambda=args.ensemble_lambda,
         )
-        sig = inspect.signature(world.evaluate)
-        if "video" in sig.parameters:
-            eval_kwargs["video"] = (args.output.parent / f"videos_{args.output.stem}") if args.save_videos else tmp_vid_dir
-        t0 = time.time()
-        metrics = world.evaluate(**eval_kwargs)
-        wall_s = time.time() - t0
-    finally:
-        try:
-            world.envs.close()
-        except Exception:
-            pass
-        if not args.save_videos and tmp_vid_dir.exists():
-            shutil.rmtree(tmp_vid_dir, ignore_errors=True)
 
-    successes = extract_episode_successes(metrics, args.num_eval)
-    traces = policy.get_traces()
+        world_kwargs = OmegaConf.to_container(cfg.world, resolve=True)
+        world_kwargs["num_envs"] = sub_n
+        world = swm.World(
+            **world_kwargs,
+            image_shape=(224, 224),
+            **({"extra_views": extra_views} if extra_views else {}),
+        )
+        world.set_policy(policy)
+
+        tmp_vid_dir = Path(tempfile.mkdtemp(prefix="lewam_audit_vid_"))
+        try:
+            eval_kwargs: dict[str, Any] = dict(
+                dataset=dataset,
+                start_steps=sub_starts,
+                goal_offset=cfg.eval.goal_offset_steps,
+                eval_budget=cfg.eval.eval_budget,
+                episodes_idx=sub_episodes,
+                callables=callables,
+            )
+            sig = inspect.signature(world.evaluate)
+            if "video" in sig.parameters:
+                eval_kwargs["video"] = (
+                    (args.output.parent / f"videos_{args.output.stem}_b{batch_idx}") if args.save_videos else tmp_vid_dir
+                )
+            metrics = world.evaluate(**eval_kwargs)
+        finally:
+            try:
+                world.envs.close()
+            except Exception:
+                pass
+            if not args.save_videos and tmp_vid_dir.exists():
+                shutil.rmtree(tmp_vid_dir, ignore_errors=True)
+
+        successes.extend(extract_episode_successes(metrics, sub_n))
+        traces.extend(policy.get_traces())
+        del world, policy
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+    wall_s = time.time() - t0
     assert len(traces) == args.num_eval, f"Expected {args.num_eval} traces, got {len(traces)}"
 
     n_plan_calls = sum(1 for ep in traces for r in ep if r["plan_called"])
