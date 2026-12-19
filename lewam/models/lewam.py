@@ -70,7 +70,7 @@ class MoTBlock(nn.Module):
             if cond is None:
                 continue
             for full, slot_values in zip(modulations, ada(cond)[:, None].chunk(6, dim=-1)):
-                full[:, slots] = slot_values
+                full[:, slots] = slot_values.to(full.dtype)
         return modulations
 
     @staticmethod
@@ -389,15 +389,15 @@ class LeWAM(nn.Module):
         # embed history
         state_type_embed = self.state_type.weight
         hist_pos_embed = self._history_pos_embed()
-        tokens[:, self.token_indices["hist"]] = self.hist_proj(z_history) + hist_pos_embed + state_type_embed[0]
+        tokens[:, self.token_indices["hist"]] = (self.hist_proj(z_history) + hist_pos_embed + state_type_embed[0]).to(tokens.dtype)
 
         # embed state slots
         next_state_pos_embed = self._state_slot_pos_embed()
         if self.state_head == "mse":
-            tokens[:, self.token_indices["state_slots"]] = self.next_state_query.repeat(1, self.num_views, 1).expand(B, -1, -1) \
-                + next_state_pos_embed + state_type_embed[1]
+            tokens[:, self.token_indices["state_slots"]] = (self.next_state_query.repeat(1, self.num_views, 1).expand(B, -1, -1)
+                + next_state_pos_embed + state_type_embed[1]).to(tokens.dtype)
         else:
-            tokens[:, self.token_indices["state_slots"]] = self.next_state_proj(noisy_state) + next_state_pos_embed + state_type_embed[1]
+            tokens[:, self.token_indices["state_slots"]] = (self.next_state_proj(noisy_state) + next_state_pos_embed + state_type_embed[1]).to(tokens.dtype)
 
         # embed goal; a dropped or missing goal is masked out of attention
         if goal_keep is None:
@@ -408,15 +408,15 @@ class LeWAM(nn.Module):
             assert goal_embed.shape[1] == n_goal, (goal_embed.shape, n_goal)
             if self.num_views > 1:
                 goal_embed = goal_embed + self.view_pos[:, self.goal_view_indices]
-            tokens[:, self.token_indices["goal"]] = goal_embed + state_type_embed[2]
+            tokens[:, self.token_indices["goal"]] = (goal_embed + state_type_embed[2]).to(tokens.dtype)
 
         # embed action
         action_type_embed = self.action_type.weight
-        tokens[:, self.token_indices["clean_actions"]] = self.action_proj(clean_actions) + self.action_pos_embed[:, :self.n_clean_actions] + action_type_embed[0]
+        tokens[:, self.token_indices["clean_actions"]] = (self.action_proj(clean_actions) + self.action_pos_embed[:, :self.n_clean_actions] + action_type_embed[0]).to(tokens.dtype)
         if self.action_head == "mse":
-            tokens[:, self.token_indices["action_slots"]] = self.action_query.expand(B, -1, -1) + self.action_pos_embed + action_type_embed[1]
+            tokens[:, self.token_indices["action_slots"]] = (self.action_query.expand(B, -1, -1) + self.action_pos_embed + action_type_embed[1]).to(tokens.dtype)
         else:
-            tokens[:, self.token_indices["action_slots"]] = self.action_proj(noisy_actions) + self.action_pos_embed + action_type_embed[1]
+            tokens[:, self.token_indices["action_slots"]] = (self.action_proj(noisy_actions) + self.action_pos_embed + action_type_embed[1]).to(tokens.dtype)
 
         # MoT blocks (w/ conditioning)
         cond_state, cond_action = self._compute_slot_conditioning(tau_a, tau_s, h_norm, goal_keep, B, z_history.device)

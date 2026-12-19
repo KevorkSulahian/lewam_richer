@@ -1,0 +1,4341 @@
+{
+  "num_result_files": 540,
+  "table_rows": [
+    {
+      "tag": "s1_bok_k32",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.010292736309785264,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.5291807557429363,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.003391204337493336,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.04618129212553547,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 76,
+      "success_rate": 0.76,
+      "wilson_lo": 0.6676766365018553,
+      "wilson_hi": 0.8330867444305122,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.09513616548105619,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 32,
+      "success_rate": 0.32,
+      "wilson_lo": 0.23669147324999096,
+      "wilson_hi": 0.41662618610452384,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.30640180824325625,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06307073515110496,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01816067902941201,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.010145689914811636,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.002329699199595456,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 67,
+      "success_rate": 0.67,
+      "wilson_lo": 0.5730534379509052,
+      "wilson_hi": 0.7543687726587197,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4790499192585374,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0026983286457048176,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.04352446750225499,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 83,
+      "success_rate": 0.83,
+      "wilson_lo": 0.7445199523239887,
+      "wilson_hi": 0.8910643388594006,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06785840844510038,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 33,
+      "success_rate": 0.33,
+      "wilson_lo": 0.24563122734128034,
+      "wilson_hi": 0.4269465620490947,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.307049685071903,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.05063587634663282,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.051868458807012574,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.005631759490997128,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.011792524449992925,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 61,
+      "success_rate": 0.61,
+      "wilson_lo": 0.5120301704584073,
+      "wilson_hi": 0.6998312599360558,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.5632912043509214,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007796175355474363,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06611465308257179,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 78,
+      "success_rate": 0.78,
+      "wilson_lo": 0.6892964648501421,
+      "wilson_hi": 0.8499871761539459,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.11064981974836365,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 40,
+      "success_rate": 0.4,
+      "wilson_lo": 0.3094012864324589,
+      "wilson_hi": 0.4979974132089382,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3054030445980629,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.09020851488446444,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.053065409586726967,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03708637959341733,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0015257252743711349,
+      "mean_cost_drop": 0.002768163467069741
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 21,
+      "success_rate": 0.21,
+      "wilson_lo": 0.141656540619153,
+      "wilson_hi": 0.29979968834089865,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.41654137365064864,
+      "mean_cost_drop": 0.14014335320428153
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.00156902476918078,
+      "mean_cost_drop": 0.001926221449550904
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01619511301744269,
+      "mean_cost_drop": 0.014085681167935796
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0077957049006382555,
+      "mean_cost_drop": 0.05970860283148741
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 36,
+      "success_rate": 0.36,
+      "wilson_lo": 0.2727122040140433,
+      "wilson_hi": 0.4576459754839126,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.23207859654270144,
+      "mean_cost_drop": 0.040011323488111754
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.006276267674734262,
+      "mean_cost_drop": 0.021551640739631724
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.013128807115515045,
+      "mean_cost_drop": 0.009253009866329244
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0016832404513066749,
+      "mean_cost_drop": 0.008195521585477919
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.001954979715765901,
+      "mean_cost_drop": 0.0024073521223251684
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 61,
+      "success_rate": 0.61,
+      "wilson_lo": 0.5120301704584073,
+      "wilson_hi": 0.6998312599360558,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.30485729051323324,
+      "mean_cost_drop": 0.07846962518975997
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0015977121078974456,
+      "mean_cost_drop": 0.0018501024479727222
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.013622677718483859,
+      "mean_cost_drop": 0.013046879341852561
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.00813795728850942,
+      "mean_cost_drop": 0.0636966052647004
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 38,
+      "success_rate": 0.38,
+      "wilson_lo": 0.29097599252478734,
+      "wilson_hi": 0.47790244704488916,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2398903651103229,
+      "mean_cost_drop": 0.039296592878620466
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.005097268586710585,
+      "mean_cost_drop": 0.020829587581986275
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.017617415160068678,
+      "mean_cost_drop": 0.007440526717442692
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0015838392786133727,
+      "mean_cost_drop": 0.008306871947725097
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.00990618446635806,
+      "mean_cost_drop": 0.0005757887713020395
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 61,
+      "success_rate": 0.61,
+      "wilson_lo": 0.5120301704584073,
+      "wilson_hi": 0.6998312599360558,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4748088328292047,
+      "mean_cost_drop": 0.0162512931003662
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.002424668462266825,
+      "mean_cost_drop": 0.0011914833655485915
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 97,
+      "success_rate": 0.97,
+      "wilson_lo": 0.9154806357094724,
+      "wilson_hi": 0.9897454759759611,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03494418934062724,
+      "mean_cost_drop": 0.006832116526399454
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.08676141011283785,
+      "mean_cost_drop": 0.012532124624920642
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 36,
+      "success_rate": 0.36,
+      "wilson_lo": 0.2727122040140433,
+      "wilson_hi": 0.4576459754839126,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2771674402825096,
+      "mean_cost_drop": 0.007726086279696718
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.05650054063880816,
+      "mean_cost_drop": 0.0083645865021839
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.015527140125589499,
+      "mean_cost_drop": 0.0018067571060349779
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.008059707876445624,
+      "mean_cost_drop": 0.0012912682105899985
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0009626580556628914,
+      "mean_cost_drop": 0.003195701769347476
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 19,
+      "success_rate": 0.19,
+      "wilson_lo": 0.12514751509768735,
+      "wilson_hi": 0.27778845379064376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.37242277713591027,
+      "mean_cost_drop": 0.23118258994305171
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0014251703415123493,
+      "mean_cost_drop": 0.002115792239855193
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 97,
+      "success_rate": 0.97,
+      "wilson_lo": 0.9154806357094724,
+      "wilson_hi": 0.9897454759759611,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.014996337304212274,
+      "mean_cost_drop": 0.017112653269357073
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 73,
+      "success_rate": 0.73,
+      "wilson_lo": 0.6356788323205499,
+      "wilson_hi": 0.8073041585042365,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0013883208685909621,
+      "mean_cost_drop": 0.07156278007700248
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 38,
+      "success_rate": 0.38,
+      "wilson_lo": 0.29097599252478734,
+      "wilson_hi": 0.47790244704488916,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2238454771338122,
+      "mean_cost_drop": 0.0500829110751957
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.003454999185413151,
+      "mean_cost_drop": 0.025386218948863514
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.011923171151233383,
+      "mean_cost_drop": 0.008916526052263734
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0010622594019811715,
+      "mean_cost_drop": 0.00959158542828964
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0016652096334534388,
+      "mean_cost_drop": 0.0024851249027948064
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27649961581687116,
+      "mean_cost_drop": 0.08963438374652696
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.001539761745445568,
+      "mean_cost_drop": 0.001963887406520559
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.012625705737517536,
+      "mean_cost_drop": 0.013393216004946315
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0017250468172426373,
+      "mean_cost_drop": 0.06886900959134658
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 34,
+      "success_rate": 0.34,
+      "wilson_lo": 0.25461520797348164,
+      "wilson_hi": 0.43722271145275377,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.221862764415467,
+      "mean_cost_drop": 0.051493953233647534
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.004406584929245966,
+      "mean_cost_drop": 0.022093496312154456
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.022582405150628728,
+      "mean_cost_drop": 0.00815187977991925
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0010196232219367096,
+      "mean_cost_drop": 0.008480352395868284
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007193987121225127,
+      "mean_cost_drop": 0.002260896184711201
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 45,
+      "success_rate": 0.45,
+      "wilson_lo": 0.3561453797951198,
+      "wilson_hi": 0.5475539700255787,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4220792654445953,
+      "mean_cost_drop": 0.06374171473999427
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0017908640214483495,
+      "mean_cost_drop": 0.0017124325441581737
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.018643826479565473,
+      "mean_cost_drop": 0.011195100532045846
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 78,
+      "success_rate": 0.78,
+      "wilson_lo": 0.6892964648501421,
+      "wilson_hi": 0.8499871761539459,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03555056456351483,
+      "mean_cost_drop": 0.03982398626947494
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 35,
+      "success_rate": 0.35,
+      "wilson_lo": 0.26364248243097527,
+      "wilson_hi": 0.44745556703112027,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27412998868600913,
+      "mean_cost_drop": 0.022048390557109894
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.025249801108251375,
+      "mean_cost_drop": 0.020323325655279268
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.011056917155023807,
+      "mean_cost_drop": 0.0056332995391860435
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.003740557769953814,
+      "mean_cost_drop": 0.006352330989213082
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007069512112160616,
+      "mean_cost_drop": 0.002220436378933938
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 66,
+      "success_rate": 0.66,
+      "wilson_lo": 0.5627772885472463,
+      "wilson_hi": 0.7453847920265183,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.33669195872158764,
+      "mean_cost_drop": 0.04875920727128742
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.001754891412601195,
+      "mean_cost_drop": 0.001610447976886769
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01909919450457583,
+      "mean_cost_drop": 0.010799158530705942
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 78,
+      "success_rate": 0.78,
+      "wilson_lo": 0.6892964648501421,
+      "wilson_hi": 0.8499871761539459,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.034517315216945524,
+      "mean_cost_drop": 0.03884398327774612
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 36,
+      "success_rate": 0.36,
+      "wilson_lo": 0.2727122040140433,
+      "wilson_hi": 0.4576459754839126,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27337091641667827,
+      "mean_cost_drop": 0.022239230925673478
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.026110347311267317,
+      "mean_cost_drop": 0.0224885215091475
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.019601988661647352,
+      "mean_cost_drop": 0.008567808516345287
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0036905698106154588,
+      "mean_cost_drop": 0.005960272664505648
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.00811861008593274,
+      "mean_cost_drop": 0.0015985774830390889
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 68,
+      "success_rate": 0.68,
+      "wilson_lo": 0.5833738138954762,
+      "wilson_hi": 0.7633085267500092,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.44782317938805155,
+      "mean_cost_drop": 0.020354289596763563
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0019340005588283523,
+      "mean_cost_drop": 0.0016181425569990386
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.022538310520053294,
+      "mean_cost_drop": 0.009401243217721504
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 76,
+      "success_rate": 0.76,
+      "wilson_lo": 0.6676766365018553,
+      "wilson_hi": 0.8330867444305122,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03775694726183251,
+      "mean_cost_drop": 0.04155471992854043
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 30,
+      "success_rate": 0.3,
+      "wilson_lo": 0.2189488529493276,
+      "wilson_hi": 0.3958485463334666,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2642553522923631,
+      "mean_cost_drop": 0.018708821375107154
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03007679434804417,
+      "mean_cost_drop": 0.019866063152392376
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.011792717717569576,
+      "mean_cost_drop": 0.0033319471972783933
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.003720510797791272,
+      "mean_cost_drop": 0.005930772205303357
+    },
+    {
+      "tag": "s1_lh_grad_s15_tr0.0",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 97,
+      "success_rate": 0.97,
+      "wilson_lo": 0.9154806357094724,
+      "wilson_hi": 0.9897454759759611,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03909027817150982,
+      "mean_cost_drop": 0.01318227586805536
+    },
+    {
+      "tag": "s1_lh_grad_s15_tr0.0",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 87,
+      "success_rate": 0.87,
+      "wilson_lo": 0.7901964855992357,
+      "wilson_hi": 0.9224283257275948,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06580777619885522,
+      "mean_cost_drop": 0.0219372234757761
+    },
+    {
+      "tag": "s1_lh_grad_s15_tr0.0",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.023459835925617276,
+      "mean_cost_drop": 0.016529543462699317
+    },
+    {
+      "tag": "s1_lh_grad_s30_tr0.0",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06393486270546049,
+      "mean_cost_drop": 0.023958514323784263
+    },
+    {
+      "tag": "s1_lh_grad_s30_tr0.0",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 85,
+      "success_rate": 0.85,
+      "wilson_lo": 0.7671644040916763,
+      "wilson_hi": 0.9069401471634337,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06094882700727804,
+      "mean_cost_drop": 0.027485681358293466
+    },
+    {
+      "tag": "s1_lh_grad_s30_tr0.0",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.02879679941653027,
+      "mean_cost_drop": 0.025567422706481754
+    },
+    {
+      "tag": "s1_lh_grad_s5_tr0.01",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.033396373805010794,
+      "mean_cost_drop": 0.004152544697402601
+    },
+    {
+      "tag": "s1_lh_grad_s5_tr0.01",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.05863522154094357,
+      "mean_cost_drop": 0.015680709720255547
+    },
+    {
+      "tag": "s1_lh_grad_s5_tr0.01",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.012478977608578572,
+      "mean_cost_drop": 0.00923099967554158
+    },
+    {
+      "tag": "s1_lh_reactive",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_lh_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 68,
+      "success_rate": 0.68,
+      "wilson_lo": 0.5833738138954762,
+      "wilson_hi": 0.7633085267500092,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_lh_reactive",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 99,
+      "success_rate": 0.99,
+      "wilson_lo": 0.9455138038212946,
+      "wilson_hi": 0.9982325679358593,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 63,
+      "success_rate": 0.63,
+      "wilson_lo": 0.5322052958094291,
+      "wilson_hi": 0.7181763946567546,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 44,
+      "success_rate": 0.44,
+      "wilson_lo": 0.346720266301608,
+      "wilson_hi": 0.5377189534832302,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 99,
+      "success_rate": 0.99,
+      "wilson_lo": 0.9455138038212946,
+      "wilson_hi": 0.9982325679358593,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 99,
+      "success_rate": 0.99,
+      "wilson_lo": 0.9455138038212946,
+      "wilson_hi": 0.9982325679358593,
+      "plan_call_fraction": 0.2111368909512761,
+      "mean_cost_opt": 0.042291511196238855,
+      "mean_cost_drop": 0.009193951045265318
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 0.16052227342549924,
+      "mean_cost_opt": 0.9190691988023987,
+      "mean_cost_drop": 0.12140010101007717
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.2928921568627451,
+      "mean_cost_opt": 0.0019909505996362122,
+      "mean_cost_drop": 0.0020821017518086226
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 90,
+      "success_rate": 0.9,
+      "wilson_lo": 0.8256343384950865,
+      "wilson_hi": 0.9447708629393249,
+      "plan_call_fraction": 0.25842696629213485,
+      "mean_cost_opt": 0.09611312686330706,
+      "mean_cost_drop": 0.027515177864689325
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 0.3456998313659359,
+      "mean_cost_opt": 0.05802860411960155,
+      "mean_cost_drop": 0.06660144148726675
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 39,
+      "success_rate": 0.39,
+      "wilson_lo": 0.3001687400639441,
+      "wilson_hi": 0.4879698295415926,
+      "plan_call_fraction": 0.23164556962025318,
+      "mean_cost_opt": 0.7612445503944032,
+      "mean_cost_drop": 0.06180812148606313
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 0.3182711198428291,
+      "mean_cost_opt": 0.2830299124751171,
+      "mean_cost_drop": 0.06991527177519913
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 0.2688821752265861,
+      "mean_cost_opt": 0.019021240650974422,
+      "mean_cost_drop": 0.005662427001941447
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.18241042345276873,
+      "mean_cost_opt": 0.0037681469159516773,
+      "mean_cost_drop": 0.006543821342763424
+    },
+    {
+      "tag": "s3a_random",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 99,
+      "success_rate": 0.99,
+      "wilson_lo": 0.9455138038212946,
+      "wilson_hi": 0.9982325679358593,
+      "plan_call_fraction": 0.21296296296296297,
+      "mean_cost_opt": 0.02304581382929388,
+      "mean_cost_drop": 0.00466647042460112
+    },
+    {
+      "tag": "s3a_random",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 0.15802075019952114,
+      "mean_cost_opt": 0.8660394117730609,
+      "mean_cost_drop": 0.06626028732562465
+    },
+    {
+      "tag": "s3a_random",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.29865361077111385,
+      "mean_cost_opt": 0.0018324342343505838,
+      "mean_cost_drop": 0.0020465058557017418
+    },
+    {
+      "tag": "s3a_random",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 0.26296296296296295,
+      "mean_cost_opt": 0.1117439518148132,
+      "mean_cost_drop": 0.0211170944368834
+    },
+    {
+      "tag": "s3a_random",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 0.33221476510067116,
+      "mean_cost_opt": 0.06702337639919022,
+      "mean_cost_drop": 0.06905945013553572
+    },
+    {
+      "tag": "s3a_random",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 37,
+      "success_rate": 0.37,
+      "wilson_lo": 0.2818236053432453,
+      "wilson_hi": 0.46779470419057084,
+      "plan_call_fraction": 0.23963730569948186,
+      "mean_cost_opt": 0.3110732961980928,
+      "mean_cost_drop": 0.034320159526415976
+    },
+    {
+      "tag": "s3a_random",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 0.33070866141732286,
+      "mean_cost_opt": 0.1885598710538207,
+      "mean_cost_drop": 0.0460676502301621
+    },
+    {
+      "tag": "s3a_random",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 0.2684766214177979,
+      "mean_cost_opt": 0.016832852449001262,
+      "mean_cost_drop": 0.005758492955597892
+    },
+    {
+      "tag": "s3a_random",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 0.1788931788931789,
+      "mean_cost_opt": 0.0033469271440755765,
+      "mean_cost_drop": 0.006144085708668911
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.00215347125956782,
+      "mean_cost_drop": 0.0022715549692600046
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 63,
+      "success_rate": 0.63,
+      "wilson_lo": 0.5322052958094291,
+      "wilson_hi": 0.7181763946567546,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.39651016697665387,
+      "mean_cost_drop": 0.042584058804114665
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.001615619978777068,
+      "mean_cost_drop": 0.0017461668208448424
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.015634044918187862,
+      "mean_cost_drop": 0.012498280441994133
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007621694569205259,
+      "mean_cost_drop": 0.06411090428970292
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 41,
+      "success_rate": 0.41,
+      "wilson_lo": 0.3186731302113651,
+      "wilson_hi": 0.5079856994658921,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27578190310783457,
+      "mean_cost_drop": 0.029500386562085857
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.005725270315826058,
+      "mean_cost_drop": 0.019577927595383387
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.020982281430239808,
+      "mean_cost_drop": 0.004924906094408811
+    },
+    {
+      "tag": "s3b_surptr_s15",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0015961351855858891,
+      "mean_cost_drop": 0.008149097882587815
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "cube",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007205989477266225,
+      "mean_cost_drop": 0.002158749654509371
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 63,
+      "success_rate": 0.63,
+      "wilson_lo": 0.5322052958094291,
+      "wilson_hi": 0.7181763946567546,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3917504139882544,
+      "mean_cost_drop": 0.03329594375589746
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "pointmaze",
+      "n_test": 100,
+      "success_count": 100,
+      "success_rate": 1.0,
+      "wilson_lo": 0.9630065017930143,
+      "wilson_hi": 1.0,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0017702122072097409,
+      "mean_cost_drop": 0.0016391755226802245
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.017052959459910137,
+      "mean_cost_drop": 0.010633734145037616
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.034835973959504815,
+      "mean_cost_drop": 0.03841202111301068
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 38,
+      "success_rate": 0.38,
+      "wilson_lo": 0.29097599252478734,
+      "wilson_hi": 0.47790244704488916,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.30137523487318907,
+      "mean_cost_drop": 0.02293184911142236
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "scene",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.035962755818392755,
+      "mean_cost_drop": 0.024466405257912903
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.04172445233830808,
+      "mean_cost_drop": 0.007850314577726156
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "tworoom",
+      "n_test": 100,
+      "success_count": 99,
+      "success_rate": 0.99,
+      "wilson_lo": 0.9455138038212946,
+      "wilson_hi": 0.9982325679358593,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.02507379556391063,
+      "mean_cost_drop": 0.007322918547981345
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.37413081787772373,
+      "mean_cost_drop": 0.05045795944256329
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.020265546423499006,
+      "mean_cost_drop": 0.010790888991498625
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.016337534560281315,
+      "mean_cost_drop": 0.005813648890871747
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.02_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 57,
+      "success_rate": 0.57,
+      "wilson_lo": 0.47215389549212305,
+      "wilson_hi": 0.6626670147588988,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.39930795431695876,
+      "mean_cost_drop": 0.05344495380500501
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.037066578913191206,
+      "mean_cost_drop": 0.012338530194480899
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01758199989024935,
+      "mean_cost_drop": 0.0068038678355515
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 87,
+      "success_rate": 0.87,
+      "wilson_lo": 0.7901964855992357,
+      "wilson_hi": 0.9224283257275948,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.05_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 57,
+      "success_rate": 0.57,
+      "wilson_lo": 0.47215389549212305,
+      "wilson_hi": 0.6626670147588988,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.45868140465097645,
+      "mean_cost_drop": 0.06365964943658389
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.06117073292324571,
+      "mean_cost_drop": 0.017158358004272217
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.030861364877022228,
+      "mean_cost_drop": 0.014966052874821348
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 62,
+      "success_rate": 0.62,
+      "wilson_lo": 0.5220975529551107,
+      "wilson_hi": 0.7090240074752127,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 90,
+      "success_rate": 0.9,
+      "wilson_lo": 0.8256343384950865,
+      "wilson_hi": 0.9447708629393249,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_dynamics_sig0.1_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.02_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 61,
+      "success_rate": 0.61,
+      "wilson_lo": 0.5120301704584073,
+      "wilson_hi": 0.6998312599360558,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.37661892825007154,
+      "mean_cost_drop": 0.04929092577485721
+    },
+    {
+      "tag": "s4_policy_sig0.02_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 98,
+      "success_rate": 0.98,
+      "wilson_lo": 0.929988209271456,
+      "wilson_hi": 0.9944980324498376,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.019444979871905438,
+      "mean_cost_drop": 0.011091991855217276
+    },
+    {
+      "tag": "s4_policy_sig0.02_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.011215926816859506,
+      "mean_cost_drop": 0.004910118996932912
+    },
+    {
+      "tag": "s4_policy_sig0.02_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 65,
+      "success_rate": 0.65,
+      "wilson_lo": 0.5525444329688796,
+      "wilson_hi": 0.7363575175690247,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.02_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.02_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.05_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 47,
+      "success_rate": 0.47,
+      "wilson_lo": 0.3751081795934127,
+      "wilson_hi": 0.5671114302990063,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4327460617149601,
+      "mean_cost_drop": 0.057508911252971764
+    },
+    {
+      "tag": "s4_policy_sig0.05_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.022764681136257812,
+      "mean_cost_drop": 0.01324227135711781
+    },
+    {
+      "tag": "s4_policy_sig0.05_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.014685612750027383,
+      "mean_cost_drop": 0.007933476116501397
+    },
+    {
+      "tag": "s4_policy_sig0.05_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 58,
+      "success_rate": 0.58,
+      "wilson_lo": 0.4820648670304296,
+      "wilson_hi": 0.6720161732564526,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.05_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 87,
+      "success_rate": 0.87,
+      "wilson_lo": 0.7901964855992357,
+      "wilson_hi": 0.9224283257275948,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.05_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.1_grad",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 30,
+      "success_rate": 0.3,
+      "wilson_lo": 0.2189488529493276,
+      "wilson_hi": 0.3958485463334666,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.511144323967561,
+      "mean_cost_drop": 0.07744102704937553
+    },
+    {
+      "tag": "s4_policy_sig0.1_grad",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0333040622908793,
+      "mean_cost_drop": 0.021771317715951782
+    },
+    {
+      "tag": "s4_policy_sig0.1_grad",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.019644023135412712,
+      "mean_cost_drop": 0.023230496872058234
+    },
+    {
+      "tag": "s4_policy_sig0.1_reactive",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 25,
+      "success_rate": 0.25,
+      "wilson_lo": 0.17545211362287672,
+      "wilson_hi": 0.34304463548061603,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.1_reactive",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 86,
+      "success_rate": 0.86,
+      "wilson_lo": 0.7786281178903616,
+      "wilson_hi": 0.9147365634006086,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s4_policy_sig0.1_reactive",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s5_default_ts0_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 28,
+      "success_rate": 0.28,
+      "wilson_lo": 0.20139685211186212,
+      "wilson_hi": 0.3748802870992116,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2147893598413236,
+      "mean_cost_drop": 0.16727763867806947
+    },
+    {
+      "tag": "s5_default_ts0_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 40,
+      "success_rate": 0.4,
+      "wilson_lo": 0.3094012864324589,
+      "wilson_hi": 0.4979974132089382,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.32975325274630524,
+      "mean_cost_drop": 0.08627888607711416
+    },
+    {
+      "tag": "s5_default_ts0_surptr_s15",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 42,
+      "success_rate": 0.42,
+      "wilson_lo": 0.3279838267435473,
+      "wilson_hi": 0.5179351329695703,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.35291723072206926,
+      "mean_cost_drop": 0.0866952798012711
+    },
+    {
+      "tag": "s5_default_ts1_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 28,
+      "success_rate": 0.28,
+      "wilson_lo": 0.20139685211186212,
+      "wilson_hi": 0.3748802870992116,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27444034818758273,
+      "mean_cost_drop": 0.16063160494309991
+    },
+    {
+      "tag": "s5_default_ts1_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 39,
+      "success_rate": 0.39,
+      "wilson_lo": 0.3001687400639441,
+      "wilson_hi": 0.4879698295415926,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.32935473973831425,
+      "mean_cost_drop": 0.08129924215831374
+    },
+    {
+      "tag": "s5_multistep_ts0_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 27,
+      "success_rate": 0.27,
+      "wilson_lo": 0.1926958414957634,
+      "wilson_hi": 0.36432116767944994,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.20341387344496661,
+      "mean_cost_drop": 0.1899600354555738
+    },
+    {
+      "tag": "s5_multistep_ts0_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 45,
+      "success_rate": 0.45,
+      "wilson_lo": 0.3561453797951198,
+      "wilson_hi": 0.5475539700255787,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3031573607217164,
+      "mean_cost_drop": 0.09214994224607617
+    },
+    {
+      "tag": "s5_multistep_ts1_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 23,
+      "success_rate": 0.23,
+      "wilson_lo": 0.15843265880303448,
+      "wilson_hi": 0.3215438302287378,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.21582720887322263,
+      "mean_cost_drop": 0.17692457004775172
+    },
+    {
+      "tag": "s5_multistep_ts1_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 33,
+      "success_rate": 0.33,
+      "wilson_lo": 0.24563122734128034,
+      "wilson_hi": 0.4269465620490947,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.337377015056707,
+      "mean_cost_drop": 0.09297396020637018
+    },
+    {
+      "tag": "s5_nosigreg_ts0_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 13,
+      "success_rate": 0.13,
+      "wilson_lo": 0.07757167427240512,
+      "wilson_hi": 0.20980351440076428,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.006107799147142443,
+      "mean_cost_drop": 0.0040684761487659845
+    },
+    {
+      "tag": "s5_nosigreg_ts0_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 33,
+      "success_rate": 0.33,
+      "wilson_lo": 0.24563122734128034,
+      "wilson_hi": 0.4269465620490947,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007035208153447646,
+      "mean_cost_drop": 0.00040593129599711614
+    },
+    {
+      "tag": "s5_nosigreg_ts1_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 10,
+      "success_rate": 0.1,
+      "wilson_lo": 0.0552291370606751,
+      "wilson_hi": 0.17436566150491345,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.006084813280113706,
+      "mean_cost_drop": 0.004086760120924683
+    },
+    {
+      "tag": "s5_nosigreg_ts1_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 29,
+      "success_rate": 0.29,
+      "wilson_lo": 0.2101483574912227,
+      "wilson_hi": 0.3853889117557111,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.008061183436366437,
+      "mean_cost_drop": 0.00047741097934347724
+    },
+    {
+      "tag": "s5_nosigreg_ts1_reactive",
+      "task": "drawer",
+      "n_test": 50,
+      "success_count": 16,
+      "success_rate": 0.32,
+      "wilson_lo": 0.20758216260656848,
+      "wilson_hi": 0.45810297308144077,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s5_pess_ens_lam0.5_s15",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 26,
+      "success_rate": 0.26,
+      "wilson_lo": 0.18404698464748132,
+      "wilson_hi": 0.3537098944918718,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.29806244375752255,
+      "mean_cost_drop": 0.11681677980513702
+    }
+  ],
+  "early_warning_h2": {
+    "horizon_calls": 2,
+    "macro_within_task_auroc": {
+      "surprise_1step": 0.6915379447370777,
+      "open_loop_drift": 0.6915379447370777,
+      "cost_opt": 0.6559885835161571,
+      "cost_warm": 0.6706448218856307,
+      "cost_drop": 0.6628340766667973,
+      "proposal_dispersion": 0.6403709954261425,
+      "plan_policy_drift": 0.6008180340900929,
+      "goal_dist_now": 0.5359969993242052
+    },
+    "per_task": {
+      "cube": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.07883360385894773,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.88,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18872971087694163,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.95,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0041379246162250635,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.9,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.00607526518870145,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.87,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0036941252357792103,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.09686184525489804,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 5.721193861961361,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.9,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.4180333673954009,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.94,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      },
+      "drawer": {
+        "n_test": 100,
+        "n_ok": 66,
+        "n_fail": 34,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.49954044117647056,
+            "online_alarm": {
+              "threshold": 0.5793840169906614,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9090909090909091,
+              "fail_caught_rate": 0.4411764705882353,
+              "fail_steps_saved_rate": 0.13676470588235295
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.49954044117647056,
+            "online_alarm": {
+              "threshold": 1.119271560509999,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9090909090909091,
+              "fail_caught_rate": 0.5588235294117647,
+              "fail_steps_saved_rate": 0.14411764705882352
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.6278966131907309,
+            "online_alarm": {
+              "threshold": 1.5923880477746295,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9242424242424242,
+              "fail_caught_rate": 0.38235294117647056,
+              "fail_steps_saved_rate": 0.1
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.6871657754010695,
+            "online_alarm": {
+              "threshold": 1.7370137274265258,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9242424242424242,
+              "fail_caught_rate": 0.38235294117647056,
+              "fail_steps_saved_rate": 0.11029411764705882
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.6639928698752228,
+            "online_alarm": {
+              "threshold": 0.2394434681783117,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9393939393939394,
+              "fail_caught_rate": 0.08823529411764706,
+              "fail_steps_saved_rate": 0.060294117647058824
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5967023172905526,
+            "online_alarm": {
+              "threshold": 0.18620243966579417,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": 0.029411764705882353,
+              "fail_steps_saved_rate": 0.027941176470588237
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.49019607843137253,
+            "online_alarm": {
+              "threshold": 12.903927421569824,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9696969696969697,
+              "fail_caught_rate": 0.08823529411764706,
+              "fail_steps_saved_rate": 0.0838235294117647
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.48841354723707664,
+            "online_alarm": {
+              "threshold": 1.500910973548889,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.7424242424242424,
+              "fail_caught_rate": 0.23529411764705882,
+              "fail_steps_saved_rate": 0.20147058823529412
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 15.399999999999991,
+          "ok_kept_rate": 0.9393939393939394,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.2
+        }
+      },
+      "pointmaze": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0963483080267906,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.97,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.7737480123837787,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.98,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0033224317652639,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.86,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.00875466472158829,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.84,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0071777171106077705,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.89,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.29941266477108,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 11.338623666763299,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.96,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.7024452765782672,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.89,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      },
+      "pusht": {
+        "n_test": 100,
+        "n_ok": 98,
+        "n_fail": 2,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18812305331230156,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9591836734693877,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.35
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.31094306707382197,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9387755102040817,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.55
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.09387375911076831,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.3
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.35926890969276337,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.28277022019028597,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.2750076293945312,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9489795918367347,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.45
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 5.404660733540848,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9285714285714286,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.45
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.5115035772323608,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9081632653061225,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 0.9795918367346939,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "puzzle": {
+        "n_test": 100,
+        "n_ok": 78,
+        "n_fail": 22,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.5973193473193473,
+            "online_alarm": {
+              "threshold": 0.10946439206600189,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8205128205128205,
+              "fail_caught_rate": 0.45454545454545453,
+              "fail_steps_saved_rate": 0.2818181818181818
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.5973193473193473,
+            "online_alarm": {
+              "threshold": 0.6059679587682089,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9358974358974359,
+              "fail_caught_rate": 0.36363636363636365,
+              "fail_steps_saved_rate": 0.07727272727272727
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.5052447552447552,
+            "online_alarm": {
+              "threshold": 0.01419478344420592,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9230769230769231,
+              "fail_caught_rate": 0.7727272727272727,
+              "fail_steps_saved_rate": 0.29545454545454547
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.5238927738927739,
+            "online_alarm": {
+              "threshold": 0.03702428564429283,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9358974358974359,
+              "fail_caught_rate": 0.9090909090909091,
+              "fail_steps_saved_rate": 0.35909090909090907
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.5378787878787878,
+            "online_alarm": {
+              "threshold": 0.027959978207945824,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9487179487179487,
+              "fail_caught_rate": 0.9090909090909091,
+              "fail_steps_saved_rate": 0.36363636363636365
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5856643356643356,
+            "online_alarm": {
+              "threshold": 0.2828950881958008,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8974358974358975,
+              "fail_caught_rate": 0.045454545454545456,
+              "fail_steps_saved_rate": 0.04090909090909091
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5163170163170163,
+            "online_alarm": {
+              "threshold": 6.535745620727539,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8974358974358975,
+              "fail_caught_rate": 0.045454545454545456,
+              "fail_steps_saved_rate": 0.04090909090909091
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.4347319347319347,
+            "online_alarm": {
+              "threshold": 1.7146573066711426,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9487179487179487,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "reacher": {
+        "n_test": 100,
+        "n_ok": 36,
+        "n_fail": 64,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.6522177419354839,
+            "online_alarm": {
+              "threshold": 0.9246971845626831,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.9166666666666666,
+              "fail_caught_rate": 0.203125,
+              "fail_steps_saved_rate": 0.1375
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.6522177419354839,
+            "online_alarm": {
+              "threshold": 1.1078494250774384,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8611111111111112,
+              "fail_caught_rate": 0.1875,
+              "fail_steps_saved_rate": 0.1203125
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.6141493055555556,
+            "online_alarm": {
+              "threshold": 0.08376936463949583,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7777777777777778,
+              "fail_caught_rate": 0.671875,
+              "fail_steps_saved_rate": 0.3734375
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.6297743055555556,
+            "online_alarm": {
+              "threshold": 0.09116557619223993,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7222222222222222,
+              "fail_caught_rate": 0.65625,
+              "fail_steps_saved_rate": 0.3953125
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.6375868055555556,
+            "online_alarm": {
+              "threshold": 0.025773332019646968,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7222222222222222,
+              "fail_caught_rate": 0.515625,
+              "fail_steps_saved_rate": 0.3578125
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.4835069444444444,
+            "online_alarm": {
+              "threshold": 0.3771344393491745,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8611111111111112,
+              "fail_caught_rate": 0.09375,
+              "fail_steps_saved_rate": 0.0734375
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5729166666666666,
+            "online_alarm": {
+              "threshold": 9.713426733016968,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": 0.171875,
+              "fail_steps_saved_rate": 0.153125
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.5859375,
+            "online_alarm": {
+              "threshold": 1.5522814869880677,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8888888888888888,
+              "fail_caught_rate": 0.015625,
+              "fail_steps_saved_rate": 0.0078125
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 7.150000000000002,
+          "ok_kept_rate": 0.9722222222222222,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.2
+        }
+      },
+      "scene": {
+        "n_test": 100,
+        "n_ok": 96,
+        "n_fail": 4,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.9840425531914894,
+            "online_alarm": {
+              "threshold": 0.14564237743616104,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.9583333333333334,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.775
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.9840425531914894,
+            "online_alarm": {
+              "threshold": 0.2833005413413048,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.875,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.525
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.7890625,
+            "online_alarm": {
+              "threshold": 0.01507855616509909,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.90625,
+              "fail_caught_rate": 0.75,
+              "fail_steps_saved_rate": 0.4
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.7578125,
+            "online_alarm": {
+              "threshold": 0.03363122418522831,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.8958333333333334,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.425
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.7213541666666666,
+            "online_alarm": {
+              "threshold": 0.02754015009850262,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.90625,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.425
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.8229166666666666,
+            "online_alarm": {
+              "threshold": 0.23386461734771685,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.9375,
+              "fail_caught_rate": 0.25,
+              "fail_steps_saved_rate": 0.175
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.6822916666666666,
+            "online_alarm": {
+              "threshold": 5.810945224761961,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.8854166666666666,
+              "fail_caught_rate": 0.25,
+              "fail_steps_saved_rate": 0.225
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.4895833333333333,
+            "online_alarm": {
+              "threshold": 1.4617974201838173,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.96875,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "toolhang": {
+        "n_test": 100,
+        "n_ok": 91,
+        "n_fail": 9,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.7245696400625978,
+            "online_alarm": {
+              "threshold": 0.3538753017783164,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.989010989010989,
+              "fail_caught_rate": 0.4444444444444444,
+              "fail_steps_saved_rate": 0.34444444444444444
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.7245696400625978,
+            "online_alarm": {
+              "threshold": 0.5346222251653668,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.978021978021978,
+              "fail_caught_rate": 0.6666666666666666,
+              "fail_steps_saved_rate": 0.5111111111111111
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.7435897435897436,
+            "online_alarm": {
+              "threshold": 0.007991216797381637,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8571428571428571,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.7
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.7545787545787546,
+            "online_alarm": {
+              "threshold": 0.012623070180416106,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8351648351648352,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.7277777777777777
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.7533577533577533,
+            "online_alarm": {
+              "threshold": 0.0076244415172065216,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8571428571428571,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.6555555555555556
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.7130647130647131,
+            "online_alarm": {
+              "threshold": 0.11786853261291977,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.9230769230769231,
+              "fail_caught_rate": 0.2222222222222222,
+              "fail_steps_saved_rate": 0.2111111111111111
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.7423687423687424,
+            "online_alarm": {
+              "threshold": 9.470189666748043,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.945054945054945,
+              "fail_caught_rate": 0.2222222222222222,
+              "fail_steps_saved_rate": 0.20555555555555555
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.6813186813186813,
+            "online_alarm": {
+              "threshold": 1.6724700093269347,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.945054945054945,
+              "fail_caught_rate": 0.1111111111111111,
+              "fail_steps_saved_rate": 0.10555555555555556
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.0,
+          "ok_kept_rate": 0.9560439560439561,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.45
+        }
+      },
+      "tworoom": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18162348860253885,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.98,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.8601376811663308,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.018649071051428708,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.03349469263727465,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.027779791240269937,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.6150630295276641,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.84,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 18.927220249176024,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.9342325329780579,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 20.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      }
+    }
+  },
+  "early_warning_h4": {
+    "horizon_calls": 4,
+    "macro_within_task_auroc": {
+      "surprise_1step": 0.6907450450190225,
+      "open_loop_drift": 0.6597087840901658,
+      "cost_opt": 0.6760368359173505,
+      "cost_warm": 0.6825417382862236,
+      "cost_drop": 0.6710308125289742,
+      "proposal_dispersion": 0.6310412269511534,
+      "plan_policy_drift": 0.575480014266779,
+      "goal_dist_now": 0.5498747014831573
+    },
+    "per_task": {
+      "cube": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.07883360385894773,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.88,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18872971087694163,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.95,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0041379246162250635,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.9,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.00607526518870145,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.87,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0036941252357792103,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.09686184525489804,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 5.721193861961361,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.9,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.4180333673954009,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.94,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      },
+      "drawer": {
+        "n_test": 100,
+        "n_ok": 66,
+        "n_fail": 34,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.5055147058823529,
+            "online_alarm": {
+              "threshold": 0.5793840169906614,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9090909090909091,
+              "fail_caught_rate": 0.4411764705882353,
+              "fail_steps_saved_rate": 0.13676470588235295
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.5022977941176471,
+            "online_alarm": {
+              "threshold": 1.119271560509999,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9090909090909091,
+              "fail_caught_rate": 0.5588235294117647,
+              "fail_steps_saved_rate": 0.14411764705882352
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.6149732620320856,
+            "online_alarm": {
+              "threshold": 1.5923880477746295,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9242424242424242,
+              "fail_caught_rate": 0.38235294117647056,
+              "fail_steps_saved_rate": 0.1
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.6274509803921569,
+            "online_alarm": {
+              "threshold": 1.7370137274265258,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9242424242424242,
+              "fail_caught_rate": 0.38235294117647056,
+              "fail_steps_saved_rate": 0.11029411764705882
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.6207664884135472,
+            "online_alarm": {
+              "threshold": 0.2394434681783117,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9393939393939394,
+              "fail_caught_rate": 0.08823529411764706,
+              "fail_steps_saved_rate": 0.060294117647058824
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5766488413547237,
+            "online_alarm": {
+              "threshold": 0.18620243966579417,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": 0.029411764705882353,
+              "fail_steps_saved_rate": 0.027941176470588237
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5013368983957219,
+            "online_alarm": {
+              "threshold": 12.903927421569824,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.9696969696969697,
+              "fail_caught_rate": 0.08823529411764706,
+              "fail_steps_saved_rate": 0.0838235294117647
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.4959893048128342,
+            "online_alarm": {
+              "threshold": 1.500910973548889,
+              "n_ok": 66,
+              "n_fail": 34,
+              "ok_kept_rate": 0.7424242424242424,
+              "fail_caught_rate": 0.23529411764705882,
+              "fail_steps_saved_rate": 0.20147058823529412
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 15.399999999999991,
+          "ok_kept_rate": 0.9393939393939394,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.2
+        }
+      },
+      "pointmaze": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0963483080267906,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.97,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.7737480123837787,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.98,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0033224317652639,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.86,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.00875466472158829,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.84,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.0071777171106077705,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.89,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.29941266477108,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 11.338623666763299,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.96,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.7024452765782672,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.89,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      },
+      "pusht": {
+        "n_test": 100,
+        "n_ok": 98,
+        "n_fail": 2,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18812305331230156,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9591836734693877,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.35
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.31094306707382197,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9387755102040817,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.55
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.09387375911076831,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.3
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.35926890969276337,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.28277022019028597,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9795918367346939,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.2750076293945312,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9489795918367347,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.45
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 5.404660733540848,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9285714285714286,
+              "fail_caught_rate": 0.5,
+              "fail_steps_saved_rate": 0.45
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.5115035772323608,
+              "n_ok": 98,
+              "n_fail": 2,
+              "ok_kept_rate": 0.9081632653061225,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 0.9795918367346939,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "puzzle": {
+        "n_test": 100,
+        "n_ok": 78,
+        "n_fail": 22,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.5862470862470862,
+            "online_alarm": {
+              "threshold": 0.10946439206600189,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8205128205128205,
+              "fail_caught_rate": 0.45454545454545453,
+              "fail_steps_saved_rate": 0.2818181818181818
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.458041958041958,
+            "online_alarm": {
+              "threshold": 0.6059679587682089,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9358974358974359,
+              "fail_caught_rate": 0.36363636363636365,
+              "fail_steps_saved_rate": 0.07727272727272727
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.5134032634032634,
+            "online_alarm": {
+              "threshold": 0.01419478344420592,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9230769230769231,
+              "fail_caught_rate": 0.7727272727272727,
+              "fail_steps_saved_rate": 0.29545454545454547
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.5553613053613053,
+            "online_alarm": {
+              "threshold": 0.03702428564429283,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9358974358974359,
+              "fail_caught_rate": 0.9090909090909091,
+              "fail_steps_saved_rate": 0.35909090909090907
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.5821678321678322,
+            "online_alarm": {
+              "threshold": 0.027959978207945824,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9487179487179487,
+              "fail_caught_rate": 0.9090909090909091,
+              "fail_steps_saved_rate": 0.36363636363636365
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5565268065268065,
+            "online_alarm": {
+              "threshold": 0.2828950881958008,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8974358974358975,
+              "fail_caught_rate": 0.045454545454545456,
+              "fail_steps_saved_rate": 0.04090909090909091
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5157342657342657,
+            "online_alarm": {
+              "threshold": 6.535745620727539,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.8974358974358975,
+              "fail_caught_rate": 0.045454545454545456,
+              "fail_steps_saved_rate": 0.04090909090909091
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.48892773892773894,
+            "online_alarm": {
+              "threshold": 1.7146573066711426,
+              "n_ok": 78,
+              "n_fail": 22,
+              "ok_kept_rate": 0.9487179487179487,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "reacher": {
+        "n_test": 100,
+        "n_ok": 36,
+        "n_fail": 64,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.6139112903225806,
+            "online_alarm": {
+              "threshold": 0.9246971845626831,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.9166666666666666,
+              "fail_caught_rate": 0.203125,
+              "fail_steps_saved_rate": 0.1375
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.6164314516129032,
+            "online_alarm": {
+              "threshold": 1.1078494250774384,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8611111111111112,
+              "fail_caught_rate": 0.1875,
+              "fail_steps_saved_rate": 0.1203125
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.67578125,
+            "online_alarm": {
+              "threshold": 0.08376936463949583,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7777777777777778,
+              "fail_caught_rate": 0.671875,
+              "fail_steps_saved_rate": 0.3734375
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.6766493055555556,
+            "online_alarm": {
+              "threshold": 0.09116557619223993,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7222222222222222,
+              "fail_caught_rate": 0.65625,
+              "fail_steps_saved_rate": 0.3953125
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.6714409722222222,
+            "online_alarm": {
+              "threshold": 0.025773332019646968,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.7222222222222222,
+              "fail_caught_rate": 0.515625,
+              "fail_steps_saved_rate": 0.3578125
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5021701388888888,
+            "online_alarm": {
+              "threshold": 0.3771344393491745,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8611111111111112,
+              "fail_caught_rate": 0.09375,
+              "fail_steps_saved_rate": 0.0734375
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.4557291666666667,
+            "online_alarm": {
+              "threshold": 9.713426733016968,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": 0.171875,
+              "fail_steps_saved_rate": 0.153125
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.6115451388888888,
+            "online_alarm": {
+              "threshold": 1.5522814869880677,
+              "n_ok": 36,
+              "n_fail": 64,
+              "ok_kept_rate": 0.8888888888888888,
+              "fail_caught_rate": 0.015625,
+              "fail_steps_saved_rate": 0.0078125
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 7.150000000000002,
+          "ok_kept_rate": 0.9722222222222222,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.2
+        }
+      },
+      "scene": {
+        "n_test": 100,
+        "n_ok": 96,
+        "n_fail": 4,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.973404255319149,
+            "online_alarm": {
+              "threshold": 0.14564237743616104,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.9583333333333334,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.775
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.9361702127659575,
+            "online_alarm": {
+              "threshold": 0.2833005413413048,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.875,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.525
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.8385416666666666,
+            "online_alarm": {
+              "threshold": 0.01507855616509909,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.90625,
+              "fail_caught_rate": 0.75,
+              "fail_steps_saved_rate": 0.4
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.7864583333333334,
+            "online_alarm": {
+              "threshold": 0.03363122418522831,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.8958333333333334,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.425
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.7109375,
+            "online_alarm": {
+              "threshold": 0.02754015009850262,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.90625,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.425
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.8385416666666666,
+            "online_alarm": {
+              "threshold": 0.23386461734771685,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.9375,
+              "fail_caught_rate": 0.25,
+              "fail_steps_saved_rate": 0.175
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.6640625,
+            "online_alarm": {
+              "threshold": 5.810945224761961,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.8854166666666666,
+              "fail_caught_rate": 0.25,
+              "fail_steps_saved_rate": 0.225
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.4947916666666667,
+            "online_alarm": {
+              "threshold": 1.4617974201838173,
+              "n_ok": 96,
+              "n_fail": 4,
+              "ok_kept_rate": 0.96875,
+              "fail_caught_rate": 0.0,
+              "fail_steps_saved_rate": 0.0
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 5.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.4
+        }
+      },
+      "toolhang": {
+        "n_test": 100,
+        "n_ok": 91,
+        "n_fail": 9,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.7746478873239436,
+            "online_alarm": {
+              "threshold": 0.3538753017783164,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.989010989010989,
+              "fail_caught_rate": 0.4444444444444444,
+              "fail_steps_saved_rate": 0.34444444444444444
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.7856025039123631,
+            "online_alarm": {
+              "threshold": 0.5346222251653668,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.978021978021978,
+              "fail_caught_rate": 0.6666666666666666,
+              "fail_steps_saved_rate": 0.5111111111111111
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.7374847374847375,
+            "online_alarm": {
+              "threshold": 0.007991216797381637,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8571428571428571,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.7
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.7667887667887668,
+            "online_alarm": {
+              "threshold": 0.012623070180416106,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8351648351648352,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.7277777777777777
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.7698412698412699,
+            "online_alarm": {
+              "threshold": 0.0076244415172065216,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.8571428571428571,
+              "fail_caught_rate": 1.0,
+              "fail_steps_saved_rate": 0.6555555555555556
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.6813186813186813,
+            "online_alarm": {
+              "threshold": 0.11786853261291977,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.9230769230769231,
+              "fail_caught_rate": 0.2222222222222222,
+              "fail_steps_saved_rate": 0.2111111111111111
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.7405372405372406,
+            "online_alarm": {
+              "threshold": 9.470189666748043,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.945054945054945,
+              "fail_caught_rate": 0.2222222222222222,
+              "fail_steps_saved_rate": 0.20555555555555555
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.6581196581196581,
+            "online_alarm": {
+              "threshold": 1.6724700093269347,
+              "n_ok": 91,
+              "n_fail": 9,
+              "ok_kept_rate": 0.945054945054945,
+              "fail_caught_rate": 0.1111111111111111,
+              "fail_steps_saved_rate": 0.10555555555555556
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.0,
+          "ok_kept_rate": 0.9560439560439561,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.45
+        }
+      },
+      "tworoom": {
+        "n_test": 100,
+        "n_ok": 100,
+        "n_fail": 0,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.18162348860253885,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.98,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.8601376811663308,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 1.0,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.018649071051428708,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.03349469263727465,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.027779791240269937,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 0.6150630295276641,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.84,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 18.927220249176024,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.92,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": null,
+            "online_alarm": {
+              "threshold": 1.9342325329780579,
+              "n_ok": 100,
+              "n_fail": 0,
+              "ok_kept_rate": 0.93,
+              "fail_caught_rate": null,
+              "fail_steps_saved_rate": null
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 20.0,
+          "ok_kept_rate": 1.0,
+          "fail_caught_rate": null,
+          "fail_steps_saved_rate": null
+        }
+      }
+    }
+  },
+  "flat_macros": {
+    "numRuns": "540",
+    "numTasks": "9"
+  }
+}

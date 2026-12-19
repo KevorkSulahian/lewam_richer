@@ -89,6 +89,9 @@ def ensure_dataset(task: str, stablewm_home: Path) -> Path:
     if spec.compressed_zst:
         zst_path = ds_dir / spec.dataset_filename
         run_cmd(["zstd", "-d", "--long=27", "--rm", str(zst_path)])
+        decompressed = ds_dir / spec.dataset_filename.removesuffix(".zst")
+        if decompressed != h5_path and decompressed.is_file():
+            decompressed.replace(h5_path)
     assert h5_path.is_file(), f"Missing dataset after download: {h5_path}"
     return h5_path
 

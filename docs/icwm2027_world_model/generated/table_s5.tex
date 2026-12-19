@@ -1,0 +1,12 @@
+\begin{tabular}{lcccc}
+\toprule
+Drawer Variant / Remedy & Final Val $\mathrm{zstd}$ & Final Val Act & \texttt{s5, tr=0.01} (95\% CI) & \texttt{s15, tr=0.0} (95\% CI) \\
+\midrule
+Default LeWAM ($w_{\text{reg}}=0.04, n_s=1$) & 1.005 & 0.374 & 39.5\% [33.0, 46.4] & 28.0\% [22.2, 34.6] \\
+No-SIGReg ($w_{\text{reg}}=0.0, n_s=1$) & 0.142 & 0.405 & 31.0\% [25.0, 37.7] & 11.5\% [7.8, 16.7] \\
+Multi-Step ($w_{\text{reg}}=0.04, n_s=2$) & 1.003 & 0.375 & 39.0\% [32.5, 45.9] & 25.0\% [19.5, 31.4] \\
+\midrule
+2-Member Pess.\ Ensemble ($\lambda=0.5$) & --- & --- & --- & 26.0\% [18.4, 35.4] \\
+\textbf{S3b Surprise-TR (zero-train)} & --- & --- & --- & \textbf{42.0\% [32.8, 51.8]} \\
+\bottomrule
+\end{tabular}
