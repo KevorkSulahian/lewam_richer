@@ -61,6 +61,7 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         tr_high_surprise: float | None = None,
         tr_high_step_cap: int | None = None,
         ensemble_model: LeWAM | None = None,
+        ensemble_models: list[LeWAM] | None = None,
         ensemble_lambda: float = 0.5,
         **kwargs,
     ):
@@ -83,18 +84,24 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         self.tr_high_surprise = None if tr_high_surprise is None else float(tr_high_surprise)
         self.tr_high_step_cap = None if tr_high_step_cap is None else int(tr_high_step_cap)
 
-        # S5: 2-member coordinate-invariant pessimistic latent ensemble
-        self.ensemble_model = ensemble_model.to(self.device).eval().requires_grad_(False) if ensemble_model is not None else None
+        # S5: M-member coordinate-invariant pessimistic latent ensemble (M >= 2)
+        extra_models: list[LeWAM] = []
+        if ensemble_models:
+            extra_models.extend(ensemble_models)
+        elif ensemble_model is not None:
+            extra_models.append(ensemble_model)
+        self.ensemble_models: list[LeWAM] = [m.to(self.device).eval().requires_grad_(False) for m in extra_models]
+        self.ensemble_model = self.ensemble_models[0] if self.ensemble_models else None
         self.ensemble_lambda = float(ensemble_lambda)
         if self.audit_mode == "pessimistic_ensemble":
-            assert self.ensemble_model is not None, "pessimistic_ensemble requires ensemble_model"
+            assert len(self.ensemble_models) >= 1, "pessimistic_ensemble requires at least one extra ensemble model"
 
         self._diag_rng: torch.Generator | None = None
         self._episode_traces: list[list[dict[str, Any]]] = []
         self._prev_pred_1step: list[torch.Tensor | None] = []
         self._open_loop_preds: list[list[torch.Tensor]] = []
         self._replan_count: list[int] = []
-        self._latents_ens: list[dict[int, torch.Tensor]] = []
+        self._latents_ens: list[list[dict[int, torch.Tensor]]] = []
 
     def _diag_generator(self) -> torch.Generator:
         if self._diag_rng is None or self._diag_rng.device != self.device:
@@ -109,7 +116,7 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         self._prev_pred_1step = [None for _ in range(num_envs)]
         self._open_loop_preds = [[] for _ in range(num_envs)]
         self._replan_count = [0 for _ in range(num_envs)]
-        self._latents_ens = [{} for _ in range(num_envs)]
+        self._latents_ens = [[{} for _ in range(num_envs)] for _ in range(len(self.ensemble_models))]
 
     def _flush_env(self, i: int) -> None:
         super()._flush_env(i)
@@ -117,15 +124,18 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
             self._prev_pred_1step[i] = None
             self._open_loop_preds[i] = []
             self._replan_count[i] = 0
-            self._latents_ens[i] = {}
+            for m_cache in self._latents_ens:
+                m_cache[i] = {}
 
     def get_traces(self) -> list[list[dict[str, Any]]]:
         """Return per-env list of replan diagnostic dicts (JSON-serializable)."""
         return self._episode_traces
 
-    def _encode_ensemble_history(self, replan: list[int], info_dict: dict) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
-        """Encode current history and goal using self.ensemble_model in its own coordinate system."""
-        assert self.ensemble_model is not None
+    def _encode_ensemble_histories(
+        self, replan: list[int], info_dict: dict
+    ) -> list[tuple[torch.Tensor, torch.Tensor, torch.Tensor]]:
+        """Encode current history and goal for every extra ensemble member in its own coordinate frame."""
+        assert self.ensemble_models
         hist_len = self.history_len
         n_views = len(self.view_keys)
         history_rows = {
@@ -133,35 +143,38 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
             for i in replan
         }
         window = (hist_len - 1) * self.history_stride
-        for i in replan:
-            step = int(self._step[i])
-            self._latents_ens[i] = {s: z for s, z in self._latents_ens[i].items() if s >= step - window}
+        out: list[tuple[torch.Tensor, torch.Tensor, torch.Tensor]] = []
+        for m_idx, ens_model in enumerate(self.ensemble_models):
+            cache = self._latents_ens[m_idx]
+            for i in replan:
+                step = int(self._step[i])
+                cache[i] = {s: z for s, z in cache[i].items() if s >= step - window}
+            missing = [(i, s) for i in replan for s in history_rows[i] if s not in cache[i]]
+            if missing:
+                pixels = torch.stack([self._frames[i][s] for i, s in missing])
+                with torch.no_grad():
+                    latents = ens_model.encode(pixels.flatten(0, 1).to(self.device).float()).view(len(missing), n_views, -1)
+                for (i, s), z in zip(missing, latents):
+                    cache[i][s] = z
 
-        missing = [(i, s) for i in replan for s in history_rows[i] if s not in self._latents_ens[i]]
-        if missing:
-            pixels = torch.stack([self._frames[i][s] for i, s in missing])
+            R, D = len(replan), ens_model.z_dim
+            history_m = torch.zeros(R, n_views, hist_len, D, device=self.device)
+            pad_m = torch.ones(R, hist_len, dtype=torch.bool, device=self.device)
+            for row, i in enumerate(replan):
+                buf = [cache[i][s] for s in history_rows[i]]
+                history_m[row, :, hist_len - len(buf):] = torch.stack(buf, dim=1)
+                pad_m[row, hist_len - len(buf):] = False
+            if n_views == 1:
+                history_m = history_m[:, 0]
+
+            goal_latents = []
             with torch.no_grad():
-                latents = self.ensemble_model.encode(pixels.flatten(0, 1).to(self.device).float()).view(len(missing), n_views, -1)
-            for (i, s), z in zip(missing, latents):
-                self._latents_ens[i][s] = z
-
-        R, D = len(replan), self.ensemble_model.z_dim
-        history2 = torch.zeros(R, n_views, hist_len, D, device=self.device)
-        pad2 = torch.ones(R, hist_len, dtype=torch.bool, device=self.device)
-        for row, i in enumerate(replan):
-            buf = [self._latents_ens[i][s] for s in history_rows[i]]
-            history2[row, :, hist_len - len(buf):] = torch.stack(buf, dim=1)
-            pad2[row, hist_len - len(buf):] = False
-        if n_views == 1:
-            history2 = history2[:, 0]
-
-        goal_latents = []
-        with torch.no_grad():
-            for key in self.goal_keys:
-                goal = info_dict[key][replan]
-                goal_latents.append(self.ensemble_model.encode((goal[:, -1] if goal.ndim == 5 else goal).to(self.device).float()))
-        z_goal2 = goal_latents[0] if len(goal_latents) == 1 else torch.stack(goal_latents, dim=1)
-        return history2, pad2, z_goal2
+                for key in self.goal_keys:
+                    goal = info_dict[key][replan]
+                    goal_latents.append(ens_model.encode((goal[:, -1] if goal.ndim == 5 else goal).to(self.device).float()))
+            z_goal_m = goal_latents[0] if len(goal_latents) == 1 else torch.stack(goal_latents, dim=1)
+            out.append((history_m, pad_m, z_goal_m))
+        return out
 
     def _compute_realized_errors(
         self, replan: list[int], history: torch.Tensor, z_goal: torch.Tensor
@@ -265,7 +278,7 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         steps_to_goal: torch.Tensor | None,
         grad_tr_per_env: torch.Tensor | None = None,
         grad_steps_override: int | None = None,
-        ens_inputs: tuple[torch.Tensor, torch.Tensor, torch.Tensor] | None = None,
+        ens_inputs: list[tuple[torch.Tensor, torch.Tensor, torch.Tensor]] | None = None,
     ) -> tuple[torch.Tensor, dict[str, Any]]:
         """Gradient planning matching LeWAMPlanner._gradient_plan exactly when overrides are None."""
         n_envs, num_proposals, fs = history.shape[0], self.num_proposals, self.frameskip
@@ -306,8 +319,10 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
             tr_vec = None if grad_tr_per_env is None else grad_tr_per_env.repeat_interleave(num_proposals, 0)
             ens_opt = None
             if ens_inputs is not None:
-                h2, p2, g2 = ens_inputs
-                ens_opt = (h2.repeat_interleave(num_proposals, 0), p2.repeat_interleave(num_proposals, 0), g2.repeat_interleave(num_proposals, 0))
+                ens_opt = [
+                    (hm.repeat_interleave(num_proposals, 0), pm.repeat_interleave(num_proposals, 0), gm.repeat_interleave(num_proposals, 0))
+                    for hm, pm, gm in ens_inputs
+                ]
         else:
             init_plan, init_cost = warm_plan, warm_cost
             opt_history, opt_pad, opt_goal, opt_steps = history, history_pad, z_goal, steps_to_goal
@@ -318,11 +333,14 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
             self.model.sample_state_noise(init_plan.shape[0], self.device, generator)
             for _ in range(self.rollout_steps)
         ]
-        state_noise_2 = None
-        if ens_opt is not None and self.ensemble_model is not None and self.ensemble_model.state_head == "flow":
-            state_noise_2 = [
-                self.ensemble_model.sample_state_noise(init_plan.shape[0], self.device, self._diag_generator())
-                for _ in range(self.rollout_steps)
+        state_noises_ens: list[list[torch.Tensor] | None] | None = None
+        if ens_opt is not None and self.ensemble_models:
+            state_noises_ens = [
+                (
+                    [m.sample_state_noise(init_plan.shape[0], self.device, self._diag_generator()) for _ in range(self.rollout_steps)]
+                    if m.state_head == "flow" else None
+                )
+                for m in self.ensemble_models
             ]
 
         best_plan, best_cost = init_plan.clone(), init_cost.clone()
@@ -335,11 +353,18 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         with torch.enable_grad():
             for iteration in range(n_steps + 1):
                 cost1 = self._rollout_cost_differentiable(opt_history, opt_pad, opt_goal, opt_steps, plan, state_noise)
-                if ens_opt is not None and self.ensemble_model is not None:
-                    h2, p2, g2 = ens_opt
-                    cost2 = self._rollout_cost_model(self.ensemble_model, h2, p2, g2, opt_steps, plan, state_noise_2)
-                    disagree = torch.sqrt((cost1 - cost2).pow(2) + 1e-8)
-                    cost = 0.5 * (cost1 + cost2) + self.ensemble_lambda * disagree
+                if ens_opt is not None and self.ensemble_models:
+                    member_costs = [cost1]
+                    for m_idx, (ens_m, (hm, pm, gm)) in enumerate(zip(self.ensemble_models, ens_opt)):
+                        sn_m = None if state_noises_ens is None else state_noises_ens[m_idx]
+                        member_costs.append(self._rollout_cost_model(ens_m, hm, pm, gm, opt_steps, plan, sn_m))
+                    stacked = torch.stack(member_costs, dim=0)  # (M, rows)
+                    mean_c = stacked.mean(dim=0)
+                    if stacked.shape[0] == 2:
+                        disagree = torch.sqrt((stacked[0] - stacked[1]).pow(2) + 1e-8)
+                    else:
+                        disagree = torch.sqrt(stacked.var(dim=0, unbiased=False) + 1e-8)
+                    cost = mean_c + self.ensemble_lambda * disagree
                 else:
                     cost = cost1
                     disagree = None
@@ -517,7 +542,7 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
             )
             plan_called = [True] * n_envs
         elif self.audit_mode == "pessimistic_ensemble":
-            ens_inputs = self._encode_ensemble_history(replan, info_dict)
+            ens_inputs = self._encode_ensemble_histories(replan, info_dict)
             full_plan, diag = self._gradient_plan_audited(
                 history, history_pad, z_goal, steps_to_goal, ens_inputs=ens_inputs
             )

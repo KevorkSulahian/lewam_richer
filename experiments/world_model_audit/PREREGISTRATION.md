@@ -83,4 +83,9 @@ Every evaluation uses LeWAM's official 3-seed protocol (`num_eval = 50` episodes
   - Uncapped 50-epoch full passes (`steps_per_epoch=0`) on `tworoom` (~$382) or `drawer` (~$134) exceed the `$92` hard cap, and `tworoom` showed no 2-epoch convergence within 12k steps.
   - Therefore, Block 2 (Exp S5) uses **`drawer` and `toolhang`** with a matched optimizer-step budget of `train.steps_per_epoch=450` (or `500` if post-Block-1 budget permits) × `50 epochs` (`22,500–25,000` gradient updates/run, identical across `Default`, `No-SIGReg`, and `Multi-Step Dynamics`, 2 seeds each = 12 runs).
   - Parallel Colab Pro add-ons (zero overlap with Lor): Add-on #1 sweeps `CEM` (`iters ∈ {1, 3, 8}`) and `SteerMPC` (`steps ∈ {5, 20, 40}`) on `toolhang`, `reacher`, `tworoom`; Add-on #2a evaluates the 10th official benchmark (`transport`); Add-on #2b trains `IDM-Auxiliary` (`train.w_idm=0.1`) on `toolhang`.
+- **Amendment 2 (2026-12-19, Wave 2 Expansion utilizing remaining expiring Lor balance <= $82 cap):**
+  - **10/10 Official Benchmarks:** Runs full Block 1 (`S1–S3b`) on `transport` (`LeWAM/lewam-transport`).
+  - **All 4 Planner Families:** Evaluates derivative-free `CEM` (`iters ∈ {1, 3, 8}`) and latent-space `SteerMPC` (`steps ∈ {5, 20, 40}`) on held-out seeds `0, 1` across 6 tasks (`transport`, `drawer`, `puzzle`, `reacher`, `pusht`, `toolhang`).
+  - **Multi-Task & Full-Convergence S5 + M=4 Ensemble:** Runs `run_wave2_lor.py --stage s5_wave2`: (i) `drawer` 25,000-update `Default` vs. `No-SIGReg` + `S3b`, (ii) `toolhang` 40-epoch (~26.7k updates) 4-variant × 2-seed (`Default`, `No-SIGReg`, `Multi-Step`, `IDM-Aux w_idm=0.1`) + `M=2` Ensemble + `S3b`, and (iii) `drawer` 7k-step `IDM-Aux` (2 seeds) + `M=4` Coordinate-Invariant Pessimistic Latent Ensemble ($\mu + \lambda_{\text{ens}}\sqrt{\text{Var}(J)+\epsilon}$, $\lambda_{\text{ens}} \in \{0.5, 1.0\}$).
+
 

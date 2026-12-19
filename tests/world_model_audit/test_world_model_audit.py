@@ -235,6 +235,22 @@ def test_pessimistic_ensemble_identical_and_independent_seeds():
     dis_diff = pol_diff.get_traces()[0][0]["ensemble_disagreement"]
     assert dis_diff is not None and np.isfinite(dis_diff) and dis_diff > 1e-4
 
+    # M=4 coordinate-invariant pessimistic ensemble (4 independently seeded encoders)
+    m3, _ = _make_tiny_lewam(seed=101)
+    m4, _ = _make_tiny_lewam(seed=102)
+    pol_m4_same = AuditedLeWAMPlanner(ensemble_models=[copy.deepcopy(m1), copy.deepcopy(m1), copy.deepcopy(m1)], **shared)
+    pol_m4_same.set_env(env)
+    for s in range(4):
+        pol_m4_same.get_action(_dummy_info(2, 300 + s))
+    assert pol_m4_same.get_traces()[0][0]["ensemble_disagreement"] < 1e-3
+
+    pol_m4_diff = AuditedLeWAMPlanner(ensemble_models=[m_diff, m3, m4], **shared)
+    pol_m4_diff.set_env(env)
+    for s in range(4):
+        pol_m4_diff.get_action(_dummy_info(2, 300 + s))
+    dis_m4 = pol_m4_diff.get_traces()[0][0]["ensemble_disagreement"]
+    assert dis_m4 is not None and np.isfinite(dis_m4) and dis_m4 > 1e-4
+
 
 def test_stream_dissection_norm_matched_and_isolated():
     model, _ = _make_tiny_lewam(seed=31)

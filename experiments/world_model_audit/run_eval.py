@@ -101,7 +101,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--tr-scale", type=float, default=1.0)
     p.add_argument("--tr-high-surprise", type=float, default=None)
     p.add_argument("--tr-high-step-cap", type=int, default=None)
-    p.add_argument("--ensemble-policy", type=str, default=None, help="2nd checkpoint dir name for pessimistic_ensemble")
+    p.add_argument("--ensemble-policy", type=str, default=None, help="Comma-separated extra checkpoint dir name(s) for M-member pessimistic_ensemble")
     p.add_argument("--ensemble-lambda", type=float, default=0.5)
     p.add_argument("--perturb-stream", default="none", choices=("none", "dynamics", "policy", "encoder"))
     p.add_argument("--perturb-sigma", type=float, default=0.0)
@@ -183,10 +183,11 @@ def main(argv: list[str] | None = None) -> int:
             "untouched_max_diff": p_sum.untouched_max_diff,
         }
 
-    ens_model = None
+    ens_models: list[Any] = []
     if args.ensemble_policy:
-        ens_model, _ = load_lewam(args.ensemble_policy, which=cfg.seq_which)
-        ens_model = ens_model.to(device).eval().requires_grad_(False)
+        for ep_name in [x.strip() for x in args.ensemble_policy.split(",") if x.strip()]:
+            em, _ = load_lewam(ep_name, which=cfg.seq_which)
+            ens_models.append(em.to(device).eval().requires_grad_(False))
 
     frameskip = int(model_cfg["fs"])
     h0 = float(cfg.eval.goal_offset_steps) / frameskip
@@ -255,7 +256,7 @@ def main(argv: list[str] | None = None) -> int:
             tr_scale=args.tr_scale,
             tr_high_surprise=args.tr_high_surprise,
             tr_high_step_cap=args.tr_high_step_cap,
-            ensemble_model=ens_model,
+            ensemble_models=ens_models if ens_models else None,
             ensemble_lambda=args.ensemble_lambda,
         )
 
