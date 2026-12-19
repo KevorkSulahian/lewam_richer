@@ -74,4 +74,13 @@ Every evaluation uses LeWAM's official 3-seed protocol (`num_eval = 50` episodes
 ## 4. Budget & Smoke Gate
 
 - **Phase 0 Smoke Gate (`< $2`):** Run 10 episodes on `pusht` and `drawer` verifying parity with `docs/REPRODUCE.md`, valid 5-signal traces, and 2-epoch training throughput on `tworoom`, `drawer`, and `toolhang`.
-- **Hard Spend Cap:** `$92` on Lor `4× L40S` (`$9.105/hr`, strictly inside the `$97` credit expiring 2027-01-01). Modal reserve (`~$100`) untouched unless explicitly authorized.
+- **Hard Spend Cap:** `$92` on Lor `4× L40S` (`$9.549/hr` with 24 vCPU / 128 GiB RAM, strictly inside the `$98.59` credit expiring 2027-01-01). Modal reserve (`~$100`) untouched unless explicitly authorized.
+
+## 5. Pre-Registered Amendments (Logged Prior to Block 2 Launch)
+
+- **Amendment 1 (2026-12-19, triggered by Phase 0 Smoke Gate before Block 2):**
+  - Phase 0 measured GPU-bound `bf16` training speed on 1× L40S: `tworoom` = `1,449.4 s/ep` (20.13 hrs/run; 2-ep val action loss `1.301 -> 1.324`), `drawer` = `498.2 s/ep` (6.92 hrs/run; val `0.480 -> 0.407`), `toolhang` = `168.3 s/ep` (2.34 hrs/run; val `0.569 -> 0.511`).
+  - Uncapped 50-epoch full passes (`steps_per_epoch=0`) on `tworoom` (~$382) or `drawer` (~$134) exceed the `$92` hard cap, and `tworoom` showed no 2-epoch convergence within 12k steps.
+  - Therefore, Block 2 (Exp S5) uses **`drawer` and `toolhang`** with a matched optimizer-step budget of `train.steps_per_epoch=450` (or `500` if post-Block-1 budget permits) × `50 epochs` (`22,500–25,000` gradient updates/run, identical across `Default`, `No-SIGReg`, and `Multi-Step Dynamics`, 2 seeds each = 12 runs).
+  - Parallel Colab Pro add-ons (zero overlap with Lor): Add-on #1 sweeps `CEM` (`iters ∈ {1, 3, 8}`) and `SteerMPC` (`steps ∈ {5, 20, 40}`) on `toolhang`, `reacher`, `tworoom`; Add-on #2a evaluates the 10th official benchmark (`transport`); Add-on #2b trains `IDM-Auxiliary` (`train.w_idm=0.1`) on `toolhang`.
+
