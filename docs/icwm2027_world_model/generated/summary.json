@@ -1,5 +1,5 @@
 {
-  "num_result_files": 540,
+  "num_result_files": 703,
   "table_rows": [
     {
       "tag": "s1_bok_k32",
@@ -95,6 +95,18 @@
       "wilson_hi": 0.9519274599974348,
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.01816067902941201,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k32",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 70,
+      "success_rate": 0.7,
+      "wilson_lo": 0.6041514536665332,
+      "wilson_hi": 0.7810511470506724,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.5212160150351218,
       "mean_cost_drop": 0.0
     },
     {
@@ -207,6 +219,18 @@
     },
     {
       "tag": "s1_bok_k64",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.502795869311697,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k64",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -311,6 +335,18 @@
       "wilson_hi": 0.9519274599974348,
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.053065409586726967,
+      "mean_cost_drop": 0.0
+    },
+    {
+      "tag": "s1_bok_k8",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 70,
+      "success_rate": 0.7,
+      "wilson_lo": 0.6041514536665332,
+      "wilson_hi": 0.7810511470506724,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.525294796272957,
       "mean_cost_drop": 0.0
     },
     {
@@ -423,6 +459,18 @@
     },
     {
       "tag": "s1_grad_s15_tr0.0",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 39,
+      "success_rate": 0.39,
+      "wilson_lo": 0.3001687400639441,
+      "wilson_hi": 0.4879698295415926,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.482034227509562,
+      "mean_cost_drop": 0.14076090207131248
+    },
+    {
+      "tag": "s1_grad_s15_tr0.0",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -528,6 +576,18 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.017617415160068678,
       "mean_cost_drop": 0.007440526717442692
+    },
+    {
+      "tag": "s1_grad_s15_tr0.01",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.392847593613735,
+      "mean_cost_drop": 0.08584226915276105
     },
     {
       "tag": "s1_grad_s15_tr0.01",
@@ -639,6 +699,18 @@
     },
     {
       "tag": "s1_grad_s1_tr0.01",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 76,
+      "success_rate": 0.76,
+      "wilson_lo": 0.6676766365018553,
+      "wilson_hi": 0.8330867444305122,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4492220253875974,
+      "mean_cost_drop": 0.025448493887132707
+    },
+    {
+      "tag": "s1_grad_s1_tr0.01",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -744,6 +816,18 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.011923171151233383,
       "mean_cost_drop": 0.008916526052263734
+    },
+    {
+      "tag": "s1_grad_s30_tr0.0",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 28,
+      "success_rate": 0.28,
+      "wilson_lo": 0.20139685211186212,
+      "wilson_hi": 0.3748802870992116,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.5035292844296687,
+      "mean_cost_drop": 0.1969268154871085
     },
     {
       "tag": "s1_grad_s30_tr0.0",
@@ -855,6 +939,18 @@
     },
     {
       "tag": "s1_grad_s30_tr0.01",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 68,
+      "success_rate": 0.68,
+      "wilson_lo": 0.5833738138954762,
+      "wilson_hi": 0.7633085267500092,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.39978536830460587,
+      "mean_cost_drop": 0.0872534774163337
+    },
+    {
+      "tag": "s1_grad_s30_tr0.01",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -960,6 +1056,18 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.011056917155023807,
       "mean_cost_drop": 0.0056332995391860435
+    },
+    {
+      "tag": "s1_grad_s5_tr0.0",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 67,
+      "success_rate": 0.67,
+      "wilson_lo": 0.5730534379509052,
+      "wilson_hi": 0.7543687726587197,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.42151578786594013,
+      "mean_cost_drop": 0.08222582116321729
     },
     {
       "tag": "s1_grad_s5_tr0.0",
@@ -1071,6 +1179,18 @@
     },
     {
       "tag": "s1_grad_s5_tr0.01",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4134854848453657,
+      "mean_cost_drop": 0.07065856595943318
+    },
+    {
+      "tag": "s1_grad_s5_tr0.01",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -1176,6 +1296,18 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.011792717717569576,
       "mean_cost_drop": 0.0033319471972783933
+    },
+    {
+      "tag": "s1_grad_s5_tr0.1",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4531857098333683,
+      "mean_cost_drop": 0.030773570480321307
     },
     {
       "tag": "s1_grad_s5_tr0.1",
@@ -1431,6 +1563,18 @@
     },
     {
       "tag": "s1_reactive",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 0.0,
+      "mean_cost_opt": null,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "s1_reactive",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 99,
@@ -1536,6 +1680,18 @@
       "plan_call_fraction": 0.2688821752265861,
       "mean_cost_opt": 0.019021240650974422,
       "mean_cost_drop": 0.005662427001941447
+    },
+    {
+      "tag": "s3a_adaptive",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 73,
+      "success_rate": 0.73,
+      "wilson_lo": 0.6356788323205499,
+      "wilson_hi": 0.8073041585042365,
+      "plan_call_fraction": 0.26895306859205775,
+      "mean_cost_opt": 0.7018463674404553,
+      "mean_cost_drop": 0.11341338136839686
     },
     {
       "tag": "s3a_adaptive",
@@ -1647,6 +1803,18 @@
     },
     {
       "tag": "s3a_random",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 70,
+      "success_rate": 0.7,
+      "wilson_lo": 0.6041514536665332,
+      "wilson_hi": 0.7810511470506724,
+      "plan_call_fraction": 0.2643171806167401,
+      "mean_cost_opt": 0.5571792151255067,
+      "mean_cost_drop": 0.08449980590764122
+    },
+    {
+      "tag": "s3a_random",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -1755,6 +1923,18 @@
     },
     {
       "tag": "s3b_surptr_s15",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 72,
+      "success_rate": 0.72,
+      "wilson_lo": 0.6251197129007884,
+      "wilson_hi": 0.7986031478881379,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4153807295869355,
+      "mean_cost_drop": 0.06528141377129101
+    },
+    {
+      "tag": "s3b_surptr_s15",
       "task": "tworoom",
       "n_test": 100,
       "success_count": 100,
@@ -1860,6 +2040,18 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.04172445233830808,
       "mean_cost_drop": 0.007850314577726156
+    },
+    {
+      "tag": "s3b_surptr_s5",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 70,
+      "success_rate": 0.7,
+      "wilson_lo": 0.6041514536665332,
+      "wilson_hi": 0.7810511470506724,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4340345191864801,
+      "mean_cost_drop": 0.055517525490041575
     },
     {
       "tag": "s3b_surptr_s5",
@@ -2484,19 +2676,727 @@
       "plan_call_fraction": 1.0,
       "mean_cost_opt": 0.29806244375752255,
       "mean_cost_drop": 0.11681677980513702
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 31,
+      "success_rate": 0.31,
+      "wilson_lo": 0.22779697212376038,
+      "wilson_hi": 0.40626055719489407,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.6589076048676228,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03339304436609844,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 76,
+      "success_rate": 0.76,
+      "wilson_lo": 0.6676766365018553,
+      "wilson_hi": 0.8330867444305122,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.04924373555848314,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 31,
+      "success_rate": 0.31,
+      "wilson_lo": 0.22779697212376038,
+      "wilson_hi": 0.40626055719489407,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27694808715605873,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.023165393487881054,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i1",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 60,
+      "success_rate": 0.6,
+      "wilson_lo": 0.5020025867910618,
+      "wilson_hi": 0.6905987135675411,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.5175400381098753,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 24,
+      "success_rate": 0.24,
+      "wilson_lo": 0.16691325556948772,
+      "wilson_hi": 0.33232336349814473,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.594190476126979,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 97,
+      "success_rate": 0.97,
+      "wilson_lo": 0.9154806357094724,
+      "wilson_hi": 0.9897454759759611,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.02178520686369427,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.015908062405144033,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 34,
+      "success_rate": 0.34,
+      "wilson_lo": 0.25461520797348164,
+      "wilson_hi": 0.43722271145275377,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.2583349749006444,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 90,
+      "success_rate": 0.9,
+      "wilson_lo": 0.8256343384950865,
+      "wilson_hi": 0.9447708629393249,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.017269360296462748,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i3",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 60,
+      "success_rate": 0.6,
+      "wilson_lo": 0.5020025867910618,
+      "wilson_hi": 0.6905987135675411,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.47767803074547793,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 24,
+      "success_rate": 0.24,
+      "wilson_lo": 0.16691325556948772,
+      "wilson_hi": 0.33232336349814473,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4816128999018238,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.020033051988275926,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 73,
+      "success_rate": 0.73,
+      "wilson_lo": 0.6356788323205499,
+      "wilson_hi": 0.8073041585042365,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.006693933123792748,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 40,
+      "success_rate": 0.4,
+      "wilson_lo": 0.3094012864324589,
+      "wilson_hi": 0.4979974132089382,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27020558457733557,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.009574319035774681,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_cem_i8",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 56,
+      "success_rate": 0.56,
+      "wilson_lo": 0.4622810465167699,
+      "wilson_hi": 0.6532797336983921,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.44694430739797153,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_drawer_idm0.1_ts0_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 27,
+      "success_rate": 0.27,
+      "wilson_lo": 0.1926958414957634,
+      "wilson_hi": 0.36432116767944994,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.25767450863849983,
+      "mean_cost_drop": 0.19195141639295737
+    },
+    {
+      "tag": "w2_drawer_idm0.1_ts0_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 40,
+      "success_rate": 0.4,
+      "wilson_lo": 0.3094012864324589,
+      "wilson_hi": 0.4979974132089382,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3268023227902203,
+      "mean_cost_drop": 0.08956894551460451
+    },
+    {
+      "tag": "w2_drawer_idm0.1_ts1_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 22,
+      "success_rate": 0.22,
+      "wilson_lo": 0.150012823846054,
+      "wilson_hi": 0.31070353514985793,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.28586977773041855,
+      "mean_cost_drop": 0.18520869580208046
+    },
+    {
+      "tag": "w2_drawer_idm0.1_ts1_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 46,
+      "success_rate": 0.46,
+      "wilson_lo": 0.36560808309024106,
+      "wilson_hi": 0.5573513967663177,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3326181791057027,
+      "mean_cost_drop": 0.09516493865446848
+    },
+    {
+      "tag": "w2_drawer_long_default_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 23,
+      "success_rate": 0.23,
+      "wilson_lo": 0.15843265880303448,
+      "wilson_hi": 0.3215438302287378,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.30187023929246015,
+      "mean_cost_drop": 0.16305410368397666
+    },
+    {
+      "tag": "w2_drawer_long_default_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 45,
+      "success_rate": 0.45,
+      "wilson_lo": 0.3561453797951198,
+      "wilson_hi": 0.5475539700255787,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3631473628206903,
+      "mean_cost_drop": 0.0730084113875077
+    },
+    {
+      "tag": "w2_drawer_long_default_surptr_s15",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 53,
+      "success_rate": 0.53,
+      "wilson_lo": 0.4328885697009936,
+      "wilson_hi": 0.6248918204065872,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3694924696946574,
+      "mean_cost_drop": 0.06567216869471218
+    },
+    {
+      "tag": "w2_drawer_long_nosigreg_grad_s15_tr0.0",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 22,
+      "success_rate": 0.22,
+      "wilson_lo": 0.150012823846054,
+      "wilson_hi": 0.31070353514985793,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.004935882484652484,
+      "mean_cost_drop": 0.003611834261794627
+    },
+    {
+      "tag": "w2_drawer_long_nosigreg_grad_s5_tr0.01",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 34,
+      "success_rate": 0.34,
+      "wilson_lo": 0.25461520797348164,
+      "wilson_hi": 0.43722271145275377,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007541498067735962,
+      "mean_cost_drop": 0.00044132941177928316
+    },
+    {
+      "tag": "w2_drawer_pess_ens_m4_lam0.5_s15",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 25,
+      "success_rate": 0.25,
+      "wilson_lo": 0.17545211362287672,
+      "wilson_hi": 0.34304463548061603,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.27109333436301836,
+      "mean_cost_drop": 0.14084678200875947
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 67,
+      "success_rate": 0.67,
+      "wilson_lo": 0.5730534379509052,
+      "wilson_hi": 0.7543687726587197,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4428766880709683,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.021852540090725188,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 78,
+      "success_rate": 0.78,
+      "wilson_lo": 0.6892964648501421,
+      "wilson_hi": 0.8499871761539459,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.02004246364043773,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 35,
+      "success_rate": 0.35,
+      "wilson_lo": 0.26364248243097527,
+      "wilson_hi": 0.44745556703112027,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.306782118537958,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 93,
+      "success_rate": 0.93,
+      "wilson_lo": 0.8625048526092651,
+      "wilson_hi": 0.9656807389327273,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0054118884136568485,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s20",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 74,
+      "success_rate": 0.74,
+      "wilson_lo": 0.6462901055081282,
+      "wilson_hi": 0.8159530153525186,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.41552695585383415,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 69,
+      "success_rate": 0.69,
+      "wilson_lo": 0.5937394428051057,
+      "wilson_hi": 0.7722030278762395,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.47149317138650104,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 97,
+      "success_rate": 0.97,
+      "wilson_lo": 0.9154806357094724,
+      "wilson_hi": 0.9897454759759611,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01896220064267561,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 79,
+      "success_rate": 0.79,
+      "wilson_lo": 0.7002003116591013,
+      "wilson_hi": 0.858343459380847,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.015268442218515275,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 34,
+      "success_rate": 0.34,
+      "wilson_lo": 0.25461520797348164,
+      "wilson_hi": 0.43722271145275377,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.28761823248099166,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.005111357208123257,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s40",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 75,
+      "success_rate": 0.75,
+      "wilson_lo": 0.656955364519384,
+      "wilson_hi": 0.8245478863771232,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.4052348533566444,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "drawer",
+      "n_test": 100,
+      "success_count": 73,
+      "success_rate": 0.73,
+      "wilson_lo": 0.6356788323205499,
+      "wilson_hi": 0.8073041585042365,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.42599829020987107,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "pusht",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03392887066770345,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "puzzle",
+      "n_test": 100,
+      "success_count": 77,
+      "success_rate": 0.77,
+      "wilson_lo": 0.6784561697712622,
+      "wilson_hi": 0.8415673411969654,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.04426498130145203,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "reacher",
+      "n_test": 100,
+      "success_count": 33,
+      "success_rate": 0.33,
+      "wilson_lo": 0.24563122734128034,
+      "wilson_hi": 0.4269465620490947,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.3367477545269888,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 94,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8752318455410406,
+      "wilson_hi": 0.9722138760368118,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.014716612184562494,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_steer_s5",
+      "task": "transport",
+      "n_test": 100,
+      "success_count": 73,
+      "success_rate": 0.73,
+      "wilson_lo": 0.6356788323205499,
+      "wilson_hi": 0.8073041585042365,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.44938360567766555,
+      "mean_cost_drop": null
+    },
+    {
+      "tag": "w2_toolhang_default_surptr_s15",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 95,
+      "success_rate": 0.95,
+      "wilson_lo": 0.8882495307680808,
+      "wilson_hi": 0.9784563208456319,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.03544322255730199,
+      "mean_cost_drop": 0.007802687740096679
+    },
+    {
+      "tag": "w2_toolhang_default_ts0_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 87,
+      "success_rate": 0.87,
+      "wilson_lo": 0.7901964855992357,
+      "wilson_hi": 0.9224283257275948,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01917004216136539,
+      "mean_cost_drop": 0.014449875477249876
+    },
+    {
+      "tag": "w2_toolhang_default_ts0_grad_s5_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 89,
+      "success_rate": 0.89,
+      "wilson_lo": 0.8136870349691969,
+      "wilson_hi": 0.9374580364293543,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.032464407763029536,
+      "mean_cost_drop": 0.01079867870320866
+    },
+    {
+      "tag": "w2_toolhang_default_ts1_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 87,
+      "success_rate": 0.87,
+      "wilson_lo": 0.7901964855992357,
+      "wilson_hi": 0.9224283257275948,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.01650977628629192,
+      "mean_cost_drop": 0.014948141607003446
+    },
+    {
+      "tag": "w2_toolhang_default_ts1_grad_s5_tr0.01",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0118711552801046,
+      "mean_cost_drop": 0.00817413269934801
+    },
+    {
+      "tag": "w2_toolhang_idm0.1_ts0_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.027872345772006417,
+      "mean_cost_drop": 0.011569247675305675
+    },
+    {
+      "tag": "w2_toolhang_idm0.1_ts1_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 96,
+      "success_rate": 0.96,
+      "wilson_lo": 0.9016292856411208,
+      "wilson_hi": 0.9843366960084523,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.007557468605227768,
+      "mean_cost_drop": 0.009152531603449114
+    },
+    {
+      "tag": "w2_toolhang_multistep_ts0_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.013231756387283142,
+      "mean_cost_drop": 0.009821634421049124
+    },
+    {
+      "tag": "w2_toolhang_multistep_ts1_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.029075873057645262,
+      "mean_cost_drop": 0.015291363428917315
+    },
+    {
+      "tag": "w2_toolhang_nosigreg_ts0_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 88,
+      "success_rate": 0.88,
+      "wilson_lo": 0.8018790057328857,
+      "wilson_hi": 0.9300059356298052,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0008952235217845907,
+      "mean_cost_drop": 0.0007992798221577373
+    },
+    {
+      "tag": "w2_toolhang_nosigreg_ts0_grad_s5_tr0.01",
+      "task": "toolhang",
+      "n_test": 50,
+      "success_count": 47,
+      "success_rate": 0.94,
+      "wilson_lo": 0.8378290831116182,
+      "wilson_hi": 0.979385029651026,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0016860106660946856,
+      "mean_cost_drop": 0.00027037557736559777
+    },
+    {
+      "tag": "w2_toolhang_nosigreg_ts1_grad_s15_tr0.0",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 92,
+      "success_rate": 0.92,
+      "wilson_lo": 0.8500189229905127,
+      "wilson_hi": 0.9589065385156194,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.0009223114825048722,
+      "mean_cost_drop": 0.0008611426918535077
+    },
+    {
+      "tag": "w2_toolhang_pess_ens_m2_lam0.5_s15",
+      "task": "toolhang",
+      "n_test": 100,
+      "success_count": 91,
+      "success_rate": 0.91,
+      "wilson_lo": 0.837737871472837,
+      "wilson_hi": 0.9519274599974348,
+      "plan_call_fraction": 1.0,
+      "mean_cost_opt": 0.012394328998723635,
+      "mean_cost_drop": 0.006634059812274706
     }
   ],
   "early_warning_h2": {
     "horizon_calls": 2,
     "macro_within_task_auroc": {
-      "surprise_1step": 0.6915379447370777,
-      "open_loop_drift": 0.6915379447370777,
-      "cost_opt": 0.6559885835161571,
-      "cost_warm": 0.6706448218856307,
-      "cost_drop": 0.6628340766667973,
-      "proposal_dispersion": 0.6403709954261425,
-      "plan_policy_drift": 0.6008180340900929,
-      "goal_dist_now": 0.5359969993242052
+      "surprise_1step": 0.7164801317804845,
+      "open_loop_drift": 0.7164801317804845,
+      "cost_opt": 0.6602616410086722,
+      "cost_warm": 0.6719297467716082,
+      "cost_drop": 0.6620313581074798,
+      "proposal_dispersion": 0.6330659027647338,
+      "plan_policy_drift": 0.6002998967269396,
+      "goal_dist_now": 0.5601128181215813
     },
     "per_task": {
       "cube": {
@@ -3307,6 +4207,107 @@
           "fail_steps_saved_rate": 0.45
         }
       },
+      "transport": {
+        "n_test": 100,
+        "n_ok": 69,
+        "n_fail": 31,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.8411910669975186,
+            "online_alarm": {
+              "threshold": 0.7980874955654144,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9565217391304348,
+              "fail_caught_rate": 0.22580645161290322,
+              "fail_steps_saved_rate": 0.2032258064516129
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.8411910669975186,
+            "online_alarm": {
+              "threshold": 0.8789898216724396,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9420289855072463,
+              "fail_caught_rate": 0.8709677419354839,
+              "fail_steps_saved_rate": 0.45161290322580644
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.6816269284712483,
+            "online_alarm": {
+              "threshold": 0.606315853198369,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9420289855072463,
+              "fail_caught_rate": 0.9354838709677419,
+              "fail_steps_saved_rate": 0.4596774193548387
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.678354371201496,
+            "online_alarm": {
+              "threshold": 0.6985620896021519,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8985507246376812,
+              "fail_caught_rate": 0.9032258064516129,
+              "fail_steps_saved_rate": 0.49193548387096775
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.658017765310893,
+            "online_alarm": {
+              "threshold": 0.20976802607377365,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8840579710144928,
+              "fail_caught_rate": 0.45161290322580644,
+              "fail_steps_saved_rate": 0.38225806451612904
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.5965404394576905,
+            "online_alarm": {
+              "threshold": 0.10927413403987883,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.855072463768116,
+              "fail_caught_rate": 0.06451612903225806,
+              "fail_steps_saved_rate": 0.0532258064516129
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5977092099111735,
+            "online_alarm": {
+              "threshold": 13.788793659210205,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9565217391304348,
+              "fail_caught_rate": 0.0967741935483871,
+              "fail_steps_saved_rate": 0.09193548387096774
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.6806919121084619,
+            "online_alarm": {
+              "threshold": 1.4413404941558838,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8695652173913043,
+              "fail_caught_rate": 0.2903225806451613,
+              "fail_steps_saved_rate": 0.27580645161290324
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.399999999999999,
+          "ok_kept_rate": 0.8840579710144928,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.45
+        }
+      },
       "tworoom": {
         "n_test": 100,
         "n_ok": 100,
@@ -3413,14 +4414,14 @@
   "early_warning_h4": {
     "horizon_calls": 4,
     "macro_within_task_auroc": {
-      "surprise_1step": 0.6907450450190225,
-      "open_loop_drift": 0.6597087840901658,
-      "cost_opt": 0.6760368359173505,
-      "cost_warm": 0.6825417382862236,
-      "cost_drop": 0.6710308125289742,
-      "proposal_dispersion": 0.6310412269511534,
-      "plan_policy_drift": 0.575480014266779,
-      "goal_dist_now": 0.5498747014831573
+      "surprise_1step": 0.7106084639012945,
+      "open_loop_drift": 0.6930989247070652,
+      "cost_opt": 0.6853057472445118,
+      "cost_warm": 0.6915056795208946,
+      "cost_drop": 0.6812119791177637,
+      "proposal_dispersion": 0.6322258003929083,
+      "plan_policy_drift": 0.5673802986273337,
+      "goal_dist_now": 0.566457061895151
     },
     "per_task": {
       "cube": {
@@ -4231,6 +5232,107 @@
           "fail_steps_saved_rate": 0.45
         }
       },
+      "transport": {
+        "n_test": 100,
+        "n_ok": 69,
+        "n_fail": 31,
+        "signals": {
+          "surprise_1step": {
+            "within_task_auroc": 0.8099255583126551,
+            "online_alarm": {
+              "threshold": 0.7980874955654144,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9565217391304348,
+              "fail_caught_rate": 0.22580645161290322,
+              "fail_steps_saved_rate": 0.2032258064516129
+            }
+          },
+          "open_loop_drift": {
+            "within_task_auroc": 0.8600496277915632,
+            "online_alarm": {
+              "threshold": 0.8789898216724396,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9420289855072463,
+              "fail_caught_rate": 0.8709677419354839,
+              "fail_steps_saved_rate": 0.45161290322580644
+            }
+          },
+          "cost_opt": {
+            "within_task_auroc": 0.7316503038803179,
+            "online_alarm": {
+              "threshold": 0.606315853198369,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9420289855072463,
+              "fail_caught_rate": 0.9354838709677419,
+              "fail_steps_saved_rate": 0.4596774193548387
+            }
+          },
+          "cost_warm": {
+            "within_task_auroc": 0.7363253856942497,
+            "online_alarm": {
+              "threshold": 0.6985620896021519,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8985507246376812,
+              "fail_caught_rate": 0.9032258064516129,
+              "fail_steps_saved_rate": 0.49193548387096775
+            }
+          },
+          "cost_drop": {
+            "within_task_auroc": 0.7321178120617111,
+            "online_alarm": {
+              "threshold": 0.20976802607377365,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8840579710144928,
+              "fail_caught_rate": 0.45161290322580644,
+              "fail_steps_saved_rate": 0.38225806451612904
+            }
+          },
+          "proposal_dispersion": {
+            "within_task_auroc": 0.638148667601683,
+            "online_alarm": {
+              "threshold": 0.10927413403987883,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.855072463768116,
+              "fail_caught_rate": 0.06451612903225806,
+              "fail_steps_saved_rate": 0.0532258064516129
+            }
+          },
+          "plan_policy_drift": {
+            "within_task_auroc": 0.5268817204301075,
+            "online_alarm": {
+              "threshold": 13.788793659210205,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.9565217391304348,
+              "fail_caught_rate": 0.0967741935483871,
+              "fail_steps_saved_rate": 0.09193548387096774
+            }
+          },
+          "goal_dist_now": {
+            "within_task_auroc": 0.6493688639551192,
+            "online_alarm": {
+              "threshold": 1.4413404941558838,
+              "n_ok": 69,
+              "n_fail": 31,
+              "ok_kept_rate": 0.8695652173913043,
+              "fail_caught_rate": 0.2903225806451613,
+              "fail_steps_saved_rate": 0.27580645161290324
+            }
+          }
+        },
+        "timer_alarm": {
+          "threshold_replans": 10.399999999999999,
+          "ok_kept_rate": 0.8840579710144928,
+          "fail_caught_rate": 1.0,
+          "fail_steps_saved_rate": 0.45
+        }
+      },
       "tworoom": {
         "n_test": 100,
         "n_ok": 100,
@@ -4335,7 +5437,7 @@
     }
   },
   "flat_macros": {
-    "numRuns": "540",
-    "numTasks": "9"
+    "numRuns": "703",
+    "numTasks": "10"
   }
 }

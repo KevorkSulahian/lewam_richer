@@ -1,12 +1,19 @@
-\begin{tabular}{lcccc}
+\begin{tabular}{llcccc}
 \toprule
-Drawer Variant / Remedy & Final Val $\mathrm{zstd}$ & Final Val Act & \texttt{s5, tr=0.01} (95\% CI) & \texttt{s15, tr=0.0} (95\% CI) \\
+Regime & Variant / Remedy & Val $\mathrm{zstd}$ & Val Act & \texttt{s5, tr.01} (95\% CI) & \texttt{s15, tr0} / Remedy (95\% CI) \\
 \midrule
-Default LeWAM ($w_{\text{reg}}=0.04, n_s=1$) & 1.005 & 0.374 & 39.5\% [33.0, 46.4] & 28.0\% [22.2, 34.6] \\
-No-SIGReg ($w_{\text{reg}}=0.0, n_s=1$) & 0.142 & 0.405 & 31.0\% [25.0, 37.7] & 11.5\% [7.8, 16.7] \\
-Multi-Step ($w_{\text{reg}}=0.04, n_s=2$) & 1.003 & 0.375 & 39.0\% [32.5, 45.9] & 25.0\% [19.5, 31.4] \\
+Drawer 7k & Default ($w_{\text{reg}}=0.04$) & 1.005 & 0.374 & 39.5\% [33.0, 46.4] & 28.0\% [22.2, 34.6] \\
+Drawer 7k & No-SIGReg ($w_{\text{reg}}=0$) & 0.142 & 0.405 & 31.0\% [25.0, 37.7] & 11.5\% [7.8, 16.7] \\
+Drawer 7k & Multi-Step ($n_s=2$) & 1.003 & 0.375 & 39.0\% [32.5, 45.9] & 25.0\% [19.5, 31.4] \\
+Drawer 7k & IDM-Aux ($w_{\text{idm}}=0.1$) & 1.007 & 0.369 & 43.0\% [36.3, 49.9] & 24.5\% [19.1, 30.9] \\
+Drawer 7k & Pess.\ Ens.\ $M=2$ / $M=4$ & --- & --- & --- & 26.0\% [18.4, 35.4] / 25.0\% [17.5, 34.3] \\
+Drawer 7k & \textbf{S3b Surprise-TR} & --- & --- & --- & \textbf{42.0\% [32.8, 51.8]} \\
 \midrule
-2-Member Pess.\ Ensemble ($\lambda=0.5$) & --- & --- & --- & 26.0\% [18.4, 35.4] \\
-\textbf{S3b Surprise-TR (zero-train)} & --- & --- & --- & \textbf{42.0\% [32.8, 51.8]} \\
+Drawer 18k & Default / No-SIGReg & 1.006 / 0.135 & 0.307 / 0.320 & 45.0\% [35.6, 54.8] / 34.0\% [25.5, 43.7] & 23.0\% [15.8, 32.2] / 22.0\% [15.0, 31.1] \\
+Drawer 18k & \textbf{S3b Surprise-TR} & --- & --- & --- & \textbf{53.0\% [43.3, 62.5]} \\
+\midrule
+ToolHang 16ep & Default / No-SIGReg & 0.998 / 0.195 & 0.368 / 0.381 & 90.5\% [85.6, 93.8] & 87.0\% [81.6, 91.0] / 90.0\% [85.1, 93.4] \\
+ToolHang 16ep & Multi-Step / IDM-Aux & 0.996 / 0.999 & 0.368 / 0.367 & --- & 92.0\% [87.4, 95.0] / \textbf{94.0\% [89.8, 96.5]} \\
+ToolHang 16ep & $M=2$ Ens.\ / \textbf{S3b} & --- & --- & --- & 91.0\% [83.8, 95.2] / \textbf{95.0\% [88.8, 97.8]} \\
 \bottomrule
 \end{tabular}

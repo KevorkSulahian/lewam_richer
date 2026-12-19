@@ -352,20 +352,24 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
         optimizer = torch.optim.Adam([plan], lr=self.grad_lr)
         with torch.enable_grad():
             for iteration in range(n_steps + 1):
-                cost1 = self._rollout_cost_differentiable(opt_history, opt_pad, opt_goal, opt_steps, plan, state_noise)
                 if ens_opt is not None and self.ensemble_models:
-                    member_costs = [cost1]
-                    for m_idx, (ens_m, (hm, pm, gm)) in enumerate(zip(self.ensemble_models, ens_opt)):
-                        sn_m = None if state_noises_ens is None else state_noises_ens[m_idx]
-                        member_costs.append(self._rollout_cost_model(ens_m, hm, pm, gm, opt_steps, plan, sn_m))
-                    stacked = torch.stack(member_costs, dim=0)  # (M, rows)
-                    mean_c = stacked.mean(dim=0)
-                    if stacked.shape[0] == 2:
-                        disagree = torch.sqrt((stacked[0] - stacked[1]).pow(2) + 1e-8)
+                    with torch.no_grad():
+                        c_list = [self._rollout_cost_differentiable(opt_history, opt_pad, opt_goal, opt_steps, plan, state_noise)]
+                        for m_idx, (ens_m, (hm, pm, gm)) in enumerate(zip(self.ensemble_models, ens_opt)):
+                            sn_m = None if state_noises_ens is None else state_noises_ens[m_idx]
+                            c_list.append(self._rollout_cost_model(ens_m, hm, pm, gm, opt_steps, plan, sn_m))
+                        stacked_det = torch.stack(c_list, dim=0)  # (M, rows)
+                    stacked_leaf = stacked_det.detach().requires_grad_(True)
+                    mean_c = stacked_leaf.mean(dim=0)
+                    if stacked_leaf.shape[0] == 2:
+                        disagree_leaf = torch.sqrt((stacked_leaf[0] - stacked_leaf[1]).pow(2) + 1e-8)
                     else:
-                        disagree = torch.sqrt(stacked.var(dim=0, unbiased=False) + 1e-8)
-                    cost = mean_c + self.ensemble_lambda * disagree
+                        disagree_leaf = torch.sqrt(stacked_leaf.var(dim=0, unbiased=False) + 1e-8)
+                    cost_leaf = mean_c + self.ensemble_lambda * disagree_leaf
+                    cost = cost_leaf.detach()
+                    disagree = disagree_leaf.detach()
                 else:
+                    cost1 = self._rollout_cost_differentiable(opt_history, opt_pad, opt_goal, opt_steps, plan, state_noise)
                     cost = cost1
                     disagree = None
 
@@ -378,15 +382,30 @@ class AuditedLeWAMPlanner(LeWAMPlanner):
 
                 if iteration == n_steps:
                     break
-                loss = cost.sum()
-                if tr_vec is not None:
-                    sq = ((plan - init_plan) ** 2).reshape(plan.shape[0], -1).sum(dim=-1)
-                    loss = loss + (tr_vec * sq).sum()
-                elif self.grad_tr > 0:
-                    loss = loss + self.grad_tr * ((plan - init_plan) ** 2).sum()
-
                 optimizer.zero_grad()
-                loss.backward()
+                if ens_opt is not None and self.ensemble_models:
+                    dc = torch.autograd.grad(cost_leaf.sum(), stacked_leaf)[0].detach()  # (M, rows)
+                    c0 = self._rollout_cost_differentiable(opt_history, opt_pad, opt_goal, opt_steps, plan, state_noise)
+                    (c0 * dc[0]).sum().backward()
+                    del c0
+                    for m_idx, (ens_m, (hm, pm, gm)) in enumerate(zip(self.ensemble_models, ens_opt)):
+                        sn_m = None if state_noises_ens is None else state_noises_ens[m_idx]
+                        cm = self._rollout_cost_model(ens_m, hm, pm, gm, opt_steps, plan, sn_m)
+                        (cm * dc[m_idx + 1]).sum().backward()
+                        del cm
+                    if tr_vec is not None:
+                        sq = ((plan - init_plan) ** 2).reshape(plan.shape[0], -1).sum(dim=-1)
+                        (tr_vec * sq).sum().backward()
+                    elif self.grad_tr > 0:
+                        (self.grad_tr * ((plan - init_plan) ** 2).sum()).backward()
+                else:
+                    loss = cost.sum()
+                    if tr_vec is not None:
+                        sq = ((plan - init_plan) ** 2).reshape(plan.shape[0], -1).sum(dim=-1)
+                        loss = loss + (tr_vec * sq).sum()
+                    elif self.grad_tr > 0:
+                        loss = loss + self.grad_tr * ((plan - init_plan) ** 2).sum()
+                    loss.backward()
                 if self.grad_clip > 0:
                     torch.nn.utils.clip_grad_norm_([plan], self.grad_clip)
                 optimizer.step()
